@@ -1,0 +1,42 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 603
+titulo: Minha Pátria Para Cristo
+pessoas:
+  - William Entzminger
+  - Emiline Lindsey
+versoes:
+  - chordpro: |-
+      Minha Pátria para Cristo,
+      é a minha petição.
+      Minha Pátria, tão querida,
+      eu te dei meu coração.
+      Lar prezado, lar formoso,
+      é por ti o meu amor.
+      Que o meu Deus de excelsa graça
+      te dispense seu favor.
+
+      {soc: Coro}
+      Salve Deus a minha Pátria,
+      minha Pátria varonil.
+      Salve Deus a minha terra,
+      salve a terra do Brasil.
+      {eoc}
+
+      Quero, pois, com alegria,
+      ver meu povo tão gentil
+      aceitando o evangelho
+      nesta terra do Brasil.
+      "Brava gente brasileira,
+      longe vá temor servil."
+      Ou ficar a Pátria salva,
+      ou morrer pelo Brasil.
+
+      {soc: Coro}
+      Salve Deus a minha Pátria,
+      minha Pátria varonil.
+      Salve Deus a minha terra,
+      salve a terra do Brasil.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

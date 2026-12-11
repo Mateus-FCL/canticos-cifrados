@@ -1,0 +1,46 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 301
+titulo: Remido
+pessoas:
+  - Fanny Crosby
+  - Aubrey Butler
+versoes:
+  - chordpro: |-
+      Remido, eu vou proclamar,
+      remido por preço real.
+      Remido por Cristo na morte,
+      eu tenho a paz eternal.
+
+      {soc: Coro}
+      Remido! Remido
+      no sangue purificador!
+      Remido pra sempre por Cristo,
+      fui salvo por seu santo amor.
+      {eoc}
+
+      Remido e feliz, com Jesus
+      eu vivo e posso cantar.
+      Na luz da presença de Cristo
+      eu vou para sempre andar.
+
+      {soc: Coro}
+      Remido! Remido
+      no sangue purificador!
+      Remido pra sempre por Cristo,
+      fui salvo por seu santo amor.
+      {eoc}
+
+      Pensando no meu Redentor,
+      pensando, vou sempre orar.
+      Vivendo, eu quero servi-lo
+      e um dia no céu vou cantar.
+
+      {soc: Coro}
+      Remido! Remido
+      no sangue purificador!
+      Remido pra sempre por Cristo,
+      fui salvo por seu santo amor.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

@@ -1,0 +1,51 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 148
+titulo: Jesus Virá
+pessoas:
+  - John Peterson
+versoes:
+  - chordpro: |-
+      Santa mensagem trazemos,
+      canto de amor e de paz;
+      nele, felizes, dizemos:
+      "Cristo virá outra vez."
+
+      {soc: Coro}
+      Jesus virá, Jesus virá
+      de manhã, talvez à tarde,
+      esta noite ou amanhã.
+      Jesus virá, Jesus virá.
+      Maravilhoso momento será
+      quando Jesus regressar.
+      {eoc}
+
+      Aves e flores proclamam:
+      "Vem o glorioso Senhor."
+      Montes e vales exclamam:
+      "Cristo virá outra vez."
+
+      {soc: Coro}
+      Jesus virá, Jesus virá
+      de manhã, talvez à tarde,
+      esta noite ou amanhã.
+      Jesus virá, Jesus virá.
+      Maravilhoso momento será
+      quando Jesus regressar.
+      {eoc}
+
+      Juntos um dia estaremos
+      perto do bom Salvador.
+      Gratos, então, cantaremos:
+      "Cristo Jesus já voltou."
+
+      {soc: Coro}
+      Jesus virá, Jesus virá
+      de manhã, talvez à tarde,
+      esta noite ou amanhã.
+      Jesus virá, Jesus virá.
+      Maravilhoso momento será
+      quando Jesus regressar.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

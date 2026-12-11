@@ -1,0 +1,30 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 589
+titulo: Este Templo Dedicamos
+pessoas:
+  - Isabel Rodrigues
+  - Henry Ley
+versoes:
+  - chordpro: |-
+      Este templo dedicamos
+      ao teu nome, ó Salvador,
+      para o culto que teus filhos
+      hoje prestam com fervor.
+
+      Nossas mãos o levantaram
+      expressando fé em ti.
+      Estará teu povo amado
+      reunido sempre aqui.
+
+      Tu que foste, ó Deus eterno,
+      desta obra o construtor,
+      edifica as nossas vidas
+      sobre o teu excelso amor.
+
+      Brilha sempre neste templo
+      o fulgor de tua luz.
+      Que outra glória não se busque
+      a não ser a de Jesus. Amém.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

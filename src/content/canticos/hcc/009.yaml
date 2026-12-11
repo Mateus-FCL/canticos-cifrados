@@ -1,0 +1,58 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 9
+titulo: Louvamos-te, ó Deus
+pessoas:
+  - William Mackay
+  - John Husband
+versoes:
+  - chordpro: |-
+      Louvamos-te, ó Deus,
+      pelo dom de Jesus,
+      que por nós, pecadores,
+      foi morto na cruz.
+
+      {soc: Coro}
+      Aleluia! Toda a glória
+      te rendemos, sem fim.
+      Aleluia! Tua graça
+      imploramos, amém!
+      {eoc}
+
+      Louvamos-te, ó Deus,
+      e ao teu Filho de amor,
+      que foi morto, mas vive,
+      supremo Senhor.
+
+      {soc: Coro}
+      Aleluia! Toda a glória
+      te rendemos, sem fim.
+      Aleluia! Tua graça
+      imploramos, amém!
+      {eoc}
+
+      Louvamos-te, ó Deus,
+      pelo Espírito, luz
+      que nos tira das trevas
+      e a Cristo conduz.
+
+      {soc: Coro}
+      Aleluia! Toda a glória
+      te rendemos, sem fim.
+      Aleluia! Tua graça
+      imploramos, amém!
+      {eoc}
+
+      Oh, vem nos encher
+      de celeste fervor
+      e fazer-nos fruir
+      teu afável amor.
+
+      {soc: Coro}
+      Aleluia! Toda a glória
+      te rendemos, sem fim.
+      Aleluia! Tua graça
+      imploramos, amém!
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

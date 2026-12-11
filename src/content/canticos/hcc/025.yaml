@@ -1,0 +1,46 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 25
+titulo: Tu És Fiel, Senhor
+pessoas:
+  - Thomas Chisholm
+  - William Runyan
+versoes:
+  - chordpro: |-
+      Tu és fiel, Senhor, meu Pai celeste,
+      pleno poder aos teus filhos darás.
+      Nunca mudaste, tu nunca faltaste:
+      tal como eras, tu sempre serás.
+
+      {soc: Coro}
+      Tu és fiel, Senhor, tu és fiel, Senhor,
+      dia após dia com bênçãos sem fim.
+      Tua mercê me sustenta e me guarda;
+      tu és fiel, Senhor, fiel a mim.
+      {eoc}
+
+      Flores e frutos, montanhas e mares,
+      sol, lua, estrelas no céu a brilhar:
+      tudo criaste na terra e nos ares.
+      Todo o universo vem, pois, te louvar!
+
+      {soc: Coro}
+      Tu és fiel, Senhor, tu és fiel, Senhor,
+      dia após dia com bênçãos sem fim.
+      Tua mercê me sustenta e me guarda;
+      tu és fiel, Senhor, fiel a mim.
+      {eoc}
+
+      Pleno perdão tu dás, paz, segurança;
+      cada momento me guias, Senhor.
+      E, no porvir oh, que doce esperança!
+      desfrutarei do teu rico favor.
+
+      {soc: Coro}
+      Tu és fiel, Senhor, tu és fiel, Senhor,
+      dia após dia com bênçãos sem fim.
+      Tua mercê me sustenta e me guarda;
+      tu és fiel, Senhor, fiel a mim.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

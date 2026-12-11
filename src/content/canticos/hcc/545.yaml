@@ -1,0 +1,33 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 545
+titulo: Eu Vos Envio
+pessoas:
+  - John Peterson
+  - Edith Clarkson
+versoes:
+  - chordpro: |-
+      Eu vos envio a triunfar na luta,
+      que é contra a morte e o mal nos corações;
+      com ousadia proclamai meu nome.
+      Eu vos envio a todas as nações.
+
+      Eu vos envio a anunciar a nova
+      que aos pecadores traz libertação,
+      quebrando os tristes elos do pecado.
+      Eu vos envio aos que perdidos são.
+
+      Eu vos envio, fortes na fraqueza,
+      sentindo paz na angústia e no sofrer.
+      Eu vos prometo meu poder e graça.
+      Eu vos envio; o fruto haveis de ver.
+
+      Eu vos envio a carregar, humildes,
+      a minha cruz, sem nada reclamar.
+      E então, um dia , eu vos direi na glória:
+      "Bem-vindos sois! O céu é vosso lar."
+
+      {c: Final}
+      "Como o Pai enviou a mim, eu envio a vós."
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

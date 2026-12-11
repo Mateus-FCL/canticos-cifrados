@@ -1,0 +1,30 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 89
+titulo: Em Silêncio Toda Carne
+pessoas:
+  - Melodia francesa
+versoes:
+  - chordpro: |-
+      Em silêncio toda carne,
+      com temor e devoção,
+      abandone, reverente
+      todo pensamento vão.
+      Nosso Deus à terra desce:
+      tributai-lhe adoração!
+
+      Rei dos reis, da Virgem filho,
+      entre nós ele habitou.
+      Deus, em corpo e sangue humano,
+      Deus, Senhor que se humilhou,
+      os seus filhos alimenta.
+      Ele disse: "O pão eu sou."
+
+      Vigilantes anjos voam
+      ao redor do Criador
+      e, cobrindo as suas faces,
+      cantam o eternal louvor:
+      "Aleluia, aleluia!
+      Ao supremo Deus, Senhor!"
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

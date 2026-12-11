@@ -1,0 +1,20 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 266
+titulo: Uma Bênção Antiga
+pessoas:
+  - Denes Agay
+versoes:
+  - chordpro: |-
+      Tua vida, amigo,
+      seja sempre para o melhor.
+      Que o sol aqueça teu viver,
+      que a chuva caia leve no teu lar,
+      e até nos encontrarmos outra vez;
+      que Deus,
+      que Deus te segure nas suas mãos.
+      Que o Senhor te abençoe e guarde,
+      que o Senhor sobre ti levante o rosto
+      e te dê paz.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

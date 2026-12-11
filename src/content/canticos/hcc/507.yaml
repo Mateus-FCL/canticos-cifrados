@@ -1,0 +1,25 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 507
+titulo: Eu Amo com Fervor a Igreja
+pessoas:
+  - Timothy Dwight
+  - Aaron Williams
+versoes:
+  - chordpro: |-
+      Eu amor com fervor
+      a igreja do meu Deus,
+      congregação de fé e amor
+      dos que são filhos seus.
+
+      Em comunhão viver
+      com tantos bons irmãos
+      é privilégio, é prazer
+      pra nós, fiéis cristãos.
+
+      Por ela irei zelar,
+      também orar e agir,
+      até a vida aqui findar
+      e eu ao céu subir.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

@@ -1,0 +1,58 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 125
+titulo: Oh, Quanto, Quanto Nos Amou!
+pessoas:
+  - Ralph Manuel
+  - Cecil Alexander
+versoes:
+  - chordpro: |-
+      O monte verde ali está,
+      ao lado de Sião,
+      no qual Jesus morreu na cruz
+      pra nossa redenção.
+
+      {soc: Coro}
+      Oh, quanto, quanto nos amou!
+      Amemo-lo também;
+      e, confiando em seu amor,
+      façamos sempre o bem.
+      {eoc}
+
+      Quem sondará, quem contará
+      a dor que padeceu?
+      Podemos crer que foi por nós
+      o que na cruz sofreu.
+
+      {soc: Coro}
+      Oh, quanto, quanto nos amou!
+      Amemo-lo também;
+      e, confiando em seu amor,
+      façamos sempre o bem.
+      {eoc}
+
+      Morreu pra dar-nos o perdão,
+      a fim de sermos bons
+      e entrarmos nas mansões de Deus
+      com limpos corações.
+
+      {soc: Coro}
+      Oh, quanto, quanto nos amou!
+      Amemo-lo também;
+      e, confiando em seu amor,
+      façamos sempre o bem.
+      {eoc}
+
+      Ninguém podia aqui pagar
+      a pena universal.
+      Só Cristo pôde nos remir
+      por preço divinal.
+
+      {soc: Coro}
+      Oh, quanto, quanto nos amou!
+      Amemo-lo também;
+      e, confiando em seu amor,
+      façamos sempre o bem.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

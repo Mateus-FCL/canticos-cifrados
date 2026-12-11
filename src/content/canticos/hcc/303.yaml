@@ -1,0 +1,46 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 303
+titulo: Maravilhoso Cristo
+pessoas:
+  - Anna Russel
+  - Ernest Sellers
+versoes:
+  - chordpro: |-
+      Por mais triste que seja o dia,
+      ou a noite sem terminar,
+      quem em Cristo Jesus confia,
+      ainda cantará.
+
+      {soc: Coro}
+      Maravilhoso Cristo,
+      ele ensina minha alma a cantar:
+      um canto de força, coragem e fé,
+      ele ensina minha alma a cantar.
+      {eoc}
+
+      Quando a cruz é pesada e dura,
+      quando é grande teu medo e dor;
+      com seu braço Jesus te ajuda,
+      com seu poder e amor.
+
+      {soc: Coro}
+      Maravilhoso Cristo,
+      ele ensina minha alma a cantar:
+      um canto de força, coragem e fé,
+      ele ensina minha alma a cantar.
+      {eoc}
+
+      Nunca houve alguém tão culpado,
+      infeliz, sem ter paz e luz,
+      que não fosse ao bom Deus levado
+      por meio de Jesus.
+
+      {soc: Coro}
+      Maravilhoso Cristo,
+      ele ensina minha alma a cantar:
+      um canto de força, coragem e fé,
+      ele ensina minha alma a cantar.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

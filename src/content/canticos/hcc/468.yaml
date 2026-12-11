@@ -1,0 +1,46 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 468
+titulo: Onde Quer Que Seja
+pessoas:
+  - Kurt Kaiser
+  - Jessie Pounds
+versoes:
+  - chordpro: |-
+      Onde quer que seja, com Jesus irei,
+      ele é meu bendito Salvador e Rei.
+      Seja para a luta, a fim de batalhar,
+      seja para o campo, a fim de semear.
+
+      {soc: Coro}
+      Onde quer, onde quer
+      que Deus me mandar,
+      perto do meu Salvador
+      eu quero estar.
+      {eoc}
+
+      "Onde quer que seja, seguirei Jesus",
+      diz o coração que vive em sua luz.
+      Perto dele sempre bem seguro vou
+      onde quer que seja, pois contente estou.
+
+      {soc: Coro}
+      Onde quer, onde quer
+      que Deus me mandar,
+      perto do meu Salvador
+      eu quero estar.
+      {eoc}
+
+      Seja, pois, para onde quer que me levar,
+      eu feliz com ele sempre vou estar.
+      Onde quer que seja, sempre cantarei:
+      "Tu, Senhor, comigo estás; não temerei."
+
+      {soc: Coro}
+      Onde quer, onde quer
+      que Deus me mandar,
+      perto do meu Salvador
+      eu quero estar.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

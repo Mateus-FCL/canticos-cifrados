@@ -1,0 +1,45 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 215
+titulo: Livro Santo
+pessoas:
+  - Gerda Sodré
+versoes:
+  - chordpro: |-
+      Livro santo, Sagrada Escritura,
+      és a firme Palavra de Deus,
+      que não muda, jamais envelhece
+      e transmite mensagem do céu.
+
+      {soc: Coro}
+      És espelho, martelo e espada;
+      és o amigo melhor do cristão.
+      Livro santo, Divina Palavra,
+      fortaleza do meu coração.
+      {eoc}
+
+      Bíblia santa, és a luz no caminho
+      deste mundo enganoso e carnal;
+      iluminas meus passos pra sempre,
+      dando força e vigor perenal.
+
+      {soc: Coro}
+      És espelho, martelo e espada;
+      és o amigo melhor do cristão.
+      Livro santo, Divina Palavra,
+      fortaleza do meu coração.
+      {eoc}
+
+      És de Deus a mensagem sagrada,
+      que proclama de Cristo o perdão;
+      com promessas preciosas, tão lindas,
+      de levar-me à celeste mansão.
+
+      {soc: Coro}
+      És espelho, martelo e espada;
+      és o amigo melhor do cristão.
+      Livro santo, Divina Palavra,
+      fortaleza do meu coração.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

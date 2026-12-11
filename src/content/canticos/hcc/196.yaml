@@ -1,0 +1,45 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 196
+titulo: Oh, Momento Glorioso!
+pessoas:
+  - Thomas Kelly
+versoes:
+  - chordpro: |-
+      Oh, momento glorioso,
+      quando o Servo Sofredor
+      se tornou vitorioso
+      para ser o Salvador!
+
+      {soc: Coro}
+      Ó remidos, coroemos
+      a Jesus, o Rei dos reis.
+      Ó remidos, coroemos
+      a Jesus, o Rei dos reis.
+      {eoc}
+
+      Coroaram sua fronte
+      com espinhos, em furor;
+      mas Jesus, da vida a fonte,
+      coroemos com amor.
+
+      {soc: Coro}
+      Ó remidos, coroemos
+      a Jesus, o Rei dos reis.
+      Ó remidos, coroemos
+      a Jesus, o Rei dos reis.
+      {eoc}
+
+      Anjos, santos o coroem,
+      pois troféus consigo traz.
+      A Jesus louvor entoem,
+      nosso Príncipe da paz.
+
+      {soc: Coro}
+      Ó remidos, coroemos
+      a Jesus, o Rei dos reis.
+      Ó remidos, coroemos
+      a Jesus, o Rei dos reis.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

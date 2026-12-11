@@ -1,0 +1,46 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 296
+titulo: Eis a Nova
+pessoas:
+  - Manuel Souza
+  - J. Fearis
+versoes:
+  - chordpro: |-
+      Oh, que mensagem cheia
+      da compaixão de Deus,
+      a do evangelho santo
+      que nos conduz aos céus!
+
+      {soc: Coro}
+      Eis a nova:
+      Quem em Jesus confia
+      dele há de ter verdadeira luz,
+      vida, perdão e alegria!
+      {eoc}
+
+      Ao pecador perdido
+      trouxe o bom Salvador
+      incomparável graça,
+      cheia de santo amor.
+
+      {soc: Coro}
+      Eis a nova:
+      Quem em Jesus confia
+      dele há de ter verdadeira luz,
+      vida, perdão e alegria!
+      {eoc}
+
+      Temos na cruz de Cristo
+      bênção e salvação,
+      porta da vida aberta
+      à nossa redenção.
+
+      {soc: Coro}
+      Eis a nova:
+      Quem em Jesus confia
+      dele há de ter verdadeira luz,
+      vida, perdão e alegria!
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

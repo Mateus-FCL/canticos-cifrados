@@ -1,0 +1,34 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 95
+titulo: De Belém a Linda História
+pessoas:
+  - Blanche Lício
+  - Melodia polonesa
+versoes:
+  - chordpro: |-
+      De Belém a linda história
+      eu me alegro em repetir.
+      Encarnou-se o Rei da glória
+      para o mundo redimir,
+      Deus eterno do passado,
+      do presente e do porvir,
+      do presente e do porvir.
+
+      Maravilha do infinito,
+      no presépio se traduz
+      todo amor que o Pai bendito
+      revelou do berço à cruz.
+      Grande amor, incomparável,
+      foi o teu, ó meu Jesus,
+      foi o teu, ó meu Jesus!
+
+      Entre os homens teu ensino
+      tu deixaste, bom Senhor,
+      e do mundo o mau destino
+      transformaste pelo amor.
+      Grande amor incomparável,
+      foi o teu, ó Salvador,
+      foi o teu, ó Salvador!
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

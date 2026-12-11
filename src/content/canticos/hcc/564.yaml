@@ -1,0 +1,21 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 564
+titulo: Pai, Faz-nos Um
+pessoas:
+  - Rick Ridings
+versoes:
+  - chordpro: |-
+      Pai, faz-nos um,
+      Pai, faz-nos um,
+      pra que o mundo saiba
+      que enviaste Jesus.
+      Pai, faz-nos um.
+
+      Oh, como é bom!
+      Oh, como é bom
+      nós vivermos todos
+      irmanados em paz!
+      Oh, como é bom!
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

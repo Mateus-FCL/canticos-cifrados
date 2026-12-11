@@ -1,0 +1,58 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 329
+titulo: Sou Feliz com Jesus
+pessoas:
+  - Philip Bliss
+  - Horatio Spafford
+versoes:
+  - chordpro: |-
+      Se paz a mais doce eu puder desfrutar,
+      se dor a mais forte sofrer,
+      oh, seja o que for, tu me fazes saber
+      que feliz com Jesus sempre sou!
+
+      {soc: Coro}
+      Sou feliz
+      com Jesus.
+      Sou feliz com Jesus,
+      meu Senhor.
+      {eoc}
+
+      Embora me assalte o cruel Satanás,
+      e ataque com vis tentações;
+      oh, certo eu estou, apesar de aflições,
+      que feliz eu serei com Jesus!
+
+      {soc: Coro}
+      Sou feliz
+      com Jesus.
+      Sou feliz com Jesus,
+      meu Senhor.
+      {eoc}
+
+      Meu triste pecado, por meu Salvador
+      foi pago de um modo total.
+      Valeu-me o Senhor, oh, que amor sem igual!
+      Sou feliz, graças dou a Jesus.
+
+      {soc: Coro}
+      Sou feliz
+      com Jesus.
+      Sou feliz com Jesus,
+      meu Senhor.
+      {eoc}
+
+      A vinda eu anseio do meu Salvador.
+      Ao céu ele vai me levar;
+      em breve eu irei para sempre morar
+      com os salvos por Cristo Jesus.
+
+      {soc: Coro}
+      Sou feliz
+      com Jesus.
+      Sou feliz com Jesus,
+      meu Senhor.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

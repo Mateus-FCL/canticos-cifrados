@@ -1,0 +1,25 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 515
+titulo: A Ceia do Senhor Jesus
+pessoas:
+  - Thomas Cotterill
+  - Alexander Reinagle
+versoes:
+  - chordpro: |-
+      A ceia do Senhor Jesus
+      queremos celebrar.
+      Louvor e honra e adoração
+      a Cristo vimos dar.
+
+      Jesus seu corpo ofereceu,
+      lembrado neste pão.
+      O vinho vem nos relembrar
+      o sangue de perdão.
+
+      As bênçãos mil do seu amor
+      estamos a cantar
+      e um dia a ceia celestial
+      iremos partilhar.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

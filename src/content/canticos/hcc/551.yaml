@@ -1,0 +1,50 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 551
+titulo: Se Eu Posso Hoje o Bem Fazer
+pessoas:
+  - James Cram
+  - Greenville Kleiser
+versoes:
+  - chordpro: |-
+      Se eu posso hoje o bem fazer,
+      se posso a alguém favorecer,
+      se posso ajuda a alguém trazer,
+
+      {soc: Coro}
+      que eu possa, ó Deus,
+      assim fazer.
+      Amém.
+      {eoc}
+
+      Se posso a dor aliviar,
+      se o fraco eu posso ir animar,
+      se posso os tristes alegrar,
+
+      {soc: Coro}
+      que eu possa, ó Deus,
+      assim fazer.
+      Amém.
+      {eoc}
+
+      Se eu posso alguém encorajar
+      e o fardo de outros carregar,
+      se alguém feliz puder tornar,
+
+      {soc: Coro}
+      que eu possa, ó Deus,
+      assim fazer.
+      Amém.
+      {eoc}
+
+      Se o pão eu posso dividir,
+      se posso aos pobres acudir,
+      se posso com nobreza agir,
+
+      {soc: Coro}
+      que eu possa, ó Deus,
+      assim fazer.
+      Amém.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

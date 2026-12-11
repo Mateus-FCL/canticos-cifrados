@@ -1,0 +1,45 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 613
+titulo: Com Alegria Recordamos
+pessoas:
+  - Joan Sutton
+versoes:
+  - chordpro: |-
+      As vitórias brilhantes do passado
+      nós celebramos com gratidão.
+      Em anos de lutas e de glórias
+      Deus guiou-nos por sua mão.
+
+      {soc: Coro}
+      Com alegria recordamos:
+      "Até aqui nos ajudou o Senhor".
+      Com júbilo prossigamos,
+      fiéis às ordens de Cristo, o Salvador.
+      {eoc}
+
+      O trabalho grandioso do presente
+      é conservar, orar e construir.
+      As almas sem Cristo nos constrangem,
+      leais e fortes a prosseguir.
+
+      {soc: Coro}
+      Com alegria recordamos:
+      "Até aqui nos ajudou o Senhor".
+      Com júbilo prossigamos,
+      fiéis às ordens de Cristo, o Salvador.
+      {eoc}
+
+      A esperança gloriosa do futuro
+      é de implantarmos em cada coração,
+      na Pátria e pelo mundo inteiro,
+      a segurança da salvação.
+
+      {soc: Coro}
+      Com alegria recordamos:
+      "Até aqui nos ajudou o Senhor".
+      Com júbilo prossigamos,
+      fiéis às ordens de Cristo, o Salvador.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

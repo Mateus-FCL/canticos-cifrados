@@ -1,0 +1,28 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 426
+titulo: Graças Te Rendemos
+pessoas:
+  - Melodia brasileira
+  - Jerônimo Gueiros
+versoes:
+  - chordpro: |-
+      Graças te rendemos,
+      Deus de luz e amor,
+      pelo dom de Cristo,
+      nosso Salvador.
+      Pelo que nos deste
+      com bondosa mão,
+      pelos bens da vida:
+      veste, abrigo e pão.
+
+      Graças te rendemos,
+      pois, Senhor, nos dás,
+      entre bons amigos,
+      alegria e paz.
+      Dá-nos sempre a bênção
+      de contigo estar;
+      dá-nos sempre o gozo
+      de teu nome honrar.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

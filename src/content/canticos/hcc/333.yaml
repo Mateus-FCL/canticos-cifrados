@@ -1,0 +1,30 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 333
+titulo: Haja Paz na Terra
+pessoas:
+  - Sy Miller
+  - Jill Jackson
+versoes:
+  - chordpro: |-
+      Haja paz na terra,
+      a começar em mim;
+      haja paz na terra,
+      a começar em mim.
+
+      Em Cristo todos somos
+      filhos do mesmo Deus.
+      Juntos, pois caminhemos
+      na paz que vem dos céus.
+
+      A começar em mim,
+      prometo a meu Senhor
+      que a cada passo que eu der,
+      e seja onde for,
+
+      a cada momento estarei vivendo
+      em plena paz e amor.
+      Haja paz na terra,
+      a começar em mim.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

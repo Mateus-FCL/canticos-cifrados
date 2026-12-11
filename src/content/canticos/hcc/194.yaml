@@ -1,0 +1,33 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 194
+titulo: O Rei da Glória, o Rei dos Reis
+pessoas:
+  - Guilherne Kerr Neto
+  - Jorge Camargo Filho
+versoes:
+  - chordpro: |-
+      O Rei da glória, o Rei dos reis,
+      Senhor dos senhores, soberano Deus,
+      é Jesus, é Jesus, é Jesus.
+
+      Desceu da glória, e homem se fez,
+      varão de dores, servo sofredor,
+      padeceu, sim, Jesus, padeceu.
+
+      {soc: Coro}
+      Sim, Cristo entregou sua vida;
+      de forma espontânea ele a deu;
+      ninguém poderia obrigá-lo;
+      foi seu próprio amor que o moveu.
+      {eoc}
+
+      Por isso reina acima dos céus
+      e tem um nome capaz de nos salvar:
+      é Jesus, só Jesus, só Jesus.
+
+      Virá em breve o Rei dos reis,
+      vestido em glória, com todo o seu poder.
+      Voltará, sim, Jesus voltará.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

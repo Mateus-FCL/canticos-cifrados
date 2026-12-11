@@ -1,0 +1,49 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 355
+titulo: Aflito? Por Que Aflito?
+pessoas:
+  - Marcílio Oliveira Filho
+  - Gióia Júnior
+versoes:
+  - chordpro: |-
+      Aflito? Por que aflito?
+      Cansado? Por que cansado?
+      Ninguém escuta teu grito?
+      Ninguém te tem escutado?
+
+      {soc: Coro}
+      Descansa em Deus o cuidado,
+      põe nele tua esperança
+      e vai dormir descansado,
+      como dorme uma criança,
+      como dorme uma criança.
+      {eoc}
+
+      Sozinho? Por que sozinho?
+      Oprimido? E abandonado?
+      Ninguém te mostra carinho?
+      Ninguém te tem amparado?
+
+      {soc: Coro}
+      Descansa em Deus o cuidado,
+      põe nele tua esperança
+      e vai dormir descansado,
+      como dorme uma criança,
+      como dorme uma criança.
+      {eoc}
+
+      Perdido? Por que perdido?
+      Abatido e perturbado,
+      mais cansado que oprimido,
+      tão oprimido e cansado?
+
+      {soc: Coro}
+      Descansa em Deus o cuidado,
+      põe nele tua esperança
+      e vai dormir descansado,
+      como dorme uma criança,
+      como dorme uma criança.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

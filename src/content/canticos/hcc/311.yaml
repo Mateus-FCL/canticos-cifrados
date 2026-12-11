@@ -1,0 +1,28 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 311
+titulo: Deus Enviou Jesus
+pessoas:
+  - Verner Geier
+versoes:
+  - chordpro: |-
+      {soc: Coro}
+      Deus enviou Jesus ao mundo
+      não para ser o juiz,
+      mas pra salvá-lo com amor profundo.
+      Deus assim o quis.
+      {eoc}
+
+      Deus tanto o mundo amou,
+      que seu Filho enviou.
+      Todo aquele que o aceitar
+      salvação terá.
+
+      {soc: Coro}
+      Deus enviou Jesus ao mundo
+      não para ser o juiz,
+      mas pra salvá-lo com amor profundo.
+      Deus assim o quis.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

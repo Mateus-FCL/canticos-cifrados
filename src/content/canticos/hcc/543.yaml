@@ -1,0 +1,45 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 543
+titulo: Eu Aceito o Desafio
+pessoas:
+  - Joan Sutton
+versoes:
+  - chordpro: |-
+      Eu ouvi as palavras de Cristo:
+      "Olhai para os campos e pedi
+      mais obreiros para a seara."
+      E, orando, eu obedeci.
+
+      {soc: Coro}
+      Eu aceito o desafio,
+      viverei por Cristo Jesus.
+      Em palavras, ações e atitudes
+      refletirei sua luz.
+      {eoc}
+
+      Se a minha oração é sincera,
+      serei testemunha onde estou;
+      e no meu andar, cada dia,
+      bem feliz, com meu Mestre, vou.
+
+      {soc: Coro}
+      Eu aceito o desafio,
+      viverei por Cristo Jesus.
+      Em palavras, ações e atitudes
+      refletirei sua luz.
+      {eoc}
+
+      Se algum dia pra os campos distantes
+      o meu Salvador me convocar,
+      eu responderei confiante:
+      "Eis-me aqui, para trabalhar."
+
+      {soc: Coro}
+      Eu aceito o desafio,
+      viverei por Cristo Jesus.
+      Em palavras, ações e atitudes
+      refletirei sua luz.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

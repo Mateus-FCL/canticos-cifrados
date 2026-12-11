@@ -1,0 +1,25 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 1
+titulo: Oh, Vinde Adorar!
+pessoas:
+  - Henry Wright
+  - William Knapp
+versoes:
+  - chordpro: |-
+      Oh, vinde adorar o excelso e bom Deus,
+      Senhor soberano da terra e dos céus,
+      que reina supremo, envolto na luz,
+      e que se revela em Cristo Jesus!
+
+      Nos astros do céu, na terra e no mar,
+      a glória divina podeis contemplar.
+      A gota de orvalho, o fruto e a flor
+      proclamam constantes o seu grande autor.
+
+      A Deus, nosso Pai, ao Filho de amor,
+      ao Santo Espírito, o Consolador,
+      com vozes erguidas, em todo lugar,
+      ao Deus trino e santo, oh, vinde adorar!
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

@@ -4,7 +4,7 @@ O app tem três hinários (lista em `src/lib/hinarios.ts`):
 
 | Sigla | Nome | Pasta | Hinos |
 |---|---|---|---|
-| HCC | Hinário para o Culto Cristão | `src/content/canticos/hcc/` | ainda nenhum |
+| HCC | Hinário para o Culto Cristão | `src/content/canticos/hcc/` | 441, só a letra (os números das 172 leituras bíblicas ficam vagos) |
 | HC | Harpa Cristã | `src/content/canticos/hc/` | 640, todos com cifra |
 | CC | Cantor Cristão | `src/content/canticos/cc/` | 581, todos com cifra |
 
@@ -36,7 +36,7 @@ A letra e a cifra vêm juntas da mesma base, para cada acorde ficar na sílaba c
 |---|---|---|
 | HC | github.com/alvares777-IA/harpa-crista (`js/hinos-data.js`) | Cifras tiradas por OCR do livro *Harpa Cristã Cifrada* (CPAD, 2008). Sem licença declarada |
 | CC | github.com/ezequielbrilhantedev/mmibnm-app (`public/data/hinarios/cc.json`) | Sem licença declarada |
-| HCC | Nenhuma base encontrada | Os hinos entram por sugestão ou pelo painel |
+| HCC | altamiro.comunidades.net/hinarios (arquivos OpenLyrics do OpenLP, `hcc_xml`) | Só a letra; nenhuma base aberta com as cifras. Sem licença declarada |
 
 Os hinos com cifra incompleta ou com acorde estranho estão em `cifras-para-revisar.md`.
 Antes das cifras, as letras tinham vindo de outras bases (DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
@@ -67,8 +67,11 @@ acrescente `--sobrescrever`. O script refaz `docs/cifras-para-revisar.md`.
 Só é preciso se a base pública melhorar. Baixe os arquivos JSON numa pasta **fora** do projeto e rode:
 
 ```bash
-node scripts/importar-hinos.ts --harpa <harpa_crista_640_hinos.json> --cantor <hinos.json>
+node scripts/importar-hinos.ts --harpa <harpa_crista_640_hinos.json> --cantor <hinos.json> --hcc <pasta hcc_xml>
 ```
+
+Para o HCC, descompacte o `.zip` do site e indique a pasta com os arquivos `HCC 001 ….xml`.
+As leituras bíblicas ficam de fora (não são hinos).
 
 Hinos que já existem **não são trocados**, porque alguém pode ter colocado a cifra neles. Para
 trocar mesmo assim, acrescente `--sobrescrever`. O script também refaz `docs/hinos-para-revisar.md`.

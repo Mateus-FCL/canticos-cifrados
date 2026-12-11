@@ -1,0 +1,46 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 327
+titulo: Se Teu Coração Estiver em Paz
+pessoas:
+  - Bentley Ackley
+  - Lizzie DeArmond
+versoes:
+  - chordpro: |-
+      Vindo sombras escuras nos caminhos teus,
+      oh, não te desanimes, canta um hino a Deus!
+      Cada nuvem escura arco-íris traz
+      quando em teu coração reinar perfeita paz.
+
+      {soc: Coro}
+      Se teu coração estiver em paz,
+      bem feliz e alegre a vida passarás.
+      Se teu coração estiver em paz,
+      verás que um arco-íris cada nuvem traz.
+      {eoc}
+
+      Se o viver é de lutas, cheio de amargor,
+      mostra afeto aos aflitos, age em seu favor.
+      E de tudo o que sofres tu te esquecerás;
+      fruirás muitas bênçãos se tiveres paz.
+
+      {soc: Coro}
+      Se teu coração estiver em paz,
+      bem feliz e alegre a vida passarás.
+      Se teu coração estiver em paz,
+      verás que um arco-íris cada nuvem traz.
+      {eoc}
+
+      Vem após longa noite a aurora matinal,
+      fica o céu mais brilhante após o temporal.
+      A esperança não percas, tudo vencerás;
+      fugirão as tristezas se tiveres paz.
+
+      {soc: Coro}
+      Se teu coração estiver em paz,
+      bem feliz e alegre a vida passarás.
+      Se teu coração estiver em paz,
+      verás que um arco-íris cada nuvem traz.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

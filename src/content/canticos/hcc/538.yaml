@@ -1,0 +1,50 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 538
+titulo: Fala e Não Te Cales
+pessoas:
+  - Charles Gabriel
+  - João Soren
+versoes:
+  - chordpro: |-
+      Quem irá nos campos trabalhar,
+      e a semente santa semear?
+      Lembra-te de quem levou
+      uma cruz onde expirou!
+      Toma tua cruz também,
+      renuncia a tudo e vem,
+      segue o Mestre com fervor,
+      semeando sem temor.
+
+      {soc: Coro}
+      Fala, fala e não te cales,
+      ergue a cruz da redenção.
+      Cristo espera que tu fales
+      ou as pedras clamarão!
+      Fala, fala e não te cales,
+      deixa agora os teus temores.
+      Vai com fé aos pecadores,
+      proclamando a salvação!
+      {eoc}
+
+      A mensagem leva com amor
+      às ovelhas que não têm pastor.
+      Eis as multidões sem luz,
+      perecendo sem Jesus!
+      Fala a todos sem cessar,
+      pois o sol vai declinar;
+      mostra agora compaixão,
+      e anuncia a salvação.
+
+      {soc: Coro}
+      Fala, fala e não te cales,
+      ergue a cruz da redenção.
+      Cristo espera que tu fales
+      ou as pedras clamarão!
+      Fala, fala e não te cales,
+      deixa agora os teus temores.
+      Vai com fé aos pecadores,
+      proclamando a salvação!
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

@@ -1,0 +1,40 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 331
+titulo: Como Um Rio Calmo
+pessoas:
+  - Frances Havergal
+  - James Mountain
+versoes:
+  - chordpro: |-
+      Como um rio calmo, vai correndo a paz
+      com que Deus aos crentes sempre satisfaz.
+      É perfeita e cresce meiga em seu poder,
+      alegrando a vida, dominando o ser.
+
+      {soc: Coro}
+      No Senhor firmado, tem o crente a paz,
+      a completa bênção, comunhão veraz.
+      {eoc}
+
+      No bendito abrigo da divina mão
+      não há inimigo, não se vê traição.
+      Ventos de cuidado, sombras de pesar
+      nunca a santa calma poderão turbar.
+
+      {soc: Coro}
+      No Senhor firmado, tem o crente a paz,
+      a completa bênção, comunhão veraz.
+      {eoc}
+
+      São os nossos dias, de prazer ou dor,
+      raios derramados pelo sol de amor.
+      Pondo a confiança plenamente em Deus,
+      sempre o acharemos amparando os seus.
+
+      {soc: Coro}
+      No Senhor firmado, tem o crente a paz,
+      a completa bênção, comunhão veraz.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

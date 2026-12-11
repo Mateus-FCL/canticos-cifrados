@@ -1,0 +1,25 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 55
+titulo: Deus, Por Amor, Criou
+pessoas:
+  - Melodia americana
+  - Fred Green
+versoes:
+  - chordpro: |-
+      Deus, por amor, criou pra nós o planeta,
+      simples faísca na expansão universal.
+      Deu-lhe um propósito; servir de berço à vida,
+      para aos humanos ser um lar especial.
+
+      Demos louvor ao Senhor pela terra,
+      onde podemos nós viver e trabalhar.
+      Todos os povos poderão ter a fartura
+      só quando todos nós soubermos partilhar.
+
+      Ó Deus, nós agredimos a natureza,
+      solo, florestas, animais, o céu e o mar.
+      Dá-nos, ó Deus, o teu perdão, pois queremos
+      a tua criação amar e respeitar.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

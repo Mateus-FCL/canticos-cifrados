@@ -1,0 +1,23 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 185
+titulo: Meu Bom Pastor
+pessoas:
+  - Joan Sutton
+  - John Peterson
+versoes:
+  - chordpro: |-
+      Meu bom Pastor,
+      sabias que me perdi;
+      meu bom Pastor,
+      querias-me perto de ti.
+      Buscaste-me, achaste-me,
+      levaste-me salvo ao teu lar;
+      do teu amor, meu bom Pastor,
+      jamais poderei me afastar.
+      Meu bom Pastor,
+      guia, Senhor e Rei,
+      meu bom Pastor,
+      pra sempre ao teu lado estarei.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

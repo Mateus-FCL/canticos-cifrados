@@ -1,0 +1,58 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 547
+titulo: Sabeis Falar de Tudo
+pessoas:
+  - Roselena Landenberger
+  - Fanny Crosby
+versoes:
+  - chordpro: |-
+      Sabeis falar de tudo
+      que neste mundo há,
+      mas não dizeis palavra
+      de Deus que tudo dá?
+
+      {soc: Coro}
+      Irmãos, irmãos, falemos
+      de nosso Salvador.
+      Oremos, vigiemos
+      e demos-lhe louvor.
+      {eoc}
+
+      Falamos do mau tempo,
+      do frio e do calor.
+      Oh, bem melhor seria
+      falar do Salvador!
+
+      {soc: Coro}
+      Irmãos, irmãos, falemos
+      de nosso Salvador.
+      Oremos, vigiemos
+      e demos-lhe louvor.
+      {eoc}
+
+      Falemos da bondade
+      do grande Salvador,
+      de sua excelsa graça,
+      de seu imenso amor.
+
+      {soc: Coro}
+      Irmãos, irmãos, falemos
+      de nosso Salvador.
+      Oremos, vigiemos
+      e demos-lhe louvor.
+      {eoc}
+
+      Da cruz também falemos,
+      onde ele derramou
+      seu sangue tão precioso
+      e assim nos resgatou.
+
+      {soc: Coro}
+      Irmãos, irmãos, falemos
+      de nosso Salvador.
+      Oremos, vigiemos
+      e demos-lhe louvor.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

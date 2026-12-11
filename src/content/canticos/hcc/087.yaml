@@ -1,0 +1,30 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 87
+titulo: Vem, Jesus Tão Desejado
+pessoas:
+  - Charles Wesley
+  - Michael Perry
+versoes:
+  - chordpro: |-
+      Vem, Jesus tão desejado,
+      vem teu povo libertar;
+      pois, vencendo o seu pecado,
+      hás de tua paz lhe dar.
+
+      És pra todos a esperança,
+      és consolo em aflição,
+      pois em ti teu povo alcança
+      alegria em teu perdão.
+
+      Tu nasceste bem pequeno,
+      mas és Rei libertador.
+      Reina em nós, ó Nazareno,
+      todo dia, com amor.
+
+      Para termos acolhida
+      na celeste habitação,
+      vem, domina a nossa vida,
+      vive em nosso coração.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

@@ -1,0 +1,46 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 448
+titulo: Que Mudança Admirável
+pessoas:
+  - Charles Gabriel
+  - Rufus McDaniel
+versoes:
+  - chordpro: |-
+      Que mudança admirável na vida provei,
+      pois Cristo minha alma salvou!
+      Tenho a luz lá do céu que eu tanto busquei,
+      pois Cristo minha alma salvou.
+
+      {soc: Coro}
+      Oh, Cristo minha alma salvou!
+      Sim, Cristo minha alma salvou!
+      Mesmo ali sobre a cruz, foi que Cristo Jesus
+      da morte minha alma salvou.
+      {eoc}
+
+      Já deixei de trilhar as veredas do mal,
+      pois Cristo minha alma salvou.
+      E feliz eu desfruto o favor divinal,
+      pois Cristo minha alma salvou.
+
+      {soc: Coro}
+      Oh, Cristo minha alma salvou!
+      Sim, Cristo minha alma salvou!
+      Mesmo ali sobre a cruz, foi que Cristo Jesus
+      da morte minha alma salvou.
+      {eoc}
+
+      Sobre o vale da morte já brilha uma luz,
+      pois Cristo minha alma salvou.
+      E eu avisto meu lar, no porvir, com Jesus,
+      pois Cristo minha alma salvou.
+
+      {soc: Coro}
+      Oh, Cristo minha alma salvou!
+      Sim, Cristo minha alma salvou!
+      Mesmo ali sobre a cruz, foi que Cristo Jesus
+      da morte minha alma salvou.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

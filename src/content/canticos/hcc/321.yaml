@@ -1,0 +1,28 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 321
+titulo: Cristo É Nossa Esperança
+pessoas:
+  - Guilherne Kerr Neto
+  - Marcílio Oliveira Filho
+versoes:
+  - chordpro: |-
+      Cristo é nossa esperança,
+      pois nos veio libertar.
+      Seu amor que nos alcança
+      é sublime e singular.
+      Jesus Cristo está presente
+      para as dores minorar,
+      quando sobre nós se lança
+      dor que aflige, dor sem par.
+
+      Cristo é nossa alegria;
+      nele temos luz e paz.
+      Mesmo em noite escura e fria,
+      seu amor calor nos traz.
+      Nossa vida e nossa força
+      com poder e amor refaz.
+      Ele é nossa alegria,
+      esperança e muito mais.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

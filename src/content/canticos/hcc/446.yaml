@@ -1,0 +1,46 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 446
+titulo: Brilho Celeste
+pessoas:
+  - Henry Zelley
+  - George Cook
+versoes:
+  - chordpro: |-
+      Peregrinando vou pelos montes
+      e pelos vales, sempre na luz.
+      Cristo promete nunca deixar-me.
+      "Eis-me convosco", disse Jesus.
+
+      {soc: Coro}
+      Brilho celeste, glória divina,
+      enche a minha alma com tua paz.
+      Com alegria sigo cantando,
+      pois Jesus Cristo me satisfaz.
+      {eoc}
+
+      Sombras em volta, nuvens em cima,
+      o Salvador não vão ocultar.
+      Ele é a luz que nunca se apaga.
+      Sempre ao seu lado vou caminhar.
+
+      {soc: Coro}
+      Brilho celeste, glória divina,
+      enche a minha alma com tua paz.
+      Com alegria sigo cantando,
+      pois Jesus Cristo me satisfaz.
+      {eoc}
+
+      Vão me guiando raios benditos
+      que me conduzem para a mansão.
+      Mais e mais perto, o Mestre seguindo,
+      canto os louvores da salvação.
+
+      {soc: Coro}
+      Brilho celeste, glória divina,
+      enche a minha alma com tua paz.
+      Com alegria sigo cantando,
+      pois Jesus Cristo me satisfaz.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

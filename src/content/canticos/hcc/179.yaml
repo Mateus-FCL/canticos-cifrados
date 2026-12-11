@@ -1,0 +1,20 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 179
+titulo: Jesus É o Nome do Cristo de Deus
+pessoas:
+  - David Hodges
+  - Richard Holden
+versoes:
+  - chordpro: |-
+      Jesus é o nome do Cristo de Deus,
+      por Deus posto acima de todos os céus.
+      Jesus é o nosso divino Senhor
+      e o nosso bondoso e fiel Redentor.
+
+      Jesus, que na terra sofreste desdém,
+      agora és louvado com honras no além.
+      Jesus, te saudamos, real Salvador;
+      Jesus, te aclamamos do mundo o Senhor.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

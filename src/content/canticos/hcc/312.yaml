@@ -1,0 +1,48 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 312
+titulo: Seu Maravilhoso Olhar
+pessoas:
+  - John Peterson
+versoes:
+  - chordpro: |-
+      Vivi tão longe do Senhor,
+      assim eu quis andar,
+      até que eu encontrei o amor
+      em seu bondoso olhar.
+
+      {soc: Coro}
+      Seu maravilhoso olhar!
+      Seu maravilhoso olhar!
+      Transformou meu ser,
+      todo o meu viver,
+      seu maravilhoso olhar.
+      {eoc}
+
+      Seu corpo vi na rude cruz,
+      sofrendo ali por mim,
+      e ouvi a voz do meu Jesus:
+      "Por ti morri assim."
+
+      {soc: Coro}
+      Seu maravilhoso olhar!
+      Seu maravilhoso olhar!
+      Transformou meu ser,
+      todo o meu viver,
+      seu maravilhoso olhar.
+      {eoc}
+
+      Em contrição então voltei
+      à fonte desse amor.
+      Perdão e paz em Cristo achei;
+      pertenço ao Salvador.
+
+      {soc: Coro}
+      Seu maravilhoso olhar!
+      Seu maravilhoso olhar!
+      Transformou meu ser,
+      todo o meu viver,
+      seu maravilhoso olhar.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

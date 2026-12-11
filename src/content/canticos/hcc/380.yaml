@@ -1,0 +1,58 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 380
+titulo: Com a Minha Voz Clamo ao Senhor
+pessoas:
+  - Verner Geier
+versoes:
+  - chordpro: |-
+      {soc: Coro}
+      Com a minha voz clamo ao Senhor,
+      com a minha voz ao Senhor suplico.
+      Diante dele a queixar-me eu estou,
+      diante dele exponho a minha aflição.
+      {eoc}
+
+      Quando aqui dentro de mim
+      esmorece o meu espírito,
+      tu então conheces minha vereda.
+      Olho à mão direita e vejo:
+      não há quem me conheça,
+      não há lugar onde me refugiar.
+
+      {soc: Coro}
+      Com a minha voz clamo ao Senhor,
+      com a minha voz ao Senhor suplico.
+      Diante dele a queixar-me eu estou,
+      diante dele exponho a minha aflição.
+      {eoc}
+
+      Ó Senhor, a ti clamei,
+      pois tu és o meu refúgio
+      e o meu tesouro entre os viventes.
+      Vem, atende minha prece,
+      estou muito abatido.
+      Livrar-me vem do forte tentador.
+
+      {soc: Coro}
+      Com a minha voz clamo ao Senhor,
+      com a minha voz ao Senhor suplico.
+      Diante dele a queixar-me eu estou,
+      diante dele exponho a minha aflição.
+      {eoc}
+
+      Tira-me desta prisão
+      e assim louvarei teu nome,
+      e então os justos me cercarão.
+      Meu Senhor, eu clamo agora:
+      Oh, vem livrar minha alma
+      e cantarei que me fizeste bem!
+
+      {soc: Coro}
+      Com a minha voz clamo ao Senhor,
+      com a minha voz ao Senhor suplico.
+      Diante dele a queixar-me eu estou,
+      diante dele exponho a minha aflição.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

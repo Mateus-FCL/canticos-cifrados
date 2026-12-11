@@ -1,0 +1,58 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 435
+titulo: Não Sou Meu
+pessoas:
+  - James McGranahan
+  - Daniel Whittle
+versoes:
+  - chordpro: |-
+      Não sou meu. Por Cristo salvo,
+      que por mim morreu na cruz,
+      eu confesso alegremente
+      que pertenço ao bom Jesus.
+
+      {soc: Coro}
+      Não sou meu; oh, não sou meu!
+      Bom Jesus, sou todo teu.
+      O que tenho e sou entrego;
+      ó Senhor, sou todo teu.
+      {eoc}
+
+      Não sou meu. Por Cristo salvo,
+      pois seu sangue derramou
+      e da pena do pecado
+      a minha alma resgatou.
+
+      {soc: Coro}
+      Não sou meu; oh, não sou meu!
+      Bom Jesus, sou todo teu.
+      O que tenho e sou entrego;
+      ó Senhor, sou todo teu.
+      {eoc}
+
+      Não sou meu. A ti confio
+      tudo quanto chamo meu.
+      Tudo em tuas mãos entrego,
+      pois, Senhor, sou todo teu.
+
+      {soc: Coro}
+      Não sou meu; oh, não sou meu!
+      Bom Jesus, sou todo teu.
+      O que tenho e sou entrego;
+      ó Senhor, sou todo teu.
+      {eoc}
+
+      Não sou meu. Oh, santifica
+      tudo quanto sou, Senhor!
+      Do egoísmo e da vaidade
+      livra-me, meu Salvador.
+
+      {soc: Coro}
+      Não sou meu; oh, não sou meu!
+      Bom Jesus, sou todo teu.
+      O que tenho e sou entrego;
+      ó Senhor, sou todo teu.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

@@ -1,0 +1,20 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 121
+titulo: Jesus o Lar do Céu Deixou
+pessoas:
+  - James Montgomery
+  - James Cram
+versoes:
+  - chordpro: |-
+      Jesus o lar do céu deixou e veio aqui morar.
+      Sem honras tudo suportou pra todos ajudar.
+      Assim devemos nós viver, em graça, amor e paz;
+      e, como Cristo, aqui crescer, fazendo o que lhe apraz.
+
+      Quando em Jerusalém entrou Jesus, o Salvador,
+      um canto infantil soou ao grande Rei de amor.
+      Hosana, sim, cantemos nós, hosana, em terra e mar!
+      Pois, se calarmos nossa voz, as pedras vão cantar.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

@@ -1,0 +1,54 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 491
+titulo: No Serviço do Meu Rei
+pessoas:
+  - Alfred Ackley
+  - Bentley Ackley
+versoes:
+  - chordpro: |-
+      No serviço do meu Rei eu sou feliz,
+      satisfeito, abençoado;
+      proclamando do meu Rei a salvação,
+      no serviço do meu Rei.
+
+      {soc: Coro}
+      No serviço do meu Rei
+      minha vida empregarei.
+      Gozo, paz, felicidade tem quem serve a meu bom Rei.
+      {eoc}
+
+      No serviço do meu Rei eu sou feliz,
+      obediente, corajoso;
+      na tristeza ou na alegria sei sorrir,
+      no serviço do meu Rei.
+
+      {soc: Coro}
+      No serviço do meu Rei
+      minha vida empregarei.
+      Gozo, paz, felicidade tem quem serve a meu bom Rei.
+      {eoc}
+
+      No serviço do meu Rei eu sou feliz,
+      jubiloso, consagrado.
+      Ao seu lado desafio todo mal,
+      no serviço do meu Rei.
+
+      {soc: Coro}
+      No serviço do meu Rei
+      minha vida empregarei.
+      Gozo, paz, felicidade tem quem serve a meu bom Rei.
+      {eoc}
+
+      No serviço do meu Rei eu sou feliz,
+      vitorioso, decidido.
+      Quanto tenho, no serviço gastarei,
+      no serviço do meu Rei.
+
+      {soc: Coro}
+      No serviço do meu Rei
+      minha vida empregarei.
+      Gozo, paz, felicidade tem quem serve a meu bom Rei.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

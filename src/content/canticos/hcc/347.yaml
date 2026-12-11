@@ -1,0 +1,58 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 347
+titulo: Quero o Salvador Comigo
+pessoas:
+  - Fanny Crosby
+  - Zelda Oliveira
+versoes:
+  - chordpro: |-
+      Quero o Salvador comigo
+      e com ele vou andar.
+      Quero estar sempre ao seu lado,
+      nos seus braços descansar.
+
+      {soc: Coro}
+      Confiando no Senhor,
+      consolado em seu amor,
+      seguirei no meu caminho,
+      sem tristeza e sem temor.
+      {eoc}
+
+      Quero o Salvador comigo,
+      pois tão fraca é minha fé.
+      Dele tenho pronto auxílio
+      quando me vacila o pé.
+
+      {soc: Coro}
+      Confiando no Senhor,
+      consolado em seu amor,
+      seguirei no meu caminho,
+      sem tristeza e sem temor.
+      {eoc}
+
+      Quero o Salvador comigo,
+      dia a dia em meu viver,
+      no trabalho ou no descanso,
+      na tristeza ou no prazer.
+
+      {soc: Coro}
+      Confiando no Senhor,
+      consolado em seu amor,
+      seguirei no meu caminho,
+      sem tristeza e sem temor.
+      {eoc}
+
+      Quero o Salvador comigo,
+      sábio guia e bom Pastor.
+      Estarei no céu com ele,
+      longe de perigo e dor.
+
+      {soc: Coro}
+      Confiando no Senhor,
+      consolado em seu amor,
+      seguirei no meu caminho,
+      sem tristeza e sem temor.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

@@ -1,0 +1,17 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 268
+titulo: O Senhor Te Abenço e Te Guarde
+pessoas:
+  - Edith Allen
+versoes:
+  - chordpro: |-
+      O Senhor te abençoe e te guarde,
+      o Senhor faça resplandecer
+      o seu rosto sobre ti,
+      e tenha misericórdia de ti;
+      o Senhor sobre ti levante o seu rosto,
+      e te dê, e te dê a paz.
+      Amém.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

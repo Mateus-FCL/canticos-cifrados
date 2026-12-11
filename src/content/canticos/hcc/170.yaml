@@ -1,0 +1,33 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 170
+titulo: Maravilhoso Amor
+pessoas:
+  - Melodia americana
+versoes:
+  - chordpro: |-
+      Maravilhoso amor, ó Jesus, ó Jesus;
+      maravilhoso amor, ó Jesus,
+      maravilhoso amor
+      mostraste, ó Salvador,
+      por mim sofrendo a cruz,
+      ó Jesus, ó Jesus,
+      por mim sofrendo a cruz, ó Jesus.
+
+      Perdido andava eu, e me achou, e me achou;
+      perdido andava eu, e me achou.
+      Perdido andava eu,
+      tão longe do meu Deus,
+      mas Cristo me buscou
+      e me achou, e me achou,
+      mas Cristo me buscou e me achou.
+
+      E, finda a vida aqui, cantarei, cantarei;
+      e, finda a vida aqui, cantarei.
+      E, finda a vida aqui,
+      na eternidade, ali,
+      perante o meu bom Rei
+      cantarei, cantarei,
+      perante o meu bom Rei cantarei.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

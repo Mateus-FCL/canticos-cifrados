@@ -1,0 +1,40 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 577
+titulo: Perante o Trono de Esplendor
+pessoas:
+  - Annie Shepherd
+  - Henry Matthews
+versoes:
+  - chordpro: |-
+      Perante o trono de esplendor,
+      na glória de Jesus,
+      milhares de remidos há
+      vivendo em santa luz.
+
+      {soc: Coro}
+      E cantam: "Glória,! Glória!
+      Glória ao Salvador Jesus!"
+      {eoc}
+
+      Dos seus pecados o perdão
+      Jesus lhes concedeu;
+      por isso, em sua eterna paz,
+      com ele estão no céu.
+
+      {soc: Coro}
+      E cantam: "Glória,! Glória!
+      Glória ao Salvador Jesus!"
+      {eoc}
+
+      Já muitos salvos por Jesus,
+      na eterna habitação,
+      a ele rendem seu louvor
+      em santa comunhão.
+
+      {soc: Coro}
+      E cantam: "Glória,! Glória!
+      Glória ao Salvador Jesus!"
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

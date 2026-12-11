@@ -1,0 +1,46 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 525
+titulo: Ah, Se Eu Tivesse Mil Vozes!
+pessoas:
+  - William Sherwin
+  - William Entzminger
+versoes:
+  - chordpro: |-
+      Ah, se eu tivesse mil vozes,
+      para o Brasil encher
+      com os louvores de Cristo,
+      que singular prazer!
+
+      {soc: Coro}
+      Sua bondade infinita,
+      seu divinal amor,
+      deslumbram-me sobremaneira,
+      despertam-me vivo ardor.
+      {eoc}
+
+      Sua presença constante
+      firma-me o coração,
+      tira-me toda incerteza,
+      guarda na provação.
+
+      {soc: Coro}
+      Sua bondade infinita,
+      seu divinal amor,
+      deslumbram-me sobremaneira,
+      despertam-me vivo ardor.
+      {eoc}
+
+      Desta nação brasileira
+      seja Jesus Senhor.
+      Que este país tão querido
+      renda-se ao Salvador.
+
+      {soc: Coro}
+      Sua bondade infinita,
+      seu divinal amor,
+      deslumbram-me sobremaneira,
+      despertam-me vivo ardor.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

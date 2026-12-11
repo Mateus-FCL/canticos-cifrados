@@ -1,0 +1,28 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 433
+titulo: Usa, Senhor
+pessoas:
+  - Mônica Coropos
+versoes:
+  - chordpro: |-
+      {soc: Coro}
+      Usa, Senhor,
+      todo o meu ser pra teu louvor.
+      Mãos, pés e voz,
+      tudo consagro a ti.
+      {eoc}
+
+      Não há no mundo nada melhor
+      que dia a dia trabalhar por Jesus.
+      Por isso tudo te entrego, ó Deus,
+      enquanto neste mundo eu viver.
+
+      {soc: Coro}
+      Usa, Senhor,
+      todo o meu ser pra teu louvor.
+      Mãos, pés e voz,
+      tudo consagro a ti.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

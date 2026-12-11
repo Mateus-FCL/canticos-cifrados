@@ -1,0 +1,25 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 351
+titulo: Cristo, Esperança Viva
+pessoas:
+  - Felix Mendelssohn
+  - Georgia Harkness
+versoes:
+  - chordpro: |-
+      Cristo, esperança viva e triunfante,
+      conforta e anima o nosso coração!
+      Guarda o teu povo em retidão constante,
+      sempre fiel em toda provação.
+
+      Cristo, esperança nossa, que verteste
+      teu generoso sangue redentor;
+      tens nossas vidas, pois na cruz morreste,
+      e ao teu querer responda o nosso amor.
+
+      Cristo, esperança nossa, vitorioso
+      do mal, da cruz da morte e seu horror;
+      somos teus servos, povo precioso.
+      Reina e domina; só tu és Senhor.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

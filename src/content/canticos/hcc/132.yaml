@@ -1,0 +1,51 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 132
+titulo: Rude Cruz
+pessoas:
+  - George Bennard
+versoes:
+  - chordpro: |-
+      Rude cruz se erigiu,
+      dela o dia fugiu,
+      revelando vergonha e pavor.
+      Mas eu amo a Jesus,
+      que morreu nessa cruz,
+      dando a vida por mim, pecador.
+
+      {soc: Coro}
+      Sim, eu amo a mensagem da cruz;
+      suas bênçãos eu vou proclamar.
+      Levarei eu também minha cruz
+      'té por uma coroa trocar.
+      {eoc}
+
+      Lá da glória dos céus
+      o Cordeiro de Deus
+      ao Calvário humilhante baixou;
+      e essa cruz tem pra mim
+      atrativos sem fim
+      porque nela ele me resgatou.
+
+      {soc: Coro}
+      Sim, eu amo a mensagem da cruz;
+      suas bênçãos eu vou proclamar.
+      Levarei eu também minha cruz
+      'té por uma coroa trocar.
+      {eoc}
+
+      Eu, aqui, com Jesus
+      a vergonha da cruz
+      quero sempre levar e sofrer.
+      Ele vem me buscar,
+      e com ele no lar
+      sua glória pra sempre vou ter.
+
+      {soc: Coro}
+      Sim, eu amo a mensagem da cruz;
+      suas bênçãos eu vou proclamar.
+      Levarei eu também minha cruz
+      'té por uma coroa trocar.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

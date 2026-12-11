@@ -1,0 +1,46 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 500
+titulo: Se Deus É Por Nós
+pessoas:
+  - Joan Sutton
+  - Marian Chaplin
+versoes:
+  - chordpro: |-
+      Se Deus é por nós, ó crentes,
+      quem contra nós então será?
+      Por nós deu seu próprio Filho;
+      todas as coisas também nos dará.
+
+      {soc: Coro}
+      A vitória, a vitória
+      é dada por Deus, em graça e amor.
+      A vitória, a vitória
+      é nossa, por Cristo Jesus, Salvador.
+      {eoc}
+
+      Por nós Cristo intercede
+      bem junto ao trono do Senhor;
+      não há força nem perigo
+      que nos separem do seu grande amor.
+
+      {soc: Coro}
+      A vitória, a vitória
+      é dada por Deus, em graça e amor.
+      A vitória, a vitória
+      é nossa, por Cristo Jesus, Salvador.
+      {eoc}
+
+      Em tudo nos dá vitória
+      nosso glorioso e santo Deus.
+      Por Cristo nós temos vida,
+      tanto na terra ou com ele nos céus.
+
+      {soc: Coro}
+      A vitória, a vitória
+      é dada por Deus, em graça e amor.
+      A vitória, a vitória
+      é nossa, por Cristo Jesus, Salvador.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

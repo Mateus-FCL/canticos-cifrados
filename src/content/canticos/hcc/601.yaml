@@ -1,0 +1,37 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 601
+titulo: Por Nossa Pátria Oramos
+pessoas:
+  - Josiah Booth
+  - João Rocha
+versoes:
+  - chordpro: |-
+      Por nossa Pátria oramos
+      a ti, supremo Deus.
+      Por nosso lar clamamos
+      a ti, ó Rei dos céus.
+      Que reine aqui a tua paz,
+      e faça o povo o que te apraz,
+      porque conosco tu estás:
+      Deus salve a Pátria!
+
+      À Pátria, que nos deste,
+      concede proteção
+      de guerras, fome e peste,
+      maldade e traição.
+      Sustenta a ordem nacional,
+      o bom governo imparcial,
+      e dá-nos graça divinal:
+      Deus salve a Pátria!
+
+      A tua Igreja inflama
+      com zelo e terno amor,
+      e seja o seu programa
+      cumprido com vigor.
+      Que nós, os salvos por Jesus,
+      tenhamos glória em sua cruz,
+      sejamos sal, sejamos luz,
+      em toda a Pátria. Amém.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

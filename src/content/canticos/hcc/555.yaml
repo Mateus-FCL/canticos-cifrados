@@ -1,0 +1,40 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 555
+titulo: A Cidade Irá Transformar-se
+pessoas:
+  - Marcílio Oliveira Filho
+  - Arthur Gonçalves
+versoes:
+  - chordpro: |-
+      {soc: Coro}
+      A cidade está tumultuada,
+      a cidade vive sem paz,
+      muita gente corre agitada
+      no domínio de Satanás.
+      {eoc}
+
+      O medo abala o coração
+      do povo tão sofredor;
+      e é só ir a Cristo, em oração,
+      contando-lhe cada temor.
+
+      {soc: Coro}
+      A cidade está tumultuada,
+      a cidade vive sem paz,
+      muita gente corre agitada
+      no domínio de Satanás.
+      {eoc}
+
+      Fiéis e abertos ao Senhor,
+      não temos que recear;
+      problemas, angústias, lutas e dor
+      podemos a Cristo entregar.
+
+      {c: Final}
+      A cidade irá transformar-se
+      num lugar alegre, de paz,
+      se as pessoas crerem no Senhor Jesus,
+      que perdoa e que satisfaz.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

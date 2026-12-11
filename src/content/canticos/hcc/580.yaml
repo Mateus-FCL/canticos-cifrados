@@ -1,0 +1,49 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 580
+titulo: Céu, Lindo Céu!
+pessoas:
+  - Richard Torrans
+versoes:
+  - chordpro: |-
+      Este mundo jamais
+      poderá me afastar
+      dos tesouros celestiais
+      que eu vou receber.
+      Minha firme esperança
+      está no meu novo lar;
+      sou herdeiro com Cristo,
+      vou com ele morar.
+
+      {soc: Coro}
+      Céu, lindo céu!
+      Céu, lindo céu!
+      Há mansões celestiais,
+      todas feitas por Deus.
+      Céu, lindo céu!
+      Céu, lindo céu!
+      Eu vou pro céu, lindo céu, com Cristo
+      vou morar no lindo céu.
+      {eoc}
+
+      Ao passar pelo rio,
+      nada mais temerei;
+      nem pecados nem tristezas
+      eu ali sofrerei.
+      Oh, que glória tão sublime
+      quando eu subir para os céus!
+      Cantarei a linda história
+      do Cordeiro de Deus.
+
+      {soc: Coro}
+      Céu, lindo céu!
+      Céu, lindo céu!
+      Há mansões celestiais,
+      todas feitas por Deus.
+      Céu, lindo céu!
+      Céu, lindo céu!
+      Eu vou pro céu, lindo céu, com Cristo
+      vou morar no lindo céu.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

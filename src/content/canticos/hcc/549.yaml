@@ -1,0 +1,40 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 549
+titulo: Canto o Novo Canto da Terra
+pessoas:
+  - Simei Monteiro
+versoes:
+  - chordpro: |-
+      Canto o novo canto da terra,
+      de todo o que ama e espera, Senhor,
+      a tua reconstrução.
+      Falo na nova língua do povo
+      palavras que já têm gosto, Senhor,
+      palavras do coração.
+
+      {soc: Coro}
+      Pois Cristo veio e morreu,
+      e não apenas viveu;
+      e veio para ficar,
+      e vem comigo morar, morar,
+      e vem comigo morar.
+      {eoc}
+
+      Vivo a vida que é diferente,
+      querendo ver minha gente, Senhor,
+      te amar e ser como tu.
+      Quero mudar a face do mundo
+      e dar-lhe amor mais profundo, Senhor,
+      do que se costuma dar.
+
+      {soc: Coro}
+      Pois Cristo veio e morreu,
+      e não apenas viveu;
+      e veio para ficar,
+      e vem comigo lutar, lutar,
+      e vem comigo lutar.
+      Vem lutar! Vem lutar!
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

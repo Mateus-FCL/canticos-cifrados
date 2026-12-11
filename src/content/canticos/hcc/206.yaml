@@ -1,0 +1,46 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 206
+titulo: Santo Espírito Divino
+pessoas:
+  - Werner Kaschel
+  - Janelle Ganey
+versoes:
+  - chordpro: |-
+      Santo Espírito divino, és o Criador,
+      junto com o Pai e o Filho, nosso Salvador.
+      Do pecado e do castigo vens nos convencer;
+      pelo novo nascimento somos outro ser.
+
+      {soc: Coro}
+      Santo Espírito,
+      vive em mim aqui,
+      pois em ti fui batizado
+      quando em Cristo eu cri.
+      {eoc}
+
+      Com gemidos intercedes pelos que são teus;
+      a fraqueza nossa ajudas junto ao nosso Deus.
+      Teu poder nós recebemos pra testemunhar;
+      no serviço estás presente, vens nos ajudar.
+
+      {soc: Coro}
+      Santo Espírito,
+      vive em mim aqui,
+      pois em ti fui batizado
+      quando em Cristo eu cri.
+      {eoc}
+
+      Na verdade tu nos guias pelo Teu poder.
+      És em nós da vida eterna divinal penhor.
+      Temos todos a certeza da ressurreição;
+      a alegria tu nos trazer, plena salvação.
+
+      {soc: Coro}
+      Santo Espírito,
+      vive em mim aqui,
+      pois em ti fui batizado
+      quando em Cristo eu cri.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

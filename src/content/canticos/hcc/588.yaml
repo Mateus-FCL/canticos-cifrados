@@ -1,0 +1,25 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 588
+titulo: Entoemos Hinos de Louvor
+pessoas:
+  - David Hodges
+  - Ricardo Pitrowsky
+versoes:
+  - chordpro: |-
+      Entoemos hinos de louvor a Deus
+      pelas bênçãos que tem dado aos filhos seus,
+      pois podemos consagrar ao Salvador
+      este templo em sua honra, em seu louvor.
+
+      Qual farol em densas trevas a raiar,
+      mostra o rumo ao navegante em alto mar.
+      Desta casa a luz celeste há de luzir
+      para à salvação errantes conduzir.
+
+      Nesta casa os crentes vêm, com devoção,
+      tributar a Deus sincera adoração.
+      Novas forças para as lutas vêm buscar.
+      Alegria e dores vêm compartilhar.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

@@ -1,0 +1,18 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 128
+titulo: Digno É o Cordeiro
+pessoas:
+  - Donald Wyrtzen
+versoes:
+  - chordpro: |-
+      Digno é o Cordeiro que foi morto.
+      Digno é o Cordeiro que foi morto.
+      Digno é o Cordeiro que foi morto
+      de receber honra e glória, riqueza e poder,
+      força e sabedoria.
+      Digno é o Cordeiro, digno é o Cordeiro,
+      digno é o Cordeiro que foi morto.
+      Digno é o Cordeiro.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

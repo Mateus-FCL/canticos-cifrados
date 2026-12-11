@@ -1,0 +1,30 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 8
+titulo: A Ti, ó Deus, Fiel e Bom Senhor
+pessoas:
+  - Henry Wright
+  - William Monk
+versoes:
+  - chordpro: |-
+      A ti, ó Deus, fiel e bom Senhor,
+      eterno Pai, supremo benfeitor,
+      nós, os teus servos, vimos dar louvor.
+      Aleluia! Aleluia!
+
+      A ti, Deus Filho, Salvador Jesus,
+      da graça a fonte, da verdade a luz,
+      por teu amor, medido pela cruz.
+      Aleluia! Aleluia!
+
+      A ti, ó Deus, real Consolador,
+      divino fogo santificador,
+      que nos anima e nos acende o amor.
+      Aleluia! Aleluia!
+
+      A ti, Deus trino, poderoso Deus,
+      que estás presente sempre junto aos teus,
+      a ministrar as bênçãos lá dos céus.
+      Aleluia! Aleluia!
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

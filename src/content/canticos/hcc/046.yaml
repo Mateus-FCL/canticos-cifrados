@@ -1,0 +1,70 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 46
+titulo: Pela Graça e o Primor
+pessoas:
+  - Folliott Pierpoint
+  - Conrad Kocher
+versoes:
+  - chordpro: |-
+      Pela graça e o primor
+      que tu deste à terra e aos céus,
+      pelo teu profundo amor
+      que ofertaste aos filhos teus...
+
+      {soc: Coro}
+      ... damos graças e louvor
+      ao teu nome, Criador.
+      {eoc}
+
+      Por manhãs primaveris
+      e por noites de esplendor,
+      pelas flores tão gentis,
+      lua, estrelas, sol, calor...
+
+      {soc: Coro}
+      ... damos graças e louvor
+      ao teu nome, Criador.
+      {eoc}
+
+      Pelo dom de ouvir e ver,
+      pela mente e coração,
+      pelas bênçãos, no viver,
+      dos sentidos, da razão...
+
+      {soc: Coro}
+      ... damos graças e louvor
+      ao teu nome, Criador.
+      {eoc}
+
+      Por ternura em nosso lar,
+      por amigos de valor,
+      pela voz para entoar
+      melodias ao Senhor...
+
+      {soc: Coro}
+      ... damos graças e louvor
+      ao teu nome, Criador.
+      {eoc}
+
+      Pela tua Igreja, ó Pai,
+      que proclama o Redentor
+      e com fé pregando vai
+      às nações o teu amor...
+
+      {soc: Coro}
+      ... damos graças e louvor
+      ao teu nome, Criador.
+      {eoc}
+
+      Por ti mesmo, ó Salvador,
+      que de graça aos homens dás
+      salvação, por teu amor,
+      alegria, vida e paz...
+
+      {c: Final}
+      ... damos graças e louvor
+      ao teu nome, Criador.
+      Amém.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

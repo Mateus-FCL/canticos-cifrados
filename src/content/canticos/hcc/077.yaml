@@ -1,0 +1,35 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 77
+titulo: Luz da Minha Alma
+pessoas:
+  - Joan Sutton
+  - John Keble
+versoes:
+  - chordpro: |-
+      Luz da minha alma és tu, Senhor;
+      noite não há se perto estás.
+      Dissipa as nuvens do temor,
+      e tenho em ti descanso e paz.
+
+      Qual brando orvalho, o sono vem
+      minha alma e corpo refrescar.
+      Em ti, Jesus, supremo bem,
+      quão suave e doce é descansar!
+
+      Fica ao meu lado, Salvador;
+      só tenho vida em teu amor.
+      Do dia esvai-se toda a luz;
+      tu me diriges, ó Jesus.
+
+      Com os enfermos vem estar,
+      os pobres vem alimentar;
+      aos que no leito sofrem dor,
+      dá teu alívio animador.
+
+      Sê tu conosco ao despertar
+      e nosso passo vem guiar;
+      na imensidão do teu amor
+      dá que habitemos, ó Senhor.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

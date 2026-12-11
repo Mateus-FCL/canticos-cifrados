@@ -1,0 +1,46 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 392
+titulo: Aviva-nos, Senhor
+pessoas:
+  - William Doane
+  - Albert Midlane
+versoes:
+  - chordpro: |-
+      Aviva-nos, Senhor!
+      Oh, dá-nos teu poder!
+      De santidade, fé e amor
+      reveste o nosso ser!
+
+      {soc: Coro}
+      Aviva-nos, Senhor!
+      Eis nossa petição.
+      Acende o fogo divinal
+      em cada coração.
+      {eoc}
+
+      Desperta-nos, Senhor!
+      Oh, faze-nos fruir
+      as ricas bênçãos divinais,
+      primícias do porvir!
+
+      {soc: Coro}
+      Aviva-nos, Senhor!
+      Eis nossa petição.
+      Acende o fogo divinal
+      em cada coração.
+      {eoc}
+
+      Renova-nos, Senhor!
+      Inspira mais fervor,
+      aumenta nossa compaixão
+      por todo pecador.
+
+      {soc: Coro}
+      Aviva-nos, Senhor!
+      Eis nossa petição.
+      Acende o fogo divinal
+      em cada coração.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

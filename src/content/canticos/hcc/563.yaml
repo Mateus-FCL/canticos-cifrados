@@ -1,0 +1,30 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 563
+titulo: Benditos Laços São
+pessoas:
+  - John Fawcett
+  - Johann Nageli
+versoes:
+  - chordpro: |-
+      Benditos laços são
+      os do fraterno amor,
+      que nesta santa comunhão
+      nos unem ao Senhor.
+
+      As nossas petições
+      Jesus atenderá,
+      e em nossas lutas e aflições
+      Jesus nos guiará.
+
+      Aqui tudo é comum;
+      se temos de sofrer,
+      em Cristo somos todos um,
+      felizes no viver.
+
+      Qualquer separação
+      sentimos com pesar,
+      porém no céu, em comunhão
+      iremos nós morar.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

@@ -1,0 +1,61 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 30
+titulo: A Terra Semeamos
+pessoas:
+  - Matthias Claudius
+  - Johann Schulz
+versoes:
+  - chordpro: |-
+      A terra semeamos
+      a fim de dar-nos pão,
+      mas Deus é quem a nutre
+      com benfazeja mão.
+      É Deus quem manda o frio,
+      a chuva e o calor
+      e faz surgiu da terra
+      o fruto após a flor.
+
+      {soc: Coro}
+      De todo bem a fonte
+      é nosso bom Senhor.
+      Louvai a Deus,
+      louvai a Deus
+      por seu imenso amor.
+      {eoc}
+
+      O criador de tudo
+      que perto ou longe está
+      colore a flor silvestre
+      e à estrela o brilho dá.
+      Os ventos lhe obedecem,
+      o bravo mar também;
+      as frágeis avezinhas
+      o seu cuidado têm.
+
+      {soc: Coro}
+      De todo bem a fonte
+      é nosso bom Senhor.
+      Louvai a Deus,
+      louvai a Deus
+      por seu imenso amor.
+      {eoc}
+
+      A nós, porém, seus filhos,
+      revela mais amor;
+      o Filho eterno deu-nos:
+      é Cristo, o Salvador,
+      que a nós nos fez herdeiros
+      de tudo quanto tem,
+      na redenção perfeita
+      que dele nos provém.
+
+      {soc: Coro}
+      De todo bem a fonte
+      é nosso bom Senhor.
+      Louvai a Deus,
+      louvai a Deus
+      por seu imenso amor.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

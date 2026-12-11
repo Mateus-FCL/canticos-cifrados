@@ -1,0 +1,46 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 364
+titulo: Mais de Cristo
+pessoas:
+  - John Sweney
+  - Eliza Hewitt
+versoes:
+  - chordpro: |-
+      Mais de Cristo quero ver,
+      mais do seu amor obter,
+      mais da sua compaixão,
+      mais da sua mansidão.
+
+      {soc: Coro}
+      Mais, mais de Cristo.
+      Mais, mais de Cristo.
+      Mais do seu puro e santo amor,
+      mais do meu Mestre e Salvador.
+      {eoc}
+
+      Mais de Cristo compreender,
+      quero a Cristo obedecer,
+      sempre perto dele andar,
+      seu amor manifestar.
+
+      {soc: Coro}
+      Mais, mais de Cristo.
+      Mais, mais de Cristo.
+      Mais do seu puro e santo amor,
+      mais do meu Mestre e Salvador.
+      {eoc}
+
+      Mais de Cristo transmitir,
+      os seus passos vou seguir;
+      imitando seu viver,
+      vou seu reino promover.
+
+      {soc: Coro}
+      Mais, mais de Cristo.
+      Mais, mais de Cristo.
+      Mais do seu puro e santo amor,
+      mais do meu Mestre e Salvador.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

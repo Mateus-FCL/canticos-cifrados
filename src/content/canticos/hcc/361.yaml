@@ -1,0 +1,46 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 361
+titulo: Meu Senhor, Sou Teu
+pessoas:
+  - William Doane
+  - Fanny Crosby
+versoes:
+  - chordpro: |-
+      Meu Senhor, sou teu, tua voz ouvi,
+      a chamar-me com amor;
+      mas de ti mais perto eu almejo estar,
+      ó bendito Salvador!
+
+      {soc: Coro}
+      Mais perto da tua cruz,
+      quero estar, ó Salvador!
+      Mais perto, para tua cruz,
+      leva-me, ó meu Senhor!
+      {eoc}
+
+      Bem contente está o meu coração
+      em servir-te sem temor.
+      Seguirei teus passos com retidão,
+      constrangido pelo amor.
+
+      {soc: Coro}
+      Mais perto da tua cruz,
+      quero estar, ó Salvador!
+      Mais perto, para tua cruz,
+      leva-me, ó meu Senhor!
+      {eoc}
+
+      Oh, que pura e santa alegria é
+      aos teus santos pés me achar,
+      e com viva e mui reverente fé
+      com o Salvador falar!
+
+      {soc: Coro}
+      Mais perto da tua cruz,
+      quero estar, ó Salvador!
+      Mais perto, para tua cruz,
+      leva-me, ó meu Senhor!
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

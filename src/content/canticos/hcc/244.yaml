@@ -1,0 +1,45 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 244
+titulo: Oh, Trazei à Casa do Tesouro!
+pessoas:
+  - Lida Leech
+versoes:
+  - chordpro: |-
+      Oh, trazei à casa do tesouro,
+      dízimos e ofertas com amor!
+      Consagrai-vos como bons mordomos,
+      desfrutando as divinais promessas.
+
+      {soc: Coro}
+      Sim, provai-o, confiantes,
+      dedicai-vos já ao Senhor,
+      que grandes bênçãos
+      sobre vós derramará.
+      {eoc}
+
+      Quando minha fé vacila e falha,
+      tudo se escurece ao meu redor;
+      com ternura meu Senhor me ampara;
+      pelo seu amor então prossigo.
+
+      {soc: Coro}
+      Sim, provai-o, confiantes,
+      dedicai-vos já ao Senhor,
+      que grandes bênçãos
+      sobre vós derramará.
+      {eoc}
+
+      Eu lhe dediquei a minha vida,
+      todos os talentos, tempo e bens.
+      Com mil bênçãos ele me sustenta;
+      nele achei perdão e paz perenes.
+
+      {soc: Coro}
+      Sim, provai-o, confiantes,
+      dedicai-vos já ao Senhor,
+      que grandes bênçãos
+      sobre vós derramará.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

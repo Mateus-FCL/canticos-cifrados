@@ -1,0 +1,49 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 85
+titulo: Oh, Vem, Oh, Vem, Emanuel!
+pessoas:
+  - Melodia gregoriana
+versoes:
+  - chordpro: |-
+      Oh, vem, oh, vem, Emanuel!
+      Redime o povo de Israel,
+      que geme em triste exílio e dor
+      e aguarda o grande Redentor!
+
+      {soc: Coro}
+      Dai glória a Deus, ó Israel!
+      Virá em breve Emanuel!
+      {eoc}
+
+      Oh, vem aqui nos animar
+      e nossas almas despertar!
+      Dispersa as sombras do temor
+      e as densas nuvens do terror.
+
+      {soc: Coro}
+      Dai glória a Deus, ó Israel!
+      Virá em breve Emanuel!
+      {eoc}
+
+      Oh, vem, rebento de Jessé,
+      e aos filhos teus renova a fé!
+      Que a morte possam dominar
+      e a vida eterna alcançar.
+
+      {soc: Coro}
+      Dai glória a Deus, ó Israel!
+      Virá em breve Emanuel!
+      {eoc}
+
+      Vem, Filho de Davi, oh, vem!
+      Descerra o céu de todo bem
+      e ali, na porta que abrirás,
+      suprema glória nos darás.
+
+      {soc: Coro}
+      Dai glória a Deus, ó Israel!
+      Virá em breve Emanuel!
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

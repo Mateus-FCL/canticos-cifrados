@@ -1,0 +1,51 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 140
+titulo: Da Sepultura Saiu
+pessoas:
+  - Robert Lowry
+versoes:
+  - chordpro: |-
+      Foi morto o Salvador
+      e sepultado,
+      mas com poder, vigor,
+      ressuscitou.
+
+      {soc: Coro}
+      Da sepultura saiu.
+      Com triunfo e glória ressurgiu.
+      Ressurgiu, vencendo a morte e seu poder;
+      pode agora a todos vida conceder.
+      Ressurgiu! Ressurgiu!
+      Aleluia! Ressurgiu!
+      {eoc}
+
+      Tomaram precaução
+      com seu sepulcro,
+      mas tudo foi em vão
+      para o reter.
+
+      {soc: Coro}
+      Da sepultura saiu.
+      Com triunfo e glória ressurgiu.
+      Ressurgiu, vencendo a morte e seu poder;
+      pode agora a todos vida conceder.
+      Ressurgiu! Ressurgiu!
+      Aleluia! Ressurgiu!
+      {eoc}
+
+      Da morte triunfou.
+      Oh, que vitória!
+      Vida nos outorgou,
+      vida eternal.
+
+      {soc: Coro}
+      Da sepultura saiu.
+      Com triunfo e glória ressurgiu.
+      Ressurgiu, vencendo a morte e seu poder;
+      pode agora a todos vida conceder.
+      Ressurgiu! Ressurgiu!
+      Aleluia! Ressurgiu!
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

@@ -1,0 +1,37 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 138
+titulo: Vinde Vós, Fiéis, Cantar
+pessoas:
+  - Arthur Sullivan
+  - João Damasceno
+versoes:
+  - chordpro: |-
+      Vinde vós, fiéis, cantar
+      triunfantemente;
+      Deus seu povo libertou
+      poderosamente.
+      Oh, cantai em alta voz,
+      com amor profundo!
+      Proclamai que ressurgiu
+      o Senhor do mundo.
+
+      Têm as almas redenção
+      e, em Jesus, guarida;
+      ressurgiu o Redentor,
+      vossa luz e vida.
+      Foge o inverno, a dor cruel,
+      do pecado a treva;
+      redimidos por Jesus,
+      ele ao céu vos leva.
+
+      Aleluia! Louvareis
+      ao Senhor amado,
+      Salvador, Deus imortal,
+      já ressuscitado.
+      Aleluia! Exultai
+      com fervor divino.
+      Aleluia! Glória dai
+      ao Deus uno e trino.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

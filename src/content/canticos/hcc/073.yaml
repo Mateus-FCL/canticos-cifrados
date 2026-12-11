@@ -1,0 +1,29 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 73
+titulo: Louvamos, Louvamos, Senhor e Adoramos
+pessoas:
+  - Richard Holden
+versoes:
+  - chordpro: |-
+      Louvamos, louvamos, Senhor e adoramos
+      a ti, ó Deus-Homem no céu assentado,
+      que em tempo devido, na terra humilhado,
+      por nossos pecados morreste na cruz.
+
+      Louvamos, louvamos, Senhor e adoramos
+      a ti, que a justiça de Deus sustentaste,
+      a pena sofrendo por nós merecida,
+      a vida entregando pra assim nos remir.
+
+      Louvamos, louvamos, Senhor e adoramos
+      a glória divina por ti revelada,
+      que para nós brilha na luz esplendente,
+      fazendo-nos ver a real perfeição.
+
+      Em ti concilia-se a santa justiça,
+      que não pode a culpa deixar sem castigo,
+      com a compaixão que por graça recebe
+      e exime de culpas o réu pecador.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

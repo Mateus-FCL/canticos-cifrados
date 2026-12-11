@@ -1,0 +1,25 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 76
+titulo: Ao Eterno Salvador Jesus
+pessoas:
+  - Ralph Manuel
+  - Jilton Moraes
+versoes:
+  - chordpro: |-
+      Ao eterno Salvador Jesus,
+      que por mim sofreu humilhação,
+      tão bondoso, sim, pois tomou a cruz,
+      a ele sempre todo o meu louvor.
+
+      Ao bendito Redentor Jesus,
+      que por mim sofreu ingratidão,
+      poderoso, sim, mas sofreu na cruz,
+      a ele sempre todo o meu louvor.
+
+      Ao divino e bom Pastor Jesus,
+      que por mim sofreu a maldição
+      glorioso, sim, pois venceu na cruz,
+      a ele sempre todo o meu louvor.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

@@ -1,0 +1,49 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 150
+titulo: Será de Manhã?
+pessoas:
+  - James McGranahan
+  - H. Turner
+versoes:
+  - chordpro: |-
+      Será de manhã, no começo do dia?
+      Será quando a luz pelas trevas penetra
+      que Cristo há de vir, com os anjos da glória,
+      receber deste mundo os seus?
+
+      {soc: Coro}
+      Ó Jesus, Salvador, Senhor,
+      quando vamos cantar:
+      Cristo volta, aleluia,
+      aleluia, amém,
+      aleluia, amém?
+      {eoc}
+
+      Será na aurora? Será pela tarde?
+      Será quando as trevas da noite chegarem
+      que a glória de Cristo há de vir sobre os homens,
+      para ao céu os fiéis conduzir?
+
+      {soc: Coro}
+      Ó Jesus, Salvador, Senhor,
+      quando vamos cantar:
+      Cristo volta, aleluia,
+      aleluia, amém,
+      aleluia, amém?
+      {eoc}
+
+      Oh, glória sem fim quando, a morte vencida,
+      Jesus revestir-nos de perfeita vida
+      e todos nós formos morar para sempre
+      nesse lar que Jesus preparou!
+
+      {soc: Coro}
+      Ó Jesus, Salvador, Senhor,
+      quando vamos cantar:
+      Cristo volta, aleluia,
+      aleluia, amém,
+      aleluia, amém?
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

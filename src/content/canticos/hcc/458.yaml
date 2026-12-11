@@ -1,0 +1,45 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 458
+titulo: Por Sua Graça e Compaixão
+pessoas:
+  - Charles Gabriel
+versoes:
+  - chordpro: |-
+      Por sua graça e compaixão,
+      Jesus me deu a sua mão;
+      das trevas e da perdição
+      Jesus, então, me ergueu.
+
+      {soc: Coro}
+      Com sua mão, Jesus me ergueu.
+      Em compaixão, Jesus me ergueu.
+      Por esse amor do Redentor
+      eu cantarei: "Jesus me ergueu."
+      {eoc}
+
+      Castigo e dor sofreu Jesus
+      em meu lugar, na rude cruz.
+      Pra dar-me paz, perdão e luz,
+      Jesus, então, me ergueu.
+
+      {soc: Coro}
+      Com sua mão, Jesus me ergueu.
+      Em compaixão, Jesus me ergueu.
+      Por esse amor do Redentor
+      eu cantarei: "Jesus me ergueu."
+      {eoc}
+
+      Em tudo posso me alegrar,
+      sem compreender, sem explicar,
+      até que eu vá no céu morar
+      porque Jesus me ergueu.
+
+      {soc: Coro}
+      Com sua mão, Jesus me ergueu.
+      Em compaixão, Jesus me ergueu.
+      Por esse amor do Redentor
+      eu cantarei: "Jesus me ergueu."
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

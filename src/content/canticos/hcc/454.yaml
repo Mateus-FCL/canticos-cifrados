@@ -1,0 +1,46 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 454
+titulo: Eu Sou de Jesus
+pessoas:
+  - Bentley Ackley
+  - James Rowe
+versoes:
+  - chordpro: |-
+      Mui triste eu andava, aflito e sem paz,
+      mas eu hoje tenho alegria veraz
+      e constantemente bendigo a meu Deus.
+      É claro o motivo: eu sou de Jesus.
+
+      {soc: Coro}
+      Eu sou de Jesus, aleluia!
+      Eu sou de Jesus, meu Senhor.
+      Não quero falhar, mas quero falar,
+      andar e viver com Jesus.
+      {eoc}
+
+      Sofrendo vivia nas garras do mal;
+      o mundo atirou-me no abismo fatal.
+      Agora, qual ave que voa nos céus,
+      eu vivo contente, pois sou de Jesus.
+
+      {soc: Coro}
+      Eu sou de Jesus, aleluia!
+      Eu sou de Jesus, meu Senhor.
+      Não quero falhar, mas quero falar,
+      andar e viver com Jesus.
+      {eoc}
+
+      Se estás perturbado, por que lamentar?
+      Encontras em Cristo riquezas sem par:
+      perdão, alegria, amor, salvação.
+      Oh, vem, vem a Cristo sem hesitação!
+
+      {soc: Coro}
+      Eu sou de Jesus, aleluia!
+      Eu sou de Jesus, meu Senhor.
+      Não quero falhar, mas quero falar,
+      andar e viver com Jesus.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

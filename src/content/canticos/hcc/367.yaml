@@ -1,0 +1,46 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 367
+titulo: Com Alegria Venho, ó Deus
+pessoas:
+  - Joan Sutton
+  - Robert Harkness
+versoes:
+  - chordpro: |-
+      Com alegria venho, ó Deus,
+      ao templo te adorar;
+      com reverência quero aqui
+      teu culto celebrar.
+
+      {soc: Coro}
+      Eu, em qualquer lugar
+      em que me possa achar,
+      ó Deus, desejo te servir
+      e teu amor sentir.
+      {eoc}
+
+      Senhor, desejo te agradar
+      em tudo o que eu fizer.
+      Na igreja, escola e no meu lar,
+      bondoso quero ser.
+
+      {soc: Coro}
+      Eu, em qualquer lugar
+      em que me possa achar,
+      ó Deus, desejo te servir
+      e teu amor sentir.
+      {eoc}
+
+      Aos meus amigos, pais e irmãos,
+      que eu sempre mostre amor.
+      Atende, ó Deus, minha oração,
+      e aceita meu louvor.
+
+      {soc: Coro}
+      Eu, em qualquer lugar
+      em que me possa achar,
+      ó Deus, desejo te servir
+      e teu amor sentir.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

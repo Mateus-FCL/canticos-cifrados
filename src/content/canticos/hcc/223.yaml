@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 223
+titulo: Alegres, Adorai
+pessoas:
+  - Charles Wesley
+  - John Darwall
+versoes:
+  - chordpro: |-
+      Alegres, adorai
+      ao Redentor Jesus.
+      Louvor e graças dai
+      a quem venceu na cruz.
+
+      {soc: Coro}
+      Em alta voz,
+      ao vosso Deus cantai,
+      ao Pai de amor louvai.
+      {eoc}
+
+      O vosso Redentor
+      sofreu humilhação;
+      na cruz mostrou o amor
+      que aos homens dá perdão.
+
+      {soc: Coro}
+      Em alta voz,
+      ao vosso Deus cantai,
+      ao Pai de amor louvai.
+      {eoc}
+
+      Na terra ou céu além
+      Jesus dominará.
+      E a glória que ele tem
+      aos crentes mostrará.
+
+      {soc: Coro}
+      Em alta voz,
+      ao vosso Deus cantai,
+      ao Pai de amor louvai.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

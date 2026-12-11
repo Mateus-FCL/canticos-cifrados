@@ -1,0 +1,35 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 553
+titulo: Nesta Grande Cidade Vivemos
+pessoas:
+  - João Araújo
+  - João Faustini
+versoes:
+  - chordpro: |-
+      Nesta grande cidade vivemos,
+      onde muitos estão a lutar,
+      entre a insônia e o trabalho constante,
+      para o pão cotidiano ganhar.
+
+      Nesta grande cidade que cresce,
+      há milhares sem fé, sem amor,
+      que precisam da graça de Cristo
+      pra viver uma vida melhor.
+
+      Nesta grande e ruidosa cidade,
+      há milhares sedentos de luz,
+      multidões sem ouvir a mensagem
+      do poder salvador de Jesus.
+
+      Nesta grande e violenta cidade,
+      onde há fome, pobreza e ilusão,
+      proclamemos a graça de Cristo,
+      esperança pra nossa nação.
+
+      Cresce, cresce a cidade gigante,
+      e não pára jamais de crescer;
+      mas é falso o progresso que vemos
+      se a cidade a Jesus esquecer.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

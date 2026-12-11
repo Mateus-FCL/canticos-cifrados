@@ -1,0 +1,46 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 416
+titulo: Nossa Morada Na Rocha Está
+pessoas:
+  - William Kirkpatrick
+  - Priscilla Owens
+versoes:
+  - chordpro: |-
+      Que alicerce tendes pra construir
+      uma casa firme pra resistir
+      grande tempestade que há de chegar
+      e a instável casa há de derrubar?
+
+      {soc: Coro}
+      Nossa morada na Rocha está.
+      Firme e segura ela ficará;
+      quando o temporal contra ela der,
+      há de resistir e permanecer.
+      {eoc}
+
+      Como faz a areia na fundação,
+      fazem nossas obras na salvação;
+      pois alguém que nelas somente crê
+      no Senhor Jesus inda não tem fé.
+
+      {soc: Coro}
+      Nossa morada na Rocha está.
+      Firme e segura ela ficará;
+      quando o temporal contra ela der,
+      há de resistir e permanecer.
+      {eoc}
+
+      Os cristãos, porém, que na Rocha creem,
+      pelas obras mostram a fé que têm;
+      com a fé firmada no Salvador,
+      na maior tormenta não têm pavor.
+
+      {soc: Coro}
+      Nossa morada na Rocha está.
+      Firme e segura ela ficará;
+      quando o temporal contra ela der,
+      há de resistir e permanecer.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

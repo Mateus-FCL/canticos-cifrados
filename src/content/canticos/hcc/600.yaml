@@ -1,0 +1,42 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 600
+titulo: De Ti, ó Meu Brasil
+pessoas:
+  - Ivo Seitz
+  - Samuel Smith
+versoes:
+  - chordpro: |-
+      De ti, ó meu Brasil,
+      país de encantos mil,
+      eu vou cantar.
+      Florestas sem rivais
+      e rios perenais
+      e lindos litorais
+      tu tens sem par!
+
+      Tu, minha Pátria, tens
+      maravilhosos bens
+      no solo teu.
+      Tão belos laranjais
+      e ricos cafezais,
+      riquezas naturais,
+      orgulho meu.
+
+      Sê livre, meu país,
+      sê forte e bem feliz,
+      com justas leis.
+      Combate a corrupção,
+      o crime, a opressão,
+      e pede a proteção
+      do Rei dos reis.
+
+      Que possas prosperar
+      e, firme, caminhar
+      na santa luz!
+      Que sempre com favor
+      e com extremo amor
+      te cerque o bom Senhor
+      e Rei, Jesus.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

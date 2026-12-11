@@ -1,0 +1,31 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 56
+titulo: Saudai o Nome de Jesus
+pessoas:
+  - Edward Perronet
+  - James Ellor
+  - John Rippon
+versoes:
+  - chordpro: |-
+      Saudai o nome de Jesus.
+      Arcanjos, vos prostrai.
+      Arcanjos, vos prostrai.
+      O Filho do glorioso Deus
+
+      Ó escolhida geração
+      do bom, eterno Pai,
+      do bom, eterno Pai,
+      o grande autor da salvação
+
+      Ó perdoados por Jesus,
+      alegres adorai,
+      alegres adorai.
+      O Deus de paz, o Deus de luz
+
+      Ó tribos, raças e nações,
+      ao Rei divino honrai,
+      ao Rei divino honrai.
+      A quem quebrou os vis grilhões.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios
