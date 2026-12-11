@@ -1,13 +1,11 @@
 ---
-import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
-import { itensDaLista, normalizar } from '../../lib/lista';
-import { rotuloTom } from '../../lib/rotulos';
+import { HINARIOS } from '../../lib/hinarios';
 import { NOME_MAX } from '../../lib/setlists';
 
-// Todos os cânticos vão para a página como modelo; o script monta só os da setlist,
-// que fica guardada no aparelho (a página é a mesma para todas: /setlists/ver/?id=...).
-const canticos = itensDaLista(await getCollection('canticos'));
+// A página é a mesma para todas as setlists (/setlists/ver/?id=...); a setlist fica guardada no aparelho.
+// Nomes dos hinos e a escolha de hinos novos vêm de /indice-canticos.json (guardado pelo service worker),
+// para a página não carregar o catálogo inteiro.
 ---
 
 <Base titulo="Setlist">
@@ -24,9 +22,13 @@ const canticos = itensDaLista(await getCollection('canticos'));
     <h1 class="nome"></h1>
     <p class="quantidade"></p>
 
-    <p class="vazio" hidden>Esta setlist ainda não tem cânticos.</p>
-    <ol class="lista" aria-label="Cânticos da setlist, na ordem"></ol>
-    <button type="button" class="botao abrir-adicionar" data-variante="secundario">+ Adicionar cântico</button>
+    <p class="vazio" hidden>Esta setlist ainda não tem hinos.</p>
+    <ol class="lista" aria-label="Hinos da setlist, na ordem"></ol>
+    <p class="sem-indice" hidden>
+      Não deu para carregar a lista de hinos neste aparelho. Conecte-se à internet e abra a setlist de novo para ver os
+      nomes e adicionar hinos.
+    </p>
+    <button type="button" class="botao abrir-adicionar" data-variante="secundario">+ Adicionar hinos</button>
 
     <div class="aviso-area">
       <p class="aviso" role="status" aria-live="polite"></p>
@@ -42,50 +44,45 @@ const canticos = itensDaLista(await getCollection('canticos'));
     </section>
   </div>
 
-  <template class="catalogo">
-    {
-      canticos.map((c) => (
-        <li data-id={c.id} data-titulo={c.titulo}>
-          <div class="item">
-            <span class="posicao" aria-hidden="true" />
-            <span class="texto">
-              <a class="titulo" href={`/canticos/${c.id}/`}>
-                {c.titulo}
-              </a>
-              <span class="tom">{rotuloTom(c.tom)}</span>
-            </span>
-          </div>
-          <div class="controles">
-            <button type="button" class="botao tirar" data-variante="perigo">
-              <svg
-                class="icone"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                aria-hidden="true"
-                focusable="false"
-              >
-                <path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14M10 11v6M14 11v6" />
-              </svg>
-              <span class="visualmente-oculto">Tirar {c.titulo} da setlist</span>
-            </button>
-            <span class="setas">
-              <button type="button" class="botao subir" data-variante="secundario">
-                <span aria-hidden="true">↑</span>
-                <span class="visualmente-oculto">Subir {c.titulo}</span>
-              </button>
-              <button type="button" class="botao descer" data-variante="secundario">
-                <span aria-hidden="true">↓</span>
-                <span class="visualmente-oculto">Descer {c.titulo}</span>
-              </button>
-            </span>
-          </div>
-        </li>
-      ))
-    }
+  <!-- Um hino da setlist; o script preenche e repete. -->
+  <template class="modelo-item">
+    <li>
+      <div class="item">
+        <span class="posicao" aria-hidden="true"></span>
+        <span class="texto">
+          <a class="titulo"></a>
+          <span class="detalhe-hino"></span>
+        </span>
+      </div>
+      <div class="controles">
+        <button type="button" class="botao tirar" data-variante="perigo">
+          <svg
+            class="icone"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14M10 11v6M14 11v6"></path>
+          </svg>
+          <span class="visualmente-oculto rotulo-tirar"></span>
+        </button>
+        <span class="setas">
+          <button type="button" class="botao subir" data-variante="secundario">
+            <span aria-hidden="true">↑</span>
+            <span class="visualmente-oculto rotulo-subir"></span>
+          </button>
+          <button type="button" class="botao descer" data-variante="secundario">
+            <span aria-hidden="true">↓</span>
+            <span class="visualmente-oculto rotulo-descer"></span>
+          </button>
+        </span>
+      </div>
+    </li>
   </template>
 
   <dialog class="tela tela-adicionar" aria-labelledby="titulo-adicionar">
@@ -93,10 +90,25 @@ const canticos = itensDaLista(await getCollection('canticos'));
       <div class="tela-cabecalho">
         <button type="button" class="botao voltar-adicionar" data-variante="secundario">← Voltar</button>
       </div>
-      <h2 id="titulo-adicionar">Adicionar cânticos</h2>
-      <p class="explica">Marque os cânticos desta setlist. Os novos entram no fim, na ordem em que você marcar.</p>
+      <h2 id="titulo-adicionar">Adicionar hinos</h2>
+      <p class="explica">
+        Escolha o hinário e marque os hinos desta setlist. Os novos entram no fim, na ordem em que você marcar.
+      </p>
+      <fieldset class="escolha-hinario">
+        <legend class="visualmente-oculto">Hinário</legend>
+        {
+          HINARIOS.map((hinario) => (
+            <label class="opcao-hinario" title={hinario.nome}>
+              <input type="radio" name="hinario" value={hinario.id} />
+              <span aria-hidden="true">{hinario.sigla}</span>
+              <span class="visualmente-oculto">{hinario.nome}</span>
+            </label>
+          ))
+        }
+      </fieldset>
+      <p class="nome-hinario"></p>
       <form class="busca" role="search">
-        <label for="busca-cantico" class="visualmente-oculto">Buscar cântico</label>
+        <label for="busca-cantico" class="visualmente-oculto">Buscar hino neste hinário</label>
         <input
           id="busca-cantico"
           class="campo-texto"
@@ -107,27 +119,23 @@ const canticos = itensDaLista(await getCollection('canticos'));
         />
       </form>
       <p class="aviso-busca" role="status" aria-live="polite"></p>
-      <ul class="opcoes-marcar escolha-canticos" aria-label="Todos os cânticos">
-        {
-          canticos.map((c) => (
-            <li data-titulo={normalizar(c.titulo)} data-numero={c.numero ?? ''}>
-              <label class="opcao">
-                <input type="checkbox" value={c.id} />
-                {c.numero !== undefined && (
-                  <span class="opcao-numero">
-                    <span class="visualmente-oculto">Número </span>
-                    {c.numero}
-                  </span>
-                )}
-                <span class="opcao-texto">
-                  <span class="opcao-nome">{c.titulo}</span>
-                  <span class="opcao-detalhe">{rotuloTom(c.tom)}</span>
-                </span>
-              </label>
-            </li>
-          ))
-        }
-      </ul>
+      <p class="sem-hinos" hidden>Este hinário ainda não tem hinos no app.</p>
+      <ul class="opcoes-marcar escolha-canticos" aria-labelledby="titulo-adicionar"></ul>
+      <template class="modelo-opcao">
+        <li>
+          <label class="opcao">
+            <input type="checkbox" />
+            <span class="opcao-numero">
+              <span class="visualmente-oculto">Número </span>
+              <span class="valor-numero"></span>
+            </span>
+            <span class="opcao-texto">
+              <span class="opcao-nome"></span>
+              <span class="opcao-detalhe"></span>
+            </span>
+          </label>
+        </li>
+      </template>
     </div>
     <div class="tela-rodape">
       <button type="button" class="botao concluir-adicionar" data-variante="primario">Concluído</button>
@@ -164,7 +172,7 @@ const canticos = itensDaLista(await getCollection('canticos'));
   <dialog class="tela tela-excluir" aria-labelledby="titulo-excluir" aria-describedby="texto-excluir">
     <div class="tela-corpo">
       <h2 id="titulo-excluir" class="pergunta-excluir"></h2>
-      <p id="texto-excluir">Os cânticos continuam no app. Só esta setlist é apagada, e não dá para desfazer.</p>
+      <p id="texto-excluir">Os hinos continuam no app. Só esta setlist é apagada, e não dá para desfazer.</p>
       <div class="opcoes-botoes">
         <button type="button" class="botao cancelar-excluir" data-variante="secundario">Cancelar</button>
         <button type="button" class="botao confirmar-excluir" data-variante="perigo">Excluir</button>
@@ -173,7 +181,7 @@ const canticos = itensDaLista(await getCollection('canticos'));
   </dialog>
 
   <a slot="rodape" class="botao abrir-primeiro" data-variante="primario" href="/setlists/" hidden>
-    Abrir o primeiro cântico
+    Abrir o primeiro hino
   </a>
 </Base>
 
@@ -194,7 +202,10 @@ const canticos = itensDaLista(await getCollection('canticos'));
     subir,
     type Setlist,
   } from '../../lib/setlists';
-  import { corresponde } from '../../lib/lista';
+  import { hinarioPorId, rotuloDoHino, type IdHinario } from '../../lib/hinarios';
+  import { hinarioParaAdicionar, hinosDoHinario, lerIndice, type ItemIndice } from '../../lib/indice';
+  import { corresponde, normalizar } from '../../lib/lista';
+  import { rotuloTom } from '../../lib/rotulos';
   import { CHAVE_SETLISTS, carregarSetlists, guardarSetlists } from '../../scripts/setlists';
 
   const q = <T extends Element>(seletor: string) => document.querySelector<T>(seletor)!;
@@ -213,13 +224,29 @@ const canticos = itensDaLista(await getCollection('canticos'));
   const erro = q<HTMLElement>('#erro-nome');
   const telaExcluir = q<HTMLDialogElement>('.tela-excluir');
 
-  const modelos = new Map(
-    [...q<HTMLTemplateElement>('.catalogo').content.querySelectorAll<HTMLLIElement>('li')].map((li) => [
-      li.dataset['id'] ?? '',
-      li,
-    ]),
-  );
-  const tituloDe = (cantico: string) => modelos.get(cantico)?.dataset['titulo'] ?? cantico;
+  const semIndice = q<HTMLElement>('.sem-indice');
+  const abrirAdicionar = q<HTMLButtonElement>('.abrir-adicionar');
+  const modeloItem = q<HTMLTemplateElement>('.modelo-item').content.firstElementChild!;
+
+  /** Lista de todos os hinos; sem ela (nunca baixada no aparelho), a setlist mostra só "HC 15". */
+  const carregarIndice = async (): Promise<ItemIndice[] | undefined> => {
+    try {
+      const resposta = await fetch('/indice-canticos.json');
+      return resposta.ok ? lerIndice(await resposta.json()) : undefined;
+    } catch {
+      return undefined;
+    }
+  };
+  const indice = await carregarIndice();
+  const porId = new Map((indice ?? []).map((item) => [item.id, item]));
+  const tituloDe = (hino: string) => porId.get(hino)?.titulo ?? rotuloDoHino(hino) ?? hino;
+  /** "HC 15 · Tom de G" (o tom só nos hinos com cifra). */
+  const detalheDe = (hino: string) => {
+    const tom = porId.get(hino)?.tom;
+    return [rotuloDoHino(hino), tom && rotuloTom(tom)].filter(Boolean).join(' · ');
+  };
+  semIndice.hidden = indice !== undefined;
+  abrirAdicionar.hidden = indice === undefined;
 
   const id = new URLSearchParams(location.search).get('id') ?? '';
   let todas: Setlist[] = carregarSetlists();
@@ -244,8 +271,8 @@ const canticos = itensDaLista(await getCollection('canticos'));
       return;
     }
 
-    // Cântico que saiu do app sai também da setlist.
-    const limpa = semAusentes(setlist, new Set(modelos.keys()));
+    // Hino que saiu do app sai também da setlist (só com a lista em mãos, para não apagar por engano).
+    const limpa = indice ? semAusentes(setlist, new Set(porId.keys())) : setlist;
     if (limpa.canticos.length !== setlist.canticos.length) {
       todas = todas.map((s) => (s.id === id ? limpa : s));
       salvar();
@@ -262,9 +289,17 @@ const canticos = itensDaLista(await getCollection('canticos'));
     // Os itens vêm de um <template> da página, então recebem o CSS dela.
     ol.replaceChildren(
       ...canticos.map((cantico, i) => {
-        const li = modelos.get(cantico)!.cloneNode(true) as HTMLLIElement;
+        const li = modeloItem.cloneNode(true) as HTMLLIElement;
+        const titulo = tituloDe(cantico);
+        li.dataset['id'] = cantico;
         li.querySelector('.posicao')!.textContent = String(i + 1);
-        li.querySelector<HTMLAnchorElement>('.titulo')!.href = linkNaSetlist(cantico, id);
+        const link = li.querySelector<HTMLAnchorElement>('.titulo')!;
+        link.href = linkNaSetlist(cantico, id);
+        link.textContent = titulo;
+        li.querySelector('.detalhe-hino')!.textContent = detalheDe(cantico);
+        li.querySelector('.rotulo-tirar')!.textContent = `Tirar ${titulo} da setlist`;
+        li.querySelector('.rotulo-subir')!.textContent = `Subir ${titulo}`;
+        li.querySelector('.rotulo-descer')!.textContent = `Descer ${titulo}`;
         li.querySelector<HTMLButtonElement>('.subir')!.disabled = i === 0;
         li.querySelector<HTMLButtonElement>('.descer')!.disabled = i === canticos.length - 1;
         li.querySelector<HTMLElement>('.setas')!.hidden = canticos.length < 2; // um só: nada a ordenar
@@ -272,7 +307,7 @@ const canticos = itensDaLista(await getCollection('canticos'));
       }),
     );
 
-    // Guarda os cânticos da setlist no aparelho, para o culto funcionar sem internet.
+    // Guarda os hinos da setlist no aparelho, para o culto funcionar sem internet.
     void navigator.serviceWorker?.ready.then((registro) =>
       registro.active?.postMessage({ tipo: 'guardar-paginas', caminhos: canticos.map((c) => `/canticos/${c}/`) }),
     );
@@ -328,41 +363,73 @@ const canticos = itensDaLista(await getCollection('canticos'));
     if (cantico) focarNoItem(cantico, '.tirar', '.tirar');
   });
 
-  // Adicionar cânticos: marca e desmarca; só muda a setlist ao tocar em "Concluído".
+  // Adicionar hinos: escolhe o hinário, marca e desmarca; só muda a setlist ao tocar em "Concluído".
+  // As marcas ficam guardadas ao trocar de hinário (dá para juntar hinos de hinários diferentes).
   const telaAdicionar = q<HTMLDialogElement>('.tela-adicionar');
   const busca = q<HTMLInputElement>('#busca-cantico');
   const avisoBusca = q<HTMLElement>('.aviso-busca');
-  const opcoes = [...telaAdicionar.querySelectorAll<HTMLLIElement>('.escolha-canticos > li')];
+  const listaOpcoes = q<HTMLUListElement>('.escolha-canticos');
+  const modeloOpcao = q<HTMLTemplateElement>('.modelo-opcao').content.firstElementChild!;
+  const nomeHinario = q<HTMLElement>('.nome-hinario');
+  const semHinos = q<HTMLElement>('.sem-hinos');
+  let opcoes: HTMLLIElement[] = [];
   let escolhidos: string[] = [];
 
   const filtrar = () => {
     let visiveis = 0;
     for (const li of opcoes) {
-      const numero = li.dataset['numero'];
-      const item = { id: '', titulo: li.dataset['titulo'] ?? '', tom: '', ...(numero ? { numero: Number(numero) } : {}) };
+      const item = { id: '', titulo: li.dataset['titulo'] ?? '', tom: '', numero: Number(li.dataset['numero']) };
       li.hidden = !corresponde(item, busca.value);
       if (!li.hidden) visiveis++;
     }
-    if (busca.value.trim() === '') avisoBusca.textContent = '';
-    else if (visiveis === 0) avisoBusca.textContent = 'Nenhum cântico encontrado.';
-    else avisoBusca.textContent = visiveis === 1 ? '1 cântico encontrado.' : `${visiveis} cânticos encontrados.`;
+    if (busca.value.trim() === '' || opcoes.length === 0) avisoBusca.textContent = '';
+    else if (visiveis === 0) avisoBusca.textContent = 'Nenhum hino encontrado.';
+    else avisoBusca.textContent = visiveis === 1 ? '1 hino encontrado.' : `${visiveis} hinos encontrados.`;
   };
 
-  q('.abrir-adicionar').addEventListener('click', () => {
-    escolhidos = [...(todas.find((s) => s.id === id)?.canticos ?? [])];
-    for (const caixa of telaAdicionar.querySelectorAll<HTMLInputElement>('input[type="checkbox"]')) {
-      caixa.checked = escolhidos.includes(caixa.value);
-    }
-    busca.value = '';
+  /** Monta a lista do hinário escolhido (só ele, para a tela continuar leve). */
+  const mostrarHinario = (hinario: IdHinario) => {
+    const caixa = telaAdicionar.querySelector<HTMLInputElement>(`input[name="hinario"][value="${hinario}"]`);
+    if (caixa) caixa.checked = true;
+    nomeHinario.textContent = hinarioPorId(hinario)?.nome ?? '';
+    opcoes = hinosDoHinario(indice ?? [], hinario).map((hino) => {
+      const li = modeloOpcao.cloneNode(true) as HTMLLIElement;
+      li.dataset['titulo'] = normalizar(hino.titulo);
+      li.dataset['numero'] = String(hino.numero);
+      const marcar = li.querySelector<HTMLInputElement>('input')!;
+      marcar.value = hino.id;
+      marcar.checked = escolhidos.includes(hino.id);
+      li.querySelector('.valor-numero')!.textContent = String(hino.numero);
+      li.querySelector('.opcao-nome')!.textContent = hino.titulo;
+      const detalhe = li.querySelector<HTMLElement>('.opcao-detalhe')!;
+      if (hino.tom) detalhe.textContent = rotuloTom(hino.tom);
+      else detalhe.remove();
+      return li;
+    });
+    listaOpcoes.replaceChildren(...opcoes);
+    semHinos.hidden = opcoes.length > 0;
+    busca.closest('form')!.hidden = opcoes.length === 0;
     filtrar();
+  };
+
+  abrirAdicionar.addEventListener('click', () => {
+    escolhidos = [...(todas.find((s) => s.id === id)?.canticos ?? [])];
+    busca.value = '';
+    mostrarHinario(hinarioParaAdicionar(indice ?? [], escolhidos));
     telaAdicionar.showModal();
+  });
+  q('.escolha-hinario').addEventListener('change', (evento) => {
+    const caixa = evento.target as HTMLInputElement;
+    if (!caixa.checked) return;
+    busca.value = '';
+    mostrarHinario(caixa.value as IdHinario);
   });
   busca.addEventListener('input', filtrar);
   q('.busca').addEventListener('submit', (evento) => {
     evento.preventDefault();
     busca.blur();
   });
-  telaAdicionar.addEventListener('change', (evento) => {
+  listaOpcoes.addEventListener('change', (evento) => {
     const caixa = evento.target as HTMLInputElement;
     if (caixa.type !== 'checkbox') return;
     escolhidos = caixa.checked
@@ -526,8 +593,95 @@ const canticos = itensDaLista(await getCollection('canticos'));
     text-decoration: underline;
   }
 
-  .tom {
+  .detalhe-hino {
     color: var(--cor-texto-secundario);
+  }
+
+  .detalhe-hino:empty {
+    display: none;
+  }
+
+  .sem-indice {
+    padding: var(--espaco-3) var(--espaco-4);
+    border-radius: var(--raio);
+    background: var(--cor-aviso);
+  }
+
+  .sem-indice[hidden],
+  .abrir-adicionar[hidden],
+  .sem-hinos[hidden],
+  .busca[hidden] {
+    display: none;
+  }
+
+  /* HCC / HC / CC: três botões lado a lado; o escolhido fica cheio. */
+  .escolha-hinario {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--espaco-2);
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  .opcao-hinario {
+    position: relative;
+    flex: 1 1 4em;
+    display: grid;
+    place-items: center;
+    min-height: var(--alvo-toque);
+    padding: var(--espaco-2);
+    border: var(--borda-largura) solid var(--cor-primaria);
+    border-radius: var(--raio);
+    color: var(--cor-primaria);
+    font-weight: var(--peso-forte);
+    cursor: pointer;
+  }
+
+  .opcao-hinario:has(input:checked) {
+    background: var(--cor-primaria);
+    color: var(--cor-sobre-primaria);
+  }
+
+  .opcao-hinario:has(input:focus-visible) {
+    outline: 0.1875rem solid var(--cor-foco);
+    outline-offset: 2px;
+  }
+
+  /* A bolinha some; o botão inteiro mostra a escolha. */
+  .opcao-hinario input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  /* Com letra grande, uma palavra comprida não pode alargar a lista além da tela. */
+  .escolha-canticos {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  /* Sem espaço ao lado do número, o título desce para a linha de baixo, com a largura toda. */
+  .escolha-canticos :global(.opcao) {
+    flex-wrap: wrap;
+  }
+
+  .escolha-canticos :global(.opcao-texto) {
+    flex: 1 1 8em;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .escolha-canticos :global(.opcao-nome) {
+    overflow-wrap: break-word; /* só quebra a palavra que não cabe sozinha na linha */
+  }
+
+  .nome-hinario {
+    font-weight: var(--peso-forte);
+  }
+
+  .sem-hinos {
+    padding: var(--espaco-4);
+    border-radius: var(--raio);
+    background: var(--cor-superficie);
   }
 
   /* Lixeira à esquerda, setas à direita: longe uma da outra para não apagar sem querer. */

@@ -89,7 +89,7 @@ export function iniciarRolagem() {
     if (batida >= totalBatidas) {
       batida = totalBatidas;
       posicionar();
-      parar('Fim do cântico.');
+      parar('Fim do hino.');
       return;
     }
     posicionar();

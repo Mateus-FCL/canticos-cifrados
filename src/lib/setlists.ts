@@ -1,5 +1,5 @@
 /**
- * Setlists: listas de cânticos que a pessoa monta para um culto ou ensaio.
+ * Setlists: listas de hinos que a pessoa monta para um culto ou ensaio.
  * Lógica pura, sem DOM. Cada função devolve uma lista nova (nunca altera a recebida);
  * quando não há o que mudar, devolve a mesma lista, para a tela saber que nada aconteceu.
  * Ficam guardadas só neste aparelho (localStorage), no formato de escreverSetlists.
@@ -8,7 +8,7 @@
 export interface Setlist {
   id: string;
   nome: string;
-  /** Ids dos cânticos (nome do arquivo YAML), na ordem de apresentação. */
+  /** Ids dos hinos (ex.: "hc-015"), na ordem de apresentação. O nome do campo ficou o antigo para não perder o que está guardado. */
   canticos: string[];
 }
 
@@ -24,8 +24,8 @@ export function erroDoNome(nome: string): string | undefined {
 }
 
 export function rotuloQuantidade(total: number): string {
-  if (total === 0) return 'Nenhum cântico';
-  return total === 1 ? '1 cântico' : `${total} cânticos`;
+  if (total === 0) return 'Nenhum hino';
+  return total === 1 ? '1 hino' : `${total} hinos`;
 }
 
 /** Anunciado depois de subir ou descer, para quem não vê a lista se mexer. */
@@ -59,11 +59,11 @@ export function resumoDoCantico(antes: Setlist[], depois: Setlist[], cantico: st
     .join(' ');
 }
 
-/** Confirmação depois de escolher cânticos pelo detalhe da setlist. */
+/** Confirmação depois de escolher hinos pelo detalhe da setlist. */
 export function resumoDaSetlist(antes: string[], depois: string[]): string {
   const entrou = depois.filter((c) => !antes.includes(c)).length;
   const saiu = antes.filter((c) => !depois.includes(c)).length;
-  const conta = (n: number, acao: string) => (n === 1 ? `1 cântico ${acao}` : `${n} cânticos ${acao}s`);
+  const conta = (n: number, acao: string) => (n === 1 ? `1 hino ${acao}` : `${n} hinos ${acao}s`);
   if (entrou && saiu) return `${conta(entrou, 'adicionado')} e ${saiu} ${saiu === 1 ? 'tirado' : 'tirados'}.`;
   if (entrou) return `${conta(entrou, 'adicionado')}.`;
   if (saiu) return `${conta(saiu, 'tirado')}.`;
@@ -156,7 +156,7 @@ export function rotuloNavegacao(nome: string, { posicao, total }: Pick<Vizinhos,
   return `${nome} · ${posicao} de ${total}`;
 }
 
-/** Tira os cânticos que não existem mais no app (ex.: arquivo removido). */
+/** Tira os hinos que não existem mais no app (ex.: arquivo removido). */
 export function semAusentes(setlist: Setlist, existentes: ReadonlySet<string>): Setlist {
   return { ...setlist, canticos: setlist.canticos.filter((c) => existentes.has(c)) };
 }

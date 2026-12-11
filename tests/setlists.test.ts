@@ -148,9 +148,9 @@ describe('cânticos que saíram do app', () => {
 
 describe('quantidade, como no protótipo', () => {
   it('escreve no singular, no plural e quando está vazia', () => {
-    expect(rotuloQuantidade(0)).toBe('Nenhum cântico');
-    expect(rotuloQuantidade(1)).toBe('1 cântico');
-    expect(rotuloQuantidade(4)).toBe('4 cânticos');
+    expect(rotuloQuantidade(0)).toBe('Nenhum hino');
+    expect(rotuloQuantidade(1)).toBe('1 hino');
+    expect(rotuloQuantidade(4)).toBe('4 hinos');
   });
 });
 
@@ -191,9 +191,9 @@ describe('resumo depois de adicionar pela tela do cântico', () => {
 
 describe('resumo depois de adicionar pelo detalhe da setlist', () => {
   it('conta o que entrou e o que saiu', () => {
-    expect(resumoDaSetlist(['a'], ['a', 'b'])).toBe('1 cântico adicionado.');
-    expect(resumoDaSetlist(['a'], ['b', 'c'])).toBe('2 cânticos adicionados e 1 tirado.');
-    expect(resumoDaSetlist(['a', 'b'], [])).toBe('2 cânticos tirados.');
+    expect(resumoDaSetlist(['a'], ['a', 'b'])).toBe('1 hino adicionado.');
+    expect(resumoDaSetlist(['a'], ['b', 'c'])).toBe('2 hinos adicionados e 1 tirado.');
+    expect(resumoDaSetlist(['a', 'b'], [])).toBe('2 hinos tirados.');
     expect(resumoDaSetlist(['a'], ['a'])).toBe('');
   });
 });
