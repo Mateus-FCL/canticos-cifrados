@@ -1,58 +1,60 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 418
 titulo: Sou Um Soldado
 versoes:
-  - chordpro: |-
-      Sou um soldado de Jesus
-      E servo do Senhor;
-      Não temerei levar a cruz,
-      Sofrendo grande dor.
+  - tom: G
+    chordpro: |-
+      Sou [G]um soldado de Jesus
+      E [D]servo do Se[G]nhor;
+      Não [G]temerei levar a cruz,
+      So[D]frendo grande [G]dor.
 
       {soc: Coro}
-      Depois da batalha me coroará,
+      De[G]pois da batalha me coroará,
       Deus me coroará;
-      Deus me coroará;
-      Depois da batalha me coroará,
-      Na celestial mansão;
-      Lá verei o meu Rei,
-      E terei meu galardão,
-      Depois de batalha me coroará,
-      Na cidade de Sião!
+      Deus [G]me coroará;
+      De[G]pois da batalha me coroará,
+      Na ce[C]les[D]tial man[G]são;
+      Lá ve[D]rei o meu [G]Rei,
+      E te[G]rei meu galar[D]dão,
+      De[G]pois de batalha me coroará,
+      Na ci[C]da[D]de de [G]Sião!
       {eoc}
 
-      Lutaram outros sem temor,
-      Mui forte hei de ser;
-      Pelejarei por meu Senhor,
-      Confiando em Seu poder.
+      Lu[G]taram outros sem temor,
+      Mui [D]forte hei de [G]ser;
+      Pe[G]lejarei por meu Senhor,
+      Con[D]fiando em Seu po[G]der.
 
       {soc: Coro}
-      Depois da batalha me coroará,
+      De[G]pois da batalha me coroará,
       Deus me coroará;
-      Deus me coroará;
-      Depois da batalha me coroará,
-      Na celestial mansão;
-      Lá verei o meu Rei,
-      E terei meu galardão,
-      Depois de batalha me coroará,
-      Na cidade de Sião!
+      Deus [G]me coroará;
+      De[G]pois da batalha me coroará,
+      Na ce[C]les[D]tial man[G]são;
+      Lá ve[D]rei o meu [G]Rei,
+      E te[G]rei meu galar[D]dão,
+      De[G]pois de batalha me coroará,
+      Na ci[C]da[D]de de [G]Sião!
       {eoc}
 
-      Se eu for fiel ao meu Jesus
-      E não voltar pra trás,
-      Alcançarei no céu de luz,
-      Lugar de santa paz.
+      Se [G]eu for fiel ao meu Jesus
+      E [D]não voltar pra [G]trás,
+      Al[G]cançarei no céu de luz,
+      Lu[D]gar de santa [G]paz.
 
       {soc: Coro}
-      Depois da batalha me coroará,
+      De[G]pois da batalha me coroará,
       Deus me coroará;
-      Deus me coroará;
-      Depois da batalha me coroará,
-      Na celestial mansão;
-      Lá verei o meu Rei,
-      E terei meu galardão,
-      Depois de batalha me coroará,
-      Na cidade de Sião!
+      Deus [G]me coroará;
+      De[G]pois da batalha me coroará,
+      Na ce[C]les[D]tial man[G]são;
+      Lá ve[D]rei o meu [G]Rei,
+      E te[G]rei meu galar[D]dão,
+      De[G]pois de batalha me coroará,
+      Na ci[C]da[D]de de [G]Sião!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

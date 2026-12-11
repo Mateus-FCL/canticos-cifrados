@@ -1,47 +1,49 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 249
 titulo: Ó vem, Senhor, e Habita
 versoes:
-  - chordpro: |-
-      Ó vem, Senhor, e habita no meu coração;
-      Dá-me a graça bendita por Tua compaixão.
+  - tom: G
+    chordpro: |-
+      Ó vem, Senhor, e ha[Am]bita [D]no meu cora[G]ção;
+      [G]Dá-me a graça ben[Am]dita por [D]Tua compai[G]xão.
 
       {soc: Coro}
-      Ó meu Deus vem dar-me
-      O dom do Consolador;
-      Vem hoje selar-me,
-      Enchendo-me do Teu amor!
+      [D]Ó meu Deus vem dar-me
+      O dom do Consola[G]dor;
+      Vem ho[G]je se[C]lar-me,
+      En[D]chendo-me do Teu a[G]mor!
       {eoc}
 
-      Dia de paz e de gozo eu vou desfrutar,
-      Quando Jesus glorioso minh’alma batizar.
+      [G]Dia de paz e de [Am]gozo [D]eu vou desfru[G]tar,
+      [G]Quando Jesus glo[Am]rioso minh’[D]alma bati[G]zar.
 
       {soc: Coro}
-      Ó meu Deus vem dar-me
-      O dom do Consolador;
-      Vem hoje selar-me,
-      Enchendo-me do Teu amor!
+      [D]Ó meu Deus vem dar-me
+      O dom do Consola[G]dor;
+      Vem ho[G]je se[C]lar-me,
+      En[D]chendo-me do Teu a[G]mor!
       {eoc}
 
-      Do Teu amor puro e santo sempre falarei;
-      Mesmo com dor e com pranto a Cristo louvarei.
+      [G]Do Teu amor puro e [Am]santo [D]sempre fala[G]rei;
+      [G]Mesmo com dor e com [Am]pranto a [D]Cristo louva[G]rei.
 
       {soc: Coro}
-      Ó meu Deus vem dar-me
-      O dom do Consolador;
-      Vem hoje selar-me,
-      Enchendo-me do Teu amor!
+      [D]Ó meu Deus vem dar-me
+      O dom do Consola[G]dor;
+      Vem ho[G]je se[C]lar-me,
+      En[D]chendo-me do Teu a[G]mor!
       {eoc}
 
-      Ó Deus, Te peço agora, ouve-me Senhor
-      Batiza-me nesta hora, no Teu Consolador!
+      Ó Deus, Te peço a[Am]go[D]ra, ouve-me Se[G]nhor
+      [G]Batiza-me nesta [Am]hora, no [D]Teu Consola[G]dor!
 
       {soc: Coro}
-      Ó meu Deus vem dar-me
-      O dom do Consolador;
-      Vem hoje selar-me,
-      Enchendo-me do Teu amor!
+      [D]Ó meu Deus vem dar-me
+      O dom do Consola[G]dor;
+      Vem ho[G]je se[C]lar-me,
+      En[D]chendo-me do Teu a[G]mor!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

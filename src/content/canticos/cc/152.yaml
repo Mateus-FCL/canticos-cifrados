@@ -1,35 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 152
 titulo: Pastor Divino
 versoes:
-  - chordpro: |-
-      Ouve-nos, Pastor divino,
-      Nós, que neste bom lugar,
-      Teu rebanho consagrado,
-      Desejamos-Te adorar.
-      Cristo amado, Cristo amado,
-      Vem teu povo abençoar. (bis)
+  - tom: D
+    chordpro: |-
+      [D]Ouve-nos, Pas[A7]tor di[D]vino, [Bm]
+      [Em]Nós, que [A7]neste bom lu[D]gar [A7]
+      [D]Teu rebanho [A7]congre[D]ga - [Bm]do,
+      [Em]Dese[A7]jamos te ado[D]rar. [D7]
+      Cristo a[G]mado, Cristo a[D]mado, [Bm]
+      Vem Teu [Em]povo a[A7]bençoa[D]r [D7]
+      Cristo a[G]mado, Cristo a[D]ma - [D/F#]do, [G]
+      [G#°]Vem Teu [D/A]povo a[A7]bençoa[D]r [A]
 
-      Ao perdido no pecado
-      Seu perigo faze ver;
-      Chama os pobres enganados,
-      Faze-os tua voz ouvir;
-      Aos enfermos, aos enfermos,
-      Mestre, digna-Te acudir. (bis)
+      [D]Ao perdido [A7]no pe[D]ca - [Bm]do,
+      [Em]Seu pe[A7]rigo faze [D]ver; [A7]
+      [D]Chama os pobres [A7]enga[D]na - [Bm]dos,
+      [Em]Faze-os [A7]Tua voz ou[D]vir; [D7]
+      Aos en[G]fermos, aos en[D]fermos, [Bm]
+      Mestre, [Em]digna-Te a[A7]cu[D]dir [D7]
+      Aos en[G]fermos, aos en[D]fer - [D/F#]mos, [G]
+      [G#°]Mestre, [D/A]digna-Te a[A7]cu[D]dir [A]
 
-      Traze o pobre desgarrado
-      Ao aprisco teu, Senhor;
-      Toma o tenro cordeirinho
-      No regaço teu, Pastor;
-      Dá-lhe os pastos, dá-lhe os pastos
-      De celeste doce amor. (bis)
+      [D]Traze o pobre [A7]desgar[D]ra - [Bm]do,
+      [Em]Ao a[A7]prisco Teu, Se[D]nhor; [A7]
+      [D]Toma o tenro [A7]cordei[D]rinho, [Bm]
+      [Em]No re[A7]gaço Teu, Pas[D]tor; [D7]
+      Dá-lhe os [G]pastos, dá-lhe os [D]pastos, [Bm]
+      De [Em]celeste e [A7]doce a[D]mor [D7]
+      Dá-lhe os [G]pastos, dá-lhe os [D]pas - [D/F#]tos, [G]
+      [G#°]De ce[D/A]leste e [A7]doce a[D]mor [A]
 
-      Ó Jesus, escuta o rogo,
-      Nossa humilde petição;
-      Vem encher o teu rebanho
-      De sincera devoção;
-      Cantaremos, cantaremos,
-      Tua afável proteção. (bis)
+      [D]Ó Jesus, es[A7]cuta o [D]rogo, [Bm]
+      [Em]Vossa hu[A7]milde peti[D]ção; [A7]
+      [D]Vem encher o [A7]Teu re[D]ba - [Bm]nho,
+      [Em]De sin[A7]cera devo[D]ção; [D7]
+      Canta[G]remos, canta[D]remos, [Bm]
+      Tua a[Em]fável [A7]prote[D]ção [D7]
+      Canta[G]remos, canta[D]re - [D/F#]mos, [G]
+      [G#°]Tua [D/A]afável [A7]prote[D]ção
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

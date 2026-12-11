@@ -1,22 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 280
 titulo: Fiquei Curado
 versoes:
-  - chordpro: |-
-      Para Jesus, Senhor, olhando pela fé,
-      Curado já fiquei e foi real mercê,
-      Pois Deus assim o mundo amou,
-      Que o próprio Filho lhe mandou.
+  - tom: D
+    chordpro: |-
+      [D]Para [D#°]Je - [Em]sus Se[A7]nhor, o[D]lhan - [D°]do [D]pela [A4]fé, [A]
+      [D]Cu - [G]ra - [D]do [Em]já [A]fi - [Bm]quei, [E7]e [A]foi [E7]re - al [A]mer-cê;
+      Pois [A/G]Deus assim o [D/F#]mundo [A7/E]a - [D]mou,
+      Que o [G]próprio [B7]Fi - [Em]lho [D/A]lhe [A7]man-[D]dou.
 
-      Oh, de Jesus as chagas comoventes são!
-      Afirmam que na cruz existe o meu perdão;
-      O meu resgate vejo assim,
-      Pois que Jesus morreu por mim.
+      [D]Oh! de [D#°]Je - [Em]sus as [A7]chagas [D]co-[D°]mo-[D]ventes [A4]são! [A]
+      [D]A - [G]fir - [D]mam [Em]que [A]na [Bm]cruz [E7]e - [A]xiste o [E7]meu per-[A]dão.
+      O [A/G]meu resgate [D/F#]vejo [A7/E]as - [D]sim,
+      Pois [G]que Je[B7]sus [Em]mor - [D/A]reu [A7]por [D]mim.
 
-      Reconciliado estou, a voz de Deus ouvi;
-      Seu filho me tornou, salvou-me para si;
-      Seu Santo Espírito me deu,
-      Penhor e guia para o céu.
+      [D]Reconci - [D#°]liado es[Em]tou, a [A7]voz [D]de [D°]Deus ou[D]vi; [A4] [A]
+      [D]Seu [G]fi - [D]lho [Em]me [A]tor - [Bm]nou, [E7]sal-vou-[A]me [E7]pa - ra [A]si;
+      Seu [A/G]Santo Espí[D/F#]rito [A7/E] me [D]deu,
+      Pe[G]nhor e [B7]gui - [Em]a [D/A] para [A7]o [D]céu.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,35 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 130
 titulo: Beneficência
 versoes:
-  - chordpro: |-
-      Se já liberto foste, ó pecador,
-      Por quem morreu na negra cruz,
-      Mostra por frutos santos, em amor,
-      Que pertences a Jesus.
+  - tom: C
+    chordpro: |-
+      [C]Se já li[C/E]berto [F]foste, ó [G]peca[C]dor,
+      [G7]Por quem morreu [C]na negra cruz,
+      [C]Mostra por [C/E]frutos [F]santos, [G]em a[C]mor,
+      [Dm]Que per[Fm]tences [G7]a Je[C]sus.
 
-      {c: Coro}
-      Vinde, cristãos, louvar;
-      Vinde, cristãos, cantar
-      A Jesus, do mundo grande Redentor.
-      Vinde render louvor,
-      Pelo seu grande amor.
-      A Jesus, o Redentor.
+      {soc: Coro}
+      [C]Vinde, cris[Dm7]tãos, louvar; [C/E]Vinde, cris[F7M]tãos, cantar
+      [Dm7]A Je[Fm]sus, do [G7]mundo [G7]grande [Dm/C]Reden[C]tor.
+      [C]Vinde ren[Dm7]der louvor, [C/E]Pelo seu [F7M]grande amor.
+      [Dm7]A [Fm]Jesus, o [G7]Reden[C]tor.
+      {eoc}
 
-      Quem poderá gozar o seu favor
-      E seguidor de Cristo ser,
-      Se, desumano, deixa, sem horror,
-      Seu irmão a perecer?
+      [C]Quem pode[C/E]rá go[F]zar o [G]seu fa[C]vor
+      [G7]E seguidor de [C]Cristo ser,
+      [C]Se, desu[C/E]mano, [F]deixa, [G]sem hor[C]ror,
+      [Dm]Seu ir[Fm]mão a [G7]pere[C]cer?
 
-      Ter fé que possa montes transportar
-      É grande dom que vem dos céus;
-      Mas dos enfermos dores mitigar
-      É supremo dom de Deus.
+      [C]Ter fé que [C/E]possa [F]montes [G]transpor[C]tar
+      [G7]É grande dom [C]que vem dos céus;
+      [C]Mas dos en[C/E]fermos [F]dores [G]miti[C]gar
+      [Dm]É su[Fm]premo [G7]dom de [C]Deus.
 
-      Todos tenhamos gozo do dulçor
-      De praticar nosso dever;
-      Ouçam de longe as gentes seu louvor,
-      Escutando assim dizer:
+      [C]Todos te[C/E]nhamos [F]gozo [G]do dul[C]çor
+      [G7]De praticar [C]nosso dever;
+      [C]Ouçam de [C/E]longe as [F]gentes [G]seu lou[C]vor,
+      [Dm]Escu[Fm]tando as[G7]sim di[C]zer:
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

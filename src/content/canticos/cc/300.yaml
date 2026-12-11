@@ -1,32 +1,26 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 300
 titulo: Tudo por Cristo
 versoes:
-  - chordpro: |-
-      Do Salvador bendito
-      Sempre desejo ser;
-      Livre do mundo iníguo
-      Quero também viver.
+  - tom: D
+    chordpro: |-
+      [D]Do Salvador ben[F#m]di - [Bm]to [Em]Sempre de[A7]sejo [D]ser;
+      [D]Livre do mundo i[F#m]ní - [Bm]quo [Em]Quero tam[A7]bém vi[D]ver.
 
-      Quero servir a Cristo,
-      De prontidão estar;
-      Útil na paz, na luta,
-      Pronto pra trabalhar.
+      {soc: Coro}
+      [G]Quero viver pra Cris[D]to, [E7]Tudo lhe dedi[A7]car;
+      [D]Tudo por [A7]Cristo, [D7]tudo, [G]tudo, [D]Quero re[A7]nunci[D]ar.
+      {eoc}
 
-      Quero ficar com Cristo,
-      Sempre com ele andar;
-      Seja na vida ou morte,
-      Seja no eterno lar.
+      [D]Quero servir a [F#m]Cris - [Bm]to, [Em]De prontidão [A7]es[D]tar;
+      [D]Útil na paz, na [F#m]lu - [Bm]ta, [Em]Pronto pra [A7]traba[D]lhar.
 
-      Queres, pois, aceitar-me
-      Tal como sou, Senhor?
-      Venho entregar-me agora;
-      Sou teu, meu Redentor.
+      [D]Quero ficar com [F#m]Cris - [Bm]to, [Em]Sempre com [A7]Ele an[D]dar;
+      [D]Seja na vida ou [F#m]mor - [Bm]te, [Em]Seja no e[A7]terno [D]lar.
 
-      Quero viver pra Cristo,
-      Tudo lhe dedicar;
-      Tudo por Cristo, tudo, tudo
-      Quero renunciar.
+      [D]Queres, pois, acei[F#m]tar-[Bm]me, [Em]Tal como sou, Se[A7]nhor? [D]
+      [D]Venho entregar-me a[F#m]go - [Bm]ra, [Em]Sou teu, meu [A7]Reden[D]tor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

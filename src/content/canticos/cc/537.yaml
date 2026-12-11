@@ -1,27 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 537
 titulo: Desejo Infantil
 versoes:
-  - chordpro: |-
-      Sou um infantil, gosto de brincar,
-      Mas o mundo vil quero desprezar;
-      Sempre a Cristo honrar, seu querer fazer,
-      Sua lei amar, eis o meu prazer!
+  - tom: F
+    chordpro: |-
+      [F]Sou um [C]in[F]fantil, [Gm]gosto [D7]de brin[Gm]car,
+      [Dm]Mas o [A7]mundo [Dm]vil [G7]quero despre[C]zar[C7];
+      [F]Sempre a [C7]Cristo hon[F]rar, [Gm]seu que[D7]rer fa[Gm]zer,
+      [Dm]Sua [A7]lei a[Dm]mar, [G7]eis o meu pra[C]zer[C7]!
 
-      Aleluia! Aleluia!
-      Amo a meu Jesus!
-      Aleluia! Aleluia!
-      Quero andar na luz!
+      {soc: Coro}
+      [F]Aleluia, aleluia! [F/A]Amo a [Bb]meu Je[C]sus!
+      [C7]Aleluia, [Gm]aleluia! [C7]Quero andar na [F]luz!
+      [F]Aleluia, aleluia! [F/A]Amo a [Bb]meu Je[C]sus!
+      [C7]Aleluia, [Gm]aleluia! [C7]Quero andar na [F]luz!
+      {eoc}
 
-      Sou um infantil, quase nada sei,
-      Mas meu ser gentil eu ao Mestre dei.
-      Amo a meu Jesus, ele me remiu,
-      Busco a sua luz, minha voz ouviu!
+      [F]Sou um [C]in[F]fantil, [Gm]quase [D7]nada [Gm]sei,
+      [Dm]Mas [A7]meu [Dm]ser gen[G7]til eu ao Mestre [C]dei[C7]
+      [F]Amo a [C7]meu Je[F]sus, [Gm]ele [D7]me re[Gm]miu,
+      [Dm]Busco a [A7]sua [Dm]luz, [G7]minha voz ou[C]viu[C7]!
 
-      Sou um infantil, tenho pouca fé,
-      Mas o meu Brasil quero ver de pé,
-      Tenho fé em Deus, salvo por Jesus,
-      Sendo os filhos seus campeões da cruz!
+      [F]Sou um [C]in[F]fantil, [Gm]tenho [D7]pouca [Gm]fé,
+      [Dm]Mas o [A7]meu Bra[Dm]sil [G7]quero ver de [C]pé[C7]
+      [F]Tendo [C7]fé em [F]Deus, [Gm]salvo [D7]por Je[Gm]sus,
+      [Dm]Sendo os [A7]filhos [Dm]seus [G7]campeões da [C]cruz[C7]!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

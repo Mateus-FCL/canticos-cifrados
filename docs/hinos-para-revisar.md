@@ -1,5 +1,8 @@
 # Hinos para revisar
 
+> **Desatualizado:** a letra destes hinos foi trocada pela das bases com cifra (ver `hinarios.md`).
+> O que ainda precisa de revisão está em `cifras-para-revisar.md`.
+
 Gerado por `scripts/importar-hinos.ts`. Estes hinos vieram com problema na base pública.
 Para arrumar: abra o hino no app, toque em "Sugerir correção" e aprove no painel do admin.
 

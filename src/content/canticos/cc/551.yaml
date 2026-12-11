@@ -1,30 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 551
 titulo: Mocidade
 versoes:
-  - chordpro: |-
-      Mocidade, deixa o mundo,
-      Com seu mal e seu pesar,
-      E procura o amor fecundo
-      Que Jesus quer te ofertar;
-      No aconchego dos seus braços,
-      Tu terás consolo e amor;
-      Mocidade, nos teus passos,
-      Segue os passos do Senhor!
+  - tom: G
+    chordpro: |-
+      [G]Mocidade, [C/D]deixa o [G]mundo,
+      Com seu [G/B]mal e [Bb°]seu pe[D7/A]sar,
+      E pro[D7]cura o amor fe[Am]cundo,
+      Que Je[D7]sus quer te ofer[G]tar;
+      Aconchego [C/D]dos seus [G]braços
+      Tu te[Bm]rás con[Em]solo e a[Am]mor; Moci[C]dade, [F7/9]nos teus [G/D]passos,
+      [Em]Segue os [Am]passos [D]do Se[G]nhor!
 
-      Mocidade, a vida é bela
-      Quando em bênçãos se traduz,
-      Quando na alma um céu estrela
-      As promessas de Jesus;
-      Vê que o mundo se debate
-      Entre as ondas da paixão;
-      Mocidade, nesse embate,
-      Anuncia a salvação.
+      {soc: Coro}
+      Moci[G]dade, [C/D] ergue a ban[G]deira
+      Contra o [Bm]mundo e [Em]seus ar[Am]dis;
+      Moci[C]dade [F7/9]bra - [G/D]sileira, [Em] Com Je[Am]sus se[D]rás fe[G]liz!
+      {eoc}
 
-      Mocidade, ergue a bandeira
-      Contra o mundo e seus ardis;
-      Mocidade brasileira,
-      Com Jesus serás feliz! ( bis )
+      Moci[G]dade, a [C/D]vida é [G]bela,
+      Quando em [G/B]bênçãos [Bb°]se tra[D7/A]duz
+      Quando na [D7]alma um céu es[Am]trela,
+      As pro[D7]messas de Je[G]sus;
+      Vê que o mundo [C/D]se de[G]bate,
+      Entre as [Bm]ondas [Em]da pai[Am]xão; Moci[C]dade, [F7/9]nesse em[G/D]bate,
+      [Em]Anun[Am]cia a [D]salva[G]ção.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

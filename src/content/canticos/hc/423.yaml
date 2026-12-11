@@ -1,52 +1,54 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 423
 titulo: De Ti Preciso Mais
 versoes:
-  - chordpro: |-
-      Jesus, preciso mais de amor,
-      Reino de Deus, em meu coração;
-      Da compaixão Tu és o Senhor;
-      De Ti preciso mais.
-      De Ti preciso mais,
-      Do Teu amor veraz;
-      Sei que estás pronto pra me valer,
-      De Ti preciso mais!
+  - tom: Db
+    chordpro: |-
+      [Db]Jesus, preciso [Ab]mais de a[Db]mor,
+      [Gb]Reino de Deus, em [Db]meu cora[Ab]ção;
+      [Ab]Da compaixão [Db]Tu és o Senhor;
+      [Gb]De Ti pre[Ab]ciso [Db]mais.
+      [Gb]De Ti preciso mais,
+      [Db]Do Teu amor veraz;
+      [Eb]Sei que estás pronto [Ab]pra me valer,
+      [Db]De Ti pre[Ab]ciso [Db]mais!
 
-      Jesus, preciso mais de poder,
-      Dom do eterno Consolador;
-      És o dador que enche meu ser;
-      De Ti preciso mais!
-      De Ti preciso mais,
-      Do Teu poder veraz,
-      Da lua graça, ó vem me encher,
-      De Ti preciso mais!
+      [Db]Jesus, preciso [Ab]mais de po[Db]der,
+      [Gb]Dom do eterno [Db]Consola[Ab]dor;
+      És o dador que [Db]enche meu ser;
+      [Gb]De Ti pre[Ab]ciso [Db]mais!
+      [Gb]De Ti preciso mais,
+      [Db]Do Teu poder veraz,
+      [Eb]Da lua graça, ó [Ab]vem me encher,
+      [Db]De Ti pre[Ab]ciso [Db]mais!
 
-      Jesus, preciso mais Te imitar,
-      Com humildade e submissão;
-      Tua instrução eu quero guardar,
-      De Ti preciso mais,
-      De Ti preciso mais,
-      Da graça eficaz,
-      Sei que Tu queres ma conceder,
-      De Ti preciso mais!
+      [Db]Jesus, preciso [Ab]mais Te imi[Db]tar,
+      [Gb]Com humildade e [Db]submis[Ab]são;
+      [Ab]Tua instrução eu [Db]quero guardar,
+      [Gb]De Ti pre[Ab]ciso [Db]mais,
+      [Gb]De Ti preciso mais,
+      [Db]Da graça eficaz,
+      [Eb]Sei que Tu queres [Ab]ma conceder,
+      [Db]De Ti pre[Ab]ciso [Db]mais!
 
-      Jesus, preciso mais de ouvir
-      No meu silêncio a voz de amor,
-      Que dá vigor para eu Te servir.
-      De Ti preciso mais.
-      De Ti preciso mais.
-      A Tua voz veraz
-      No meu silêncio sempre atender,
-      De Ti preciso mais!
+      [Db]Jesus, preciso [Ab]mais de ou[Db]vir
+      [Gb]No meu silêncio a [Db]voz de a[Ab]mor,
+      [Ab]Que dá vigor para [Db]eu Te servir.
+      [Gb]De Ti pre[Ab]ciso [Db]mais.
+      [Gb]De Ti preciso mais.
+      [Db]A Tua voz veraz
+      [Eb]No meu silêncio [Ab]sempre atender,
+      [Db]De Ti pre[Ab]ciso [Db]mais!
 
-      Jesus, preciso mais comunhão.
-      Contigo estar em santo Tabor;
-      E esplendor, transfiguração;
-      De Ti preciso mais.
-      De Ti preciso mais.
-      Transformação veraz;
-      A Tua face eu quero ter,
-      De Ti preciso mais!
+      [Db]Jesus, preciso [Ab]mais comu[Db]nhão.
+      [Gb]Contigo estar em [Db]santo Ta[Ab]bor;
+      E esplendor, [Db]transfiguração;
+      [Gb]De Ti pre[Ab]ciso [Db]mais.
+      [Gb]De Ti preciso mais.
+      [Db]Transformação veraz;
+      [Eb]A Tua face eu [Ab]quero ter,
+      [Db]De Ti pre[Ab]ciso [Db]mais!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 294
 titulo: Eu Vou Com Jesus
 versoes:
-  - chordpro: |-
-      Mui triste em pecado, vagava sem luz,
-      Mas já vivo alegre, pois a Cristo achei,
-      Em todos os dias, eu canto a Jesus,
-      Eu sigo com Cristo, meu Mestre, meu Rei.
+  - tom: G
+    chordpro: |-
+      Mui [G]triste em pe[C]cado, va[D]gava sem [G]luz,
+      Mas [G]já vivo alegre, pois [A]a Cristo a[D]chei,
+      Em [D]todos os [G]dias, eu [D]canto a Je[G]sus,
+      Eu [G]sigo com Cristo, meu [D]Mestre, meu Rei.
 
       {soc: Coro}
-      Eu vou com Jesus; Aleluia!
-      Eu sigo com Cristo, o Rei;
-      Não vago Jamais, eu quero seguir
-      A Cristo Jesus, o meu Rei.
+      Eu [D]vou com Jesus; Ale[G]luia!
+      Eu [D]sigo com Cristo, o [G]Rei;
+      Não [G]vago Ja[C]mais, eu [G]quero se[C]guir
+      A [D]Cristo Jesus, o meu [G]Rei.
       {eoc}
 
-      Por anos e anos, sem Cristo, a sós,
-      Eu nunca, no mundo feliz me achei;
-      Mas já com as aves elevo a voz,
-      E canto feliz, pois eu vou como Rei.
+      Por [G]anos e [C]anos, sem [D]Cristo, a [G]sós,
+      Eu [G]nunca, no mundo fe[A]liz me a[D]chei;
+      Mas [D]já com [G]as aves e[D]levo a [G]voz,
+      E [G]canto feliz, pois eu [D]vou como Rei.
 
       {soc: Coro}
-      Eu vou com Jesus; Aleluia!
-      Eu sigo com Cristo, o Rei;
-      Não vago Jamais, eu quero seguir
-      A Cristo Jesus, o meu Rei.
+      Eu [D]vou com Jesus; Ale[G]luia!
+      Eu [D]sigo com Cristo, o [G]Rei;
+      Não [G]vago Ja[C]mais, eu [G]quero se[C]guir
+      A [D]Cristo Jesus, o meu [G]Rei.
       {eoc}
 
-      Ó alma que vivas no vala sem luz,
-      Se olhas pra cima, verás um farol;
-      Ó sobe depressa, vem já pra Jesus;
-      De Cristo, a luz brilha mais que o sol.
+      [G]Ó alma que [C]vivas no [D]vala sem [G]luz,
+      Se [G]olhas pra cima, ve[A]rás um fa[D]rol;
+      [D]Ó sobe de[G]pressa, vem [D]já pra Je[G]sus;
+      De [G]Cristo, a luz brilha [D]mais que o sol.
 
       {soc: Coro}
-      Eu vou com Jesus; Aleluia!
-      Eu sigo com Cristo, o Rei;
-      Não vago Jamais, eu quero seguir
-      A Cristo Jesus, o meu Rei.
+      Eu [D]vou com Jesus; Ale[G]luia!
+      Eu [D]sigo com Cristo, o [G]Rei;
+      Não [G]vago Ja[C]mais, eu [G]quero se[C]guir
+      A [D]Cristo Jesus, o meu [G]Rei.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

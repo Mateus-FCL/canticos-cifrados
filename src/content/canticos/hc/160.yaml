@@ -1,63 +1,65 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 160
 titulo: Deus Nos Quis Salvar
 versoes:
-  - chordpro: |-
-      Irmãos, unidos, vamos publicar
-      Que Deus nos quis salvar,
-      Que Deus nos quis salvar,
-      Com o precioso sangue de Jesus,
-      Vertido lá na cruz.
+  - tom: Ab
+    chordpro: |-
+      Ir[Ab]mãos, unidos, [Db]vamos publi[Ab]car
+      Que [Eb]Deus nos quis salvar,
+      Que [Ab]Deus nos quis salvar,
+      Com [Ab]o precioso [Db]sangue de Je[Ab]sus,
+      Ver[Db]tido [Eb]lá na [Ab]cruz.
 
       {soc: Coro}
-      Que Deus nos quis salvar,
-      Que Deus nos quis salvar,
-      Co’o sangue do Senhor Jesus;
+      Que [Eb]Deus nos quis salvar,
+      Que [Ab]Deus nos quis salvar,
+      Co’o [Bb]sangue do Senhor Je[Eb]sus;
       Ó irmãos, devemos avançar,
-      Olhando para a cruz
+      O[Db]lhando [Eb]para a [Ab]cruz
       {eoc}
 
-      Irmãos, ao mundo vamos proclamar
-      Que Deus nos quis salvar.
-      Que Deus nos quis salvar.
-      E que, mui breve, há de vir Jesus,
-      Em gloriosa luz.
+      Ir[Ab]mãos, ao mundo [Db]vamos procla[Ab]mar
+      Que [Eb]Deus nos quis salvar.
+      Que [Ab]Deus nos quis salvar.
+      E [Ab]que, mui breve, [Db]há de vir Je[Ab]sus,
+      Em [Db]glo[Eb]riosa [Ab]luz.
 
       {soc: Coro}
-      Que Deus nos quis salvar,
-      Que Deus nos quis salvar,
-      Co’o sangue do Senhor Jesus;
+      Que [Eb]Deus nos quis salvar,
+      Que [Ab]Deus nos quis salvar,
+      Co’o [Bb]sangue do Senhor Je[Eb]sus;
       Ó irmãos, devemos avançar,
-      Olhando para a cruz
+      O[Db]lhando [Eb]para a [Ab]cruz
       {eoc}
 
-      Na sã Palavra fomos encontrar
-      Que Deus nos quis salvar,
-      Que Deus nos quis salvar,
-      E que no céu veremos o Senhor,
-      Repletos de amor!
+      Na [Ab]sã Palavra [Db]fomos encon[Ab]trar
+      Que [Eb]Deus nos quis salvar,
+      Que [Ab]Deus nos quis salvar,
+      E [Ab]que no céu ve[Db]remos o Se[Ab]nhor,
+      Re[Db]pletos [Eb]de a[Ab]mor!
 
       {soc: Coro}
-      Que Deus nos quis salvar,
-      Que Deus nos quis salvar,
-      Co’o sangue do Senhor Jesus;
+      Que [Eb]Deus nos quis salvar,
+      Que [Ab]Deus nos quis salvar,
+      Co’o [Bb]sangue do Senhor Je[Eb]sus;
       Ó irmãos, devemos avançar,
-      Olhando para a cruz
+      O[Db]lhando [Eb]para a [Ab]cruz
       {eoc}
 
-      Alegres, sempre temos que cantar:
-      Que Deus nos quis salvar,
-      Que Deus nos quis salvar.
-      Por Sua graça, pelo Seu amor,
-      Louvemos ao Senhor!
+      A[Ab]legres, sempre [Db]temos que can[Ab]tar:
+      Que [Eb]Deus nos quis salvar,
+      Que [Ab]Deus nos quis salvar.
+      Por [Ab]Sua graça, [Db]pelo Seu a[Ab]mor,
+      Lou[Db]vemos [Eb]ao Se[Ab]nhor!
 
       {soc: Coro}
-      Que Deus nos quis salvar,
-      Que Deus nos quis salvar,
-      Co’o sangue do Senhor Jesus;
+      Que [Eb]Deus nos quis salvar,
+      Que [Ab]Deus nos quis salvar,
+      Co’o [Bb]sangue do Senhor Je[Eb]sus;
       Ó irmãos, devemos avançar,
-      Olhando para a cruz
+      O[Db]lhando [Eb]para a [Ab]cruz
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

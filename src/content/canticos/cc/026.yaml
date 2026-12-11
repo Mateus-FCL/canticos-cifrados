@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 26
 titulo: Rei Excelso
@@ -6,21 +6,27 @@ pessoas:
   - George Frederick Haendel (1685-1759)
   - Isaac Watts (1674-1748)
 versoes:
-  - chordpro: |-
-      Cantai que o Salvador chegou; acolha a terra o Rei!
-      Leais nações, a Ele só, contentes vos rendei,
-      Contentes vos rendei; oh sim, contentes vos rendei!
+  - tom: D
+    chordpro: |-
+      [D]Can[A7]tai que o [D]Sal[G]va[D/A]dor [A7]che[D]gou!
+      A[G]colha a [A7]terra o [D]Rei! Le[G/B]ais na[D]ções, a [G/B]Ele [D]só,
+      Con[D]tentes [A7]vos ren[D]dei; Con[A7]tentes vos rendei;
+      Oh, [D]sim, [G]con[D]ten[G]tes [D/A]vos [A7]ren[D]dei!
 
-      Ao mundo o gozo proclamai, do reino de Jesus!
-      Ó terra e mar, e céus cantai, a resplendente luz,
-      A resplendente luz; a grande e resplendente luz!
+      [D]Ao [A7]mundo o [D]go[G]zo [D/A]pro[A7]cla[D]mai,
+      Do [G]reino [A7]de Je[D]sus! [G/B]Ó terra e [D]mar e [G/B]céus can[D]tai
+      A [D]resplen[A7]dente [D]luz! A [A7]resplendente luz!
+      A [D]gran[G] - de e [D]res[G]plen[D/A]den[A7]te [D]luz.
 
-      Pecados, dores, morte já, vencidos dEle são,
-      A paz Jesus concederá; em régia profusão,
-      Em régia profusão; oh sim em régia profusão.
+      [D]Pe[A7]cados, [D]do[G]res, [D/A]mor[A7]te [D]já
+      Ven[G]cidos [A7]dele [D]são; A [G/B]paz Je[D]sus con[G/B]cede[D]rá
+      Em [D]régia pro[A7]fu[D]são! Em [A7]régia profusão!
+      Oh! [D]sim, [G]em [D]ré[G]gia [D/A]pro[A7]fu[D]são.
 
-      Verdade e amor são Sua lei, os povos acharão,
-      Que é justo e bom, o excelso Rei, e Lhe obedecerão,
-      E Lhe obedecerão; sim todos Lhe obedecerão!
+      [D]Ver[A7]dade e a[D]mor [G]são [D/A]su[A7]a [D]lei;
+      Os [G]povos [A7]acha[D]rão, Que é justo e bom o ex[G/B]celso [D]Rei,
+      E lhe [D]obe[A7]de[D]cerão! E lhe [A7]obedecerão
+      Sim, [D]to[G] - dos lhe [D]o [G]be[D/A]de[A7]ce[D]rão.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

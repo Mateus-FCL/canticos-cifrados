@@ -1,47 +1,49 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 493
 titulo: Ao Pai Voltai
 versoes:
-  - chordpro: |-
-      Ao Pai voltai, vós que chorais,
-      Voltai ao lar paterno;
-      Pois lá Jesus, em santa luz,
-      Vos dá um gozo eterno!
+  - tom: G
+    chordpro: |-
+      Ao [G]Pai voltai, vós [C]que chorais,
+      Vol[G]tai ao lar pa[D]terno;
+      Pois [G]lá Jesus, em [C]santa luz,
+      Vos [D]dá um gozo eter[G]no!
 
       {soc: Coro}
-      Ao Pai voltai, voltai ao lar eterno;
-      A Deus tomai, ao vosso lar paterno.
+      Ao [G]Pai voltai, vol[D]tai ao lar e[G]terno;
+      A [G]Deus tomai, ao [D]vosso lar pater[G]no.
       {eoc}
 
-      O Pai está ansioso lá,
-      Pois quer vos ver a salvo;
-      Tereis então a salvação
-      Se Cristo for o alvo!
+      O [G]Pai está an[C]sioso lá,
+      Pois [G]quer vos ver a [D]salvo;
+      Te[G]reis então a [C]salvação
+      Se [D]Cristo for o al[G]vo!
 
       {soc: Coro}
-      Ao Pai voltai, voltai ao lar eterno;
-      A Deus tomai, ao vosso lar paterno.
+      Ao [G]Pai voltai, vol[D]tai ao lar e[G]terno;
+      A [G]Deus tomai, ao [D]vosso lar pater[G]no.
       {eoc}
 
-      O mal deixai e regressei
-      Pra o lar do Pai glorioso,
-      Então, assim, sereis enfim
-      Pra sempre mui ditoso.
+      O [G]mal deixai e [C]regressei
+      Pra o [G]lar do Pai glo[D]rioso,
+      En[G]tão, assim, se[C]reis enfim
+      Pra [D]sempre mui dito[G]so.
 
       {soc: Coro}
-      Ao Pai voltai, voltai ao lar eterno;
-      A Deus tomai, ao vosso lar paterno.
+      Ao [G]Pai voltai, vol[D]tai ao lar e[G]terno;
+      A [G]Deus tomai, ao [D]vosso lar pater[G]no.
       {eoc}
 
-      Não recuseis, mas escolhei
-      A Cristo, o vero trilho;
-      Voltai ao lar, pra lá morar,
-      Com Deus e com Seu Filho.
+      Não [G]recuseis, mas [C]escolhei
+      A [G]Cristo, o vero [D]trilho;
+      Vol[G]tai ao lar, pra [C]lá morar,
+      Com [D]Deus e com Seu Fi[G]lho.
 
       {soc: Coro}
-      Ao Pai voltai, voltai ao lar eterno;
-      A Deus tomai, ao vosso lar paterno.
+      Ao [G]Pai voltai, vol[D]tai ao lar e[G]terno;
+      A [G]Deus tomai, ao [D]vosso lar pater[G]no.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

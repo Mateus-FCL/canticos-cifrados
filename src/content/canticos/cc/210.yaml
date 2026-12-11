@@ -1,5 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
-# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 210
 titulo: Cristo Te Chama
@@ -7,22 +6,32 @@ pessoas:
   - George Coles Stebbins (1846-1945)
   - Fanny Jane Crosby (1820-1915)
 versoes:
-  - chordpro: |-
-      Cristo te chama com mui terno amor, ó pecador vem atender!
-      DEle não fujas com fútil temor, vem a Jesus te render.
-      Ó pecador, eis O Senhor,
-      Vem, atende com fé a chamada de amor
-      Cristo te chama prá vir descansar, ó pecador vem atender!
-      Teu grande peso te quer minorar, vem a Jesus te render.
-      Ó pecador, eis O Senhor,
-      Vem, atende com fé a chamada de amor
-      Cristo deseja pois te perdoar, ó pecador vem atender!
-      Tudo Ele fez para te resgatar, vem a Jesus te render.
-      Ó pecador, eis O Senhor,
-      Vem, atende com fé a chamada de amor
-      Cristo de novo se põe a chamar, ó pecador vem atender!
-      Corre depressa sim vem te entregar, nada te deve deter.
-      Ó pecador, eis O Senhor,
-      Vem, atende com fé a chamada de amor
+  - tom: C
+    chordpro: |-
+      [C]Cristo te chama com [F/G]mui terno a[C]mor;
+      [C/E]Ó [G7/D]peca[G7]dor, vem aten[C]der!
+      [C]Dele não fujas com [F/G]fútil te[C]mor;
+      [G/D]Vem a Je[D7]sus te ren[G]der! [G7]
+
+      {soc: Coro}
+      [C]Ó [C/E]peca[G7/D]dor, [G7]eis o Se[C]nhor!
+      Vem, a[C7]ten - [F]de com [F#°]fé a [C/G]chamada [G7]de a[C]mor!
+      {eoc}
+
+      [C]Cristo te chama pra [F/G]vir descan[C]sar;
+      [C/E]Ó [G7/D]peca[G7]dor, vem aten[C]der!
+      [C]Teu grande peso te [F/G]quer mino[C]rar;
+      [G/D]Vem a Je[D7]sus te ren[G]der! [G7]
+
+      [C]Cristo deseja, pois, [F/G]te perdo[C]ar;
+      [C/E]Ó [G7/D]peca[G7]dor, vem aten[C]der!
+      [C]Tudo ele fêz para [F/G]te resga[C]tar;
+      [G/D]Vem a Je[D7]sus te ren[G]der! [G7]
+
+      [C]Cristo de novo se [F/G]põe a cha[C]mar;
+      [C/E]Ó [G7/D]peca[G7]dor, vem aten[C]der!
+      [C]Corre depressa, sim, [F/G]vem te entre[C]gar,
+      [G/D]Nada te [D7]deve de[G]ter! [G7]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 515
 titulo: Se Cristo Comigo Vai
 versoes:
-  - chordpro: |-
-      Se, pelos vales, eu peregrino vou andar
-      Ou na luz gloriosa de Cristo habitar,
-      Irei com meu Senhor pra onde Ele for.
-      Confiando na graça de meu Salvador.
+  - tom: C
+    chordpro: |-
+      Se, [C]pelos vales, eu pere[F]grino vou an[C]dar
+      Ou [C]na luz gloriosa de [D]Cristo habi[G]tar,
+      I[G]rei com meu Senhor pra [C]onde Ele for.
+      Con[F]fiando na [C]graça de [G]meu Salva[C]dor.
 
       {soc: Coro}
-      Se Cristo comigo vai, eu irei
-      E não temerei, com gozo irei; comigo vai;
-      E grato servir a Jesus, levar a cruz;
-      Se Cristo comigo vai, eu irei.
+      Se [C]Cristo comigo vai, eu i[G]rei
+      E [G]não temerei, com gozo irei; comigo [C]vai;
+      E [C]grato servir a Jesus, levar a [F]cruz;
+      Se [F]Cristo comigo [C]vai, [G]eu i[C]rei.
       {eoc}
 
-      Se lá para o deserto Jesus me quer mandar;
-      Levando boas novas de salvação sem par;
-      Eu lidarei, então, com paz no coração.
-      A Cristo seguindo, sem mais dilação.
+      Se [C]lá para o deserto Je[F]sus me quer man[C]dar;
+      Le[C]vando boas novas de [D]salvação sem [G]par;
+      Eu [G]lidarei, então, com [C]paz no coração.
+      A [F]Cristo se[C]guindo, sem [G]mais dila[C]ção.
 
       {soc: Coro}
-      Se Cristo comigo vai, eu irei
-      E não temerei, com gozo irei; comigo vai;
-      E grato servir a Jesus, levar a cruz;
-      Se Cristo comigo vai, eu irei.
+      Se [C]Cristo comigo vai, eu i[G]rei
+      E [G]não temerei, com gozo irei; comigo [C]vai;
+      E [C]grato servir a Jesus, levar a [F]cruz;
+      Se [F]Cristo comigo [C]vai, [G]eu i[C]rei.
       {eoc}
 
-      Será a minha sorte a dura cruz levar,
-      Sua graça e Seu poder, quero sempre aqui contar.
-      Contente com Jesus, levando a minha cruz.
-      Eu falo de Cristo que é minha luz.
+      Se[C]rá a minha sorte a [F]dura cruz le[C]var,
+      Sua [C]graça e Seu poder, quero [D]sempre aqui con[G]tar.
+      Con[G]tente com Jesus, le[C]vando a minha cruz.
+      Eu [F]falo de [C]Cristo [G]que é minha [C]luz.
 
       {soc: Coro}
-      Se Cristo comigo vai, eu irei
-      E não temerei, com gozo irei; comigo vai;
-      E grato servir a Jesus, levar a cruz;
-      Se Cristo comigo vai, eu irei.
+      Se [C]Cristo comigo vai, eu i[G]rei
+      E [G]não temerei, com gozo irei; comigo [C]vai;
+      E [C]grato servir a Jesus, levar a [F]cruz;
+      Se [F]Cristo comigo [C]vai, [G]eu i[C]rei.
       {eoc}
 
-      Ao Salvador Jesus eu desejo obedecer,
-      Pois na Sua Palavra encontro o meu saber;
-      Fiel a Deus serei, o mundo vencerei,
-      Jesus vai comigo, não mais temerei.
+      Ao [C]Salvador Jesus eu de[F]sejo obede[C]cer,
+      Pois [C]na Sua Palavra en[D]contro o meu sa[G]ber;
+      [G]Fiel a Deus serei, o [C]mundo vencerei,
+      Je[F]sus vai co[C]migo, não [G]mais teme[C]rei.
 
       {soc: Coro}
-      Se Cristo comigo vai, eu irei
-      E não temerei, com gozo irei; comigo vai;
-      E grato servir a Jesus, levar a cruz;
-      Se Cristo comigo vai, eu irei.
+      Se [C]Cristo comigo vai, eu i[G]rei
+      E [G]não temerei, com gozo irei; comigo [C]vai;
+      E [C]grato servir a Jesus, levar a [F]cruz;
+      Se [F]Cristo comigo [C]vai, [G]eu i[C]rei.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

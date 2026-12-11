@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 511
 titulo: Glorioso Deus
 versoes:
-  - chordpro: |-
-      Glorioso Deus, que está no céu,
-      Conselheiro é contra o revés.
-      Se aqui trevas há, m'iluminará;
-      Na tribulação, nEle os crentes firmados estão.
+  - tom: D
+    chordpro: |-
+      [D]Glorioso [A]Deus, que está no [D]céu,
+      [G]Conselheiro [D]é [E]contra o re[A]vés.
+      [D]Se aqui trevas [A]há, m'ilumina[D]rá;
+      [G]Na tribula[D]ção, nEle os crentes fir[A]mados es[D]tão.
 
       {soc: Coro}
-      Oh! Quão bom é nosso Deus!
-      Tudo preparou p’ra os Seus,
+      Oh! Quão [D]bom é nosso [G]Deus!
+      Tudo [A]preparou p’ra os [D]Seus,
       Que por Ele, chegarão,
-      Satisfeitos à Sua mansão.
+      Satis[A]feitos à Sua man[D]são.
       {eoc}
 
-      Vindo a morte dar golpe em meu lar,
-      Então, eu bem sei, onde acharei,
-      Paz que satisfaz, pois Jesus me traz
-      O que me é mister e o que me possa aqui conter.
+      [D]Vindo a morte [A]dar golpe em meu [D]lar,
+      [G]Então, eu bem [D]sei, [E]onde acha[A]rei,
+      [D]Paz que satis[A]faz, pois Jesus me [D]traz
+      [G]O que me é mis[D]ter e o que me possa a[A]qui con[D]ter.
 
       {soc: Coro}
-      Oh! Quão bom é nosso Deus!
-      Tudo preparou p’ra os Seus,
+      Oh! Quão [D]bom é nosso [G]Deus!
+      Tudo [A]preparou p’ra os [D]Seus,
       Que por Ele, chegarão,
-      Satisfeitos à Sua mansão.
+      Satis[A]feitos à Sua man[D]são.
       {eoc}
 
-      Longe do meu lar, sinto eu pesar,
-      Mas o bom Jesus dá-me Sua luz.
-      E minh'alma diz: "'Stás em mim feliz,
-      ‘Stou contigo aqui", estarás, sim, comigo ali.
+      [D]Longe do meu [A]lar, sinto eu pe[D]sar,
+      [G]Mas o bom Je[D]sus [E]dá-me Sua [A]luz.
+      [D]E minh'alma [A]diz: "'Stás em mim fe[D]liz,
+      ‘S[G]tou contigo a[D]qui", estarás, sim, co[A]migo a[D]li.
 
       {soc: Coro}
-      Oh! Quão bom é nosso Deus!
-      Tudo preparou p’ra os Seus,
+      Oh! Quão [D]bom é nosso [G]Deus!
+      Tudo [A]preparou p’ra os [D]Seus,
       Que por Ele, chegarão,
-      Satisfeitos à Sua mansão.
+      Satis[A]feitos à Sua man[D]são.
       {eoc}
 
-      Peregrino sou, mas em breve estarei
-      Onde ficarei sempre com Sua grei;
-      Lá hei de gozar Seu amor sem par;
-      Grato cantarei aleluias ao grande Rei.
+      [D]Peregrino [A]sou, mas em breve esta[D]rei
+      [G]Onde fica[D][E]rei sempre com Sua [A]grei;
+      [D]Lá hei de go[A]zar Seu amor sem [D]par;
+      [G]Grato canta[D]rei aleluias ao [A]grande [D]Rei.
 
       {soc: Coro}
-      Oh! Quão bom é nosso Deus!
-      Tudo preparou p’ra os Seus,
+      Oh! Quão [D]bom é nosso [G]Deus!
+      Tudo [A]preparou p’ra os [D]Seus,
       Que por Ele, chegarão,
-      Satisfeitos à Sua mansão.
+      Satis[A]feitos à Sua man[D]são.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 489
 titulo: Céu pra Mim
@@ -6,29 +6,43 @@ pessoas:
   - James McGranahan (1840-1907)
   - Pilip Paul Bliss (1838-1876)
 versoes:
-  - chordpro: |-
-      Não sei quando Cristo Jesus há de vir,
-      E nem qual o dia em que eu hei de partir;
-      Mas eu sei que notando o Seu rosto luzir,
-      Será grande glória prá mim!
-      Será grande glória prá mim, Será grande glória prá mim!
-      Mas eu sei que notando o Seu rosto luzir,
-      Será grande glória prá mim!
+  - tom: Bb
+    chordpro: |-
+      [Bb]Não sei quando [Bb/D]Cristo Je[Eb]sus há de [Bb]vir,
+      [F7]E nem qual o dia em que eu [Eb/Bb]hei de par[Bb]tir;
+      [Bb]Mas eu sei que, notando o seu [Bb/D]rosto lu[Eb]zir,
+      [C/E]Será grande glória pra [F]mim![F7]
 
-      O canto dos anjos ainda não sei,
-      Nem que sinfonias eu lá ouvirei;
-      Mas eu sei que o falar de Jesus o meu Rei,
-      Será sinfonia prá mim!
-      Será sinfonia prá mim, Será sinfonia prá mim!
-      Mas eu sei que o falar de Jesus o meu Rei,
-      Será sinfornia prá mim!
+      {soc: Coro}
+      [Bb]Será grande [Bb/D]glória pra [Eb]mim![Bb/D]
+      [C7]Será grande glória pra [F]mim![F7]
+      [Eb/F]Mas eu sei que, no[Bb]tando o seu [Bb7]rosto lu[Eb]zir,
+      [Bb/F]Será grande [F7]glória pra [Bb]mim!
+      {eoc}
 
-      Não sei que morada Jesus me vai dar,
-      E nem qual o nome que eu hei de ganhar;
-      Mas eu sei que o benvindo dEle hei de escutar,
-      Só isso será céu prá mim!
-      Só isso será céu prá mim, Só isso será céu prá mim!
-      Mas eu sei que o benvindo dEle hei de escutar,
-      Só isso será céu prá mim!
+      [Bb]O [Bb/D]canto dos [Eb]anjos a[Bb]inda não sei,
+      [F7]Nem que sinfonias eu [Eb/Bb]lá ouvi[Bb]rei;
+      [Bb]Mas eu sei que o falar de Je[Bb/D]sus, o meu [Eb]Rei,
+      [C/E]Será sinfonia pra [F]mim![F7]
+
+      {soc: Coro}
+      [Bb]Será sinfo[Bb/D]nia pra [Eb]mim![Bb/D]
+      [C7]Será sinfonia pra [F]mim![F7]
+      [Eb/F]Mas eu sei que o fa[Bb]lar de Je[Bb7]sus, o meu [Eb]Rei,
+      [Bb/F]Será sinfo[F7]nia pra [Bb]mim!
+      {eoc}
+
+      [Bb]Não sei que mo[Bb/D]rada Je[Eb]sus me vai [Bb]dar,
+      [F7]E nem qual o nome que eu [Eb/Bb]hei de ga[Bb]nhar;
+      Mas eu [Bb]sei que o “bem-[Bb/D]vindo” Dele hei de escu[Eb]tar!
+      [C/E]Só isso será céu pra [F]mim![F7]
+
+      {soc: Coro}
+      [Bb]Só isso se[Bb/D]rá céu pra [Eb]mim![Bb/D]
+      [C7]Só isso será céu pra [F]mim![F7]
+      [Eb/F]Mas eu sei que o “bem-[Bb]vindo” Dele [Bb7]hei de escu[Eb]tar!
+      [Bb/F]Só isso se[F7]rá céu pra [Bb]mim!
+      {eoc}
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

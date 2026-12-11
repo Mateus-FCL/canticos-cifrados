@@ -1,32 +1,39 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 150
 titulo: Pai Nosso
 versoes:
-  - chordpro: |-
-      Nosso Pai, que estás nos céus,
-      Que és rodeado de esplendor,
-      Nome teu santificar
-      Vimos com ardente amor (bis)
+  - tom: G
+    chordpro: |-
+      [G]Nosso Pai, que es[D7]tás nos [G]céus,
+      [G/B]Que [Em]és [C7M]rode[Am]ado de [G/D]es-[D]plen-[G]dor,
+      [G]Nome [D]teu san[Am]ti - [D7]fi - [G4]car, [G]
+      [G/B]Vimos [C]com [G/B]ar - [Am]den - [G]te a[D4]mor. [D]
+      [G]Vimos [G/B]com [C]ar - [G/D]dente [D]a - [G]mor.
 
-      O teu reino venha a nós;
-      Nele brilha a luz sem véu;
-      Seja feito o teu querer
-      Tanto aqui como é no céu (bis)
+      [G]O teu reino [D7]venha a [G]nós;
+      [G/B]Ne - [Em]le [C7M]brilha [Am]a [G/D]luz [D]sem [G]véu;
+      [G]Seja [D]feito o [Am]teu [D7]que-[G4]rer [G]
+      [G/B]Tanto a[C]qui [G/B]como [Am]é [G]no [D4]céu. [D]
+      [G]Tanto a[G/B]qui [C]como [G/D]é [D]no [G]céu.
 
-      Cada dia o nosso pão,
-      Que a nós todos dá vigor,
-      Dá-nos hoje, nosso Deus,
-      Pelo teu benigno amor. (bis)
+      [G]Cada dia o [D7]nosso [G]pão,
+      [G/B]Que [Em]a [C7M]nós [Am]todos [G/D]dá [D]vi-[G]gor,
+      [G]Dá-nos [D]hoje, [Am]nos - [D7]so [G4]Deus, [G]
+      [G/B]Pelo [C]teu [G/B]be - [Am]nigno [G]a - [D4]mor. [D]
+      [G]Pelo [G/B]teu [C]be-[G/D]nigno [D]a-[G]mor.
 
-      Vem, Senhor, nos perdoar
-      Como nós, com todo amor,
-      Desejamos desculpar
-      Nosso devedor maior.
+      [G]Vem, Senhor, nos [D7]perdo[G]ar,
+      [G/B]Co - [Em]mo [C7M]nós, [Am]com [G/D]todo [D]a-[G]mor,
+      [G]Dese[D]jamos [Am]des-[D7]cul-[G4]par [G]
+      [G/B]Nosso [C]de - [G/B]ve - [Am]dor [G]mai - [D4]or. [D]
+      [G]Nosso [G/B]de-[C]ve-[G/D]dor [D]mai-[G]or.
 
-      No furor da tentação,
-      Que nos pode ser fatal,
-      Não nos deixes, pois, cair.
-      Livra-nos de todo mal. (bis)
+      [G]No furor da [D7]tenta[G]ção,
+      [G/B]Que [Em]nos [C7M]po - [Am]de [G/D]ser [D]fa-[G]tal,
+      [G]Não nos [D]deixe, [Am]pois, [D7]ca - [G4]ir. [G]
+      [G/B]Livra-[C]nos [G/B]de [Am]to - [G]do [D4]mal. [D]
+      [G]Livra-[G/B]nos [C]de [G/D]to - [D]do [G]mal.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

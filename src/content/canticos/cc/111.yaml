@@ -1,33 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 111
 titulo: Não Tardará
 versoes:
-  - chordpro: |-
-      Cristo do céu em breve virá
-      Ele afirmou-nos, e não tardará;
-      Oh, que alegria, que glória será,
-      Quando Jesus regressar!
+  - tom: Bb
+    chordpro: |-
+      [Bb]Cristo do céu em [F7]breve vi[Bb]rá,
+      [Bb]Ele afirmou-nos, e não [C7]tarda[F7]rá;
+      [Bb]Oh, que ale[Eb]gria, que [Bb]glória se[Gm]rá,
+      [F7]Quando Jesus regres[Bb]sar!
 
-      {c: Coro}
-      Cristo não tarda, não tarda a voltar;
-      Cristo não tarda a voltar!
-      Oh, que alegria, que glória será,
-      Quando Jesus regressar!
+      {soc: Coro}
+      [Eb]Cristo não [Eb/Db]tarda, não [Bb/D]tarda a voltar;
+      [Bb]Cristo não [Gm]tarda a vol[F7]tar!
+      [Bb]Oh, que alegria, que [Bb7]glória se[Eb]rá,
+      [Cm]Quando Je[F7]sus regres[Bb]sar!
+      {eoc}
 
-      Em breve os montes ressurgirão;
-      Todos os crentes, oh, se encontrarão!
-      Juntos, alegres, ao céu subirão!
-      Quando Jesus regressar!
+      [Bb]Em breve os mortos [F7]ressurgi[Bb]rão;
+      [Bb]Todos os crentes, oh, se en[C7]contra[F7]rão;
+      [Bb]Juntos, a[Eb]legres, ao [Bb]céu subi[Gm]rão!
+      [F7]Quando Jesus regres[Bb]sar!
 
-      Breve esta terra gozará paz;
-      Preso, encerrado será satanás!
-      Tudo o que é vil deixaremos atrás,
-      Quando Jesus regressar!
+      [Bb]Breve esta terra go[F7]zará [Bb]paz;
+      [Bb]Preso, encerrado se[C7]rá Sa[F7]tanás!
+      [Bb]Tudo que é [Eb]vil deixa[Bb]remos a[Gm]trás,
+      [F7]Quando Jesus regres[Bb]sar!
 
-      Cristo não tarda, não tarda em vir,
-      Quando será, no glorioso porvir?
-      Oh, que alegria teremos em ir,
-      Quando Jesus regressar!
+      [Bb]Cristo não tarda, [F7]não tarda em [Bb]vir.
+      [Bb]Quando será, no glo[C7]rioso por[F7]vir?
+      [Bb]Oh, que ale[Eb]gria te[Bb]remos em [Gm]ir,
+      [F7]Quando Jesus regres[Bb]sar!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

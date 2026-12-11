@@ -1,47 +1,49 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 457
 titulo: O Festim de Glória
 versoes:
-  - chordpro: |-
-      Oh! Que festim de glória para nós há de ser!
-      Quando tiver nas nuvens, Cristo de aparecer.
+  - tom: F
+    chordpro: |-
+      [F]Oh! Que festim de [C]gló[F]ria [D]para nós há de [Gm]ser!
+      [C]Quando tiver nas [E]nu[Am]vens, [Bb]Cristo de apare[C]cer.
 
       {soc: Coro}
-      Oh! Nesse evento mui feliz
-      e de prazer também,
-      Eu hei de ver meu bom Jesus,
-      fonte de todo bem.
+      [F]Oh! Nesse evento mui feliz
+      [D]e de prazer tam[Gm]bém,
+      [C]Eu hei de ver meu [F]bom Jesus,
+      [C]fonte de todo [F]bem.
       {eoc}
 
-      Nesse glorioso dia, o corpo meu mortal,
-      Será como o de anjos, no lar celestial.
+      [F]Nesse glorioso [C][F][D]dia, o corpo meu mor[Gm]tal,
+      [C]Será como o de an[E][Am]jos, [Bb]no lar celes[C]tial.
 
       {soc: Coro}
-      Oh! Nesse evento mui feliz
-      e de prazer também,
-      Eu hei de ver meu bom Jesus,
-      fonte de todo bem.
+      [F]Oh! Nesse evento mui feliz
+      [D]e de prazer tam[Gm]bém,
+      [C]Eu hei de ver meu [F]bom Jesus,
+      [C]fonte de todo [F]bem.
       {eoc}
 
-      Oh! Que ditosa vinda, a do meu Salvador!
-      Eu O estou esperando, mui firme em Seu amor!
+      [F]Oh! Que ditosa [C]vin[F]da, [D]a do meu Salva[Gm]dor!
+      [C]Eu O estou espe[E]ran[Am]do, [Bb]mui firme em Seu a[C]mor!
 
       {soc: Coro}
-      Oh! Nesse evento mui feliz
-      e de prazer também,
-      Eu hei de ver meu bom Jesus,
-      fonte de todo bem.
+      [F]Oh! Nesse evento mui feliz
+      [D]e de prazer tam[Gm]bém,
+      [C]Eu hei de ver meu [F]bom Jesus,
+      [C]fonte de todo [F]bem.
       {eoc}
 
-      Ó Cristo, apressa o dia em que hás de voltar!
-      Para ver Tua face eu ‘stou a esperar.
+      [F]Ó Cristo, apressa o [C][F]dia [D]em que hás de vol[Gm]tar!
+      [C]Para ver Tua [E]fa[Am]ce [Bb]eu ‘stou a espe[C]rar.
 
       {soc: Coro}
-      Oh! Nesse evento mui feliz
-      e de prazer também,
-      Eu hei de ver meu bom Jesus,
-      fonte de todo bem.
+      [F]Oh! Nesse evento mui feliz
+      [D]e de prazer tam[Gm]bém,
+      [C]Eu hei de ver meu [F]bom Jesus,
+      [C]fonte de todo [F]bem.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

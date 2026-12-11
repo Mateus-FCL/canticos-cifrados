@@ -1,52 +1,54 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 168
 titulo: Meus Irmãos, Nos Jubilemos
 versoes:
-  - chordpro: |-
-      Meus irmãos, nos jubilemos
-      Em Jesus, o Rei da glória,
-      Nesta fé que recebemos,
-      Nesta paz, que dá vitória,
-      No Consolador divino,
-      Que aviva a memória,
-      E em nós entoa hinos a Jesus.
+  - tom: G
+    chordpro: |-
+      [G]Meus irmãos, nos jubi[D]lemos
+      [D]Em Jesus, o Rei da [G]glória,
+      [Em]Nesta fé que rece[C]be[G]mos,
+      [D]Nesta paz, que dá vitória,
+      [G]No Consolador di[D]vino,
+      [D]Que aviva a me[G]mória,
+      [Em]E em nós entoa [C]hinos [D]a Je[G]sus.
 
       {soc: Coro}
       Meus Irmãos, nos jubilemos
-      Em Jesus, por Sua bênção;
-      Pois, assim, nós sempre temos
+      [D]Em Jesus, por Sua [G]bênção;
+      [G]Pois, as[C]sim, nós sem[G]pre [E]temos
       Salvação.
       {eoc}
 
       Meus irmãos, nós congregados,
       Entoemos nosso canto
-      Ao Senhor, o nosso amado,
-      Ao bom Deus, perfeito e santo;
-      No seu gozo jubilemos,
-      E secar-se-á o pranto;
-      Em espírito adoremos a Jesus.
+      [Em]Ao Senhor, o nosso a[C]ma[G]do,
+      [D]Ao bom Deus, perfeito e santo;
+      [G]No seu gozo jubi[D]lemos,
+      [D]E secar-se-á o [G]pranto;
+      [Em]Em espírito ado[C]remos [D]a Je[G]sus.
 
       {soc: Coro}
       Meus Irmãos, nos jubilemos
-      Em Jesus, por Sua bênção;
-      Pois, assim, nós sempre temos
+      [D]Em Jesus, por Sua [G]bênção;
+      [G]Pois, as[C]sim, nós sem[G]pre [E]temos
       Salvação.
       {eoc}
 
-      Meus irmãos, em Cristo somos
-      Pelo Espírito gerados,
-      E pra sermos santos, fomos
-      Por Jesus já resgatados;
-      Pela fé, nós desfrutamos
-      Liberdade do pecado,
-      E também, nos alegramos em Jesus.
+      [G]Meus irmãos, em Cristo [D]somos
+      [D]Pelo Espírito ge[G]rados,
+      [Em]E pra sermos santos, [C]fo[G]mos
+      [D]Por Jesus já resgatados;
+      [G]Pela fé, nós desfru[D]tamos
+      [D]Liberdade do pe[G]cado,
+      [Em]E também, nos ale[C]gramos [D]em Je[G]sus.
 
       {soc: Coro}
       Meus Irmãos, nos jubilemos
-      Em Jesus, por Sua bênção;
-      Pois, assim, nós sempre temos
+      [D]Em Jesus, por Sua [G]bênção;
+      [G]Pois, as[C]sim, nós sem[G]pre [E]temos
       Salvação.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

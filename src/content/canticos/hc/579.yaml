@@ -1,22 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 579
 titulo: Porque te Afliges?
 versoes:
-  - chordpro: |-
-      Oh! por que te afliges, pobre coração?
-      Pois o teu Jesus quer dar consolação.
+  - tom: Eb
+    chordpro: |-
+      [Eb]Oh! por [Bb]que te a[Eb]fli[Bb]ges, pobre coração?
+      [Eb]Pois o [C]teu Je[Bb]sus [Eb]quer [F]dar conso[Bb]lação.
       São demais as cargas? É cruel a dor?
       Olha para o céu e vê teu lar de amor.
 
-      Pesa na consciência teu pecado vil?
-      Olha para a cruz, Jesus é tão gentil!
-      Seu precioso sangue Ele já verteu
-      Para dar perdão e abrir caminho ao céu.
+      [Eb]Pe[Bb]sa na cons[Eb]ciência [Bb]teu pecado vil?
+      [Eb]Olha [C]para a [Bb]cruz, [Eb]Je[F]sus é tão gen[Bb]til!
+      [Bb]Seu precioso san[Ab]gue Ele [Eb]já ver[Bb]teu
+      [Eb]Para dar per[Ab]dão e a[Bb]brir caminho ao [Eb]céu.
 
-      Quando te comprimem garras de temor,
-      Quando em aflições, confia no Senhor.
-      Ele te protege, triste coração!
-      Ele te conduz ao céu com sua mão!
+      [Eb]Quando [Bb]te com[Eb]primem [Bb]garras de temor,
+      [Eb]Quando em a[C]fli[Bb]ções, [Eb]con[F]fia no Se[Bb]nhor.
+      [Bb]Ele te protege, [Ab]triste [Eb]cora[Bb]ção!
+      [Eb]Ele te con[Ab]duz ao [Bb]céu com sua [Eb]mão!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

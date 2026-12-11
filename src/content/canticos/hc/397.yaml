@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 397
 titulo: O Salvador me Achou
 versoes:
-  - chordpro: |-
-      Em pecados e temor o Salvador me achou,
-      Tão indigno pecador, sem ter do céu a luz,
-      No Calvário ao morrer minh’alma resgatou;
-      Meu perdão foi consumado lá na cruz.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Em pecados e temor o Salvador me a[F]chou,
+      [F]Tão indigno pecador, sem ter do céu a [Bb]luz,
+      [Bb]No Calvário ao morrer minh’alma resga[Eb]tou;
+      [Eb]Meu perdão foi [Bb]consumado [F]lá na [Bb]cruz.
 
       {soc: Coro}
-      Vem ao Senhor, vem pecador:
-      Ele é terno e mui fie!, vem pecador!
-      Vem ao Senhor, Deus é amor;
-      Ouve Sua terna voz “Vem, pecador”!
+      [Bb]Vem ao Senhor, vem peca[Eb]dor:
+      [Eb]Ele é terno e [Bb]mui fie!, [C]vem peca[F]dor!
+      [Bb]Vem ao Senhor, Deus é a[Eb]mor;
+      [Eb]Ouve Sua [Bb]terna voz “[F]Vem, peca[Bb]dor”!
       {eoc}
 
-      Do sepulcro ressurgiu meu Redentor Jesus;
-      Ele a morte já venceu - também o nosso algoz;
-      Vida eterna o pecador goza por Sua cruz
-      Pois os mortos hão de ouvir Sua terna voz.
+      [Bb]Do sepulcro ressurgiu meu Redentor Je[F]sus;
+      [F]Ele a morte já venceu - também o nosso al[Bb]goz;
+      [Bb]Vida eterna o pecador goza por Sua [Eb]cruz
+      [Eb]Pois os mortos [Bb]hão de ouvir Sua [F]terna [Bb]voz.
 
       {soc: Coro}
-      Vem ao Senhor, vem pecador:
-      Ele é terno e mui fie!, vem pecador!
-      Vem ao Senhor, Deus é amor;
-      Ouve Sua terna voz “Vem, pecador”!
+      [Bb]Vem ao Senhor, vem peca[Eb]dor:
+      [Eb]Ele é terno e [Bb]mui fie!, [C]vem peca[F]dor!
+      [Bb]Vem ao Senhor, Deus é a[Eb]mor;
+      [Eb]Ouve Sua [Bb]terna voz “[F]Vem, peca[Bb]dor”!
       {eoc}
 
-      Para o céu subiu Jesus, ganha a vitória cá.
-      E na dextra do bom Deus, tem-No por Mediador,
-      Intercede em teu favor, não te detenhas lá.
-      Não desprezes esta voz de teu Senhor.
+      [Bb]Para o céu subiu Jesus, ganha a vitória [F]cá.
+      [F]E na dextra do bom Deus, tem-No por Media[Bb]dor,
+      [Bb]Intercede em teu favor, não te detenhas [Eb]lá.
+      [Eb]Não desprezes [Bb]esta voz de [F]teu Se[Bb]nhor.
 
       {soc: Coro}
-      Vem ao Senhor, vem pecador:
-      Ele é terno e mui fie!, vem pecador!
-      Vem ao Senhor, Deus é amor;
-      Ouve Sua terna voz “Vem, pecador”!
+      [Bb]Vem ao Senhor, vem peca[Eb]dor:
+      [Eb]Ele é terno e [Bb]mui fie!, [C]vem peca[F]dor!
+      [Bb]Vem ao Senhor, Deus é a[Eb]mor;
+      [Eb]Ouve Sua [Bb]terna voz “[F]Vem, peca[Bb]dor”!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

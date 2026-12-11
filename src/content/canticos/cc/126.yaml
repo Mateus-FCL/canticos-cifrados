@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 126
 titulo: Louvai
@@ -6,30 +6,33 @@ pessoas:
   - Chester G.Allen (1838-1878)
   - Fanny Jane Crosby (1820-1915)
 versoes:
-  - chordpro: |-
-      Louvai, louvai, Cristo o bom Mestre divino,
-      Por nós na cruz, Ele sofreu, morreu.
-      Perdão, perdão hoje aos contritos outorga,
-      Pois precioso sangue na cruz verteu.
-      Sim louvai-O, ei-Lo tão exaltado,
-      Mediador que nunca nos faltará.
+  - tom: G
+    chordpro: |-
+      [G]Louvai, [G/B]louvai [C]Cristo, o bom [C/D]Mestre di[G]vino!
+      [G]Por [D/F#]nós [Em]na [Em/D]cruz [A/C#]Ele sofreu, mor[D4]reu; [D]
+      [G]Perdão, [G/B]perdão [C]hoje aos con[C/D]tritos ou[G]torga,
+      [G/B]Pois [G7]preci[C]o - [Am/C]so [G/D]sangue na [D7]cruz ver[G]teu.
+      [D]Sim, lou[D/C]vai-O, [G/B]ei-lo tão e[D/A]xal - [D4]ta - [D]do,
+      [G]Media - [G/B]dor [Em]que nunca nos [A7]falta[D4]rá. [D]
 
-      {c: Coro}
-      Louvai, louvai, falai da Sua grandeza,
-      Do perdão da graça que a todos dá!
+      {soc: Coro}
+      [G]Louvai, [G/B]louvai, [C]falai da [C/D]sua gran[G]deza,
+      [G/B]Do [G7]per-[C]dão, [Am/C]da [G/D]graça que a [D7]todos [G]dá.
+      {eoc}
 
-      Louvai, louvai, Cristo o bom Mestre divino,
-      Conselhos bons dá Ele ao pecador.
-      Anunciai as bênçãos maravilhosas,
-      Concedidas por esse Salvador.
-      Ide todos, servos de Jesus Cristo,
-      Ele nunca vos abandonará.
+      [G]Louvai, [G/B]louvai [C]Cristo, o bom [C/D]Mestre di[G]vino!
+      [G]Con-[D/F#]se - [Em]lhos [Em/D]bons [A/C#]dá Ele ao peca[D4]dor; [D]
+      [G]Anunci[G/B]ai as [C]bênçãos [C/D]maravi[G]lhosas,
+      [G/B]Con-[G7]ce-[C]di - [Am/C]das [G/D]por esse [D7]Salva[G]dor.
+      [D]Ide, [D/C]todos, [G/B]servos de [D/A]Jesus [D4]Cris - [D]to,
+      [G]E - [G/B]le [Em]nunca vos a[A7]bandona[D4]rá. [D]
 
-      Louvai, louvai, Cristo o bom Mestre divino,
-      Cantai, cantai Seu grande amor cantai.
-      Fiéis cantai, de coração bem unidos,
-      Seu poder e glória louvai louvai.
-      Qual pastor que cuida do seu rebanho,
-      Cristo assim os crentes protegerá.
+      [G]Louvai, [G/B]louvai [C]Cristo, o bom [C/D]Mestre di[G]vino!
+      [G]Can - [D/F#]tai, [Em]can - [Em/D]tai, [A/C#]seu grande amor can[D4]tai; [D]
+      [G]Fiéis, [G/B]cantai [C]de cora[C/D]ção, bem u[G]nidos,
+      [G/B]Seu [G7]po-[C]der [Am/C]e [G/D]glória lou[D7]vai, lou[G]vai!
+      [D]Qual pas[D/C]tor que [G/B]cuida do [D/A]seu re[D4]ba - [D]nho,
+      [G]Cristo [G/B]as - [Em]sim os [A7]crentes protege[D4]rá. [D]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

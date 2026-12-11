@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 67
 titulo: Cristo Exaltado
@@ -6,24 +6,28 @@ pessoas:
   - Peter Philip Bilhorn (1867-1959)
   - Stuart E.McNair (1861-1936)
 versoes:
-  - chordpro: |-
-      Eis entronizado à destra do bom Deus
-      Como Rei eterno, Cristo lá nos céus;
-      Ele é Rei da Glória que a satã venceu;
-      Feita tal vitória, Deus o recebeu.
+  - tom: C
+    chordpro: |-
+      [C]Eis entroni[G7/D]zado, à destra [C/E]do bom [C7]Deus,
+      [F]Como Rei e[Dm7]terno, [D#°]Cristo [C/E]lá nos [G4]céus; [G]
+      [C]Ele é Rei da [G7/D]glória, que a Sa[C/E]tã ven[Am/F#]ceu;
+      Feita [C/G]tal vitória, [G7]Deus O rece[C]beu. [G] [Am7] [G/B]
 
-      {c: Coro}
-      Pela graça sim, pelo Seu amor
-      Seja dado a Cristo cordial louvor
+      {soc: Coro}
+      [C]Pela [E5+]sua [F]gra - [F#°]ça,
+      [C/G]Pelo [Am7]seu [Bb]a[F/A]mor, [G] [Am7] [G/B]
+      [C]Seja [E5+]dado a [F]Cris - [F#°]to, [C/G]cordi[G4]al [G]lou[C]vor!
+      {eoc}
 
-      Veio resgatar nos pela Sua cruz,
-      Quer apresentar nos em celeste Luz
-      Pela Sua morte, pelo seu sofrer;
-      O inimigo nunca poderá vencer.
+      [C]Veio resga[G7/D]tar-nos pela [C/E]sua [C7]cruz;
+      [F]Quer apresen[Dm7]tar-nos [D#°]em [C/E]celeste [G4]luz. [G]
+      [C]Pela sua [G7/D]morte, pelo [C/E]seu so[Am/F#]frer,
+      O ini[C/G]migo nunca [G7]poderá ven[C]cer. [G] [Am7] [G/B]
 
-      Mas o seu serviço continua ali,
-      Poderá valer nos entretanto aqui
-      Por nós advogando com o Pai está;
-      Ele nos ajuda e sempre ajudará.
+      [C]Mas o seu ser[G7/D]viço contí[C/E]nua a[C7]li.
+      [F]Poderá va[Dm7]ler-nos, [D#°]entre[C/E]tanto, a[G4]qui; [G]
+      [C]Por nós advo[G7/D]gado com o [C/E]Pai es[Am/F#]tá;
+      Ele [C/G]nos ajuda e [G7]sempre ajuda[C]rá. [G] [Am7] [G/B]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

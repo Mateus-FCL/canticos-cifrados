@@ -1,28 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 306
 titulo: O Caminho da Cruz
 versoes:
-  - chordpro: |-
-      Foi Jesus que abriu o caminho pra o céu;
-      Não há outro meio de ir.
-      Nunca irei entrar no celeste lar
-      Se o caminho da cruz errar.
+  - tom: G
+    chordpro: |-
+      [G]Foi Jesus que [C]a-[G]briu [C/D]o ca[G]minho pra o céu;
+      [G/B]Não [C]há outro meio de [G]ir.
+      Nunca [D4]irei en[D]trar [D#°]no ce[Em]leste [Em/D]lar
+      Se o ca[D]minho da [A7]cruz er[D]rar. [D7]
 
-      Para o céu por Jesus irei,
-      Para o céu por Jesus irei;
-      Grande é o meu prazer
-      De certeza ter:
-      Para o céu pela cruz irei.
+      {soc: Coro}
+      Para o [G]céu por Jesus [C]i-[G]rei,
+      Para o [G]céu por Jesus [C]i-[G]rei,
+      Grande é o [D7]meu prazer
+      De [G]cer-[D7]te-[G]za [C]ter: Para o [G]céu pela [D7]cruz i[G]rei.
+      {eoc}
 
-      Certamente eu vou no caminho da cruz
-      Com resolução andar.
-      É desejo meu de gozar no céu
-      Essa herança que Cristo deu.
+      [G]Certamente eu [C]vou [G]no [C/D]ca[G]minho da cruz
+      [G/B]Com [C]resolução an[G]dar.
+      É de[D4]sejo [D]meu [D#°]de go[Em]zar no [Em/D]céu
+      Essa he[D]rança que [A7]Cristo [D]deu. [D7]
 
-      Os caminhos ímpios do mundo deixei;
-      Jamais neles vou seguir;
-      Sigo, pois, Jesus, com a minha cruz,
-      No caminho que ao céu conduz.
+      Os ca[G]mi-[C]nhos [G]ím-pios [C/D]do [G]mundo deixei;
+      [G/B]Ja - [C]mais neles vou se[G]guir;
+      Sigo, [D4]pois, Je[D]sus, [D#°]com a [Em]minha [Em/D]cruz,
+      No ca[D]minho que ao [A7]céu con[D]duz. [D7]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

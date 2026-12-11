@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 43
 titulo: Preciosas Palavras
@@ -6,25 +6,27 @@ pessoas:
   - Ira David Sankey (1840-1908)
   - Fanny J.Crosby (1820-1915)
 versoes:
-  - chordpro: |-
-      Preciosas as palavras de Jesus, supremo Rei:
-      A mim aquele que vier, Eu não desprezarei.
-      Eu não desprezarei, eu não desprezarei;
-      À Mim aquele que vier, Eu não desprezarei.
+  - tom: G
+    chordpro: |-
+      Pre[G]ciosas as Pa[D4]la - [D]vras de Jesus, Su[D/F#]premo [G]Rei:
+      “A [G]mim, a[G7]quele [C]que vier. [Cm]Eu [G]não despre[D7]za[G]rei”.
+      Eu [C]não des[Cm]pre[G]zarei”. Eu não despre[A7]za[D7]rei”.
+      “A [G]mim, [D7]a[G]que[C]le [E7]que [Am]vi - [Cm]er. [G]Eu não despre[D7]za[G]rei”. [C/D]
 
-      Preciosas palavras de Jesus, supremo Rei:
-      A porta sou por Mim entrai, descanso vos darei.
-      Descanso vos darei, descanso vos darei;
-      A porta sou por Mim entrai, descanso vos darei.
+      Pre[G]ciosas as Pa[D4]la - [D]vras de Jesus, Su[D/F#]premo [G]Rei:
+      “A [G]porta [G7]sou, por [C]mim entrai: [Cm]Des[G]canso [D7]vos da[G]rei”.
+      Des[C]canso [Cm]vos da[G]rei”. Descanso [A7]vos da[D7]rei”.
+      A [G]porta [D7]sou, [G]por [C]mim [E7]en - [Am]trai: [Cm]Des[G]canso [D7]vos da[G]rei [C/D]
 
-      Preciosas palavras de Jesus, supremo Rei:
-      Ó vinde vós cansados já, é suave a minha lei.
-      È suave a minha lei, é suave a minha lei;
-      Ó vinde vós cansados já, é suave a minha lei.
+      Pre[G]ciosas as Pa[D4]la - [D]vras de Jesus, Su[D/F#]premo [G]Rei:
+      “O [G]vinde, [G7]vós, can[C]sados, já; [Cm]É [G]suave a [D7]minha [G]lei”.
+      É [C]sua[Cm]ve a minha [G]lei”. É suave a [A7]minha [D7]lei”.
+      “O [G]vinde, [D7]vós, [G]can[C]sa[E7]dos, [Am]já; [Cm]É [G]suave a [D7]minha [G]lei”. [C/D]
 
-      Preciosas palavras de Jesus, supremo Rei:
-      Por vós o mundo já venci, por vós a vida dei.
-      Por vós a vida dei, por vós a vida dei;
-      Por vós o mundo já venci, por vós a vida dei.
+      Pre[G]ciosas as Pa[D4]la - [D]vras de Jesus, Su[D/F#]premo [G]Rei:
+      “Por [G]vós o [G7]mundo [C]já venci; [Cm]por [G]vós a [D7]vida [G]dei”.
+      Por [C]vós a [Cm]vida [G]dei”. Por vós a [A7]vida [D7]dei”.
+      “Por [G]vós o [D7]mun[G]do [C]já [E7]ven - [Am]ci; [Cm]por [G]vós a [D7]vida [G]dei”. [C/D]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 560
 titulo: Tenho Paz em Meu Ser
 versoes:
-  - chordpro: |-
-      Tenho paz em meu ser, uma perfeita paz,
-      Que o mundo não me pode dar.
-      E na prova fatal ou na luta mortal
-      Tenho paz para me confortar.
+  - tom: D
+    chordpro: |-
+      Tenho [D]paz em meu ser, uma perfeita [G]paz,
+      Que o [D]mundo não me pode [A]dar.
+      E na [D]prova fatal ou na luta mor[G]tal
+      Tenho [D]paz para [E]me confor[A]tar.
 
       {soc: Coro}
-      Em meu ser habita Cristo, o Senhor.
-      Em meu ser habita profundo amor!
-      Sim, não me desampara: Ele é fiei:
-      Estará comigo, meu Salvador.
+      [D]Em meu ser habita Cristo, o Se[A]nhor.
+      [A]Em meu ser habita profundo a[D]mor!
+      [D]Sim, não me desampara: Ele é [G]fiei:
+      [G]Estará co[D]migo, [A]meu Salva[D]dor.
       {eoc}
 
-      Quando eu fui a Jesus, encontrei plena luz,
-      De paz a minh’alma inundou.
-      Toda noite passou: novo dia raiou,
-      Porque Cristo Jesus me salvou.
+      Quando [D]eu fui a Jesus, encontrei plena [G]luz,
+      De [D]paz a minh’alma inun[A]dou.
+      Toda [D]noite passou: novo dia [G]raiou,
+      Porque [D]Cristo Je[E]sus me sal[A]vou.
 
       {soc: Coro}
-      Em meu ser habita Cristo, o Senhor.
-      Em meu ser habita profundo amor!
-      Sim, não me desampara: Ele é fiei:
-      Estará comigo, meu Salvador.
+      [D]Em meu ser habita Cristo, o Se[A]nhor.
+      [A]Em meu ser habita profundo a[D]mor!
+      [D]Sim, não me desampara: Ele é [G]fiei:
+      [G]Estará co[D]migo, [A]meu Salva[D]dor.
       {eoc}
 
-      Esta paz sem igual, que me livra do mal,
-      Sublime, sem par, eternal,
-      Não a quero deixar: ela vai me ajudar,
-      Té chegar à mansão celestial.
+      Esta [D]paz sem igual, que me livra do [G]mal,
+      Su[D]blime, sem par, eter[A]nal,
+      Não a [D]quero deixar: ela vai me aju[G]dar,
+      Té che[D]gar à man[E]são celes[A]tial.
 
       {soc: Coro}
-      Em meu ser habita Cristo, o Senhor.
-      Em meu ser habita profundo amor!
-      Sim, não me desampara: Ele é fiei:
-      Estará comigo, meu Salvador.
+      [D]Em meu ser habita Cristo, o Se[A]nhor.
+      [A]Em meu ser habita profundo a[D]mor!
+      [D]Sim, não me desampara: Ele é [G]fiei:
+      [G]Estará co[D]migo, [A]meu Salva[D]dor.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

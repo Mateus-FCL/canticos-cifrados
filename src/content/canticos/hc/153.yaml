@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 153
 titulo: Soldados de Cristo
 versoes:
-  - chordpro: |-
-      Soldados de Cristo que entrastes na lida.
-      Lutai sem desmaio, lutai com valor;
-      E o inimigo levai de vencida,
-      Dizendo que Cristo é nosso Senhor.
+  - tom: F
+    chordpro: |-
+      Sol[F]dados de Cristo que entrastes na lida.
+      Lu[Bb]tai sem desmaio, lu[G]tai com va[C]lor;
+      E o [F]inimigo levai de vencida,
+      Di[Bb]zendo que Cristo é [C]nosso Se[F]nhor.
 
       {soc: Coro}
-      Soldados de Cristo, marchei sempre avante,
-      Levando à destra as armas da luz;
-      As almas perdidas buscai triunfantes
-      E prestes, levai-as a Cristo Jesus.
+      [F]Soldados de Cristo, marchei sempre avante,
+      [Bb]Levando à [F]destra as [G]armas da [C]luz;
+      [F]As almas perdidas buscai triunfantes
+      [Bb]E prestes, le[F]vai-as a [C]Cristo Je[F]sus.
       {eoc}
 
-      Peleja, ó crente, a santa peleja,
-      Prossegue avante por Cristo Jesus;
-      E sê mui valente; na frente estejas,
-      Dizendo que Cristo morreu numa cruz.
+      Pe[F]leja, ó crente, a santa peleja,
+      [Bb]Prossegue avante por [G]Cristo Je[C]sus;
+      E [F]sê mui valente; na frente estejas,
+      Di[Bb]zendo que Cristo mor[C]reu numa [F]cruz.
 
       {soc: Coro}
-      Soldados de Cristo, marchei sempre avante,
-      Levando à destra as armas da luz;
-      As almas perdidas buscai triunfantes
-      E prestes, levai-as a Cristo Jesus.
+      [F]Soldados de Cristo, marchei sempre avante,
+      [Bb]Levando à [F]destra as [G]armas da [C]luz;
+      [F]As almas perdidas buscai triunfantes
+      [Bb]E prestes, le[F]vai-as a [C]Cristo Je[F]sus.
       {eoc}
 
-      A aurora se acerca do dia faustoso,
-      Em que prêmio terão a fé e o valor;
-      E nele, Jesus, galardão grandioso,
-      Dará a qualquer que sair vencedor.
+      A auro[F]ra se acerca do dia faustoso,
+      Em [Bb]que prêmio terão a [G]fé e o va[C]lor;
+      E [F]nele, Jesus, galardão grandioso,
+      Da[Bb]rá a qualquer que [C]sair vence[F]dor.
 
       {soc: Coro}
-      Soldados de Cristo, marchei sempre avante,
-      Levando à destra as armas da luz;
-      As almas perdidas buscai triunfantes
-      E prestes, levai-as a Cristo Jesus.
+      [F]Soldados de Cristo, marchei sempre avante,
+      [Bb]Levando à [F]destra as [G]armas da [C]luz;
+      [F]As almas perdidas buscai triunfantes
+      [Bb]E prestes, le[F]vai-as a [C]Cristo Je[F]sus.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

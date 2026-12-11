@@ -1,63 +1,65 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 317
 titulo: Jesus Vem Triunfante
 versoes:
-  - chordpro: |-
-      Como brilha do oriente
-      O relâmpago ao ocidente,
-      Deste mundo voltará do céu, Jesus;
-      Levará Sua Noiva em gozo
-      Ao Seu lado mui ditoso,
-      Para o lar eterno de celeste luz.
+  - tom: G
+    chordpro: |-
+      Como [G]brilha do oriente
+      O re[G]lâmpago ao ocidente,
+      Deste [D]mundo voltará do céu, Je[G]sus;
+      Leva[G]rá Sua Noiva em gozo
+      [G]Ao Seu lado mui ditoso,
+      [A]Para o lar eterno de celeste [D]luz.
 
       {soc: Coro}
-      Em breve, do céu, Jesus virá nos buscar;
-      Com gran poder, virá Jesus.
-      E nós devemos todos preparados estar,
-      Com vestes brancas, e brilhando como a luz.
+      Em [D]breve, do céu, Jesus vi[G]rá nos buscar;
+      Com gran po[D]der, virá Je[G]sus.
+      E [G]nós devemos todos [Em]prepara[C]dos estar,
+      Com vestes [D]brancas, e brilhando como a [G]luz.
       {eoc}
 
-      Eis que a porta está aberta
-      Para a alma que desperta,
-      Aceitando a Jesus, o Salvador,
-      Pois Seu sangue derramado
-      Tem vencido o vil pecado,
-      Carregando, no madeiro nossa dor!
+      Eis que a [G]porta está aberta
+      Para a [G]alma que desperta,
+      Acei[D]tando a Jesus, o Salva[G]dor,
+      Pois Seu [G]sangue derramado
+      [G]Tem vencido o vil pecado,
+      [A]Carregando, no madeiro nossa [D]dor!
 
       {soc: Coro}
-      Em breve, do céu, Jesus virá nos buscar;
-      Com gran poder, virá Jesus.
-      E nós devemos todos preparados estar,
-      Com vestes brancas, e brilhando como a luz.
+      Em [D]breve, do céu, Jesus vi[G]rá nos buscar;
+      Com gran po[D]der, virá Je[G]sus.
+      E [G]nós devemos todos [Em]prepara[C]dos estar,
+      Com vestes [D]brancas, e brilhando como a [G]luz.
       {eoc}
 
-      Jesus vem, vem triunfante,
-      Com Seus olhos chamejantes,
-      Pois Sua face brilhará qual luz do sol!
-      Mui felizes os que clamam.
-      Sua vinda, pois O amam,
-      E no céu, os nomes escritos têm no rol.
+      Jesus [G]vem, vem triunfante,
+      Com Seus [G]olhos chamejantes,
+      Pois Sua [D]face brilhará qual luz do [G]sol!
+      Mui fe[G]lizes os que clamam.
+      [G]Sua vinda, pois O amam,
+      [A]E no céu, os nomes escritos têm no [D]rol.
 
       {soc: Coro}
-      Em breve, do céu, Jesus virá nos buscar;
-      Com gran poder, virá Jesus.
-      E nós devemos todos preparados estar,
-      Com vestes brancas, e brilhando como a luz.
+      Em [D]breve, do céu, Jesus vi[G]rá nos buscar;
+      Com gran po[D]der, virá Je[G]sus.
+      E [G]nós devemos todos [Em]prepara[C]dos estar,
+      Com vestes [D]brancas, e brilhando como a [G]luz.
       {eoc}
 
-      Jesus vem, qual sol raiando,
-      Este mundo iluminando,
-      A Igreja subirá ao encontro Seu;
-      Na Sua mão traz luz brilhante,
-      Qual estrela cintilante,
-      E os louvores se ouvirão nos altos céus!
+      Jesus [G]vem, qual sol raiando,
+      Este [G]mundo iluminando,
+      A I[D]greja subirá ao encontro [G]Seu;
+      Na Sua [G]mão traz luz brilhante,
+      [G]Qual estrela cintilante,
+      [A]E os louvores se ouvirão nos altos [D]céus!
 
       {soc: Coro}
-      Em breve, do céu, Jesus virá nos buscar;
-      Com gran poder, virá Jesus.
-      E nós devemos todos preparados estar,
-      Com vestes brancas, e brilhando como a luz.
+      Em [D]breve, do céu, Jesus vi[G]rá nos buscar;
+      Com gran po[D]der, virá Je[G]sus.
+      E [G]nós devemos todos [Em]prepara[C]dos estar,
+      Com vestes [D]brancas, e brilhando como a [G]luz.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

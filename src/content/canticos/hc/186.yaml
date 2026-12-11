@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 186
 titulo: De Valor em Valor
 versoes:
-  - chordpro: |-
-      Pela fé que uma vez me foi dada,
-      Pra seguir o Cordeiro de Deus,
-      Pela graça de Deus enviada,
-      Andarei, com valor, para os céus.
+  - tom: F
+    chordpro: |-
+      Pela [F]fé que uma vez me foi [C]dada,
+      Pra se[C]guir o Cordeiro de [F]Deus,
+      Pela [F]graça de Deus en[Bb]viada,
+      Anda[C]rei, com valor, para os [F]céus.
 
       {soc: Coro}
-      Quero andar de valor em valor
-      E seguir a Jesus, meu Senhor;
-      Té que um dia receba no céu
-      A coroa, que me dará Deus.
+      Quero an[F]dar de va[D]lor em va[Gm]lor
+      E se[C]guir a Jesus, meu Se[F]nhor;
+      Té que um [F]dia receba no [Bb]céu
+      A co[C]roa, que me dará [F]Deus.
       {eoc}
 
-      De Deus, quero vestir a armadura,
-      Pra lutar com coragem e valor.
-      Pois aqui a peleja é dura,
-      Contra as hostes do vil tentador.
+      De Deus, [F]quero vestir a arma[C]dura,
+      Pra lu[C]tar com coragem e va[F]lor.
+      Pois a[F]qui a peleja é [Bb]dura,
+      Contra as [C]hostes do vil tenta[F]dor.
 
       {soc: Coro}
-      Quero andar de valor em valor
-      E seguir a Jesus, meu Senhor;
-      Té que um dia receba no céu
-      A coroa, que me dará Deus.
+      Quero an[F]dar de va[D]lor em va[Gm]lor
+      E se[C]guir a Jesus, meu Se[F]nhor;
+      Té que um [F]dia receba no [Bb]céu
+      A co[C]roa, que me dará [F]Deus.
       {eoc}
 
-      Em Jesus eu farei mil proezas
-      No combate da fé e do amor;
-      NEle tenho vigor e destreza,
-      P’ra lutar e pra ser vencedor!
+      Em Je[F]sus eu farei mil [C]proezas
+      No com[C]bate da fé e do a[F]mor;
+      NEle [F]tenho vigor e des[Bb]treza,
+      P’ra lu[C]tar e pra ser vence[F]dor!
 
       {soc: Coro}
-      Quero andar de valor em valor
-      E seguir a Jesus, meu Senhor;
-      Té que um dia receba no céu
-      A coroa, que me dará Deus.
+      Quero an[F]dar de va[D]lor em va[Gm]lor
+      E se[C]guir a Jesus, meu Se[F]nhor;
+      Té que um [F]dia receba no [Bb]céu
+      A co[C]roa, que me dará [F]Deus.
       {eoc}
 
-      Eu direi, ao findar esta liça:
-      Combati o combate de amor
-      E coroa terei de justiça.
-      Que no céu me dará o Senhor.
+      Eu di[F]rei, ao findar esta [C]liça:
+      Comba[C]ti o combate de a[F]mor
+      E co[F]roa terei de jus[Bb]tiça.
+      Que no [C]céu me dará o Se[F]nhor.
 
       {soc: Coro}
-      Quero andar de valor em valor
-      E seguir a Jesus, meu Senhor;
-      Té que um dia receba no céu
-      A coroa, que me dará Deus.
+      Quero an[F]dar de va[D]lor em va[Gm]lor
+      E se[C]guir a Jesus, meu Se[F]nhor;
+      Té que um [F]dia receba no [Bb]céu
+      A co[C]roa, que me dará [F]Deus.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

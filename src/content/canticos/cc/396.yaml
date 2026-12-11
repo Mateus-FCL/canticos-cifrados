@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 396
 titulo: Foi na Cruz Foi na Cruz
@@ -6,31 +6,34 @@ pessoas:
   - Ralph E.Hudson (1843-1901)
   - Isaac Watts e Ralph E.Hudson
 versoes:
-  - chordpro: |-
-      Oh quão cego eu andei e perdido vaguei,
-      Longe longe do meu Salvador;
-      Mas da glória desceu e Seu sangue verteu,
-      Prá salvar um tão pobre pecador.
+  - tom: E
+    chordpro: |-
+      [E]Oh! tão cego eu andei, [A]e per[E]dido va[B7]guei,
+      [F#m]Longe [B7]longe do [E]meu Salva[E7]dor;
+      [A]Mas da glória desceu e seu [E]san-[G#]gue ver[C#m]teu
+      [E/B]Pra [F#m/A]salvar um tão [B7]pobre peca[E]dor.[A/B]
 
-      {c: Coro}
-      Foi na cruz foi na cruz onde um dia eu vi,
-      Meu pecado castigado em Jesus!
-      Foi ali pela fé que meus olhos abri,
-      E eu agora me alegro em Sua luz!
+      {soc: Coro}
+      Foi na [E]cruz, foi na [A]cruz, onde um [E]dia eu [B7]vi
+      [F#m]Meu pecado casti[B7]gado em Je[E]sus; [E7]
+      Foi a[A]li, pela fé, que meus [E]o - [G#]lhos a[C#m]bri,
+      [E/B]E eu a[F#m/A]gora me a[B7]legro em sua [E]luz. [A] [E]
+      {eoc}
 
-      Eu ouvia falar dessa graça sem par,
-      Que do céu trouxe nosso Jesus;
-      Mas eu surdo me fiz, converter-me não quis,
-      Ao Senhor que por mim morreu na cruz.
+      [E]Eu ouvia falar [A]dessa [E]graça sem [B7]par,
+      [F#m]Que do [B7]céu trouxe [E]nosso Je[E7]sus;
+      [A]Mas eu surdo me fiz, conver[E]ter-[G#]me não [C#m]quis
+      [E/B]Ao Se[F#m/A]nhor que por [B7]mim morreu na [E]cruz.[A/B]
 
-      Mas um dia senti meus pecados e vi,
-      Sobre mim o castigo da lei;
-      Mas depressa fugi em Jesus me escondi,
-      E refúgio seguro nEle achei.
+      [E]Mas um dia senti [A]meus pe[E]cados, e [B7]vi
+      [F#m]Sobre [B7]mim o cas[E]tigo da [E7]lei;
+      [A]Mas depressa fugi, em Je[E]sus [G#]me escon[C#m]di,
+      [E/B]E [F#m/A]refúgio se[B7]guro nele a[E]chei.[A/B]
 
-      Oh que grande prazer inundou o meu ser,
-      Conhecendo este tão grande amor;
-      Que levou meu Jesus a sofrer lá na cruz,
-      Prá salvar um tão pobre pecador.
+      [E]Oh! que grande prazer [A]inun[E]dou o meu [B7]ser,
+      [F#m]Conhe[B7]cendo esse [E]tão grande a[E7]mor,
+      [A]Que levou meu Jesus a so[E]frer [G#]lá na [C#m]cruz
+      [E/B]Pra [F#m/A]salvar um tão [B7]pobre peca[E]dor![A/B]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

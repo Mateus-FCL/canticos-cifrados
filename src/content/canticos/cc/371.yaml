@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 371
 titulo: Rocha Eterna
@@ -6,17 +6,47 @@ pessoas:
   - Thomas Hastings (1784-1872)
   - Augusto M>Toplady (1740-1778)
 versoes:
-  - chordpro: |-
-      Rocha Eterna foi na cruz, Que morreste Tu Jesus;
-      Vem de Ti um sangue tal, que me limpa todo o mal,
-      Traz as bençãos do perdão, gozo paz e salvação.
+  - tom: A
+    chordpro: |-
+      [A]Rocha eterna, [D/A]foi na [A]cruz, [F#m]Que mor-[A/E]reste [E7]Tu, Je[A]sus;
+      [C°]Vem de [E7/B]Ti um [E7]sangue [A]tal, [C°]Que me [E7/B]limpa [E7]todo o [A]mal;
+      [A]Traz as bênçãos [D/A]do per[A]dão: [F#m]Go - zo, [A/E]paz e [E7]salva[A]ção.
 
-      Nem trabalho, nem penar, pode o pecador salvar;
-      Só Tu podes bom Jesus dar-me Vida paz e Luz,
-      Peço Te perdão Senhor, pois confio em Teu amor.
+      [A]Nem trabalho, [D/A]nem pe[A]nar, [F#m]Pode o [A/E]peca[E7]dor sal[A]var;
+      [C°]Só tu [E7/B]podes, [E7]bom Je[A]sus, [C°]Dar-me [E7/B]vida, [E7]paz e [A]luz.
+      [A]Peço-te per[D/A]dão, Se[A]nhor, [F#m]Pois con-[A/E]fio em [E7]teu a[A]mor.
 
-      Eis que vem a morte atrás desta vida tão fugaz;
-      Quando eu ao meu lar subir, e Teu rosto em glória vir,
-      Rocha Eterna que prazer, eu terei em Ti viver.
+      [A]Eis que vem a [D/A]morte a[A]trás, [F#m]Des - ta [A/E]vida [E7]tão fu[A]gaz;
+      [C°]Quando eu [E7/B]ao meu [E7]lar su[A]bir, [C°]E teu [E7/B]rosto em [E7]glória [A]vir,
+      [A]Rocha eterna, [D/A]que pra[A]zer, [F#m]Eu te - [A/E]rei de em [E7]Ti vi[A]ver.
+
+      2ª música (tom C)
+      [C]Rocha eterna, [G6]foi na [G7]cruz, [C]
+      [C]Que morreste [Am]Tu, [D7]Je-[G7]sus;
+      [C]Vem de Ti um [G6]sangue [G7]tal, [C]
+      [C]Que me limpa [G6]todo [G7]o [C]mal;
+      [C]Traz [C#°]as [G7/D]bênçãos [C/E]do per[G7]dão:
+      [C]Gozo, paz e [G6]sal-[G7]va-[C]ção.
+      [C]Traz [C#°]as [G7/D]bênçãos [C/E]do per[G7]dão:
+      [C]Gozo, paz e [G6]sal-[G7]va-[C]ção.
+
+      [C]Nem trabalho, [G6]nem [G7]pe-[C]nar,
+      [C]Pode o peca[Am]dor [D7]sal-[G7]var;
+      [C]Só tu podes, [G6]bom [G7]Je-[C]sus,
+      [C]Dar-me vida, [G6]paz [G7]e [C]luz
+      [C]Pe - [C#°]ço - [G7/D]te per[C/E]dão, Se[G7]nhor,
+      [C]Pois confio em [G6]teu [G7]a-[C]mor.
+      [C]Pe - [C#°]ço - [G7/D]te per[C/E]dão, Se[G7]nhor,
+      [C]Pois confio em [G6]teu [G7]a-[C]mor.
+
+      [C]Eis que vem a [G6]morte [G7]a-[C]trás,
+      [C]Desta vida [Am]tão [D7]fu-[G7]gaz;
+      [C]Quando eu ao meu [G6]lar [G7]su - [C]bir,
+      [C]E teu rosto em [G6]gló[G7]ria [C]vir,
+      [C]Ro-[C#°]cha [G7/D]eterna, [C/E]que pra[G7]zer,
+      [C]Eu terei de em [G6]Ti [G7]vi-[C]ver.
+      [C]Ro-[C#°]cha [G7/D]eterna, [C/E]que pra[G7]zer,
+      [C]Eu terei de em [G6]Ti [G7]vi-[C]ver.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,32 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 431
 titulo: Acode em Tempo
 versoes:
-  - chordpro: |-
-      Acode em tempo! Depressa, ó irmão!
-      Vale aos incautos na vil tentação!
-      Eis como lutam, sem ter mais vigor!
-      Oh, vem, vem livrá-los de sorte pior!
+  - tom: G
+    chordpro: |-
+      [G]Acode em tempo! De[D]pressa, ó ir[G]mão!
+      [G]Vale aos in[G/B]cautos na [A/C#]vil tenta[D]ção;
+      [G]Eis como lutam, sem [D]ter mais vi[G]gor!
+      Oh! [G/B]vem, vem li[C7M]vrá-los de [D]sorte pi[G]or!
 
-      Acode em tempo! Acode em tempo!
-      Depressa vem socorrer!
-      Acode em tempo! Acode em tempo!
-      Vem, vem depressa valer!
+      {soc: Coro}
+      [G]Acode em [C/G]tem - [G]po! Acode em [Am/G]tem - [G]po!
+      [D]Depressa vem socor[G]rer!
+      [G]Acode em [C/G]tem - [G]po! Acode em [Am/G]tem - [G]po!
+      [C]Vem, vem de[C/D]pressa va[G]ler!
+      {eoc}
 
-      Acode em tempo! Não vês teu irmão
-      Agonizante na vil corrupção
-      Nosso inimigo o procura lançar
-      E sua alma anciosa na mal arrojar.
+      [G]Acode em tempo! Não [D]vês teu ir[G]mão
+      [G]Agoni[G/B]zante na [A/C#]vil corrup[D]ção?
+      [G]Nosso inimigo o pro[D]cura la[G]çar
+      E [G/B]sua alma an[C7M]siosa, no [D]mal arro[G]jar.
 
-      Acode em tempo! Com dedicação
-      Leva a mensagem de Deus - Salvação!
-      Por Cristo, o mestre, sim, vamos lutar;
-      Vai passando o tempo, oh, vem ajudar!
+      [G]Acode em tempo! Com [D]dedica[G]ção
+      [G]Leva a men[G/B]sagem de [A/C#]Deus - salva[D]ção!
+      [G]Por Cristo, o Mestre, sim, [D]vamos lu[G]tar;
+      Vai [G/B]passando o [C7M]tempo, oh! [D]vem aju[G]dar!
 
-      Em breve o mundo terá de acabar,
-      E almas no abismo terão de tombar.
-      Acode em tempo! Sim, faze luzir
-      A luz salvadora do eterno povir!
+      [G]Em breve o mundo te[D]rá de aca[G]bar,
+      E [G]almas no a[G/B]bismo te[A/C#]rão de tom[D]bar.
+      [G]Acode em tempo! Sim, [D]faze lu[G]zir
+      A [G/B]luz salva[C7M]dora do e[D]terno por[G]vir!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

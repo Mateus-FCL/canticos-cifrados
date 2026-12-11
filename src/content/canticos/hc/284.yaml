@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 284
 titulo: Bendito Cristo, Eis-me Aqui
 versoes:
-  - chordpro: |-
-      Tal como sou, vou decidir,
-      Que a outro eu não posso ir;
-      Pois me convidas para vir,
-      Bendito Cristo, eis-me aqui.
+  - tom: Eb
+    chordpro: |-
+      Tal [Eb]como sou, vou [Bb]deci[Eb]dir,
+      Que a [Bb]outro eu não posso [Eb]ir;
+      Pois [Eb]me convidas [Ab]para vir,
+      Ben[Eb]dito Cristo, [Bb]eis-me a[Eb]qui.
 
-      Tal como sou, sem demorar,
-      Do mal, querendo me livrar;
-      Só podes Tu me perdoar:
-      Bendito Cristo, eis-me aqui.
+      Tal [Eb]como sou, sem [Bb]demo[Eb]rar,
+      Do [Bb]mal, querendo me li[Eb]vrar;
+      Só [Eb]podes Tu me [Ab]perdoar:
+      Ben[Eb]dito Cristo, [Bb]eis-me a[Eb]qui.
 
-      Tal como sou, em aflição,
-      Exposto à morte, e perdição,
-      Buscando vida e perdão,
-      Bendito Cristo, eis-me aqui.
+      Tal [Eb]como sou, [Bb]em afli[Eb]ção,
+      Ex[Bb]posto à morte, e perdi[Eb]ção,
+      Bus[Eb]cando vida [Ab]e perdão,
+      Ben[Eb]dito Cris[Bb]to, eis-me a[Eb]qui.
 
-      Tal como sou, Teu grande amor
-      Me vence, e busco Teu favor,
-      Servir-Te quero com valor,
-      Bendito Cristo, eis-me aqui.
+      Tal [Eb]como sou, Teu [Bb]grande a[Eb]mor
+      Me [Bb]vence, e busco Teu fa[Eb]vor,
+      Ser[Eb]vir-Te quero [Ab]com valor,
+      Ben[Eb]dito Cristo, [Bb]eis-me a[Eb]qui.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

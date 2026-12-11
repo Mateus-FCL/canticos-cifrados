@@ -1,32 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 349
 titulo: Rica Promessa
 versoes:
-  - chordpro: |-
-      Oh! como é grande e doce a promessa
-      Do Salvador, Jesus, nosso Rei!
-      Ao que confia na sua graça
-      Ele diz: 'Nunca te deixarei.'
+  - tom: G
+    chordpro: |-
+      [G]Oh! como é grande a [G/B]doce pro[C]messa
+      [Am]Do Salva[D]dor, Jesus, nosso [G]Rei!
+      [G/B]Ao que con[C]fia na sua [G/D]graça
+      Êle [D7]diz: “Nun[A7]ca te deixa[D]rei.
 
-      Oh, não temas, oh, não temas,
-      Pois eu contigo sempre serei!
-      Oh, não temas, oh, não temas,
-      Pois eu nunca te deixarei!
+      {soc: Coro}
+      [G]Oh! não [D4]te-[D]mas, oh! não [Am/G]te - [G]mas,
+      [G/B]Pois eu con[Em]tigo [A7]sempre se[D7]rei!
+      [C/D]Oh! não [G]temas! oh! [G7]não te[C]mas,
+      [Am7]Pois eu [G/D]nunca [D7]te deixa[G]rei!
+      {eoc}
 
-      Eu sou teu Deus e, para livrar-te,
-      Sempre contigo eu estarei;
-      Não temas, pois, porque bem seguro
-      Eu pela mão te conduzirei
+      [C/D]Eu sou teu [G]Deus e [G/B]para li[C]vrar-te,
+      [Am]Sempre con[D]tigo Eu esta[G]rei;
+      [G/B]Não temas [C]pois, porque, bem se[G/D]guro,
+      Eu pela [D7]mão te [A7]conduzi[D]rei.
 
-      Para remir-te dei o meu sangue,
-      Pelo teu nome eu te chamei;
-      Meu para sempre tu és agora;
-      Crê, pois, que nunca te deixarei.
+      [C/D]Para re[G]mir-te [G/B]dei o meu [C]sangue,
+      [Am]Pelo teu [D]nome Eu te cha[G]mei;
+      [G/B]Meu para [C]sempre tu és a[G/D]gora,
+      Crê pois que [D7]nunca [A7]te deixa[D]rei.
 
-      Eras indígno, mas escolhí-te;
-      Não temas, pois eu muito te amei;
-      Quem dos meu braços pode arrancar-te?
-      Sempre seguro te guardarei.
+      [C/D]Eras in[G]digno, [G/B]mas esco[C]lhi-te;
+      [Am]Não temas, [D]pois eu muito te a[G]mei;
+      [G/B]Quem dos meus [C]braços pode arran[G/D]car-te?
+      Sempre se[D7]guro [A7]te guarda[D]rei.”
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

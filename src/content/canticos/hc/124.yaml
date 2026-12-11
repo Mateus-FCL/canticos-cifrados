@@ -1,79 +1,81 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 124
 titulo: Adoração
 versoes:
-  - chordpro: |-
-      Adorai o Rei do Universo!
-      Terra e céus, cantai o Seu louvor!
-      Todo o ser no grande mar submerso,
-      Louve ao Dominador!
+  - tom: G
+    chordpro: |-
+      [G]Adorai o Rei do Universo!
+      [D]Terra e [G]céus, can[D]tai o Seu louvor!
+      [G]Todo o ser no grande mar submerso,
+      [C]Louve ao Domi[D]na[G]dor!
 
       {soc: Coro}
-      Todos juntos O louvemos!
-      Grande Salvador e Redentor!
-      Todos O louvemos!
-      Régio Dominador!
+      Todos [G]juntos O louvemos!
+      [D]Grande Salvador e [G]Reden[D]tor!
+      [G]Todos O louvemos!
+      [C]Régio Do[D]mina[G]dor!
       {eoc}
 
-      Adorai-O, anjos poderosos,
-      Vós que Sua glória contemplais!
-      Vós, remidos, já vitoriosos;
-      Graças, rendei-Lhe mais!
+      [G]Adorai-O, anjos poderosos,
+      [D]Vós que [G]Sua [D]glória contemplais!
+      [G]Vós, remidos, já vitoriosos;
+      [C]Graças, ren[D]dei-Lhe [G]mais!
 
       {soc: Coro}
-      Todos juntos O louvemos!
-      Grande Salvador e Redentor!
-      Todos O louvemos!
-      Régio Dominador!
+      Todos [G]juntos O louvemos!
+      [D]Grande Salvador e [G]Reden[D]tor!
+      [G]Todos O louvemos!
+      [C]Régio Do[D]mina[G]dor!
       {eoc}
 
-      Sol e lua, coros estelares,
-      Sua majestade anunciai,
-      Hostes grandes, centos de milhares,
-      O Seu poder mostrai!
+      [G]Sol e lua, coros estelares,
+      [D]Sua [G]majes[D]tade anunciai,
+      [G]Hostes grandes, centos de milhares,
+      [C]O Seu po[D]der mos[G]trai!
 
       {soc: Coro}
-      Todos juntos O louvemos!
-      Grande Salvador e Redentor!
-      Todos O louvemos!
-      Régio Dominador!
+      Todos [G]juntos O louvemos!
+      [D]Grande Salvador e [G]Reden[D]tor!
+      [G]Todos O louvemos!
+      [C]Régio Do[D]mina[G]dor!
       {eoc}
 
-      Ventos! Chuvas! Raios! Trovoadas!
-      Revelai o forte Criador!
-      Vós dizeis, ó serras elevadas,
-      Quão grande é meu Senhor!
+      [G]Ventos! Chuvas! Raios! Trovoadas!
+      [D]Reve[G]lai o [D]forte Criador!
+      [G]Vós dizeis, ó serras elevadas,
+      [C]Quão grande é [D]meu Se[G]nhor!
 
       {soc: Coro}
-      Todos juntos O louvemos!
-      Grande Salvador e Redentor!
-      Todos O louvemos!
-      Régio Dominador!
+      Todos [G]juntos O louvemos!
+      [D]Grande Salvador e [G]Reden[D]tor!
+      [G]Todos O louvemos!
+      [C]Régio Do[D]mina[G]dor!
       {eoc}
 
-      Altos cedros! Grama verdejante!
-      Esta sinfonia aumentei;
-      Aves, vermes, todo o ser gigante;
-      Gratos a Deus louvai!
+      [G]Altos cedros! Grama verdejante!
+      [D]Esta [G]sinfo[D]nia aumentei;
+      [G]Aves, vermes, todo o ser gigante;
+      [C]Gratos a [D]Deus lou[G]vai!
 
       {soc: Coro}
-      Todos juntos O louvemos!
-      Grande Salvador e Redentor!
-      Todos O louvemos!
-      Régio Dominador!
+      Todos [G]juntos O louvemos!
+      [D]Grande Salvador e [G]Reden[D]tor!
+      [G]Todos O louvemos!
+      [C]Régio Do[D]mina[G]dor!
       {eoc}
 
-      Homens! Jovens! Velhos e meninos!
-      Adorai ao vosso Redentor!
-      Reis e sábios, grandes, pequeninos,
-      Dai-Lhe veraz louvor!
+      [G]Homens! Jovens! Velhos e meninos!
+      [D]Ado[G]rai ao [D]vosso Redentor!
+      [G]Reis e sábios, grandes, pequeninos,
+      [C]Dai-Lhe ve[D]raz lou[G]vor!
 
       {soc: Coro}
-      Todos juntos O louvemos!
-      Grande Salvador e Redentor!
-      Todos O louvemos!
-      Régio Dominador!
+      Todos [G]juntos O louvemos!
+      [D]Grande Salvador e [G]Reden[D]tor!
+      [G]Todos O louvemos!
+      [C]Régio Do[D]mina[G]dor!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

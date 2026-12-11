@@ -1,39 +1,52 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 184
 titulo: Há Livre Perdão
 versoes:
-  - chordpro: |-
-      Glória a Jesus, pois há livre perdão!
-      Vem, pecador, aceitar este dom:
-      De Deus um livre perdão!
-      Vem, sim, agora em Jesus confiar;
-      Vida perene vais nEle encontrar,
-      E pleno e livre perdão!
+  - tom: E
+    chordpro: |-
+      [E]Glória a Jesus, pois há [A]livre per[E]dão,
+      Há [B7/4]livre per[B7]dão, há [A/B]livre per[E]dão!
+      [E]Vem, pecador, acei[A]tar este [E]dom:
+      [B7]De Deus um livre per[E]dão!
+      [E]Vem, sim, agora em Je[A]sus confi[E]ar,
+      Je[B7/4]sus confi[B7]ar, Je[A/B]sus confi[E]ar;
+      [E]Vida perene vais [A]nele encon[E]trar;
+      [B]E pleno e [F#]livre per[B]dão! [B7]
 
-      Longe de Cristo só podes sofrer,
-      Mas nos seus braços há sumo prazer.
-      Em Deus há livre perdão!
-      Trevas te cercam? Oh, vem para a luz;
-      Paz, força e vida terás em Jesus
-      E pleno e livre perdão!
+      {soc: Coro}
+      [E]Cristo está pronto pra [A]te perdo[E]ar,
+      Pra [B7/4]te perdo[B7]ar, pra [A/B]te perdo[E]ar!
+      [E]Ó pecador, porque [A]não acei[E]tar?
+      [B7]Em Deus há livre per[E]dão.
+      {eoc}
 
-      Cristo está pronto pra te perdoar!
-      Ó pecador, por que não aceitar?
-      Em Deus há livre perdão.
+      [E]Longe de Cristo só [A]podes so[E]frer,
+      Só [B7/4]podes so[B7]frer, só [A/B]podes so[E]frer;
+      [E]Mas nos seus braços há [A]sumo pra[E]zer;
+      [B7]Em Deus há livre per[E]dão!
+      [E]Trevas te cercam? Oh! [A]vem para a [E]luz,
+      Oh! [B7/4]vem para a [B7]luz, oh! [A/B]vem para a [E]luz,
+      [E]Paz, força e vida te[A]rás em Je[E]sus;
+      [B]E pleno e [F#]livre per[B]dão! [B7]
 
-      Basta pensar só no seu grande amor,
-      No seu sofrer e na morte de horror,
-      Pra ver que há livre perdão!
-      Arrependido, te entrega a Jesus,
-      Que te concede perdão pela cruz,
-      Sim, pleno e livre perdão!
+      [E]Basta pensar só no [A]seu grande a[E]mor,
+      No [B7/4]seu grande a[B7]mor, no [A/B]seu grande a[E]mor,
+      [E]No seu sofrer e na [A]morte de hor[E]ror,
+      [B7]Pra ver que há livre per[E]dão!
+      [E]Arrependido te en[A]trega a Je[E]sus,
+      Te en[B7/4]trega a Je[B7]sus, te en[A/B]trega a Je[E]sus,
+      [E]Que te concede per[A]dão pela [E]cruz;
+      [B]Sim, pleno e [F#]livre per[B]dão! [B7]
 
-      Sim, há perdão para aquele que crer!
-      E mesmo agora tu podes obter
-      De Deus um livre perdão!
-      Cristo te espera, sim, vem como estás;
-      Oh, vem agora, pois receberás
-      Um pleno elivre perdão!
+      [E]Sim, há perdão para a[A]quele que [E]crer,
+      A[B7/4]quele que [B7]crer, a[A/B]quele que [E]crer!
+      [E]E mesmo agora tu [A]podes ob[E]ter
+      [B7]De Deus um livre per[E]dão.
+      [E]Cristo espera, sim, [A]vem como es[E]tás,
+      Sim, [B7/4]vem como es[B7]tás, sim, [A/B]vem como es[E]tás;
+      [E]Oh! vem agora, pois [A]recebe[E]rás
+      [B]Um pleno e [F#]livre per[B]dão! [B7]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

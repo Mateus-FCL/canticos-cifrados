@@ -1,12 +1,14 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 554
 titulo: O Evangelho
 versoes:
-  - chordpro: |-
-      O meu Salvador, por seu grande amor,
-      Do céu, veio aqui morrer,
+  - tom: Eb
+    chordpro: |-
+      O [Eb]meu Salvador, por [Ab]seu grande amor,
+      Do [Eb]céu, veio aqui mor[Bb]rer,
       Pra, salvo, levar quem nele confiar
       E ir sempre com Ele viver.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

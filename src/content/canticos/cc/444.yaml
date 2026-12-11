@@ -1,34 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 444
 titulo: Brasil
 versoes:
-  - chordpro: |-
-      Do vasto Mato Grosso
-      À costa Ceará,
-      Por vilas e cidades,
-      Do sul ao Grão-Pará,
-      Desse evangelho santo,
-      Que nos legou Jesus,
-      Ao povo brasileiro
-      Levemos nós a luz!
+  - tom: F
+    chordpro: |-
+      [F]Do vasto [C7]Mato [F]Grosso à [Am7]costa [Bb]Ce[C4]ará, [C]
+      Por [F]vilas [C7]e [F]cida - [Am7]des, [Dm7]do sul ao [G7]Grão-[C]Pa[C/Bb]rá,
+      Desse e[F/A]vangelho [Bb]san - [C]to, [C/Bb]que [F/A]nos le[Bb]gou Je[C4]sus, [C]
+      Ao [F]povo [Am7]brasi - [Dm7]leiro le[Bb]vemos [C4]nós [C]a [F4]luz! [F]
 
-      Do sul ao Amazonas,
-      Do centro até o mar,
-      A doce nova corre
-      Do amor que não tem par.
-      E muitos foram salvos
-      Da morte e perdição,
-      Pois, crendo, agora, em Cristo,
-      Já têm a salvação.
+      Do [F]sul ao [C7]Ama[F]zonas, do [Am7]centro a[Bb]té ao [C4]mar, [C]
+      A [F]doce [C7]nova [F]cor - [Am7]re do a[Dm7]mor que [G7]não tem [C]par. [C/Bb]
+      E [F/A]muitos foram [Bb]sal-[C]vos [C/Bb]da [F/A]morte e [Bb]perdi[C4]ção, [C]
+      Pois, [F]crendo a[Am7]gora em [Dm7]Cristo, já [Bb]têm a [C4]sal-[C]va-[F4]ção. [F]
 
-      Mas muitos infelizes
-      Que devem ser cristãos,
-      Adoram Deuses feitos
-      Por suas próprias mãos.
-      De tão fatal pecado,
-      A idolatria vil,
-      Unidos no evangelho,
-      Salvemos o Brasil.
+      Mas [F]muitos [C7]infe[F]lizes que [Am7]devem [Bb]ser cris[C4]tãos, [C]
+      A[F]doram [C7]deuses [F]fei - [Am7]tos por [Dm7]suas [G7]próprias [C]mãos. [C/Bb]
+      De [F/A]tão fatal pe[Bb]ca - [C]do, [C/Bb]a [F/A]idola[Bb]tria [C4]vil, [C]
+      U[F]nidos no e[Am7]vange[Dm7]lho, sal[Bb]vemos [C4]o [C]Bra-[F4]sil! [F]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

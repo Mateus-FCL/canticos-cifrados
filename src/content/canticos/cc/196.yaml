@@ -1,34 +1,27 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 196
 titulo: Conta-me
 versoes:
-  - chordpro: |-
-      Conta-me a história de Cristo,
-      Grava-a no meu coração;
-      Conta-me a história preciosa,
-      Pois ele dá salvação.
-      Conta que os anjos em coro
-      Deram louvor a Jeová.
-      Oh! Glória a Deus nas alturas
-      Pelo perdão que nos dá! (bis)
+  - tom: D
+    chordpro: |-
+      [D]Conta-me a história de [A/C#]Cristo; [Bm]Grava-a no [A/C#]meu cora[D]ção;
+      [D]Conta-me a história preci[A/C#]o - [Bm]sa, [A]Pois ele [E7]dá salva[A]ção.
+      [A7]Conta que os anjos em [D4]co - [D]ro, [G]Deram louvor a Jeo[D]vá.
+      [Bm]Oh! Glória a [F#]Deus nas al[G]turas, [D/A]Pelo per[A7]dão que nos [D]dá
+      [Bm]Oh! Glória a [F#]Deus nas al[G]turas, [D/A]Pelo per[A7]dão que nos [D]dá
 
-      Cristo sofreu no deserto,
-      Dias amargos passou
-      Pelo maligno tentado,
-      Mas em poder triunfou.
-      Conta dos seus sofrimentos
-      Que ele por nós padeceu
-      Quando, em terrível angústia,
-      Lá no calvário morreu! (bis)
+      [D]Cristo sofreu no de[A/C#]serto, [Bm]Dias a[A/C#]margos pas[D]sou
+      [D]Pelo maligno ten[A/C#]ta - [Bm]do, [A]Mas em po[E7]der triun[A]fou.
+      [A7]Conta dos seus sofri[D4]men-[D]tos, [G]Que ele por nós pade[D]ceu
+      [Bm]Quando em ter[F#]rível an[G]gústia, [D/A]Lá no Cal[A7]vário mor[D]reu!
+      [Bm]Quando em ter[F#]rível an[G]gústia, [D/A]Lá no Cal[A7]vário mor[D]reu! [D/A]
 
-      Conta do cálix amargo;
-      Ele sofreu maldição!
-      Conta do triste sepulcro,
-      Conta da ressurreição.
-      Oh! grande amor indivizível!
-      Graça e favor divinal!
-      Santos louvores cantemos (bis)
-      Ao Salvador eternal!
+      [D]Conta do cálix a[A/C#]margo; [Bm]Ele so[A/C#]freu maldi[D]ção!
+      [D]Conta do triste se[A/C#]pul - [Bm]cro, [A]Conta da [E7]ressurrei[A]ção.
+      [A7]Oh! grande amor indi[D4]zí - [D]vel! [G]Graça e favor divi[D]nal!
+      [Bm]Santos lou[F#]vores can[G]temos, [D/A]Ao Salva[A7]dor eter[D]nal!
+      [Bm]Santos lou[F#]vores can[G]temos, [D/A]Ao Salva[A7]dor eter[D]nal! [D/A]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

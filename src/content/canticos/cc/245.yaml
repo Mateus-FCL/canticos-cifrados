@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 245
 titulo: Cristo Vai Passar
@@ -6,32 +6,42 @@ pessoas:
   - J.H.Tenney
   - Elisha A.Hoffmann(1839-1929)
 versoes:
-  - chordpro: |-
-      Há hoje alguem esperando para Jesus encontrar?
-      Venha sem mais demorar-se, Cristo vai hoje passar.
-      Ei-Lo de mãos estendidas, cheio de graça sem par.
-      Oh que ventura inaudita, Cristo vai hoje passar.
+  - tom: F
+    chordpro: |-
+      [F]Há hoje alguém espe[F/A]rando,
+      [C7/G]Para Je[C7]sus encon[F]trar?
+      [F]Venha, sem mais demo[F/A]rar-se,
+      [C7/G]Cristo vai [G7]hoje pas[C]sar! [C7]
+      [F]Ei-lo de mãos esten[C4]di-[C]das, [C#°]
+      [Dm]Cheio de [G7]graça sem [C]par. [C7]
+      [F]Oh! que ven[F7]tura inau[Bb]di - [B°]ta,
+      [F/C]Cristo vai [C7]hoje pas[F]sar!
 
-      Cristo vai hoje passar, passar, passar!
-      Passa de amor transbordando, todos a Si convidando.
-      O Mestre vai hoje passar, sim hoje Ele vai passar
+      {soc: Coro}
+      [F]Cristo vai hoje pas[C]sar, Pas[C/Bb]sar, pas[F/A]sar!
+      [F]Passa de a[D7]mor transbor[Gm]dando,
+      [Bbm]Todos a [Eb7/9]si convi[F4]dan - [F]do.
+      O [Bb]Mestre vai [B°]hoje pas[F/C]sar,
+      [F]Sim, [C7]hoje Ele vai pas[F]sar.
+      {eoc}
 
-      Há inda alguem duvidando do Seu poder de salvar?
-      Pois venha experimenta-lo, Cristo vai hoje passar.
-      O Seu poder é divino, o Seu amor é sem par.
-      Oh coração quebrantado, Cristo vai hoje passar.
+      [F]Há inda alguém duvi[F/A]dando,
+      [C7/G]Do seu po[C7]der de sal[F]var?
+      [F]Pois venha experimen[F/A]tá-lo,
+      [C7/G]Cristo vai [G7]hoje pas[C]sar! [C7]
+      [F]O seu poder é di[C4]vi - [C]no, [C#°]
+      [Dm]O seu a[G7]mor é sem [C]par. [C7]
+      [F]Ó cora[F7]ção quebran[Bb]ta - [B°]do!
+      [F/C]Cristo vai [C7]hoje pas[F]sar!
 
-      Cristo vai hoje passar, passar, passar!
-      Passa de amor transbordando, todos a Si convidando.
-      O Mestre vai hoje passar, sim hoje Ele vai passar
-
-      Há inda alguem demorando para Jesus aceitar?
-      Eis que o Senhor está perto, Ele vai hoje passar.
-      Oh pecador desditoso, não cesses pois de clamar.
-      Vem tuas culpas chorando, Cristo vai hoje passar!
-
-      Cristo vai hoje passar, passar, passar!
-      Passa de amor transbordando, todos a Si convidando.
-      O Mestre vai hoje passar, sim hoje Ele vai passar
+      [F]Há inda alguém demo[F/A]rando,
+      [C7/G]Para Je[C7]sus acei[F]tar?
+      [F]Eis que o Senhor está [F/A]perto,
+      [C7/G]Ele vai [G7]hoje pas[C]sar! [C7]
+      [F]Ó pecador desdi[C4]to - [C]so, [C#°]
+      [Dm]Não cesses [G7]pois de cla[C]mar! [C7]
+      [F]Vem tuas [F7]culpas cho[Bb]ran - [B°]do;
+      [F/C]Cristo vai [C7]hoje pas[F]sar!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,32 +1,23 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 516
 titulo: Além da Morte
 versoes:
-  - chordpro: |-
-      Há uma terra de prazer,
-      Morada dos que crêem;
-      O dia eterno reina ali,
-      Tristezas nunca têm.
+  - tom: A
+    chordpro: |-
+      [A]Há uma [F#m]terra de pra[D]zer, Mo[A]rada [A/C#]dos que [D7M]crê - [E4]em; [E]
+      O [A]dia e[F#m]terno [D]reina a[A]li, [A7]Tris-[D]tezas [A/E]nun-ca [E]têm. [A]
+      É pri[A]mavera [F#m]sempre a[D]li, E as [A]flores [A/C#]dura[D7M]rão; [E4] [E]
+      A[A]legres [F#m]campos, [D]verdes, [A]bons, [A7]Na [D]linda [A/E]terra es-[E]tão. [A]
 
-      É primavera sempre ali,
-      E as flores durarão;
-      Alegres campos, verdes, bons,
-      Na linda terra estão.
+      Po[A]rém à en[F#m]trada [D]do pa[A]ís, Há [A/C#]um pro[D7M]fundo [E4]mar; [E]
+      Por [A]suas [F#m]águas, nós, mor[D]tais, [A]Ha-[A7]vemos [D]de pas-[A/E]sar. [E] [A]
+      Os [A]via-[F#m]jantes, [D]com te[A]mor, À [A/C#]vista [D7M]desse [E4]mar, [E]
+      Tran[A]sidos [F#m]tremem [D]de ter[A]ror, [A7]E que[D]rem [A/E]re - [E]cu - [A]ar.
 
-      Porém à entrada do País
-      Há um profundo mar;
-      Por suas águas, nós, mortais,
-      Havemos de passar.
-
-      Os viajantes, com temor,
-      À vista desse mar,
-      Transidos, tremem de terror
-      E querem recuar.
-
-      Mas o Senhor caminho abriu,
-      Tirou da morte o horror;
-      Com gozo, os salvos hão de entrar
-      Naquela lar de amor.
+      Mas [A]o Se[F#m]nhor ca[D]minho a[A]briu, Ti[A/C#]rou da [D7M]morte o hor[E4]ror; [E]
+      Com [A]gozo os [F#m]salvos [D]hão de en[A]trar,
+      [A7]Na-[D]quele [A/E]lar de [E]a-[A]mor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

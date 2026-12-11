@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 150
 titulo: Para Casamentos
 versoes:
-  - chordpro: |-
-      Cheios de contentamento
-      Estamos, Senhor amado,
-      Porque é o casamento
-      Um Teu bom mandado.
+  - tom: Eb
+    chordpro: |-
+      [Eb]Cheios de contenta[Ab]men[Eb]to
+      [Eb]Estamos, Senhor a[Bb]mado,
+      [Eb]Porque é o casa[Ab]mento
+      [F]Um Teu bom man[Bb]dado.
 
       {soc: Coro}
-      Aos noivos dá proteção,
-      Concedendo o Teu amor,
-      Para eles em união,
-      Viverem p’ra Teu louvor.
+      [Bb]Aos noivos dá prote[Eb]ção,
+      [Bb]Concedendo o Teu a[Eb]mor,
+      [Ab]Para eles em união,
+      Vive[Eb]rem p’ra [Bb]Teu lou[Eb]vor.
       {eoc}
 
-      Faze viverem guardados
-      Na Tua santa doutrina
-      E só andarem guiados
-      Por Tua mão divina.
+      [Eb]Faze viverem guar[Ab]da[Eb]dos
+      [Eb]Na Tua santa dou[Bb]trina
+      [Eb]E só andarem [Ab]guiados
+      [F]Por Tua mão di[Bb]vina.
 
       {soc: Coro}
-      Aos noivos dá proteção,
-      Concedendo o Teu amor,
-      Para eles em união,
-      Viverem p’ra Teu louvor.
+      [Bb]Aos noivos dá prote[Eb]ção,
+      [Bb]Concedendo o Teu a[Eb]mor,
+      [Ab]Para eles em união,
+      Vive[Eb]rem p’ra [Bb]Teu lou[Eb]vor.
       {eoc}
 
-      Confirma esta aliança,
-      Nós Te pedimos ainda,
-      Enchendo-os da esperança
-      Da Tua santa vinda.
+      [Eb]Confirma esta a[Ab]lian[Eb]ça,
+      [Eb]Nós Te pedimos [Bb]ainda,
+      [Eb]Enchendo-os da espe[Ab]rança
+      [F]Da Tua santa [Bb]vinda.
 
       {soc: Coro}
-      Aos noivos dá proteção,
-      Concedendo o Teu amor,
-      Para eles em união,
-      Viverem p’ra Teu louvor.
+      [Bb]Aos noivos dá prote[Eb]ção,
+      [Bb]Concedendo o Teu a[Eb]mor,
+      [Ab]Para eles em união,
+      Vive[Eb]rem p’ra [Bb]Teu lou[Eb]vor.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

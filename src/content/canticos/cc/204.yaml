@@ -1,28 +1,33 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 204
 titulo: Reconciliai-vos
 versoes:
-  - chordpro: |-
-      Eis a ordem dos céus, do nosso Deus e Pai:
-      Todo o pecador venha ao Salvador,
-      Pois não não quer que ninguém se perca! Oh, escutai!
-      Reconciliai-vos já com Deus!
+  - tom: Bb
+    chordpro: |-
+      [Bb]Eis a or[Bb/D]dem dos [Eb]céus, do [Bb/F]nosso Deus e [Bb]Pai:
+      [Dm]Todo [Cm]pecador [F] venha ao [Bb4]Salva[Bb]dor!
+      [Bb]Pois não quer [Bb/D]que nin[Eb]guém se [Bb/F]perca, Oh! escu[Bb]tai!
+      Reconci[F/C]liai-vos [C7]já com [F]Deus! [F7]
 
-      Eis o mandado que vem dos céus
-      Aos pecadores perdidos, réus:
-      Arrependei-vos já!
-      Reconciliai-vos já
-      Com o nosso Deus e Pai! (bis)
+      {soc: Coro}
+      Eis o man[Bb]dado que [Eb/F]vem dos [Bb]céus [Eb] [Bb]
+      Aos pe[Cm]cadores [Cm/Bb]perdi - dos, [F/A]réus; [Gm7] [F]
+      Arre[Bb]pendei-vos [Bb/D]já! Reconcili[Eb]ai-vos
+      Já com o [Bb/F]nosso [F]Deus e [Bb]Pai, [F]
+      Arre[Bb]pendei-vos [Bb/D]já! Reconcili[Eb]ai-vos
+      Já [C/E]com o [Bb/F]nosso [F]Deus e [Bb]Pai.
+      {eoc}
 
-      Vinde a Deus sem receio! Cristo já remiu
-      Todo pecador por seu grande amor!
-      Dá perdão aos que crêem; pois ele o garantiu!
-      Reconciliai-vos já com Deus!
+      [Bb]Vinde a [Bb/D]Deus sem [Eb]receio! [Bb/F]Cristo já re[Bb]miu
+      [Dm]Todo [Cm]pecador [F] por seu [Bb4]grande a[Bb]mor!
+      [Bb]Dá perdão [Bb/D]aos que [Eb]crêem; pois [Bb/F]Ele o garan[Bb]tiu!
+      Reconci[F/C]liai-vos [C7]já com [F]Deus! [F7]
 
-      Deus não dá salvação àqueles que não crêem!
-      Todo pecador tem o seu favor
-      Quando humilde e contrito a Jesus Cristo vem!
-      Reconciliai-vos já com Deus!
+      [Bb]Deus não [Bb/D]dá sal[Eb]vação àque[Bb/F]les que não [Bb]crêem!
+      [Dm]Todo [Cm]pecador [F] tem o [Bb4]seu fa[Bb]vor
+      [Bb]Quando hu[Bb/D]milde e con[Eb]trito a Je[Bb/F]sus Cristo [Bb]vem!
+      Reconci[F/C]liai-vos [C7]já com [F]Deus! [F7]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

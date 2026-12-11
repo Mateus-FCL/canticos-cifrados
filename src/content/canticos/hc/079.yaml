@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 79
 titulo: Sua Graça Me Basta
 versoes:
-  - chordpro: |-
-      Quando me sinto fraco, não tenho mais vigor,
-      Não vendo mais o brilho do sol, da clara luz;
-      Jesus está comigo, é meu Consolador;
-      Ele jamais me deixa, pois sempre me conduz.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Quando me sin[Cm]to fraco, [F]não tenho mais vi[Bb]gor,
+      [Bb]Não vendo mais o [F]brilho [C]do sol, da clara [F]luz;
+      [Bb]Jesus está [Cm]comigo, [F]é meu Consola[Bb]dor;
+      [Eb]Ele jamais me [Bb]dei[G]xa, [C]pois sempre [F]me con[Bb]duz.
 
       {soc: Coro}
-      Sua graça me basta a mim, a mim,
-      Sus graça me basta a mim;
-      Na vida d’aquém, no céu também,
-      Sua graça me basta a mim.
+      Sua [Bb]graça me basta a mim, a mim,
+      Sus [Eb]graça me basta a [Bb]mim;
+      Na [Eb]vida d’aquém, no [Bb]céu tam[Eb]bém,
+      Sua [C]graça me [F]basta a [Bb]mim.
       {eoc}
 
-      Quando a tempestade vem contra mim feroz,
-      Nas trevas navegando com minha embarcação,
-      Cristo Jesus me anima, ouço a Sua voz;
-      "Eis que estou contigo, por que temer, então?"
+      [Bb]Quando a tempes[Cm]tade [F]vem contra mim fe[Bb]roz,
+      [Bb]Nas trevas nave[F]gando [C]com minha embarca[F]ção,
+      [Bb]Cristo Jesus me a[Cm]nima, [F]ouço a Sua [Bb]voz;
+      "[Eb]Eis que estou con[Bb]ti[G]go, [C]por que te[F]mer, en[Bb]tão?"
 
       {soc: Coro}
-      Sua graça me basta a mim, a mim,
-      Sus graça me basta a mim;
-      Na vida d’aquém, no céu também,
-      Sua graça me basta a mim.
+      Sua [Bb]graça me basta a mim, a mim,
+      Sus [Eb]graça me basta a [Bb]mim;
+      Na [Eb]vida d’aquém, no [Bb]céu tam[Eb]bém,
+      Sua [C]graça me [F]basta a [Bb]mim.
       {eoc}
 
-      Quando m’atingem os dardos do inimigo audaz,
-      Que busca com astúcia a vida me tirar,
-      Eu clamo, então, a Cristo, meu Salvador veraz,
-      O qual me dá vitória, se nEle eu confiar.
+      [Bb]Quando m’atingem os [Cm]dardos [F]do inimigo au[Bb]daz,
+      [Bb]Que busca com as[F]túcia [C]a vida me ti[F]rar,
+      [Bb]Eu clamo, então, a [Cm]Cristo, [F]meu Salvador ve[Bb]raz,
+      [Eb]O qual me dá vi[Bb]tó[G]ria, [C]se nEle eu [F]con[Bb]fiar.
 
       {soc: Coro}
-      Sua graça me basta a mim, a mim,
-      Sus graça me basta a mim;
-      Na vida d’aquém, no céu também,
-      Sua graça me basta a mim.
+      Sua [Bb]graça me basta a mim, a mim,
+      Sus [Eb]graça me basta a [Bb]mim;
+      Na [Eb]vida d’aquém, no [Bb]céu tam[Eb]bém,
+      Sua [C]graça me [F]basta a [Bb]mim.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

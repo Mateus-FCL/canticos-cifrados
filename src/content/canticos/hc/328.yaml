@@ -1,51 +1,53 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 328
 titulo: O Pão da Vida
 versoes:
-  - chordpro: |-
-      O pão da vida, descido dos céus,
-      Dá paz, saúde e vigor;
-      O pão celeste, mandado por Deus,
-      É Cristo, o Salvador;
-      O Redentor, vem sem tardar,
-      Do pecador o mal sanar!
-      Se algum perdido buscar Tua luz,
-      Depressa vem a paz lhe dar;
-      Não tardes mais, amoroso Jesus,
-      Ó vem me confortar!
+  - tom: G
+    chordpro: |-
+      O [G]pão da vida, descido dos céus,
+      Dá [D]paz, saúde [G]e vigor;
+      O [G]pão celeste, mandado por Deus,
+      É [D]Cristo, o Salva[G]dor;
+      O [D]Redentor, vem [G]sem tardar,
+      Do [A]pecador o mal sa[D]nar!
+      Se al[G]gum perdido buscar Tua [C]luz,
+      De[D]pressa vem a [G]paz lhe dar;
+      Não [G]tardes mais, amoroso Je[C]sus,
+      Ó [D]vem me confor[G]tar!
 
-      Há gozo santo p'ra quem tem a luz,
-      Em se lembrar do seu Senhor,
-      E só falar do amor de Jesus,
-      O grande Redentor!
-      Teu jugo é doce, meu Senhor,
-      Teu fardo é leve, que amor!
-      Se eu não posso levar minha cruz,
-      Depressa vem me ajudar;
-      Não tardes mais, amoroso Jesus,
-      Ó vem me confortar!
+      Há [G]gozo santo p'ra quem tem a luz,
+      Em [D]se lembrar do [G]seu Senhor,
+      E [G]só falar do amor de Jesus,
+      O [D]grande Reden[G]tor!
+      Teu [D]jugo é doce, [G]meu Senhor,
+      Teu [A]fardo é leve, que a[D]mor!
+      Se [G]eu não posso levar minha [C]cruz,
+      De[D]pressa vem me a[G]judar;
+      Não [G]tardes mais, amoroso Je[C]sus,
+      Ó [D]vem me confor[G]tar!
 
-      Por duras provas e perseguições,
-      Tu fazes o fiel passar;
-      E quem vencer há de ter galardão,
-      Também no céu lugar,
-      Eu lá verei Teu esplendor,
-      A Tua glória. Salvador;
-      Se não puder carregar minha cruz,
-      Depressa vem me auxiliar;
-      Não tardes mais, amoroso Jesus,
-      Ó vem me confortar!
+      Por [G]duras provas e perseguições,
+      Tu [D]fazes o [G]fiel passar;
+      E [G]quem vencer há de ter galardão,
+      Tam[D]bém no céu lu[G]gar,
+      Eu [D]lá verei Teu [G]esplendor,
+      A [A]Tua glória. Salva[D]dor;
+      Se [G]não puder carregar minha [C]cruz,
+      De[D]pressa vem me au[G]xiliar;
+      Não [G]tardes mais, amoroso Je[C]sus,
+      Ó [D]vem me confor[G]tar!
 
-      Jesus, o Teu insondável amor,
-      Me faz sentir no coração;
-      O amor de Deus, este santo amor,
-      E viverei, então;
-      A Ti, Jesus, eu dou louvor;
-      Tu me dás graça e vigor;
-      Tu és o pão que a vida produz;
-      Minh'alma vem alimentar;
-      Não tardes mais, amoroso Jesus
-      O vem me confortar!
+      Je[G]sus, o Teu insondável amor,
+      Me [D]faz sentir no [G]coração;
+      O a[G]mor de Deus, este santo amor,
+      E [D]viverei, en[G]tão;
+      A [D]Ti, Jesus, eu [G]dou louvor;
+      Tu [A]me dás graça e vi[D]gor;
+      Tu [G]és o pão que a vida pro[C]duz;
+      Minh'[D]alma vem a[G]limentar;
+      Não [G]tardes mais, amoroso Je[C]sus
+      O [D]vem me confor[G]tar!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

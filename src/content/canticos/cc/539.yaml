@@ -1,37 +1,30 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 539
 titulo: Brilhando
 versoes:
-  - chordpro: |-
-      Vejo no céu resplendente
-      Do sol a clara luz;
-      Quero viver tão-somente
-      Brilhando por Jesus.
+  - tom: G
+    chordpro: |-
+      [G]Vejo no [G/B]céu resplen[D/A]dente, Do [D]sol a clara [G]luz;
+      [G]Quero vi[G/B]ver tão so[D/A]mente, Bri[D]lhando por Je[C/G]sus. [G]
 
-      Brihando, brilhando,
-      Quero brilhar como a luz!
-      Brihando, brilhando,
-      Sempre brilhar por Jesus!
+      {soc: Coro}
+      Bri[G]lhan - [G/B]do, bri[D/A]lhando,
+      [D]Quero brilhar como a [C/G]luz! [G]
+      Bri[G]lhan - [G/B]do, bri[D/A]lhando, [D]Sempre brilhar por Je[C/G]sus! [G]
+      {eoc}
 
-      Eu quero em tudo exaltá-lo,
-      Na escola e no estudar;
-      Nunca também olvidá-lo
-      Em casa e no brincar.
+      [G]Eu quero em [G/B]tudo exal[D/A]tá-lo, Na es[D]cola e no estu[G]dar;
+      [G]Nunca tam[G/B]bém olvi[D/A]dá-lo, Em [D]casa e no brin[C/G]car. [G]
 
-      Com um viver diligente,
-      Assim me quer Jesus;
-      Sempre com rosto contente,
-      Brilhando como a luz.
+      [G]Com um vi[G/B]ver dili[D/A]gente, As[D]sim me quer Je[G]sus;
+      [G]Sempre com [G/B]rosto con[D/A]tente, Bri[D]lhando como a [C/G]luz. [G]
 
-      Do feio e triste pecado,
-      Senhor, vem-me guardar;
-      Sempre por ti amparado
-      Desejo, ó Deus, andar.
+      [G]Do feio e [G/B]triste pe[D/A]cado, Se[D]nhor, vem-me guar[G]dar;
+      [G]Sempre por [G/B]ti ampa[D/A]rado, De[D]sejo, ó Deus, an[C/G]dar. [G]
 
-      Se esta é a tua vontade,
-      Brilhando viverei,
-      E pela tua bondade
-      Ao lindo céu irei.
+      [G]Se esta é a [G/B]tua von[D/A]tade, Bri[D]lhando vive[G]rei,
+      [G]E pela [G/B]tua bon[D/A]dade, Ao [D]lindo céu i[C/G]rei. [G]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,42 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 413
 titulo: Lealdade
 versoes:
-  - chordpro: |-
-      É ordem do Senhor,
-      Selada com amor:
-      Fiéis, leais, prossegui,
-      Mesmo até morrer!
-      Não fraquejeis, irmãos,
-      Deveis ser bons cristãos
-      E ser fiéis e leais
-      A Cristo, Salvador!
+  - tom: F
+    chordpro: |-
+      [F]É ordem [Bb/C]do Se[F]nhor, [C7]se - [F]lada com amor:
+      [F]Fiéis, leais, prossegui, [F/A]mesmo [C7/G]até [F]mor-[C7]rer!
+      Não [F]fraque[Bb/C]jeis, ir[F]mãos, [C7]de-[F]veis ser bons cristãos
+      [Bb/C]E ser [F]fiéis [F/A]e le[Bb7M]ais a [C]Cristo, Salva[F]dor!
 
-      Seu amor pregai,
-      Almas conquistai!
-      Manda-nos Jesus, Senhor.
-      Avante, avante, irmãos,
-      Sim, como bons cristãos,
-      Fiéis e sempre leais
-      A Cristo, Salvador!
+      {soc: Coro}
+      [Bb]Seu amor pregai, [F]almas [C7/G]conquis[F/A]tai!
+      [G7]Manda-nos Jesus, Se[C]nhor! [C7]
+      A[F]vante, a[Bb/C]vante, ir[F]mãos, [C7]sim, [F]como bons cristãos,
+      [Bb/C]Fiéis e [F]sempre [F/A]le[Bb7M]ais a [C]Cristo, Salva[F]dor!
+      {eoc}
 
-      Oh, vinde-vos unir,
-      Dispostos para agir,
-      Fiéis, leais no labor,
-      Mesmo até morrer!
-      O mal a derrotar,
-      A luz fazei brilhar,
-      Fiéis e sempre leais
-      A Cristo, Salvador!
+      Oh! [F]vinde [Bb/C]vos u[F]nir, [C7]dis-[F]postos para agir,
+      [F]Fiéis, leais no labor, [F/A]mesmo [C7/G]até [F]mor-[C7]rer,
+      O [F]mal a [Bb/C]derro[F]tar, [C7]a [F]luz fazei brilhar,
+      [Bb/C]Fiéis e [F]sempre [F/A]le[Bb7M]ais a [C]Cristo, Salva[F]dor!
 
-      Eis-nos, Senhor, aqui;
-      Consagra-nos a ti;
-      Queremos, pois, ser fiéis,
-      Mesmo até morrer!
-      A causa defender,
-      Teu reino promover,
-      Fiéis e sempre leais
-      A Cristo, Salvador!
+      Eis-[F]nos, Se[Bb/C]nhor, a[F]qui, [C7]con-[F]sagra-nos a ti;
+      Que[F]remos pois ser fiéis, [F/A]mesmo [C7/G]até [F]mor-[C7]rer!
+      A [F]causa de[Bb/C]fender, [F]teu [C7]reino [F]promover,
+      [Bb/C]Fiéis e [F]sempre [F/A]le[Bb7M]ais a [C]Cristo, Salva[F]dor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

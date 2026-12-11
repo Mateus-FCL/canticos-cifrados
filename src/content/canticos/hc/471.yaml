@@ -1,64 +1,66 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 471
 titulo: Avançai Fiéis
 versoes:
-  - chordpro: |-
-      Avançai, fiéis soldados,
-      Contra as hostes infernais;
-      Ouve-se de guerra, brados,
-      Homens de Gideão sejais;
-      Deste mundo, a ilusão,
-      O terror da própria morte
-      Não nos turba o coração;
-      Torna Deus, o fraco - forte.
+  - tom: G
+    chordpro: |-
+      [G]Avançai, fiéis sol[C]dados,
+      [G]Contra as hostes infer[D]nais;
+      [G]Ouve-se de guerra, [C]brados,
+      Homens [D]de Gideão se[G]jais;
+      [D]Deste mundo, a ilu[G]são,
+      [G]O terror da própria [D]morte
+      [D]Não nos turba o cora[Em]ção;
+      [A]Torna Deus, o fraco - for[D]te.
 
       {soc: Coro}
-      Pelo sangue do Cordeiro
+      [D]Pelo sangue [G]do Cordeiro
       Nós vamos, sim, triunfar,
-      O Senhor, ao vencedor vai coroar;
-      Hei de vencer
-      Com Jesus, o verdadeiro,
-      Hei de vencer,
-      Pelo Seu poder.
+      [D]O Senhor, ao [G]vencedor vai [D]co[G]roar;
+      [G]Hei de ven[C]cer
+      [G]Com Jesus, o [Em]verda[D]deiro,
+      [Am]Hei de vencer,
+      [D]Pelo Seu po[G]der.
       {eoc}
 
-      Avançai, fiéis soldados,
-      A seguir o pavilhão;
-      Ei-lo na frente arvorado
-      Por Jesus, nosso Capitão;
-      Escutemos o clamor
-      Dos que foram abatidos;
-      Vamos, logo sem temor,
-      Em socorro dos feridos.
+      [G]Avançai, fiéis sol[C]dados,
+      [G]A seguir o pavi[D]lhão;
+      [G]Ei-lo na frente arvo[C]rado
+      Por Je[D]sus, nosso Capi[G]tão;
+      [D]Escutemos o cla[G]mor
+      [G]Dos que foram aba[D]tidos;
+      [D]Vamos, logo sem te[Em]mor,
+      [A]Em socorro dos feri[D]dos.
 
       {soc: Coro}
-      Pelo sangue do Cordeiro
+      [D]Pelo sangue [G]do Cordeiro
       Nós vamos, sim, triunfar,
-      O Senhor, ao vencedor vai coroar;
-      Hei de vencer
-      Com Jesus, o verdadeiro,
-      Hei de vencer,
-      Pelo Seu poder.
+      [D]O Senhor, ao [G]vencedor vai [D]co[G]roar;
+      [G]Hei de ven[C]cer
+      [G]Com Jesus, o [Em]verda[D]deiro,
+      [Am]Hei de vencer,
+      [D]Pelo Seu po[G]der.
       {eoc}
 
-      Avançai, fiéis soldados,
-      Sempre fortes, a lutar,
-      E os povos escravizados,
-      Ide avante, a libertar,
-      Manda Cristo avançar
-      A vanguarda dos remidos;
-      Galardão hão de alcançar
-      Os que forem destemidos!
+      [G]Avançai, fiéis sol[C]dados,
+      [G]Sempre fortes, a lu[D]tar,
+      [G]E os povos escravi[C]zados,
+      Ide a[D]vante, a liber[G]tar,
+      [D]Manda Cristo avan[G]çar
+      [G]A vanguarda dos re[D]midos;
+      [D]Galardão hão de alcan[Em]çar
+      [A]Os que forem destemi[D]dos!
 
       {soc: Coro}
-      Pelo sangue do Cordeiro
+      [D]Pelo sangue [G]do Cordeiro
       Nós vamos, sim, triunfar,
-      O Senhor, ao vencedor vai coroar;
-      Hei de vencer
-      Com Jesus, o verdadeiro,
-      Hei de vencer,
-      Pelo Seu poder.
+      [D]O Senhor, ao [G]vencedor vai [D]co[G]roar;
+      [G]Hei de ven[C]cer
+      [G]Com Jesus, o [Em]verda[D]deiro,
+      [Am]Hei de vencer,
+      [D]Pelo Seu po[G]der.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

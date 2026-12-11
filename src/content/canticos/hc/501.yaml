@@ -1,37 +1,39 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 501
 titulo: Vencendo Com o Bom Capitão
 versoes:
-  - chordpro: |-
-      O que serve a Deus de coração, vence o mal;
-      Quem vencer terá um galardão eternal;
-      Ó não queiras mais desanimar, quando vier a provação;
-      Vencerá, quem puro conservar seu coração.
+  - tom: G
+    chordpro: |-
+      [G]O que serve a Deus de [D]coração, vence o [G]mal;
+      [G]Quem vencer terá um ga[D]lardão [Am]e[A]ter[D]nal;
+      Ó não queiras mais de[G]sanimar, [D]quando vier a [Em]prova[B]ção;
+      [G]Vencerá, quem puro [C]conservar [G/D]seu co[D]ra[G]ção.
 
       {soc: Coro}
-      Com todo o fervor, contra o tentador,
-      Vencerá então, co’o bom Capitão!
+      [G]Com to[D]do o fervor, contra o [G]tentador,
+      [G]Vence[C]rá então, [G/D]co’o bom [D]Capi[G]tão!
       {eoc}
 
-      Nada poderá a fé tirar, que dá Deus;
-      Pois seu povo sempre vai guiar para os céus;
-      Quem a Ele tudo confessar, nunca lutará em vão,
-      Vencerá, quem puro conservar seu coração.
+      [G]Nada poderá a [D]fé tirar, que dá [G]Deus;
+      [G]Pois seu povo sempre [D]vai guiar [Am]para [A]os [D]céus;
+      [D]Quem a Ele tudo [G]confessar, [D]nunca luta[Em]rá em [B]vão,
+      [G]Vencerá, quem puro [C]conservar seu [G/D]co[D]ra[G]ção.
 
       {soc: Coro}
-      Com todo o fervor, contra o tentador,
-      Vencerá então, co’o bom Capitão!
+      [G]Com to[D]do o fervor, contra o [G]tentador,
+      [G]Vence[C]rá então, [G/D]co’o bom [D]Capi[G]tão!
       {eoc}
 
-      Eis que as armas para combater vêm dos céus,
-      São as armas d’eficaz poder do bom Deus;
-      Com a espada pode pelejar e vencer a tentação,
-      Vencerá, quem puro conservar seu coração.
+      [G]Eis que as armas para [D]combater vêm dos [G]céus,
+      [G]São as armas d’efi[D]caz po[Am]der do [A]bom [D]Deus;
+      [D]Com a espada pode pe[G]lejar [D]e vencer a [Em]tenta[B]ção,
+      [G]Vencerá, quem puro [C]conservar seu [G/D]co[D]ra[G]ção.
 
       {soc: Coro}
-      Com todo o fervor, contra o tentador,
-      Vencerá então, co’o bom Capitão!
+      [G]Com to[D]do o fervor, contra o [G]tentador,
+      [G]Vence[C]rá então, [G/D]co’o bom [D]Capi[G]tão!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

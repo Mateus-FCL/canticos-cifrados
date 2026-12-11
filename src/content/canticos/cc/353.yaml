@@ -1,38 +1,41 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 353
 titulo: Sou Pecador
 versoes:
-  - chordpro: |-
-      Ó Deus, tu me provaste a mim;
-      Ninguém se esconderá de ti;
-      Prevês para onde quero andar,
-      Conheces como vou falar.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Ó Deus, Tu me pro[F7]vaste a [Bb]mim,
+      Nin[Bb/D]guém se escon[F7/C]de[F7]rá de [Eb/Bb]Ti; [Bb]
+      Pre[Eb/F]vês para [Bb]onde [F7]quero an[Gm]dar,
+      Co[Gb]nheces [Bb]como [F7]vou fa[Bb]lar.
 
-      {c: Coro}
-      Sou pecador; dá-me perdão!
-      Segura minha débil mão!
-      Conduz meus fracos pés, Senhor,
-      E louvarei meu Benfeitor!
+      {soc: Coro}
+      Sou pe[Eb/F]cador, [Bb]dá-me [C°]per[F7/C]dão!
+      Se[Cm7]gura [F7]minha débil [Bb]mão!
+      Con[Eb/F]duz meus [Bb]fracos [Bb5+]pés, Se[Eb]nhor,
+      E [E°]lou[Bb]varei meu [F7]Benfei[Bb]tor!
+      {eoc}
 
-      Eu vivo à luz do teu olhar;
-      Senhor, quem poderá sondar
-      A ciência tua e teu poder,
-      Se é insondável teu saber?
+      [Bb]Eu vivo à luz do [F7]teu o[Bb]lhar;
+      Se[Bb/D]nhor, quem po[F7/C]de[F7]rá son[Eb/Bb]dar [Bb]
+      A ci[Eb/F]ência [Bb]tua e [F7]teu po[Gm]der,
+      Se é in[Gb]son[Bb]dável [F7]teu que[Bb]rer?
 
-      Nas trevas e na clara luz
-      A mão divina me conduz;
-      E, se fugindo dela vou,
-      De teu poder cercado estou.
+      [Bb]Nas trevas e na [F7]clara [Bb]luz
+      [Bb/D]A mão di[F7/C]vina [F7]me con[Eb/Bb]duz; [Bb]
+      [Eb/F]E, se fu[Bb]gindo [F7]dela [Gm]vou,
+      De [Gb]teu po[Bb]der cer[F7]cado es[Bb]tou.
 
-      Criaste-me; por tua mão
-      Formados os meus membros são;
-      As maravilhas do Senhor
-      Excedem muito a meu louvor.
+      [Bb]Criaste-me; por [F7]tua [Bb]mão
+      For[Bb/D]mados os [F7/C]meus [F7]membros [Eb/Bb]são; [Bb]
+      [Eb/F]As mara[Bb]vilhas [F7]do Se[Gm]nhor
+      Ex[Gb]cedem [Bb]muito a [F7]meu lou[Bb]vor.
 
-      Ó Deus da minha salvação,
-      Pesquisa, pois, meu coração;
-      Expurga-me, se houver em mim
-      Qualquer ofensa contra ti.
+      [Bb]É Deus da minha [F7]salva[Bb]ção,
+      Pes[Bb/D]quisa, pois, [F7/C]meu [F7]cora[Eb/Bb]ção; [Bb]
+      Ex[Eb/F]purga-[Bb]me se hou[F7]ver em [Gm]mim
+      Qual[Gb]quer o[Bb]fensa [F7]contra [Bb]Ti.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

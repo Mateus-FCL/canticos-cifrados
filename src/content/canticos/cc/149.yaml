@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 149
 titulo: Persistência em Oração
 versoes:
-  - chordpro: |-
-      Eis que, ó Pai, prostrados, Te rogamos nós:
-      Dá-nos a vitória, nesta luta atroz;
-      Dá-nos fé robusta para resistir -
-      É o que teus servos vimos Te pedir!
+  - tom: C
+    chordpro: |-
+      [C]Eis que, ó Pai, Pros[F]tra-[C]dos, te [G]ro[F/A]ga[G/B]mos nós:
+      [C]Dá-nos a [F]vi[C]tó - ria nesta [G]lu - [F/A]ta a[G/B]troz;
+      [G/F]Dá-nos fé ro[C/E]busta para [Dm7]re - [Dm/C]sis - [G/B]tir
+      [C]É [G/B]o [Am]que [Em]teus [F]ser-[Dm]vos [C/G]vimos [F/G]te [G7]pe - [C]dir!
 
-      Dá-nos persistência como a de Jacó,
-      Pra lutar orando, num desejo só,
-      Suplicando graça, sem desanimar,
-      Té que recebamos teu favor sem par!
+      [C]Dá-nos persis[F]tên-[C]cia como a [G]de [F/A]Ja - [G/B]có,
+      [C]Pra lutar o[F]ran-[C]do, num de[G]se - [F/A]jo [G/B]só,
+      [G/F]Suplicando [C/E]graça, sem de[Dm7]sa - [Dm/C]ni - [G/B]mar,
+      [C]Té [G/B]que [Am]re - [Em]ce - [F]ba - [Dm]mos [C/G]teu fa[F/G]vor [G7]sem [C]par!
 
-      E, se demorares em nos responder,
-      Firmes ficaremos, sem desfalecer;
-      Tu por graça tudo nos darás, Senhor,
-      Quando for provada nossa fé e amor!
+      [C]E, se demo[F]ra-[C]res em nos [G]res-[F/A]pon - [G/B]der,
+      [C]Firmes fica[F]re-[C]mos sem des[G]fa - [F/A]le - [G/B]cer;
+      [G/F]Tu por graça, [C/E]tudo nos da[Dm7]rá, [Dm/C]Se - [G/B]nhor
+      [C]Quan-[G/B]do [Am]for [Em]pro - [F]vada [Dm]a [C/G]nossa [F/G]fé [G7]e a-[C]mor
 
-      De salvar perdidos, pobres socorrer
-      E de dar-nos bênçãos tens real prazer.
-      Que alcancemos sempre tua compaixão!
-      Dá-nos fé mais forte, dá-nos tua mão!
+      [C]De salvar per[F]di - [C]dos, pobres [G]so - [F/A]cor - [G/B]rer
+      [C]E de dar-nos [F]bên[C]çãos tens re[G]al [F/A]pra - [G/B]zer,
+      [G/F]Que alcancemos [C/E]sempre tua [Dm7]com - [Dm/C]pai - [G/B]xão!
+      [C]Dá-[G/B]nos [Am]fé [Em]mais [F]for - [Dm]te, [C/G]dá-nos [F/G]tu [G7]a [C]mão!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 252
 titulo: A Porta Franca
@@ -6,26 +6,28 @@ pessoas:
   - Silas Jones Vail (1818-1884)
   - Lydia Baxter (1809-1874)
 versoes:
-  - chordpro: |-
-      Franqueada a porta a nós está,
-      Da perenal morada;
-      E Cristo nos concederá a triunfal entrada;
+  - tom: C
+    chordpro: |-
+      [C]Franqueada a porta a [F]nós es[C]tá
+      Da pe[F]re[Am]nal mo[G4]ra-[G]da;
+      E [C]Cristo nos con[F]cede[C]rá
+      A [C]triun[F7M]fal en[G]tra-[C]da.
 
-      Oh! quanto amor Jesus sentiu, pois Ele a porta já me abriu!
-      A mim, a mim, a porta já me abriu.
+      {soc: Coro}
+      Oh! [G]quanto amor Je[Am]sus sen[F]tiu,
+      Pois [C]ele a [F]porta [Am]já me a[G]briu!
+      A [C]mim, a [F]mim; A [C/G]porta [G]já me a[C]briu.
+      {eoc}
 
-      Se queres pecador entrar,
-      A porta está aberta;
-      Ali no céu terás lugar, que Cristo a ti oferta;
+      [C]Se queres, peca[F]dor, en[C]trar,
+      A [F]porta es[Am]tá a[G4]ber-[G]ta!
+      A[C]li no céu te[F]rás lu[C]gar
+      Que [C]Cristo a [F7M]ti o[G]fer-[C]ta.
 
-      Oh! quanto amor Jesus sentiu, pois Ele a porta já me abriu!
-      A mim, a mim, a porta já me abriu.
-
-      Oh! vinde pecadores já,
-      Sim vinde sem demora;
-      O tempo próprio passará, oh vinde entrar agora;
-
-      Oh! quanto amor Jesus sentiu, pois Ele a porta já me abriu!
-      A mim, a mim, a porta já me abriu.
+      [C]Oh! vinde peca[F]dores, [C]já,
+      Sim, [F]vinde [Am]sem de[G4]mo-[G]ra;
+      O [C]tempo próprio [F]passa[C]rá,
+      Oh! [C]vinde en[F7M]trar a[G]go-[C]ra!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,25 +1,27 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 138
 titulo: A Lei do Senhor
 versoes:
-  - chordpro: |-
-      Sábia, justa, santa e pura
-      É a lei do meu Senhor,
-      Que corrige a vida impura
-      Do perdido pecador.
-      Do Senhor o ensinamento
-      Nela tão perfeito está;
-      É tão cheia de preceitos
-      e conselhos santos dá!
+  - tom: G
+    chordpro: |-
+      [G]Sábia, justa, santa e [D7]pura,
+      É [G]a lei [D7]do meu Se[G]nhor,
+      Que cor[G]rige a vida im[D7]pura,
+      Do per[G]dido [D7]peca[G]dor.
+      [D7]Do Senhor o ensinamento,
+      [G]Nela tão perfeito está;
+      [G]É tão cheia de pre[D7]ceitos,
+      E con[G]selhos [D7]santos [G]dá!
 
-      Do Senhor os bons conselhos
-      Justos e benignos são;
-      NEles vejo, quais espelhos,
-      Quanto é mau meu coração.
-      Mais que o sol, resplandecentes,
-      Os preceitos do Senhor
-      Iluminam nossas mentes
-      Com divino resplendor.
+      [G]Do Senhor os bons con[D7]selhos,
+      Juntos [G]e be[D7]nignos [G]são;
+      Neles [G]vejo quais es[D7]pelhos,
+      Quanto é [G]mau meu [D7]cora[G]ção.
+      [D7]Mais que o sol, resplande[G]centes,
+      [G]Os preceitos do Senhor
+      [G]Iluminam nossas [D7]mentes,
+      Com di[G]vino [D7]resplen[G]dor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

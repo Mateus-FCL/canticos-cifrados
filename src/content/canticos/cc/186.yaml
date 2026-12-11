@@ -1,36 +1,40 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 186
 titulo: É Jesus Quem Salva
 versoes:
-  - chordpro: |-
-      O chorar não salva!
-      Mesmo o lagrimar sem fim
-      Jamais mancha carmesim
-      Poderá lavar em mim;
-      O chorar não salva!
+  - tom: D
+    chordpro: |-
+      [D]O chorar não [A7]sal - [Bm]va!
+      [A7]Mesmo o lagri[D]mar sem fim
+      [A7]Jamais mancha [D]carme[D/F#]sim,
+      [G]Pode[D]rá la[A7]var em [Bm]mim;
+      [G]O cho[D/A]rar não [A7]sal-[D]va! [D/F#]
 
-      Obras não me salvam!
-      Meus esforços sem cessar
-      Não me podem transformar,
-      Nem meus males expiar;
-      Obras não me salvam!
+      {soc: Coro}
+      [G]Foi Jesus que pa[D]de - [A7]ceu, [D] [D/F#]
+      [G]Sobre a cruz por [D]mim [A7]mor-[D]reu; [D/F#]
+      [G]Por seu [D]sangue que [A7]ver[Bm]teu,
+      [G]Pôde as[D/A]sim sal[A7]var-[D]me!
+      {eoc}
 
-      Foi Jesus que padeceu,
-      Sobre a cruz por mim morreu;
-      Por seu sangue que verteu
-      Pôde assim salvar-me!
+      [D]Obras não me [A7]sal-[Bm]vam!
+      [A7]Meus esforços [D]sem cessar
+      [A7]Não me podem [D]transfor[D/F#]mar,
+      [G]Nem meus [D]males [A7]expi[Bm]ar;
+      [G]Obras [D/A]não me [A7]sal-[D]vam! [D/F#]
 
-      Orações não salvam!
-      Apesar do seu fervor,
-      Petições não têm valor
-      Pra salvar o pecador;
-      Orações não salvam!
+      [D]Orações não [A7]sal-[Bm]vam!
+      [A7]Apesar do [D]seu fervor,
+      [A7]Petições não [D]têm va[D/F#]lor,
+      [G]Pra sal[D]var o [A7]peca[Bm]dor;
+      [G]Ora[D/A]ções não [A7]sal-[D]vam! [D/F#]
 
-      É Jesus quem salva!
-      Ele a obra consumou,
-      Meus pecados expiou,
-      Com seu sangue me lavou;
-      É Jesus quem salva!
+      [D]É Jesus quem [A7]sal-[Bm]va!
+      [A7]Ele a obra [D]consumou,
+      [A7]Meus pecados [D]expi[D/F#]ou,
+      [G]Com seu [D]sangue [A7]me la[Bm]vou;
+      [G]É Je[D/A]sus quem [A7]sal-[D]va! [D/F#]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

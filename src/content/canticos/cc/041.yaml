@@ -1,12 +1,14 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 41
 titulo: Reconhecimento
 versoes:
-  - chordpro: |-
-      Até a cruz o meu Jesus foi por mim,
-      foi por mim, foi por mim;
-      até a cruz o meu Jesus foi por mim;
-      minha alma pra salvar!
+  - tom: G
+    chordpro: |-
+      [G]Até a cruz o [C7M]meu Jesus [C/D]foi por [G]mim,
+      [D]Foi por [C/D]mim, [C/G]foi por [C/D]mim;
+      A[G]té a cruz o [C7M]meu Jesus [C/D]foi por [G]mim;
+      [C]Mi - [G]nha alma [D7]pra [C/G]sal[G]var!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

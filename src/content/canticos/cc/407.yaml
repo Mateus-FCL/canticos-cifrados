@@ -1,5 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
-# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 407
 titulo: Ditoso Dia
@@ -7,21 +6,29 @@ pessoas:
   - Adapt. Edward F.Rimbault (1816-1876)
   - Philip Doddridge (1702-1751)
 versoes:
-  - chordpro: |-
-      Ditoso dia em que aceitei do meu Senhor a salvação;
-      A grande paz que eu alcancei perdura no meu coração.
-      Que prazer eu senti no dia em que me converti!
-      Agora sinto o Seu amor, e segurança, paz fervor.
-      Sou feliz! tão feliz! pois em Jesus me satisfiz!
-      Aquilo que eu então votei minha alma sim, o cumprirá;
-      Em cada dia renderei louvor a Deus, que me ouvirá.
-      Que prazer eu senti no dia em que me converti!
-      Agora sinto o Seu amor, e segurança, paz fervor.
-      Sou feliz! tão feliz! pois em Jesus me satisfiz!
-      Exulta pois meu coração, no Filho do Supremo Deus;
-      Porque te deu a redenção e trouxe-te perdão dos céus.
-      Que prazer eu senti no dia em que me converti!
-      Agora sinto o Seu amor, e segurança, paz fervor.
-      Sou feliz! tão feliz! pois em Jesus me satisfiz!
+  - tom: G
+    chordpro: |-
+      [G]Ditoso o dia em que a[C]cei[G]tei,
+      Do [C]meu Se[D7]nhor a salva[G]ção;
+      A grande [G]paz que eu [C]alcan[G]cei,
+      Per[C]dura [D7]no meu cora[G]ção.
+
+      {soc: Coro}
+      Que pra[G]zer [C]eu sen[G]ti, No [C]dia em que me [D7]conver[G]ti!
+      Agora [G]sinto o [C]seu a[G]mor, E segu[G/B]rança, [C]paz, fer[G]vor.
+      Sou fe[G]liz! [C]Tão fe[G]liz!
+      Pois [C]em Je[D7]sus me satis[G]fiz!
+      {eoc}
+
+      A[G]quilo que eu en[C]tão vo[G]tei,
+      Mi[C]nha alma, [D7]sim, o cumpri[G]rá.
+      Em cada [G]dia [C]rende[G]rei,
+      Lou[C]vor a [D7]Deus, que me ouvi[G]rá.
+
+      Exulta, [G]pois, meu [C]cora[G]ção,
+      No [C]Filho [D7]do supremo [G]Deus;
+      Porque te [G]deu a [C]reden[G]ção,
+      E [C]trouxe-[D7]te perdão dos [G]céus.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

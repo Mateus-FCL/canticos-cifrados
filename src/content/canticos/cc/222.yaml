@@ -1,35 +1,38 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 222
 titulo: Manso e Suave
 pessoas:
   - Will Lamartine Thompson (1847-1909)
 versoes:
-  - chordpro: |-
-      Manso e suave Jesus convidando,
-      chama por ti e por mim,
-      Eis que Ele à porta te espera velando,
-      vela por ti e por mim.
+  - tom: G
+    chordpro: |-
+      [G]Manso e su[G/B]ave Je[C]sus convi[C#°]dan - [G/D]do,
+      [Em]Chama [Em/D]por [Em/C#] ti e por [C/D]mim. [D] [C/E] [D/F#]
+      [G]Eis que ele à [G/B]porta te es[C]pera ve[C#°]lan - [G/D]do,
+      [C/E]Vela [Cm/Eb]por [G/D] ti e [C/D]por [G]mim.
 
-      {c: Coro}
-      Vem já, vem já,
-      alma cansada vem já.
-      Manso e suave Jesus convidando,
-      chama ó pecador vem!
+      {soc: Coro}
+      [G] [D/F#] [Em] [D] [C/E] [D/F#] [D#°] [Em]Vem já, [D/F#] [G]vem [G#°]já!
+      [D/A]Alma can[A7]sada vem [D]já! [C/E] [D7/F#]
+      [G]Manso e su[G/B]ave Je[C]sus convi[C#°]dan - [G/D]do,
+      [C/E]Chama: “Ó [Cm/Eb]peca[G/D]dor, [C/D]vem!” [G]
+      {eoc}
 
-      Pois que esperamos Jesus convidando?
-      convida a ti sim a mim,
-      Oh não desprezes mercê que está dando,
-      sim dando a ti dando a mim.
+      [G]Pois que espe[G/B]ramos? Je[C]sus convi[C#°]dan - [G/D]do,
+      [Em]Convida [Em/D]a [Em/C#] ti, sim, e a [C/D]mim. [D] [C/E] [D/F#]
+      [G]Oh! não des[G/B]prezes mer[C]cê que es[C#°]tá dan - [G/D]do,
+      [C/E]Sim, dando [Cm/Eb]a [G/D] ti, dando [C/D]a [G]mim.
 
-      Correm os dias as horas se passam,
-      passam por ti e por mim,
-      Transes de morte por fim nos esperam,
-      vem tanto a ti quanto a mim.
+      [G]Correm os [G/B]dias, as [C]horas se [C#°]pas - [G/D]sam,
+      [Em]Passam [Em/D]por [Em/C#] ti e por [C/D]mim; [D] [C/E] [D/F#]
+      [G]Transes de [G/B]morte por [C]fim nos es[C#°]pe - [G/D]ram,
+      [C/E]Vêm tanto [Cm/Eb]a [G/D] ti quanto [C/D]a [G]mim.
 
-      Oh grande amor que Jesus nos tem dado,
-      tem dado a ti dado a mim,
-      Veio salvar nos do tão vil pecado,
-      veio por ti e por mim.
+      [G]Oh! grande a[G/B]mor! que Je[C]sus nos tem [C#°]da - [G/D]do,
+      [Em]Tem dado [Em/D]a [Em/C#] ti, dado a [C/D]mim! [D] [C/E] [D/F#]
+      [G]Veio sal[G/B]var-nos do [C]tão vil pe[C#°]ca - [G/D]do,
+      [C/E]Veio [Cm/Eb]por [G/D] ti e [C/D]por [G]mim.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

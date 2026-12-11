@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 305
 titulo: Consagrar Tudo
 versoes:
-  - chordpro: |-
-      Teu divinal amor veio me buscar;
-      Tudo com gratidão quero consagrar.
-      Aceita, meu Senhor, de um grato pecador
-      Tributo de louvor, dado com fervor.
+  - tom: G
+    chordpro: |-
+      [G]Teu [C]di-[G]vi-[C6]nal a[A/C#]mor [D4]ve - [D]io [C/D]me [D]bus-[G]car; [C/D]
+      [G]Tu - [C]do [G]com grati[C6]dão [A/C#] que - [D4]ro [D]con[D7]sa[G]grar.
+      [D]Acei[C/E]ta, [D/F#]meu Senhor, [G]de um grato [D7]peca[G]dor
+      [G]Tri - [Am]bu - [G/B]to [C6]de [E7] lou[Am]vor, [D4]da - [D]do com fer[G]vor.
 
-      Atende, meu Jesus, essa petição;
-      Tão débil sou, e mau é meu coração.
-      Teu nome a exaltar, a nova a publicar,
-      Teu reino a dilatar, vem-me habilitar.
+      [G]A - [C]ten - [G]de, [C6]meu Je[A/C#]sus, [D4]es-[D]sa [C/D]pe - [D]ti - [G]ção; [C/D]
+      [G]Tão [C]dé-[G]bil [C6]sou, e [A/C#]mau [D4]é [D]meu cora[D7]ção. [G]
+      [D]Teu nome a e[C/E]xaltar, [D/F#]a Nova pu[G]bli[D7]car, [G]
+      [G]Teu [Am]reino a [G/B]di - [C6]la[E7]tar, [Am]vem me [D4]habili[D]tar. [G]
 
-      Oh, dá-me mais paixão de um amor real,
-      Pra te servir e ser muito mais leal!
-      As almas a ganhar, sempre na luz a andar,
-      E os filhos teus a amar, vem-me habilitar.
+      [G]Oh! [C]dá-me [G]mais pai[C6]xão [A/C#]de um [D4]a - [D]mor [C/D]re-[D]al [G] [C/D]
+      [G]Pra [C]Te [G]ser-vir [C6]e [A/C#]ser [D4]mui-[D]to mais le[D7]al! [G]
+      [D]As almas [C/E]a ga[D/F#]nhar, sempre [G]na luz [D7]andar, [G]
+      [G]E os [Am]fi - [G/B]lhos [C6]teus [E7] a a[Am]mar, vem [D4]me habi[D]li[G]tar.
 
-      Tudo o que sou, Senhor, eu te votarei;
-      Do mundo vil e mau nunca mais serei;
-      Teu rosto quando vir, amor no céu luzir,
-      A glória do porvir vou enfim fruir.
+      [G]Tudo [C]o [G]que [C6]sou, Se[A/C#]nhor, [D4]eu [D]Te [C/D]vo - [D]ta - [G]rei; [C/D]
+      [G]Do [C]mun-[G]do [C6]vil e [A/C#]mau [D4]nun-[D]ca mais se[D7]rei. [G]
+      [D]Teu ros[C/E]to quan[D/F#]do vir, a[G]mor no [D7]céu lu[G]zir,
+      [G]A [Am]gló - [G/B]ria [C6]do [E7] por[Am]vir [D4]vou, en[D]fim, fru[G]ir.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

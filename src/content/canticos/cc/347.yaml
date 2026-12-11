@@ -1,37 +1,33 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
-# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 347
 titulo: O Coração em Paz
 pessoas:
   - Ackley (1872-1958)
 versoes:
-  - chordpro: |-
-      Vindo sombras escuras no caminhos teus,
-      Oh não te desanimes cante um hino a Deus!
-      Cada nuvem escura um arco íris traz,
-      Quando em teu coração reinar perfeita paz,
-      Se teu coração estiver em paz
-      Bem contente e alegre sempre te acharás,
-      Se teu coração estiver em paz!
-      Verás que um arco íris, cada nuvem traz!
-      Se o viver é de lutas, cheio de amargor,
-      Mostra afeto aos aflitos, age em seu favor.
-      E de tudo o que sofres tu te esquecerás,
-      Fruirás gozo e calma se tiveres paz.
-      Se teu coração estiver em paz
-      Bem contente e alegre sempre te acharás,
-      Se teu coração estiver em paz!
-      Verás que um arco íris, cada nuvem traz!
-      Vem após negra noite aurora matinal,
-      Fica o céu mais brilhante após o temporal
-      A esperança não percas tudo vencerás,
-      Fugirão as tristezas se tiveres paz.
-      Se teu coração estiver em paz
-      Bem contente e alegre sempre te acharás,
-      Se teu coração estiver em paz!
-      Verás que um arco íris, cada nuvem traz!
-      Lizzie De Armond (estribilho)
-      Bentley DF.
+  - tom: D
+    chordpro: |-
+      [D]Vindo som[G/D]bras es[D]curas nos ca[G7M]mi - [A7]nhos [D]teus,
+      [D/F#]Oh! Não [A/G]te desa[A7]nimes! Canta um [D]hino [G/D]a [D]Deus!
+      Cada [D]nu-[G]vem es[D]cura um arco-[G7M]í - [A7]ris [D]traz
+      [D#°]Quando em [A/E]teu cora[A/C#]ção reinar per[B7]fei - [E7]ta [A]paz.
+
+      {soc: Coro}
+      Se teu [Em7]cora[A7]ção esti[D6/9/F#]ver em paz,
+      Bem con[A/G]tente e a[A7]legre Sempre te [D]a-[G/D]cha-[D]rás.
+      Se teu [Em7]cora[A7]ção es[D6/9/F#]tiver [Bm]em [G7M]paz,
+      [G#°]Verás [D/A]que um [D°]arco-[D]íris [G/D]cada [D]nu-vem [A]traz. [D]
+      {eoc}
+
+      [D]Se o viver [G/D]é de [D]lutas, cheio de [G7M]a - [A7]mar - [D]gor,
+      [D/F#]Mostra a[A/G]feto aos a[A7]flitos, age em [D]seu [G/D]fa - [D]vor!
+      E de [D]tudo [G]o que [D]sofres tu te es[G7M]que - [A7]ce - [D]rás;
+      [D#°]Frui-[A/E]rás gozo e [A/C#]calma, se ti[B7]ve-[E7]res [A]paz.
+
+      [D]Vem após [G/D]negra [D]noite a aurora [G7M]ma - [A7]ti - [D]nal;
+      [D/F#]Fica o [A/G]céu mais bri[A7]lhante após o [D]tem-[G/D]po - [D]ral!
+      A espe[D]ran-[G]ça não [D]percas, tudo [G7M]ven - [A7]ce - [D]rás!
+      [D#°]Fugi - [A/E]rão as tris[A/C#]tezas, se ti[B7]ve - [E7]res [A]paz.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

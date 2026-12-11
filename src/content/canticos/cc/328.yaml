@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 328
 titulo: Sossegai
@@ -6,28 +6,45 @@ pessoas:
   - Horatio Richmond Palmer (1834-1907)
   - Mary Ann Baker ( ? -1881)
 versoes:
-  - chordpro: |-
-      Ó Mestre o mar se revolta, as ondas nos dão pavor,
-      O céu se reveste de trevas, não temos um Salvador.
-      Não se Te dá que morramos, podes assim dormir.
-      Se a cada momento nos vemos, sim prestes a submergir.
+  - tom: C
+    chordpro: |-
+      [C]Ó Mestre! o [C/E]mar se re[F6]volta,
+      As [G]ondas nos [G/B]dão pa[C]vor;
+      O [C]céu se re[C/E]veste de [F6]trevas,
+      Não [G]temos um [G/B]salva[C]dor!
+      [Am]Não se Te [E/G#]dá que mor[Am]ra - [G/B]mos?
+      [C]Podes as[D4]sim [D]dor-[G]mir,
+      Se a [C]cada mo[C/E]mento nos [F6]vemos,
+      Sim, [G]prestes a [G/B]submer[C]gir?
 
-      {c: Coro}
-      As ondas atendem ao meu mandar, sossegai;
-      Seja o encapelado mar, a ira dos homens o gênio do mal,
-      Tais águas não podem a nau tragar,
-      Que leva ao Senhor Rei do céu e mar!
-      Pois todos ouvem o meu mandar, sossegai, sossegai,
-      Convosco estou para vos salvar, sim sossegai!
+      {soc: Coro}
+      As [C]ondas a[C#°]tendem ao [G7/D]meu mandar: [G7]Sosse[C]gai!
+      [C]Seja o en[C#°]capelado [G7/D]mar,
+      [C/E]A ira dos homens, o [F]gênio do mal,
+      [E]Tais águas não [E/G#]podem a nau tra[Am]gar,
+      [G/B]Que leva o Senhor, Rei do [C]céu e mar,
+      Pois [C/E]todos [F]ouvem o [C/G]meu mandar:
+      [Dm7]Sosse[G7]gai! Sosse[C]gai!
+      Con[C/E]vosco es[F]tou para [C/G]vos sal[Am7]var; [Dm7]Sim, [G]sosse[C]gai!
+      {eoc}
 
-      Mestre na minha tristeza, estou quase a sucumbir,
-      A dor que perturba minha alma, eu peço Te vem banir.
-      De ondas do mal que me encobrem, quem fará sair?.
-      Pereço sem Ti ó meu Mestre, vem logo vem me acudir.
+      [C]Mestre na [C/E]minha tris[F6]teza
+      Es[G]tou quase a [G/B]sucum[C]bir;
+      A [C]dor que per[C/E]turba mi[F6]nha alma,
+      Eu [G]peço-Te, [G/B]vem ba[C]nir!
+      De [Am]ondas do [E/G#]mal que me en[Am]co-[G/B]brem,
+      [C]Quem me fa[D4]rá [D]sa-[G]ir?
+      Pe[C]reço, sem [C/E]ti, ó meu [F6]Mestre!
+      Vem [G]logo, vem me [G/B]acu[C]dir!
 
-      Mestre chegou a bonança, em paz eis o céu e o mar,
-      O meu coração goza calma, que não poderá findar.
-      Fica comigo ó meu Mestre, dono da terra e céu.
-      E assim chegarei bem seguro, ao porto destino meu.
+      [C]Mestre, che[C/E]gou a bo[F6]nança,
+      Em [G]paz eis o [G/B]céu e o [C]mar!
+      O [C]meu cora[C/E]ção goza [F6]calma,
+      Que [G]não pode[G/B]rá fin[C]dar.
+      [Am]Fica co[E/G#]migo, ó meu [Am]Mes - [G/B]tre,
+      [C]Dono da [D4]terra [D]e [G]céu,
+      E as[C]sim chega[C/E]rei bem se[F6]guro,
+      Ao [G]porto, des[G/B]tino [C]meu.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

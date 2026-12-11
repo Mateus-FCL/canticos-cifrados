@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 122
 titulo: Fogo Divino
 versoes:
-  - chordpro: |-
-      Fogo divino, clamamos por ti;
-      Vem lá do alto, vem, desce aqui;
-      Ó vem despertar-nos com teu fulgor;
-      Vem inflamar-nos com teu calor.
+  - tom: G
+    chordpro: |-
+      [G]Fogo divino, cla[D]mamos por [G]ti;
+      [G]Vem lá do alto, vem, [A]desce a[D]qui;
+      Ó vem despertar-nos [D]com teu ful[G]gor;
+      [G]Vem inflamar-nos com [D]teu ca[G]lor.
 
       {soc: Coro}
-      Desce do alto, bendito fogo,
-      Desce poder celestial!
-      Desce do alto, bendito fogo,
-      Vem, chama pentecostal!
+      [G]Desce do alto, bendito fogo,
+      [D]Desce poder celes[G]tial!
+      [G]Desce do alto, bendito fogo,
+      [C]Vem, chama [D]pentecos[G]tal!
       {eoc}
 
-      Desce, Espírito Consolador,
-      Desce e enche-nos de santo amor,
-      Desce ao mundo, nos mostra Jesus;
-      Dá-nos poder, vida, graça e luz.
+      [G]Desce, Espírito [D]Consola[G]dor,
+      [G]Desce e enche-nos [A]de santo a[D]mor,
+      [G]Desce ao mundo, nos [D]mostra Je[G]sus;
+      [G]Dá-nos poder, vida, [D]graça e [G]luz.
 
       {soc: Coro}
-      Desce do alto, bendito fogo,
-      Desce poder celestial!
-      Desce do alto, bendito fogo,
-      Vem, chama pentecostal!
+      [G]Desce do alto, bendito fogo,
+      [D]Desce poder celes[G]tial!
+      [G]Desce do alto, bendito fogo,
+      [C]Vem, chama [D]pentecos[G]tal!
       {eoc}
 
-      Arde em minh'alma, ó chama de amor
-      Arde em meu peito e dá-me valor;
-      Consome todos os restos do mal;
-      Desce já, ó fogo pentecostal!
+      [G]Arde em minh'alma, ó [D]chama de a[G]mor
+      [G]Arde em meu peito e [A]dá-me va[D]lor;
+      [G]Consome todos os [D]restos do [G]mal;
+      [G]Desce já, ó fogo [D]pentecos[G]tal!
 
       {soc: Coro}
-      Desce do alto, bendito fogo,
-      Desce poder celestial!
-      Desce do alto, bendito fogo,
-      Vem, chama pentecostal!
+      [G]Desce do alto, bendito fogo,
+      [D]Desce poder celes[G]tial!
+      [G]Desce do alto, bendito fogo,
+      [C]Vem, chama [D]pentecos[G]tal!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

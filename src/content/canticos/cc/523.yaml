@@ -1,25 +1,19 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 523
 titulo: Cordeirinhos
 versoes:
-  - chordpro: |-
-      Amigo dos meninos,
-      Benigno Salvador,
-      Conosco sê presente,
-      Ó meigo e bom Pastor!
-      Conduz os cordeirinhos
-      Com grande compaixão;
-      A graça excelsa dá-nos
-      De um reto coração.
+  - tom: D
+    chordpro: |-
+      [D]Amigo dos [A7]me-[D]ninos, [Bm]be - [Em]nigno [A7]Salva[D]dor,
+      Co[D]nosco sê [A7]pre-[D]sente, [Bm]ó [Em]meigo e bom [A7]Pas[D]tor!
+      Con[G]duz os cordeirinhos com [G/B]branda com[A7]pai[D]xão;
+      A [D]graça ex[F#m]celsa [Bm]dá - nos de um [Em]reto [A7]cora[D]ção.
 
-      Teus santos mandamentos
-      Ensina-nos a amar,
-      E tudo que te ofenda,
-      De pronto a desprezar;
-      Em todos os estudos,
-      Que temos hoje aqui,
-      Sejamos instruídos,
-      Ó grande Deus, por ti!
+      Teus [D]santos man[A7]da - [D]mentos [Bm]en - [Em]sina-nos a a[A7]mar, [D]
+      E [D]tudo que te [A7]o - [D]fenda, [Bm]de [Em]pronto a des[A7]pre[D]zar;
+      Em [G]todos os estudos, que [G/B]temos hoje a[A7]qui, [D]
+      Se[D]jamos ins[F#m]truí - [Bm]dos, ó [Em]grande [A7]Deus, por [D]ti!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

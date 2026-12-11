@@ -1,34 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 478
 titulo: O Peregrino
 versoes:
-  - chordpro: |-
-      Eu sou um peregrino,
-      Da estrada pouco sei;
-      E dizem que perigos
-      Eu sempre encontrarei,
-      Apertos e trabalhos,
-      Penosos para mim;
-      Mas quero andar com Cristo
-      Até da vida o fim.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Eu sou um pere[Eb/F]gri - [Bb]no, Da es[Eb]trada [F4]pou-[F]co [Bb]sei;
+      [Bb]E dizem que pe[Eb/F]ri - [Bb]gos, Eu [Eb]sempre en[F4]con-[F]tra-[Bb]rei,
+      [Bb]Apertos e [Eb]tra - [F]balhos, Pe[Bb]nosos [Eb]para [F]mim;
+      [Bb]Mas quero andar com [Eb/F]Cris - [Bb]to, Até [Eb]da [F4]vida [F]ao [Bb]fim.
 
-      Os gozos e tristezas
-      Que posso aqui provar
-      Ao meu querido Mestre
-      Eu logo vou contar.
-      Jesus dará conforto,
-      E cuidará de mim.
-      Se nele vou confiado
-      Até da vida o fim.
+      [Bb]Os gozos e tris[Eb/F]te - [Bb]zas, Que [Eb]posso a[F4]qui [F]pro-[Bb]var,
+      [Bb]Ao meu querido [Eb/F]Mes - [Bb]tre, Eu [Eb]logo [F4]vou [F]con-[Bb]tar.
+      [Bb]Jesus dará [Eb]con-[F]forto, E [Bb]cuida[Eb]rá [F]de mim.
+      [Bb]Se nele vou con[Eb/F]fia - [Bb]do, Até [Eb]da [F4]vida [F]ao [Bb]fim.
 
-      Com Ele, nunca os males
-      Me poderão vencer;
-      Com Ele, nem perigos
-      Precisarei temer;
-      E mesmo quando a noite
-      Eu enfrentar, no fim,
-      Além da morte, a glória
-      Encontrarei, enfim.
+      [Bb]Com ele, nunca os [Eb/F]ma - [Bb]les, Me [Eb]pode[F4]rão [F]ven-[Bb]cer;
+      [Bb]Com Ele, nem pe[Eb/F]ri - [Bb]gos, Pre[Eb]cisa[F4]rei [F]te-[Bb]mer;
+      [Bb]E mesmo quando [Eb]a noite, Eu [F]en[Bb]frentar, [Eb]no [F]fim,
+      [Bb]Além da morte, a [Eb/F]gló - [Bb]ria, En[Eb]contra[F4]rei, [F]en-[Bb]fim.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

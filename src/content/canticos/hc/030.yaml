@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 30
 titulo: Não Sou Meu
 versoes:
-  - chordpro: |-
-      Não sou meu! Por Cristo salvo,
-      Que por mim morreu na cruz,
-      Eu confesso alegremente,
-      Que pertenço ao bom Jesus.
+  - tom: G
+    chordpro: |-
+      Não sou [G]meu! Por Cristo [D]salvo,
+      Que por [D]mim morreu na [G]cruz,
+      Eu con[G]fesso alegre[D]mente,
+      Que per[D]tenço ao bom Je[G]sus.
 
       {soc: Coro}
-      Não sou meu! Oh! Não sou meu!
-      Bom Jesus, sou todo Teu!
-      Hoje mesmo e para sempre,
-      Bom Jesus, sou todo Teu!
+      Não sou [D]meu! Oh! Não sou [G]meu!
+      Bom Je[A]sus, sou todo [D]Teu!
+      Hoje [G]mesmo e para [C]sempre,
+      Bom Je[D]sus, sou todo [G]Teu!
       {eoc}
 
-      Não sou meu! Por Ele remido,
-      Quando o sangue derramou;
-      Na Sua graça confiando,
-      Que minh’alma resgatou.
+      Não sou [G]meu! Por Ele re[D]mido,
+      Quando o [D]sangue derra[G]mou;
+      Na Sua [G]graça con[D]fiando,
+      Que minh’[D]alma resga[G]tou.
 
       {soc: Coro}
-      Não sou meu! Oh! Não sou meu!
-      Bom Jesus, sou todo Teu!
-      Hoje mesmo e para sempre,
-      Bom Jesus, sou todo Teu!
+      Não sou [D]meu! Oh! Não sou [G]meu!
+      Bom Je[A]sus, sou todo [D]Teu!
+      Hoje [G]mesmo e para [C]sempre,
+      Bom Je[D]sus, sou todo [G]Teu!
       {eoc}
 
-      Jamais meu! A Ti confio
-      Tudo quanto chamo meu;
-      Tudo nas Tuas mãos entrego;
-      Meu Senhor, sou todo Teu!
+      Jamais [G]meu! A Ti con[D]fio
+      Tudo [D]quanto chamo [G]meu;
+      Tudo [G]nas Tuas mãos en[D]trego;
+      Meu Se[D]nhor, sou todo [G]Teu!
 
       {soc: Coro}
-      Não sou meu! Oh! Não sou meu!
-      Bom Jesus, sou todo Teu!
-      Hoje mesmo e para sempre,
-      Bom Jesus, sou todo Teu!
+      Não sou [D]meu! Oh! Não sou [G]meu!
+      Bom Je[A]sus, sou todo [D]Teu!
+      Hoje [G]mesmo e para [C]sempre,
+      Bom Je[D]sus, sou todo [G]Teu!
       {eoc}
 
-      Jamais meu! Ó santifica
-      Tudo quanto sou, Senhor!
-      Da vaidade e da soberba,
-      Vem livrar-me, Salvador.
+      Jamais [G]meu! Ó santi[D]fica
+      Tudo [D]quanto sou, Se[G]nhor!
+      Da vai[G]dade e da so[D]berba,
+      Vem li[D]vrar-me, Salva[G]dor.
 
       {soc: Coro}
-      Não sou meu! Oh! Não sou meu!
-      Bom Jesus, sou todo Teu!
-      Hoje mesmo e para sempre,
-      Bom Jesus, sou todo Teu!
+      Não sou [D]meu! Oh! Não sou [G]meu!
+      Bom Je[A]sus, sou todo [D]Teu!
+      Hoje [G]mesmo e para [C]sempre,
+      Bom Je[D]sus, sou todo [G]Teu!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

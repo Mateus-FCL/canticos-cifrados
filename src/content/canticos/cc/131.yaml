@@ -1,27 +1,33 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 131
 titulo: Bendize
 versoes:
-  - chordpro: |-
-      Bendize, ó tu, meu coração,
-      Bendize ao Salvador,
-      E tudo quanto houver em mim,
-      Consagra-Lhe louvor. (bis)
+  - tom: A
+    chordpro: |-
+      [A]Bendize, ó [A/C#]tu, [D]meu [A/E]co - [E7]ra - [A]ção,
+      [E7]Ben-[A]dize [A/C#]ao [D]Sal-[A]va-[E7]dor,
+      [A]E [A/C#]tudo [D]quanto [E7]hou-[A]ver [C#7]em [F#m]mim, [E/G#] [A]
+      [A]Con - [A/C#]sa - [D]gre-[A/E]lhe [E7]lou-[A]vor.
+      Con[A/C#]sa - [D]gre-[A/E]lhe [E7]lou[A]vor
 
-      Bendize, ó tu, meu coração,
-      Bendize ao Salvador;
-      Não fiques esquecido, pois,
-      Do seu divino amor. (bis)
+      [A]Bendize, ó [A/C#]tu, [D]meu [A/E]co - [E7]ra - [A]ção,
+      [E7]Ben-[A]dize [A/C#]ao [D]Sal-[A]va-[E7]dor,
+      [A]Não [A/C#]fiques [D]esque-[E7]ci - [A]do, [C#7]pois, [F#m] [E/G#] [A]
+      [A]Do [A/C#]seu [D]di - [A/E]vino [E7]a - [A]mor.
+      Do [A/C#]seu [D]di - [A/E]vino [E7]a - [A]mor.
 
-      Ele os delitos com amor
-      E graça perdoou,
-      E com divina compaixão
-      Jesus te aliviou. (bis)
+      [A]Ele os [A/C#]deli - [D]tos [A/E]com [E7]a - [A]mor
+      [E7]E [A]gra - [A/C#]ça [D]per-[A]do-[E7]ou,
+      [A]E [A/C#]com [D]divi - [E7]na [A]com - [C#7]pai - [F#m]xão [E/G#] [A]
+      [A]Je - [A/C#]sus [D]te a - [A/E]li - [E7]vi - [A]ou.
+      Je[A/C#]sus [D]te a - [A/E]li - [E7]vi - [A]ou.
 
-      O teu desejo satisfaz
-      Com verdadeiros bens;
-      A vida renovada, assim,
-      Tu, como as águas, tens. (bis)
+      [A]O teu de[A/C#]se - [D]jo [A/E]sa - [E7]tis - [A]faz
+      [E7]Com [A]ver - [A/C#]da - [D]dei-[A]ros [E7]bens;
+      [A]A [A/C#]vida [D]re - [E7]no - [A]va - [C#7]da, as[F#m]sim, [E/G#] [A]
+      [A]Tu, [A/C#]como [D]as [A/E]á - [E7]guias, [A]tens.
+      Tu, [A/C#]como [D]as [A/E]á - [E7]guias, [A]tens
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

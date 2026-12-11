@@ -1,28 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 57
 titulo: Bendito o Rei
 versoes:
-  - chordpro: |-
-      No mundo paz, louvor nos céus!
-      Cantava a multidão;
-      com o clamor dos fariseus,
-      erguiam mais o som.
+  - tom: Bb
+    chordpro: |-
+      [Bb]No mundo paz, lou[F7]vor nos [Bb]céus!
+      Can[Gm]tava a [F7]multi[Bb]dão;
+      Com o clamor dos [F7]fari[Bb]seus,
+      Er[Eb/G]guiam [F7]mais o [Bb]som.
 
-      {c: Coro}
-      Como em Jerusalém,
-      hei de clamar, hei de clamar:
-      Bendito o Rei, que do alto vem,
-      que vem do céu as trevas dissipar!
+      {soc: Coro}
+      Como [Bb]em Je[Eb]rusa[Bb]lém,
+      Hei de cla[F7]mar, hei de cla[Bb]mar:
+      [Eb/F] Bendito o [Bb]Rei, [Bb7] que do alto [Eb]vem, [Ebm]
+      Que [Bb]vem do [Gm]céu as [Cm]trevas [F7]dissi[Bb]par! [Eb/F]
+      {eoc}
 
-      Do grande Rei, Jesus Senhor,
-      sim, tais palavras são:
-      Se algum dos crentes se calar,
-      as pedras clamarão.
+      Do [Bb]grande Rei, Je[F7]sus Se[Bb]nhor,
+      Sim, [Gm]tais pa[F7]lavras [Bb]são:
+      “Se algum dos crentes [F7]se ca[Bb]lar,
+      As [Eb/G]pedras [F7]clama[Bb]rão”.
 
-      Bendito Rei, nós, servos teus,
-      como em Jerusalém,
-      sem atender aos fariseus,
-      louvamos-Te também.
+      Ben[Bb]dito Rei, nós, [F7]servos [Bb]teus,
+      Como [Gm]em Je[F7]rusa[Bb]lém,
+      Sem atender aos [F7]fari[Bb]seus,
+      Lou[Eb/G]vamos-[F7]Te tam[Bb]bém.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

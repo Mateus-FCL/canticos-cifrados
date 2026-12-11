@@ -1,43 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 269
 titulo: Confissão
 versoes:
-  - chordpro: |-
-      Eu aos teus pés, Jesus,
-      Com contrição,
-      Procuro a tua luz;
-      Dá-me perdão!
-      Sim, vem me perdoar,
-      Vem teu favor mostrar!
-      Oh, queiras me escutar
-      Em oração!
+  - tom: G
+    chordpro: |-
+      [G]Eu [C]aos [D7]teus [G]pés, Jesus, [G/B]com [C]con-[D7]tri-[G]ção,
+      [G]Pro-[C]curo [D7]a [G]tua luz. [G/B]Dá-[C]me [D7]per-[G]dão!
+      [G]Sim, vem-me [D/F#]perdoar, [Em]vem [Bm]teu fa[C]vor mos[G]trar!
+      [G]Oh! [G/B]queiras [C]me escu[G/D]tar em [C]o - [D]ra - [G]ção!
 
-      Cansado e triste estou,
-      Meu Redentor.
-      Um pecador eu sou,
-      Cristo, Senhor!
-      Portanto, venho a ti;
-      Oh, dá-me alívio aqui,
-      Pois já me arrependi,
-      Meu Salvador!
+      [G]Can-[C]sado [D7]e [G]triste es - [G/B]tou, [C]meu [D7]Reden[G]tor.
+      [G]Um [C]pe-[D7]ca-[G]dor eu sou, [G/B]Cris - [C]to [D7]Se-[G]nhor.
+      [G]Portanto [D/F#]venho a ti; [Em]oh! [Bm]dá-me a[C]lívio a[G]qui,
+      [G]Pois [G/B]já me [C]arrepen[G/D]di, meu [C]Sal-[D]va-[G]dor!
 
-      Eis do meu Deus a voz,
-      Vem me chamar;
-      Jesus comigo a sós
-      Quer me falar!
-      Já creio, Salvador,
-      No teu perdão e amor,
-      E quero a ti, Senhor,
-      Me consagrar!
+      [G]Eis [C]do [D7]meu [G]Deus a voz, [G/B]vem [C]me [D7]cha-[G]mar;
+      [G]Je-[C]sus [D7]co - [G]migo a sós, [G/B]quer [C]me [D7]fa - [G]lar!
+      [G]Já creio, [D/F#]Salvador, [Em]no [Bm]teu per[C]dão e a[G]mor;
+      [G]E [G/B]quero [C]a ti, [G/D]Senhor, me [C]con-[D]sa-[G]grar!
 
-      Estou inda aos teus pés
-      Com gratidão!
-      Meu Salvador tu és!
-      Deste o perdão!
-      Eu creio em ti, meu Deus,
-      Sou um dos servos teus,
-      Conduze os passos meus,
-      Ó tu, Jeová!
+      [G]Es-[C]tou [D7]in-[G]da aos teus pés [G/B]com [C]gra-[D7]ti-[G]dão!
+      [G]Meu [C]Sal-[D7]va-[G]dor tu és! [G/B]Des - [C]te o [D7]per-[G]dão!
+      [G]Eu creio em [D/F#]Ti, meu Deus; [Em]sou [Bm]um dos [C]servos [G]teus!
+      [G]Con[G/B]duze os [C]passos [G/D]meus, ó [C]tu [D]Jeo[G]vá!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

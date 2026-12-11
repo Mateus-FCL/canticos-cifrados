@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 455
 titulo: O Povo de Deus na Terra
 versoes:
-  - chordpro: |-
-      O povo de Deus, aqui na terra tem um sinal:
-      Povo que vive em santa guerra contra o mal;
-      Povo que espera a Jesus Cristo, que presto vem
+  - tom: Eb
+    chordpro: |-
+      [Eb]O povo [Bb]de Deus, aqui [Ab]na terra [Eb]tem um sinal:
+      [Eb]Povo [Bb]que vive em santa [Ab]guerra [Bb]contra o [Eb]mal;
+      [Bb]Povo que espera [Eb]a Jesus Cristo, [F]que presto [Bb]vem
       É pois Ele mesmo, quem nos diz isto: "Vigiei mui bem”.
 
-      A minha paz, sim, não a do mundo, Eu vos darei
-      O coração de gozo profundo, Eu encherei;
-      Com o Seu braço Ele nos guia, oh! grande amor
-      Para os que Lhe pedem, logo envia o Consolador!
+      [Eb]A minha [Bb]paz, sim, não a do [Ab]mundo, [Eb]Eu vos darei
+      [Eb]O cora[Bb]ção [Cm]de gozo pro[Ab]fundo, [Bb]Eu enche[Eb]rei;
+      [Bb]Com o Seu braço [Eb]Ele nos guia, [F]oh! grande a[Bb]mor
+      [Eb]Para os que Lhe pe[Fm]dem, logo en[Ab]via o Con[Bb]sola[Eb]dor!
 
-      Ó vinde a Mim, Jesus convida, quem sede tem!
-      Beber, ó vinde, da água da vida, celeste bem!
-      Cristo sacia a alma sedenta do pecador!
-      Salva, purifica e alimenta, enche de amor!
+      Ó vin[Bb]de a Mim, [Cm]Jesus con[Ab]vida, [Eb]quem sede tem!
+      [Eb]Beber, ó [Bb]vinde, da água [Ab]da vida, [Bb]celeste [Eb]bem!
+      [Bb]Cristo sacia [Eb]a alma sedenta [F]do peca[Bb]dor!
+      [Eb]Salva, pu[Cm]rifi[Fm]ca e alimen[Ab]ta, en[Bb]che de a[Eb]mor!
 
-      Em Cristo. crendo sempre O seguindo quão doce é
-      A paz profunda e o amor sentindo: Tudo por fé
-      Feliz o homem que guarde isto, pois vida tem
-      Há de reinar sempre com Jesus Cristo na mansão de além.
+      [Eb]Em Cristo. [Bb]cren[Cm]do sempre O se[Ab]guindo [Eb]quão doce é
+      [Eb]A paz pro[Bb]funda e o amor sen[Ab]tindo: [Bb]Tudo [Eb]por fé
+      [Bb]Feliz o homem [Eb]que guarde isto, [F]pois vida [Bb]tem
+      [Eb]Há de reinar [Cm]sempre [Fm]com Jesus Cris[Ab]to na man[Bb]são de a[Eb]lém.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

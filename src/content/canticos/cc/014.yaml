@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 14
 titulo: O Deus de Abraão
@@ -7,25 +7,27 @@ pessoas:
   - Thomas Oliveira (1725-1799)
   - Melodia Hebraica
 versoes:
-  - chordpro: |-
-      Ao Deus de Abraão louvai, do vasto céu Senhor
-      Eterno e poderoso Pai, e Deus de amor.
-      Augusto Deus Jeová, que terra e céu criou,
-      Minha alma o nome abençoará do Grande Eu Sou.
+  - tom: Gm
+    chordpro: |-
+      [Gm]Ao Deus de [D7]A[Gm]brão [F]lou[Bb]vai; [Gm]do [F]vas[Bb]to [Eb]céu [F]Se[Bb]nhor,
+      [F/A]E[Bb]ter[F/C]no e [Bb/D]po[Eb]de[Bb/F]ro[D/F#]so [Gm]Pai, [Eb]e [Bb/F]Deus de [F]a[Bb]mor.
+      Au[Bb]gusto Deus Jeo[F/A]vá, que [Gm]terra [D7]e [Gm]céu [Eb]cri[D7]ou,
+      Mi[Gm]nha [D7]alma [Gm]o [F]no[Bb]me [F]a - bençoa[Cm]rá do [Gm]grande [D7]Eu [Gm]Sou.
 
-      Ao Deus de Abraão louvai, eis, por mandado Seu,
-      Minha alma deixa a terra e vai gozar no céu
-      O mundo desprezei, seu lucro e seu louvor,
-      E Deus por meu quinhão tomei e Protetor.
+      [Gm]Ao Deus de [D7]A[Gm]brão [F]lou[Bb]vai; [Gm]eis, [F]por [Bb]man[Eb]da[F]do [Bb]seu,
+      [F/A]Mi[Bb]nha [F/C]al[Bb/D]ma [Eb]dei[Bb/F]xa a [D/F#]ter[Gm]ra e [Eb]vai [Bb/F]go[F]zar no [Bb]céu.
+      O [Bb]mundo despre[F/A]zei, seu [Gm]lucro [D7]e [Gm]seu [Eb]lou[D7]vor,
+      E [Gm]Deus [D7]por [Gm]meu [F]qui[Bb]nhão [F]to[Cm]mei e [Gm]pro[D7]te[Gm]tor.
 
-      Meu guia Deus será, Seu infinito amor
-      Feliz em tudo me fará por onde eu fôr.
-      Tomou-me pela mão, em trevas deu-me luz,
-      E dá-me eterna salvação por meu Jesus
+      [Gm]Meu guia [D7]Deus [Gm]se[F]rá; [Bb]seu [Gm]in[F]fi[Bb]ni[Eb]to [F]a[Bb]mor
+      [F/A]Fe[Bb]liz [F/C]em [Bb/D]tu[Eb]do [Bb/F]me [D/F#]fa[Gm]rá [Eb]por [Bb/F]onde [F]eu [Bb]for.
+      To[Bb]mou-me pela [F/A]mão, em [Gm]tre[D7]vas [Gm]deu-[Eb]me [D7]luz,
+      E [Gm]dá-[D7]me [Gm]e[F]ter[Bb]na [F]sal - va[Cm]ção por [Gm]meu [D7]Je[Gm]sus.
 
-      Meu Deus por Si jurou; e nEle confiei,
-      E para o céu que preparou eu subirei.
-      Seu rosto irei eu ver, fiado em Seu amor,
-      E eu hei de sempre engrandecer Meu Redentor.
+      [Gm]Meu Deus [D7]por [Gm]Si [F]ju[Bb]rou; [Gm]e [F]ne[Bb]le [Eb]con[F]fi[Bb]ei,
+      [F/A]E [Bb]pa[F/C]ra o [Bb/D]céu [Eb]que [Bb/F]pre[D/F#]pa[Gm]rou [Eb]eu [Bb/F]su[F]bi[Bb]rei.
+      Seu [Bb]rosto irei eu [F/A]ver, fi[Gm]ado [D7]em [Gm]seu [Eb]a[D7]mor,
+      E eu [Gm]hei [D7]de [Gm]sem[F]pre en[Bb]gran[F]de[Cm]cer meu [Gm]Re[D7]den[Gm]tor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

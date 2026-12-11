@@ -1,57 +1,59 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 299
 titulo: Há um Canto Novo
 versoes:
-  - chordpro: |-
+  - tom: Ab
+    chordpro: |-
       Há um canto novo no meu ser,
       É a voz de meu Jesus,
-      Que me chama: ‘Vem em mim obter
-      A paz, que eu ganhei na cruz”.
+      [Ab]Que me chama: ‘Vem em [Bb]mim obter
+      [Eb]A paz, que eu ganhei na [Ab]cruz”.
 
       {soc: Coro}
       Cristo, Cristo, Cristo, nome sem igual;
-      Enches o contrito, de prazer celestial.
+      [Ab]Enches o con[Db]trito, [Eb]de prazer celes[Ab]tial.
       {eoc}
 
-      Preso no pecado eu me achei,
-      Sem paz no meu coração;
-      Mas em Cristo eu já encontrei
-      Doce paz e proteção.
+      [Ab]Preso no peca[Bb]do eu me achei,
+      [Eb]Sem paz no meu cora[Ab]ção;
+      [Ab]Mas em Cristo eu [Bb]já encontrei
+      [Eb]Doce paz e prote[Ab]ção.
 
       {soc: Coro}
       Cristo, Cristo, Cristo, nome sem igual;
-      Enches o contrito, de prazer celestial.
+      [Ab]Enches o con[Db]trito, [Eb]de prazer celes[Ab]tial.
       {eoc}
 
-      Tenho Sua graça divinal,
-      Sob as asas de amor,
-      E riquezas que fluem em caudal,
-      Lá do trono do Senhor.
+      [Ab]Tenho Sua graça [Bb]divinal,
+      [Eb]Sob as asas de a[Ab]mor,
+      [Ab]E riquezas que fluem [Bb]em caudal,
+      [Eb]Lá do trono do Se[Ab]nhor.
 
       {soc: Coro}
       Cristo, Cristo, Cristo, nome sem igual;
-      Enches o contrito, de prazer celestial.
+      [Ab]Enches o con[Db]trito, [Eb]de prazer celes[Ab]tial.
       {eoc}
 
-      Pelas águas fundas me levou,
-      Provas muitas encontrei;
-      Mas Jesus bendito me guiou
-      Por Seu sangue vencerei.
+      [Ab]Pelas águas fundas [Bb]me levou,
+      [Eb]Provas muitas encon[Ab]trei;
+      [Ab]Mas Jesus bendito [Bb]me guiou
+      [Eb]Por Seu sangue vence[Ab]rei.
 
       {soc: Coro}
       Cristo, Cristo, Cristo, nome sem igual;
-      Enches o contrito, de prazer celestial.
+      [Ab]Enches o con[Db]trito, [Eb]de prazer celes[Ab]tial.
       {eoc}
 
-      Cristo, numa nuvem voltará,
-      Baixará do céu em luz;
-      Pelo Seu poder me levará,
-      Pra Seu lar, o bom Jesus.
+      [Ab]Cristo, numa nuvem [Bb]voltará,
+      [Eb]Baixará do céu em [Ab]luz;
+      [Ab]Pelo Seu poder me [Bb]levará,
+      [Eb]Pra Seu lar, o bom Je[Ab]sus.
 
       {soc: Coro}
       Cristo, Cristo, Cristo, nome sem igual;
-      Enches o contrito, de prazer celestial.
+      [Ab]Enches o con[Db]trito, [Eb]de prazer celes[Ab]tial.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

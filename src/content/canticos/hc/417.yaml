@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 417
 titulo: Bastante Para Mim
 versoes:
-  - chordpro: |-
-      No meio duma grande dor,
-      A cruz de Cristo eu vi,
-      Qual viva fonte de amor,
-      Bastante para mim!
+  - tom: Ab
+    chordpro: |-
+      No meio [Ab]duma [Eb]grande dor,
+      A [Eb]cruz de Cristo eu [Ab]vi,
+      Qual viva [C]fonte de a[Fm]mor,
+      Bas[Bb]tante para [Eb]mim!
 
       {soc: Coro}
-      Lá da cruz corre sem cessar,
-      Insondável como é o mar.
-      Esta graça, que brota assim,
-      Basta para mim!
+      [Ab]Lá da [Eb]cruz corre sem ces[Ab]sar,
+      [Ab]Inson[Eb]dável como é o [Ab]mar.
+      [Ab]Esta graça, que [Db]brota as[Bbm]sim,
+      [Eb]Basta para [Ab]mim!
       {eoc}
 
       Meu coração, a vacilar
       E apenas, pude assim
-      Na graça crer; mas fui achar
-      Bastante para mim!
+      Na graça [C]crer; mas fui a[Fm]char
+      Bas[Bb]tante para [Eb]mim!
 
       {soc: Coro}
-      Lá da cruz corre sem cessar,
-      Insondável como é o mar.
-      Esta graça, que brota assim,
-      Basta para mim!
+      [Ab]Lá da [Eb]cruz corre sem ces[Ab]sar,
+      [Ab]Inson[Eb]dável como é o [Ab]mar.
+      [Ab]Esta graça, que [Db]brota as[Bbm]sim,
+      [Eb]Basta para [Ab]mim!
       {eoc}
 
-      Cravados já, então, na cruz,
-      Os meus pecados vi;
-      E a graça achei de meu Jesus;
-      Bastante para mim!
+      Crava[Ab]dos já, en[Eb]tão, na cruz,
+      Os [Eb]meus pecados [Ab]vi;
+      E a graça a[C]chei de meu Je[Fm]sus;
+      Bas[Bb]tante para [Eb]mim!
 
       {soc: Coro}
-      Lá da cruz corre sem cessar,
-      Insondável como é o mar.
-      Esta graça, que brota assim,
-      Basta para mim!
+      [Ab]Lá da [Eb]cruz corre sem ces[Ab]sar,
+      [Ab]Inson[Eb]dável como é o [Ab]mar.
+      [Ab]Esta graça, que [Db]brota as[Bbm]sim,
+      [Eb]Basta para [Ab]mim!
       {eoc}
 
-      Com meu Jesus eu cantarei
-      No céu, alegre, enfim;
+      Com meu Je[Ab]sus eu [Eb]cantarei
+      No [Eb]céu, alegre, en[Ab]fim;
       Que Sua graça foi, direi:
       Bastante para mim!
 
       {soc: Coro}
-      Lá da cruz corre sem cessar,
-      Insondável como é o mar.
-      Esta graça, que brota assim,
-      Basta para mim!
+      [Ab]Lá da [Eb]cruz corre sem ces[Ab]sar,
+      [Ab]Inson[Eb]dável como é o [Ab]mar.
+      [Ab]Esta graça, que [Db]brota as[Bbm]sim,
+      [Eb]Basta para [Ab]mim!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

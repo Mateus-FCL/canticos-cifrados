@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 297
 titulo: Abundância de Cristo
 versoes:
-  - chordpro: |-
-      Desde que Jesus deu-me Sua luz,
-      Posso jubilar, cantar;
-      Ao meu coração trouxe salvação
-      Que eu não posso te explicar.
+  - tom: G
+    chordpro: |-
+      Desde [G]que Jesus deu-me [C]Sua luz,
+      Posso [D]jubilar, can[G]tar;
+      Ao meu [G]coração trouxe [E]salva[Am]ção
+      Que eu não [D]posso te expli[G]car.
 
       {soc: Coro}
-      Abundantemente Cristo dá,
-      Graça, que não há igual, não há;
-      Aleluia, glória ao nome Seu!
-      Que alegria Sinto eu!
+      [G]Abundantemente [D]Cristo dá,
+      [D]Graça, que não há i[G]gual, não há;
+      [E]Aleluia, glória ao [Am]nome [A]Seu!
+      Que ale[D]gria Sinto [G]eu!
       {eoc}
 
-      Desde que na cruz contemplei Jesus,
-      Meus pecados dissipou;
-      Tenho grande paz e perdão veraz,
-      Quando a Seus pés estou.
+      Desde [G]que na cruz contem[C]plei Jesus,
+      Meus pe[D]cados dissi[G]pou;
+      Tenho [G]grande paz e per[E]dão ve[Am]raz,
+      Quando [D]a Seus pés es[G]tou.
 
       {soc: Coro}
-      Abundantemente Cristo dá,
-      Graça, que não há igual, não há;
-      Aleluia, glória ao nome Seu!
-      Que alegria Sinto eu!
+      [G]Abundantemente [D]Cristo dá,
+      [D]Graça, que não há i[G]gual, não há;
+      [E]Aleluia, glória ao [Am]nome [A]Seu!
+      Que ale[D]gria Sinto [G]eu!
       {eoc}
 
-      Lá da cruz provém, um caudal também,
-      Que ao cansado forças dá;
-      E das chagas vem o perdão, pra quem
-      Mui sedento e fraco está!
+      Lá da [G]cruz provém, um cau[C]dal também,
+      Que ao can[D]sado forças [G]dá;
+      E das [G]chagas vem o per[E]dão, pra [Am]quem
+      Mui se[D]dento e fraco es[G]tá!
 
       {soc: Coro}
-      Abundantemente Cristo dá,
-      Graça, que não há igual, não há;
-      Aleluia, glória ao nome Seu!
-      Que alegria Sinto eu!
+      [G]Abundantemente [D]Cristo dá,
+      [D]Graça, que não há i[G]gual, não há;
+      [E]Aleluia, glória ao [Am]nome [A]Seu!
+      Que ale[D]gria Sinto [G]eu!
       {eoc}
 
-      Grato, então, darei glória a Cristo,o Rei,
-      Pelo gozo que é sem par;
-      Em continuação, o meu coração,
-      Inda mais vai se alegrar.
+      Grato, en[G]tão, darei glória a [C]Cristo,o Rei,
+      Pelo [D]gozo que é sem [G]par;
+      Em con[G]tinuação, o meu [E]cora[Am]ção,
+      Inda [D]mais vai se ale[G]grar.
 
       {soc: Coro}
-      Abundantemente Cristo dá,
-      Graça, que não há igual, não há;
-      Aleluia, glória ao nome Seu!
-      Que alegria Sinto eu!
+      [G]Abundantemente [D]Cristo dá,
+      [D]Graça, que não há i[G]gual, não há;
+      [E]Aleluia, glória ao [Am]nome [A]Seu!
+      Que ale[D]gria Sinto [G]eu!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

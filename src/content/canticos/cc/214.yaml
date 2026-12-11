@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 214
 titulo: Cristo Chama por Ti
@@ -6,22 +6,34 @@ pessoas:
   - Bentley DEForrest Ackley (1872-1958)
   - M.Avelino de Souza (1886-1962)
 versoes:
-  - chordpro: |-
-      Cristo com amor divinal, chama por ti que amor sem igual;
-      Ele te dá salvação eternal; vem pecador, agora!
+  - tom: C
+    chordpro: |-
+      [C]Cristo Je[C°]sus, com a[C]mor di[F]vi-[C]nal,
+      [G7]Chama por ti; que a[F]mor [G7]sem i[C]gual!
+      [C]Ele te [C°]dá salva[C]ção e[F]ter-[C]nal;
+      [G]Vem pecador, a[D7]go - [G7]ra!
 
-      {c: Coro}
-      Vem a Jesus o bom Salvador,
-      Ele por ti já sofreu grande dor;
-      Sangue verteu no Calvário, dá-te perdão plenário!
+      {soc: Coro}
+      [C]Vem [C/E]a Je[G7/D]sus, o [G7]bom Salva[C]dor!
+      [C]E - [C°]le [C]por [F]ti [Am/E]já so[D7]freu grande [G7]dor;
+      [C]Sangue ver[C/E]teu no Cal[F]vá - [F#°]rio;
+      [C/G]Dá-te perdão ple[G7]ná - [C]rio!
+      {eoc}
 
-      Oh não desprezes tal prova de amor, vem ó vem já a Cristo o Senhor;
-      Ele te chama vem já pecador, como é propícia a hora!
+      [C]Oh! não des[C°]prezes tal [C]prova de [F]a-[C]mor!
+      [G7]Vem, ó vem já a [F]Cristo, [G7]o Se[C]nhor;
+      [C]Ele te [C°]chama, vem [C]já, pe[F]ca-[C]dor!
+      [G]Como é propícia a [D7]ho - [G7]ra!
 
-      Vem meu amigo que a morte a ninguém mostra-se compassiva e convem;
-      Que te despertes que o mal aí vem, vem ó vem sem demora!
+      [C]Vem meu a[C°]migo, que a [C]morte a nin[F]guém [C]
+      [G7]Mostra-se compas[F]siva, [G7]e con[C]vém
+      [C]Que te des[C°]pertes, que o [C]mal aí [F]vem. [C]
+      [G]Vem, ó, vem sem de[D7]mo - [G7]ra!
 
-      Hoje tu tens a melhor ocasião de te entregares de coração;
-      Vem a Jesus que te dá Salvação, vai-se o bom tempo embora!
+      [C]Hoje tu [C°]tens a mel[C]hor oca[F]si - [C]ão
+      [G7]De te entre[F]gares [G7]de cora[C]ção;
+      [C]Vem a Je[C°]sus, que te [C]dá sal[F]va-[C]ção.
+      [G]Vai-se o bom tempo em[D7]bo - [G7]ra!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

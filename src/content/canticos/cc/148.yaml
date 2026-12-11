@@ -1,5 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
-# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 148
 titulo: Hora Bendita
@@ -7,21 +6,40 @@ pessoas:
   - William Batchelder Bradbury (1816-1868)
   - William W. Walford (1772-1850)
 versoes:
-  - chordpro: |-
-      Bendita hora de oração, Pois traz nos paz ao coração;
-      E sobrepuja toda a dor, Trazendo auxílio do Senhor.
-      Em tempos de perturbação, Na dor maior na tentação,
-      Procurarei com mais fervor, A comunhão com o Senhor
-      Procurarei com mais fervor, A comunhão com o Senhor!
-      Bendita hora de oração, Produto só da devoção;
-      Que eleva ao céu o seu odor, Em doce cheiro a meu Senhor.
-      E finda a hora de aflição, Os dias maus, a tentação,
-      Então darei melhor louvor, A meu Jesus a meu Senhor
-      Então darei melhor louvor, A meu Jesus a meu Senhor!
-      Bendita hora de oração, Pois liga-nos em comunhão;
-      E traz nos fé e mais amor, Enchendo o mundo de dulçor.
-      Desejo a vida aqui findar, Com fé amor constante orar,
-      Depois da morte do pavor, Então será sim só louvor
-      Depois da morte do pavor, Então será seim só louvor!
+  - tom: D
+    chordpro: |-
+      [D]Bendita a [D/F#]hora de [G]ora[G/B]ção,
+      Pois [D/A]traz-nos [Bm]paz ao [A4]cora[A]ção.
+      E [D]sobre[D/F#]puja [G]toda a [G/B]dor,
+      Tra[D/A]zendo auxílio [A4]do [A]Se-[D]nhor.
+      Em [D/F#]tempos [G]de pertur[D]bação,
+      Na [D/F#]dor mai[G]or, na [D/A]tenta[A]ção.
+      Pro[D]cura[D/F#]rei com [G]mais fer[G/B]vor,
+      A [D/A]comunhão com [A4]o Se[A]nhor.
+      Pro[D]cura[D/F#]rei com [G]mais fer[G/B]vor,
+      A [D/A]comunhão com [A4]o [A]Se-[D]nhor.
+
+      Ben[D]dita a [D/F#]hora de [G]ora[G/B]ção,
+      Pro[D/A]duto [Bm]só da [A4]devo[A]ção.
+      Que [D]eleva ao [D/F#]céu o [G]seu o[G/B]dor,
+      Em [D/A]doce cheiro a [A4]meu [A]Se-[D]nhor.
+      E [D/F#]finda a [G]hora da a[D]flição,
+      Os [D/F#]dias [G]maus, a [D/A]tenta[A]ção.
+      En[D]tão da[D/F#]rei mel[G]hor lou[G/B]vor,
+      A [D/A]meu Jesus, a [A4]meu Se[A]nhor.
+      En[D]tão da[D/F#]rei mel[G]hor lou[G/B]vor,
+      A [D/A]meu Jesus, a [A4]meu [A]Se-[D]nhor.
+
+      Ben[D]dita a [D/F#]hora de [G]ora[G/B]ção,
+      Pois [D/A]liga-[Bm]nos em [A4]comu[A]nhão.
+      E [D]traz-nos [D/F#]fé e [G]mais a[G/B]mor,
+      En[D/A]chendo o mundo [A4]de [A]dul-[D]çor.
+      De[D/F#]sejo a [G]vida aqui fin[D]dar,
+      Com [D/F#]fé, a[G]mor, cons[D/A]tante o[A]rar.
+      De[D]pois da [D/F#]morte, [G]do pa[G/B]vor,
+      En[D/A]tão será, sim [A4]só lou[A]vor.
+      De[D]pois da [D/F#]morte, [G]do pa[G/B]vor,
+      En[D/A]tão será, sim [A4]só [A]lou-[D]vor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

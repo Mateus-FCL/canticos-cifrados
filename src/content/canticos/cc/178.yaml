@@ -1,17 +1,18 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 178
 titulo: O Culto Findou
 versoes:
-  - chordpro: |-
-      O culto sagrado findou,
-      No dia bendito de Deus:
-      Nosso último canto soou
-      E as preces subiram aos céus.
-
-      Das faltas concede perdão,
-      Aceita em Jesus o louvor;
-      E, com a divina sanção,
-      Despede-nos, grande Senhor!
+  - tom: C
+    chordpro: |-
+      O [C]culto sagrado [G7]fin - [Am]dou,
+      [G]No [C]dia ben[F]dito por [G]Deus;
+      Nosso [C]último [Am]canto so[F]ou
+      E as [C]pre-[F]ces su[C]biram [G]aos [C]céus.
+      Das [C]faltas concede [G7]per-[Am]dão,
+      [G]A - [C]ceita em Je[F]sus o lou[G]vor;
+      E [C]com a di[Am]vina san[F]ção,
+      Despe[C]de-[F]nos, [C]grande [G]Se-[C]nhor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

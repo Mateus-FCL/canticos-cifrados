@@ -1,22 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 303
 titulo: Amor a Jesus
 versoes:
-  - chordpro: |-
-      Jesus, sempre te amo porque sei que és meu;
-      A ti toda a honra e louvores dou eu.
-      Meu Mestre divino, meu amo, meu Rei,
-      A ti, ó meu Cristo, me submeterei!
+  - tom: F
+    chordpro: |-
+      Je[F]sus, [Bb]sempre Te a[F]mo, por-[Dm]que [Gm]sei que és [C7]meu; [F]
+      A [F]ti [Bb]toda a [F]honra, e [Dm]lou - [Gm]vo - [C7]res dou [F]eu.
+      Meu [F]Mes-[D7]tre [Gm]divi - [C7]no, [C/Bb]meu [F/A]A - [Bb]mo, meu [F/C]Rei, [C7]
+      A [F]ti, [Bb]ó meu [F]Cristo, me [F/A]su - [Bb]b - [F/C]me - [C7]te - [F]rei!
 
-      Eu te amo porque tu morreste por mim;
-      Eu te amo porque teu amor não tem fim.
-      Em ti confiança pra sempre terei;
-      A ti, ó meu Cristo, me submeterei!
+      Eu Te [F]a - [Bb]mo, por[F]que Tu [Dm]mor-[Gm]res-[C7]te por [F]mim,
+      Eu Te [F]a - [Bb]mo, por[F]que [Dm]teu a[Gm]mor [C7]não tem [F]fim.
+      Em [F]Ti [D7]confi[Gm]an - [C7]ça [C/Bb]pra [F/A]sempre te[Bb]rei; [F/C] [C7]
+      A [F]ti, [Bb]ó meu [F]Cristo, me [F/A]su - [Bb]b - [F/C]me - [C7]te - [F]rei!
 
-      Eu te amo na vida, na morte também;
-      Sempre hei de louvar-te na glória de além.
-      Agora e pra sempre por ti viverei;
-      A ti, ó meu Cristo, me submeterei!
+      Eu Te [F]a - [Bb]mo na [F]vida, [Dm]na [Gm]mor-[C7]te tam[F]bém;
+      Sempre [F]hei [Bb]de lou[F]var-te [Dm]na [Gm]gló - [C7]ria de a[F]lém.
+      A[F]gora [D7]é pra [Gm]sem-[C7]pre [C/Bb]por [F/A]Ti [Bb]vive-[F/C]rei; [C7]
+      A [F]ti, [Bb]ó meu [F]Cristo, me [F/A]su - [Bb]b - [F/C]me - [C7]te - [F]rei!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

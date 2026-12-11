@@ -1,28 +1,21 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 140
 titulo: Domingo
 versoes:
-  - chordpro: |-
-      Domingo, ó dia de amor,
-      Tão cheio de prazer!
-      Almejo, ó meu Senhor,
-      A graça e teu poder;
-      Honrar-Te, sim, glorioso Rei.
-      Cumprir a tua santa lei.
+  - tom: D
+    chordpro: |-
+      [D]Domingo é [A/C#]dia de a[Bm]mor, Tão [G]cheio [Em]de pra[A4]zer! [A]
+      Al[D]mejo, ó [G]meu Se[E7]nhor, A graça e [A]teu [E7]po - [A7]der;
+      Hon[A/G]rar-te, [D/F#]sim, glori[Am7]oso [D7]Rei, Cum[G]prir a [Em7]tua [A4]san - [A]ta [D]lei.
 
-      Encher-me vem, Senhor,
-      De gozo e muita fé
-      Ó grande Benfeitor
-      Concede-me a mercê
-      De pecadores despertar
-      E tua igreja estimular!
+      [D]Espíri[A/C#]to de [Bm]luz, Oh!, [G]Dá-me o [Em]dom de [A4]a[A]mor,
+      Que [D]vejo em [G]meu Je[E7]sus, O meigo e [A]bom [E7]Pas-[A7]tor!
+      En[A/G]sina-[D/F#]me, pois, [Am7]meu de[D7]ver; Di[G]rige [Em7]todo o [A4]meu [A]vi - [D]ver.
 
-      Espírito de luz,
-      Oh, dá-me o dom do amor,
-      Que vejo em meu Jesus,
-      O meigo e bom pastor!
-      Ensina-me, pois, meu dever;
-      Dirige todo meu viver.
+      [D]Encher-me [A/C#]vem Se[Bm]nhor, De [G]gozo e [Em]muita [A4]fé; [A]
+      Ó [D]grande [G]Benfei[E7]tor, Concede-me [A]a [E7]mer - [A7]cê
+      De pe[A/G]cado[D/F#]res desper[Am7]tar, [D7]E [G]tua i[Em7]greja es[A4]ti - [A]mu - [D]lar!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

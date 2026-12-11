@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 362
 titulo: Nunca Sozinho
@@ -6,29 +6,27 @@ pessoas:
   - W.A.Hemphill ()
   - Henry Maxwell Wright (1849-1931)
 versoes:
-  - chordpro: |-
-      Neste mundo sozinho, não quero nem posso avançar;
-      Pois eu sou tão fraquinho, nunca me posso guardar.
-      Mas Jesus vai comigo, sempre pronto a salvar;
-      Pois Ele mesmo promete, que nunca irá me deixar.
+  - tom: C
+    chordpro: |-
+      [C]Neste mundo so[C/E]zinho, Não [F]quero nem posso avan[C]çar;
+      Pois [G7/D]eu sou tão fra[G7]quinho, Nunca me posso guar[C]dar.
+      [C]Mas Jesus vai co[C/E]migo, [F]Sempre pronto a sal[C]var;
+      Pois [G7/D]ele mesmo pro[G7]mete, Que nunca irá me dei[C]xar.
 
-      Nunca me deixar, nunca me deixar;
-      Pois Ele mesmo promete, nunca me deixar!
+      {soc: Coro}
+      [C]Nunca me deixar! [C5+]Nun[F]ca me dei[C]xar!
+      [G7/D]Pois ele mesmo pro[G7]mete nunca me dei[C]xar!
+      {eoc}
 
-      Inimigos mui fortes, procuram minha alma perder;
-      E se sozinho andasse, que poderia fazer?
-      Com Jesus ao meu lado, posso alegre avançar;
-      Pois Ele mesmo promete, que nunca irá me deixar.
+      [C]Inimigos mui [C/E]fortes, Pro[F]curam minha alma per[C]der;
+      [G7/D]E se sozinho an[G7]dasse, Que poderia fa[C]zer?
+      [C]Com Jesus ao meu [C/E]lado, [F]Posso alegre avan[C]çar;
+      Pois [G7/D]ele mesmo pro[G7]mete, Que nunca irá me dei[C]xar.
 
-      Nunca me deixar, nunca me deixar;
-      Pois Ele mesmo promete, nunca me deixar!
-
-      Nas tristezas da vida, nas dores e nas aflições;
-      E no lidar do dia, vindo quaisquer tentações.
-      Cristo sempre comigo anda prá me livrar;
-      Pois Ele mesmo promete, que nunca irá me deixar.
-
-      Nunca me deixar, nunca me deixar;
-      Pois Ele mesmo promete, nunca me deixar!
+      [C]Nas tristezas da [C/E]vida, Nas [F]dores e nas afli[C]ções,
+      [G7/D]E no lidar do [G7]dia, Vindo quaisquer tenta[C]ções,
+      [C]Cristo sempre co[C/E]migo, [F]Anda pra me li[C]vrar;
+      Pois [G7/D]ele mesmo pro[G7]mete, Que nunca irá me dei[C]xar.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

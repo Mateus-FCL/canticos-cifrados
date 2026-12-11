@@ -1,29 +1,32 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 511
 titulo: Com Jesus
 versoes:
-  - chordpro: |-
-      Quando terminar a minha vida terreal,
-      Eu terei de Cristo a linda vida perenal,
-      Sim, irei gozar no céu o amor dos seus fiéis,
-      Numa luz infinda, sob os eternais docéis.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Quando termi[Eb]nar a minha [Eb/F]vida terre[Bb]al,
+      Eu te[F7]rei de Cristo a linda [Bb]vida pe[F]re[Bb]nal;
+      Sim, i[Bb]rei go[Eb]zar no céu o a[Eb/F]mor dos seus fi[Bb]éis,
+      Numa [F]luz in[C7]finda, sob os e[F]ter[C7/G]nais do[F/A]céis.
 
-      Vou viver com o Senhor,
-      Lá no céu em santa luz;
-      Glória, glória cantarei a quem morreu na cruz.
-      Gozo e paz terei,
-      Só por ver meu Deus e Rei;
-      Glória cantarei com os remidos de Jesus.
+      {soc: Coro}
+      Vou vi[F/Eb]ver com o Se[F]nhor, [D/F#]Lá no [Gm]céu em [Eb]santa [Bb]luz;
+      [F]Glória, [C7]glória canta[F]rei a quem [C7/G]morreu na [F/A]cruz.
+      [Bb]Gozo e paz te[Bb/D]rei, só por
+      [Eb]Ver meu [G7]Deus e [Cm7]Rei;
+      [Eb/F]Glória [Bb]canta[Eb]rei com [Eb/F]os re[Bb]midos [F]de Je[Bb]sus.
+      {eoc}
 
-      Hei de ter as mais profundas e reais visões
-      Desse Deus que me salvou de tristes condições;
-      Seu amor e sua compaixão verei ali,
-      Como nunca pude vê-los nesta vida aqui.
+      Hei de [Bb]ter as [Eb]mais profundas e re[Eb/F]ais vi[Bb]sões
+      Desse [F7]Deus que me salvou de [Bb]tristes con[F]di[Bb]ções;
+      Seu a[Bb]mor e [Eb]sua compai[Eb/F]xão verei a[Bb]li,
+      Como [F]nunca [C7]pude vê-los [F]nesta [C7/G]vida a[F/A]qui.
 
-      Vou gozar da companhia dos fiéis em luz,
-      Salvos para sempre pela fé em meu Jesus;
-      Foram, sim, morar no céu com seu bendito Rei,
-      Num prazer eterno que desfruta a santa grei.
+      Vou go[Bb]zar da [Eb]companhia [Eb/F]dos fiéis em [Bb]luz,
+      Salvos [F7]para sempre pela [Bb]fé em [F]meu Je[Bb]sus;
+      Foram, [Bb]sim, mo[Eb]rar no céu com [Eb/F]seu bendito [Bb]Rei,
+      Num pra[F]zer e[C7]terno que des[F]fruta a [C7/G]santa [F/A]grei.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

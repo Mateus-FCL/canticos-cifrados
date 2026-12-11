@@ -1,27 +1,38 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
-# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 525
 titulo: Vinde Meninos
 pessoas:
   - George F.Root (1820-1895)
 versoes:
-  - chordpro: |-
-      Vinde meninos vinde a Jesus, Ele ganhou-vos bençãos na cruz;
-      Os pequeninos Ele conduz, oh! vinde ao Salvador!
-      Que alegria, sem pecado ou mal, reunir-nos todos afinal;
-      Juntos na pátria celestial, perto do Salvador!
-      Já sem demora a todos convém, ir caminhando à glória de além;
-      Cristo vos chama, quer vosso bem, oh! vinde ao Salvador!
-      Que alegria, sem pecado ou mal, reunir-nos todos afinal;
-      Juntos na pátria celestial, perto do Salvador!
-      Que ama os meninos, Cristo voz diz, Ele quer dar-vos vida feliz.
-      Para habitar no lindo país, oh! vinde ao Salvador!
-      Que alegria, sem pecado ou mal, reunir-nos todos afinal;
-      Juntos na pátria celestial, perto do Salvador!
-      Eis a chamada: "vinde hoje a Mim" outro não há que vos ame assim;
-      Seu é amor que nunca tem fim, oh! vinde ao Salvador!
-      Que alegria, sem pecado ou mal, reunir-nos todos afinal;
-      Juntos na pátria celestial, perto do Salvador!
+  - tom: Bb
+    chordpro: |-
+      [Bb]Vinde, meninos, [Bb/D]vinde a Je[Eb]sus;
+      [F]Ele ga[F7]nhou-vos [Eb/Bb]bênçãos na [Bb]cruz[F]!
+      [Bb]Os pequeninos [Bb/D]ele con[Eb]duz;
+      [F7]Oh! vinde ao Salva[Bb]dor! [Eb/F]
+
+      {soc: Coro}
+      [Bb]Que ale[Bb/D]gria, [C7]sem pecado ou mal,
+      [F7]Reunir-nos [Eb/Bb]todos, afi[Bb]nal,
+      [Eb/F]Juntos na [Bb]pá[Bb/D]tria celes[Eb]tial,
+      [F7]Perto do Salva[Eb/Bb]dor! [Bb]
+      {eoc}
+
+      [Bb]Já, sem demora, a [Bb/D]todos con[Eb]vém
+      [F]Ir [F7]caminhando à [Eb/Bb]glória de a[Bb]lém[F];
+      [Bb]Cristo vos chama, [Bb/D]quer vosso [Eb]bem,
+      [F7]Oh! vinde ao Salva[Bb]dor! [Eb/F]
+
+      [Bb]Que ama os meninos, [Bb/D]Cristo vos [Eb]diz,
+      [F]Ele quer [F7]dar-vos [Eb/Bb]vida fe[Bb]liz[F].
+      [Bb]Para habitar no [Bb/D]lindo pa[Eb]ís,
+      [F7]Oh! vinde ao Salva[Bb]dor! [Eb/F]
+
+      [Bb]Eis a chamada: “[Bb/D]Vinde hoje a [Eb]mim!”
+      [F]Outro não [F7]há que [Eb/Bb]vos ame as[Bb]sim[F];
+      [Bb]Seu é o amor que [Bb/D]nunca tem [Eb]fim,
+      [F7]Oh! vinde ao Salva[Bb]dor! [Eb/F]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

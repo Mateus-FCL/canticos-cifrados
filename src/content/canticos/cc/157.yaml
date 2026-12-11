@@ -1,12 +1,14 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 157
 titulo: Vivifica-nos, Senhor
 versoes:
-  - chordpro: |-
-      Manda, oh, manda as ricas chuvas,
-      Tua bênção, Salvador!
-      Imploramos, esperamos,
-      Vivifica-nos, Senhor!
+  - tom: G
+    chordpro: |-
+      [G]Manda, oh! [D7]manda as ricas [G]chuvas,
+      Tua [Bm]bênção, [Em]Salva[D7]dor!
+      Implo[G]ramos, [G/B]espe[C]ramos,
+      Vivi[Am]fica-[D7]nos, Se[G]nhor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,67 +1,69 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 312
 titulo: A Vinda de Cristo
 versoes:
-  - chordpro: |-
-      Subiu triunfante p'ra o céu, o Senhor:
-      Assim mesmo há de voltar;
-      "Eis que venho breve”, diz o Salvador,
-      Quando o alarido ecoar.
+  - tom: D
+    chordpro: |-
+      Su[D]biu triunfante p'ra o [A]céu, o Se[D]nhor:
+      As[G]sim mesmo há de vol[A]tar;
+      "Eis [D]que venho [G]breve”, [D]diz o Salvador,
+      Quando [A]o alarido e[D]coar.
 
       {soc: Coro}
-      Com muita prudência eu quero estar
-      Esperando por meu Senhor,
-      E sempre alerta aqui vigiar.
-      Té que venha o meu Salvador.
+      Com [D]muita prudência eu [G]quero es[D]tar
+      Es[A]perando por meu Se[D]nhor,
+      E [D]sempre alerta a[G]qui vi[D]giar.
+      Té [A]que venha o meu Salva[D]dor.
       {eoc}
 
-      Com Cristo encontrar-me, gozoso irei.
-      Quando Ele nas nuvens descer,
-      Corpo igual ao Seu, nesse dia terei;
-      Que dia de glória há de ser.
+      Com [D]Cristo encontrar-me, gozo[A]so i[D]rei.
+      Quando [G]Ele nas nuvens des[A]cer,
+      Cor[D]po igual ao [G]Seu, nesse [D]dia terei;
+      Que [A]dia de glória há de [D]ser.
 
       {soc: Coro}
-      Com muita prudência eu quero estar
-      Esperando por meu Senhor,
-      E sempre alerta aqui vigiar.
-      Té que venha o meu Salvador.
+      Com [D]muita prudência eu [G]quero es[D]tar
+      Es[A]perando por meu Se[D]nhor,
+      E [D]sempre alerta a[G]qui vi[D]giar.
+      Té [A]que venha o meu Salva[D]dor.
       {eoc}
 
-      Bendizendo a Cristo, no céu entrarei;
-      Irei no milênio ingressar;
-      Só com meu Jesus, eu aqui voltarei.
-      Pois todas nações vem julgar.
+      Ben[D]dizendo a Cristo, no [A]céu entra[D]rei;
+      I[G]rei no milênio ingres[A]sar;
+      Só [D]com meu Je[G]sus, eu a[D]qui voltarei.
+      Pois [A]todas nações vem jul[D]gar.
 
       {soc: Coro}
-      Com muita prudência eu quero estar
-      Esperando por meu Senhor,
-      E sempre alerta aqui vigiar.
-      Té que venha o meu Salvador.
+      Com [D]muita prudência eu [G]quero es[D]tar
+      Es[A]perando por meu Se[D]nhor,
+      E [D]sempre alerta a[G]qui vi[D]giar.
+      Té [A]que venha o meu Salva[D]dor.
       {eoc}
 
-      Vem sobre o Teu povo reinar, ó Senhor!
-      Teu reinado aqui gozo traz,
-      Ó vem, proteção nos trazer, Salvador!
-      Vem, Jesus, com justiça e paz!
+      Vem [D]sobre o Teu povo rei[A]nar, ó Se[D]nhor!
+      Teu [G]reinado aqui gozo [A]traz,
+      Ó [D]vem, pro[G]teção nos tra[D]zer, Salvador!
+      Vem, [A]Jesus, com justiça e [D]paz!
 
       {soc: Coro}
-      Com muita prudência eu quero estar
-      Esperando por meu Senhor,
-      E sempre alerta aqui vigiar.
-      Té que venha o meu Salvador.
+      Com [D]muita prudência eu [G]quero es[D]tar
+      Es[A]perando por meu Se[D]nhor,
+      E [D]sempre alerta a[G]qui vi[D]giar.
+      Té [A]que venha o meu Salva[D]dor.
       {eoc}
 
-      Vem, Cristo, meu Rei, Tua Esposa buscar;
-      Eu quero contigo subir;
-      Um canto perene Te quero entoar,
-      E a glória eternal fruir.
+      Vem, [D]Cristo, meu Rei, Tua Es[A]posa bus[D]car;
+      Eu [G]quero contigo su[A]bir;
+      Um [D]canto pe[G]rene Te [D]quero entoar,
+      E a [A]glória eternal [D]fruir.
 
       {soc: Coro}
-      Com muita prudência eu quero estar
-      Esperando por meu Senhor,
-      E sempre alerta aqui vigiar.
-      Té que venha o meu Salvador.
+      Com [D]muita prudência eu [G]quero es[D]tar
+      Es[A]perando por meu Se[D]nhor,
+      E [D]sempre alerta a[G]qui vi[D]giar.
+      Té [A]que venha o meu Salva[D]dor.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

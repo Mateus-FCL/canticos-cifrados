@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 25
 titulo: Que Grande Amor
@@ -6,27 +6,27 @@ pessoas:
   - James McGranahan (1840-1907)
   - Robert Boswell (1746-1804)
 versoes:
-  - chordpro: |-
-      Que grande amor, excelso amor,
-      que Cristo nos mostrou!
-      Prá se tornar o Salvador
-      a vida não negou.
+  - tom: C
+    chordpro: |-
+      [C]Que grande amor, [C°]ex[C]celso a[Em]mor,
+      Que Cris[Am]to [G4]nos [G]mos[F/C]trou! [C]
+      Pra [F]se tornar o [C/E]Salvador. A [G/D]vida [D7]não ne[G7/13]gou. [G7]
 
-      {c: Coro}
-      Louvemos tão grande amor!
-      Sim, tão grande amor
-      Que Cristo assim nos manifesta;
-      Que maravilha de amor,
-      que nos trouxe para Deus.
+      {soc: Coro}
+      Lou[C]vemos [F/C]tão grande a[C]mor,
+      Sim, tão [G/B]grande a[Am]mor
+      Que [G]Cristo assim nos mani[F/C]fes[C]ta;
+      Que [C]ma - [C/E]ra[F]vilha de a[C]mor,
+      [C/E]Que nos [F]trou[Dm]xe [C/G]pa[G7]ra [C]Deus!
+      {eoc}
 
-      Ninguém pois deve duvidar
-      do Seu tão grande amor;
-      Mas todos devem aceitar
-      o amor do Salvador.
+      [C]Ninguém, pois, de[C°]ve [C]duvi[Em]dar,
+      Do [Am]seu [G4]tão [G]grande [F/C]a[C]mor,
+      Mas [F]todos devem [C/E]aceitar. O a[G/D]mor do [D7]Salva[G7/13]dor. [G7]
 
-      O que esse amor de nós fará
-      é nos vedado ver;
-      Mas Cristo em breve voltará,
-      e nos fará saber.
+      [C]O que esse amor [C°]de [C]nós fa[Em]rá.
+      [Am]É-[G4]nos ve[G]da[F/C]do [C]ver;
+      Mas [F]Cristo em breve [C/E]voltará, E [G/D]nos [D7]fa[G7/13]rá sa[G7]ber
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 502
 titulo: Ó Pastor Bendito
 versoes:
-  - chordpro: |-
-      Ó Pastor bendito, escuta
-      De Teus filhos a oração,
-      Cordeirinhos que, na luta,
-      Dão a Ti seu coração.
+  - tom: Db
+    chordpro: |-
+      Ó Pastor ben[Gb]dito, [Ebm]escuta
+      [Ebm]De [D°]Teus filhos [Ab]a ora[Db]ção,
+      [Db]Cordei[Gb]rinhos [Gbm]que, na [Db]luta,
+      [Bbm]Dão a [Ab]Ti seu cora[Db]ção.
 
-      Cristo Rei, meu soberano,
-      Faze que ao repousar
-      Te contemple em brando sono,
-      E Te busque ao despertar.
+      [Db]Cristo Rei, meu [Gb]so[Ebm]berano,
+      [Ebm]Fa[D°]ze que ao [Ab]repou[Db]sar
+      [Db]Te con[Gb]temple em [Gbm]brando [Db]so[Bbm]no,
+      E Te [Ab]busque ao desper[Db]tar.
 
-      Graças mil, Pastor amado,
-      Hoje Teus cordeiros dão,
-      Pois Tuas mãos, oh! nos têm dado
-      Que vestir e nosso pão.
+      [Db]Graças mil, Pas[Gb]tor [Ebm]amado,
+      [Ebm]Hoje Teus cor[Ab]deiros [Db]dão,
+      [Db]Pois Tuas [Gb]mãos, [Gbm]oh! nos têm [Db]dado
+      [Bbm]Que ves[Ab]tir e nosso [Db]pão.
 
-      Pequeninos, Te buscamos,
-      Esta noite em oração,
-      Reverentes esperamos,
-      De manhã ua nova unção. Amém.
+      [Db]Pequeninos, [Gb]Te [Ebm]busca[Ebm]mos,
+      Esta noite em [Ab]ora[Db]ção,
+      [Db]Reve[Gb]ren[Gbm]tes espe[Db]ramos,
+      [Bbm]De ma[Ab]nhã ua nova un[Db][Gb/Db]ção. A[Db]mém.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

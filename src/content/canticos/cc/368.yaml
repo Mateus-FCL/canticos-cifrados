@@ -1,31 +1,38 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 368
 titulo: Confiança
 versoes:
-  - chordpro: |-
-      Salvador bendito, terno e bom Senhor
-      Só em ti confio, grande Salvador!
-      Sobre a cruz morreste para me salvar;
-      Tudo padeceste para me livrar.
+  - tom: F
+    chordpro: |-
+      [F]Salva[F#°]dor ben[C7/G]dito, [C7]terno e [Bb/D]bom [C/E]Se - [F]nhor,
+      [F]Só em [F/A]ti con[C7/4/G]fi - [C7]o, [G7]grande Salva[C7/4]dor! [C7]
+      [C/Bb]Sobre a cruz mor[F/A]res - [C7/G]te, [F]para [F]me [Eb/G]sal - [F/A]var; [Bb]
+      [Bb]Tu - [Am7]do [Gm7]pa - [Am7]de - [Bb]ces - [Am7]te, [Gm7] [Am7]
+      [Bb]Pa - [Am7]ra [Bb]me li - [G/B]vrar. [C]
 
-      (Estribilho)
-      Ó Jesus bendito, terno e bom Senhor,
-      Só em ti confio, grande Salvador!
+      {soc: Coro}
+      [F]Ó Je[F/A]sus ben[C7/4/G]di - [C7]to, [C7/4]terno e bom Se[C7]nhor, [F]
+      [F/C]Só [Bb/D]em [C/E]ti [F]con-[Am7]fi - [Dm7]o, [Gm7] [Bb/C]grande [F4]Salva[F]dor!
+      {eoc}
 
-      Só em ti confio, grande é teu amor;
-      Nunca desprezaste nenhum pecador;
-      Todo o que contrito já te procurou
-      Pela tua graça salvação achou.
+      [F]Só em [F#°]ti con[C7/G]fio, [C7]grande é [Bb/D]teu [C/E]a - [F]mor;
+      [F]Nunca [F/A]despre[C7/4/G]zas - [C7]te [G7]nenhum peca[C7/4]dor; [C7]
+      [C/Bb]Todo o que con[F/A]tri - [C7/G]to [F]já te [F]pro - [Eb/G]cu - [F/A]rou [Bb]
+      [Bb]Pe - [Am7]la [Gm7]tu - [Am7]a [Bb]gra - [Am7]ça [Gm7] [Am7]
+      [Bb]Sal - [Am7]va - [Bb]ção a - [G/B]chou. [C]
 
-      Sim, em ti confio, Salvador fiel,
-      Nunca abandonaste, pois, teu Israel;
-      Tua excelsa graça nunca faltará,
-      O que em ti confia não perecerá.
+      [F]Sim, em [F#°]ti con[C7/G]fio, [C7]Salva[Bb/D]dor [C/E]fi - [F]el,
+      [F]Nunca a[F/A]bando[C7/4/G]nas - [C7]te, [G7]pois, teu Isra[C7/4]el; [C7]
+      [C/Bb]Tua excelsa [F/A]gra - [C7/G]ça [F]nunca [F]fal - [Eb/G]ta - [F/A]rá; [Bb]
+      [Bb]O [Am7]que em [Gm7]ti [Am7]con - [Bb]fi - [Am7]a [Gm7] [Am7]
+      [Bb]Não [Am7]pe - [Bb]re - ce - [G/B]rá. [C]
 
-      Sempre em ti confio, grande é teu poder,
-      Tu os inimigos podes bem vencer;
-      Salvo e bem seguro leva-me, Senhor,
-      Sempre protegido pelo teu amor.
+      [F]Sempre em [F#°]ti con[C7/G]fio, [C7]grande é [Bb/D]teu [C/E]po - [F]der,
+      [F]Tu os [F/A]ini[C7/4/G]mi - [C7]gos [G7]podes bem ven[C7/4]cer; [C7]
+      [C/Bb]Salvo e bem se[F/A]gu - [C7/G]ro [F]leva-[F]me, [Eb/G]Se - [F/A]nhor; [Bb]
+      [Bb]Sem-[Am7]pre [Gm7]pro - [Am7]te - [Bb]gi - [Am7]do [Gm7] [Am7]
+      [Bb]Pe - [Am7]lo [Bb]teu a - [G/B]mor. [C]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

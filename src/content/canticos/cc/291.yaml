@@ -1,32 +1,34 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 291
 titulo: Comunhão Celeste
 versoes:
-  - chordpro: |-
-      Comigo assiste, ó Deus! A noite vem,
-      As trevas crescem, eis, Senhor, convém
-      Que me socorra a tua proteção;
-      Oh, vem fazer comigo habitação!
+  - tom: D
+    chordpro: |-
+      [D]Comigo [A/C#]as - [Bm]siste, [F#m]ó [G]Deus! A [A4]noi - [A]te [D]vem,
+      [D]As [C/E]tre - [D/F#]vas [G]cres-[D/A]cem, [A]eis, Se[E7]nhor, con[A4]vém [A]
+      [D]Que [A/C#]me so[Bm]corra [F#m]a [G]tua [B7]prote[Em]ção;
+      [A]Oh! [A/G]vem fa[D/F#]zer co[Bm]migo [G]ha - [D/A]bi - [A7]ta - [D]ção!
 
-      Depressa encontrarei o fim mortal;
-      Desaparece o gozo terreal;
-      Mudança vejo em tudo e corrupção;
-      Comigo faze eterna habitação!
+      [D]Depressa [A/C#]en - [Bm]con - [F#m]tra[G]rei o [A4]fim [A]mor-[D]tal;
+      [D]De-[C/E]sa - [D/F#]pa - [G]rece [D/A]o [A]gozo ter[E7]re[A4]al; [A]
+      [D]Mu-[A/C#]dança [Bm]vejo [F#m]em [G]tudo, e [B7]corrup[Em]ção;
+      [A]Co-[A/G]migo [D/F#]faze e[Bm]terna [G]ha - [D/A]bi - [A7]ta - [D]ção!
 
-      Vem revelar-me teu querer, Senhor!
-      Divino Mestre, Rei, Consolador!
-      Meu guia forte, Amparo em tentação!
-      Vem, vem fazer comigo habitação!
+      [D]Vem re[A/C#]ve - [Bm]lar - [F#m]me [G]teu que[A4]rer, [A]Se-[D]nhor!
+      [D]Di - [C/E]vi - [D/F#]no [G]Mes-[D/A]tre, [A]Rei, Conso[E7]la[A4]dor! [A]
+      [D]Meu [A/C#]Guia [Bm]forte, [F#m]Am - [G]paro em [B7]tenta[Em]ção!
+      [A]Vem, [A/G]vem fa[D/F#]zer co[Bm]migo [G]ha - [D/A]bi - [A7]ta - [D]ção!
 
-      Presente estás nas trevas e na luz;
-      Não há perigo, andando com Jesus;
-      A morte e a tumba não aterrarão
-      Àquele em quem fizer habitação!
+      [D]Presente [A/C#]es - [Bm]tás [F#m]nas [G]trevas [A4]e na [A]luz; [D]
+      [D]Não [C/E]há [D/F#]pe - [G]rigo, [D/A]an-[A]dando com Je[E7]sus; [A4] [A]
+      [D]A morte e [A/C#]a - [Bm]tum - [F#m]ba [G]não a[B7]terra[Em]rão
+      [A]Àquele em [A/G]quem fi[D/F#]zer [Bm]ha - [G]bi - [D/A]ta - [A7]ção! [D]
 
-      Ó morte, em Cristo gozo a redenção!
-      Sepulcro, o pó verá ressureição!
-      No reino além não há pertubação.
-      Com Deus eu herdo eterna habitação.
+      [D]Ó morte! [A/C#]em [Bm]Cris - [F#m]to [G]gozo a [A4]re-[A]den-[D]ção!
+      [D]Se - [C/E]pulcro! [D/F#]o [G]pó [D/A]ve - [A]rá ressur[E7]rei[A4]ção! [A]
+      [D]No [A/C#]reino a[Bm]lém [F#m]não [G]há [B7]pertur[Em]bação;
+      [A]Com [A/G]Deus eu [D/F#]herdo e[Bm]terna [G]ha - [D/A]bi - [A7]ta - [D]ção!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

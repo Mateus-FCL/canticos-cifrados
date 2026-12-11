@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 571
 titulo: Morte do Crente
 versoes:
-  - chordpro: |-
-      Para o crente o morrer é cessar
-      Do trabalho, cessar de gemer;
-      É com Cristo Jesus repousar,
-      Sim, é principiar a viver.
+  - tom: G
+    chordpro: |-
+      [G]Para o crente, o mor[C]rer é ces[G]sar
+      Do tra[Bm]balho, ces[Em]sar de ge[Am]mer; [D]
+      É com [G]Cristo Je[C]sus repou[G]sar,
+      Sim, é [Em]princi[D]piar a vi[G]ver.
 
-      Pra gozar com Jesus,
-      À morada de Deus eu irei;
-      Vou viver com Jesus,
-      E a coroa da vida terei.
+      {soc: Coro}
+      [C/D]Pra go[G]zar com Je[D7]sus, À mo[Am]rada de [D7]Deus eu i[G]rei;
+      Vou vi[F/G]ver [G7] com Je[C]sus, E a co[G/D]roa de [D7]vida te[G]rei.
+      {eoc}
 
-      O morrer é do mundo voar;
-      O morrer é pra Cristo subir;
-      O morrer é com Cristo habitar;
-      O morrer é pra a glória partir.
+      O mor[G]rer é do [C]mundo vo[G]ar;
+      O mor[Bm]rer é pra [Em]Cristo su[Am]bir; [D]
+      O mor[G]rer é com [C]Cristo habi[G]tar;
+      O mor[Em]rer é pra a [D]glória par[G]tir.
 
-      É sentir uma dita sem-par,
-      É ter parte na bênção dos céus,
-      É prazeres celestes gozar,
-      É chegar à morada de Deus.
+      É sen[G]tir uma [C]dita sem [G]par,
+      É ter [Bm]parte na [Em]bênção dos [Am]céus, [D]
+      É pra[G]zeres ce[C]lestes go[G]zar,
+      É che[Em]gar à mo[D]rada de [G]Deus
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

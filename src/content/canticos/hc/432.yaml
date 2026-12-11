@@ -1,67 +1,69 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 432
 titulo: Consagrado ao Senhor
 versoes:
-  - chordpro: |-
-      Minha vida seja sim,
-      Consagrada a Ti, Senhor;
-      Possas sempre Tu por mim,
-      Operar o Teu amor.
+  - tom: D
+    chordpro: |-
+      [D]Minha vida seja sim,
+      [A]Consagrada a Ti, Se[D]nhor;
+      [D]Possas sempre Tu por [G]mim,
+      [A]Operar o Teu a[D]mor.
 
       {soc: Coro}
-      A minh’alma lava Salvador
-      No Teu sangue puro, carmezim;
-      Minha vida toma para ser, Senhor,
-      Tua para sempre, sim.
+      [G]A minh’alma lava Salva[D]dor
+      [G]No Teu sangue puro, carme[D]zim;
+      [D]Minha vida toma [G]para ser, Se[D]nhor,
+      [D]Tua [A]para sempre, [D]sim.
       {eoc}
 
-      Que meus pés somente vão
-      Onde os santos possam ir;
-      Numa eternal canção,
-      Minha voz se faça ouvir.
+      [D]Que meus pés somente vão
+      [A]Onde os santos possam [D]ir;
+      [D]Numa eternal can[G]ção,
+      [A]Minha voz se faça ou[D]vir.
 
       {soc: Coro}
-      A minh’alma lava Salvador
-      No Teu sangue puro, carmezim;
-      Minha vida toma para ser, Senhor,
-      Tua para sempre, sim.
+      [G]A minh’alma lava Salva[D]dor
+      [G]No Teu sangue puro, carme[D]zim;
+      [D]Minha vida toma [G]para ser, Se[D]nhor,
+      [D]Tua [A]para sempre, [D]sim.
       {eoc}
 
-      Seja o meu tempo já,
-      Consagrado em Teu labor;
-      Que meus lábios, Jeová,
-      Falem só do Teu amor.
+      [D]Seja o meu tempo já,
+      [A]Consagrado em Teu la[D]bor;
+      [D]Que meus lábios, Jeo[G]vá,
+      [A]Falem só do Teu a[D]mor.
 
       {soc: Coro}
-      A minh’alma lava Salvador
-      No Teu sangue puro, carmezim;
-      Minha vida toma para ser, Senhor,
-      Tua para sempre, sim.
+      [G]A minh’alma lava Salva[D]dor
+      [G]No Teu sangue puro, carme[D]zim;
+      [D]Minha vida toma [G]para ser, Se[D]nhor,
+      [D]Tua [A]para sempre, [D]sim.
       {eoc}
 
-      Toma, ó Deus, o meu querer,
-      Faze-o Teu, ó Salvador,
-      Hoje habita no meu ser;
-      Enche-me do Teu fervor.
+      [D]Toma, ó Deus, o meu querer,
+      [A]Faze-o Teu, ó Salva[D]dor,
+      [D]Hoje habita no meu [G]ser;
+      [A]Enche-me do Teu fer[D]vor.
 
       {soc: Coro}
-      A minh’alma lava Salvador
-      No Teu sangue puro, carmezim;
-      Minha vida toma para ser, Senhor,
-      Tua para sempre, sim.
+      [G]A minh’alma lava Salva[D]dor
+      [G]No Teu sangue puro, carme[D]zim;
+      [D]Minha vida toma [G]para ser, Se[D]nhor,
+      [D]Tua [A]para sempre, [D]sim.
       {eoc}
 
       Ó recebe-me, Senhor,
       Quando venho me prostrar
-      A Teus pés, ó Salvador,
-      Hoje vem me consagrar.
+      [D]A Teus pés, ó Salva[G]dor,
+      [A]Hoje vem me consa[D]grar.
 
       {soc: Coro}
-      A minh’alma lava Salvador
-      No Teu sangue puro, carmezim;
-      Minha vida toma para ser, Senhor,
-      Tua para sempre, sim.
+      [G]A minh’alma lava Salva[D]dor
+      [G]No Teu sangue puro, carme[D]zim;
+      [D]Minha vida toma [G]para ser, Se[D]nhor,
+      [D]Tua [A]para sempre, [D]sim.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

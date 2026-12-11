@@ -1,27 +1,27 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 529
 titulo: Vai Buscar
 versoes:
-  - chordpro: |-
-      Ouço o clamor do bom Pastor
-      Pelo deserto abrasador,
-      Seus cordeirinhos a chamar,
-      Mui desejoso de os salvar.
+  - tom: G
+    chordpro: |-
+      [G]Ouço o clamor do [D4]bom Pas[D]tor, [D]Pelo deserto a[Am/G]brasa-[G]dor,
+      [G]Seus cordei[G/B]rinhos a [C6]cha[Am7]mar, [C/D]Mui dese[G]joso [D]de os sal[G]var
 
-      Vai buscar! Vai buscar!
-      Meus cordeirinhos vai buscar!
-      Vai buscar! Vai buscar!
-      Para que os possa abençoar.
+      {soc: Coro}
+      [G]Vai bus[G/B]car! [C]Vai buscar!
+      [G]Meus [D/F#]cor - [Em]deirinhos [D]vai [C/E]bus - [D/F#]car!
+      [G]Vai bus[G/B]car! [C]Vai buscar!
+      [G]Para [C7M]que os possa a[D]ben[G]çoar.
+      {eoc}
 
-      Quem não deseja auxiliar
-      Seus cordeirinhos a guardar
-      E encaminhá-los a Jesus.
-      Fonte de vida, amor e luz?
+      [G]Quem não deseja au[D4]xi-[D]liar,
+      [D]Seus cordeirinhos [Am/G]a guar[G]dar
+      E en[G]cami[G/B]nhá-los a [C6]Je[Am7]sus, [C/D]Fonte de [G]vida, a[D]mor e [G]luz?
 
-      Pelo deserto a padecer,
-      Pelas estradas a morrer,
-      Seus cordeirinhos vai buscar,
-      Para que os possa abençoar.
+      [G]Pelo deserto a [D4]pade[D]cer, [D]Pelas estradas a [Am/G]mor[G]rer,
+      [G]Seus cordei[G/B]rinhos vai [C6]bus[Am7]car,
+      [C/D]Para que os [G]possa a[D]ben[G]çoar.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

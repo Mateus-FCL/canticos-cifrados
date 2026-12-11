@@ -1,25 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 543
 titulo: Cântico Escolar
 versoes:
-  - chordpro: |-
-      Alerta, meninos! Tenhamos viveza,
-      Tenhamos coragem, também decisão!
-      Pois tudo é custoso para o preguiçoso,
-      Que a nada se dá com leal coração!
+  - tom: F
+    chordpro: |-
+      [F]Alerta, me[Bb]ninos! Te[F]nhamos vi[C7]veza,
+      [Gm]Te[C7]nha - mos co[F]ragem, [Dm] tam[G7]bém deci[C7]são!
+      Pois [F]tudo é cus[Bb]toso para [F]o pregui[F/Eb]çoso,
+      Que a [Bb/D]nada se [F/C]dá com le[C7/4]al [C7] cora[F]ção!
 
-      Alerta, meninos! Devemos mostrar
-      Que a Deus, nosso Pai, procuramos honrar.
+      {soc: Coro}
+      A[C7]lerta, me[F4]ni - [F]nos! De[Dm]ve - [G7]mos mos[C]trar,
+      Que a [F]Deus, nosso [Bb]Pai, Procu[F/C]ramos [C7]hon-[F]rar.
+      {eoc}
 
-      Em breve esperamos, aos pais ajudando,
-      Pagar-lhes um pouco do seu muito amor.
-      Agora estudamos e assim agradamos
-      Aos caros parentes e ao bom professor.
+      Em [F]breve espe[Bb]ramos, aos [F]pais aju[C7]dando,
+      [Gm]Pa[C7]gar - lhes um [F]pou - [Dm]co do [G7]seu muito a[C7]mor.
+      A[F]gora estu[Bb]damos e as[F]sim agra[F/Eb]damos
+      Aos [Bb/D]caros pa[F/C]rentes e ao [C7/4]bom [C7]profes[F]sor.
 
-      No fim dos estudos, dispostos e alegres,
-      Pra casa voltamos com muito prazer;
-      Com zelo estudando, com gosto brincando,
-      Busquemos em tudo por Cristo viver.
+      No [F]fim dos es[Bb]tudos, dis[F]postos e a[C7]legres,
+      Pra [Gm]ca - [C7]sa volta - [F]mos, [Dm]com [G7]muito pra[C7]zer;
+      Com [F]zelo estu[Bb]dando, com [F]gosto brin[F/Eb]cando,
+      Bus[Bb/D]quemos em [F/C]tudo por [C7/4]Cris - [C7]to vi[F]ver.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

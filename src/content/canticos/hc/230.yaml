@@ -1,63 +1,65 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 230
 titulo: Nós Vogamos Nesta Nau
 versoes:
-  - chordpro: |-
-      Nós vogamos, o mar vencemos,
-      Nesta nau que nos conduz,
-      Um naufrágio não tememos,
-      Pois ao leme vai Jesus.
+  - tom: D
+    chordpro: |-
+      [D]Nós vogamos, o mar vencemos,
+      Nesta [A]nau que [E]nos con[A]duz,
+      Um nau[D]frágio não tememos,
+      Pois ao [A]leme [E]vai Je[A]sus.
 
       {soc: Coro}
-      Vem amigo, pois te amamos,
-      Sem tardar, que nós Já vamos;
-      A tormenta não olhamos
-      E rumamos para o céu.
-      A tormenta não olhamos
-      E rumamos para o céu.
+      Vem ami[A]go, [D]pois te a[G]mamos,
+      [A]Sem tardar, que [D]nós Já [G]vamos;
+      [D]A tormenta não o[G]lhamos
+      [A]E rumamos para o [D]céu.
+      [D]A tormenta não o[G]lhamos
+      E ru[G]mamos pa[A]ra o [D]céu.
       {eoc}
 
-      Para nossa feliz morada,
-      Eis a hora de partir;
-      Hoje mesmo se faz chamada;
-      “Quem com Cristo quer seguir?”
+      [D]Para nossa feliz morada,
+      Eis a [A]hora [E]de par[A]tir;
+      Hoje [D]mesmo se faz chamada;
+      “Quem com [A]Cristo [E]quer se[A]guir?”
 
       {soc: Coro}
-      Vem amigo, pois te amamos,
-      Sem tardar, que nós Já vamos;
-      A tormenta não olhamos
-      E rumamos para o céu.
-      A tormenta não olhamos
-      E rumamos para o céu.
+      Vem ami[A]go, [D]pois te a[G]mamos,
+      [A]Sem tardar, que [D]nós Já [G]vamos;
+      [D]A tormenta não o[G]lhamos
+      [A]E rumamos para o [D]céu.
+      [D]A tormenta não o[G]lhamos
+      E ru[G]mamos pa[A]ra o [D]céu.
       {eoc}
 
-      Ao findar da travessia,
-      No céu vamos ancorar;
-      Com presteza, com alegria,
-      Nós havemos de saltar.
+      [D]Ao findar da travessia,
+      No céu [A]vamos [E]anco[A]rar;
+      Com preste[D]za, com alegria,
+      Nós have[A]mos [E]de sal[A]tar.
 
       {soc: Coro}
-      Vem amigo, pois te amamos,
-      Sem tardar, que nós Já vamos;
-      A tormenta não olhamos
-      E rumamos para o céu.
-      A tormenta não olhamos
-      E rumamos para o céu.
+      Vem ami[A]go, [D]pois te a[G]mamos,
+      [A]Sem tardar, que [D]nós Já [G]vamos;
+      [D]A tormenta não o[G]lhamos
+      [A]E rumamos para o [D]céu.
+      [D]A tormenta não o[G]lhamos
+      E ru[G]mamos pa[A]ra o [D]céu.
       {eoc}
 
-      Ante nós, vemos a cidade,
-      Cujo porto se abrirá.
-      E Jesus cheio de bondade
-      Aos chegados sorrirá.
+      [D]Ante nós, vemos a cidade,
+      Cujo [A]porto se [E]abri[A]rá.
+      E Je[D]sus cheio de bondade
+      Aos che[A]gados [E]sorri[A]rá.
 
       {soc: Coro}
-      Vem amigo, pois te amamos,
-      Sem tardar, que nós Já vamos;
-      A tormenta não olhamos
-      E rumamos para o céu.
-      A tormenta não olhamos
-      E rumamos para o céu.
+      Vem ami[A]go, [D]pois te a[G]mamos,
+      [A]Sem tardar, que [D]nós Já [G]vamos;
+      [D]A tormenta não o[G]lhamos
+      [A]E rumamos para o [D]céu.
+      [D]A tormenta não o[G]lhamos
+      E ru[G]mamos pa[A]ra o [D]céu.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 384
 titulo: Sinto Vida do Senhor
 versoes:
-  - chordpro: |-
-      Sinto que vivo no Senhor,
-      Que veio me salvar;
-      E Sua lei, por Seu amor,
-      Desejo sempre guardar.
+  - tom: Ab
+    chordpro: |-
+      [Ab]Sinto que vivo [Eb]no Se[Ab]nhor,
+      Que [Ab]veio [Eb]me sal[Ab]var;
+      E [Eb]Sua lei, por [Ab]Seu amor,
+      De[Bb]sejo sempre guar[Eb]dar.
 
       {soc: Coro}
-      Habitarei sempre em Jesus,
-      Firmá-Lo-ei no coração;
-      Deus, pela fé, em mim produz
-      Perfeição!
+      [Ab]Habitarei sempre em Jesus,
+      [Ab]Firmá-Lo-ei no coração;
+      [Fm]Deus, pela [E]fé, [Ab]em mim produz
+      [Eb]Perfei[Ab]ção!
       {eoc}
 
-      Sinto que vivo no Senhor,
-      Em liberdade já,
-      Jesus me cobre de favor,
-      Repouso sempre me dá.
+      [Ab]Sinto que vivo [Eb]no Se[Ab]nhor,
+      [Ab]Em liber[Eb]dade [Ab]já,
+      Je[Eb]sus me cobre [Ab]de favor,
+      Re[Bb]pouso sempre me [Eb]dá.
 
       {soc: Coro}
-      Habitarei sempre em Jesus,
-      Firmá-Lo-ei no coração;
-      Deus, pela fé, em mim produz
-      Perfeição!
+      [Ab]Habitarei sempre em Jesus,
+      [Ab]Firmá-Lo-ei no coração;
+      [Fm]Deus, pela [E]fé, [Ab]em mim produz
+      [Eb]Perfei[Ab]ção!
       {eoc}
 
-      Sinto que vivo no Senhor,
-      Na rocha eternal,
-      Que me sustenta com vigor,
-      Nas tempestades do mal.
+      [Ab]Sinto que vivo [Eb]no Se[Ab]nhor,
+      Na [Ab]rocha [Eb]eter[Ab]nal,
+      Que [Eb]me sustenta [Ab]com vigor,
+      Nas [Bb]tempestades do [Eb]mal.
 
       {soc: Coro}
-      Habitarei sempre em Jesus,
-      Firmá-Lo-ei no coração;
-      Deus, pela fé, em mim produz
-      Perfeição!
+      [Ab]Habitarei sempre em Jesus,
+      [Ab]Firmá-Lo-ei no coração;
+      [Fm]Deus, pela [E]fé, [Ab]em mim produz
+      [Eb]Perfei[Ab]ção!
       {eoc}
 
-      Sinto que vivo no Senhor.
-      E sempre viverei;
-      Por Seu poder consolador,
-      Em Deus permanecerei.
+      [Ab]Sinto que vivo [Eb]no Se[Ab]nhor.
+      E [Ab]sempre [Eb]vive[Ab]rei;
+      Por [Eb]Seu poder con[Ab]solador,
+      Em [Bb]Deus permanece[Eb]rei.
 
       {soc: Coro}
-      Habitarei sempre em Jesus,
-      Firmá-Lo-ei no coração;
-      Deus, pela fé, em mim produz
-      Perfeição!
+      [Ab]Habitarei sempre em Jesus,
+      [Ab]Firmá-Lo-ei no coração;
+      [Fm]Deus, pela [E]fé, [Ab]em mim produz
+      [Eb]Perfei[Ab]ção!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

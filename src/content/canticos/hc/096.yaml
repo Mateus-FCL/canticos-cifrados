@@ -1,67 +1,69 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 96
 titulo: Deixa Penetrar a Luz
 versoes:
-  - chordpro: |-
-      Se ao inimigo temes combater,
-      Se estás em trevas e não tens poder,
-      Que a formosa luz de Deus fulgure em ti;
-      E serás feliz assim.
+  - tom: Ab
+    chordpro: |-
+      [Ab]Se ao inimigo temes [Bbm]combater,
+      [Eb]Se estás em trevas e não [Ab]tens poder,
+      [Ab]Que a formosa luz de Deus ful[Db]gure em ti;
+      [Eb]E serás feliz as[Ab]sim.
 
       {soc: Coro}
-      Deixa penetrar a luz!
-      Deixa penetrar a luz!
-      Que a formosa luz de Deus fulgure em ti;
-      E serás felIz assim.
+      [Ab]Deixa penetrar a [Eb]luz!
+      [Eb]Deixa penetrar a [Ab]luz!
+      [Ab]Que a formosa luz de Deus ful[Db]gure em ti;
+      [Eb]E serás felIz as[Ab]sim.
       {eoc}
 
-      Se a tua fé é fraca no Senhor,
-      E não mostras fruto ou nenhum fervor,
-      Que a formosa luz de Deus fulgure em ti
-      E serás feliz assim.
+      [Ab]Se a tua fé é fra[Bbm]ca no Senhor,
+      [Eb]E não mostras fruto ou ne[Ab]nhum fervor,
+      [Ab]Que a formosa luz de Deus [Db]fulgure em ti
+      [Eb]E serás feliz [Ab]assim.
 
       {soc: Coro}
-      Deixa penetrar a luz!
-      Deixa penetrar a luz!
-      Que a formosa luz de Deus fulgure em ti;
-      E serás felIz assim.
+      [Ab]Deixa penetrar a [Eb]luz!
+      [Eb]Deixa penetrar a [Ab]luz!
+      [Ab]Que a formosa luz de Deus ful[Db]gure em ti;
+      [Eb]E serás felIz as[Ab]sim.
       {eoc}
 
-      Se na luz estamos, que divina luz!
-      Se nos limpa sempre o sangue de Jesus,
-      Temos claridade em nosso coração,
-      E vivemos nós na luz.
+      [Ab]Se na luz estamos, que [Bbm]divina luz!
+      [Eb]Se nos limpa sempre o sangue [Ab]de Jesus,
+      [Ab]Temos claridade em nosso [Db]coração,
+      [Eb]E vivemos nós na [Ab]luz.
 
       {soc: Coro}
-      Deixa penetrar a luz!
-      Deixa penetrar a luz!
-      Que a formosa luz de Deus fulgure em ti;
-      E serás felIz assim.
+      [Ab]Deixa penetrar a [Eb]luz!
+      [Eb]Deixa penetrar a [Ab]luz!
+      [Ab]Que a formosa luz de Deus ful[Db]gure em ti;
+      [Eb]E serás felIz as[Ab]sim.
       {eoc}
 
-      Se de Deus, o Espírito Consolador,
-      Traz a luz do céu, divino resplendor,
-      Penetrando Ele, no teu coração.
-      Viverás então de amor.
+      [Ab]Se de Deus, o Espírito Con[Bbm]solador,
+      [Eb]Traz a luz do céu, divino [Ab]resplendor,
+      [Ab]Penetrando Ele, no teu [Db]coração.
+      [Eb]Viverás então de a[Ab]mor.
 
       {soc: Coro}
-      Deixa penetrar a luz!
-      Deixa penetrar a luz!
-      Que a formosa luz de Deus fulgure em ti;
-      E serás felIz assim.
+      [Ab]Deixa penetrar a [Eb]luz!
+      [Eb]Deixa penetrar a [Ab]luz!
+      [Ab]Que a formosa luz de Deus ful[Db]gure em ti;
+      [Eb]E serás felIz as[Ab]sim.
       {eoc}
 
-      Se alegre fores à mansão sem par,
-      Ó enfrenta as trevas, que vão se afastar,
-      Que a formosa luz de Deus fulgure em ti,
-      E serás feliz assim.
+      [Ab]Se alegre fores à man[Bbm]são sem par,
+      Ó enfrenta as trevas, que vão [Ab]se afastar,
+      [Ab]Que a formosa luz de Deus ful[Db]gure em ti,
+      [Eb]E serás feliz as[Ab]sim.
 
       {soc: Coro}
-      Deixa penetrar a luz!
-      Deixa penetrar a luz!
-      Que a formosa luz de Deus fulgure em ti;
-      E serás felIz assim.
+      [Ab]Deixa penetrar a [Eb]luz!
+      [Eb]Deixa penetrar a [Ab]luz!
+      [Ab]Que a formosa luz de Deus ful[Db]gure em ti;
+      [Eb]E serás felIz as[Ab]sim.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,37 +1,39 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 76
 titulo: Vem, ó Pródigo
 versoes:
-  - chordpro: |-
-      Vem, ó pródigo, vem sem tardar, te chama Deus,
-      Ouve-O chamando, sim, chamando a ti;
+  - tom: Bb
+    chordpro: |-
+      [Bb]Vem, ó pródigo, vem sem tardar, te chama Deus,
+      [F]Ouve-O chamando, sim, chamando a [Bb]ti;
       Tu, que vagas errante escuta a voz dos céus,
       Ó escuta a voz de amor.
 
       {soc: Coro}
-      Deus espera por ti. perdido, pródigo, vem;
-      Deus espera por ti, perdido, pródigo, vem
+      [Bb]Deus espera por ti. per[F]dido, pródigo, [Bb]vem;
+      [Bb]Deus espera por [Eb]ti, [Bb/F]perdido, [F]pródigo, [Bb]vem
       {eoc}
 
-      Com paciência e ternura te chama o Senhor,
-      Ouve-O chamando, sim, chamando a ti;
+      [Bb]Com paciência e ternura te chama o Senhor,
+      [F]Ouve-O chamando, sim, chamando a [Bb]ti;
       Vem enquanto te chama o meigo Salvador,
       Ó escuta a voz de amor!
 
       {soc: Coro}
-      Deus espera por ti. perdido, pródigo, vem;
-      Deus espera por ti, perdido, pródigo, vem
+      [Bb]Deus espera por ti. per[F]dido, pródigo, [Bb]vem;
+      [Bb]Deus espera por [Eb]ti, [Bb/F]perdido, [F]pródigo, [Bb]vem
       {eoc}
 
-      Lá na casa do Pai, abundância há de pão;
-      Ouve-O chamando, sim, chamando a ti;
+      [Bb]Lá na casa do Pai, abundância há de pão;
+      [F]Ouve-O chamando, sim, chamando a [Bb]ti;
       Já está pronta a mesa com toda a provisão,
       Ó escuta a voz de amor!
 
       {soc: Coro}
-      Deus espera por ti. perdido, pródigo, vem;
-      Deus espera por ti, perdido, pródigo, vem
+      [Bb]Deus espera por ti. per[F]dido, pródigo, [Bb]vem;
+      [Bb]Deus espera por [Eb]ti, [Bb/F]perdido, [F]pródigo, [Bb]vem
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

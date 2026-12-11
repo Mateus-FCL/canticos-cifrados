@@ -1,32 +1,27 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 273
 titulo: Salvador Benigno
 versoes:
-  - chordpro: |-
-      Salvador benigno, atende,
-      Pois me queres bem!
-      Vais abençoando a outros,
-      Salva-me também.
+  - tom: A
+    chordpro: |-
+      [A]Salva[F#m]dor be[D]nigno, a[A]tende, [E7]Pois me queres [A]bem!
+      [A]Vais a[F#m]bençoan[D]do a [A]outros, [E7]Salva-me tam[A]bém.
 
-      A teus pés estou prostrado,
-      Sim, em contrição;
-      Peço-te que me consoles
-      Este coração.
+      {soc: Coro}
+      [A]Cris - [A/C#]to! [D]Cristo! [A]Que me [F#m]queres [E4]bem! [E]
+      [A]Vais a[F#m]bençoan[D]do a [A]outros,
+      [E7]Salva-me tam[A]bém!
+      {eoc}
 
-      Já confio no teu sangue,
-      Busco teu favor;
-      Que minha alma atribulada
-      Goze teu amor.
+      [A]A teus [F#m]pés es[D]tou pros[A]trado, [E7]Sim, em contri[A]ção;
+      [A]Pe[F#m]ço-te que [D]me con[A]soles, [E7]Este cora[A]ção.
 
-      És a fonte de conforto,
-      De onde a vida vem;
-      Dá-me alívio mesmo agora,
-      E perdão também.
+      [A]Já con[F#m]fio [D]no teu [A]sangue, [E7]Busco teu fa[A]vor;
+      [A]Que mi[F#m]nha alma a[D]tribu[A]lada, [E7]Goze teu a[A]mor.
 
-      Cristo! Cristo!
-      Que me queres bem!
-      Vais abençoando a outros,
-      Salva-me também.
+      [A]És a [F#m]fonte [D]de con[A]forto, [E7]De onde a vida [A]vem;
+      [A]Dá-me a[F#m]lívio [D]mesmo a[A]gora, [E7]E perdão tam[A]bém.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

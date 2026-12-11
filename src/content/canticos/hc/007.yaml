@@ -1,55 +1,32 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
+# Revisar: só 2 de 3 partes têm cifra
 hinario: hc
 numero: 7
 titulo: Cristo Cura Sim!
 versoes:
-  - chordpro: |-
-      Contra os males deste mundo,
-      Deus nos vale só;
-      Não há mal que Deus não cure,
-      Pois de nós tem dó.
+  - tom: C
+    chordpro: |-
+      [C]Contra os males [F]deste [C]mundo,
+      Deus nos [G]vale só;
+      [C]Não há mal que [F]Deus não [C]cure,
+      [G]Pois de nós tem [C]dó.
 
       {soc: Coro}
-      Cristo cura, sim,
-      Cristo cura, sim.
-      Seu amor por nós é Imenso;
-      Ele cura, sim!
+      [C]Cristo cura, [F]sim, Cristo [C]cura, [G]sim.
+      [C]Seu amor por [F]nós é im[C]enso;
+      [G]Ele cura, [C]sim!
       {eoc}
 
-      Derramou Seu sangue puro
+      Derramou Seu sangue puro,
       P'ra remir a mim;
       Quando ungido sou de azeite,
       Sou curado, enfim!
 
       {soc: Coro}
-      Cristo cura, sim,
-      Cristo cura, sim.
-      Seu amor por nós é Imenso;
-      Ele cura, sim!
-      {eoc}
-
-      Só noss’alma é bem segura,
-      Oculta em Jesus;
-      Ele o bálsamo da vida,
-      Derramou na cruz.
-
-      {soc: Coro}
-      Cristo cura, sim,
-      Cristo cura, sim.
-      Seu amor por nós é Imenso;
-      Ele cura, sim!
-      {eoc}
-
-      Glória a Deus! Eterna glória,
-      Demos-Lhe louvor;
-      Glória, cânticos e hosanas
-      Dai ao Redentor!
-
-      {soc: Coro}
-      Cristo cura, sim,
-      Cristo cura, sim.
-      Seu amor por nós é Imenso;
-      Ele cura, sim!
+      [C]Cristo cura, [F]sim, Cristo [C]cura, [G]sim.
+      [C]Seu amor por [F]nós é im[C]enso;
+      [G]Ele cura, [C]sim!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

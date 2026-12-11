@@ -1,32 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 372
 titulo: Salvo Estou
 versoes:
-  - chordpro: |-
-      Glória a Jesus, sim, ao Filho de Deus,
-      O bom Salvador que nos veio dos céus!
-      Estávamos mortos, mas ele chegou
-      E do pecado nos ressuscitou.
+  - tom: D
+    chordpro: |-
+      [D]Glória a Je[G]sus, [D]sim, ao [A7]Filho de [D]Deus,
+      O [A7]bom Salva[A/C#]dor que nos [G/D]veio dos [D]céus!
+      Es[D/F#]távamos [G]mortos, mas [D/A]Ele che[D]gou
+      [A]E [A/G]do pe[D/F#]cado [G]nos res[A4]susci-[A]tou. [D]
 
-      Salvo! Salvo!
-      Eu salvo das penas eternas já sou!
-      Salvo! Salvo!
-      Pela graça de Cristo Jesus salvo estou!
+      {soc: Coro}
+      [D]Sal-[D/F#]vo! [G]Salvo! Eu [A7]salvo
+      Das [A/C#]penas e[G/D]ternas já [D]sou!
+      [D]Sal-[D/F#]vo! [G]Sal - [D/F#]vo! [E7]Pela gra-[A]ça
+      [A/G]De [D/F#]Cristo [G]Je-[A7]sus salvo es[D]tou!
+      {eoc}
 
-      Na corrupção não podia viver,
-      A vida era assim um constante sofrer,
-      Até que num dia Jesus me encontrou
-      E ele minha alma de novo gerou.
+      [D]Na corrup[G]ção não [D]podia vi[A7]ver, [D]
+      [A7]A vida era as[A/C#]sim um cons[G/D]tante so[D]frer;
+      [D/F#]Até que num [G]dia Je[D/A]sus me encon[D]trou
+      [A]E [A/G]Ele mi[D/F#]nha alma [G]de [A4]novo ge-[A]rou. [D]
 
-      Longe de Cristo tão cego eu andei;
-      Em trevas vivia, perdido, bem sei,
-      Mas ele com seu grande amor me buscou,
-      Logo minha alma da morte livrou.
+      [D]Longe de [G]Cris-[D]to tão [A7]cego eu an[D]dei;
+      Em [A7]trevas vi[A/C#]via, per[G/D]dido, bem [D]sei;
+      Mas [D/F#]Ele com [G]tão grande a[D/A]mor me bus[D]cou,
+      [A]Lo - [A/G]go mi[D/F#]nha alma [G]da [A4]morte li - [A]vrou. [D]
 
-      Salvo pra sempre eu agora já sou,
-      Jesus com seu sangue minha alma lavou.
-      Louvores pra sempre ao Senhor eu darei.
-      Ao seu trabalho me consagrarei.
+      [D]Salvo pra [G]sempre [D]eu agora [A7]já [D]sou,
+      Je[A7]sus com seu [A/C#]sangue mi[G/D]nha alma la[D]vou;
+      Lou[D/F#]vores pra [G]sempre ao Se[D/A]nhor eu da[D]rei,
+      [A]Ao [A/G]seu tra[D/F#]balho [G]me [A4]consagra-[A]rei. [D]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

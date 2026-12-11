@@ -1,59 +1,61 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 144
 titulo: Vem à Assembléia de Deus
 versoes:
-  - chordpro: |-
-      À Assembléia de Deus, vem comigo,
-      Ouvir a Palavra de Deus;
-      E terás a certeza, contigo,
-      Que Jesus é o caminho dos céus.
+  - tom: Bb
+    chordpro: |-
+      À Assem[Bb]bléia de Deus, vem comi[Eb]go,
+      Ou[F]vir a Palavra de [Bb]Deus;
+      E te[Eb]rás a certeza, con[Bb]tigo,
+      Que Je[F]sus é o caminho dos [Bb]céus.
 
       {soc: Coro}
-      Ó vem, vem, vem, vem!
-      Vem à Assembléia e louvemos
-      Ao nosso bom Deus Redentor,
-      Pois maior alegria não temos,
-      Que fruir Seu imenso amor.
+      Ó vem, [Bb]vem, vem, vem!
+      [Bb]Vem à Assembléia e louve[Eb]mos
+      Ao [F]nosso bom Deus Reden[Bb]tor,
+      Pois [Eb]maior alegria [Bb]não temos,
+      Que [Bb/F]fruir Seu i[F]menso a[Bb]mor.
       {eoc}
 
-      Vem, irmão, à Assembléia dos Santos,
-      Sentir o poder do Senhor
-      E ali entoar lindos cantos
-      Exultando no Consolador.
+      Vem, ir[Bb]mão, à Assembléia dos San[Eb]tos,
+      Sen[F]tir o poder do Se[Bb]nhor
+      E [Eb]ali entoar lindos [Bb]cantos
+      Exul[F]tando no Consola[Bb]dor.
 
       {soc: Coro}
-      Ó vem, vem, vem, vem!
-      Vem à Assembléia e louvemos
-      Ao nosso bom Deus Redentor,
-      Pois maior alegria não temos,
-      Que fruir Seu imenso amor.
+      Ó vem, [Bb]vem, vem, vem!
+      [Bb]Vem à Assembléia e louve[Eb]mos
+      Ao [F]nosso bom Deus Reden[Bb]tor,
+      Pois [Eb]maior alegria [Bb]não temos,
+      Que [Bb/F]fruir Seu i[F]menso a[Bb]mor.
       {eoc}
 
-      Na Assembléia de Deus tu estejas
-      Humilde aos pés do Senhor:
-      Santidade convém à Igreja,
-      P'ra gozarmos celeste amor.
+      Na Assem[Bb]bléia de Deus tu este[Eb]jas
+      Hu[F]milde aos pés do Se[Bb]nhor:
+      Santi[Eb]dade convém à I[Bb]greja,
+      P'ra go[F]zarmos celeste a[Bb]mor.
 
       {soc: Coro}
-      Ó vem, vem, vem, vem!
-      Vem à Assembléia e louvemos
-      Ao nosso bom Deus Redentor,
-      Pois maior alegria não temos,
-      Que fruir Seu imenso amor.
+      Ó vem, [Bb]vem, vem, vem!
+      [Bb]Vem à Assembléia e louve[Eb]mos
+      Ao [F]nosso bom Deus Reden[Bb]tor,
+      Pois [Eb]maior alegria [Bb]não temos,
+      Que [Bb/F]fruir Seu i[F]menso a[Bb]mor.
       {eoc}
 
-      Nós sentimos a santa presença
-      Do nosso querido Jesus;
-      Anulada foi tua sentença:
-      Deixa as trevas e vem para a luz.
+      Nós sen[Bb]timos a santa presen[Eb]ça
+      Do [F]nosso querido Je[Bb]sus;
+      Anu[Eb]lada foi tua sen[Bb]tença:
+      Deixa as [F]trevas e vem para a [Bb]luz.
 
       {soc: Coro}
-      Ó vem, vem, vem, vem!
-      Vem à Assembléia e louvemos
-      Ao nosso bom Deus Redentor,
-      Pois maior alegria não temos,
-      Que fruir Seu imenso amor.
+      Ó vem, [Bb]vem, vem, vem!
+      [Bb]Vem à Assembléia e louve[Eb]mos
+      Ao [F]nosso bom Deus Reden[Bb]tor,
+      Pois [Eb]maior alegria [Bb]não temos,
+      Que [Bb/F]fruir Seu i[F]menso a[Bb]mor.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

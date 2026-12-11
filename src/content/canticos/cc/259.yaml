@@ -1,28 +1,43 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 259
 titulo: A Última Hora
 pessoas:
   - João Dieners (1889-1963)
 versoes:
-  - chordpro: |-
-      Ao findar o labor desta vida, quando a morte ao teu lado chegar!
-      Que destino há de ter tua alma, qual será no futuro teu lar?
+  - tom: F
+    chordpro: |-
+      [F]Ao findar o la[Bb]bor [C]desta [F]vi - [Dm]da,
+      Quando a [Gm]morte a teu [C7]lado che[F]gar, [C]
+      Que des[F]tino há de [Bb]ter [C]a tua [F]al - [Dm]ma?
+      Qual se[Gm]rá no fu[C7]turo teu [F]lar? [F7]
 
-      {c: Coro}
-      Meu amigo hoje tu tens a escolha: vida ou morte qual vais aceitar?
-      Amanhã pode ser muito tarde, hoje Cristo te quer libertar.
+      {soc: Coro}
+      Meu a[Bb]migo, hoje [C/Bb]tu tens a es[Am7]co - [Dm7]lha:
+      [Bb/C]Vida ou morte, qual [C7]vais acei[F]tar? [Cm]
+      [F7]Ama[Bb]nhã pode [C/Bb]ser muito [Am7]tar - [Dm7]de,
+      Hoje [Bb/C]Cristo te [C]quer liber[Bb]tar. [F]
+      {eoc}
 
-      Tu procuras a paz neste mundo, em prazeres que passam em vão?
-      Mas na última hora da vida, eles já não te satisfarão.
+      Tu pro[F]curas a [Bb]paz [C]neste [F]mun-[Dm]do
+      Em pra[Gm]zeres que [C7]passam em [F]vão, [C]
+      Mas, na [F]última [Bb]hora [C]da [F]vi - [Dm]da,
+      Eles [Gm]já não te [C7]satisfa[F]rão. [F7]
 
-      Por acaso tu riste ó amigo, quando ouviste falar em Jesus,
-      Mas é só Ele o único meio, de salvar pela morte na cruz.
+      Por a[F]caso tu [Bb]riste, [C]ó a[F]mi - [Dm]go,
+      Quando ou[Gm]viste fa[C7]lar em Je[F]sus? [C]
+      Mas é [F]só Ele o [Bb]úni[C]co [F]me-[Dm]io
+      De sal[Gm]var pela [C7]morte na [F]cruz. [F7]
 
-      Tens manchada tua alma e não podes, nunca ver o semblante de Deus?
-      Só os crentes com corações limpos, poderão ter o gozo no céu.
+      Tens man[F]chada tua [Bb]alma e [C]não [F]po - [Dm]des,
+      Nunca, [Gm]ver o sem[C7]blante de [F]Deus; [C]
+      Só os [F]crentes com [Bb]cora[C]ções [F]lim-[Dm]pos
+      Pode[Gm]rão ter o [C7]gozo nos [F]céus. [F7]
 
-      Se decides deixar teus pecados, e entregar tua vida a Jesus
-      Trilharás sim na última hora, um caminho brilhante de luz.
+      Se de[F]cides dei[Bb]xar [C]teus [F]peca - [Dm]dos,
+      E entre[Gm]gar tua [C7]vida a Je[F]sus, [C]
+      Trilha[F]rás, sim, na [Bb]últi[C]ma [F]ho - [Dm]ra
+      Um ca[Gm]minho bri[C7]lhante de [F]luz. [F7]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

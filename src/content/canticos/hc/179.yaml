@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 179
 titulo: Redentor Formoso
 versoes:
-  - chordpro: |-
-      Redentor formoso e belo,
-      Que habitas em alvor;
-      Na minh'alma eu anelo
-      De ser como és Tu, Senhor
+  - tom: C
+    chordpro: |-
+      [C]Redentor formoso e belo,
+      [C]Que ha[G]bitas em al[C]vor;
+      [C]Na minh'alma eu anelo
+      [F]De ser [G]como és Tu, Se[C]nhor
 
       {soc: Coro}
-      Té que um dia vá, remido,
-      No céu eu ver o Redentor!
-      Depois que eu tiver cumprido
-      O Seu querer, por Seu amor.
+      [G]Té que um dia [C]vá, remido,
+      [F]No céu eu [Dm]ver o [D]Reden[G]tor!
+      [C]Depois que eu ti[F]ver cum[C]prido
+      [F]O Seu que[G]rer, por Seu a[C]mor.
       {eoc}
 
-      Os meus olhos, ó retira,
-      Deste mundo de horror,
-      Pois minh’alma em Ti remira
-      Tua graça e Teu favor.
+      [C]Os meus olhos, ó retira,
+      [C]Deste [G]mundo de hor[C]ror,
+      [C]Pois minh’alma em Ti remira
+      [F]Tua [G]graça e Teu fa[C]vor.
 
       {soc: Coro}
-      Té que um dia vá, remido,
-      No céu eu ver o Redentor!
-      Depois que eu tiver cumprido
-      O Seu querer, por Seu amor.
+      [G]Té que um dia [C]vá, remido,
+      [F]No céu eu [Dm]ver o [D]Reden[G]tor!
+      [C]Depois que eu ti[F]ver cum[C]prido
+      [F]O Seu que[G]rer, por Seu a[C]mor.
       {eoc}
 
-      Já a noite se avança;
-      Bela estrela vai nascer,
-      Temos nós a esperança
-      Dum eterno e gran prazer.
+      [C]Já a noite se avança;
+      [C]Bela es[G]trela vai nas[C]cer,
+      [C]Temos nós a esperança
+      [F]Dum e[G]terno e gran pra[C]zer.
 
       {soc: Coro}
-      Té que um dia vá, remido,
-      No céu eu ver o Redentor!
-      Depois que eu tiver cumprido
-      O Seu querer, por Seu amor.
+      [G]Té que um dia [C]vá, remido,
+      [F]No céu eu [Dm]ver o [D]Reden[G]tor!
+      [C]Depois que eu ti[F]ver cum[C]prido
+      [F]O Seu que[G]rer, por Seu a[C]mor.
       {eoc}
 
-      Tua mão, ó me sustente,
-      Humilhado aos Teus pés,
-      Com a alma e com a mente,
-      Pela verdadeira fé.
+      [C]Tua mão, ó me sustente,
+      [C]Humi[G]lhado aos Teus [C]pés,
+      [C]Com a alma e com a mente,
+      [F]Pela [G]verdadeira [C]fé.
 
       {soc: Coro}
-      Té que um dia vá, remido,
-      No céu eu ver o Redentor!
-      Depois que eu tiver cumprido
-      O Seu querer, por Seu amor.
+      [G]Té que um dia [C]vá, remido,
+      [F]No céu eu [Dm]ver o [D]Reden[G]tor!
+      [C]Depois que eu ti[F]ver cum[C]prido
+      [F]O Seu que[G]rer, por Seu a[C]mor.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

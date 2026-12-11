@@ -1,19 +1,21 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 546
 titulo: Manhã da Ressurreição
 versoes:
-  - chordpro: |-
-      Quando, enfim, voltar o Salvador,
-      No venturoso alvor,
-      Nunca mais serão a morte atroz e a dor.
+  - tom: G
+    chordpro: |-
+      [G]Quando, enfim, vol[C/G]tar o [G]Salva[Em]dor,
+      No [B]ventu[D]roso alvor,
+      [G]Nunca mais serão a morte a[G/D]troz e a [G]dor.
 
-      Que manhã! feliz ressurreição!
-      Queridos lá estão!
-      Todos os remidos vida em Deus terão.
+      [G]Que manhã! [C/G]feliz res[G]surrei[Em]ção!
+      Queri[B]dos [D]lá estão!
+      [G]Todos os remidos vida em [G/D]Deus te[G]rão.
 
-      Oh! prazer supremo que seduz!
-      Ressuscitar em luz!
+      [G]Oh! prazer su[C/G]premo [G]que se[Em]duz!
+      Res[B]susci[D]tar em luz!
       Ver a paz do Céu a contemplar Jesus!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

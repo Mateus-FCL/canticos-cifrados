@@ -1,52 +1,54 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 126
 titulo: Bem-Aventurança do Crente
 versoes:
-  - chordpro: |-
+  - tom: Bb
+    chordpro: |-
       Bem-aventurado o que confia
       No Senhor, como fez Abraão;
-      Ele creu, ainda que não via,
-      E, assim, a fé não foi em vão.
-      É feliz quem segue, fielmente,
-      Nos caminhos santos do Senhor,
-      Na tribulação é paciente,
-      Esperando no seu Salvador.
+      Ele [Bb]creu, ainda que [Eb]não via,
+      E, as[F]sim, a fé não foi em [Bb]vão.
+      É fe[Bb]liz quem segue, fiel[F]mente,
+      Nos ca[Gm]minhos [C]santos do Se[F]nhor,
+      Na tri[Bb]bulação é pa[Eb]ciente,
+      Espe[F]rando no seu Salva[Bb]dor.
 
-      Os heróis da Bíblia Sagrada,
-      Não fruíram logo seus troféus;
-      Mas levaram sempre a cruz pesada,
-      Para obter poder dos céus,
-      E depois, saíram pelo mundo,
-      Como mensageiros do Senhor,
-      Com coragem e amor profundo,
-      Proclamando Cristo, o Salvador.
+      Os he[Bb]róis da Bíblia Sa[Eb]grada,
+      Não [F]fruíram logo seus tro[Bb]féus;
+      Mas le[Bb]varam sempre a cruz pe[Eb]sada,
+      Para [F]obter poder dos [Bb]céus,
+      E de[Bb]pois, saíram pelo [F]mundo,
+      Como [Gm]mensa[C]geiros do Se[F]nhor,
+      Com co[Bb]ragem e amor pro[Eb]fundo,
+      Procla[F]mando Cristo, o Salva[Bb]dor.
 
       Quem quiser de Deus ter a coroa,
       Passará por mais tribulação;
-      Às alturas santas ninguém voa,
-      Sem as asas da humilhação;
-      O Senhor tem dado aos Seus queridos,
-      Parte do Seu glorioso ser;
-      Quem no coração for mais ferido,
-      Mais daquela glória há de ter.
+      Às al[Bb]turas santas ninguém [Eb]voa,
+      Sem as [F]asas da humilha[Bb]ção;
+      O Se[Bb]nhor tem dado aos Seus que[F]ridos,
+      Par[Gm]te do Seu [C]glorioso [F]ser;
+      Quem no [Bb]coração for mais fe[Eb]rido,
+      Mais da[F]quela glória há [Bb]de ter.
 
       Quando aqui as flores já fenecem,
       As do céu começam a brilhar;
-      Quando as esperanças desvanecem,
-      O aflito crente vai orar;
-      Os mais belos hinos e poesias,
-      Foram escritos em tribulação,
-      E do céu, as lindas melodias,
-      Se ouviram, na escuridão.
+      Quando as [Bb]esperanças desva[Eb]necem,
+      O a[F]flito crente vai o[Bb]rar;
+      Os mais [Bb]belos hinos e poe[F]sias,
+      Foram es[Gm]critos [C]em tribula[F]ção,
+      E do [Bb]céu, as lindas melo[Eb]dias,
+      Se ou[F]viram, na escuri[Bb]dão.
 
-      Sim, confia tu, inteiramente;
-      Na imensa graça do Senhor;
-      Seja de ti longe o desalento
-      E confia no Seu santo amor.
-      Aleluia seja a divisa,
-      Do herói e todo o vencedor;
-      E do céu mais forte vem a brisa,
-      Que te leva ao seio do Senhor.
+      Sim, con[Bb]fia tu, inteira[Eb]mente;
+      Na i[F]mensa graça do Se[Bb]nhor;
+      Se[Bb]ja de ti longe o desa[Eb]lento
+      E con[F]fia no Seu santo a[Bb]mor.
+      Ale[Bb]luia seja a di[F]visa,
+      Do he[Gm]rói e [C]todo o vence[F]dor;
+      E do [Bb]céu mais forte vem a [Eb]brisa,
+      Que te [F]leva ao seio do Se[Bb]nhor.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,34 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 181
 titulo: Vem, Celeste Redentor
 versoes:
-  - chordpro: |-
-      Vem, Senhor, do bem a fonte,
-      Vem, celeste Redentor.
-      Ajudar-me a entoar-te
-      Dignos hinos de louvor;
-      Tu, Jesus, por mim morreste,
-      Quero só pra Ti viver;
-      Quero em todos os momentos
-      Tua bênção receber.
+  - tom: E
+    chordpro: |-
+      [E]Vem, Senhor, do [B]bem a fonte,
+      [B]Vem, celeste Reden[E]tor.
+      [E]Ajudar-me a [B]entoar-te
+      [B]Dignos hinos de lou[E]vor;
+      [A]Tu, Jesus, por [E]mim morreste,
+      [B]Quero só pra Ti vi[E]ver;
+      [A]Quero em todos [E]os momentos
+      [B]Tua bênção rece[E]ber.
 
-      Era pobre desgarrado
-      Quando Cristo me buscou;
-      Para me salvar do inferno
-      O Seu sangue derramou;
-      Em Sua morte tão penosa,
-      Paz, perdão e vida achei.
+      [E]Era pobre [B]desgarrado
+      [B]Quando Cristo me bus[E]cou;
+      [E]Para me sal[B]var do inferno
+      [B]O Seu sangue derra[E]mou;
+      [A]Em Sua morte [E]tão penosa,
+      [B]Paz, perdão e vida a[E]chei.
       E com Ele eternamente
       Sua glória fruirei.
 
-      De tua graça, ó meu amado.
-      Sou contínuo devedor;
-      Mais e mais a Ti me atrai
-      Pelo Teu divino amor;
-      Sou ingrato, e bem conheço.
-      Peço, meu Senhor, perdão;
-      Tira-me do vil pecado,
-      Rege Tu meu coração.
+      [E]De tua graça, ó [B]meu amado.
+      [B]Sou contínuo deve[E]dor;
+      [E]Mais e mais a [B]Ti me atrai
+      [B]Pelo Teu divino a[E]mor;
+      [A]Sou ingrato, e [E]bem conheço.
+      [B]Peço, meu Senhor, per[E]dão;
+      [A]Tira-me do [E]vil pecado,
+      [B]Rege Tu meu cora[E]ção.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

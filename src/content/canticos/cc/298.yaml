@@ -1,39 +1,43 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 298
 titulo: Estou Pronto
 versoes:
-  - chordpro: |-
-      Nem sempre será pra o lugar que eu quiser
-      Que o Mestre me tem de mandar;
-      É tão grande a seara já a embranquecer,
-      A qual eu terei de ceifar!
-      Se, pois, a caminho que nunca segui,
-      A voz a chamar-me eu ouvir,
-      Direi: 'Meu Senhor, dirigido por ti,
-      Irei tua ordem cumprir.'
+  - tom: F
+    chordpro: |-
+      [F]Nem sempre se[F/A]rá pra o lu[Bb]gar que eu quiser
+      Que o [F]Mestre me [Dm]tem de man[C7]dar;
+      [F]É tão grande a se[C7/G]ara já a [F/A]embranque[Bb]cer
+      [F/C]A qual eu [C]terei de cei[F]far.
+      Se, [C7]pois, a caminho que [F]nunca segui,
+      [C7]A voz a chamar-me eu ou[F]vir,
+      Di[F]rei: “Meu Se[C7/G]nhor, diri[F/A]gido por [Bb]ti,
+      [F/C]Irei tua [C]ordem cum[F]prir.”
 
-      Eu quero fazer o que queres, Senhor;
-      Serei sustentado por ti,
-      E quero dizer o que queres, Senhor,
-      Que o servo teu deva dizer.
+      {soc: Coro}
+      [C]Eu quero fa[C/E]zer o que [F]queres, Senhor;
+      [C]Serei susten[C/E]tado por [F]ti.
+      E [F]quero di[C7/G]zer o que [F/A]queres, Se[Bb]nhor,
+      Que o [F/C]servo teu [C]deva di[F]zer.
+      {eoc}
 
-      Eu sei que há palavras de amor e perdão
-      Que aos outros eu posso levar,
-      Porque nas estrelas dos vícios estão
-      Perdidos que devo ir buscar.
-      Senhor, se com tua presença real
-      Tu fores pra fortalecer,
-      Darei a mensagem de servo leal,
-      Farei, meu Senhor, meu dever.
+      [F]Eu sei que há pa[F/A]lavras de a[Bb]mor e perdão,
+      Que aos [F]outros eu [Dm]posso le[C7]var;
+      Por[F]que nas es[C7/G]tradas dos [F/A]vícios es[Bb]tão
+      [F/C]Perdidos [C]que devo ir bus[F]car.
+      Se[C7]nhor, se com tua pre[F]sença real
+      [C7]Tu fores pra fortale[F]cer,
+      Da[F]rei a men[C7/G]sagem de [F/A]servo le[Bb]al,
+      [F/C]Farei, meu Se[C]nhor, meu de[F]ver.
 
-      Eu quero encontrar um obscuro lugar
-      Na seara do meu bom Senhor;
-      Enquanto for vivo, sim, vou trabalhar
-      Em prova do meu grato amor.
-      De ti meu sustento só dependerá;
-      Tu, pois, hás de me proteger;
-      A tua vontade, sim, minha será;
-      E eu pronto o que queres a ser.
+      [F]Eu quero encon[F/A]trar um obs[Bb]curo lugar
+      Na [F]seara do [Dm]meu bom Se[C7]nhor;
+      En[F]quanto for [C7/G]vivo, sim, [F/A]vou traba[Bb]lhar
+      [F/C]Em prova do [C]meu grato a[F]mor.
+      De [C7]ti meu sustento só de[F]penderá,
+      [C7]Tu, pois, hás de me prote[F]ger;
+      A [F]tua von[C7/G]tade, sim, [F/A]minha se[Bb]rá;
+      [F/C]E eu, pronto o que [C]queres a [F]ser.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

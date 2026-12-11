@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 245
 titulo: Paz de Deus em Jesus Encontrei
 versoes:
-  - chordpro: |-
-      A paz e gozo Jesus já me deu,
-      Ele pra isso ao mundo baixou;
-      Para salvar-me, Seu sangue verteu,
-      Quando por mim na cruz expirou.
+  - tom: G
+    chordpro: |-
+      [G]A paz e gozo Je[Am]sus já me deu,
+      [D]Ele pra isso ao mundo bai[G]xou;
+      [G]Para salvar-me, Seu sangue ver[C]teu,
+      [C]Quando por [D]mim na cruz expi[G]rou.
 
       {soc: Coro}
-      Paz de Deus em Jesus encontrei,
-      Pois tenho gozo no coração;
-      Honra e glória tributarei
-      Ao que me trouxe a salvação.
+      [G]Paz de Deus em [C]Jesus encon[D]trei,
+      [D]Pois tenho gozo no cora[G]ção;
+      [G]Honra e glória tributa[C]rei
+      [C]Ao que me [D]trouxe a salva[G]ção.
       {eoc}
 
-      A paz e gozo desfruto enfim,
-      Por Jesus Cristo, o meu Redentor;
-      Um amor santo, oh, tenho em mim,
-      Que alcancei do Consolador!
+      [G]A paz e gozo des[Am]fruto enfim,
+      [D]Por Jesus Cristo, o meu Reden[G]tor;
+      [G]Um amor santo, oh, tenho em [C]mim,
+      [C]Que alcan[D]cei do Consola[G]dor!
 
       {soc: Coro}
-      Paz de Deus em Jesus encontrei,
-      Pois tenho gozo no coração;
-      Honra e glória tributarei
-      Ao que me trouxe a salvação.
+      [G]Paz de Deus em [C]Jesus encon[D]trei,
+      [D]Pois tenho gozo no cora[G]ção;
+      [G]Honra e glória tributa[C]rei
+      [C]Ao que me [D]trouxe a salva[G]ção.
       {eoc}
 
-      A paz e gozo tem meu coração,
-      Vida celeste, repleta de amor;
-      Cristo me deu a real salvação,
-      Também o dom do Consolador.
+      [G]A paz e gozo tem [Am]meu coração,
+      [D]Vida celeste, repleta de a[G]mor;
+      [G]Cristo me deu a real salva[C]ção,
+      [C]Também o [D]dom do Consola[G]dor.
 
       {soc: Coro}
-      Paz de Deus em Jesus encontrei,
-      Pois tenho gozo no coração;
-      Honra e glória tributarei
-      Ao que me trouxe a salvação.
+      [G]Paz de Deus em [C]Jesus encon[D]trei,
+      [D]Pois tenho gozo no cora[G]ção;
+      [G]Honra e glória tributa[C]rei
+      [C]Ao que me [D]trouxe a salva[G]ção.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

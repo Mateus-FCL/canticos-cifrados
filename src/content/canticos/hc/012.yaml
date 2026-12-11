@@ -1,54 +1,56 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 12
 titulo: Vem Já, Pecador
 versoes:
-  - chordpro: |-
-      Pecador, vê a luz, brilha para ti,
-      Lá da cruz do Salvador,
-      Onde a vida deu;
-      e do lado Seu Corre sangue redentor.
+  - tom: Bb
+    chordpro: |-
+      Peca[Bb]dor, vê a luz, brilha para ti,
+      Lá da cruz do Salva[F]dor,
+      Onde a [Bb]vida deu;
+      e do lado [Eb]Seu Corre [Bb/F]sangue [F]reden[Bb]tor.
 
       {soc: Coro}
-      Ó vem Já, como estás!
-      Vem agora, ao Salvador;
+      Ó vem [F]Já, como es[Bb]tás!
+      Vem ago[F]ra, ao Salvador;
       Sua vida deu, tudo padeceu;
-      Não demores! Vem Já, pecador!
+      Não de[F]mores! Vem Já, peca[Bb]dor!
       {eoc}
 
-      Na escuridão do Jardim orou Tão aflito meu Senhor;
-      Quando pranteou, sangue Seu suou,
-      No Getsêmane em dor!
+      Na es[Bb]curidão do Jardim orou Tão aflito meu Senhor;
+      Quando [Bb]pranteou, sangue Seu [Eb]suou,
+      No [Bb/F]Getsê[F]mane em [Bb]dor!
 
       {soc: Coro}
-      Ó vem Já, como estás!
-      Vem agora, ao Salvador;
+      Ó vem [F]Já, como es[Bb]tás!
+      Vem ago[F]ra, ao Salvador;
       Sua vida deu, tudo padeceu;
-      Não demores! Vem Já, pecador!
+      Não de[F]mores! Vem Já, peca[Bb]dor!
       {eoc}
 
-      Vê o Salvador co'as feridas mãos
-      Te chamando, ó pecador!
-      Vida eterna têm os que nEle crêem
-      E aceitam o Seu amor.
+      Vê o [Bb]Salvador co'as feridas mãos
+      Te chamando, ó peca[F]dor!
+      Vida e[Bb]terna têm os que nEle [Eb]crêem
+      E [Bb/F]aceitam o [F]Seu a[Bb]mor.
 
       {soc: Coro}
-      Ó vem Já, como estás!
-      Vem agora, ao Salvador;
+      Ó vem [F]Já, como es[Bb]tás!
+      Vem ago[F]ra, ao Salvador;
       Sua vida deu, tudo padeceu;
-      Não demores! Vem Já, pecador!
+      Não de[F]mores! Vem Já, peca[Bb]dor!
       {eoc}
 
-      Vem a Cristo, vem confessando,
-      já, Teus pecados, e te ouvirá,
-      E no coração sentirás o perdão,
-      Pois Jesus te perdoará.
+      Vem a [Bb]Cristo, vem confessando,
+      já, Teus pecados, e te ouvi[F]rá,
+      E no [Bb]coração sentirás o per[Eb]dão,
+      Pois Je[Bb/F]sus te [F]perdoa[Bb]rá.
 
       {soc: Coro}
-      Ó vem Já, como estás!
-      Vem agora, ao Salvador;
+      Ó vem [F]Já, como es[Bb]tás!
+      Vem ago[F]ra, ao Salvador;
       Sua vida deu, tudo padeceu;
-      Não demores! Vem Já, pecador!
+      Não de[F]mores! Vem Já, peca[Bb]dor!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

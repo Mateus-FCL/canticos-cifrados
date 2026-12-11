@@ -1,27 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 548
 titulo: Jovens Lutadores
 versoes:
-  - chordpro: |-
-      Ó jovens, acudi ao brilhante pavilhão
-      Que Jesus há desfraldado na nação!
-      A todos Cristo quer nas fileiras receber.
-      E mui firmes nos levar o mal a combater.
+  - tom: G
+    chordpro: |-
+      [G]Ó jovens, [Em]acu[D]di ao bri[Am]lhante pa[D]vi[G]lhão
+      [G/B]Que Jesus há des[C]fral[A/C#]dado [D]na [A7]na-[D]ção!
+      A [G]todos, [Em]Cristo [D]quer nas fi[Am]leiras re[D]ce[G]ber,
+      [G/B]E [C]mui firmes nos le[G]var o [C]mal a [G/D]com-[D7]ba-[G]ter.
 
-      Vamos com Jesus e marchemos sem temor!
-      Vamos ao combate, inflamados de valor!
-      Com coragem, vamos todos contra o mal!
-      Em Jesus teremos nosso General! ( bis )
+      {soc: Coro}
+      [B7]Vamos com Je[Em]sus e mar[B7]chemos sem te[Em]mor!
+      [D/F#]Vamos ao com[G]bate, infla[D7]mados de va[G]lor!
+      [G]Com coragem [D/F#]vamos [C/E]todos contra o [B/D#]mal!
+      [C]Em Jesus te[G]remos nosso [D4]Ge-[D]ne-[Am/G]ral! [G]
+      {eoc}
 
-      Ó jovens, acudi ao divino Vencedor;
-      Quer juntar-vos todos hoje a seu redor!
-      Dispostos a lutar, vinde, pois, sem vacilar;
-      Vamos prontos, companheiros, vamos a lutar!
+      Ó [G]jovens, [Em]acu-[D]di ao di[Am]vino [D]Vence[G]dor;
+      [G/B]Quer juntar-vos [C]todos [A/C#]hoje a [D]seu [A7]re-[D]dor!
+      Dis[G]postos [Em]a lu[D]tar, vinde [Am]pois, sem [D]vaci[G]lar;
+      [G/B]Vamos [C]prontos, compa[G]nheiros, [C]vamos [G/D]a [D7]lu-[G]tar!
 
-      Quem nesta guerra entrar sua voz escutará,
-      Cristo então vitória lhe concederá!
-      Saiamos, meus irmãos, invistamos mui fiéis;
-      Com Jesus conquistaremos imortais lauréis!
+      Quem [G]nesta [Em]guerra en[D]trar sua [Am]voz es[D]cuta[G]rá,
+      [G/B]Cristo então vi[C]tória [A/C#]lhe con[D]ce-[A7]de-[D]rá!
+      Sai[G]amos, [Em]meus ir[D]mãos, invis[Am]tamos [D]mui fi[G]éis;
+      [G/B]Com Je[C]sus conquista[G]remos i[C]mortais [G/D]lau-[D7]ré[G]is!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

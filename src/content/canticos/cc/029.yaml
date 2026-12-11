@@ -1,31 +1,34 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 29
 titulo: É Jesus que Nasce
 pessoas:
   - William J.Kirkpatrick (1838-1921) - Manuel Avelino de Souza (1886-1962)
 versoes:
-  - chordpro: |-
-      O povo sim coberto, de densas trevas, perto;
-      Do abismo e não desperto,
-      Vê surpreso um grande e divinal clarão!
+  - tom: C
+    chordpro: |-
+      O [C]povo, sim, co[G4]ber[G]to De [Dm7]densas [G7]trevas, [F/C]per[C]to
+      Do abismo e [C7]não des[F]perto,
+      Vê, sur[G7]preso, um grande e [D7]divinal cla[G]rão! [G7]
 
-      {c: Coro}
-      É Jesus que nasce, autor da salvação,
-      Cristo amado a todos traz a redenção,
-      O coro angelical, num hino triunfal,
-      Proclama o Cristo com adoração!
+      {soc: Coro}
+      É Je[C]sus que nasce, Autor da [C°]salva[F]ção!
+      Cristo a[D7]mado a todos [D/F#]traz a reden[G7]ção!
+      O [C]coro angeli[C7]cal, num [F]hino triun[F#°]fal,
+      Pro[C/G]clama o Cristo, [G7]com adora[C]ção!
+      {eoc}
 
-      Cumprindo as profecias, nos nasce o Rei Messias;
-      Em horas tão sombrias,
-      Cada povo em trevas ve o Seu clarão!
+      Cum[C]prindo as profe[G4]ci - [G]as Nos [Dm7]nasce o [G7]Rei Mes[F/C]si - [C]as,
+      Em horas [C7]tão som[F]brias
+      Cada [G7]povo em trevas [D7]vê o seu cla[G]rão! [G7]
 
-      Jesus o Rei da glória, humilde em Sua história;
-      A todos dá vitória,
-      Vinde ver o Cristo em Sua humilhação!
+      Je[C]sus, o Rei da [G4]gló - [G]ria, Hu[Dm7]milde em [G7]sua his[F/C]tó - [C]ria,
+      A todos [C7]dá vi[F]tória;
+      Vinde [G7]ver o Cristo em [D7]sua humilha[G]ção! [G7]
 
-      Oh! nova alegre e boa, no céu azul ressoa;
-      Que Cristo nos perdoa,
-      Aceitai-O ó povos, dai-Lhe o coração!
+      Ó, [C]nova alegre e [G4]bo - [G]a! No [Dm7]céu azul [G7]res[F/C]so - [C]a,
+      Que Cristo [C7]nos per[F]doa.
+      Acei[G7]ta-O, ó povos; [D7]dai-lhe o cora[G]ção! [G7]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

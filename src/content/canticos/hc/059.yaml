@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 59
 titulo: Eu creio, Sim
 versoes:
-  - chordpro: |-
-      Te conhecer o amor sem fim,
-      Um pecador fui eu;
-      Em o meu pensar não houve lugar
-      Para Cristo e o céu.
+  - tom: G
+    chordpro: |-
+      Te [D]conhecer o a[G]mor sem fim,
+      Um [D]pecador fui [G]eu;
+      Em o [D]meu pensar não hou[G]ve lugar
+      Para [D]Cristo e o [G]céu.
 
       {soc: Coro}
-      Eu creio, sim, Já creio, sim,
-      Jesus morreu por mim;
-      Pelo sangue Seu, que Ele verteu,
-      Libertado fui por fim.
+      Eu [D]creio, sim, Já [G]creio, sim,
+      Je[D]sus morreu por [G]mim;
+      Pelo [D]sangue Seu, que E[G]le verteu,
+      Liber[D]tado fui por [G]fim.
       {eoc}
 
-      Pois, quando vi Jesus por mim,
-      Sofrendo sobre a cruz,
-      O meu coração, sem hesitação,
-      Recebeu o amor e a luz.
+      Pois, [D]quando vi Je[G]sus por mim,
+      So[D]frendo sobre a [G]cruz,
+      O meu [D]coração, sem he[G]sitação,
+      Rece[D]beu o amor e a [G]luz.
 
       {soc: Coro}
-      Eu creio, sim, Já creio, sim,
-      Jesus morreu por mim;
-      Pelo sangue Seu, que Ele verteu,
-      Libertado fui por fim.
+      Eu [D]creio, sim, Já [G]creio, sim,
+      Je[D]sus morreu por [G]mim;
+      Pelo [D]sangue Seu, que E[G]le verteu,
+      Liber[D]tado fui por [G]fim.
       {eoc}
 
-      Com lágrimas, pedi perdão,
-      E dor, também senti;
-      Veio, então, Jesus, e a mim falou:
-      “Foi por ti que Eu morri”.
+      Com [D]lágrimas, pe[G]di perdão,
+      E [D]dor, também sen[G]ti;
+      Veio, en[D]tão, Jesus, e a [G]mim falou:
+      “Foi por [D]ti que Eu mor[G]ri”.
 
       {soc: Coro}
-      Eu creio, sim, Já creio, sim,
-      Jesus morreu por mim;
-      Pelo sangue Seu, que Ele verteu,
-      Libertado fui por fim.
+      Eu [D]creio, sim, Já [G]creio, sim,
+      Je[D]sus morreu por [G]mim;
+      Pelo [D]sangue Seu, que E[G]le verteu,
+      Liber[D]tado fui por [G]fim.
       {eoc}
 
-      Eu sei que Deus, no Filho Seu,
-      Me vê perfeito e são;
+      Eu [D]sei que Deus, no [G]Filho Seu,
+      Me [D]vê perfeito e [G]são;
       Não há mais temor, só bendito amor,
       Gozo no meu coração.
 
       {soc: Coro}
-      Eu creio, sim, Já creio, sim,
-      Jesus morreu por mim;
-      Pelo sangue Seu, que Ele verteu,
-      Libertado fui por fim.
+      Eu [D]creio, sim, Já [G]creio, sim,
+      Je[D]sus morreu por [G]mim;
+      Pelo [D]sangue Seu, que E[G]le verteu,
+      Liber[D]tado fui por [G]fim.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,30 +1,26 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 223
 titulo: Abrigo
 versoes:
-  - chordpro: |-
-      Óh, vinde, vós aflitos, já,
-      A Cristo o Redentor!
-      Abrigo certo vos dará,
-      Refúgio em seu amor.
+  - tom: G
+    chordpro: |-
+      [G]Oh! vinde, [C/D]vós a[G]flitos, já, A Cristo o [G/B]Re-[C]den-[D]tor;
+      A[G]brigo [G/B]certo [C]vos da[C#°]rá, Re[G/D]fúgio em [D]seu a[G]mor.
 
-      Seu sangue derramou por nós,
-      E assim nos veio abrir
-      Estrada reta, que conduz
-      Ao céu, o bom porvir.
+      {soc: Coro}
+      [G]Cristo [G/B]salva, [C]Cristo [G]salva, Salva o [Em]pe[D]ca - dor.
+      [G]Cristo [G/B]salva, [C]Cristo [G]salva, Salva o [D4]pe - [D]ca - [G]dor.
+      {eoc}
 
-      Em Cristo há vida, paz e luz,
-      Só nele existe amor;
-      Dá tudo, enfim, o bom Jesus
-      Ao pobre pecador.
+      Seu [G]sangue [C/D]derra[G]mou por nós, E assim nos [G/B]veio [C]a-[D]brir
+      Es[G]trada [G/B]reta [C]que con[C#°]duz, Ao [G/D]céu, o [D]bom por[G]vir.
 
-      Oh, vinde, pois, e vinde já
-      A Cristo vos unir!
-      Perdão Jesus concederá
-      Àquele que o seguir.
+      Em [G]Cristo há [C/D]vida, [G]paz e luz, Só nele e[G/B]xiste [C]a-[D]mor,
+      Dá [G]tudo, en[G/B]fim, o [C]bom Je[C#°]sus, Ao [G/D]pobre [D]peca[G]dor.
 
-      Cristo salva, Cristo salva,
-      Salva o pecador. ( bis )
+      Oh! [G]vinde pois, [C/D]vinde [G]já, A Cristo [G/B]vos [C]u - [D]nir!
+      Per[G]dão Je[G/B]sus con[C]cede[C#°]rá, À[G/D]quele que [D]o se[G]guir.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,27 +1,25 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 302
 titulo: Como a Neve
 versoes:
-  - chordpro: |-
-      Bom Jesus, és todo meu;
-      Eu também sou todo teu.
-      Dá-me graça para ser
-      Todo teu até morrer.
+  - tom: G
+    chordpro: |-
+      [G]Bom Jesus, és [G/B]todo [C]meu, [C/D]Eu tam[G]bém sou [A7]todo [D7]Teu.
+      Dá-me [G]graça [G/B]para [C]ser, [C#°]Todo [G/D]teu a[D7]té mor[G]rer.
 
-      Bom Jesus, minha alma quer
-      Qual a neve branca ser;
-      Vive no meu coração,
-      Faze-o puro, limpo e são.
+      {soc: Coro}
+      Bom Je[G]sus, minha [C/D]alma [G]quer, [Bm]
+      [Em]Qual a [Am]neve [D7] branca [G]ser.
+      Vive [G]no meu [G/B]cora[C]ção,
+      Faze-o [G]puro, [D7]limpo e [G]são. [C] [G]
+      {eoc}
 
-      Salvo estou em teu amor;
-      Já não tenho assim temor;
-      Gozo a mais perfeita paz,
-      Nem a morte susto traz.
+      Salvo es[G]tou em [G/B]teu a[C]mor; [C/D]Já não [G]tenho as[A7]sim te[D7]mor;
+      Gozo a [G]mais per[G/B]feita [C]paz, [C#°]Nem a [G/D]morte [D7]susto [G]traz.
 
-      Dia a dia, meu Jesus,
-      Quero andar em tua luz,
-      Té que enfim eu vá morar
-      No celeste e eterno lar.
+      Dia a [G]dia, [G/B]meu Je[C]sus, [C/D]Quero an[G]dar em [A7]tua [D7]luz,
+      Té que en[G]fim eu [G/B]vá mo[C]rar, [C#°]No ce[G/D]leste e e[D7]terno [G]lar.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

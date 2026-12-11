@@ -1,27 +1,33 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 117
 titulo: Espírito Santo
 versoes:
-  - chordpro: |-
-      Ó divino Preceptor,
-      Mostra-nos o Salvador!
-      Ó Tu, bom Consolador,
-      Enche-nos de santo amor!
+  - tom: G
+    chordpro: |-
+      [G]Ó divino [D]Pre-[C/D]ce - [G]ptor,
+      [G]Mos-[Em]tra - [C7M]nos o [D4]Sal-[D]va-[G]dor!
+      [G]Ó tu, [D7]bom Consola[Am/G]dor, [G]
+      [G/B]Enche-nos [C]de [G]san[Am/G]to a[D4]mor! [D]
+      [G]Enche-[G/B]nos [C]de [G/D]santo [D]a-[G]mor!
 
-      Tu fiel Instruidor,
-      Com celestial favor,
-      Mostra como Te adorar,
-      Como culto a Deus prestar!
+      [G]Tu, fiel, [D]Instru-[C/D]i - [G]dor,
+      [G]Com [Em]ce - [C7M]lesti - [D4]al [D]fa-[G]vor,
+      [G]Mostra [D7]como te ado[Am/G]rar, [G]
+      [G/B]Como [C]culto [G]a [Am/G]Deus pres[D4]tar! [D]
+      [G]Como [G/B]culto [C]a [G/D]Deus [D]pres-[G]tar!
 
-      Santo Espírito de Deus,
-      Enche de fervor os teus,
-      Pra cantarem o louvor
-      De Jesus, o Salvador!
+      [G]Santo Espí[D]rito [C/D]de [G]Deus,
+      [G]En - [Em]che [C7M]de fer[D4]vor [D]os [G]teus,
+      [G]Pra can[D7]tarem o lou[Am/G]vor, [G]
+      [G/B]De Je[C]sus, [G]O [Am/G]Salva-[D4]dor! [D]
+      [G]De Je[G/B]sus, [C]O [G/D]Sal - [D]va-[G]dor!
 
-      Vem, Espírito veraz!
-      Esta escuridão desfaz!
-      Enche-nos de santa luz,
-      Guia todos a Jesus!
+      [G]Vem, Espí[D]rito [C/D]ve - [G]raz,
+      [G]Esta [Em]es - [C7M]curi - [D4]dão [D]des-[G]faz!
+      [G]Enche-[D7]nos de santa, [Am/G]luz, [G]
+      [G/B]Guia [C]to - [G]dos [Am/G]a [D4]Je[D]sus!
+      [G]Guia [G/B]to - [C]dos [G/D]a [D]Je-[G]sus!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

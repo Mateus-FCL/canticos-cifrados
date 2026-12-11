@@ -1,21 +1,23 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 562
 titulo: Autor da Vida
 versoes:
-  - chordpro: |-
-      Autor da vida. Cristo, Deus!
-      A vida fluis a teu querer.
-      Perdão por ti nos vem dos céus
-      E tu nos dás real prazer,
-      Fazendo em nosso coração
-      Raiar a luz da salvação.
+  - tom: F
+    chordpro: |-
+      Autor da [F]vida. [C]Cristo, [F]Deus!
+      A vida [F]fluis a [C]teu que[F]rer.
+      Perdão por [Bb]ti nos vem dos [F]céus
+      E tu nos [C]dás real pra[F]zer,
+      Fazendo em [Bb]nosso cora[F]ção
+      Raiar a [C]luz da salva[F]ção.
 
-      Nos deste a vida eterna a nós -
-      Outrora mortos para Deus -
-      Fizeste ouvir a tua voz
-      - A voz que vivifica os teus.
-      Pra te render real louvor,
-      Estamos juntos, oh! Senhor!
+      Nos deste a [F]vida e[C]terna a [F]nós -
+      Outrora [F]mortos [C]para [F]Deus -
+      Fizeste ou[Bb]vir a tua [F]voz
+      - A voz que vi[C]vifica os [F]teus.
+      Pra te ren[Bb]der real lou[F]vor,
+      Estamos [C]juntos, oh! Se[F]nhor!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

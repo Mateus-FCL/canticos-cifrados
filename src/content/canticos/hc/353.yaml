@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 353
 titulo: Vem, ó Pródigo
 versoes:
-  - chordpro: |-
-      Ó tu qu’inda vagas no mundo d’horror,
-      Nas trevas e na escuridão,
-      Por que não descansas em Cristo, o Senhor,
-      Que trouxe do céu Salvação.
+  - tom: F
+    chordpro: |-
+      Ó [F]tu qu’inda vagas no [Bb]mundo d’hor[Dm]ror,
+      Nas [F]trevas e [G]na escuri[C]dão,
+      Por [F]que não descansas em [Bb]Cristo, o [C]Se[F]nhor,
+      Que [Bb]trouxe do [C]céu Salva[F]ção.
 
       {soc: Coro}
-      Ó vem, ó pródigo, ó vem a Jesus;
-      Parti foi erguido no alto da cruz;
-      Aceita agora de Deus o favor;
-      O vem, sem demora a Cristo, o Senhor.
+      Ó [F]vem, ó pródigo, ó vem a Je[C]sus;
+      Par[C]ti foi er[Bb]gui[F]do no [G]alto da [C]cruz;
+      A[F]ceita agora de Deus o fa[Gm]vor;
+      O [A]vem, sem de[Dm]mora a [C]Cristo, o Se[F]nhor.
       {eoc}
 
-      O mundo jazia na dura prisão,
-      Mas Cristo, a porta abriu;
-      Ó crê na mensagem que dá salvação,
-      Pois Cristo na cruz te remiu!
+      O [F]mundo jazia na [Bb]dura pri[Dm]são,
+      Mas [F]Cristo, a [G]porta a[C]briu;
+      Ó [F]crê na mensagem que [Bb]dá sal[C]va[F]ção,
+      Pois [Bb]Cristo na [C]cruz te re[F]miu!
 
       {soc: Coro}
-      Ó vem, ó pródigo, ó vem a Jesus;
-      Parti foi erguido no alto da cruz;
-      Aceita agora de Deus o favor;
-      O vem, sem demora a Cristo, o Senhor.
+      Ó [F]vem, ó pródigo, ó vem a Je[C]sus;
+      Par[C]ti foi er[Bb]gui[F]do no [G]alto da [C]cruz;
+      A[F]ceita agora de Deus o fa[Gm]vor;
+      O [A]vem, sem de[Dm]mora a [C]Cristo, o Se[F]nhor.
       {eoc}
 
-      Que gozo completo terás em Jesus,
-      Se aceitares o Seu perdão;
-      Ó deixa o pecado e vem para a luz;
-      Entrega o teu coração.
+      Que [F]gozo completo te[Bb]rás em Je[Dm]sus,
+      Se a[F]ceita[G]res o Seu per[C]dão;
+      Ó [F]deixa o pecado e [Bb]vem pa[C]ra a [F]luz;
+      En[Bb]trega o [C]teu cora[F]ção.
 
       {soc: Coro}
-      Ó vem, ó pródigo, ó vem a Jesus;
-      Parti foi erguido no alto da cruz;
-      Aceita agora de Deus o favor;
-      O vem, sem demora a Cristo, o Senhor.
+      Ó [F]vem, ó pródigo, ó vem a Je[C]sus;
+      Par[C]ti foi er[Bb]gui[F]do no [G]alto da [C]cruz;
+      A[F]ceita agora de Deus o fa[Gm]vor;
+      O [A]vem, sem de[Dm]mora a [C]Cristo, o Se[F]nhor.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

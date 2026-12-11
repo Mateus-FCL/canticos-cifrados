@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 487
 titulo: Precioso É Jesus
@@ -7,33 +7,34 @@ pessoas:
   - "Trad.: Salomão Luiz Ginsburg (1867-1927)"
   - "Música: Charles Hutchison Gabriel (1856-1932)"
 versoes:
-  - chordpro: |-
-      Anelo por Cristo, meu Rei Salvador;
-      As honras a ele darei com louvor,
-      Porque sempre achei nele graça e favor;
-      Precioso é Jesus para mim!
+  - tom: G
+    chordpro: |-
+      [G]Anelo por [G/B]Cristo, [G5+]meu [C]Rei Salva[G]dor;
+      [D7]As honras a Ele da[G]rei com lou[D7]vor,
+      [G]Porque sempre achei nele [G/B]graça e fa[C]vor;
+      [G/D]Precioso é Je[D7]sus para [G]mim!
 
-      (Estribilho)
-      Precioso é Jesus para mim!
-      Precioso é Jesus para mim!
-      Celeste prazer é Jesus conhecer!
-      Precioso é Jesus para mim!
+      {soc: Coro}
+      Preci[G]oso é Jesus [D]para [G]mim!
+      Preci[D7]oso é Jesus para [G]mim!
+      Ce[C/D]leste pra[G]zer é Je[Am7]sus [G/B]co - [C]nhe-cer!
+      Preci[G/D]oso é Je[D7]sus para [G]mim!
+      {eoc}
 
-      Afável, à porta do meu coração
-      Humilde e mui manso aguardou admissão
-      Do triste pecado outorgou-me perdão;
-      Precioso é Jesus para mim!
+      [G]Afável, à [G/B]porta [G5+]do [C]meu cora[G]ção,
+      [D7]Humilde e mui manso aguar[G]dou admis[D7]são;
+      [G]Do triste pecado outor[G/B]gou-me per[C]dão;
+      [G/D]Precioso é Je[D7]sus para [G]mim!
 
-      Firmado em Jesus eu alcanço afinal
-      Futuro de glória na vida eternal,
-      Sem uma desdita, nem nuvem de mal;
-      Precioso é Jesus para mim!
+      [G]Firmado em Je[G/B]sus eu [G5+]al - [C]canço afi[G]nal
+      [D7]Futuro de glória na [G]vida eter[D7]nal;
+      [G]Sem uma desdita, nem [G/B]nuvem de [C]mal;
+      [G/D]Precioso é Je[D7]sus para [G]mim!
 
-      Na glória, minha alma deseja gozar,
-      E mais com o Amado se identificar;
-      Com todos os salvos servir e adorar;
-      Precioso é Jesus para mim!
-
-      ---
+      [G]Na glória, mi[G/B]nha alma [G5+]de - [C]seja go[G]zar,
+      [D7]E mais com o Amado se [G]identifi[D7]car;
+      [G]Com todos os salvos ser[G/B]vir e ado[C]rar;
+      [G/D]Precioso é Je[D7]sus para [G]mim!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,39 +1,42 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 331
 titulo: Glória no Porvir
 versoes:
-  - chordpro: |-
-      Temos sombras neste vale,
-      Em que estamos a passar;
-      Mas das águas cristalinas
-      Já se vê o marulhar.
-      Eis que o bom Pastor segreda,
-      Ajudando a prosseguir:
-      Há, sim, sombras neste vale,
-      Mas há glória no porvir.
+  - tom: G
+    chordpro: |-
+      [G]Temos [G°]som-[G]bras neste [D4]va-[D]le,
+      Em que es[D7]tamos a pas[G]sar;
+      [G]Mas das [G°]á-[G]guas crista[D4]li - [D]nas,
+      Já se [D7]vê o maru[G]lhar.
+      [G7]Eis que o [C]bom Pastor se[B7]greda,
+      [Em]Aju[A7]dando a pros[D]seguir:
+      Há, sim, [G]sombras [C]neste [G]vale,
+      [C]Mas há [G]gló-[C6]ria [D7]no por[G]vir.
 
-      Glória no porvir!
-      Glória eterna no porvir!
-      Há, sim, sombras neste vale,
-      Mas há glória no porvir.
+      {soc: Coro}
+      [G]Glória [C]no por[G]vir! Glória e[G/B]terna [D7]no por[G]vir!
+      [C/D]Há, sim, [G]sombras [C]neste [G]vale,
+      [C]Mas há [G]gló-[C6]ria [D7]no por[G]vir.
+      {eoc}
 
-      Temos sombras neste vale,
-      Mas fragrâncias ao derredor;
-      Pois as rosas da montanha
-      Nos transmitem sei olor.
-      O bom Mestre nos anima
-      Na subida a prosseguir:
-      Há, sim, sombras neste vale,
-      Mas há glória no porvir.
+      [G]Temos [G°]som-[G]bras neste [D4]va - [D]le,
+      Mas fra[D7]grância ao derre[G]dor;
+      [G]Pois, as [G°]ro - [G]sas da mon[D4]ta - [D]nha,
+      Nos trans[D7]mitem seu o[G]lor.
+      [G7]O bom [C]Mestre nos a[B7]nima,
+      Na su[Em]bida a [A7]prosse[D]guir:
+      Há, sim, [G]sombras [C]neste [G]vale,
+      [C]Mas há [G]gló-[C6]ria [D7]no por[G]vir.
 
-      Mas as sombras deste vale,
-      De uma vez se desfarão,
-      Com a vinda mui gloriosa
-      Do Senhor da criação.
-      Eia, pois, ó vós, remidos,
-      Escutai-o a repetir:
-      Há, sim, sombras neste vale,
-      Mas há glória no porvir.
+      [G]Mas as [G°]som-[G]bras deste [D4]va - [D]le,
+      De uma [D7]vez se desfa[G]rão,
+      [G]Com a [G°]vin - [G]da mui glo[D4]rio - [D]sa,
+      Do Se[D7]nhor da cria[G]ção.
+      [G7]Eia, [C]pois, ó vós re[B7]midos,
+      Escu[Em]tai-O a [A7]repe[D]tir:
+      Há, sim, [G]sombras [C]neste [G]vale,
+      [C]Mas há [G]gló-[C6]ria [D7]no por[G]vir.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

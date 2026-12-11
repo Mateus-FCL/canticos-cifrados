@@ -1,63 +1,65 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 620
 titulo: Na Jornada Para Jerusalém
 versoes:
-  - chordpro: |-
-      Na jornada para o Céu,
-      Vivo sempre a meditar.
-      Muito alegre vou cantando
-      E seguindo pro meu lar.
-      Muito alegre vou cantando
-      E seguindo pro meu lar.
+  - tom: Bb
+    chordpro: |-
+      Na jor[Bb]nada para o Céu,
+      Vivo [Eb]sempre a medi[Bb]tar.
+      Muito a[Bb]legre vou can[Eb]tando
+      E se[F]guindo pro meu [Bb]lar.
+      Muito a[Bb]legre vou can[Eb]tando
+      E se[F]guindo pro meu [Bb]lar.
 
       {soc: Coro}
-      Sei que é certa a vitória,
-      Que Jesus me garantiu:
-      Eu vou chegar à Glória (bis)
-      Que o mortal inda não viu.
+      Sei que [Bb]é cer[Eb]ta a vi[Bb]tória,
+      Que Je[C]sus me garan[F]tiu:
+      Eu vou che[Bb]gar à Glória (bis)
+      Que o mor[F]tal inda não [Bb]viu.
       {eoc}
 
-      Caminhando com Jesus,
-      Meu prazer sempre aumentou:
-      Revelou-me o amor da cruz,
-      Que meus crimes perdoou
-      Revelou-me o amor da cruz,
-      Que meus crimes perdoou.
+      Cami[Bb]nhando com Jesus,
+      Meu pra[Eb]zer sempre aumen[Bb]tou:
+      Reve[Bb]lou-me o amor [Eb]da cruz,
+      Que meus [F]crimes per[Bb]doou
+      Reve[Bb]lou-me o amor [Eb]da cruz,
+      Que meus [F]crimes per[Bb]doou.
 
       {soc: Coro}
-      Sei que é certa a vitória,
-      Que Jesus me garantiu:
-      Eu vou chegar à Glória (bis)
-      Que o mortal inda não viu.
+      Sei que [Bb]é cer[Eb]ta a vi[Bb]tória,
+      Que Je[C]sus me garan[F]tiu:
+      Eu vou che[Bb]gar à Glória (bis)
+      Que o mor[F]tal inda não [Bb]viu.
       {eoc}
 
-      Um clarão da luz do Céu
-      Minha alma iluminou
-      Então vi o abismo eterno
-      Do qual Deus já me salvou.
-      Então vi o abismo eterno
-      Do qual Deus já me salvou.
+      Um cla[Bb]rão da luz do Céu
+      Minha [Eb]alma ilumi[Bb]nou
+      En[Bb]tão vi o abismo e[Eb]terno
+      Do qual [F]Deus já me sal[Bb]vou.
+      Então [Bb]vi o abismo e[Eb]terno
+      Do qual [F]Deus já me sal[Bb]vou.
 
       {soc: Coro}
-      Sei que é certa a vitória,
-      Que Jesus me garantiu:
-      Eu vou chegar à Glória (bis)
-      Que o mortal inda não viu.
+      Sei que [Bb]é cer[Eb]ta a vi[Bb]tória,
+      Que Je[C]sus me garan[F]tiu:
+      Eu vou che[Bb]gar à Glória (bis)
+      Que o mor[F]tal inda não [Bb]viu.
       {eoc}
 
-      Nesta senda gloriosa,
-      Me ajude o meu Rei:
-      Tenho paz, e mui ditosa,
-      E mais paz no Céu terei.
-      Tenho paz, e mui ditosa.
-      E mais paz no Céu terei.
+      Nesta [Bb]senda gloriosa,
+      Me a[Eb]jude o meu [Bb]Rei:
+      Tenho [Bb]paz, e mui di[Eb]tosa,
+      E mais [F]paz no Céu te[Bb]rei.
+      Tenho [Bb]paz, e mui di[Eb]tosa.
+      E mais [F]paz no Céu te[Bb]rei.
 
       {soc: Coro}
-      Sei que é certa a vitória,
-      Que Jesus me garantiu:
-      Eu vou chegar à Glória (bis)
-      Que o mortal inda não viu.
+      Sei que [Bb]é cer[Eb]ta a vi[Bb]tória,
+      Que Je[C]sus me garan[F]tiu:
+      Eu vou che[Bb]gar à Glória (bis)
+      Que o mor[F]tal inda não [Bb]viu.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

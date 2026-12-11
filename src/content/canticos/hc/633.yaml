@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 633
 titulo: Meu Brasil
 versoes:
-  - chordpro: |-
-      Meu Brasil, nação gigante e mui sublime,
-      Creio ver-te muito breve bem maior,
-      Combatendo a iniqüidade, o vicio, o crime,
-      Redimido aos pés de Cristo, o Salvador.
+  - tom: Ab
+    chordpro: |-
+      Meu Bra[Ab]sil, nação gi[Db]gante e mui su[Ab]blime,
+      Creio [Ab]ver-te muito breve bem [Eb]maior,
+      Comba[Ab]tendo a iniqüi[Db]dade, o vicio, o [Ab]crime,
+      Redi[Ab]mido aos pés de [Eb]Cristo, o Salva[Ab]dor.
 
       {soc: Coro}
-      Meu Brasil! - meu Brasil!
-      Abre o largo peito e deixa a luz raiar!
-      Meu Brasil! - meu Brasil!
-      O Evangelho de Jesus te quer salvar!
+      Meu Bra[Ab]sil! - meu Brasil!
+      Abre o [Db]largo peito e [Ab]deixa a luz [Eb]raiar!
+      Meu Bra[Ab]sil! - meu Bra[Db]sil!
+      O Evan[Eb]gelho de Jesus te quer sal[Ab]var!
       {eoc}
 
-      Debelar a escuridão minh'alma anseia
-      Do teu meio, onde o Evangelho prega a paz.
-      Espalhando livros santos a mancheia,
-      A vitória, meu Brasil, alcançarás.
+      Debe[Ab]lar a escuri[Db]dão minh'alma an[Ab]seia
+      Do teu [Ab]meio, onde o Evangelho prega a [Eb]paz.
+      Espa[Ab]lhando livros [Db]santos a man[Ab]cheia,
+      A vi[Ab]tória, meu Bra[Eb]sil, alcança[Ab]rás.
 
       {soc: Coro}
-      Meu Brasil! - meu Brasil!
-      Abre o largo peito e deixa a luz raiar!
-      Meu Brasil! - meu Brasil!
-      O Evangelho de Jesus te quer salvar!
+      Meu Bra[Ab]sil! - meu Brasil!
+      Abre o [Db]largo peito e [Ab]deixa a luz [Eb]raiar!
+      Meu Bra[Ab]sil! - meu Bra[Db]sil!
+      O Evan[Eb]gelho de Jesus te quer sal[Ab]var!
       {eoc}
 
-      Não te peço, meu Senhor, poder, riqueza,
-      Nem as glórias que oferece o mundo vil:
-      Dá que eu possa ver fulgindo de beleza,
-      Na coroa de Jesus - o meu Brasil.
+      Não te [Ab]peço, meu Se[Db]nhor, poder, ri[Ab]queza,
+      Nem as [Ab]glórias que oferece o mundo [Eb]vil:
+      Dá que eu [Ab]possa ver ful[Db]gindo de be[Ab]leza,
+      Na co[Ab]roa de Je[Eb]sus - o meu Bra[Ab]sil.
 
       {soc: Coro}
-      Meu Brasil! - meu Brasil!
-      Abre o largo peito e deixa a luz raiar!
-      Meu Brasil! - meu Brasil!
-      O Evangelho de Jesus te quer salvar!
+      Meu Bra[Ab]sil! - meu Brasil!
+      Abre o [Db]largo peito e [Ab]deixa a luz [Eb]raiar!
+      Meu Bra[Ab]sil! - meu Bra[Db]sil!
+      O Evan[Eb]gelho de Jesus te quer sal[Ab]var!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

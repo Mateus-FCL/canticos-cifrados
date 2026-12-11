@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 354
 titulo: Cada Momento
@@ -6,21 +6,34 @@ pessoas:
   - Mary Whittle Moody (1870- ? )
   - Daniel Webster Whittle (1840-1901)
 versoes:
-  - chordpro: |-
-      Sendo remido por Cristo na cruz, Vivo gozando no Reino da Luz!
-      Cheio da graça que vem de Jesus, Cada momento o Senhor me conduz.
+  - tom: F
+    chordpro: |-
+      [Bb/C]Sendo re[F]mido [F5+]por [Bb]Cristo [Bbm]na [F]cruz,
+      [C6]Vivo go[C7]zando no [F]rei-[C]no [D°]da [C7]luz;
+      [Bb/C]Cheio da [F]graça [F5+]que [Bb]vem de [B°]Je - [F/C]sus,
+      [D7]Cada [D/C]mo - [Gm/Bb]mento o [G/B]Se-[C]nhor me con[F]duz.
 
-      {c: Coro}
-      Cada momento me guia o Senhor, Cada momento dispensa favor;
-      Sua presença me outorga vigor, Cada momento sou Teu ó Senhor!
+      {soc: Coro}
+      [F]Cada mo[C4]men-[C]to me guia o [Dm]Se - [C/E]nhor, [F]
+      [F]Cada mo[C]men-[C4]to dis[G/B]pensa fa[C7]vor,
+      [F]Sua [C7]pre-[F]sença me ou[D7]torga vi[Gm]gor;
+      [Gm/Bb]Cada mo[G/B]mento sou [C7]teu, ó Se[Bb/F]nhor! [F]
+      {eoc}
 
-      Junto com Cristo na luta moral, O erro combato os pecados e o mal!
-      Ergo bem alto a bandeira real, Cada momento mais firme e leal.
+      [Bb/C]Salvo por [F]Cristo [F5+]da [Bb]vil per[Bbm]di - [F]ção,
+      [C6]Posso sen[C7]tir que ele [F]dá [C]sal - [D°]va - [C7]ção,
+      [Bb/C]Nunca os con[F]tritos, [F5+]O [Bb]buscam [B°]em [F/C]vão,
+      [D7]Cada [D/C]mo - [Gm/Bb]mento [G/B]con-[C]cede per[F]dão.
 
-      Salvo por Cristo da vil perdição, Posso sentir que Ele dá salvação!
-      Nunca os contritos O buscam em vão, Cada momento concede perdão.
+      [Bb/C]Nas minhas [F]lutas [F5+]me [Bb]pode [Bbm]ampa[F]rar,
+      [C6]E do ma[C7]ligno tam[F]bém [C]me [D°]li - [C7]vrar;
+      [Bb/C]Cada mo[F]mento [F5+]por [Bb]onde eu [B°]an - [F/C]dar,
+      [D7]Cristo [D/C]meu [Gm/Bb]Mestre [G/B]me [C]pode guar[F]dar.
 
-      Nas minhas lutas me pode amparar, E do maligno também me livrar!
-      Cada momento por onde eu andar, Cristo meu Mestre me pode guardar.
+      [Bb/C]Junto com [F]Cristo [F5+]na [Bb]luta [Bbm]mo - [F]ral,
+      [C6]O erro com[C7]bato, os pe[F]ca-[C]dos e [D°]o [C7]mal,
+      [Bb/C]Ergo bem [F]alto a [F5+]ban-[Bb]deira [B°]re - [F/C]al,
+      [D7]Cada [D/C]mo - [Gm/Bb]mento [G/B]mais [C]firme e le[F]al.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

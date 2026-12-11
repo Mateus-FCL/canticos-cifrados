@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 236
 titulo: Já Nos Lavou
 versoes:
-  - chordpro: |-
-      Sobre a cruz o bom Cordeiro,
-      Dura morte já provou,
-      Por nós todos no madeiro,
-      Para Deus Pai nos comprou;
-      Com Seu sangue tem lavado
-      Nossa alma imortal,
-      E também nos resgatado
-      Do poder do mal.
+  - tom: D
+    chordpro: |-
+      Sobre a [D]cruz o bom Cordeiro,
+      Dura [G]morte já provou,
+      Por nós [D]todos no madeiro,
+      Para [A]Deus Pai nos comprou;
+      Com Seu [D]sangue tem lavado
+      Nossa [G]alma imortal,
+      E tam[D]bém nos [G]resga[D]tado
+      [Bm]Do po[A]der do [D]mal.
 
       {soc: Coro}
-      Já nos lavou, Já nos lavou,
-      Com Seu precioso sangue, Jesus, Salvador.
-      Nos libertou, nos libertou,
-      Com Seu precioso sangue do vil tentador.
+      Já [D]nos lavou, Já [G]nos la[D]vou,
+      Com [D]Seu precioso [G]sangue, Jesus, [A]Salvador.
+      Nos [D]libertou, nos [G]liber[D]tou,
+      Com [D]Seu precioso [G]sangue do vil [A]tenta[D]dor.
       {eoc}
 
-      Pelo sangue derramado
-      Livre entrada se nos dá
-      No lugar santificado
-      Onde o Pai celeste está;
-      Este sangue nos indica
-      O infinito, imenso amor
-      De Jesus, pois purifica
-      Todo pecador!
+      Pelo [D]sangue derramado
+      Livre en[G]trada se nos dá
+      No lu[D]gar santificado
+      Onde o [A]Pai celeste está;
+      Este [D]sangue nos indica
+      O infi[G]nito, imenso amor
+      De Je[D]sus, pois [G]puri[D]fica
+      [Bm]Todo [A]peca[D]dor!
 
       {soc: Coro}
-      Já nos lavou, Já nos lavou,
-      Com Seu precioso sangue, Jesus, Salvador.
-      Nos libertou, nos libertou,
-      Com Seu precioso sangue do vil tentador.
+      Já [D]nos lavou, Já [G]nos la[D]vou,
+      Com [D]Seu precioso [G]sangue, Jesus, [A]Salvador.
+      Nos [D]libertou, nos [G]liber[D]tou,
+      Com [D]Seu precioso [G]sangue do vil [A]tenta[D]dor.
       {eoc}
 
-      Fomos nós predestinados
-      Para crermos em Jesus,
-      Com Espírito selados,
-      Para desfrutar na luz;
-      Se vós hoje mesmo crerdes,
-      Por Deus, feitos vós sereis,
-      Para dons Lhe oferecerdes,
-      Sacerdotes, reis.
+      Fomos [D]nós predestinados
+      Para [G]crermos em Jesus,
+      Com Es[D]pírito selados,
+      Para [A]desfrutar na luz;
+      Se vós [D]hoje mesmo crerdes,
+      Por Deus, [G]feitos vós sereis,
+      Para [D]dons Lhe o[G]fere[D]cerdes,
+      [Bm]Sacer[A]dotes, [D]reis.
 
       {soc: Coro}
-      Já nos lavou, Já nos lavou,
-      Com Seu precioso sangue, Jesus, Salvador.
-      Nos libertou, nos libertou,
-      Com Seu precioso sangue do vil tentador.
+      Já [D]nos lavou, Já [G]nos la[D]vou,
+      Com [D]Seu precioso [G]sangue, Jesus, [A]Salvador.
+      Nos [D]libertou, nos [G]liber[D]tou,
+      Com [D]Seu precioso [G]sangue do vil [A]tenta[D]dor.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,37 +1,39 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 19
 titulo: O Convite De Cristo
 versoes:
-  - chordpro: |-
-      Eis, a voz de Cristo clama,
-      Sobre o revoltoso mar
-      Desta vida perigosa:
-      "Vinde em Mim vos abrigar".
+  - tom: Bb
+    chordpro: |-
+      [Bb]Eis, a [F]voz de Cristo [Bb]clama,
+      Sobre o [Eb]revoltoso [D]mar
+      [G]Desta [Cm]vida [F]peri[Bb]gosa:
+      "Vinde em [Eb]Mim vos [F]abri[Bb]gar".
 
-      Quando outrora em Galiléia,
-      Essa doce voz soou,
-      Logo, o coração ouvinte,
-      Tudo, pronto, abandonou.
+      [Bb]Quando outro[F]ra em Gali[Bb]léia,
+      Essa [Eb]doce voz [D]soou,
+      [G]Logo, o [Cm]cora[F]ção ou[Bb]vinte,
+      Tudo, [Eb]pronto, a[F]bando[Bb]nou.
 
-      Sobre as vozes sedutoras,
-      De mundanas atrações,
-      Clama a meiga voz de Cristo:
-      "Dai-me vossos corações!”
+      [Bb]Sobre as [F]vozes sedu[Bb]toras,
+      De mun[Eb]danas atra[D]ções,
+      [G]Clama a [Cm]meiga [F]voz de [Bb]Cristo:
+      "Dai-me [Eb]vossos [F]cora[Bb]ções!”
 
-      Quer no meio dos prazeres,
-      Quer no dia da aflição,
-      Inda clama, paciente:
-      “Amas-Me tu, ó cristão?”
+      [Bb]Quer no [F]meio dos pra[Bb]zeres,
+      Quer no [Eb]dia da afli[D]ção,
+      [G]Inda [Cm]clama, [F]pa[Bb]ciente:
+      “Amas-[Eb]Me [F]tu, ó cris[Bb]tão?”
 
-      Na vereda estreita e santa,
-      Já pisada por Jesus,
-      A segui-Lo, Ele te chama:
-      “Vem, cristão, andar na luz!”
+      [Bb]Na ve[F]reda estreita e [Bb]santa,
+      Já pi[Eb]sada por Je[D]sus,
+      [G]A se[Cm]gui-Lo, E[F]le te [Bb]chama:
+      “Vem, cris[Eb]tão, an[F]dar na [Bb]luz!”
 
-      Dessa cruz angustiosa,
-      Onde brilha Seu amor,
-      Ouve a voz que te convida,
-      Ouve e segue, pecador!
+      [Bb]Dessa [F]cruz angus[Bb]tiosa,
+      Onde [Eb]brilha Seu a[D]mor,
+      [G]Ouve a [Cm]voz que [F]te con[Bb]vida,
+      Ouve e [Eb]segue, [F]peca[Bb]dor!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

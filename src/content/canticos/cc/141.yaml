@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 141
 titulo: Descanso aos Domingos
 versoes:
-  - chordpro: |-
-      Na terra, aos domingos, Jesus, descansamos,
-      Mas tens lá no céu um descanso melhor;
-      Se, aqui reunidos, prazeres gozamos,
-      Contigo teremos um gozo maior.
+  - tom: A
+    chordpro: |-
+      [A]Na terra, aos domingos, [F#m]Je - [B7]sus, descan[E7]samos,
+      Mas [A]tem lá no [F#m]céu um des[B7]canso mel[E7]hor;
+      Se, a[A]qui reu[D]nidos, pra[B7]zeres go[E7]zamos,
+      Con[A]tigo te[D]remos [B7]um [E7]gozo mai[A]or.
 
-      Mais paz e alegria no céu gozaremos,
-      Que aquelas que temos aqui, com Jesus;
-      Sem dores, sem prantos, alegres, veremos
-      Aquele que para a mansão nos conduz.
+      [A]Mais paz e alegria [F#m]no [B7]céu goza[E7]remos,
+      Que a[A]quelas que [F#m]temos a[B7]qui, com Je[E7]sus;
+      Sem [A]dores, sem [D]prantos, a[B7]legres, ve[E7]remos
+      A[A]quele que [D]para a [B7]man-[E7]são nos con[A]duz.
 
-      Sem medo de ataques de vis inimigos,
-      E sem os cuidados mundanos daqui,
-      Sem sombra de noite, sem nuvens de dia,
-      Contigo seremos ditosos ali.
+      [A]Sem medos de ataques [F#m]de [B7]vis ini[E7]migos,
+      E [A]sem os cui[F#m]dados mun[B7]danos da[E7]qui,
+      Sem [A]sombra de [D]noite, [B7]sem nuvens de [E7]dia,
+      Con[A]tigo se[D]remos [B7]di - [E7]tosos a[A]li.
 
-      Jesus, eu bem sei que Tu tens preparado
-      A aurora de gozos eternos pra mim;
-      Exausto, na senda de dor e pecado,
-      Eu quero descanso Contigo, sem fim.
+      [A]Jesus, eu bem sei que [F#m]tu [B7]tens prepa[E7]rado
+      A au[A]rora de [F#m]gozos e[B7]ternos pra [E7]mim;
+      E[A]xausto, na [D]senda de [B7]dor e pe[E7]cado,
+      Eu [A]quero o des[D]canso [B7]con - [E7]tigo, sem [A]fim.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

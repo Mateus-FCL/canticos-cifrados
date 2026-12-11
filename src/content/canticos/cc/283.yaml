@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 283
 titulo: Mais Perto
@@ -6,25 +6,27 @@ pessoas:
   - Lowell Mason (1792-1872)
   - Sarah Flower Adams (1805-1848)
 versoes:
-  - chordpro: |-
-      Mais perto quero estar, meu Deus de Ti,
-      Inda que seja a dor, que me una a Ti.
-      Sempre hei de suplicar, mais perto quero estar,
-      Mais perto quero estar, meu Deus de Ti!
+  - tom: G
+    chordpro: |-
+      [G]Mais [G/B]perto [C]quero es[C#°]tar, [G/D]meu [Em]Deus, de [F]ti, [D] [C/E] [D/F#]
+      [G]In - [G/B]da que [C]seja a [C#°]dor [G/D]que me [D]una a [G]ti! [D] [C/E] [D/F#]
+      [G]Sempre [C]hei de su[G]plicar: [G/B]Mais [C]perto [Em]quero es[D]tar,
+      [G]Mais [B7]perto [C]quero es[C#°]tar, [G/D]Meu [D]Deus, de [C]Ti! [G/B] [Am] [G]
 
-      Andando triste aqui, na solidão,
-      Paz e descanso a mim, Teus braços são.
-      Sempre hei de suplicar, mais perto quero estar,
-      Mais perto quero estar, meu Deus de Ti!
+      [G]An-[G/B]dando [C]triste a[C#°]qui, [G/D]na [Em]soli[F]dão, [D] [C/E] [D/F#]
+      [G]Paz [G/B]e des[C]canso a [C#°]mim, [G/D]teus [D]braços [G]dão. [D] [C/E] [D/F#]
+      [G]Sempre [C]hei de su[G]plicar: [G/B]Mais [C]perto [Em]quero es[D]tar,
+      [G]Mais [B7]perto [C]quero es[C#°]tar, [G/D]Meu [D]Deus, de [C]Ti! [G/B] [Am] [G]
 
-      Minha alma cantará, a Ti Senhor,
-      Cheia de gratidão, por Teu amor.
-      Sempre hei de suplicar, mais perto quero estar,
-      Mais perto quero estar, meu Deus de Ti!
+      [G]Minha [G/B]alma [C]canta[C#°]rá [G/D]a [Em]Ti, Se[F]nhor, [D] [C/E] [D/F#]
+      [G]Che-[G/B]ia de [C]grati[C#°]dão [G/D]por [D]teu a[G]mor. [D] [C/E] [D/F#]
+      [G]Sempre [C]hei de su[G]plicar: [G/B]Mais [C]perto [Em]quero es[D]tar,
+      [G]Mais [B7]perto [C]quero es[C#°]tar, [G/D]Meu [D]Deus, de [C]Ti! [G/B] [Am] [G]
 
-      E quando a morte enfim, me vier chamar,
-      Com serafins nos céus, irei morar.
-      Então me alegrarei, perto de Ti meu Rei,
-      Perto de Ti meu Rei, Meu Deus de Ti!
+      [G]E [G/B]quando a [C]morte en[C#°]fim [G/D]me [Em]vier cha[F]mar, [D] [C/E] [D/F#]
+      [G]Com [G/B]sera[C]fins nos [C#°]céus [G/D]i - [D]rei mo[G]rar. [D] [C/E] [D/F#]
+      [G]En - [C]tão me ale[G]grarei, [G/B]Per - [C]to de [Em]Ti, meu [D]Rei,
+      [G]Per - [B7]to de [C]Ti, meu [C#°]Rei, [G/D]Meu [D]Deus, de [C]Ti! [G/B] [Am] [G]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

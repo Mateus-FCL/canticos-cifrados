@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 92
 titulo: O Bondoso Salvador
 versoes:
-  - chordpro: |-
-      Meu bondoso Salvador
-      Meus pecados carregou;
-      Foi Jesus, o Redentor,
-      Que da morte me livrou.
+  - tom: Bb
+    chordpro: |-
+      Meu bon[Bb]doso Salvador
+      Meus pe[F]cados carregou;
+      Foi Je[F]sus, o Redentor,
+      Que da [C]morte me li[F]vrou.
 
       {soc: Coro}
-      Oh! Que Salvador eu tenho!
-      O Seu sangue me remiu,
-      Quando, sobre o rude lenho,
-      Meu castigo Ele cumpriu.
+      Oh! Que [Bb]Salvador eu [C]tenho!
+      O Seu [F]sangue me re[Bb]miu,
+      Quando, [Bb]sobre o rude [C]lenho,
+      Meu casti[F]go Ele cum[Bb]priu.
       {eoc}
 
       Oh! Que amor do meu Jesus,
       Que em homem se encarnou,
-      Pra sofrer por mim, na cruz;
-      E meus crimes perdoou.
+      Pra so[F]frer por mim, na cruz;
+      E meus [C]crimes per[F]doou.
 
       {soc: Coro}
-      Oh! Que Salvador eu tenho!
-      O Seu sangue me remiu,
-      Quando, sobre o rude lenho,
-      Meu castigo Ele cumpriu.
+      Oh! Que [Bb]Salvador eu [C]tenho!
+      O Seu [F]sangue me re[Bb]miu,
+      Quando, [Bb]sobre o rude [C]lenho,
+      Meu casti[F]go Ele cum[Bb]priu.
       {eoc}
 
-      Não há outro nome igual
-      Ao bom nome de Jesus,
-      Porque livra-me do mal
-      E à glória me conduz.
+      Não há [Bb]outro nome igual
+      Ao bom no[F]me de Jesus,
+      Porque [F]livra-me do mal
+      E à [C]glória me con[F]duz.
 
       {soc: Coro}
-      Oh! Que Salvador eu tenho!
-      O Seu sangue me remiu,
-      Quando, sobre o rude lenho,
-      Meu castigo Ele cumpriu.
+      Oh! Que [Bb]Salvador eu [C]tenho!
+      O Seu [F]sangue me re[Bb]miu,
+      Quando, [Bb]sobre o rude [C]lenho,
+      Meu casti[F]go Ele cum[Bb]priu.
       {eoc}
 
-      Com Jesus, alegre, vou
-      Sua graça publicar,
-      Porque Ele me chamou
-      Na Sua vinha a trabalhar.
+      Com Je[Bb]sus, alegre, vou
+      Sua [F]graça publicar,
+      Porque E[F]le me chamou
+      Na Sua [C]vinha a traba[F]lhar.
 
       {soc: Coro}
-      Oh! Que Salvador eu tenho!
-      O Seu sangue me remiu,
-      Quando, sobre o rude lenho,
-      Meu castigo Ele cumpriu.
+      Oh! Que [Bb]Salvador eu [C]tenho!
+      O Seu [F]sangue me re[Bb]miu,
+      Quando, [Bb]sobre o rude [C]lenho,
+      Meu casti[F]go Ele cum[Bb]priu.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,35 +1,38 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 436
 titulo: Dai-nos Luz
 pessoas:
   - Charles H.Gabriel (1856-1932)
 versoes:
-  - chordpro: |-
-      Uma voz ressoa de geral clamor:
-      Dai-nos Luz, dai-nos Luz!
-      Os milhões em trevas cheios de pavor,
-      Pedem Luz, pedem Luz.
+  - tom: G
+    chordpro: |-
+      [G]Uma voz ressoa [C]de ge[G]ral cla[Bm]mor:
+      [Em]Dai-nos [Am]luz! [D7] Dai-nos [G]luz!
+      [C/D]Os mi[G]lhões em trevas, [C]cheios [G]de pa[Bm]vor,
+      [Em]Pedem [Am]luz, [D7] pedem [G]luz!
 
-      {c: Coro}
-      Dai-nos Luz a mui gloriosa Luz,
-      De perdão, de paz e amor;
-      Dai-nos Luz, a tão preciosa Luz,
-      De Jesus o Salvador.
+      {soc: Coro}
+      Dai-nos [G]luz, a [D7]mui glori[G]osa luz
+      De per[D7]dão, de paz e a[G]mor!
+      Dai-[G]nos luz, a [D7]tão preci[G]osa luz
+      De Je[D7]sus, o Salva[G]dor! [C] [G]
+      {eoc}
 
-      Ansiamos vida, paz consolação,
-      Dai-nos Luz, dai-nos Luz!
-      Se é por Cristo só que Deus nos dá perdão,
-      Dai-nos Luz, dai-nos Luz.
+      Ansi[G]amos vida, [C]paz, con[G]sola[Bm]ção,
+      [Em]Dai-nos [Am]luz! [D7] Dai-nos [G]luz!
+      [C/D]Se é por [G]Cristo só que [C]Deus nos [G]dá per[Bm]dão,
+      [Em]Dai-nos [Am]luz! [D7] Dai-nos [G]luz!
 
-      Sim por toda a parte deve reluzir
-      Essa Luz de Jesus!
-      Que ilumina a estrada que hemos de seguir,
-      Dai-nos Luz, dai-nos Luz.
+      Sim, por [G]toda parte [C]deve re[G]lu[Bm]zir
+      [Em]Essa [Am]luz [D7] de Je[G]sus,
+      [C/D]Que ilu[G]mina a estrada que [C]hemos [G]de se[Bm]guir.
+      [Em]Dai-nos [Am]luz! [D7] Dai-nos [G]luz!
 
-      Eia pois ó crentes, todo o mundo enchei,
-      Dessa Luz de Jesus!
-      Aos milhões perdidos sem tardar valei,
-      Com a Luz, de Jesus.
+      Eia, [G]pois, ó crentes, [C]todo o [G]mundo en[Bm]chei
+      [Em]Dessa [Am]luz [D7] de Je[G]sus!
+      [C/D]Aos mi[G]lhões perdidos [C]sem tar[G]dar va[Bm]lei
+      [Em]Com a [Am]luz [D7] de Je[G]sus!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

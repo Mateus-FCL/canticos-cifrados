@@ -1,42 +1,50 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 414
 titulo: Acordai
 versoes:
-  - chordpro: |-
-      Eis que vamos para aquele bom país,
-      Onde o crente, sim, é Cristo quem diz,
-      Com seu Salvador, pra sempre ali feliz,
-      Vai gozar e descansar.
-      Trabalhemos, pois, com zelo e com vigor,
-      Constrangidos pelo seu imenso amor;
-      Trabalhemos pelo nosso Salvador;
-      Eis que a vida vai findar!
+  - tom: G
+    chordpro: |-
+      Eis [G]que vamos para a[Em]quele [A7]bom pa[D7]ís,
+      [Am]Onde o crente, sim, é [D7]Cristo quem o [G]diz,
+      [G]Com seu Salvador, pra [Em]sempre ali fe[Am]liz,
+      [A#°]Vai [G/B]gozar e [D7]descan[G]sar.
 
-      Acordai! Acordai! Despertai! Despertai!
-      E cantai! Sim, cantai!
-      O Senhor não tardará!
-      Eis que vamos para aquele bom país,
-      Onde o crente, sim, é Cristo quem o diz,
-      Com seu Salvador, pra sempre ali feliz,
-      Vai gozar e descansar.
+      {soc: Coro}
+      [G]Acor[C/G]dai! [G] Acor[G]dai! [C/G] [C]
+      [Am]Desper[D4]tai! [D] Desper[G]tai! [C/G] [C]
+      E [G]can[C/G]tai! [G] Sim, can[G]tai! [C/G] [C]
+      O Se[D]nhor não [A7]tarda[D]rá! [C/E] [D/F#]
+      [G]Eis que vamos para a[Em]quele [A7]bom pa[D7]ís,
+      [Am]Onde o crente, sim, é [D7]Cristo quem o [G]diz,
+      [G]Com seu Salvador, pra [Em]sempre ali fe[Am]liz,
+      [A#°]Vai [G/B]gozar e [D7]descan[G]sar.
+      {eoc}
 
-      Eis conosco nosso insigne Capitão
-      Que nos assegura a eterna salvação!
-      Eis da santa fé o invicto pavilhão!
-      Vamos, vamos trabalhar!
-      Eia, avante! Nada temos que temer;
-      Por Jesus havemos sempre de vencer;
-      Trabalhemos juntos sem desfalecer
-      Para a obra completar.
+      [G]Trabalhemos, pois, com [Em]zelo e [A7]com vi[D7]gor
+      [Am]Constrangidos pelo [D7]seu imenso a[G]mor;
+      [G]Trabalhemos pelo [Em]nosso Salva[Am]dor;
+      [A#°]Eis que a [G/B]vida [D7]vai fin[G]dar!
 
-      Revestidos da couraça de Jesus,
-      Como servos seus, e filhos, sim, da luz,
-      Gloriando-nos em Cristo e sua cruz,
-      Vamos, vamos trabalhar!
-      Os perdidos vamos com amor buscar,
-      Aos desesperados vamos declarar
-      Que Jesus deseja os homens transformar!
-      Oh, sim, vamos trabalhar!
+      [G]Eis conosco nosso in[Em]signe [A7]Capi[D7]tão
+      [Am]Que nos assegura a e[D7]terna salva[G]ção!
+      [G]Eis da santa fé o in[Em]victo pavi[Am]lhão!
+      [A#°]Vamos, [G/B]vamos [D7]traba[G]lhar!
+
+      [G]Eia, avante! Nada [Em]temos [A7]que te[D7]mer;
+      [Am]Por Jesus havemos [D7]sempre de ven[G]cer;
+      [G]Trabalhemos juntos [Em]sem desfale[Am]cer
+      [A#°]Para a [G/B]obra [D7]comple[G]tar.
+
+      [G]Revestidos da cou[Em]raça [A7]de Je[D7]sus,
+      [Am]Como servos seus, e [D7]filhos, sim, da [G]luz,
+      [G]Gloriando-nos em [Em]Cristo e sua [Am]cruz,
+      [A#°]Vamos, [G/B]vamos [D7]traba[G]lhar!
+
+      [G]Os perdidos vamos [Em]com a[A7]mor bus[D7]car,
+      [Am]Aos desesperados [D7]vamos decla[G]rar
+      [G]Que Jesus deseja os [Em]homens transfor[Am]mar!
+      [A#°]Oh! [G/B]sim, vamos [D7]traba[G]lhar!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

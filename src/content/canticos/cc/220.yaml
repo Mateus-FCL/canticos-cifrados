@@ -1,32 +1,34 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 220
 titulo: Perdão e Salvação
 versoes:
-  - chordpro: |-
-      "Vem, vem a mim!" - o Salvador terno
-      Diz ao que sede tem.
-      Que venha, e dessa célica fonte
-      Desfrutará o bem.
+  - tom: D
+    chordpro: |-
+      “[D]Vem, vem a Mim!” o Salva[G]dor terno
+      Diz [A]ao que sede [D]tem,
+      Que [D]venha, e dessa célica [G]fonte
+      Des[A]fru[E7]tará o [A]bem.
 
-      "Oh, vinde a mim! Se andais em trabalhos
-      Tereis descanso assim;
-      Tomai, pois, sobre vós o meu jugo;
-      Sim, aprendei de mim."
+      {soc: Coro}
+      Je[D]sus, o Mestre, vos [G]cha-[D]ma. Que[G]reis a [D]Cristo [A7]vir?
+      O [D]seu per[A]dão e [Bm]sal[Em]va[G]ção [D/A]Podeis já [A7]pos[D]suir.
+      {eoc}
 
-      Jesus o coração quebrantado
-      Jamais rejeitará;
-      Mas, ai de quem não queira aceitá-lo
-      Perdido ficará.
+      “[D]Oh! vinde a Mim! Se andais em tra[G]balhos,
+      Te[A]reis descanso as[D]sim;
+      To[D]mai, pois, sobre vós o meu [G]jugo,
+      Sim, [A]apren[E7]dei de [A]mim.”
 
-      Encher-vos quer de bênçãos celestes,
-      O grande Salvador.
-      Podeis ouvir com indiferença
-      Contar tão grande amor?
+      Je[D]sus, o coração quebran[G]tado
+      Ja[A]mais rejeita[D]rá;
+      Mas, [D]ai de quem não queira acei[G]tá-lo,
+      Per[A]dido [E7]fica[A]rá.
 
-      Jesus, o Mestre, vos chama.
-      Quereis a Cristo vir?
-      O seu perdão e salvação
-      Podeis já possuir.
+      En[D]cher-vos quer de bênçãos ce[G]lestes
+      O [A]grande Salva[D]dor.
+      Po[D]deis ouvir com indife[G]rença
+      Con[A]tar tão [E7]grande a[A]mor?
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 435
 titulo: Jesus Me Levantou
 versoes:
-  - chordpro: |-
-      O Salvador, por Seu amor,
-      Ao mundo vil por nós baixou,
-      E dum abismo de horror,
-      Minh’alma levantou!
+  - tom: G
+    chordpro: |-
+      O [G]Salvador, por Seu amor,
+      Ao [D]mundo vil por [G]nós baixou,
+      E [G]dum abismo de horror,
+      Minh’[A]alma levan[D]tou!
 
       {soc: Coro}
-      Que salvação me deu Jesus,
-      A qual na cruz p’ra mim ganhou,
-      Estando em sombra, à plena luz,
-      Com seu poder me levantou!
+      Que [G]salvação me [D]deu Jesus,
+      A [D]qual na cruz p’ra [G]mim ganhou,
+      Es[G]tando em sombra, à plena [C]luz,
+      Com [C]seu po[D]der me levan[G]tou!
       {eoc}
 
-      A Sua voz eu resisti!
-      Enquanto amante me chamou,
-      Mas Sua graça recebi,
-      A qual me levantou!
+      A [G]Sua voz eu resisti!
+      En[D]quanto amante [G]me chamou,
+      Mas [G]Sua graça recebi,
+      A [A]qual me levan[D]tou!
 
       {soc: Coro}
-      Que salvação me deu Jesus,
-      A qual na cruz p’ra mim ganhou,
-      Estando em sombra, à plena luz,
-      Com seu poder me levantou!
+      Que [G]salvação me [D]deu Jesus,
+      A [D]qual na cruz p’ra [G]mim ganhou,
+      Es[G]tando em sombra, à plena [C]luz,
+      Com [C]seu po[D]der me levan[G]tou!
       {eoc}
 
-      Oh! Quanta dor sofreu por mim,
-      Na cruz pregado, expirou.
-      Mas me salvou Jesus assim,
-      Ali me levantou!
+      Oh! [G]Quanta dor sofreu por mim,
+      Na [D]cruz pregado, [G]expirou.
+      Mas [G]me salvou Jesus assim,
+      A[A]li me levan[D]tou!
 
       {soc: Coro}
-      Que salvação me deu Jesus,
-      A qual na cruz p’ra mim ganhou,
-      Estando em sombra, à plena luz,
-      Com seu poder me levantou!
+      Que [G]salvação me [D]deu Jesus,
+      A [D]qual na cruz p’ra [G]mim ganhou,
+      Es[G]tando em sombra, à plena [C]luz,
+      Com [C]seu po[D]der me levan[G]tou!
       {eoc}
 
-      Que dom feliz em mim se vê,
-      Pois Sua graça me salvou,
-      Mas não compreendo eu, por quê
-      Jesus me levantou!
+      Que [G]dom feliz em mim se vê,
+      Pois [D]Sua graça [G]me salvou,
+      Mas [G]não compreendo eu, por quê
+      Je[A]sus me levan[D]tou!
 
       {soc: Coro}
-      Que salvação me deu Jesus,
-      A qual na cruz p’ra mim ganhou,
-      Estando em sombra, à plena luz,
-      Com seu poder me levantou!
+      Que [G]salvação me [D]deu Jesus,
+      A [D]qual na cruz p’ra [G]mim ganhou,
+      Es[G]tando em sombra, à plena [C]luz,
+      Com [C]seu po[D]der me levan[G]tou!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

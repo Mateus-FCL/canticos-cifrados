@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 350
 titulo: A História da Cruz
 versoes:
-  - chordpro: |-
-      Tens tu lido a história da dura cruz,
-      Na qual Jesus morreu,
-      Desfazendo as trevas raiou a luz,
-      Manando o sangue Seu?
+  - tom: Ab
+    chordpro: |-
+      Tens [Ab]tu lido a história da [Db]dura [Ab]cruz,
+      Na [Ab]qual Je[Eb]sus mor[Ab]reu,
+      Desfa[Db]zendo as trevas [Ab]raiou a [Eb]luz,
+      Ma[Db]nando o [Eb]sangue [Ab]Seu?
 
       {soc: Coro}
-      Jesus padeceu na cruz por ti;
-      Jesus padeceu na cruz!
-      Oh! Grande amor do Salvador
-      Morrendo na cruz por mim!
+      Je[Eb]sus padeceu na [Ab]cruz por ti;
+      Je[Ab]sus padeceu na [Eb]cruz!
+      Oh! [Ab]Grande amor do [Db]Salvador
+      Mor[Eb]rendo na cruz por [Ab]mim!
       {eoc}
 
-      Tens tu lido que Cristo não se queixou,
-      No lenho, em grande dor,
-      Mas ao Pai o perdão ‘inda suplicou
-      Pra o povo pecador?
+      Tens [Ab]tu lido que Cristo [Db]não se quei[Ab]xou,
+      No [Ab]lenho, em [Eb]grande [Ab]dor,
+      Mas ao [Db]Pai o perdão ‘inda [Ab]supli[Eb]cou
+      Pra o [Db]povo [Eb]peca[Ab]dor?
 
       {soc: Coro}
-      Jesus padeceu na cruz por ti;
-      Jesus padeceu na cruz!
-      Oh! Grande amor do Salvador
-      Morrendo na cruz por mim!
+      Je[Eb]sus padeceu na [Ab]cruz por ti;
+      Je[Ab]sus padeceu na [Eb]cruz!
+      Oh! [Ab]Grande amor do [Db]Salvador
+      Mor[Eb]rendo na cruz por [Ab]mim!
       {eoc}
 
-      Tens tu lido que Cristo salvou, por fim,
-      Na cruz, um malfeitor?
-      Que sofrendo na cruz Lhe rogou:
-      “De mim, á lembra-Te, Senhor”?
+      Tens [Ab]tu lido que Cristo sal[Db]vou, por [Ab]fim,
+      Na [Ab]cruz, um [Eb]malfei[Ab]tor?
+      Que so[Db]frendo na cruz Lhe ro[Ab]gou:
+      “De [Eb]mim, á [Db]lembra-[Eb]Te, Se[Ab]nhor”?
 
       {soc: Coro}
-      Jesus padeceu na cruz por ti;
-      Jesus padeceu na cruz!
-      Oh! Grande amor do Salvador
-      Morrendo na cruz por mim!
+      Je[Eb]sus padeceu na [Ab]cruz por ti;
+      Je[Ab]sus padeceu na [Eb]cruz!
+      Oh! [Ab]Grande amor do [Db]Salvador
+      Mor[Eb]rendo na cruz por [Ab]mim!
       {eoc}
 
-      Tens tu lido que Cristo exclamou na cruz:
-      “Eis consumado está”.
-      Foi por mim, foi por ti, que morreu Jesus,
-      Aceita Cristo já.
+      Tens [Ab]tu lido que Cristo excla[Db]mou na [Ab]cruz:
+      “Eis [Ab]consu[Eb]mado [Ab]está”.
+      Foi por [Db]mim, foi por ti, que mor[Ab]reu Je[Eb]sus,
+      A[Db]ceita [Eb]Cristo [Ab]já.
 
       {soc: Coro}
-      Jesus padeceu na cruz por ti;
-      Jesus padeceu na cruz!
-      Oh! Grande amor do Salvador
-      Morrendo na cruz por mim!
+      Je[Eb]sus padeceu na [Ab]cruz por ti;
+      Je[Ab]sus padeceu na [Eb]cruz!
+      Oh! [Ab]Grande amor do [Db]Salvador
+      Mor[Eb]rendo na cruz por [Ab]mim!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

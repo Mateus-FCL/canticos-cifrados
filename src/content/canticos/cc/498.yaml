@@ -1,5 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
-# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 498
 titulo: Bela Cidade
@@ -7,28 +6,41 @@ pessoas:
   - Otis F.Presbrey (1820-1901)
   - Jonathan Bush Atchinson (1840-1882)
 versoes:
-  - chordpro: |-
-      Tenho lido da bela cidade, Construída por Cristo nos céus;
-      É murada de jaspe luzente, E juncada áureos troféus.
-      E no meio da praça eis o rio, Do vigor e da vida eternal;
-      Mas metade da glória celeste, Jamais se contou ao mortal.
-      Jamais se contou ao mortal, Jamais se contou ao mortal;
-      Metade da glória celeste, Jamais se contou ao mortal!
-      Tenho lido das belas moradas, Que Jesus foi no céu preparar;
-      Onde os crentes fiéis para sempre, Mui felizes irão habitar.
-      Nem tristeza nem dor nem gemidos,
-      Entrarão na mansão paternal;
-      Mas metade do gozo celeste, Jamais se contou ao mortal.
-      Jamais se contou ao mortal, Jamais se contou ao mortal;
-      Metade da glória celeste, Jamais se contou ao mortal!
-      Tenho lido das vestes brilhantes,
-      Das coroas que os santos terão;
-      Quando o Pai os chamar e disser-lhes:
-      Recebei o eternal galardão.
-      Tenho lido que os santos na glória,
-      Pisarão ruas de ouro e cristal;
-      Mas metade da glória celeste, Jamais se contou ao mortal.
-      Jamais se contou ao mortal, Jamais se contou ao mortal;
-      Metade da glória celeste, Jamais se contou ao mortal!
+  - tom: C
+    chordpro: |-
+      [C]Tenho lido da [F]bela ci[C]dade,
+      [C/E]Constru[F]ída por [F/G]Cristo nos [C]céus;
+      É mu[C]rada de [F]jaspe lu[C]zente
+      E jun[G]cada com [D7]áureos tro[G]féus.
+      [C/E]E, no [F]meio da [G7]praça, eis o [C]ri[G/B]- [Am]o
+      [Am/G]Do [D/F#]vigor e da [G]vida eter[G7]nal;
+      Mas me[C]tade da [C7]glória ce[F]leste
+      [C/G]Jamais se con[G7]tou ao mor[C]tal.
+
+      {soc: Coro}
+      Ja[C]mais se con[C/E]tou ao mor[F]tal; [C/E]
+      Ja[D]mais se con[D/C]tou ao mor[G/B]tal;
+      Me[F/G]tade da [C]glória ce[F]leste
+      Ja[C/G]mais se con[G7]tou ao mor[C]tal. (2x)
+      {eoc}
+
+      [C]Tenho lido das [F]belas mo[C]radas
+      [C/E]Que Je[F]sus foi no [F/G]céu prepa[C]rar,
+      Onde os [C]crentes [F]fiéis, para [C]sempre,
+      Mui fe[G]lizes i[D7]rão habi[G]tar.
+      [C/E]Nem tris[F]teza, nem [G7]dor, nem ge[C]mi[G/B]- [Am]dos
+      [Am/G]Entra-[D/F#]rão na man[G]são pater[G7]nal;
+      Mas me[C]tade do [C7]gozo ce[F]leste
+      [C/G]Jamais se con[G7]tou ao mor[C]tal.
+
+      [C]Tenho lido das [F]vestes bri[C]lhantes,
+      [C/E]Das co[F]roas que os [F/G]santos te[C]rão
+      Quando o [C]Pai os cha[F]mar e disser-[C]lhes:
+      “Rece[G]bei o e[D7]ternal galar[G]dão.”
+      [C/E]Tenho [F]lido que os [G7]santos na [C]gló[G/B]- [Am]ria
+      [Am/G]Pisa-[D/F#]rão ruas de ouro e cris[G]tal;[G7]
+      Mas me[C]tade da [C7]glória ce[F]leste
+      [C/G]Jamais se con[G7]tou ao mor[C]tal.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

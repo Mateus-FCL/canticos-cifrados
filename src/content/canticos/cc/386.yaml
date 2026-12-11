@@ -1,5 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
-# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 386
 titulo: Ah! Se Eu Tivesse Mil Vozes
@@ -7,18 +6,22 @@ pessoas:
   - William E.Entzminger (1859-1930)
   - William F.Sherwin (1826-1883)
 versoes:
-  - chordpro: |-
-      Ah se eu tivesse mil vozes, para o Brasil encher
-      Com os louvores de Cristo, que singular prazer!
-      Sua bondade infinita, Seu divinal amor;
-      Deslumbram-me sobremaneira, e infundem-me vivo ardor
-      Sua presença constante, firma-me o coração
-      Tira-me toda incerteza, guarda na provação
-      Sua bondade infinita, Seu divinal amor;
-      Deslumbram-me sobremaneira, e infundem-me vivo ardor
-      Desta nação brasileira, seja Jesus Senhor
-      Que este país tão querido, renda-se ao Salvador
-      Sua bondade infinita, Seu divinal amor;
-      Deslumbram-me sobremaneira, e infundem-me vivo ardor
+  - tom: D
+    chordpro: |-
+      [D]Ah! se eu [D/F#]tivesse mil [G]vo - [D]zes, Para o [Bm]Brasil en[A4]cher [A]
+      [D]Com os lou[D/F#]vores de [G]Cris-[D]to, [A4]Que singu[A]lar pra[D]zer!
+
+      {soc: Coro}
+      [Bm]Sua bondade in[F#m]fi[Bm]ni - [Em]ta, Seu di[A7]vinal a[D]mor [D/F#]
+      Des[G]lumbram-me sobre ma[D/A]nei - [G/B]ra
+      [D/A]E infundem-me [A7]vivo ar[D]dor.
+      {eoc}
+
+      [D]Sua pre[D/F#]sença cons[G]tan-[D]te, Firma-me o [Bm]cora[A4]ção, [A]
+      [D]Tira-me [D/F#]toda a in[G]cer[D]te - [A4]za, Guarda na [A]pro[D]vação.
+
+      [D]Desta na[D/F#]ção brasi[G]lei - [D]ra, Seja Je[Bm]sus, Se[A4]nhor; [A]
+      Que [D]este pa[D/F#]ís tão [G]que[D]ri - [A4]do, Renda-se ao [A]Salva[D]dor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

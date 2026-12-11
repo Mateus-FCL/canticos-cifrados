@@ -1,67 +1,69 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 526
 titulo: Grandioso És Tu
 versoes:
-  - chordpro: |-
+  - tom: Bb
+    chordpro: |-
       Senhor, meu Deus, quando eu, maravilhado,
       Contemplo a tua imensa criação,
-      A terra e o mar e o céu todo estrelado
-      Me vêm falar da tua perfeição.
+      A terra e o [Bb]mar e o céu todo es[Eb]trelado
+      Me vêm fa[F]lar da tua perfei[Bb]ção.
 
       {soc: Coro}
-      Então minh’alma canta a ti, Senhor:
-      - “Grandioso és Tu! - grandioso és Tu!”
-      Então minh’aima canta a ti, Senhor:
-      - “Grandioso és Tu! - grandioso és Tu!”
+      Então minh’[Bb]alma [Eb]canta a ti, Se[Bb]nhor:
+      - “Grandioso és [F]Tu! - grandioso és [Bb]Tu!”
+      Então minh’[Bb]aima [Eb]canta a ti, Se[Bb]nhor:
+      - “Grandioso és [Cm]Tu! - grandio[F]so és [Bb]Tu!”
       {eoc}
 
-      Quando as estrelas, tão de mim distantes,
-      Vejo a brilhar com vivido esplendor,
-      Relembro, oh! Deus, as glórias cintilantes
-      Que meu Jesus deixou, por meu amor!
+      Quando as es[Bb]trelas, tão de mim dis[Eb]tantes,
+      Vejo a bri[F]lhar com vivido esplen[Bb]dor,
+      Relembro, oh! [Bb]Deus, as glórias cinti[Eb]lantes
+      Que meu Je[F]sus deixou, por meu a[Bb]mor!
 
       {soc: Coro}
-      Então minh’alma canta a ti, Senhor:
-      - “Grandioso és Tu! - grandioso és Tu!”
-      Então minh’aima canta a ti, Senhor:
-      - “Grandioso és Tu! - grandioso és Tu!”
+      Então minh’[Bb]alma [Eb]canta a ti, Se[Bb]nhor:
+      - “Grandioso és [F]Tu! - grandioso és [Bb]Tu!”
+      Então minh’[Bb]aima [Eb]canta a ti, Se[Bb]nhor:
+      - “Grandioso és [Cm]Tu! - grandio[F]so és [Bb]Tu!”
       {eoc}
 
-      Olho as florestas murmurando ao vento
-      E, ao ver que Tu plantaste cada pé,
-      Recordo a cruz, o lenho tão cruento,
-      E no teu Filho afirmo a minha fé.
+      Olho as [Bb]florestas murmurando ao [Eb]vento
+      E, ao ver que [F]Tu plantaste cada [Bb]pé,
+      Recordo a [Bb]cruz, o lenho tão [Eb]cruento,
+      E no teu [F]Filho afirmo a mi[Bb]nha fé.
 
       {soc: Coro}
-      Então minh’alma canta a ti, Senhor:
-      - “Grandioso és Tu! - grandioso és Tu!”
-      Então minh’aima canta a ti, Senhor:
-      - “Grandioso és Tu! - grandioso és Tu!”
+      Então minh’[Bb]alma [Eb]canta a ti, Se[Bb]nhor:
+      - “Grandioso és [F]Tu! - grandioso és [Bb]Tu!”
+      Então minh’[Bb]aima [Eb]canta a ti, Se[Bb]nhor:
+      - “Grandioso és [Cm]Tu! - grandio[F]so és [Bb]Tu!”
       {eoc}
 
-      E quando penso que Tu não poupaste
-      Teu Filho amado por amor de mim,
-      Meu coração, que nele Tu ganhaste,
-      Transborda, oh! Pai, de amor que não tem fim!
+      E quando [Bb]penso que Tu não pou[Eb]paste
+      Teu Filho a[F]mado por amor de [Bb]mim,
+      Meu cora[Bb]ção, que nele Tu ga[Eb]nhaste,
+      Transborda, oh! [F]Pai, de amor que não tem [Bb]fim!
 
       {soc: Coro}
-      Então minh’alma canta a ti, Senhor:
-      - “Grandioso és Tu! - grandioso és Tu!”
-      Então minh’aima canta a ti, Senhor:
-      - “Grandioso és Tu! - grandioso és Tu!”
+      Então minh’[Bb]alma [Eb]canta a ti, Se[Bb]nhor:
+      - “Grandioso és [F]Tu! - grandioso és [Bb]Tu!”
+      Então minh’[Bb]aima [Eb]canta a ti, Se[Bb]nhor:
+      - “Grandioso és [Cm]Tu! - grandio[F]so és [Bb]Tu!”
       {eoc}
 
-      E quando Cristo, o amado meu, voltando,
-      Vier dos céus o povo seu buscar,
-      No lar eterno quero, jubilando,
-      A tua santa face contemplar.
+      E quando [Bb]Cristo, o amado meu, vol[Eb]tando,
+      Vier dos [F]céus o povo seu bus[Bb]car,
+      No lar e[Bb]terno quero, jubi[Eb]lando,
+      A tua [F]santa face contem[Bb]plar.
 
       {soc: Coro}
-      Então minh’alma canta a ti, Senhor:
-      - “Grandioso és Tu! - grandioso és Tu!”
-      Então minh’aima canta a ti, Senhor:
-      - “Grandioso és Tu! - grandioso és Tu!”
+      Então minh’[Bb]alma [Eb]canta a ti, Se[Bb]nhor:
+      - “Grandioso és [F]Tu! - grandioso és [Bb]Tu!”
+      Então minh’[Bb]aima [Eb]canta a ti, Se[Bb]nhor:
+      - “Grandioso és [Cm]Tu! - grandio[F]so és [Bb]Tu!”
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

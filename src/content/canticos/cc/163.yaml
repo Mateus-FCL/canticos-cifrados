@@ -1,34 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 163
 titulo: Desejos
 versoes:
-  - chordpro: |-
-      Eu conhecer desejo
-      O amor do meu Jesus,
-      A glória sempiterna
-      Do reino do meu Deus.
-      Eu aprender desejo
-      A santa e boa lei,
-      Cumprir o seu mandato,
-      Com toda a sua grei.
+  - tom: D
+    chordpro: |-
+      [D]Eu co[A7]nhe - [Bm]cer [A/C#]de - [D]sejo,
+      [G]O a[D]mor [F#m]do [Bm]meu [A7]Je-[D]sus,
+      A [F#]glória [Bm]sem[G]pi - [F#]ter - [Bm]na,
+      [F#]Do [Bm]reino [E7]do meu [A7]Deus.
+      [A7]Eu [D]a - [A7]pren - [D]der [A7]de - [G]se - [F#m] - [Em]jo,
+      [F#]A [Bm]santa [G]e [D]bo - [A7]a [D]lei,
+      [A7]Cum[D]prir [A7]o [Bm]seu [F#m]man - [Em]da - [A7]to,
+      [D]Com [F#m]toda [Bm]a [Em]su - [A7]a [D]grei.
 
-      Reproduzir almejo
-      A vida de Jesus;
-      Ser manso, ser humilde,
-      Também servir a Deus;
-      Eu aprender almejo
-      Com Jesus Cristo a orar,
-      Sozinho na montanha
-      Com o Senhor falar.
+      [D]Repro[A7]du - [Bm]zir [A/C#]al - [D]mejo,
+      [G]A [D]vi - [F#m]da [Bm]de [A7]Je - [D]sus;
+      Ser [F#]manso, [Bm]ser [G]hu-[F#]mil - [Bm]de,
+      [F#]Tam-[Bm]bém ser[E7]vir a [A7]Deus;
+      [A7]Eu [D]a-[A7]pren-[D]der [A7]al - [G]me - [F#m] - [Em]jo,
+      [F#]Com [Bm]Je-[G]sus [D]Cristo [A7]o-[D]rar,
+      [A7]So-[D]zi - [A7]nho [Bm]na [F#m]mon - [Em]ta - [A7]nha
+      [D]Com [F#m]o [Bm]Se-[Em]nhor [A7]fa-[D]lar.
 
-      Amar eternamente
-      Desejo a Ti, Jesus;
-      Pois Tu por mim sofreste
-      A maldição da cruz.
-      Ó Salvador, concede
-      Que alcance teu amor;
-      A mim, ovelha tua,
-      Contempla com favor!
+      [D]Amar [A7]e - [Bm]ter - [A/C#]na - [D]mente,
+      [G]De - [D]sejo [F#m]a - [Bm]ti, [A7]Je-[D]sus;
+      Pois [F#]tu por [Bm]mim [G]so - [F#]fres-[Bm]te,
+      [F#]A [Bm]maldi[E7]ção da [A7]cruz.
+      [A7]Ó [D]Sal - [A7]va - [D]dor, [A7]con-[G]ce - [F#m] - [Em]de,
+      [F#]Que [Bm]alcan-[G]ce [D]teu [A7]a-[D]mor;
+      [A7]A [D]mim, [A7]o - [Bm]ve - [F#m]lha [Em]tu - [A7]a,
+      [D]Con-[F#m]tem - [Bm]pla [Em]com [A7]fa - [D]vor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

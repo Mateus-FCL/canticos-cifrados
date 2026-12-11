@@ -1,25 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 299
 titulo: Onde Quer que Seja
 versoes:
-  - chordpro: |-
-      Onde quer que seja, com Jesus irei;
-      Ele é meu bendito Salvador e Rei.
-      Seja para a guerra, para batalhar,
-      Seja pra a campina para semear.
+  - tom: D
+    chordpro: |-
+      [D]Onde [G]quer que [D]seja, com Je[Bm]sus [A]i - [D]rei;
+      [A7]Ele é meu bendito Salva[D]dor [A7]e [D]Rei.
+      [D]Seja [G]para a [D]guerra, para [Bm]ba - [A]ta-[D]lhar,
+      [D/F#]Seja pra cam[G]pina para [D/A]se - [A]me - [D]ar.
 
-      Onde quer, onde quer que Deus me mandar.
-      Perto do meu Salvador eu quero andar.
+      {soc: Coro}
+      [A7]Onde quer, [D]onde quer, [Bm]Que Deus [E7]me man[A]dar,
+      [D]Perto do meu [G]Salvador, Eu [D/A]quero [A]an-[D]dar.
+      {eoc}
 
-      Onde quer que seja, seguirei Jesus,
-      Diz o coração que vive em sua luz;
-      Perto dele sempre bem seguro vou,
-      Onde quer que seja, pois, contente estou.
+      [D]Onde [G]quer que [D]seja, segui[Bm]rei [A]Je-[D]sus,
+      [A7]Diz o coração que vive em [D]su - [A7]a [D]luz;
+      [D]Perto [G]dele [D]sempre bem se[Bm]gu - [A]ro [D]vou,
+      [D/F#]Onde quer que [G]seja, pois, con[D/A]tente [A]es-[D]tou.
 
-      Seja, pois, para onde quer que me levar,
-      Acharei com ele ali meu doce lar.
-      Onde quer que seja, sempre cantarei:
-      'Tu, Senhor, comigo estás, não temerei.'
+      [D]Seja, [G]pois, para [D]onde quer que [Bm]me [A]le-[D]var,
+      [A7]Acharei com Ele ali meu [D]do-[A7]ce [D]lar.
+      [D]Onde [G]quer que [D]seja, sempre [Bm]can - [A]ta - [D]rei;
+      “[D/F#]Tu, Senhor, co[G]migo estás, não [D/A]te - [A]me-[D]rei.”
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

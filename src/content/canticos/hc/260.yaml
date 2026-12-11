@@ -1,37 +1,39 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 260
 titulo: Avante com o Nosso Capitão
 versoes:
-  - chordpro: |-
-      Irmãos avante, avante com nosso Capitão,
-      Seremos triunfantes, não lutareis em vão!
-      Vitória esperamos, vitória Deus dará,
-      Se firmes pelejarmos, sim, contra Goliá.
+  - tom: G
+    chordpro: |-
+      Ir[G]mãos avante, avante com nosso Capi[D]tão,
+      Se[D]remos triunfantes, não lutareis em [G]vão!
+      Vi[G]tória [E]espe[Am]ramos, vi[D]tória Deus da[G]rá,
+      Se [B]firmes pelejarmos, sim, contra Go[D]liá.
 
       {soc: Coro}
-      Avante, avante, as trevas dissipai
-      com o supremo Capitão, avante! Vitória alcançai!
+      A[G]vante, a[D]vante, as trevas dissi[G]pai
+      com [E]o supremo Ca[D]pi[G]tão, a[C]vante! Vitó[D]ria alcan[G]çai!
       {eoc}
 
-      Lugares deleitosos, a sorte nos tocou;
-      De jugos tão penosos Jesus nos libertou;
-      Herança foi-nos dada, herança de valor;
-      No Céu é conservada por Deus, meu Salvador.
+      Lu[G]gares deleitosos, a sorte nos to[D]cou;
+      De [D]jugos tão penosos Jesus nos liber[G]tou;
+      He[G]rança [E]foi-nos [Am]dada, he[D]rança de va[G]lor;
+      No [B]Céu é conservada por Deus, meu Salva[D]dor.
 
       {soc: Coro}
-      Avante, avante, as trevas dissipai
-      com o supremo Capitão, avante! Vitória alcançai!
+      A[G]vante, a[D]vante, as trevas dissi[G]pai
+      com [E]o supremo Ca[D]pi[G]tão, a[C]vante! Vitó[D]ria alcan[G]çai!
       {eoc}
 
-      Com nosso Comandante, avante, pelejai;
-      Alegres, exultantes, por Cristo avançai,
-      Já temos a Espada, não temos que temer,
-      A Bíblia Sagrada p'ra todo mal vencer
+      Com [G]nosso Comandante, avante, pele[D]jai;
+      A[D]legres, exultantes, por Cristo avan[G]çai,
+      Já [G]temos [E]a [Am]Espada, não [D]temos que te[G]mer,
+      A [B]Bíblia Sagrada p'ra todo mal ven[D]cer
 
       {soc: Coro}
-      Avante, avante, as trevas dissipai
-      com o supremo Capitão, avante! Vitória alcançai!
+      A[G]vante, a[D]vante, as trevas dissi[G]pai
+      com [E]o supremo Ca[D]pi[G]tão, a[C]vante! Vitó[D]ria alcan[G]çai!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,22 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 425
 titulo: Luz Após Trevas
 versoes:
-  - chordpro: |-
-      Luz após trevas, glória após luz
-      Ganho após perda, trono após cruz,
-      Paz após luta, fruta após flor,
-      Riso após pranto, gozo após dor.
+  - tom: D
+    chordpro: |-
+      [D]Luz a[A7]pós [D]trevas, [B7]glória após [Em]luz,
+      [Gm6/Bb]Ganho após [A7]perda, trono após [D]cruz,
+      [D]Paz a[A7]pós [D]lu[D/F#]ta, [G] fruto a[A7]pós [D]flor, [D/F#]
+      [G]Riso após [D/A]pranto, [A7]gozo após [D]dor.
 
-      Crente após ímpio, justo após réu,
-      Graça após ira, vista após véu,
-      Sol após chuva, mel após sal,
-      Lar após lida, bem após mal.
+      [D]Crente a[A7]pós [D]ímpio, [B7]justo após [Em]réu,
+      [Gm6/Bb]Graça após [A7]ira, vista após [D]véu,
+      [D]Sol a[A7]pós [D]chu[D/F#]va, [G] mel a[A7]pós [D]sal, [D/F#]
+      [G]Lar após [D/A]lida, [A7]bem após [D]mal.
 
-      Perto após longe, Cristo após eu,
-      Vida após tumba, terra ante o céu;
-      Glória, paz, vida, fé, trono e luz,
-      Tudo isso eu tenho, crendo em Jesus.
+      [D]Perto a[A7]pós [D]longe, [B7]Cristo após [Em]eu,
+      [Gm6/Bb]Vida após [A7]tumba, terra ante o [D]céu,
+      [D]Glória, [A7]paz, [D]vi[D/F#]da, [G] fé, tro[A7]no e [D]luz, [D/F#]
+      [G]Tudo isso eu [D/A]tenho, [A7]crendo em Je[D]sus.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,38 +1,42 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 255
 titulo: Qual É Teu Refúgio
 versoes:
-  - chordpro: |-
-      Amigo, qual é teu refúgio
-      E qual teu destino real?
-      Por que trabalhar por tesouros
-      Que tens de deixar afinal?
-      Oh, cuida do bem da tua alma
-      Que eterna permanecerá,
-      E tem mais valor que este mundo.
-      Só Cristo a salvar poderá.
+  - tom: A
+    chordpro: |-
+      [A]Amigo, qual [D]é teu re[A]fúgio,
+      E [E7]qual teu destino re[A]al?
+      Por [A]que traba[D]lhar por te[A]souros,
+      Que [E7]tens de deixar afi[A]nal?
+      Oh! [E7]cuida do bem da tua [A]alma,
+      Que e[F#m]terna [B7]permane[E7]cerá,
+      E [A]tem mais va[D]lor que este [A]mundo,
+      Só [E7]Cristo a salvar pode[A]rá.
 
-      De nada aproveita este mundo ganhar,
-      Se em troca tua alma tu tens de entregar.
-      Se em troca tua alma tu tens de entregar.
+      {soc: Coro}
+      De [E7]nada apro[A]veita este [E7]mundo ga[A]nhar
+      Se em [D]troca tua [D#°]alma tu [A/E]tens de entre[A]gar!
+      Se em [E]troca tua [E/D]alma tu [E7]tens de entre[A]gar!
+      {eoc}
 
-      Amigo, teu Mestre te chama.
-      Com grande paciência e amor;
-      Oh, vem aceitar sua graça,
-      Oferta do teu Benfeitor!
-      Medita na cruz do Calvário;
-      Oh, pensa no que ele sofreu!
-      Sim, vem com arrependimento,
-      E aceita essa oferta do céu!
+      [A]Amigo, teu [D]Mestre te [A]chama,
+      Com [E7]grande paciência e a[A]mor,
+      Oh! [A]vem acei[D]tar sua [A]graça,
+      O[E7]ferta do teu Benfei[A]tor.
+      Me[E7]dita na cruz do Cal[A]vário;
+      Oh! [F#m]pensa no [B7]que Ele so[E7]freu!
+      Sim, [A]vem com arre[D]pendi[A]mento,
+      E a[E7]ceita essa oferta do [A]céu!
 
-      Amigo, eis que o tempo se passa;
-      Aceita de Deus o perdão;
-      A graça da misericórdia
-      Opera real salvação.
-      Depressa, depressa decide,
-      Despreza este mundo falaz,
-      Contente, submisso, te entrega
-      A quem te dá vida de paz!
+      [A]Amigo, eis que o [D]tempo se [A]passa,
+      A[E7]ceita de Deus o per[A]dão;
+      A [A]graça da [D]miseri[A]córdia
+      O[E7]pera real salva[A]ção.
+      De[E7]pressa, depressa de[A]cide,
+      Des[F#m]preza este [B7]mundo fa[E7]laz,
+      Con[A]tente, sub[D]misso te en[A]trega
+      A [E7]quem te dá vida de [A]paz.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

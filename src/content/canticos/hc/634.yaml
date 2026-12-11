@@ -1,39 +1,41 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 634
 titulo: Oração pela Pátria
 versoes:
-  - chordpro: |-
-      Minha Pátria para Cristo!
-      - Eis a minha petição.
-      - Minha Pátria tão querida,
-      Eu te dei meu coração.
-      Lar prezado, lar formoso,
-      É por ti o meu amor.
-      Que o meu Deus de excelsa graça
-      Te dispense seu favor!
+  - tom: Ab
+    chordpro: |-
+      Minha [Ab]Pátria para [Bbm]Cristo!
+      - Eis a [Eb]minha peti[Ab]ção.
+      - Minha [Ab]Pátria tão que[Db]rida,
+      Eu te [Bb]dei meu cora[Eb]ção.
+      Lar pre[Ab]zado, lar for[Eb]moso,
+      É [Eb]por ti o meu a[Ab]mor.
+      Que o meu [Ab]Deus de excelsa [Db]graça
+      Te dis[Eb]pense seu fa[Ab]vor!
 
       {soc: Coro}
-      Salve Deus a minha Pátria,
-      Minha Pátria varonil!
-      Salve Deus a minha terra,
-      Esta terra do Brasil!
+      Salve [Eb]Deus a minha [Ab]Pátria,
+      Minha Pá[Ab]tria varo[Db]nil!
+      Salve [Bbm]Deus a minha [Ab]terra,
+      Esta [Db]terra [Eb]do Bra[Ab]sil!
       {eoc}
 
-      Quero, pois, com alegria,
-      Ver feliz a mãe gentil,
-      Por vencer o Evangelho
-      Nesta terra do Brasil.
-      Brava gente brasileira.
-      Longe vá temor servil;
-      Ou ficar a Pátria salva,
-      Ou morrer pelo Brasil.
+      Quero, [Ab]pois, com ale[Bbm]gria,
+      Ver fe[Eb]liz a mãe gen[Ab]til,
+      Por ven[Ab]cer o Evan[Db]gelho
+      Nesta [Bb]terra do Bra[Eb]sil.
+      Brava [Ab]gente brasi[Eb]leira.
+      Longe [Eb]vá temor ser[Ab]vil;
+      Ou fi[Ab]car a Pátria [Db]salva,
+      Ou mor[Eb]rer pelo Bra[Ab]sil.
 
       {soc: Coro}
-      Salve Deus a minha Pátria,
-      Minha Pátria varonil!
-      Salve Deus a minha terra,
-      Esta terra do Brasil!
+      Salve [Eb]Deus a minha [Ab]Pátria,
+      Minha Pá[Ab]tria varo[Db]nil!
+      Salve [Bbm]Deus a minha [Ab]terra,
+      Esta [Db]terra [Eb]do Bra[Ab]sil!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

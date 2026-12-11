@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 75
 titulo: Em Jesus Tens a Palma da Vitória
 versoes:
-  - chordpro: |-
-      Tentado, não cedas, ceder é pecar,
-      Melhor e mais nobre, será triunfar,
-      Coragem, ó crente, domina o teu mal.
-      Deus pode livrar-te de queda fatal.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Tentado, não [F]cedas, [Gm]ceder é pe[D]car,
+      [Eb]Melhor e mais [Bb]nobre, se[F]rá triun[Bb]far,
+      [Bb]Coragem, ó [F]cren[Gm]te, domina o teu [D]mal.
+      [Eb]Deus pode li[Bb]vrar-te [F]de queda fa[Bb]tal.
 
       {soc: Coro}
-      Em Jesus tens a palma
-      Da vitória, minh’alma;
-      E também doce calma
-      Pelo sangue da cruz!
+      [Bb]Em Jesus tens a palma
+      [F]Da vitória, mi[Bb]nh’alma;
+      [Eb]E também doce [Bb]calma
+      [Bb/F]Pelo [F]sangue da [Bb]cruz!
       {eoc}
 
-      Evita o pecado, procura agradar
-      A Deus, a quem deves no corpo exaltar;
-      Não manches teus lábios com impura voz;
-      Defende tua alma do vicio atroz.
+      [Bb]Evita o pe[F]cado, [Gm]procura agra[D]dar
+      [Eb]A Deus, a quem [Bb]deves [F]no corpo exal[Bb]tar;
+      [Bb]Não manches teus [F]lábios [Gm]com impura [D]voz;
+      [Eb]Defende [Bb]tua alma [F]do vicio a[Bb]troz.
 
       {soc: Coro}
-      Em Jesus tens a palma
-      Da vitória, minh’alma;
-      E também doce calma
-      Pelo sangue da cruz!
+      [Bb]Em Jesus tens a palma
+      [F]Da vitória, mi[Bb]nh’alma;
+      [Eb]E também doce [Bb]calma
+      [Bb/F]Pelo [F]sangue da [Bb]cruz!
       {eoc}
 
-      Sê manso e benigno, qual morto até.
-      Na rocha eterna, firma tua fé;
-      Veraz é teu dito: de Deus é teu ser?
-      T'espera a coroa, tu podes vencer.
+      [Bb]Sê manso e be[F]nigno, [Gm]qual morto a[D]té.
+      [Eb]Na rocha e[Bb]terna, [F]firma [Bb]tua fé;
+      [Bb]Veraz é teu [F]di[Gm]to: de Deus é teu [D]ser?
+      [Eb]T'espera a co[Bb]roa, [F]tu podes ven[Bb]cer.
 
       {soc: Coro}
-      Em Jesus tens a palma
-      Da vitória, minh’alma;
-      E também doce calma
-      Pelo sangue da cruz!
+      [Bb]Em Jesus tens a palma
+      [F]Da vitória, mi[Bb]nh’alma;
+      [Eb]E também doce [Bb]calma
+      [Bb/F]Pelo [F]sangue da [Bb]cruz!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

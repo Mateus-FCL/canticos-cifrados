@@ -1,38 +1,30 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 374
 titulo: Salvo
 versoes:
-  - chordpro: |-
-      Salvo por Jesus Cristo
-      Tenho perfeita paz;
-      A comunhão com Ele
-      Toda aflição desfaz.
-      Ele me deu certeza
-      Da minha salvação,
-      Que inefável graça,
-      Enche meu coração.
+  - tom: G
+    chordpro: |-
+      [G]Salvo por [C/D]Jesus [G]Cristo [Bm]tenho per[Em]feita [D4]paz; [D]
+      [G]A comu[D]nhão [D/C]com [G/B]E - [G7]le [Am/C] toda a[G/D]flição [D]des-[G]faz.
+      [D7]Ele me [Am]deu cer[D7]teza [A7]da minha salva[D7]ção,
+      [Am]Que ine[D7]fável [G]gozo, [D]enche meu [A7]cora[D]ção. [D7]
 
-      {c: Coro}
-      Salvo por Jesus Cristo tenho perfeita paz;
-      a comunhão com Ele toda aflição desfaz.
+      {soc: Coro}
+      [G]Salvo por [C/D]Jesus [G]Cristo [Bm]tenho per[Em]feita [D4]paz; [D]
+      [G]A comu[D]nhão [D/C]com
+      [G/B]E - [G7]le [Am/C] toda a[G/D]flição [D]des-[G]faz.
+      {eoc}
 
-      Cristo é a minha vida,
-      Fonte de doce amor;
-      Ele me tira a mágoa,
-      Todo o pesar e a dor.
-      E se sofrer a prova,
-      Mui fácil me será;
-      Quando verter o pranto,
-      Logo Ele o enxugará.
+      [G]Cristo é a [C/D]minha [G]vida, [Bm]fonte de [Em]doce a[D4]mor; [D]
+      [G]Ele me [D]tira [D/C]a [G/B]má-[G7]goa, [Am/C] todo o pe[G/D]sar [D]e a [G]dor.
+      [D7]E se so[Am]frer a [D7]prova, [A7]mui fácil me se[D7]rá;
+      [Am]Quando ver[D7]ter o [G]pranto, [D]logo Ele o enxu[A7]ga[D]rá. [D7]
 
-      E passarei a noite com Ele,
-      Sem temor,
-      Té que amanheça o dia
-      De perenal fulgor.
-      Magnificente e santo
-      Vê-lo-ei a me fitar,
-      E na mansão de glória
-      Vou com Jesus reinar!
+      [G]E passa[C/D]rei a [G]noite [Bm]com Ele, [Em]sem te[D4]mor, [D]
+      [G]Té que ama[D]nheça [D/C]o [G/B]di - [G7]a [Am/C] de pe[G/D]renal [D]ful-[G]gor.
+      [D7]Magnifi[Am]cente e [D7]santo [A7]vê-lo-ei a me fi[D7]tar,
+      [Am]E na man[D7]são de [G]glória [D]vou com Je[A7]sus rei[D]nar! [D7]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

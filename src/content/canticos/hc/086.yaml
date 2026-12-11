@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 86
 titulo: Satisfeito com Cristo
 versoes:
-  - chordpro: |-
-      Oh! 'stou satisfeito com Cristo,
-      Porque Ele minh’alma salvou;
-      E sobre o madeiro, sofrendo,
-      O Seu grande amor revelou.
+  - tom: G
+    chordpro: |-
+      Oh! 's[G]tou satisfeito com [C]Cristo,
+      Por[D]que Ele minh’alma sal[G]vou;
+      E [G]sobre o madeiro, so[C]frendo,
+      O [D]Seu grande amor reve[G]lou.
 
       {soc: Coro}
-      Oh! 'stou satisfeito com Cristo,
-      Confesso-O por meu Salvador:
-      Embora de nada ser digno,
-      Desfruto do Seu grande amor.
+      Oh! 's[G]tou satisfeito com [C]Cristo,
+      Con[G]fesso-O por meu Salva[D]dor:
+      Embo[G]ra de nada ser [C]digno,
+      Des[D]fruto do Seu grande a[G]mor.
       {eoc}
 
-      Oh! 'stou satisfeito com Cristo,
-      De triste, tornei-me feliz,
-      Ouvindo o Seu santo Evangelho,
-      E crendo no que Ele me diz.
+      Oh! 's[G]tou satisfeito com [C]Cristo,
+      De [D]triste, tornei-me fe[G]liz,
+      Ou[G]vindo o Seu santo Evan[C]gelho,
+      E [D]crendo no que Ele me [G]diz.
 
       {soc: Coro}
-      Oh! 'stou satisfeito com Cristo,
-      Confesso-O por meu Salvador:
-      Embora de nada ser digno,
-      Desfruto do Seu grande amor.
+      Oh! 's[G]tou satisfeito com [C]Cristo,
+      Con[G]fesso-O por meu Salva[D]dor:
+      Embo[G]ra de nada ser [C]digno,
+      Des[D]fruto do Seu grande a[G]mor.
       {eoc}
 
-      Oh! 'stou satisfeito com Cristo,
-      E sei que vai logo voltar;
-      Virá com poder glorioso,
-      A fim de Seu povo levar.
+      Oh! 's[G]tou satisfeito com [C]Cristo,
+      E [D]sei que vai logo vol[G]tar;
+      Vi[G]rá com poder glo[C]rioso,
+      A [D]fim de Seu povo le[G]var.
 
       {soc: Coro}
-      Oh! 'stou satisfeito com Cristo,
-      Confesso-O por meu Salvador:
-      Embora de nada ser digno,
-      Desfruto do Seu grande amor.
+      Oh! 's[G]tou satisfeito com [C]Cristo,
+      Con[G]fesso-O por meu Salva[D]dor:
+      Embo[G]ra de nada ser [C]digno,
+      Des[D]fruto do Seu grande a[G]mor.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

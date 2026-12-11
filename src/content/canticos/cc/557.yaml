@@ -1,19 +1,21 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 557
 titulo: O Anoitecer
 versoes:
-  - chordpro: |-
-      Vai fugindo o dia, breve a noite vem,
-      Vespertina estrela já se avista além.
+  - tom: C
+    chordpro: |-
+      [C]Vai fu[G]gindo o [C]dia, [C/E]Breve a noite [G/D]vem, [G]
+      [C]Vesper[G]tina es[C]tre - [Am]la [Dm]Já se a[G]vista a[C]lém.
 
-      Ao que mui cansado na tristeza jaz,
-      Dá, Jesus bendito, teu descanso e paz.
+      [C]Ao que [G]mui can[C]sado, [C/E]Na tristeza [G/D]jaz, [G]
+      [C]Dá, Je[G]sus ben[C]di - [Am]to, [Dm]Teu des[G]canso e [C]paz.
 
-      Noite de sossego vimos te pedir;
-      Que por ti guardados, vamos nós dormir.
+      [C]Noite [G]de sos[C]sego, [C/E]Vimos te pe[G/D]dir; [G]
+      [C]Que por [G]ti guar[C]da - [Am]dos, [Dm]Vamos [G]nós dor[C]mir.
 
-      Quando despertarmos, seja, bom Senhor,
-      Para te servirmos com maior vigor.
+      [C]Quando [G]desper[C]tarmos, [C/E]Seja, bom Se[G/D]nhor, [G]
+      [C]Para [G]te ser[C]vir-[Am]mos, [Dm]Com mai[G]or vi[C]gor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

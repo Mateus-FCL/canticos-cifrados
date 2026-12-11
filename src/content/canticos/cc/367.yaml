@@ -1,5 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
-# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 367
 titulo: Firme na Rocha
@@ -7,25 +6,29 @@ pessoas:
   - William James Kirkpatrick (1838-1921)
   - Priscilla Jane Owens (1829-1899)
 versoes:
-  - chordpro: |-
-      Que alicerce tendes prá construir? uma casa firme prá resistir;
-      Grande tempestade que há de chegar.
-      E a instável casa há de derrubar?
-      Nossa morada na Rocha está, Firme e segura ela ficará;
-      Quando o temporal contra ela der,
-      Há de resistir todo o seu poder!
-      Como faz a areia na fundação, fazem nossas obras na salvação;
-      Pois alguém que só em si mesmo crê,
-      No Senhor Jesus ainda não tem fé.
-      Nossa morada na Rocha está, Firme e segura ela ficará;
-      Quando o temporal contra ela der,
-      Há de resistir todo o seu poder!
-      Os cristãos porém que deveram crêem,
-      Pelas obras mostram a fé que tem;
-      Sua fé firmada no Salvador.
-      Na maior procela, ei-los sem temor
-      Nossa morada na Rocha está, Firme e segura ela ficará;
-      Quando o temporal contra ela der,
-      Há de resistir todo o seu poder!
+  - tom: F
+    chordpro: |-
+      [F]Que alicerce [F/A]tendes [Bb]pra cons-[Bb/C]tru-[C7]ir [F]
+      Uma [C]casa firme pra [G7]resis[C]tir
+      [C/Bb]Grande tem[F/A]pestade [C7/G]que há de [C7]che[F]gar
+      E a ins[F7]tável [Bb]casa [Bbm]há de [F/C]der - [C]ru - [F]bar?
+
+      {soc: Coro}
+      [F]Nossa mo[F/C]rada na [Bb/D]Rocha [C/E]es - [F]tá,
+      [F]Firme e se[F/A]gura ela [Bb]fica[C]rá;
+      [F]Quando o tem[C7]poral [F]contra e - [Eb/G]la [F/A]der [Bb]
+      [Bb/C]Há de resis[F]tir [Bb]todo o [F/A]seu [C7/G]po - [F]der.
+      {eoc}
+
+      [F]Como faz a [F/A]areia [Bb]na fun - [Bb/C]da-[C7]ção, [F]
+      Fazem [C]nossas obras na [G7]salva[C]ção;
+      [C/Bb]Pois al[F/A]guém que só em [C7/G]si mesmo [C7]crê [F]
+      No Se[F7]nhor Je[Bb]sus in[Bbm]da não [F/C]tem [C]fé. [F]
+
+      [F]Os cristãos, po[F/A]rém, que [Bb]deve - ras [Bb/C]crê[C7]em, [F]
+      Pelas [C]obras mostram a [G7]fé que [C]têm;
+      [C/Bb]Sua [F/A] fé fir[C7/G]mada no Salva[C7]dor, [F]
+      Na mai[F7]or pro[Bb]cela, [Bbm]ei-los [F/C]sem [C]te-[F]mor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

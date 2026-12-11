@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 403
 titulo: Eu Alegre Vou
@@ -6,31 +6,26 @@ pessoas:
   - Winfield S.Weeden (1847-1908)
   - Judson W.V.Venter (1855-1939)
 versoes:
-  - chordpro: |-
-      Perdido andei na escuridão,
-      mas Cristo me encontrou,
-      E com a luz do Seu amor
-      as trevas dissipou.
+  - tom: D
+    chordpro: |-
+      [D]Perdido, andei, na escuridão, Mas, Cristo me [A7]encon[D]trou,
+      E [G]com a luz do [D]seu amor, As [A]trevas [E7]dissi[A]pou.
 
-      {c: Coro}
-      Eu alegre vou na Sua luz,
-      pois Jesus agora me conduz;
-      Desde que me achou, da morte me livrou.
-      Ando sempre alegre Cristo me salvou!
+      {soc: Coro}
+      [D]Eu a[D#°]legre [Em]vou na sua luz,
+      [A7]Pois Jesus a[D]gora me conduz
+      [D]Desde que me a[D/F#]chou da [A/E]morte me li[A]vrou; [A/G]
+      [D/F#]Ando [G]sempre a[D/A]legre, Cristo [A4]me [A]sal-[D]vou!
+      {eoc}
 
-      No caso de se escurecer
-      de nuvens todo o céu,
-      Jesus bendito Salvador,
-      é luz que rasga o véu.
+      [D]No caso de se escurecer, De nuvens [A7]todo o [D]céu,
+      Je[G]sus, bendito [D]Salvador, É [A]luz que [E7]rasga o [A]véu!
 
-      Andando estou na luz de Deus,
-      que doce comunhão,
-      Prossigo sempre com vigor,
-      deixando o mundo vão.
+      [D]Andando estou na luz de Deus, Que doce [A7]comu[D]nhão!
+      Pros[G]sigo sempre [D]com vigor, Dei[A]xando o [E7]mundo [A]vão.
 
-      Lá face a face então
-      verei Jesus o Salvador,
-      O qual a Sua vida deu,
-      por mim vil pecador.
+      [D]Lá face a face então verei, Jesus, o [A7]Salva[D]dor,
+      O [G]qual a sua [D]vida deu, Por [A]mim, vil [E7]peca[A]dor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

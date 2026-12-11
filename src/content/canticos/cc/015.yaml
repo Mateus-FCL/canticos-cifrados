@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 15
 titulo: Exultação
@@ -6,26 +6,29 @@ pessoas:
   - Fanny Jane Crosby (1820-1915)
   - William Howard Doane (1832-1915)
 versoes:
-  - chordpro: |-
-      A Deus demos glória, com grande fervor;
-      Seu Filho bendito por nós todos deu,
-      A graça concede ao mais vil pecador,
-      Abrindo-lhe a porta de entrada no céu.
+  - tom: G
+    chordpro: |-
+      [G]A Deus [D7]demos [G]glória, com [D7]grande fer[G]vor;
+      [G7]Seu [C]Filho ben[G/B]dito por [A7/C#]nós todos [D7]deu;
+      A [G]gra[D7]ça con[G]cede ao mais [D7]vil peca[G]dor,
+      A[C/G]brindo-lhe a [G]porta de en[D7]trada no [G]céu.
 
-      {c: Coro}
-      Exultai! Exultai! vinde todos louvar
-      A Jesus, Salvador, A Jesus, Redentor;
-      A Deus demos glória, porquanto no céu,
-      Seu Filho bendito, por nós todos deu.
+      {soc: Coro}
+      Exul[G]tai! [D7]Exul[G]tai! [Em]Vinde [A7]todos lou[D7]var
+      A [Am]Jesus Salva[D7]dor, a [D5+]Jesus Reden[G]tor;
+      A [G]Deus [D7]demos [G]glória, por[D7]quanto do [G]céu,
+      Seu [C/G]Filho ben[G]dito por [D7]nós todos [G]deu.
+      {eoc}
 
-      Oh! graça real, foi assim que Jesus,
-      Morrendo, seu sangue por nós derramou!
-      Herança nos céus, com os santos em luz,
-      Comprou-nos Jesus, pois o preço pagou.
+      Oh! [G]gra[D7]ça [G]real, foi as[D7]sim que Je[G]sus,
+      [G7]Mor[C]rendo, seu [G/B]sangue por [A7/C#]nós derra[D7]mou!
+      He[G]ran[D7]ça nos [G]céus, com os [D7]santos em [G]luz,
+      [C/G]Comprou-nos Je[G]sus, pois o [D7]preço pa[G]gou.
 
-      A crer nos convida tal rasgo de amor,
-      Nos merecimentos do Filho de Deus;
-      E quem, pois, confia no seu Salvador,
-      Vai vê-lo sentado na glória dos céus.
+      A [G]crer [D7]nos con[G]vida tal [D7]rasgo de a[G]mor,
+      [G7]Nos [C]mereci[G/B]mentos do [A7/C#]Filho de [D7]Deus;
+      E [G]quem, [D7]pois, con[G]fia no [D7]seu Salva[G]dor,
+      Vai [C/G]vê-lo sen[G]tado na [D7]glória dos [G]céus.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

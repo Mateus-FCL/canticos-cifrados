@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 445
 titulo: Resgatado Com O Sangue de Cristo
 versoes:
-  - chordpro: |-
-      Com ouro e prata não fui resgatado,
-      Tesouro terrestre, jamais me livrou;
-      O preço foi o sangue de Cristo, manado
-      Na cruz do Calvário onde a vida raiou!
+  - tom: C
+    chordpro: |-
+      Com [C]ouro e prata não [G]fui resgatado,
+      Te[G]souro ter[C]restre, jamais [G]me li[C]vrou;
+      O [C]preço foi o sangue de [F]Cristo, ma[C]nado
+      Na [D]cruz do Calvário onde a vida [G]raiou!
 
       {soc: Coro}
-      Por prata e ouro não fui remido,
+      Por prata e [C]ouro não fui re[Dm]mido,
       Nem por tesouro de mui valor,
-      Mas pelo sangue que foi vertido
-      Por Jesus, meu Salvador!
+      Mas pelo [C]sangue que foi ver[F]tido
+      Por Je[G]sus, meu Salva[C]dor!
       {eoc}
 
-      O ouro e a prata valor, oh! não tinham
-      Pra satisfazer a justiça de Deus.
-      Mas Cristo pagou toda a dívida minha;
-      Encheu-me de amor e de paz lá do céu.
+      O [C]ouro e a prata va[G]lor, oh! não tinham
+      Pra [G]satisfa[C]zer a justi[G]ça de [C]Deus.
+      Mas [C]Cristo pagou toda [F]a dívida [C]minha;
+      En[D]cheu-me de amor e de paz lá do [G]céu.
 
       {soc: Coro}
-      Por prata e ouro não fui remido,
+      Por prata e [C]ouro não fui re[Dm]mido,
       Nem por tesouro de mui valor,
-      Mas pelo sangue que foi vertido
-      Por Jesus, meu Salvador!
+      Mas pelo [C]sangue que foi ver[F]tido
+      Por Je[G]sus, meu Salva[C]dor!
       {eoc}
 
-      Por ouro e por prata não pude chegar-me
-      Diante de Deus e o perdão obter;
-      Pio sangue de Cristo, eu pude lançar-me
-      Na graça divina e o favor receber.
+      Por [C]ouro e por prata não [G]pude chegar-me
+      [G]Diante de [C]Deus e o perdão [G]ob[C]ter;
+      Pio [C]sangue de Cristo, eu [F]pude lan[C]çar-me
+      Na [D]graça divina e o favor rece[G]ber.
 
       {soc: Coro}
-      Por prata e ouro não fui remido,
+      Por prata e [C]ouro não fui re[Dm]mido,
       Nem por tesouro de mui valor,
-      Mas pelo sangue que foi vertido
-      Por Jesus, meu Salvador!
+      Mas pelo [C]sangue que foi ver[F]tido
+      Por Je[G]sus, meu Salva[C]dor!
       {eoc}
 
-      Por ouro e por prata não fui redimido;
-      A entrada do céu não se pode comprar;
-      Mas, só pelo sangue de Cristo vertido
-      Na cruz, poderemos a glória alcançar.
+      Por [C]ouro e por prata não [G]fui redimido;
+      A en[G]trada do [C]céu não se po[G]de com[C]prar;
+      Mas, [C]só pelo sangue de [F]Cristo ver[C]tido
+      Na [D]cruz, poderemos a glória alcan[G]çar.
 
       {soc: Coro}
-      Por prata e ouro não fui remido,
+      Por prata e [C]ouro não fui re[Dm]mido,
       Nem por tesouro de mui valor,
-      Mas pelo sangue que foi vertido
-      Por Jesus, meu Salvador!
+      Mas pelo [C]sangue que foi ver[F]tido
+      Por Je[G]sus, meu Salva[C]dor!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

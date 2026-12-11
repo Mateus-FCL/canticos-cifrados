@@ -1,31 +1,33 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 66
 titulo: Pronto a Salvar
 versoes:
-  - chordpro: |-
-      Todo o que crê no Filho de Deus,
-      Que, p'ra nos remir, desceu dos céus;
-      Todo o que, contrito, a Deus se chegar,
-      Jesus está pronto, agora, a salvar.
+  - tom: A
+    chordpro: |-
+      Todo o que [A]crê no Filho de [E]Deus,
+      Que, p'ra nos re[E]mir, desceu dos [A]céus;
+      Todo o que, con[A]trito, a Deus se che[D]gar,
+      Jesus está [A/E]pronto, a[E]gora, a sal[A]var.
 
       {soc: Coro}
-      Sim, Jesus te chama, ó meu Irmão!
-      A ti Ele oferece pleno perdão;
-      Seu sangue verteu para te resgatar,
-      E Ele é quem quer e pode salvar.
+      Sim, [A]Jesus te chama, ó meu Ir[E]mão!
+      A ti Ele o[E]ferece pleno per[A]dão;
+      Seu sangue ver[A]teu para te resga[D]tar,
+      E Ele é quem [A/E]quer e [E]pode sal[A]var.
       {eoc}
 
-      Quem, arrependido, busca perdão,
-      Abrindo a Jesus o seu coração,
-      A paz hoje mesmo pode gozar,
-      Pois Ele está pronto, agora, a salvar.
+      Quem, arrependi[A]do, busca per[E]dão,
+      Abrindo a Je[E]sus o seu cora[A]ção,
+      A paz hoje [A]mesmo pode go[D]zar,
+      Pois Ele está [A/E]pronto, a[E]gora, a sal[A]var.
 
       {soc: Coro}
-      Sim, Jesus te chama, ó meu Irmão!
-      A ti Ele oferece pleno perdão;
-      Seu sangue verteu para te resgatar,
-      E Ele é quem quer e pode salvar.
+      Sim, [A]Jesus te chama, ó meu Ir[E]mão!
+      A ti Ele o[E]ferece pleno per[A]dão;
+      Seu sangue ver[A]teu para te resga[D]tar,
+      E Ele é quem [A/E]quer e [E]pode sal[A]var.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

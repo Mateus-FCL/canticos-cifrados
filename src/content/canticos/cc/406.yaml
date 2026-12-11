@@ -1,27 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 406
 titulo: Confiar em Cristo
 versoes:
-  - chordpro: |-
-      Que delícia é crer em Cristo,
-      Em seu nome confiar,
-      Aceitar os seus ensinos
-      E as promessas desfrutar!
+  - tom: G
+    chordpro: |-
+      [G]Que [G/B]delícia é [C]crer em [G]Cristo, Em seu [G/B]nome [Em]con-[A7]fi - [D]ar,
+      [G]A[G/B]ceitar os [C]seus en[G]sinos, E [G/B]as pro[C6]messas [G/D]des-[D]fru-[G]tar!
 
-      Cristo! Cristo! Já confio
-      Em teu nome, em teu poder;
-      Cristo! Cristo, Bem-amado!
-      Faze minha fé crescer.
+      {soc: Coro}
+      Cristo! Cristo! [D7]Já con[G]fi - [D]o
+      [G]Em teu [G/B]nome, em [Em]teu [A7]po-[D]der.
+      [G]Cristo! [G/B]Cristo, [C]Bem A[G]mado! [G/B]Faze [C6]minha [G/D]fé [D]cres-[G]cer.
+      {eoc}
 
-      Oh, que gozo é crer em Cristo,
-      Ter certeza de perdão!
-      Receber de Cristo mesmo
-      Vida, paz e salvação.
+      [G]Oh! que [G/B]gôzo é [C]crer em [G]Cristo, Ter cer[G/B]teza [Em]de [A7]per-[D]dão!
+      [G]Re[G/B]ceber de [C]Cristo [G]mesmo [G/B]Vida, [C6]paz e [G/D]sal-[D]va-[G]ção.
 
-      Bem feliz eu sou em Cristo,
-      Sempre dele quero ser;
-      Quero agora, mui submisso,
-      Sempre a ele obedecer.
+      [G]Bem [G/B]feliz eu [C]sou em [G]Cristo, Sempre [G/B]dÊle [Em]que-[A7]ro [D]ser;
+      [G]Quero a[G/B]gora mui [C]sub[G]misso, [G/B]Sempre a [C6]Ele o[G/D]be-[D]de-[G]cer.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

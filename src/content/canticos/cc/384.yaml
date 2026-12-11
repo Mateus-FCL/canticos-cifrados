@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 384
 titulo: A Voz de Jesus
@@ -6,21 +6,29 @@ pessoas:
   - C.Austin Miles (1868-1946)
   - Manuel A.Souza (1886-1962)
 versoes:
-  - chordpro: |-
-      Que doce voz tem meu Senhor,
-      Voz de amor tão terna e graciosa
-      Que enche o coração, da consolação, Que só o crente goza.
+  - tom: G
+    chordpro: |-
+      [G]Que doce voz [C/D]tem meu Se[G]nhor! [G/B]
+      Voz de a[C]mor tão [C/D]terna e graci[G]osa
+      Que enche o [D7]coração, dá conso[G]lação
+      Que [D]só o [A7]crente [D]go - [D/F#]za.
 
-      {c: Coro}
-      Qual maior prazer que Lhe ouvir dizer:
-      Vem meu filho vem escutar;
-      O que Eu fiz por ti tudo o que sofri,
-      Na cruz prá te resgatar?
+      {soc: Coro}
+      [G]Qual maior pra[Em]zer que Lhe ou[D]vir dizer:
+      “Vem, meu [Am]filho, [D7]vem escu[G]tar
+      O que Eu [G]fiz por [B7]ti, tudo [Em]que so-[G7]fri [C]
+      [C#°]Na [G/D]cruz pra te [D7]resga[G]tar”?
+      {eoc}
 
-      Chamou me não só uma vez, Tantas té que eu triste, humilhado;
-      Pude a voz ouvir, pude então sair, Das garras do pecado.
+      [G]Chamou-me não [C/D]só uma [G]vez; [G/B]
+      Tantas [C]té que eu, [C/D]triste, humi[G]lhado,
+      Pude a [D7]voz ouvir, pude en[G]tão sair
+      Das [D]garras [A7]do pe[D]ca - [D/F#]do.
 
-      Jesus me não deixa sofrer, Sua voz me ensina o caminho;
-      De vencer o mal, com firmeza tal, Que nunca estou sozinho.
+      Je[G]sus me não [C/D]deixa so[G]frer, [G/B]
+      Sua [C]voz me en[C/D]sina o ca[G]minho
+      De ven[D7]cer o mal, com fir[G]meza fala
+      Que [D]nunca es[A7]tou so[D]zi - [D/F#]nho.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

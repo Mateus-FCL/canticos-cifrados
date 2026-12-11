@@ -1,63 +1,65 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 324
 titulo: Jesus, o Melhor Amigo
 versoes:
-  - chordpro: |-
-      Meu Jesus é o melhor amigo,
-      NEle ponho toda a minha fé;
-      Minhas chagas quer sarar,
-      E minh’alma consolar,
-      Oh, Jesus é o melhor amigo!
+  - tom: F
+    chordpro: |-
+      Meu Je[F]sus é o melhor a[Gm]migo,
+      NEle [C]ponho toda a minha [F]fé;
+      Minhas [F]chagas quer sarar,
+      E minh’[Bb]alma consolar,
+      Oh, Je[C]sus é o melhor ami[F]go!
 
       {soc: Coro}
-      Jesus é o melhor amigo,
-      Jesus é o melhor amigo,
-      Sempre prestes a ajudar,
-      Ele a todos quer salvar,
-      Sim, Jesus é o melhor amigo!
+      Je[F]sus é o melhor a[C]migo,
+      Je[C]sus é o melhor ami[F]go,
+      Sempre [F]prestes a ajudar,
+      Ele a [Bb]todos quer salvar,
+      Sim, Je[C]sus é o melhor ami[F]go!
       {eoc}
 
-      Meu Jesus é o fiel amigo,
-      E me dá Sua força e poder;
-      Torna em gozo minha dor,
-      Me inspira, dá valor;
-      Oh! Jesus é o melhor amigo!
+      Meu Je[F]sus é o fiel [Gm]amigo,
+      E me [C]dá Sua força e po[F]der;
+      Torna em [F]gozo minha dor,
+      Me ins[Bb]pira, dá valor;
+      Oh! Je[C]sus é o melhor ami[F]go!
 
       {soc: Coro}
-      Jesus é o melhor amigo,
-      Jesus é o melhor amigo,
-      Sempre prestes a ajudar,
-      Ele a todos quer salvar,
-      Sim, Jesus é o melhor amigo!
+      Je[F]sus é o melhor a[C]migo,
+      Je[C]sus é o melhor ami[F]go,
+      Sempre [F]prestes a ajudar,
+      Ele a [Bb]todos quer salvar,
+      Sim, Je[C]sus é o melhor ami[F]go!
       {eoc}
 
-      Quando as ondas se embravecem,
-      E meu barco querem afundar,
-      Ele dá-me calma e paz,
-      E bonança sempre traz,
-      Sim Jesus é o melhor amigo!
+      Quando [F]as ondas se em[Gm]bravecem,
+      E meu [C]barco querem afun[F]dar,
+      Ele [F]dá-me calma e paz,
+      E bo[Bb]nança sempre traz,
+      Sim Je[C]sus é o melhor ami[F]go!
 
       {soc: Coro}
-      Jesus é o melhor amigo,
-      Jesus é o melhor amigo,
-      Sempre prestes a ajudar,
-      Ele a todos quer salvar,
-      Sim, Jesus é o melhor amigo!
+      Je[F]sus é o melhor a[C]migo,
+      Je[C]sus é o melhor ami[F]go,
+      Sempre [F]prestes a ajudar,
+      Ele a [Bb]todos quer salvar,
+      Sim, Je[C]sus é o melhor ami[F]go!
       {eoc}
 
-      Ele deu a Sua própria vida
-      Pra salvar o ímpio pecador;
-      Oh! Jamais me quer deixar,
-      Nunca me desamparar!
-      Sim, Jesus é o melhor amigo!
+      Ele [F]deu a Sua pró[Gm]pria vida
+      Pra sal[C]var o ímpio peca[F]dor;
+      Oh! Ja[F]mais me quer deixar,
+      Nunca [Bb]me desamparar!
+      Sim, Je[C]sus é o melhor ami[F]go!
 
       {soc: Coro}
-      Jesus é o melhor amigo,
-      Jesus é o melhor amigo,
-      Sempre prestes a ajudar,
-      Ele a todos quer salvar,
-      Sim, Jesus é o melhor amigo!
+      Je[F]sus é o melhor a[C]migo,
+      Je[C]sus é o melhor ami[F]go,
+      Sempre [F]prestes a ajudar,
+      Ele a [Bb]todos quer salvar,
+      Sim, Je[C]sus é o melhor ami[F]go!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

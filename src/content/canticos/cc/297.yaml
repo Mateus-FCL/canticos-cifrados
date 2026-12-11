@@ -1,43 +1,41 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 297
 titulo: Súplica
 versoes:
-  - chordpro: |-
-      Prometo agora, meu Jesus,
-      Servir-te com sincero amor;
-      Concede, pois, que tua luz
-      Habite em mim, ó Salvador,
-      E assim os males vencerei;
-      Não temerei a luta atroz;
-      A estrada reta trilharei,
-      Atento sempre à tua voz.
+  - tom: G
+    chordpro: |-
+      [G]Prometo a[G/B]gora, [C]meu Jesus,
+      [C#°]Ser-[D]vir-te com sincero a[G]mor;
+      Concede, [G]pois, [G/B] que tua [C]luz, [Am7]
+      Habite em [G/D]mim, ó [D]Salva[G]dor!
+      E as[D7]sim os [D/F#]males vence[G]rei;
+      Não te[Em]merei a [A7]luta a[Am7]troz; [D7]
+      A es[G]trada [Bm7]reta [Em]trilha[C]rei, Atento [G/D]sempre à [D]tua [G]voz.
 
-      O mundo mau ao meu redor
-      Afoga-se em profanações;
-      É mui sutil o tentador,
-      Terríveis surgem vis paixões;
-      Sê tu, Jesus, refúgio meu,
-      Amparo e forte defensor;
-      Protege e livra o servo teu
-      Da corrução do enganador.
+      [G]O mundo [G/B]mau ao [C]meu redor,
+      [C#°]A - [D]foga-se em profana[G]ções;
+      É mui su[G]til [G/B]o tenta[C]dor, [Am7]
+      Terríveis [G/D]surgem [D]vis pai[G]xões.
+      Sê [D7]Tu, Je[D/F#]sus, refúgio [G]meu,
+      Amparo e [Em]forte [A7]defen[Am7]sor; [D7]
+      Pro[G]tege e [Bm7]livra o [Em]servo [C]teu, Da corrup[G/D]ção do [D]engana[G]dor.
 
-      E se eu me enfraquecer na fé,
-      Ou me afastar de ti, meu Deus,
-      Concede-me a real mercê
-      Do teu amparo lá dos céus.
-      Desperta-me, se adormecer,
-      E se fugir, deter-me vem!
-      Vem repreender-me se eu temer
-      De praticar em tudo o bem.
+      [G]E se eu me en[G/B]fraque[C]cer na fé,
+      [C#°]Ou [D]me afastar de Ti, meu [G]Deus,
+      Concede-[G]me [G/B]a real mer[C]cê, [Am7]
+      Do teu am[G/D]paro [D]lá dos [G]céus.
+      Des[D7]perta-[D/F#]me, se adorme[G]cer,
+      E se fu[Em]gir, de[A7]ter-me [Am7]vem! [D7]
+      [G]Vem [Bm7]repreender-me se [Em]eu te[C]mer, De prati[G/D]car em [D]tudo o [G]bem.
 
-      Tu prometeste, meu Senhor,
-      Àquele que em ti confiar,
-      Cercá-lo de teu grande amor
-      E lá no céu lhe dar lugar.
-      Responde, pois, ó meu Senhor,
-      À minha humilde petição;
-      Dirige-me com teu favor
-      Até chegar à redenção.
+      [G]Tu prome[G/B]teste, [C]meu Senhor,
+      [C#°]À-[D]quele que em Ti confi[G]ar,
+      Cercá-lo [G]de [G/B] teu grande a[C]mor, [Am7]
+      E lá no [G/D]céu lhe [D]dar lu[G]gar.
+      Res[D7]ponde [D/F#]pois, ó meu Se[G]nhor,
+      À minha [Em]humil[A7]de peti[Am7]ção; [D7]
+      Di[G]rige-[Bm7]me com [Em]teu fa[C]vor, Até che[G/D]gar à [D]reden[G]ção.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,34 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 260
 titulo: Agora
 versoes:
-  - chordpro: |-
-      Oh, quantos enganados,
-      Fiados no porvir!
-      E quantos condenados,
-      Por sempre repelir
-      A salvação de graça
-      Que Deus tem para dar!
-      À noite eterna descem,
-      Em trevas vão penar!
+  - tom: C
+    chordpro: |-
+      [C]Oh! quantos [F]enga-[G]na[C]dos, [G]Fi - [Am]a - dos [F]no [G]por-[C]vir!
+      E [C]quantos [F]con-[G]de-[C]nados, [G]Por [Am]sempre [F]re-[G]pe-[C]lir
+      A [C]salva[G]ção de [Am]gra - [Em]ça, Que [Am]Deus tem [G]pa - [D7]ra [G]dar!
+      À [C]noite e[F]terna [G]des-[Am]cem, [Em]Em [F]trevas [G]vão pe[F/C]nar! [C]
 
-      Deixai entrar a graça
-      Em vossos corações;
-      Deixai que Deus desfaça
-      Os vossos vis grilhões.
-      Com vossa resistência
-      Mais duros vos tornais;
-      Tomai, pois, consciência
-      Do quanto perigais.
+      [C]Deixai en[F]trar a [G]gra[C]ça, [G]Em [Am]vossos [F]co-[G]ra-[C]ções;
+      [C]Deixai que [F]Deus [G]des-[C]faça, [G]Os [Am]vossos [F]vis [G]gri-[C]lhões
+      [C]Com vossa [G]re-sis - [Am]tên[Em]cia, Mais [Am]duros [G]vos [D7]tor-[G]nais;
+      To[C]mai, pois, [F]consci[G]ên-[Am]cia, [Em]Do [F]quanto [G]peri[F/C]gais. [C]
 
-      Ainda que tivésseis
-      O mundo e seu favor,
-      Que galardão teríeis
-      Sem ter o Salvador?
-      Pois cedo chega a hora
-      De contas dar a Deus;
-      Tornai-vos desde agora
-      Amados filhos seus!
+      [C]Ainda [F]que [G]ti-[C]vésseis, [G]O [Am]mundo e [F]seu [G]fa-[C]vor,
+      [C]Que galar[F]dão [G]te - [C]rieis, [G]Sem [Am]ter o [F]Sal-[G]va-[C]dor?
+      Pois [C]cedo [G]chega [Am]a [Em]hora, De [Am]contas [G]dar [D7]a [G]Deus;
+      [C]Tornai-vos [F]desde a[G]go - [Am]ra, [Em]A - [F]mados [G]filhos [F/C]seus! [C]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

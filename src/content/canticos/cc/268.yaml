@@ -1,37 +1,30 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 268
 titulo: Como Estou
 versoes:
-  - chordpro: |-
-      Ouço meu Senhor dizer:
-      'Teus esforços são em vão,
-      Nada podes merecer,
-      Eu te dou a salvação.'
+  - tom: D
+    chordpro: |-
+      [D]Ouço meu Se[A]nhor [D]dizer: “[Bm]Teus es[Em]forços [A]são em [D]vão,
+      Nada [D]podes [A]mere[D]cer, [Gm/Bb]Eu te [D/A]dou a [A]salva[D]ção.”
 
-      Ati, Jesus, Senhor,
-      Venho como sou;
-      Bem nenhum mereço eu,
-      Teu sangue me salvou.
+      {soc: Coro}
+      [D]A ti, Je[A]sus, Se[D]nhor, Venho [Bm]como [A]sou;
+      [D]Bem nenhum me[D/F#]reço [G]eu,
+      [G#°]Teu [D/A]sangue [A7]me sal[D]vou.
+      {eoc}
 
-      Sim, eu venho a ti, Jesus,
-      Tua graça receber;
-      Infinito é teu amor,
-      Sem limites teu poder.
+      [D]Sim, eu venho a [A]ti, Je[D]sus, [Bm]Tua [Em]graça [A]rece[D]ber;
+      In[D]finito é [A]teu a[D]mor, [Gm/Bb]Sem li[D/A]mites [A]teu po[D]der.
 
-      Ai, me falta a retidão
-      Sou indigno pecador,
-      Mas pureza alcançarei
-      No teu sangue redentor.
+      [D]Ai, me falta a [A]reti[D]dão, [Bm]Sou in[Em]digno [A]peca[D]dor,
+      Mas pu[D]reza al[A]cança[D]rei, [Gm/Bb]No teu [D/A]sangue [A]reden[D]tor.
 
-      Pela fé em ti, Senhor,
-      Recebi o teu perdão;
-      De pecado e de temor
-      Livre está meu coração.
+      [D]Pela fé em [A]Ti, Se[D]nhor, [Bm]Recebi [Em]o [A]teu per[D]dão;
+      De pe[D]cado e [A]de te[D]mor, [Gm/Bb]Livre es[D/A]tá meu [A]cora[D]ção.
 
-      Lá no céu eu cantarei
-      Tua eterna redenção;
-      Sempre ali te renderei
-      Meu louvor e gratidão.
+      [D]Lá no céu eu [A]canta[D]rei, [Bm]Tua e[Em]terna [A]reden[D]ção;
+      Sempre a[D]li te [A]rende[D]rei, [Gm/Bb]Meu lou[D/A]vor e [A]grati[D]dão.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

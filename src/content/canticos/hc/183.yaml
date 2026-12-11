@@ -1,63 +1,65 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 183
 titulo: Ressuscitou!
 versoes:
-  - chordpro: |-
-      Da sepultura, para o céu, Jesus voltou,
-      Depois que o pecado aniquilou;
-      Com gran poder foi que ressuscitou,
-      E liberdade aos presos proclamou;
-      Tremendo, a terra O saudou,
-      Pois que da morte se levantou.
+  - tom: F
+    chordpro: |-
+      Da se[F]pultura, para o céu, Je[C]sus voltou,
+      De[C]pois que o pecado aniqui[F]lou;
+      Com gran po[F]der foi que ressusci[C]tou,
+      E liber[C]dade aos presos procla[F]mou;
+      Tremendo, a [F]terra O sau[Bb]dou,
+      Pois que da [F/C]morte [C]se levan[F]tou.
 
       {soc: Coro}
-      Ressuscitou! Ressuscitou!
-      E para o céu Jesus tornou;
+      Ressusci[F]tou! Ressuscitou!
+      E para o [F]céu Jesus tor[C]nou;
       Mas voltará, também de lá,
-      E neste mundo, então reinará.
+      E neste [C]mundo, então reina[F]rá.
       {eoc}
 
-      Em riso, o pranto dos discípulos se tornou,
-      Pois vivo, Cristo se apresentou;
-      - “Parti p’ra Galiléia, ordenou,
-      E a promessa santa revelou:
-      “Poder do alto, eu vos dou
-      Pois ao meu Pai, pedi-lo vou".
+      Em [F]riso, o pranto dos discípulos [C]se tornou,
+      Pois [C]vivo, Cristo se apresen[F]tou;
+      - “Parti p’ra [F]Galiléia, orde[C]nou,
+      E a pro[C]messa santa reve[F]lou:
+      “Poder do [F]alto, eu vos [Bb]dou
+      Pois ao meu [F/C]Pai, pe[C]di-lo [F]vou".
 
       {soc: Coro}
-      Ressuscitou! Ressuscitou!
-      E para o céu Jesus tornou;
+      Ressusci[F]tou! Ressuscitou!
+      E para o [F]céu Jesus tor[C]nou;
       Mas voltará, também de lá,
-      E neste mundo, então reinará.
+      E neste [C]mundo, então reina[F]rá.
       {eoc}
 
-      Jesus a Sua mão divina levantou,
-      Abençoando seres que salvou,
-      E, triunfante, para o céu tornou.
-      E uma nuvem logo O ocultou;
-      Mas a promessa lhes deixou:
-      “Eis que convosco pra sempre estou”
+      Je[F]sus a Sua mão divina [C]levantou,
+      A[C]bençoando seres que sal[F]vou,
+      E, triun[F]fante, para o céu tor[C]nou.
+      E uma [C]nuvem logo O ocul[F]tou;
+      Mas a pro[F]messa lhes dei[Bb]xou:
+      “Eis que con[F/C]vosco pra [C]sempre es[F]tou”
 
       {soc: Coro}
-      Ressuscitou! Ressuscitou!
-      E para o céu Jesus tornou;
+      Ressusci[F]tou! Ressuscitou!
+      E para o [F]céu Jesus tor[C]nou;
       Mas voltará, também de lá,
-      E neste mundo, então reinará.
+      E neste [C]mundo, então reina[F]rá.
       {eoc}
 
-      Sentado à destra de Deus Pai, Jesus está,
-      Por Sua Esposa suplicando já;
-      O mundo disto não cogita cá,
-      Porque não vê a luz que brilha lá;
-      Mui breve, Cristo voltará,
-      Mas, só os Seus, ao céu levará.
+      Sen[F]tado à destra de Deus Pai, Je[C]sus está,
+      Por [C]Sua Esposa suplicando [F]já;
+      O mundo dis[F]to não cogita [C]cá,
+      Porque não [C]vê a luz que brilha [F]lá;
+      Mui breve, [F]Cristo volta[Bb]rá,
+      Mas, só os [F/C]Seus, ao [C]céu leva[F]rá.
 
       {soc: Coro}
-      Ressuscitou! Ressuscitou!
-      E para o céu Jesus tornou;
+      Ressusci[F]tou! Ressuscitou!
+      E para o [F]céu Jesus tor[C]nou;
       Mas voltará, também de lá,
-      E neste mundo, então reinará.
+      E neste [C]mundo, então reina[F]rá.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

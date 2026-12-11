@@ -1,22 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 599
 titulo: Herdeiro do Reino
 versoes:
-  - chordpro: |-
-      Ó tu, herdeiro do reino celeste,
-      Não, não dormites, o fim vai chegar;
-      Oh! cinge as armas e põe-te na luta,
-      Pois a vitória desejas ganhar.
+  - tom: Bb
+    chordpro: |-
+      Ó tu, herdeiro do [F]reino ce[Bb]leste,
+      [Bb]Não, não dormites, o [C]fim vai che[F]gar;
+      [F]Oh! cinge as armas e [Eb]põe-te na [Bb]luta,
+      [Gm]Pois [F]a vi[Bb]tória de[F]sejas ga[Bb]nhar.
 
-      Não te detenham prazeres terrenos,
-      Pois bem depressa terão de passar;
-      Oh! deixa a vida que ao mundo te prende,
-      Vem, vem a Cristo que te há de salvar!
+      [Bb]Não te detenham praze[F]res ter[Bb]renos,
+      [Bb]Pois bem depressa te[C]rão de pas[F]sar;
+      [F]Oh! deixa a vida que ao [Eb]mundo te [Bb]prende,
+      [Gm]Vem, [F]vem a [Bb]Cristo que [F]te há de sal[Bb]var!
 
-      Eis as potências dispostas à luta;
-      Sê fervoroso, fiel, bom cristão;
+      [Bb]Eis as potências dis[F]postas à [Bb]luta;
+      [Bb]Sê fervoroso, [C]fiel, bom cris[F]tão;
       Já no horizonte refulgem as glórias
       Oh! nobre herdeiro, prorrompe em canção!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

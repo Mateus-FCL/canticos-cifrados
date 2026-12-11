@@ -1,32 +1,34 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 321
 titulo: Só em Jesus
 versoes:
-  - chordpro: |-
-      Só em Jesus fruirás paz e gozo,
-      Tu, pecador, que tens sede de amor;
-      Só em Jesus poderás ser ditoso;
-      NEle a graça obténs do Senhor.
+  - tom: Db
+    chordpro: |-
+      [Db]Só em Jesus [Ebm]fruirás paz [Ab]e go[Db]zo,
+      [Bbm]Tu, peca[Ab]dor, que [Bbm]tens sede de a[Ab]mor;
+      [Db]Só em Je[Gb]sus pode[Ebm]rás ser di[Db]toso;
+      [Bbm]NEle a [Gb]graça ob[Ab]téns do Se[Db]nhor.
 
-      Só em Jesus acharás forte escudo
-      Para abrigar-te dos dardos do mal;
-      NEle, oculto das dores, de tudo,
-      Receberás uma paz divinal.
+      [Db]Só em Jesus acha[Ebm]rás forte [Ab]escu[Db]do
+      [Bbm]Para abri[Ab]gar-te [Bbm]dos dardos do [Ab]mal;
+      [Db]NEle, o[Gb]culto das [Ebm]dores, de [Db]tudo,
+      [Bbm]Recebe[Gb]rás uma [Ab]paz divi[Db]nal.
 
-      Só em Jesus, sobre a divina rocha,
-      Salvar-te-ás deste mundo, qual mar;
-      Só em Jesus, sim na luz desta tocha,
-      Podes o santo caminho trilhar.
+      [Db]Só em Jesus, sobre [Ebm]a divina [Ab]ro[Db]cha,
+      [Bbm]Salvar-te-[Ab]ás deste [Bbm]mundo, qual [Ab]mar;
+      [Db]Só em Je[Gb]sus, sim [Ebm]na luz desta [Db]tocha,
+      [Bbm]Podes o [Gb]santo ca[Ab]minho tri[Db]lhar.
 
-      Só em Jesus, neste porto seguro,
-      Podes tua alma qual nau ancorar,
-      Só em Jesus, um brilhante futuro,
-      O pecador, poderás encontrar.
+      [Db]Só em Jesus, nes[Ebm]te porto [Ab]segu[Db]ro,
+      [Bbm]Podes [Ab]tua alma qual [Bbm]nau anco[Ab]rar,
+      [Db]Só em Je[Gb]sus, um bri[Ebm]lhante fu[Db]turo,
+      O peca[Gb]dor, pode[Ab]rás encon[Db]trar.
 
-      Só em Jesus, deixa tudo portanto,
-      Quer seja o mundo, o mal ou pecar;
-      Vem pra Jesus, que por Deus te garanto,
-      Que paz e gozo irás desfrutar.
+      [Db]Só em Jesus, dei[Ebm]xa tudo por[Ab]tan[Db]to,
+      [Bbm]Quer seja o [Ab]mundo, [Bbm]o mal ou pe[Ab]car;
+      [Db]Vem pra Je[Gb]sus, que por [Ebm]Deus te ga[Db]ranto,
+      [Bbm]Que paz e [Gb]gozo i[Ab]rás desfru[Db]tar.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

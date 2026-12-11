@@ -1,57 +1,59 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 197
 titulo: O Lar da Glória
 versoes:
-  - chordpro: |-
-      No céu foi Jesus preparar-nos lugar.
-      Na glória.
-      E breve, mui breve Ele há de voltar,
-      Em glória.
+  - tom: E
+    chordpro: |-
+      No [E]céu foi Je[B]sus preparar-nos lu[E]gar.
+      Na [E]glória.
+      E [A]breve, mui [E]breve E[B]le há de vol[E]tar,
+      Em [B]gló[E]ria.
 
       {soc: Coro}
       Eu sal, eu sei, eu tenho um lar na glória!
-      Oh! eu sei, eu sei, um lar no céu!
+      [C#m]Oh! eu [B]sei, eu [E]sei, um [B]lar no [E]céu!
       {eoc}
 
-      Levanta os olhos e conta o que há.
-      Na glória.
-      De pedras preciosas o lar brilha lá,
-      Em glória.
+      Le[E]vanta os [B]olhos e conta o que [E]há.
+      Na [E]glória.
+      De [A]pedras precio[E]sas o [B]lar brilha [E]lá,
+      Em [B]gló[E]ria.
 
       {soc: Coro}
       Eu sal, eu sei, eu tenho um lar na glória!
-      Oh! eu sei, eu sei, um lar no céu!
+      [C#m]Oh! eu [B]sei, eu [E]sei, um [B]lar no [E]céu!
       {eoc}
 
-      Ainda não vi, mas os anjos estão,
-      Na glória.
-      E ruas cobertas de ouro serão,
-      Na glória.
+      [E]Ainda não [B]vi, mas os anjos es[E]tão,
+      Na [E]glória.
+      E [A]ruas co[E]bertas de [B]ouro se[E]rão,
+      Na [B]gló[E]ria.
 
       {soc: Coro}
       Eu sal, eu sei, eu tenho um lar na glória!
-      Oh! eu sei, eu sei, um lar no céu!
+      [C#m]Oh! eu [B]sei, eu [E]sei, um [B]lar no [E]céu!
       {eoc}
 
-      Um dia, feliz para o céu seguirei,
-      P’ra.glória,
-      Com Cristo a reinar, eu depois voltarei,
-      Em glória.
+      Um [E]dia, fe[B]liz para o céu segui[E]rei,
+      P’ra.[E]glória,
+      Com [A]Cristo a rei[E]nar, eu de[B]pois volta[E]rei,
+      Em [B]gló[E]ria.
 
       {soc: Coro}
       Eu sal, eu sei, eu tenho um lar na glória!
-      Oh! eu sei, eu sei, um lar no céu!
+      [C#m]Oh! eu [B]sei, eu [E]sei, um [B]lar no [E]céu!
       {eoc}
 
-      Amigos espero no céu encontrar,
-      Na glória.
-      E juntos havemos de sempre ficar,
-      Na glória.
+      A[E]migos es[B]pero no céu encon[E]trar,
+      Na [E]glória.
+      E [A]juntos ha[E]vemos de [B]sempre fi[E]car,
+      Na [B]gló[E]ria.
 
       {soc: Coro}
       Eu sal, eu sei, eu tenho um lar na glória!
-      Oh! eu sei, eu sei, um lar no céu!
+      [C#m]Oh! eu [B]sei, eu [E]sei, um [B]lar no [E]céu!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

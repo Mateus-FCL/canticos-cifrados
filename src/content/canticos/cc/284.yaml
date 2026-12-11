@@ -1,22 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 284
 titulo: Companhia Divina
 versoes:
-  - chordpro: |-
-      Ó meu querido Salvador,
-      Vem conceder-me teu favor;
-      Nuvem nenhuma terreal
-      Tire-me a luz celestial.
+  - tom: F
+    chordpro: |-
+      [F]Ó meu que[Dm]ri[Gm]do [C7]Sal - va - [F]dor,
+      [F]Vem conceder-me [F/A]teu [C7/G] [F]fa-[C]vor;
+      [Gm]Nuvem [D7]ne - [Gm]nhu-[C7]ma [F]ter-re-[Bb]al [F]
+      [Bb]Tire-me a [C4]luz [C] [Dm]ce - [Gm]les - [C7]ti - [F]al.
 
-      Quando eu no leito despertar
-      Tua presença quero achar;
-      Ao dar começo ao meu labor,
-      Sê tu meu Guia e Protetor.
+      [F]Quando eu do [Dm]lei[Gm]to [C7]des-per-[F]tar,
+      [F]Tua presença [F/A]que - [C7/G]ro [F]a-[C]char
+      [Gm]Ao dar [D7]co - [Gm]meço [C7]ao [F]meu [Bb]la-[F]bor,
+      [Bb]Sê tu meu [C4]Gui - [C] [Dm]a e [Gm]Pro - [C7]te - [F]tor.
 
-      Vem conceder-me teu poder;
-      Só poderei assim vencer
-      As seduções do tentador;
-      Fica comigo, Salvador.
+      [F]Vem conce[Dm]der-[Gm]me [C7]teu po - [F]der,
+      [F]Só poderei as[F/A]sim [C7/G] [F]ven-[C]cer
+      [Gm]As se[D7]du - [Gm]ções [C7]do [F]ten-[Bb]ta-[F]dor;
+      [Bb]Fica co[C4]mi - [C]go, [Dm]Sal-[Gm]va-[C7]dor. [F]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

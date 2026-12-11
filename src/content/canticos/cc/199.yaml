@@ -1,35 +1,33 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 199
 titulo: Cordeiro Divino
 versoes:
-  - chordpro: |-
-      Sacrifícios imolados
-      Sobre o sanguinoso altar
-      Não tiravam os pecados;
-      Não podiam expiar
-      Nossas culpas, nossas culpas,
-      Nem remorsos dissipar.
+  - tom: C
+    chordpro: |-
+      [C]Sacrifícios [E7]imo[Am]lados, [F]Sobre o [C]sangui[G7]noso al[C]tar
+      [C]Não tiravam [E7]os pe[Am]ca - [Em]dos;
+      [Am]Não [Em]po - [Am]diam [G]ex - [D7]pi - [G]ar
+      Nossas [G/F]culpas, [C/E]nossas [F]culpas,
+      [Dm]Nem [C/E]re-[F]mor-[Am]sos [G]dissi[C]par.
 
-      Temos sangue mui precioso
-      De um divino Remidor;
-      Eficaz e tão glorioso
-      É o grande Expiador;
-      Purifica, purifica
-      O mais ímpio pecador.
+      [C]Temos sangue [E7]mui pre[Am]cioso, [F]De [C]um divino [G7]Remi[C]dor;
+      [C]Eficaz e [E7]tão glori[Am]o - [Em]so
+      [Am]É [Em]o [Am]grande Ex[G]pi - [D7]a - [G]dor;
+      [G/F]Puri[C/E]fica, puri[F]fica,
+      [Dm]O [C/E]mais [F]ímpio [Am]peca[G]dor. [C]
 
-      Triste, choro o meu pecado;
-      De Jesus me vem perdão;
-      No Cordeiro confiado,
-      Não há mais condenação!
-      O Cordeiro, o Cordeiro
-      Dá completa remissão.
+      [C]Triste, choro o [E7]meu pe[Am]cado; [F]De Je[C]sus me [G7]vem per[C]dão;
+      [C]No Cordeiro [E7]confi[Am]a - [Em]do,
+      [Am]Não [Em]há [Am]mais con[G]de - [D7]na - [G]ção!
+      O Cor[G/F]deiro, [C/E]o Cor[F]deiro,
+      [Dm]Dá [C/E]com-[F]ple - [Am]ta [G]remis[C]são.
 
-      Todo o peso do castigo,
-      Punição que mereci,
-      Lá na cruz, supremo Amigo,
-      Foi lançada sobre ti!
-      Vou cantando, vou cantando:
-      Minha culpa estava ali.
+      [C]Todo o peso [E7]do cas[Am]tigo, [F]Puni[C]ção que [G7]mere[C]ci,
+      [C]Lá na cruz, su[E7]premo a[Am]mi-[Em]go,
+      [Am]Foi [Em]lan - [Am]çado [G]so-[D7]bre [G]ti!
+      Vou can[G/F]tando, [C/E]vou can[F]tando:
+      [Dm]Mi - [C/E]nha [F]culpa es - [Am]tava a[G]li. [C]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,34 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 122
 titulo: Motivos de Louvor
 versoes:
-  - chordpro: |-
-      Oh! vinde ouvir, enquanto
-      de Cristo eu vou cantar,
-      meu Salvador bendito,
-      pois veio-me salvar!
-      Cordeiro imaculado,
-      minha alma resgatou,
-      e com seu próprio sangue
-      meu coração lavou.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Oh, vinde ou[B°]vir, en[Bb]quanto,
+      [F/D]De Cristo eu [F7]vou can[Bb]tar,
+      [Bb]Meu Salva[B°]dor ben[Bb]dito,
+      [C7]Pois veio-me sal[F]var! [F7]
+      [F7]Cordeiro imacu[Bb]lado,
+      [Gm]Minha alma [D7]resga[Eb]tou,
+      [E°]E com seu [Gb6]próprio [Bb/F]sangue,
+      [Eb/F]Meu coração la[Bb]vou.
 
-      Quando a seus pés sentado,
-      eu, grato, cantarei
-      os tão gloriosos feitos
-      do meu Senhor e Rei.
-      Sim, mesmo quando os males
-      me queiram submergir,
-      eu cantarei de Cristo,
-      que os pode destruir.
+      [Bb]Quando a seus [B°]pés sen[Bb]tado,
+      [F/D]Eu, grato, canta[F7]rei [Bb]
+      [Bb]Os tão glo[B°]riosos [Bb]feitos,
+      [C7]Do meu Senhor e [F]Rei. [F7]
+      [F7]Sim, mesmo quando os [Bb]males,
+      [Gm]Me queiram [D7]submer[Eb]gir,
+      [E°]Eu canta[Gb6]rei de [Bb/F]Cristo,
+      [Eb/F]Que os pode destru[Bb]ir.
 
-      Seguindo na vereda
-      que para o céu conduz,
-      eu cantarei de Cristo,
-      a minha vida e luz!
-      Quando eu me achar sem males
-      naquele santo lar,
-      eternamente a Cristo
-      louvor hei de cantar.
+      [Bb]Seguindo [B°]na ve[Bb]reda,
+      [F/D]Que para o [F7]céu con[Bb]duz,
+      [Bb]Eu canta[B°]rei de [Bb]Cristo,
+      [C7]A minha vida e [F]luz! [F7]
+      [F7]Quando eu me achar sem [Bb]males,
+      [Gm]Naquele [D7]santo [Eb]lar,
+      [E°]Eterna[Gb6]mente a [Bb/F]Cristo,
+      [Eb/F]Louvor hei de can[Bb]tar.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

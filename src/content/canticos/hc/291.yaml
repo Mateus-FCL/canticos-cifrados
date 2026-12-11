@@ -1,63 +1,65 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 291
 titulo: A Mensagem da Cruz
 versoes:
-  - chordpro: |-
-      Rude cruz se erigiu,
-      Dela o dia fugiu,
-      Como emblema de vergonha e dor;
-      Mas contemplo esta cruz.
-      Porque nela Jesus
-      Deu a vida por mim, pecador.
+  - tom: Bb
+    chordpro: |-
+      Rude [Bb]cruz se erigiu,
+      Dela o [Eb]dia fugiu,
+      Como em[F]blema de vergonha e [Bb]dor;
+      Mas con[Bb]templo esta cruz.
+      Porque [Eb]nela Jesus
+      Deu a [F]vida por mim, peca[Bb]dor.
 
       {soc: Coro}
-      Sim, eu amo a mensagem da cruz
-      Té morrer eu a vou proclamar;
-      Levarei eu também minha cruz
-      Té por uma coroa trocar.
+      Sim, eu [F]amo a mensagem da [Bb]cruz
+      Té mor[Eb]rer eu a vou procla[Bb]mar;
+      Leva[Bb]rei eu também minha [Eb]cruz
+      Té por [F]uma coroa tro[Bb]car.
       {eoc}
 
-      Desde a glória dos céus,
-      O Cordeiro de Deus,
-      Ao Calvário humilhante baixou;
-      Essa cruz tem pra mim
-      Atrativos sem fim,
-      Porque nela Jesus me salvou.
+      Desde a [Bb]glória dos céus,
+      O Cor[Eb]deiro de Deus,
+      Ao Cal[F]vário humilhante bai[Bb]xou;
+      Essa [Bb]cruz tem pra mim
+      Atra[Eb]tivos sem fim,
+      Porque [F]nela Jesus me sal[Bb]vou.
 
       {soc: Coro}
-      Sim, eu amo a mensagem da cruz
-      Té morrer eu a vou proclamar;
-      Levarei eu também minha cruz
-      Té por uma coroa trocar.
+      Sim, eu [F]amo a mensagem da [Bb]cruz
+      Té mor[Eb]rer eu a vou procla[Bb]mar;
+      Leva[Bb]rei eu também minha [Eb]cruz
+      Té por [F]uma coroa tro[Bb]car.
       {eoc}
 
-      Nesta cruz padeceu
-      E por mim já morreu,
-      Meu Jesus, para dar-me o perdão
-      E eu me alegro na cruz,
-      Dela vem graça e luz,
-      Para minha santificação.
+      Nesta [Bb]cruz padeceu
+      E por [Eb]mim já morreu,
+      Meu Je[F]sus, para dar-me o per[Bb]dão
+      E eu me a[Bb]legro na cruz,
+      Dela [Eb]vem graça e luz,
+      Para [F]minha santifica[Bb]ção.
 
       {soc: Coro}
-      Sim, eu amo a mensagem da cruz
-      Té morrer eu a vou proclamar;
-      Levarei eu também minha cruz
-      Té por uma coroa trocar.
+      Sim, eu [F]amo a mensagem da [Bb]cruz
+      Té mor[Eb]rer eu a vou procla[Bb]mar;
+      Leva[Bb]rei eu também minha [Eb]cruz
+      Té por [F]uma coroa tro[Bb]car.
       {eoc}
 
-      Eu aqui com Jesus,
-      A vergonha da cruz
-      Quero sempre levar e sofrer;
-      Cristo vem me buscar,
+      Eu a[Bb]qui com Jesus,
+      A ver[Eb]gonha da cruz
+      Quero [F]sempre levar e so[Bb]frer;
+      Cristo [Bb]vem me buscar,
       E com Ele, no lar,
       Uma parte da glória hei de ter.
 
       {soc: Coro}
-      Sim, eu amo a mensagem da cruz
-      Té morrer eu a vou proclamar;
-      Levarei eu também minha cruz
-      Té por uma coroa trocar.
+      Sim, eu [F]amo a mensagem da [Bb]cruz
+      Té mor[Eb]rer eu a vou procla[Bb]mar;
+      Leva[Bb]rei eu também minha [Eb]cruz
+      Té por [F]uma coroa tro[Bb]car.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

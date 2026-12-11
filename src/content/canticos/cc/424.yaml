@@ -1,41 +1,43 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 424
 titulo: Vamos à Colheita
 versoes:
-  - chordpro: |-
-      Ceiferos somos nós fiéis,
-      Segando para o Rei dos reis
-      Os frutos prontos pra colher,
-      Que em derredor se estão a ver.
-      Assim, ao nosso Salvador
-      Rendemos preito de louvor,
-      Ao nosso Mestre, lá no céu,
-      Que sobre a cruz por nós morreu.
+  - tom: A
+    chordpro: |-
+      [A]Ceifeiros somos [E7]nós, fi[A]éis,
+      Segando para o [A#°]Rei dos [E7/B]reis
+      Os [E7]frutos prontos pra co[A]lher,
+      Que em [F#m]derre[B7]dor se estão a [E7]ver.
+      [A]Assim, ao [E7]nosso Salva[A]dor,
+      Rendemos preito [A#°]de lou[E7/B]vor,
+      Ao nosso [E7]Mestre, [B7]lá no [E]céu,
+      Que sobre a [B7]cruz por nós mor[E7]reu.
 
-      Vamos já obedecer,
-      Vamos à colheita,
-      Para, quando anoitecer,
-      Ver a obra feita.
-      Pouco tempo ainda há
-      Breve, breve, breve acabará.
+      {soc: Coro}
+      [A]Vamos [E7/13]já obe[A]decer, vamos [A#°]à co[E7/B]lheita!
+      [Bm]Para, [Bm/A]quando a[E7/G#]noitecer, [E7]ver a obra [D#°]fei - [A/E]ta,
+      [A]Pouco [E7/13]tempo a[A]inda há, [F#7]breve o prazo a[Bm]cabará;
+      [D]Breve, [D#°] [A/E]breve, [E7]breve aca[A]bará.
+      {eoc}
 
-      Nós repigamos por Jesus,
-      Que para os campos nos conduz.
-      E, se os obreiros poucos são,
-      Ociosos ficaremos? Não!
-      Ainda há campo pra ceifar,
-      Que muito fruto devem dar.
-      Não ouves Cristo perguntar:
-      Quem quer por mim ir trabalhar?
+      [A]Nós respi[E7]gamos por Je[A]sus,
+      Que para os [A#°]campos nos con[E7/B]duz.
+      E, se os [E7]obreiros poucos [A]são,
+      [F#m]Ociosos fi[B7]caremos? [E7]Não!
+      [A]Ainda há [E7]campos pra cei[A]far,
+      Que muito [A#°]fruto devem [E7/B]dar.
+      Não ouves [E7]Cristo per[B7]gun[E]tar:
+      Quem quer por [B7]mim ir traba[E7]lhar?
 
-      As horas vão passando já
-      O dia breve acabará,
-      Conosco toma o teu lugar
-      E por Jesus vem trabalhar!
-      Por que ocioso esperas lá?
-      A noite logo chegará.
-      Tu queres fruto ao céu levar,
-      Ou folhas só apresentar?
+      [A]As horas [E7]vão pas[A]sando já,
+      O dia breve a[A#°]ca-ba[E7/B]rá,
+      [E7]Conosco toma o teu lu[A]gar,
+      E [F#m]por Je[B7]sus vem traba[E7]lhar!
+      [A]Por que oci[E7]oso es[A]peras lá?
+      A noite [A#°]logo che[E7/B]gará.
+      Tu queres [E7]fruto ao [B7]céu le[E]var,
+      Ou folhas [B7]só apresen[E7]tar?
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

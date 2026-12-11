@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 70
 titulo: Nome Adorável
 versoes:
-  - chordpro: |-
-      Mui doce soa ao coração
-      do pobre pecador
-      o nome que lhe dá perdão,
-      Jesus, o Salvador.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Mui doce soa ao coração,
+      Do pobre peca[F4]dor [F]
+      O [Bb]nome que lhe dá perdão
+      Je[Eb]sus, o [F]Salva[Bb]dor.
 
-      Jesus, meu Rei, meu Salvador,
-      meu terno e bom Pastor,
-      meu Advogado, meu Senhor,
-      meu forte Redentor.
+      Je[Bb]sus, meu Rei, Meu Salvador,
+      Meu terno e bom Pas[F4]tor, [F]
+      Meu [Bb]Advogado, meu Senhor,
+      Meu [Eb]forte [F]Reden[Bb]tor.
 
-      Bendito o nome de Jesus,
-      em ti esperarei;
-      tu, que morreste sobre a cruz,
-      em ti confiarei.
+      Ben[Bb]dito o nome de Jesus,
+      Em ti espera[F4]rei; [F]
+      Tu, [Bb]que morreste sobre a cruz,
+      Em [Eb]ti con[F]fia[Bb]rei.
 
-      Jesus, o só pensar e ti
-      minha aflição desfaz;
-      e o ver-te, bem melhor será;
-      é descansar em paz.
+      Je[Bb]sus, o só pensar em ti,
+      Minha aflição des[F4]faz; [F]
+      E o [Bb]ver-te bem melhor será;
+      É [Eb]descan[F]sar em [Bb]paz.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

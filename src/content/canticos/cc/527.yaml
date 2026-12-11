@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 527
 titulo: A Bênção
 versoes:
-  - chordpro: |-
-      A Jesus crianças vinham
-      Suas bênçãos suplicar;
-      Pois a mim, que sou criança,
-      Oh, não há de recusar!
+  - tom: E
+    chordpro: |-
+      [E]A [A]Je-[E]sus crian[A]ças [E]vinham,
+      Suas [F#]bên-[B7]çãos [F#]su-pli[B7]car;
+      [B/A]Pois a mim, que [E/G#]sou criança,
+      Oh! [A]não [E]há [A]de [E/B]re - [B7]cu-[E]sar!
 
-      Das crianças de outro tempo
-      Ele teve compaixão;
-      Oh, não há de despedir-me
-      Sem me dar a salvação!
+      [E]Das [A]cri-[E]anças de ou[A]tro [E]tempo,
+      Ele [F#]teve [B7]com-[F#]pai-[B7]xão;
+      [B/A]Oh! não há de [E/G#]despedir-me,
+      Sem [A]me [E]dar [A]a [E/B]sal-[B7]va-[E]ção!
 
-      Não mais anda neste mundo,
-      Mas na glória Cristo está.
-      Que as crianças inda venham:
-      Ele as abençoará.
+      [E]Não [A]mais [E]anda nes[A]te [E]mundo,
+      Mas na [F#]gló-[B7]ria [F#]Cristo es[B7]tá
+      [B/A]Que as crianças [E/G#]inda venham:
+      Ele [A]as [E]a - [A]ben - [E/B]ço - [B7]a - [E]rá.
 
-      Minhas mãos tão pequeninas
-      Te suplicam, ó Senhor:
-      Dá-me, pois, a tua bênção,
-      Tua graça e teu amor!
+      [E]Mi-[A]nhas [E]mãos tão pe[A]que-[E]ninas,
+      Te su[F#]pli-[B7]cam, [F#]ó Se[B7]nhor:
+      [B/A]Dá-me, pois, a [E/G#]tua bênção,
+      Tu[A]a [E]gra-[A]ça e [E/B]teu [B7]a-[E]mor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

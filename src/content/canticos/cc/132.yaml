@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 132
 titulo: Ebenezer
@@ -6,23 +6,34 @@ pessoas:
   - John Wyeth (1770-1858)
   - Robert Robinson (1735-1790)
 versoes:
-  - chordpro: |-
-      Fonte Tu de toda benção, vem o canto me inspirar,
-      Dons de Deus que nunca cessam, quero em alto som louvar!
+  - tom: D
+    chordpro: |-
+      [D]Fonte tu de toda [A]bênção,
+      [D/F#]Vem o [G]canto me [A]inspi[D]rar;
+      [A]Dons de [D]Deus, que nunca [A]cessam,
+      [D/F#]Quero em [G]alto [A]som lou[D]var.
+      [A]Oh, en[D]si - [D/F#]na o [G]novo [D]canto
+      [A/G]Dos re[D/F#]midos [G]lá dos [D]céus
+      [A]Ao teu [D]servo e ao povo [A]san - [A/G]to,
+      [D/F#]Pra lou[G]varmos-[A]te, bom [D]Deus!
 
-      Oh! ensina o novo canto dos remidos lá na cruz
-      Ao Teu servo e ao povo santo prá louvarmos Te bom Deus!
+      [D]Cá meu “Ebenézer” [A]ergo,
+      [D/F#]Pois Je[G]sus me [A]socor[D]reu;
+      [A]E, por [D]sua graça, es[A]pero
+      [D/F#]Transpor[G]tar-me [A]para o [D]céu.
+      [A]Eu, per[D]di - [D/F#]do, pro[G]curou-[D]me,
+      [A/G]Longe do [D/F#]meu [G]Deus, sem [D]luz;
+      [A]Macu[D]lado e vil, la[A]vou-[A/G]me
+      [D/F#]Com seu [G]sangue o [A]bom Je[D]sus.
 
-      Sim meu Deus a Ti adoro, pois Jesus me socorreu.
-      E por Sua graça espero, transportar-me para o céu!
-
-      Eu perdido procurou-me, longe do meu Deus, sem luz;
-      Maculado e vil lavou-me, com Seu sangue o bom Jesus!
-
-      Devedor à Tua Graça, cada dia e hora sou.
-      Teu desvelo sempre faça com que eu ame a Ti Senhor!
-
-      Eis minha alma vacilante, toma-a prende-a com amor;
-      Para que ela a todo instante, glorifique a Ti Senhor!
+      [D]Devedor à tua [A]graça,
+      [D/F#]Cada [G]dia e [A]hora [D]sou;
+      [A]Teu des[D]velo sempre [A]faça,
+      [D/F#]Com que eu [G]ame a [A]ti, Se[D]nhor.
+      [A]Eis mi[D]nha al-[D/F#]ma [G]vacilan[D]te:
+      [A]Toma-a, [D]prende-[D/F#]a [G]com a[D]mor,
+      [A]Para que [D]ela, a todo ins[A]tan - [A/G]te,
+      [D/F#]Glori-[G]fique a [A]ti, Se[D]nhor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

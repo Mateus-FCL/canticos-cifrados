@@ -1,34 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 351
 titulo: Direção Divina
 versoes:
-  - chordpro: |-
-      As tuas mãos dirigem meu destino.
-      Ó Deus de amor, que sempre seja assim!
-      Teus são os meus poderes, minha vida;
-      Em tudo, eterno Pai, dispõe de mim.
-      Meus dias sejam curtos ou compridos,
-      Passados em tristezas ou prazer,
-      Em sombra ou luz, é tudo como ordenas
-      E eu tenho por bem-vindo o teu querer.
+  - tom: G
+    chordpro: |-
+      [G]As tuas mãos [G/B] di[C]rigem meu des[C/D]ti - [G]no; [Em]
+      Ó Deus de a[Am]mor! que [D7]sempre seja as[G]sim! [C/D]
+      Teus são os [G]meus [G/B] po[C]deres, minha [C/D]vi - [G]da;
+      [Em]Em tudo, e[D]terno [C]Pai, dis[D4]põe [D]de [G]mim
+      Meus [D7]dias, [A7]sejam curtos ou com[D]pridos,
+      Pas[D/F#]sados [G]em [B7/F#] tris[Em]tezas [A7]ou pra[D7]zer,
+      Em sombra ou [G]luz, é [G7]tudo como or[C]denas!
+      E [Am]eu [C/D]tenho [G]por bem-vindo o [D4]teu [D]que-[G]rer.
 
-      As tuas mãos dirigem meu destino,
-      Cravadas dantes na sangrenta cruz;
-      Por meus pecados foram transpassado
-      E posso nelas descansar, Jesus!
-      Nos céus erguidas, sempre intercedeu
-      As santas mãos não pedirão em vão;
-      Ao seu cuidado, em plena confiança,
-      Entrego a minha eterna salvação.
+      [G]As tuas mãos [G/B] di[C]rigem meu des[C/D]ti - [G]no; [Em]
+      Gra[Am]vadas [D7]dantes na sangrenta [G]cruz! [C/D]
+      Por meus pe[G]ca [G/B] - dos [C]foram transpas[C/D]sa - [G]das,
+      [Em]E posso [D]nelas [C]descan[D4]sar, [D]Je-[G]sus!
+      Nos céus er[D7]guidas, [A7]sempre interce[D]dendo,
+      As [D/F#]santas [G]mãos [B7/F#] não [Em]pedi[A7]rão em [D7]vão!
+      Ao seu cui[G]dado, em [G7]plena confi[C]ança,
+      [Am]En - [C/D]trego a [G]minha eterna [D4]sal-[D]va-[G]ção!
 
-      As tuas mãos dirigem meu destino;
-      Acasos para mim não haverá.
-      O grande Pai vigia o meu caminho
-      E sem motivo não me aflingirá.
-      Eu tenho em seu poder constante amparo,
-      Forte é seu braço, imenso o seu amor;
-      E em breve, entrando na cidade eterna
-      Eu louvarei meu guia e Salvador.
+      [G]As tuas mãos [G/B] di[C]rigem meu des[C/D]ti - [G]no; [Em]
+      A[Am]casos, [D7]para mim, não have[G]rá! [C/D]
+      O grande [G]Pai [G/B] vi[C]gia o meu ca[C/D]mi - [G]nho,
+      [Em]E sem mo[D]tivo [C]não me a[D4]fli - [D]gi - [G]rá.
+      Eu tenho em [D7]seu po[A7]der constante am[D]paro,
+      [D/F#]Forte é [G]seu [B7/F#]bra - ço, i[Em]menso o [A7]seu a[D7]mor;
+      E em breve, en[G]trando [G7]na cidade e[C]terna,
+      [Am]Eu [C/D]louva[G]rei meu Guia e [D4]Sal-[D]va-[G]dor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

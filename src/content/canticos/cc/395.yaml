@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 395
 titulo: Cristo Satisfaz
@@ -6,29 +6,26 @@ pessoas:
   - William Augustus Ogden (1847-1897)
   - J.J.Maxfield
 versoes:
-  - chordpro: |-
-      Riquezas não preciso ter, mas sim celeste bem;
-      Nem falsa paz ou vão prazer, porquanto o crente tem.
-      Eterno gozo no Senhor, por desfrutar o Seu amor;
+  - tom: C
+    chordpro: |-
+      [C]Riquezas [F]não preciso [C]ter, [C/E]Mas, [F]sim, celeste [C]bem;
+      Nem [G7]falsa paz ou [F]vão pra[C]zer, Por[G]quanto o [D7]crente [G]tem
+      [G7]E - [C]terno [Am]gozo no Se[Dm]nhor, Por [G7]desfrutar o seu a[C]mor.
 
-      Com Cristo estou contente, Ele me satisfaz!
-      Com esse amor do Salvador, agora estou contente,
-      Agora estou contente!
+      {soc: Coro}
+      [C]Com Cristo estou [G7/D]con - [C/E]tente, [F]Ele me satis[C]faz;
+      Com [G]esse a[G/F]mor do [C/E]Salvador,
+      A[C]gora es[G7/D]tou con[C/E]ten - [G]te,
+      A[F]gora es[C/G]tou con[G]ten-[C]te.
+      {eoc}
 
-      Do mundo as honras para mim, perderam seu valor.
-      Já tenho a paz divina enfim, servindo ao meu Senhor.
-      Terei meu gozo principal, ao vElo em glória triunfal;
+      Do [C]mundo as [F]honras para [C]mim, [C/E]Per - [F]deram seu va[C]lor,
+      Já [G7]tenho a paz di[F]vina, en[C]fim, Ser[G]vindo ao [D7]meu Se[G]nhor.
+      [G7]Te-[C]rei meu [Am]gozo princi[Dm]pal, Ao [G7]vê-lo em glória triun[C]fal.
 
-      Com Cristo estou contente, Ele me satisfaz!
-      Com esse amor do Salvador, agora estou contente,
-      Agora estou contente!
-
-      Até que esteja lá no céu, aonde Cristo entrou;
-      E veja a face já sem véu, de quem me resgatou.
-      Desejo só aqui viver, de um modo que Lhe de prazer;
-
-      Com Cristo estou contente, Ele me satisfaz!
-      Com esse amor do Salvador, agora estou contente,
-      Agora estou contente!
+      Até [C]que es[F]teja lá no [C]céu, [C/E]A - [F]onde Cristo en[C]trou,
+      E [G7]veja a face [F]já sem [C]véu, De [G]quem me [D7]resga[G]tou,
+      [G7]De - [C]sejo [Am]só aqui vi[Dm]ver, De um [G7]modo que lhe dê pra[C]zer.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

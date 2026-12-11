@@ -1,51 +1,53 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 142
 titulo: A Cidade Celeste
 versoes:
-  - chordpro: |-
-      Ó Sião celeste, repouso dos santos,
-      O teu arquiteto se chama o SENHOR;
-      Em ti entraremos, com gozo e canto,
-      Com os que adoram o bom Salvador,
-      Em bela planície estás situada,
-      E que majestosa rainha és tu!
-      De pedras preciosas estás adornada;
-      Demonstras a glória de Cristo Jesus.
-      De Cristo Jesus. de Cristo Jesus.
-      Demonstras a glória de Cristo Jesus.
+  - tom: C
+    chordpro: |-
+      Ó [C]Sião ce[F]leste, re[G]pouso dos [C]santos,
+      O [F]teu arqui[D]teto se chama o SE[G]NHOR;
+      Em [C]ti entra[G]remos, com [C]gozo e canto,
+      Com [F]os que a[C]doram o [G]bom Salva[C]dor,
+      Em [C]bela pla[F]nície estás si[C]tuada,
+      E [Am]que majes[D]tosa rainha és [G]tu!
+      De [C]pedras preciosas estás ador[G]na[C]da;
+      De[Am]monstras a [G]glória de Cristo Je[C]sus.
+      De [G]Cristo Je[C]sus. de Cristo Jesus.
+      De[Am]monstras a [G]glória de Cristo Je[C]sus.
 
-      Teus belos caminhos tratados com zelo,
-      E as tuas torres, que vistas farão!
-      De todos os palácios, grandioso é o modelo;
-      Em ti nós teremos a consolação;
+      Teus [C]belos ca[F]minhos tra[G]tados com [C]zelo,
+      E [F]as tuas [D]torres, que vistas fa[G]rão!
+      De [C]todos os pa[G]lácios, gran[C]dioso é o modelo;
+      Em [F]ti nós te[C]remos a [G]consola[C]ção;
       As portas do muro são todas formosas;
       A praça é calçada de ouro que luz;
-      Em ti essas coisas são mui gloriosas,
-      E és toda cheia da paz de Jesus!
-      Da paz de Jesus, da paz de Jesus.
-      E és toda cheia da paz de Jesus.
+      Em [C]ti essas coisas são mui glo[G]rio[C]sas,
+      [Am]E és toda [G]cheia da paz de Je[C]sus!
+      Da [G]paz de Je[C]sus, da paz de Jesus.
+      [Am]E és toda [G]cheia da paz de Je[C]sus.
 
-      Jamais haverá em ti noite alguma,
-      Teu grande luzeiro perpétuo será;
-      Sem a luz do sol, nem d’estrelas ou lua.
-      A glória de Cristo te alumiará.
-      E neste esplendor, de um sol verdadeiro,
-      Os santos e anjos do céu entrarão,
-      E virá na frente Jesus, o Cordeiro;
-      Com Ele pra sempre ali reinarão.
-      Ali reinarão, ali reinarão,
-      Com Ele pra sempre ali reinarão.
+      Ja[C]mais have[F]rá em ti [G]noite al[C]guma,
+      Teu [F]grande lu[D]zeiro perpétuo se[G]rá;
+      [C]Sem a luz do [G]sol, nem d’es[C]trelas ou lua.
+      A [F]glória de [C]Cristo te a[G]lumia[C]rá.
+      E [C]neste es[F]plendor, de um sol verda[C]deiro,
+      Os [Am]santos e [D]anjos do céu entra[G]rão,
+      E [C]virá na frente Jesus, o Cor[G]dei[C]ro;
+      [Am]Com Ele pra [G]sempre ali reina[C]rão.
+      A[G]li reina[C]rão, ali reinarão,
+      [Am]Com Ele pra [G]sempre ali reina[C]rão.
 
-      Oh! que grande festa nos é concedida,
-      Com a mesa posta, espera o Senhor,
-      A todos inscritos no livro da vida,
-      E que já da morte não têm mais temor;
-      De todos os que foram por Cristo comprados,
-      O lindo cortejo composto será;
-      E Deus, que há dado o Seu filho amado,
-      Com Cristo na glória, os consolará,
-      Os consolará, os consolará,
-      Com Cristo na glória, os consolará.
+      Oh! [C]que grande [F]festa [G]nos é conce[C]dida,
+      Com [F]a mesa [D]posta, espera o Se[G]nhor,
+      A [C]todos ins[G]critos no [C]livro da vida,
+      E [F]que já da [C]morte não [G]têm mais te[C]mor;
+      De [C]todos os que [F]foram por Cristo com[C]prados,
+      O [Am]lindo cor[D]tejo composto se[G]rá;
+      E [C]Deus, que há dado o Seu filho a[G]ma[C]do,
+      Com [Am]Cristo na [G]glória, os consola[C]rá,
+      Os [G]consola[C]rá, os consolará,
+      Com [Am]Cristo na [G]glória, os consola[C]rá.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

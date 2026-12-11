@@ -1,34 +1,25 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 194
 titulo: A Mensagem Celeste
 versoes:
-  - chordpro: |-
-      A mensagem vem de Deus,
-      Que Jesus é Salvador!
-      Oh, clamai, vós, filhos seus;
-      É Jesus o Salvador!
-      Proclamai, com grande ardor,
-      Que Deus ama ao pecador,
-      Que seu Filho ao mundo deu
-      Para ser o Salvador!
+  - tom: G
+    chordpro: |-
+      [G]A mensagem [C/D]vem de [G]Deus, Que Je[G/B]sus é [Em]Salva[D]dor!
+      [D7]Ó [G]clamai, [C/D]vós filhos [G]seus: É Je[D7]sus o Salva[G]dor!
+      [G7]Procla[C]mai com grande ar[C/E]dor
+      Que Deus [G/D]ama ao peca[D7]dor,
+      Que seu [G]Filho ao [G/F]mundo [C/E]deu, [Cm/Eb]Para [G/D]ser o [D]Salva[G]dor!
 
-      Ó vós, povos, eis o dom:
-      É Jesus o Salvador!
-      Por seu sangue dá perdão!
-      É Jesus o Salvador!
-      Ilhas todas, exultai,
-      Seu amor considerai;
-      E vós, anjos, proclamai
-      Que Jesus é Salvador!
+      [G]Ó vós, [C/D]povos, [G]eis o dom: É Je[G/B]sus o [Em]Salva[D]dor!
+      [D7]Por seu [G]sangue [C/D]dá per[G]dão! É Je[D7]sus o Salva[G]dor!
+      [G7]Ilhas [C]todas, exul[C/E]tai, Seu a[G/D]mor conside[D7]rai;
+      E vós, [G]anjos, [G/F]procla[C/E]mai, [Cm/Eb]Que Je[G/D]sus é [D]Salva[G]dor!
 
-      Ó vós, santos, já bradai:
-      É Jesus o Salvador!
-      Vós, nações, oh, jubilai!
-      É Jesus o Salvador!
-      Salvação de graça dá.
-      Hoje a todo pecador.
-      Glória! Glória a Deus Jeová,
-      Pois Jesus é Salvador!
+      Ó vós, [G]santos, [C/D]já bra[G]dai: É Je[G/B]sus o [Em]Salva[D]dor!
+      [D7]Vós na[G]ções, oh! [C/D]jubi-[G]lai! É Je[D7]sus o Salva[G]dor!
+      [G7]Salva[C]ção de graça [C/E]dá, Hoje a [G/D]todo peca[D7]dor.
+      [G]Glória! [G/F]Glória a [C/E]Deus Jeo[Cm/Eb]vá, Pois Je[G/D]sus é [D]Salva[G]dor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

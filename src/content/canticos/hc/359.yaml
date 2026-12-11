@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 359
 titulo: Vem a Mim, Pecador
 versoes:
-  - chordpro: |-
-      Eis que clamo, Eu Jesus, o poderoso,
-      Vem a Mim, pecador;
-      Quero dar-te Minha paz, perdão e gozo.
-      Vem a Mim, sofredor.
+  - tom: Bb
+    chordpro: |-
+      Eis que [Bb]clamo, Eu Jesus, o pode[Eb]roso,
+      Vem a [F]Mim, peca[Bb]dor;
+      Quero [Bb]dar-te Minha paz, perdão e [Eb]gozo.
+      Vem a [C]Mim, sofre[F]dor.
 
       {soc: Coro}
-      Eu te amo, ó pecador perdido,
-      Morri p’ra ser teu Salvador,
-      Por teus crimes e pecados fui ferido;
-      Vem a Mim, sofredor.
+      Eu [F]te amo, ó pecador per[Bb]dido,
+      Mor[F]ri p’ra ser teu Salva[D][F]dor,
+      Por teus [Bb]crimes e pecados fui fe[Eb]rido;
+      Vem a [F]Mim, sofre[Bb]dor.
       {eoc}
 
-      Dos pecados hoje posso libertar-te,
-      Vem a Mim, pecador;
-      Pois na cruz, Eu padecendo, quis livrar-te,
-      Vem a Mim, sofredor.
+      Dos pe[Bb]cados hoje posso liber[Eb]tar-te,
+      Vem a [F]Mim, peca[Bb]dor;
+      Pois na [Bb]cruz, Eu padecendo, quis li[Eb]vrar-te,
+      Vem a [C]Mim, sofre[F]dor.
 
       {soc: Coro}
-      Eu te amo, ó pecador perdido,
-      Morri p’ra ser teu Salvador,
-      Por teus crimes e pecados fui ferido;
-      Vem a Mim, sofredor.
+      Eu [F]te amo, ó pecador per[Bb]dido,
+      Mor[F]ri p’ra ser teu Salva[D][F]dor,
+      Por teus [Bb]crimes e pecados fui fe[Eb]rido;
+      Vem a [F]Mim, sofre[Bb]dor.
       {eoc}
 
-      Hoje quero te fazer feliz, ditoso,
-      Vem a Mim, pecador;
-      Com meu sangue abri um trilho glorioso,
-      Vem a Mim, sofredor.
+      Hoje [Bb]quero te fazer feliz, di[Eb]toso,
+      Vem a [F]Mim, peca[Bb]dor;
+      Com meu [Bb]sangue abri um trilho glo[Eb]rioso,
+      Vem a [C]Mim, sofre[F]dor.
 
       {soc: Coro}
-      Eu te amo, ó pecador perdido,
-      Morri p’ra ser teu Salvador,
-      Por teus crimes e pecados fui ferido;
-      Vem a Mim, sofredor.
+      Eu [F]te amo, ó pecador per[Bb]dido,
+      Mor[F]ri p’ra ser teu Salva[D][F]dor,
+      Por teus [Bb]crimes e pecados fui fe[Eb]rido;
+      Vem a [F]Mim, sofre[Bb]dor.
       {eoc}
 
-      Não desprezes com orgulho o Meu convite
-      Vem a Mim, pecador;
-      Pois teu coração é fraco, não resiste,
-      Vem a Mim, sofredor.
+      Não des[Bb]prezes com orgulho o Meu con[Eb]vite
+      Vem a [F]Mim, peca[Bb]dor;
+      Pois teu coração é fraco, não re[Eb]siste,
+      Vem a [C]Mim, sofre[F]dor.
 
       {soc: Coro}
-      Eu te amo, ó pecador perdido,
-      Morri p’ra ser teu Salvador,
-      Por teus crimes e pecados fui ferido;
-      Vem a Mim, sofredor.
+      Eu [F]te amo, ó pecador per[Bb]dido,
+      Mor[F]ri p’ra ser teu Salva[D][F]dor,
+      Por teus [Bb]crimes e pecados fui fe[Eb]rido;
+      Vem a [F]Mim, sofre[Bb]dor.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

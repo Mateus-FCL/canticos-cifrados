@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 413
 titulo: Meu Pastor
 versoes:
-  - chordpro: |-
-      Meu Pastor é Jesus Cristo
-      NEle quero confiar;
-      Com Jesus, não tenho falta,
-      Junto a Ele eu quEro andar;
-      Me conduz ao bom descanso;
-      Para o campo verde em flor,
-      Refrigera, sim, minh’alma,
-      Saciando-me de amor.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Meu Pastor é Je[F]sus Cris[Bb]to
+      [Eb]NEle quero [F]con[Bb]fiar;
+      [Bb]Com Jesus, não te[F]nho fal[Gm]ta,
+      [Eb]Junto a [F]Ele eu quEro an[Bb]dar;
+      [Gm]Me conduz ao bom des[D]canso;
+      [Bb]Para o campo [F]verde em flor,
+      [Bb]Refrigera, sim, [F]minh’[Gm]alma,
+      [Eb]Sa[Bb]ciando-[F]me de a[Bb]mor.
 
-      Ele é meu companheiro;
-      Com Jesus desejo andar;
-      Pois me dá vigor e força,
-      P’ra que eu possa caminhar;
-      Ele é quem dá coragem,
-      Para nada eu temer;
-      Mesmo próximo à morte
-      Certo estou que vou vencer.
+      [Bb]Ele é meu [F]companhei[Bb]ro;
+      [Eb]Com Jesus dese[F]jo an[Bb]dar;
+      [Bb]Pois me dá vigor [F]e [Gm]força,
+      [Eb]P’ra que eu [F]possa cami[Bb]nhar;
+      [Gm]Ele é quem dá co[D]ragem,
+      [Bb]Para nada [F]eu temer;
+      [Bb]Mesmo próximo [F]à mor[Gm]te
+      [Eb]Certo es[Bb]tou que [F]vou ven[Bb]cer.
 
-      Caminhando ao Seu lado
-      Não mais temerei o mal;
-      Seu bordão e Seu cajado
-      Dão-me proteção real;
-      Contra o meu inimigo
-      O Senhor sempre virá;
-      Me prepara uma mesa
-      E comigo nela está.
+      [Bb]Caminhando [F]ao Seu [Bb]lado
+      [Eb]Não mais teme[F]rei o [Bb]mal;
+      [Bb]Seu bordão e Seu [F]ca[Gm]jado
+      [Eb]Dão-me pro[F]teção [Bb]real;
+      [Gm]Contra o meu ini[D]migo
+      [Bb]O Senhor sem[F]pre virá;
+      [Bb]Me prepara u[F]ma me[Gm]sa
+      [Eb]E co[Bb]migo ne[F]la es[Bb]tá.
 
-      Unge a cabeça minha
-      Com óleo do Seu amor;
-      O meu gozo é transbordante,
-      Pois meu cálice tem dulçor;
-      Por Sua misericórdia
-      E por Seu sublime bem
-      Habitarei em Sua casa
-      Eternamente, amém?
+      [Bb]Unge a ca[F]beça mi[Bb]nha
+      [Eb]Com óleo do [F]Seu a[Bb]mor;
+      [Bb]O meu gozo é trans[F]bordan[Gm]te,
+      [Eb]Pois meu [F]cálice tem dul[Bb]çor;
+      [Gm]Por Sua miseri[D]córdia
+      [Bb]E por Seu su[F]blime bem
+      [Bb]Habitarei em [F]Sua [Gm]casa
+      [Eb]Eter[Bb]namen[F]te, a[Bb]mém?
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

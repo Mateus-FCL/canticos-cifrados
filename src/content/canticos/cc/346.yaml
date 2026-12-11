@@ -1,42 +1,44 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 346
 titulo: Meu Deus Proverá
 versoes:
-  - chordpro: |-
-      Na forte aflição, nos perigos e dor,
-      Na vil traição e no negro terror,
-      Com toda a certeza vitória virá;
-      É firme a promessa: 'Meu Deus proverá.'
-      'Meu Deus proverá, meu Deus proverá.'
-      É firme a promessa: 'Meu Deus proverá.'
+  - tom: F
+    chordpro: |-
+      [F]Na forte a[Bb]flição, [F]nos [Dm]peri-[C4]gos [C]e [F]dor, [F/A]
+      Na [Bb]vil trai[F]ção e no [C7]ne-[G7]gro ter[C4]ror, [C]
+      Com [F]toda [Bb]a cer[F]te - [Dm]za [C4]vi[C]tó - ria vi[F]rá; [F/A]
+      É [Bb]firme a pro[F]messa: “Meu [C4]Deus pro[C]ve[F]rá,
+      Meu [C7]Deus proverá, Meu [F]Deus prove[C7]rá.”
+      É [F]firme [C]a pro[F]messa: “Meu [B°]Deus [F/C]pro[C7]ve[F]rá.”
 
-      Às aves do céu dá sustento o bom Deus,
-      E com mais prazer Ele cuida dos seus,
-      Pois nada de bom aos fiéis faltará;
-      Que grande verdade: 'Meu Deus proverá.'
-      'Meu Deus proverá, meu Deus proverá.'
-      Que grande verdade: 'Meu Deus proverá.'
+      Às [F]a - [Bb]ves do [F]céu dá sus[Dm]tento [C4]o [C]bom [F]Deus, [F/A]
+      E [Bb]com mais pra[F]zer ele [C7]cui - [G7]da dos [C4]seus, [C]
+      Pois, [F]na - [Bb]da de [F]bom aos fi[Dm]éis [C4]falta[C]rá; [F] [F/A]
+      Que [Bb]grande ver[F]dade: “Meu [C4]Deus pro[C]ve[F]rá,
+      Meu [C7]Deus proverá, Meu [F]Deus prove[C7]rá.”
+      Que [F]gran-[C]de ver[F]dade: “Meu [B°]Deus [F/C]pro[C7]ve[F]rá.”
 
-      Se vem Satanás e nos quer assustar
-      Com medo falaz para a fé nos tirar,
-      Não pode; que é nossa e pra sempre será
-      A rica promessa: 'Meu Deus proverá.'
-      'Meu Deus proverá, meu Deus proverá.'
-      A rica promessa: 'Meu Deus proverá.'
+      Se [F]vem Sa[Bb]tanás [F]e nos [Dm]quer as[C4]sus[C]tar [F] [F/A]
+      Com [Bb]medo fa[F]laz para a [C7]fé [G7]nos ti[C4]rar, [C]
+      Não [F]po - [Bb]de; que é [F]nos - sa e pra [Dm]sem-[C4]pre se[C]rá [F] [F/A]
+      A [Bb]rica pro[F]messa: “Meu [C4]Deus pro[C]ve[F]rá,
+      Meu [C7]Deus proverá, Meu [F]Deus prove[C7]rá.”
+      A [F]ri - [C]ca pro[F]messa: “Meu [B°]Deus [F/C]pro[C7]ve[F]rá.”
 
-      A nossa virtude Ele pode aumentar;
-      Jesus nos ajuda a vitória a ganhar;
-      Do vil inimigo nos esconderá;
-      Com grande largueza: 'Meu Deus proverá'.
-      'Meu Deus proverá, meu Deus proverá.'
-      Com grande largueza: 'Meu Deus proverá.'
+      A [F]nos-[Bb]sa vir[F]tude Ele [Dm]pode au[C4]men[C]tar; [F] [F/A]
+      Je[Bb]sus nos a[F]juda a vi[C7]tória [G7]a ga[C4]nhar; [C]
+      Do [F]vil [Bb]ini[F]mi - go nos [Dm]es[C4]con - [C]de - [F]rá; [F/A]
+      Com [Bb]grande lar[F]gueza: “Meu [C4]Deus pro[C]ve[F]rá,
+      Meu [C7]Deus proverá, Meu [F]Deus prove[C7]rá.”
+      Com [F]gran-[C]de lar[F]gueza: “Meu [B°]Deus [F/C]pro[C7]ve[F]rá.”
 
-      Na hora final, quando a morte chegar,
-      A voz do Senhor só nos há de alegrar;
-      E mesmo na morte eu hei de cantar
-      Com plena certeza: 'Meu Deus proverá.'
-      'Meu Deus proverá, meu Deus proverá.'
-      Com plena certeza: 'Meu Deus proverá.'
+      Na [F]ho - [Bb]ra fi[F]nal, quando a [Dm]mor - [C4]te che[C]gar, [F] [F/A]
+      A [Bb]voz do Se[F]nhor só nos [C7]há [G7]de ale[C4]grar; [C]
+      E [F]mes-[Bb]mo na [F]mor - te eu [Dm]hei [C4]de can[C]tar [F] [F/A]
+      Com [Bb]plena cer[F]teza: “Meu [C4]Deus pro[C]ve[F]rá,
+      Meu [C7]Deus proverá, Meu [F]Deus prove[C7]rá.”
+      Com [F]ple-[C]na cer[F]teza: “Meu [B°]Deus [F/C]pro[C7]ve[F]rá.”
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

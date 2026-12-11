@@ -1,32 +1,26 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 421
 titulo: Conversação Cristã
 versoes:
-  - chordpro: |-
-      Sabeis falar de tudo
-      Que neste mundo há,
-      Mas nem sequer palavra
-      De Deus, que tudo dá?!
+  - tom: D
+    chordpro: |-
+      [D]Sabeis fa[D/F#]lar de [G]tudo, Que [D/A]neste [E7/B]mundo [A4]há, [A]
+      [A7]Mas [D]nem se[D/F#]quer pa[G]lavra, De [D/A]Deus que [A7]tudo [D]dá?!
 
-      Irmãos! Irmãos! Falemos
-      De nosso Salvador;
-      Oremos ou cantemos
-      E demos-lhe louvor!
+      {soc: Coro}
+      Ir[D]mãos! Ir[G]mãos, fa[D]lemos, De [D/F#]nosso [G]Salva[A4]dor; [A]
+      [A7]O - [D]remos, [D/F#]ou can[G]temos, E [D/A]demos-[A7]lhe lou[D]vor!
+      {eoc}
 
-      Falamos do mau tempo,
-      Do frio e do calor;
-      Oh, bem melhor seria
-      Falar do Salvador!
+      [D]Falamos [D/F#]do mau [G]tempo, Do [D/A]frio e [E7/B]do ca[A4]lor; [A]
+      [A7]Oh! [D]bem me[D/F#]lhor se[G]ria, Fa[D/A]lar do [A7]Salva[D]dor!
 
-      Falemos da bondade
-      Do grande Salvador,
-      De sua excelsa graça,
-      De seu imenso amor!
+      [D]Falemos [D/F#]da bon[G]dade, Do [D/A]grande [E7/B]Salva[A4]dor, [A]
+      [A7]De [D]sua ex[D/F#]celsa [G]graça, De [D/A]seu i[A7]menso a[D]mor!
 
-      Da cruz também falemos,
-      Onde ele nos quis dar
-      Seu sangue tão precioso,
-      E assim nos resgatar.
+      Da [D]cruz tam[D/F#]bém fa[G]lemos, Onde [D/A]ele [E7/B]nos quis [A4]dar [A]
+      [A7]Seu [D]sangue [D/F#]tão pre[G]cioso, E as[D/A]sim nos [A7]resga[D]tar.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

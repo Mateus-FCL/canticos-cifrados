@@ -1,27 +1,41 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 166
 titulo: As Promessas de Deus
 versoes:
-  - chordpro: |-
-      Acaso podíamos nós conseguir
-      Maior segurança do que possuir
-      As lindas promessas do nosso bom Deus,
-      Firmadas na Bíblia pra todos os seus?
+  - tom: A
+    chordpro: |-
+      [A]Acaso po[E/G#]díamos [A]nós [E/G#] [A]con - [D/A]se - [A]guir [E/G#]
+      Mai[F#m]or [E]se-[B7]gu-[E]rança do [B7/4]que [B7]pos-[E4]su[E]ir
+      As [A]lin-[E7]das [A]pro-[E7]mes-[A]sas [E/G#]do [A]nos-[F#m]so [B7]bom [E]Deus, [E/D]
+      [A/C#]Fir[E7/B]ma - [A]das [E/G#]na
+      [A]Bíblia [A]pra [E/G#]to - [A]dos [E7]os [A]seus, [E/G#]
+      [Bm]Fir[A]ma - [E/G#]das [D/F#]na
+      [E]Bí - [E/D]blia [A/C#]pra [D]to - [A/E]dos os [E]seus. [A]
 
-      Oh, nunca temais! Ele assim nos falou;
-      Sim, todos os dias convosco Eu estou;
-      O vosso sustento serei, e deveis
-      Em Mim confiar; sempre sede fiéis.
+      [A]Oh! nunca te[E/G#]mais, ele as[A]sim [E/G#] [A]nos [D/A]fa - [A]lou, [E/G#]
+      Sim, [F#m]to - [E]dos [B7]os [E]dias con[B7/4]vosco [B7]Eu es[E4]tou; [E]
+      O [A]vos-[E7]so [A]sus-[E7]ten-[A]to [E/G#]se - [A]rei, [F#m]e [B7]de - [E]veis [E/D]
+      Em [A/C#]mim [E7/B] con - [A]fi - [E/G#]ar; [A]
+      [A]Sempre [E/G#]se - [A]de [E7]fi - [A]éis, [E/G#]
+      Em [Bm]mim [A] con - [E/G#]fi - [D/F#]ar; [E]
+      [E/D]Sem - [A/C#]pre [D]se - [A/E]de [E]fi[A]éis.
 
-      Por dificuldades tereis de passar,
-      Nenhum embaraço vos deve espantar;
-      Convosco Eu estou para vos proteger
-      E o mal Eu farei para o bem concorrer.
+      [A]Por dificul[E/G#]dades te[A]reis [E/G#] [A]de [D/A]pas - [A]sar, [E/G#]
+      Ne[F#m]nhum [E]em-[B7]ba-[E]raço vos [B7/4]deve [B7]espan[E4]tar; [E]
+      Con[A]vosco [E7]eu [A]es-[E7]tou [A]pa - [E/G#]ra [A]vos [F#m]pro - [B7]te - [E]ger [E/D]
+      E o [A/C#]mal [E7/B] eu [A]fa - [E/G#]rei [A]
+      Para [A]o [E/G#]bem [A]con-[E7]cor-[A]rer, [E/G#]
+      E o [Bm]mal [A] eu [E/G#]fa - [D/F#]rei [E] [E/D]
+      Pa[A/C#]ra [D]o [A/E]bem [E]concor[A]rer.
 
-      Sim, a alma que em Cristo se refugiou,
-      Oh, todos os dias com ela Eu estou!
-      Por mais que o inferno a procure perder,
-      Jamais poderá, pois Eu vou socorrer.
+      [A]Sim, a alma que em [E/G#]Cristo se [A]re [E/G#] - [A]fu - [D/A]gi - [A]ou, [E/G#]
+      Oh! [F#m]to - [E]dos [B7]os [E]dias com [B7/4]ela [B7]eu es[E4]tou; [E]
+      Por [A]mais [E7]que o [A]in-[E7]ferno [A]a pro[E/G#]cu - [A]re [F#m]per - [B7]der, [E] [E/D]
+      Ja[A/C#]mais [E7/B] po - [A]de - [E/G#]rá, [A]
+      Pois [A]eu [E/G#]vou [A]so - [E7]cor - [A]rer, [E/G#]
+      Ja[Bm]mais [A] po - [E/G#]de - [D/F#]rá, [E] [E/D]
+      [A/C#]Pois [D]eu vou [A/E]so[E]cor[A]rer.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

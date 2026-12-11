@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 636
 titulo: Por nossa Pátria Oramos
 versoes:
-  - chordpro: |-
-      Por nossa Pátria oramos
-      A ti, supremo Deus!
-      Por nosso lar clamamos
-      A ti, ó Rei dos céus!
-      Bendize a vida pastoril,
-      Governa o brio senhoril,
-      Modera a lida mercantil!
-      - Deus salve a Pátria!
+  - tom: E
+    chordpro: |-
+      [Em]Por nossa Pátria o[B]ra[Em]mos
+      A [Em]ti, supremo [B]Deus!
+      Por [Em]nosso lar [C]clama[G]mos
+      A [G]ti, ó [Em]Rei dos [B]céus!
+      [E]Bendize a vida pastoril,
+      Go[B]verna o [E]brio [C#m]senho[B]ril,
+      Mode[E]ra a lida [A]mercantil!
+      - [E]Deus salve a [B]Pá[E]tria!
 
-      Da Pátria, que nos deste,
-      Desvie tua mão
-      Desgraças, fome e peste,
-      Perfídia e sedição!
-      Sustenta a ordem nacional,
-      O bom governo imparcial,
-      E dá-nos graça divinal!
-      - Deus salve a Pátria!
+      [Em]Da Pátria, que nos [B]des[Em]te,
+      Des[Em]vie tua [B]mão
+      Des[Em]graças, fome e [C]pes[G]te,
+      Per[G]fídia [Em]e sedi[B]ção!
+      [E]Sustenta a ordem nacional,
+      [B]O bom go[E]verno im[C#m]par[B]cial,
+      E [E]dá-nos graça [A]divinal!
+      - [E]Deus salve a [B]Pá[E]tria!
 
-      Dá-nos real civismo,
-      Fiel, constante, audaz!
-      Promove o cristianismo
-      Do Príncipe da paz!
-      Da Pátria afasta crenças vás,
-      Derrama bênçãos temporãs!
-      Dominem só. doutrinas sãs!
-      - Deus salve a Pátria!
+      [Em]Dá-nos real ci[B]vis[Em]mo,
+      [Em]Fiel, constante, au[B]daz!
+      Pro[Em]move o cristia[C]nis[G]mo
+      Do [G]Prínci[Em]pe da [B]paz!
+      [E]Da Pátria afasta crenças vás,
+      [B]Derrama [E]bênçãos [C#m]tempo[B]rãs!
+      Domi[E]nem só. doutri[A]nas sãs!
+      - [E]Deus salve a [B]Pá[E]tria!
 
-      A tua Igreja inflama
-      Com zelo e terno amor,
-      E seja o seu programa
-      Cumprido com vigor!
-      Então, os salvos de Jesus,
-      Lutando firmes pela Cruz,
-      Difundirão de Cristo a luz
-      Por toda a Pátria! Amém.
+      [Em]A tua Igreja in[B][Em]flama
+      [Em]Com zelo e terno a[B]mor,
+      E [Em]seja o seu pro[C]gra[G]ma
+      Cum[G]prido [Em]com vi[B]gor!
+      [E]Então, os salvos de Jesus,
+      [B]Lutando [E]fir[C#m]mes pela [B]Cruz,
+      Di[E]fundirão de [A]Cristo a luz
+      [E]Por toda a [B]Pá[E][A]tria! A[E]mém.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

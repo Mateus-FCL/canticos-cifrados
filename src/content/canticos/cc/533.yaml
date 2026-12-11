@@ -1,22 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 533
 titulo: Pequenos Guerreiros
 versoes:
-  - chordpro: |-
-      Eia, guerreirinhos, por Jesus lutai;
-      Confiando nele, ide, batalha!
-      Cristo comandando, vos protegerá,
-      E vitória certa sempre vos dará.
+  - tom: F
+    chordpro: |-
+      [F]Eia, [C]guerrei[F]rinhos, por [Bb]Jesus lu[F]tai!
+      Con[F]fi[C/E]ando [Dm]ne - [Dm/C]le, [G/B]ide, bata[Bb/C]lhai! [C]
+      [Gm]Cristo co[C7]man[F]dando, vos [Dm]prote[G7]ge[C]rá,
+      [F/A]E vitória [Bb]certa [F/C]sempre [C]vos da[F]rá.
 
-      Eia guerreirinhos, luz, pois, difundi;
-      Sim, a espada santa sem temor brandi;
-      Firmes nas fileiras, cheios de fervor,
-      Ide proclamando as novas do Senhor.
+      [F]Eia, [C]guerrei[F]rinhos, luz, [Bb]pois, difun[F]di;
+      [F]Sim, a es[C/E]pada [Dm]san - [Dm/C]ta [G/B]sem temor bran[Bb/C]di; [C]
+      [Gm]Firmes nas [C7]filei[F]ras, cheios [Dm]de fer[G7]vor, [C]
+      [F/A]Ide procla[Bb]mando as [F/C]novas [C]do Se[F]nhor.
 
-      Eia, guerreirinhos, com intrepidez,
-      Avançando, firmes, todos de uma vez,
-      Pois tereis vitória como galardão;
-      Sede lutadores de alta distinção.
+      [F]Eia, [C]guerrei[F]rinhos, com [Bb]intrepi[F]dez,
+      [F]Avan[C/E]çando [Dm]fir - [Dm/C]mes, [G/B]todos de uma [Bb/C]vez, [C]
+      [Gm]Pois te[C7]reis vi[F]tória [Dm]como gal[G7]ar[C]dão;
+      [F/A]Sede luta[Bb]dores de [F/C]alta [C]distin[F]ção.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

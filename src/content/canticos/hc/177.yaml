@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 177
 titulo: Salvo Estou
 versoes:
-  - chordpro: |-
-      Salvo estou, Jesus comprou-me
-      Do pecado e perdição;
-      Com Seu 'spírito já selou-me
-      Deu-me paz no coração.
+  - tom: G
+    chordpro: |-
+      [G]Salvo estou, Je[C]sus comprou-me
+      [G]Do pecado e [D]perdição;
+      [G]Com Seu 'spírito [C]já selou-me
+      [D]Deu-me paz no cora[G]ção.
 
       {soc: Coro}
-      Glória, glória, aleluia,
-      Já acheis salvação;
-      Glória, glória, aleluia,
-      Cristo deu-me redenção.
+      [G]Glória, glória, [D]aleluia,
+      [G]Já acheis [D]salvação;
+      [G]Glória, glória, [D]aleluia,
+      [G]Cristo deu-me [D]reden[G]ção.
       {eoc}
 
-      Cantarei com alegria,
-      Jubiloso som do céu.
-      Louvarei com harmonia
-      A Jesus. o amado meu.
+      [G]Cantarei com [C]alegria,
+      [G]Jubiloso [D]som do céu.
+      [G]Louvarei com [C]harmonia
+      [D]A Jesus. o amado [G]meu.
 
       {soc: Coro}
-      Glória, glória, aleluia,
-      Já acheis salvação;
-      Glória, glória, aleluia,
-      Cristo deu-me redenção.
+      [G]Glória, glória, [D]aleluia,
+      [G]Já acheis [D]salvação;
+      [G]Glória, glória, [D]aleluia,
+      [G]Cristo deu-me [D]reden[G]ção.
       {eoc}
 
-      A mensagem gloriosa
-      Duma eterna salvação,
-      Forte, sim, e poderosa,
-      Digna é de aceitação.
+      [G]A mensagem [C]gloriosa
+      [G]Duma eterna [D]salvação,
+      [G]Forte, sim, e [C]poderosa,
+      [D]Digna é de aceita[G]ção.
 
       {soc: Coro}
-      Glória, glória, aleluia,
-      Já acheis salvação;
-      Glória, glória, aleluia,
-      Cristo deu-me redenção.
+      [G]Glória, glória, [D]aleluia,
+      [G]Já acheis [D]salvação;
+      [G]Glória, glória, [D]aleluia,
+      [G]Cristo deu-me [D]reden[G]ção.
       {eoc}
 
       Ao chegar o fim da lida,
       Me recebes, Salvador;
-      Me concede eterna vida,
-      No Teu reino de amor.
+      [G]Me concede e[C]terna vida,
+      [D]No Teu reino de a[G]mor.
 
       {soc: Coro}
-      Glória, glória, aleluia,
-      Já acheis salvação;
-      Glória, glória, aleluia,
-      Cristo deu-me redenção.
+      [G]Glória, glória, [D]aleluia,
+      [G]Já acheis [D]salvação;
+      [G]Glória, glória, [D]aleluia,
+      [G]Cristo deu-me [D]reden[G]ção.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

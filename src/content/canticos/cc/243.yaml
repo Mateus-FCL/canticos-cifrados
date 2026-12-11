@@ -1,33 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 243
 titulo: Vida Eterna
 versoes:
-  - chordpro: |-
-      Oh, vinde ver Jesus, o Salvador!
-      Da morte eterna salva o pecador;
-      A todo que confia em seu amor,
-      Sim, vida eterna dá!
+  - tom: G
+    chordpro: |-
+      [G]Oh! vinde ver Jesus, o [C/E]Sal - [D/F#]va - [G]dor!
+      [D7]Da morte eterna salva o [Am7]pe - [Am/G]ca - [D7/F#]dor,
+      [G]A todo o [F/G]que con[G7]fia em [C]seu a[F7/9]mor,
+      [Am7]Sim, [G/B]vida [C]e - [G/D]ter - [D7]na [G]dá!
 
-      (Estribilho)
-      Gozo, paz, salvação, vida eterna dá!
-      Luz, amor e perdão, vida eterna dá!
-      A todo que confia em seu amor,
-      Sim, vida eterna dá!
+      {soc: Coro}
+      Gozo, [G]paz, salva[G/B]ção, [E7]vida e[Am]terna dá!
+      Luz, a[D7]mor e per[Am]dão, [D7]vida eterna [G]dá!
+      [G]A todo o [F/G]que con[G7]fia em [C]seu a[F7/9]mor,
+      [Am7]Sim, [G/B]vida [C]e - [G/D]ter - [D7]na [G]dá!
+      {eoc}
 
-      Necessitado fui ter com Jesus,
-      Minhas fraquezas todas eu lhe expus;
-      Ele apontou-me para os altos céus,
-      Pois vida eterna dá.
+      [G]Necessitado fui ter [C/E]com [D/F#]Je - [G]sus,
+      [D7]Minhas fraquezas todas [Am7]eu [Am/G]lhe ex - [D7/F#]pus;
+      [G]Ele apon[F/G]tou-me [G7]para os [C]altos [F7/9]céus,
+      [Am7]Pois [G/B]vida [C]e - [G/D]ter - [D7]na [G]dá.
 
-      Das minhas culpas ele me livrou,
-      Pois que na cruz resgate consumou;
-      Todo o pecado meu me perdoou,
-      E vida eterna dá.
+      [G]Das minhas culpas ele [C/E]me [D/F#]li - [G]vrou,
+      [D7]Pois que na cruz resgate [Am7]con - [Am/G]su - [D7/F#]mou;
+      [G]Todo o pe[F/G]cado [G7]meu me [C]perdo[F7/9]ou,
+      [Am7]E [G/B]vida [C]e - [G/D]ter - [D7]na [G]dá.
 
-      Bem sei que nada posso merecer;
-      Cumpri tão poucas vezes meu dever;
-      A Cristo, pois, eu vou me submeter,
-      Pois vida eterna dá.
+      [G]Bem sei que nada posso [C/E]me - [D/F#]re - [G]cer;
+      [D7]Cumpri tão poucas vezes [Am7]meu [Am/G]de - [D7/F#]ver;
+      [G]A Cristo, [F/G]pois, eu [G7]vou-me sub[C]me[F7/9]ter,
+      [Am7]Pois [G/B]vida [C]e - [G/D]ter - [D7]na [G]dá.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

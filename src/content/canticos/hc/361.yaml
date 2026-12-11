@@ -1,63 +1,65 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 361
 titulo: O Peregrino da Glória
 versoes:
-  - chordpro: |-
-      Peregrino segue para a glória,
-      Pois no céu em breve entrarás!
-      Ouves já os cantos de vitória?
-      Tua voz também lá unirás.
+  - tom: Eb
+    chordpro: |-
+      [Eb]Peregrino segue para a glória,
+      [Bb]Pois no céu em breve entra[Eb]rás!
+      [Eb]Ouves já os [G]cantos de vitória?
+      [Bb]Tua voz também lá uni[Eb]rás.
 
       {soc: Coro}
-      Sim, queres entoar
-      O cântico dos salvos, lá na glória,
-      Que nos céus há de sempre soar?
-      Sim, queres tu cantar,
-      Os gloriosos hinos de vitória?
-      A Jesus mil louvores entoar?
+      Sim, [Bb]queres en[Eb]toar
+      O [Ab]cântico dos salvos, lá na [Eb]glória,
+      Que nos [Bb]céus há de sempre [Eb]soar?
+      Sim, [Bb]queres tu can[Eb]tar,
+      Os [Ab]gloriosos hinos de vi[Eb]tória?
+      A Je[Ab]sus mil lou[Bb]vores en[Eb]toar?
       {eoc}
 
-      Vem do céu um som de alegria,
-      Na escura noite te chamar,
-      Mui suave e cheio de harmonia.
-      - Ó minh'alma. volta pra teu lar!
+      [Eb]Vem do céu um som de alegria,
+      [Bb]Na escura noite te cha[Eb]mar,
+      [Eb]Mui suave e [G]cheio de harmonia.
+      - Ó minh'alma. volta pra teu [Eb]lar!
 
       {soc: Coro}
-      Sim, queres entoar
-      O cântico dos salvos, lá na glória,
-      Que nos céus há de sempre soar?
-      Sim, queres tu cantar,
-      Os gloriosos hinos de vitória?
-      A Jesus mil louvores entoar?
+      Sim, [Bb]queres en[Eb]toar
+      O [Ab]cântico dos salvos, lá na [Eb]glória,
+      Que nos [Bb]céus há de sempre [Eb]soar?
+      Sim, [Bb]queres tu can[Eb]tar,
+      Os [Ab]gloriosos hinos de vi[Eb]tória?
+      A Je[Ab]sus mil lou[Bb]vores en[Eb]toar?
       {eoc}
 
-      Raios últimos do sol se escondem,
-      Na dourada porta de Sião;
-      Terminada a luta estarei onde
-      As saudades não mais chegarão.
+      [Eb]Raios últimos do sol se escondem,
+      [Bb]Na dourada porta de [Eb]Sião;
+      [Eb]Terminada a [G]luta estarei onde
+      [Bb]As saudades não mais chega[Eb]rão.
 
       {soc: Coro}
-      Sim, queres entoar
-      O cântico dos salvos, lá na glória,
-      Que nos céus há de sempre soar?
-      Sim, queres tu cantar,
-      Os gloriosos hinos de vitória?
-      A Jesus mil louvores entoar?
+      Sim, [Bb]queres en[Eb]toar
+      O [Ab]cântico dos salvos, lá na [Eb]glória,
+      Que nos [Bb]céus há de sempre [Eb]soar?
+      Sim, [Bb]queres tu can[Eb]tar,
+      Os [Ab]gloriosos hinos de vi[Eb]tória?
+      A Je[Ab]sus mil lou[Bb]vores en[Eb]toar?
       {eoc}
 
-      De Jesus, o sangue, dá entrada;
-      Glória a Deus, a porta aberta está!
-      Queres tu no céu feliz morada?
-      Pois será mui triste não ir lá.
+      [Eb]De Jesus, o sangue, dá entrada;
+      [Bb]Glória a Deus, a porta aberta es[Eb]tá!
+      [Eb]Queres tu no [G]céu feliz morada?
+      [Bb]Pois será mui triste não ir [Eb]lá.
 
       {soc: Coro}
-      Sim, queres entoar
-      O cântico dos salvos, lá na glória,
-      Que nos céus há de sempre soar?
-      Sim, queres tu cantar,
-      Os gloriosos hinos de vitória?
-      A Jesus mil louvores entoar?
+      Sim, [Bb]queres en[Eb]toar
+      O [Ab]cântico dos salvos, lá na [Eb]glória,
+      Que nos [Bb]céus há de sempre [Eb]soar?
+      Sim, [Bb]queres tu can[Eb]tar,
+      Os [Ab]gloriosos hinos de vi[Eb]tória?
+      A Je[Ab]sus mil lou[Bb]vores en[Eb]toar?
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

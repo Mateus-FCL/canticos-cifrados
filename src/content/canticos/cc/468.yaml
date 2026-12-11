@@ -1,41 +1,32 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 468
 titulo: Testemunhos
 versoes:
-  - chordpro: |-
-      Eia, crentes destemidos!
-      Da verdade convencidos,
-      Para a luta apercebidos,
-      No combate entrai!
-      Eis que surgem, aleivosos,
-      Erros grandes, perniciosos;
-      Nestes tempos perigosos,
-      Vossa fé mostrai!
-      O dever vos chama.
-      Vosso Deus proclama
-      A santa lei de Cristo Rei,
-      Que vosso ardor reclama.
-      Confessai, pois, resolutos,
-      Fervorosos, incorruptos,
-      E com lábios impolutos:
-      Deus, verdade e fé!
+  - tom: A
+    chordpro: |-
+      [A]Eia, [D]cren-[E]tes [A]des-[E]te-[A]mi-[F#m]dos!
+      [Bm]Da [F#]ver-[Bm]dade [E]con-[B]ven-[E]cidos,
+      [A]Para a [D]luta [E]a-[A]per-[E]ce-[A]bi - [D]dos, [A]no com[E]bate en[A]trai!
+      [A]Eis que [D]sur[E]gem, [A]a-[E]lei-[A]vo-[F#m]sos,
+      [Bm]Er - [F#]ros [Bm]grandes, [E]per-[B]nici[E]osos;
+      [A]Nestes [D]tempos [E]pe-[A]ri-[E]go-[A]sos, [D]vossa [A]fé [E]mos[A]trai!
+      [E]O dever vos chama, [E/G#] [A]Vosso Deus proclama
+      [A]A santa lei do Cristo Rei, que vosso ardor re[A/C#]clama.
+      [D]Confes[A]sai, pois, [Bm]reso[F#m]lutos, [G]fervo[Bm]rosos, [B7]in-[E]cor-[B7]rup[E]tos, [E/D]
+      [A/C#]E com [D]lá-[E]bios [F#m]im - [E]po-[A]lu-[D]tos: [A/E]Deus, ver[E]dade e [A]fé!
 
-      Vós, por Cristo libertados,
-      Não sejais escravizados!
-      Os direitos alcançados
-      Firmes conservai!
-      Salvação por homens dada,
-      Paz fingida, paz comprada,
-      Lei de Deus falsificada,
-      Tudo rejeitai!
-      Lei de Deus não muda.
-      O Senhor ajuda
-      Ao que a cumprir sem desistir,
-      E seu preceito estuda.
-      Avançai, pois, exultando,
-      Sempre em Cristo confiando,
-      Vosso testemunho dando:
-      Deus, verdade e fé!
+      [A]Vós, por [D]Cris-[E]to [A]li-[E]ber-[A]ta - [F#m]dos,
+      [Bm]Não [F#]se-[Bm]jais [E]escra-[B]vi-[E]zados!
+      [A]Os di[D]rei-[E]tos [A]al-[E]can-[A]ça-[D]dos [A]firmes [E]conser[A]vai!
+      [A]Salva[D]ção [E]por [A]ho-[E]mens [A]da - [F#m]da,
+      [Bm]Paz [F#]fin - [Bm]gida, [E]paz [B]com[E]prada
+      [A]Lei de [D]Deus [E]fal-[A]si-[E]fi-[A]ca-[D]da, [A]tudo [E]rejei[A]tai!
+      [E]Lei de Deus não muda, [E/G#] [A]O Senhor ajuda
+      [A]Ao que a cumprir sem desistir, e seu preceito es[A/C#]tuda.
+      [D]Avan[A]çai, pois, [Bm]exul[F#m]tando,
+      [G]Sempre em [Bm]Cristo [B7]con - [E]fi - [B7]an[E]do, [E/D]
+      [A/C#]Vosso [D]tes-[E]te - [F#m]mu - [E]nho [A]dan-[D]do: [A/E]Deus, ver[E]dade e [A]fé!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,47 +1,49 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 64
 titulo: "De Todo o Mundo: Aleluia!"
 versoes:
-  - chordpro: |-
-      De todo o mundo, eis-nos aqui
-      Em Ti só confiando,
-      Permanecendo em Teu amor,
-      Teu reino só buscando,
-      As nossas vidas, nosso amor,
-      A Ti trazemos, Salvador,
-      Cantando: “Aleluia!"
+  - tom: G
+    chordpro: |-
+      De [G]todo o [D]mundo, eis-nos a[G]qui
+      Em [G]Ti só con[D]fian[G]do,
+      Per[Em]mane[D]cendo em Teu a[G]mor,
+      Teu [Em]reino [C]só bus[D]can[G]do,
+      As [D]nossas vidas, nosso amor,
+      A [G]Ti trazemos, [D]Salva[G]dor,
+      Can[Em]tando: “[C]Ale[D][G]luia!"
 
-      Viver por Ti, em Ti morrer,
-      Os nossos pais miravam;
-      A Tua vontade só fazer,
-      Eis o que desejavam.
+      Vi[G]ver por [D]Ti, em Ti mor[G]rer,
+      Os [G]nossos pais mi[D]ra[G]vam;
+      A [Em]Tua von[D]tade só fa[G]zer,
+      [Em]Eis o que [C]dese[D]ja[G]vam.
       E nós, que somos Teus, também
       Dizemos, firmes: Sim, Amém’
-      E: "Glória! Aleluia!”
+      E: "[Em]Glória! [C]Ale[D][G]luia!”
 
-      Ao Evangelho salvador,
-      Tão puro e glorioso,
-      As leis santíssimas que Tu
-      Nos dás, Senhor bondoso,
-      “Amém! Dizemos com fervor,
-      E, pelo Teu imenso amor,
-      Clamamos: "Aleluia!”
+      [G]Ao Evange[D]lho salva[G]dor,
+      Tão [G]puro e glo[D]rio[G]so,
+      [Em]As leis san[D]tíssimas que [G]Tu
+      Nos [Em]dás, Se[C]nhor bon[D]do[G]so,
+      “A[D]mém! Dizemos com fervor,
+      E, [G]pelo Teu i[D]menso a[G]mor,
+      Cla[Em]mamos: "[C]Ale[D][G]luia!”
 
-      Sim, constrangidos pelo amor,
-      Perdidos procuramos
-      Salvar, - ganhar p'ra Ti, Senhor:
-      Eis o que ambicionamos,
-      Seguindo sempre a Tua lei,
-      A Ti, leais, bendito Rei,
-      Cantamos: “Aleluia!”
+      Sim, [G]constran[D]gidos pelo a[G]mor,
+      Per[G]didos procu[D]ra[G]mos
+      Sal[Em]var, - ga[D]nhar p'ra Ti, Se[G]nhor:
+      [Em]Eis o que am[C]bicio[D]na[G]mos,
+      Se[D]guindo sempre a Tua lei,
+      A [G]Ti, leais, ben[D]dito [G]Rei,
+      Can[Em]tamos: “[C]Ale[D][G]luia!”
 
-      Nem o labor será em vão,
-      Pois eis, que glorioso,
-      O dia vem, em que Jesus
-      Virá vitorioso;
-      E todo mundo cantará,
-      E jubiloso O exaltará,
-      Com: “Amém", “Aleluia!”
+      [G]Nem o la[D]bor será em [G]vão,
+      Pois [G]eis, que glo[D]rio[G]so,
+      O [Em]dia [D]vem, em que Je[G]sus
+      Vi[Em]rá vi[C]to[D]rio[G]so;
+      E [D]todo mundo cantará,
+      E [G]jubiloso O e[D]xalta[G]rá,
+      [Em]Com: “Amém", “[C]Ale[D][G]luia!”
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

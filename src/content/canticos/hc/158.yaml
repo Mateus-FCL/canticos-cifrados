@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 158
 titulo: Que Farás de Jesus Cristo?
 versoes:
-  - chordpro: |-
-      Diante de Pilatos 'stá Jesus,
-      Por todos deixado em aflição,
-      O qual pergunta à multidão...
-      -"Que farei de Jesus Cristo?"
+  - tom: D
+    chordpro: |-
+      [D]Diante de Pilatos 's[G]tá [D]Jesus,
+      [Bm]Por todos deixado em aflição,
+      [D]O qual pergunta à multidão...
+      -"[D]Que farei [A]de Jesus Cris[D]to?"
 
       {soc: Coro}
       Que farás de Jesus Cristo?
-      Responde, hoje, sim;
-      Diria um dia ao vê-Lo:
-      “Que fará Ele de mim?
+      Respon[Bm]de, hoje, sim;
+      Diria um [F#]dia ao [G]vê-[D]Lo:
+      “[A]Que fará Ele de [D]mim?
       {eoc}
 
-      Em julgamento ainda está
+      [D]Em julgamento [G]ain[D]da es[Bm]tá
       O Nazareno em aflição,
-      E se repete a pergunta, então:
-      -"Que farei de Jesus Crlsto?"
+      [D]E se repete a pergunta, então:
+      -"[D]Que farei [A]de Jesus Crls[D]to?"
 
       {soc: Coro}
       Que farás de Jesus Cristo?
-      Responde, hoje, sim;
-      Diria um dia ao vê-Lo:
-      “Que fará Ele de mim?
+      Respon[Bm]de, hoje, sim;
+      Diria um [F#]dia ao [G]vê-[D]Lo:
+      “[A]Que fará Ele de [D]mim?
       {eoc}
 
-      Será julgado Jesus por ti,
-      Ou recebido com gratidão?
-      E, mui alegre, dirás, então:
-      -"Aceito a Jesus Cristo!"
+      [D]Será julgado Je[G]sus [D]por ti,
+      [Bm]Ou recebido com gratidão?
+      [D]E, mui alegre, dirás, então:
+      -"[D]Aceito [A]a Jesus Cris[D]to!"
 
       {soc: Coro}
       Que farás de Jesus Cristo?
-      Responde, hoje, sim;
-      Diria um dia ao vê-Lo:
-      “Que fará Ele de mim?
+      Respon[Bm]de, hoje, sim;
+      Diria um [F#]dia ao [G]vê-[D]Lo:
+      “[A]Que fará Ele de [D]mim?
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

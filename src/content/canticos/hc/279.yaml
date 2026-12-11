@@ -1,61 +1,63 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 279
 titulo: Ali Quero ir, e Tu?
 versoes:
-  - chordpro: |-
-      Jesus me falou dum formoso lugar;
-      Ali quero ir, e tu?
-      Aonde os salvos irão desfrutar;
-      Ali quero ir; e tu?
-      Pois Jesus as mansões nos foi preparar;
-      Ali quero ir; e tu?
-      Aonde a morte não pode chegar;
-      Ali quero ir; e tu?
+  - tom: A
+    chordpro: |-
+      Je[A]sus me falou dum for[D]moso lu[A]gar;
+      A[A]li quero [E]ir, e [A]tu?
+      [A]Aonde os salvos i[D]rão desfru[A]tar;
+      A[E]li quero ir; e [A]tu?
+      Pois Je[A]sus as mansões nos [D]foi prepa[A]rar;
+      A[A]li quero [E]ir; e [A]tu?
+      [A]Aonde a morte não [D]pode che[A]gar;
+      A[A]li quero [E]ir; e [A]tu?
 
       {soc: Coro}
-      Ao céu quero Ir
-      Ao céu quero Ir,
-      Ao céu quero ir; e tu?
-      Ao céu quero ir;
-      Não queres tu ir?
-      No céu quero ver Jesus!
+      Ao [A]céu quero Ir
+      Ao [D]céu quero [A]Ir,
+      Ao [A]céu quero [E]ir; [B]e [E]tu?
+      Ao [A]céu quero ir;
+      Não [D]queres tu [A]ir?
+      No [E]céu quero ver Je[A]sus!
       {eoc}
 
-      As portas são jóias, o mar de cristal;
-      Ali quero ir; e tu?
-      É Cristo a luz do país celestial;
-      Ali quero ir; e tu?
-      Os que lá vão entrar, jamais morrerão;
-      Ali quero ir; e tu?
-      Aonde termina a tribulação.
-      Ali quero ir; e tu?
+      As [A]portas são jóias, o [D]mar de cris[A]tal;
+      A[A]li quero [E]ir; e [A]tu?
+      É [A]Cristo a luz do [D]país celes[A]tial;
+      A[E]li quero ir; e [A]tu?
+      Os que [A]lá vão entrar, ja[D]mais morre[A]rão;
+      A[A]li quero [E]ir; e [A]tu?
+      [A]Aonde termina a [D]tribula[A]ção.
+      A[A]li quero [E]ir; e [A]tu?
 
       {soc: Coro}
-      Ao céu quero Ir
-      Ao céu quero Ir,
-      Ao céu quero ir; e tu?
-      Ao céu quero ir;
-      Não queres tu ir?
-      No céu quero ver Jesus!
+      Ao [A]céu quero Ir
+      Ao [D]céu quero [A]Ir,
+      Ao [A]céu quero [E]ir; [B]e [E]tu?
+      Ao [A]céu quero ir;
+      Não [D]queres tu [A]ir?
+      No [E]céu quero ver Je[A]sus!
       {eoc}
 
-      E quando navegue a nau de Sião,
-      Ali quero ir; e tu?
-      Ao dar-se à vela, pra essa mansão,
-      Ali quero ir; e tu?
-      Quando vão coroar a Cristo, também,
-      Ali quero ir; e tu?
-      E quando os coros disserem: "Amém".
-      Ali quero ir; e tu?
+      E [A]quando navegue a [D]nau de [A]Sião,
+      A[A]li quero [E]ir; e [A]tu?
+      Ao [A]dar-se à vela, [D]pra essa man[A]são,
+      A[E]li quero ir; e [A]tu?
+      Quando [A]vão coroar a [D]Cristo, tam[A]bém,
+      A[A]li quero [E]ir; e [A]tu?
+      E [A]quando os coros dis[D]serem: "A[A]mém".
+      A[A]li quero [E]ir; e [A]tu?
 
       {soc: Coro}
-      Ao céu quero Ir
-      Ao céu quero Ir,
-      Ao céu quero ir; e tu?
-      Ao céu quero ir;
-      Não queres tu ir?
-      No céu quero ver Jesus!
+      Ao [A]céu quero Ir
+      Ao [D]céu quero [A]Ir,
+      Ao [A]céu quero [E]ir; [B]e [E]tu?
+      Ao [A]céu quero ir;
+      Não [D]queres tu [A]ir?
+      No [E]céu quero ver Je[A]sus!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

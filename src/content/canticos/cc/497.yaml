@@ -1,32 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 497
 titulo: Tantos Remidos
 versoes:
-  - chordpro: |-
-      Tantos remidos vejo nos céus,
-      Tendo coroas, ricos troféus;
-      Salvos, mercê de Cristo, já estão;
-      Sempre felizes eles serão.
+  - tom: G
+    chordpro: |-
+      [G]Tan[C/D]tos re[G]midos vejo [E7]nos [Am]céus,
+      Tendo co[D7]roas, [D/C]ricos tro[G/B]féus;
+      [C/D]Salvos, mer[G]cê de [G7]Cristo, já es[C]tão;
+      [C#°]Sempre fe[G/D]lizes [C/D]eles se[G]rão.
 
-      Tendo vencido o mundo falaz,
-      Transes penosos e Satanás,
-      Foram então morada fazer
-      Onde só há perfeito prazer.
+      {soc: Coro}
+      [C/D]Juntos na [G]glória, [E7]vivem em [Am]luz,
+      Gozam da [D7]santa [C/D]paz de Je[G]sus;
+      [C/D]Belas can[G]ções de [G7]grato lou[C]vor
+      [C#°]Cantam, sem [G/D]fim, a [C/D]seu Reden[G]tor.
+      {eoc}
 
-      Fome nem sede nunca terão,
-      Dores ou mágoas não sofrerão;
-      Vida perene, vida real
-      Gozam sem fim, libertos do mal.
+      [C/D]Tendo ven[G]cido o [E7]mundo fa[Am]laz,
+      Transes pe[D7]nosos [D/C]e Sata[G/B]nás,
+      [C/D]Foram en[G]tão mo[G7]rada fa[C]zer
+      [C#°]Onde só [G/D]há per[C/D]feito pra[G]zer.
 
-      Cristo "bem-vindo" aos salvos vai dar,
-      Nesse tão belo e santo lugar
-      Aos que em seu sangue limpos estão,
-      Brancos, mui brancos no coração.
+      [C/D]Fome nem [G]sede [E7]nunca te[Am]rão,
+      Dores ou [D7]mágoas [D/C]não sofre[G/B]rão;
+      [C/D]Vida pe[G]rene, [G7]vida re[C]al
+      [C#°]Gozam sem [G/D]fim, li[C/D]bertos do [G]mal.
 
-      Juntos na glória, vivem em luz,
-      Gozam da santa paz de Jesus;
-      Belas canções de grato louvor
-      Cantam, sem fim, a seu Redentor.
+      [C/D]Cristo “ben[G]vindo” aos [E7]salvos vai [Am]dar,
+      Nesse tão [D7]belo e [D/C]santo lu[G/B]gar,
+      [C/D]Aos que em [G]seu sangue [G7]limpos es[C]tão,
+      [C#°]Brancos, mui [G/D]brancos [C/D]no cora[G]ção.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

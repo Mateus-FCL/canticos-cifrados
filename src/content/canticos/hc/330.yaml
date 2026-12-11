@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 330
 titulo: A Fé dos Santos
 versoes:
-  - chordpro: |-
-      Pela fé que uma vez foi entregue aos santos,
-      Que nos vem por Jesus, e nos seca o pranto,
-      Podem os crentes, sem ter nenhum espanto,
-      Prosseguir nas pisadas do Senhor.
+  - tom: C
+    chordpro: |-
+      Pela [C]fé que uma vez foi entregue aos santos,
+      Que nos [G]vem por Jesus, e nos seca o [C]pranto,
+      Podem os [C]crentes, sem ter nenhum es[G]panto,
+      Prosse[G]guir nas pisadas do Se[C]nhor.
 
       {soc: Coro}
       Nas tristezas, nas lutas, na dor,
-      Recorriam ao caro Jesus;
-      A vitória lhes dava o Senhor,
-      Pelo sangue vertido na cruz.
+      Recor[C]riam ao [D]caro Je[G]sus;
+      A vi[F]tória lhes dava o Se[C]nhor,
+      Pelo [G]sangue vertido na [C]cruz.
       {eoc}
 
       Os cristãos foram por tribunais vis julgados,
       Nas prisões, inocentes, à força lançados,
-      E de seus bens terrestres despojados,
-      Mas alegres seguiram o Senhor.
+      E de [C]seus bens terrestres despo[G]jados,
+      Mas a[G]legres seguiram o Se[C]nhor.
 
       {soc: Coro}
       Nas tristezas, nas lutas, na dor,
-      Recorriam ao caro Jesus;
-      A vitória lhes dava o Senhor,
-      Pelo sangue vertido na cruz.
+      Recor[C]riam ao [D]caro Je[G]sus;
+      A vi[F]tória lhes dava o Se[C]nhor,
+      Pelo [G]sangue vertido na [C]cruz.
       {eoc}
 
-      Peregrinos os santos no mundo andavam,
-      Nas cavernas da terra se refugiavam,
-      E ali reunidos, celebravam
-      A Jesus, seu amado Salvador.
+      Pere[C]grinos os santos no mundo andavam,
+      Nas ca[G]vernas da terra se refu[C]giavam,
+      E a[C]li reunidos, cele[G]bravam
+      A Je[G]sus, seu amado Salva[C]dor.
 
       {soc: Coro}
       Nas tristezas, nas lutas, na dor,
-      Recorriam ao caro Jesus;
-      A vitória lhes dava o Senhor,
-      Pelo sangue vertido na cruz.
+      Recor[C]riam ao [D]caro Je[G]sus;
+      A vi[F]tória lhes dava o Se[C]nhor,
+      Pelo [G]sangue vertido na [C]cruz.
       {eoc}
 
-      Pela fé é que nós, crentes, sempre devemos
-      Nos firmar em Jesus e assim venceremos,
-      E um dia, no céu encontraremos
-      Os fiéis, que amaram o Senhor.
+      Pela [C]fé é que nós, crentes, sempre devemos
+      Nos fir[G]mar em Jesus e assim vence[C]remos,
+      E um [C]dia, no céu encontra[G]remos
+      Os [G]fiéis, que amaram o Se[C]nhor.
 
       {soc: Coro}
       Nas tristezas, nas lutas, na dor,
-      Recorriam ao caro Jesus;
-      A vitória lhes dava o Senhor,
-      Pelo sangue vertido na cruz.
+      Recor[C]riam ao [D]caro Je[G]sus;
+      A vi[F]tória lhes dava o Se[C]nhor,
+      Pelo [G]sangue vertido na [C]cruz.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

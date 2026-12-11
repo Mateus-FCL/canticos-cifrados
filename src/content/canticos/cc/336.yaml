@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 336
 titulo: Fonte de Consolação
 versoes:
-  - chordpro: |-
-      Alma, que aflita estás, Deus, Pai bondoso,
-      Em compaixão e amor, tem o poder
-      De te livrar do mal e dar-te gozo,
-      E sem demora em Jesus te esconder.
+  - tom: D
+    chordpro: |-
+      [D]Al - [D/F#]ma, que a[G]flita es[D]tás, [G]Deus, [G/A]Pai bon[D]doso,
+      [D]Em [D7]compai[G]xão e amor, [A7]tem [E7]o po[A]der
+      [D]De [A7]te li[D]vrar do mal [D/F#]e [G]dar-[A7]te [D]gozo,
+      [D]E [D/F#]sem de[G]mora [Em]em Je[D/A]sus te es[A7]con[D]der.
 
-      Ó meu irmão, se tens grandes tormentos,
-      Lembra-te, então, de Deus, teu Protetor;
-      Ele te livrará desses lamentos;
-      Só ele pode sarar tua dor.
+      [D]Ó [D/F#]meu ir[G]mão, se [D]tens [G]gran-[G/A]des tor[D]mentos,
+      [D]Lem-[D7]bra-te, en[G]tão, de Deus, [A7]teu [E7]Prote[A]tor;
+      [D]E - [A7]le te [D]livrará [D/F#]des - [G]ses [A7]la-[D]mentos;
+      [D]Só [D/F#]Ele [G]pode [Em]sa - [D/A]rar [A7]tua [D]dor.
 
-      Se pesaroso estás em tua vida,
-      Busca o teu Salvador, Cristo Jesus.
-      Ele com muito amor já te convida,
-      Cristo te ajuda a levar tua cruz.
+      [D]Se [D/F#]pesa-[G]roso es[D]tás [G]em [G/A]tua [D]vida,
+      [D]Busca [D7]o teu [G]Salvador [A7]Cris-[E7]to Je[A]sus;
+      [D]E - [A7]le com [D]muito amor [D/F#]já [G]te [A7]con-[D]vida.
+      [D]Cris - [D/F#]to te a[G]juda [Em]a le[D/A]var a [A7]tua [D]cruz.
 
-      Oh, que consolação temos em Cristo,
-      Pois da tristeza Deus nos livrará!
-      Sempre sustenta os seus; somos benquistos,
-      Ele nos ama e nos protegerá.
+      [D]Oh! [D/F#]que con[G]solação [D]te - [G]mos [G/A]em [D]Cristo;
+      [D]Pois [D7]da tris[G]teza Deus [A7]nos [E7]livra[A]rá!
+      [D]Sem-[A7]pre sus[D]tenta os seus; [D/F#]so - [G]mos [A7]benquis[D]tos,
+      [D]E - [D/F#]le nos [G]ama e [Em]nos [D/A]pro - [A7]tege[D]rá.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

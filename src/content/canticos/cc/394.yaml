@@ -1,34 +1,27 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 394
 titulo: Realidade
 versoes:
-  - chordpro: |-
-      Ouvi o Salvador dizer:
-      "Vem descansar em mim,
-      E nos meus braços podes ter
-      Consolação sem fim."
-      Então eu vim e lhe entreguei
-      Meu triste coração;
-      Abrigo, paz e gozo achei,
-      Achei consolação.
+  - tom: Gm
+    chordpro: |-
+      [Gm]Ouvi o [Gm/F]Salva[Eb]dor di[F7]zer: “Vem [Gm]descan[Eb]sar em [D7]Mim,
+      E [Gm]nos meus [Eb]braços [Gm/D]podes [D7]ter,
+      Con[C]so - [Gm]la - [Cm6]ção [A7/C#]sem [D7]fim.”
+      En[G]tão eu [G/B]vim e lhe en[C]treguei, [G]Meu [Em]triste [Em/D]co - [C6]ra - [G/D]ção, [D7]
+      A[D/C]brigo, [G/B]paz e [E/G#]gozo a[Am]chei, [C6]A - [G/D]chei conso[D7]la[G]ção.
 
-      Ouvi o Salvador dizer:
-      "De graça eu sempre dou
-      As águas vivas. Vem beber:
-      Da vida a fonte eu sou."
-      Vim a Jesus e me prostrei
-      Às águas e bebi;
-      Jamais a sede sentirei,
-      Estando sempre aqui.
+      [Gm]Ouvi o [Gm/F]Salva[Eb]dor di[F7]zer: “De [Gm]graça eu [Eb]sempre [D7]dou
+      As [Gm]águas [Eb]vivas. [Gm/D]Vem be[D7]ber,
+      Da [C]vida [Gm]a [Cm6]fonte [A7/C#]Eu [D7]sou.”
+      [G]Vim a Je[G/B]sus e [C]me pros[G]trei, [Em]Às [Em/D]águas e [C6]be - [G/D]bi; [D7]
+      Ja[D/C]mais a [G/B]sede sen[E/G#]ti[Am]rei, [C6]Es - [G/D]tando sempre a[D7]qui. [G]
 
-      Ouvi o Salvador dizer:
-      "A luz do mundo sou;
-      Oh, vinde a mim! A quem vier
-      A luz da vida dou."
-      Vim a Jesus e nele achei
-      O sol que brilha em mim;
-      E nessa luz eu andarei
-      Até da vida o fim.
+      [Gm]Ouvi o [Gm/F]Salva[Eb]dor di[F7]zer: “A [Gm]luz do [Eb]mundo [D7]sou;
+      Oh! [Gm]vinde a [Eb]Mim! a [Gm/D]quem vi[D7]er,
+      A [C]luz [Gm]da [Cm6]vi - [A7/C#]da [D7]dou.”
+      [G]Vim a Je[G/B]sus e [C]nele a[G]chei, [Em]O [Em/D]sol que [C6]brilha [G/D]em mim; [D7]
+      E [D/C]nessa [G/B]luz eu [E/G#]anda[Am]rei, [C6]A - [G/D]té da vida o [D7]fim. [G]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

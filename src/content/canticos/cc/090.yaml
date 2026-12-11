@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 90
 titulo: Contemplação
 versoes:
-  - chordpro: |-
-      Olhando o lenho crucial,
-      em que morreu da glória o Rei,
-      às honras, vida mundanal
-      desprezo eterno votarei.
+  - tom: D
+    chordpro: |-
+      [D]Olhan - [G]do [A7]o [D]lenho [D/F#]cru - [G]ci - [D]al,
+      [A/C#]Em [Bm]que [F#m]mor - [G]reu [D/F#]da [Em7]glória [A7/4]o [A7]Rei,
+      [A]Às [E7]hon[A]ras, [A/G]vi - [D/F#]da [Bm]mun - [E7]da - [A]nal
+      [D/F#]Des - [Em]prezo e[A7]ter - [Bm]no - [G]vo - [A7]ta - [D]rei.
 
-      E não permitas, meu Senhor,
-      que me glorie eu, senão
-      na morte do meu Redentor,
-      que me salvou da perdição.
+      E [D]não [G] [A7]per - [D]mitas, [D/F#]meu [G]Se[D]nhor,
+      [A/C#]Que [Bm]me [F#m]glo - [G]ri - [D/F#]e [Em7]eu, [A7/4]se[A7]não
+      Na [A]mor - [E7]te [A]do [A/G]meu [D/F#]Re - [Bm] - [E7]den - [A]tor,
+      [D/F#]Que [Em]me sal[A7]vou [Bm]da [G]per - [A7]di - [D]ção.
 
-      Olhai! da ensangüentada cruz,
-      torrentes de tristeza e amor!
-      Que dor, que amor do meu Jesus!
-      Por mim, seu vil perseguidor.
+      O[D]lhai! [G] [A7]da en[D]sanguen[D/F#]ta - [G]da [D]cruz,
+      [A/C#]Tor - [Bm]ren - [F#m]tes [G]de [D/F#]tris - [Em7]teza e a[A7/4]mor! [A7]
+      Que [A]dor, que [E7]a - [A]mor [A/G]do [D/F#]meu [Bm] [E7]Je - [A]sus,
+      [D/F#]Por [Em]mim, seu [A7]vil [Bm] [G]per[A7]segui[D]dor!
 
-      Se o mundo inteiro fosse meu,
-      seria oferta sem valor;
-      tudo o que sou, Senhor, é teu,
-      minha alma e todo o meu amor.
+      Se o [D]mun - [G]do [A7]in[D]teiro [D/F#]fos - [G]se [D]meu,
+      [A/C#]Se - [Bm]ria [F#m]o - [G]fer - [D/F#]ta [Em7]sem va[A7/4]lor; [A7]
+      Tudo [A]o [E7]que [A]sou, [A/G]Se - [D/F#]nhor, [Bm] [E7]é [A]teu,
+      [D/F#]Minha [Em]alma e [A7]todo [Bm]o [G]meu [A7]a - [D]mor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

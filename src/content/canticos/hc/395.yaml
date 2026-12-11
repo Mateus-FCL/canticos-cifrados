@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 395
 titulo: Ide por Todo Mundo
 versoes:
-  - chordpro: |-
-      Ide por todo o mundo e dizei:
-      “E-Me dado todo o poder";
-      Ide. anunciai que já ressuscitei.
-      Pra dar vida a todo o que crer.
+  - tom: Eb
+    chordpro: |-
+      [Eb]Ide por todo o mundo e dizei:
+      “E-Me [Eb]dado to[Bb]do o po[Eb]der";
+      Ide. anun[Bb]ciai que já ressusci[Eb]tei.
+      Pra dar vi[Bb]da a [Eb]todo [Bb]o que [Eb]crer.
 
       {soc: Coro}
-      Confiando, irei onde me mandar;
-      Pela terra, pelo mar também.
-      Eis que estou convosco para vos guardar,
-      Por todos os séculos. Amém.
+      [Eb]Confiando, irei onde me mandar;
+      Pela [Eb]terra, pelo mar tam[Bb]bém.
+      Eis [Eb]que estou convosco para vos guardar,
+      Por to[Eb]dos os sécu[Bb]los. A[Eb]mém.
       {eoc}
 
-      Ide e ensinai todas as nações;
-      Publicai a salvação e paz;
-      Cristo já venceu a morte e seus grilhões,
-      Liberdade agora, a todos traz.
+      [Eb]Ide e ensinai todas as nações;
+      Publi[Eb]cai a salva[Bb]ção e [Eb]paz;
+      Cristo já ven[Bb]ceu a morte e seus gri[Eb]lhões,
+      Liberda[Bb]de a[Eb]gora, a [Bb]todos [Eb]traz.
 
       {soc: Coro}
-      Confiando, irei onde me mandar;
-      Pela terra, pelo mar também.
-      Eis que estou convosco para vos guardar,
-      Por todos os séculos. Amém.
+      [Eb]Confiando, irei onde me mandar;
+      Pela [Eb]terra, pelo mar tam[Bb]bém.
+      Eis [Eb]que estou convosco para vos guardar,
+      Por to[Eb]dos os sécu[Bb]los. A[Eb]mém.
       {eoc}
 
       Da salvação a porta aberta está;
       Quem por ela hoje quer entrar?
-      E Jesus quem oferece e quem dá
-      Livre entrada no celeste lar.
+      E Jesus quem [Bb]oferece e quem [Eb]dá
+      Livre entra[Bb]da [Eb]no ce[Bb]leste [Eb]lar.
 
       {soc: Coro}
-      Confiando, irei onde me mandar;
-      Pela terra, pelo mar também.
-      Eis que estou convosco para vos guardar,
-      Por todos os séculos. Amém.
+      [Eb]Confiando, irei onde me mandar;
+      Pela [Eb]terra, pelo mar tam[Bb]bém.
+      Eis [Eb]que estou convosco para vos guardar,
+      Por to[Eb]dos os sécu[Bb]los. A[Eb]mém.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

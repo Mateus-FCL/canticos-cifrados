@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 22
 titulo: Sublime Amor
@@ -6,18 +6,29 @@ pessoas:
   - Edmund S.Lorenz (1854-1942)
   - Ida Scott Taylor
 versoes:
-  - chordpro: |-
-      Qual ave que buscando os céus, O mundo deixa e seus troféus;
-      Minha alma vem a Ti Senhor, prá conhecer Teu terno amor.
+  - tom: G
+    chordpro: |-
+      [G]Qual ave que, bus[C/G]cando os [Bm]céus,
+      O [Em]mundo [Am]deixa e [D7]seus tro[G]féus,
+      Mi[C/D]nha alma [G]vem a [C/G]ti, Se[Bm]nhor,
+      Pra co[Em]nhe[Am]cer teu [C/D]ter[D]no [G]a - [C/D]mor.
 
-      {c: Coro}
-      Divino amor, sublime amor, dos grandes temas o maior!
-      Minha alma quer fruir gozar, de Cristo o tão sublime amor.
+      {soc: Coro}
+      Divino a[G]mor, su[Bm]blime a[Em]mor,
+      Dos [E7]grandes temas [A7]o mai[D7]or!
+      Mi[C/D]nha alma [G]quer fru[C/G]ir, [Bm]go[E7]zar
+      De [Am]Cristo o [C]tão [C/D]sub[D]lime [C/G]a[G]mor.
+      {eoc}
 
-      Amor sublime, amor real, amor eterno sem igual;
-      Sobre uma cruz por mim morrer, e me salvar por Seu poder!
+      A[C/D]mor sub[G]lime, a[C/G]mor re[Bm]al,
+      A[Em]mor e[Am]terno e [D7]sem i[G]gual;
+      Sobre [C/D]uma [G]cruz por [C/G]mim mor[Bm]rer
+      E [Em]me [Am]salvar por [C/D]seu [D]po - [G]der! [C/D]
 
-      Teu nome ó Deus, publicarei, a Tua Graça a Tua lei;
-      O Teu poder, e o Teu amor, minha alma adora-Te Senhor.
+      Teu [C/D]nome, ó [G]Deus, publi[C/G]ca[Bm]rei,
+      A [Em]tua [Am]graça, a [D7]tua [G]lei,
+      O [C/D]teu po[G]der e o [C/G]teu a[Bm]mor!
+      Mi[Em]nha alma a[Am]do[C/D]ra-[D]te, [G]Se[C/D]nhor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 167
 titulo: As Testemunhas de Jesus
 versoes:
-  - chordpro: |-
-      Ó companheiros desta causa santa
-      Anunciai que Cristo é Salvador,
-      E boa nova que o perdido salva
-      E do escravo faz um vencedor;
-      Do Amazonas, até ao Rio Grande,
-      O Evangelho, ousados, proclamai,
-      E a mensagem, que da paz nos fala;
-      Eterna glória vos dará do Pai.
+  - tom: F
+    chordpro: |-
+      Ó companhei[F]ros desta causa [C]santa
+      Anun[C]ciai que Cristo é Salva[F]dor,
+      E boa [F]nova que o perdido [C]salva
+      E do es[G]cravo faz um vence[C]dor;
+      Do Amazo[Dm]nas, até ao Rio [A]Grande,
+      O Evan[C]gelho, ousados, procla[F]mai,
+      E a men[F]sagem, que da paz nos [C]fala;
+      Eterna [Gm]glória [C]vos dará do [F]Pai.
 
-      A salvação perfeita e gloriosa,
-      Que, em Jesus, o Pai quis revelar,
-      Nós publicamos, sim, por toda a parta.
-      Aos que Jesus já veio pra salvar.
-      E muitos já a Cristo se entregaram,
-      E a estes outros vão se reunir,
-      Sim, a Palavra, em vão, não se semeia,
-      Pois quem a deu, também a faz fruir.
+      A salva[F]ção perfeita e glo[C]riosa,
+      Que, em Je[C]sus, o Pai quis reve[F]lar,
+      Nós publi[F]camos, sim, por toda a [C]parta.
+      Aos que Je[G]sus já veio pra sal[C]var.
+      E mui[Dm]tos já a Cristo se entre[A]garam,
+      E a estes [C]outros vão se reu[F]nir,
+      Sim, a Pa[F]lavra, em vão, não se se[C]meia,
+      Pois quem a [Gm]deu, tam[C]bém a faz [F]fruir.
 
-      Poder do alto pra ser testemunha,
-      Foi a promessa qu’Ele nos deixou,
-      Bem poucos crentes, 'stão à Sua espera,
-      Desconhecendo o que Deus nos legou,
-      Mas, glória a Deus! Há outros que acordaram
-      E cheios de poder pentecostal,
-      Vão despertar os crentes ociosos,
-      P'ra acharem este dom celestial.
+      Poder do [F]alto pra ser teste[C]munha,
+      Foi a pro[C]messa qu’Ele nos dei[F]xou,
+      Bem poucos [F]crentes, 'stão à Sua es[C]pera,
+      Desconhe[G]cendo o que Deus nos le[C]gou,
+      Mas, glória a [Dm]Deus! Há outros que acor[A]daram
+      E cheios [C]de poder pentecos[F]tal,
+      Vão desper[F]tar os crentes o[C]ciosos,
+      P'ra acharem [Gm]este [C]dom celes[F]tial.
 
-      No nome de Jesus nós proclamamos,
-      A salvação pra todo o pecador,
-      E este nome cura os enfermos,
-      Que buscam nEle aliviar a dor;
-      E os demônios serão expulsos,
-      Porque Jesus poder nos prometeu,
-      E já um povo está se preparando
-      Pra encontrar Jesus, o Rei do céu.
+      No nome [F]de Jesus nós procla[C]mamos,
+      A salva[C]ção pra todo o peca[F]dor,
+      E este [F]nome cura os en[C]fermos,
+      Que buscam nE[G]le aliviar a [C]dor;
+      E os de[Dm]mônios serão ex[A]pulsos,
+      Porque Je[C]sus poder nos prome[F]teu,
+      E já um [F]povo está se prepa[C]rando
+      Pra encon[Gm]trar Je[C]sus, o Rei do [F]céu.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

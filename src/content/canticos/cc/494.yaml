@@ -1,27 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 494
 titulo: Além
 versoes:
-  - chordpro: |-
-      Uma cidade mui feliz existe
-      Além das brumas e da cerração;
-      Somente as almas por Jesus remidas
-      Com regozijo ali penetrarão.
+  - tom: C
+    chordpro: |-
+      [C]Uma cidade [C/E]mui fe[Eb°]liz [Dm7]exis - [G7]te
+      Além das [Dm7]brumas [G7]e da cerra[C]ção;
+      Somente as [C]almas [C/E]por Jesus re[D/F#]midas
+      Com rego[C/G]zijo [Dm7]ali [G7]penetra[C]rão.
 
-      Da nossa vista além, além
-      Do mundo e dos gemidos,
-      Eis a morada que Deus tem
-      Pra todos os remidos!
+      {soc: Coro}
+      Da nossa [G7]vista além, a[C]lém
+      Do [Am]mundo e dos [E5+]ge - [E7]mi[F]dos,
+      Eis a mo[G7]rada que Deus [C]tem
+      [C°]Pra [C]to - [Dm7]dos os re[G]mi - [C]dos!
+      {eoc}
 
-      Habitação no céu receberemos,
-      Que para nós Jesus já preparou;
-      Lá, resplandece a luz, a glória, a vida;
-      Lá, cantam hinos a quem nos salvou.
+      Habita[C]ção no [C/E]céu re[Eb°]cebe - [Dm7]re - [G7]mos,
+      Que para [Dm7]nós Je[G7]sus já prepa[C]rou;
+      Lá resplan[C]dece a [C/E]luz, a glória, a [D/F#]vida;
+      Lá, can[C/G]tam [Dm7]hinos a [G7]quem nos sal[C]vou.
 
-      Doridas almas de aflições terrenas,
-      Ao céu de luz o vosso olhar erguei;
-      Deixai o mundo, que vos turba a calma,
-      E, enfim, ao lar do céu vos recolhei.
+      Do[C]ridas almas de [C/E]afli[Eb°]ções ter[Dm7]re - [G7]nas,
+      Ao céu de [Dm7]luz o [G7]vosso olhar er[C]guei;
+      Deixai o [C]mundo [C/E]que vos turba a [D/F#]calma
+      E, enfim, ao [C/G]lar [Dm7]do céu vos [G7]reco[C]lhei.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

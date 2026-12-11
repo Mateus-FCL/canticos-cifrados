@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 102
 titulo: Crê na Promessa
 versoes:
-  - chordpro: |-
-      Hoje, Jesus pode te salvar;
-      Somente crê na promessa;
-      Dos teus pecados purificar;
-      Somente crê na promessa.
+  - tom: A
+    chordpro: |-
+      [A]Hoje, Jesus pode [D]te sal[A]var;
+      [A]Somente crê na promes[E]sa;
+      [A]Dos teus pecados pu[D]rifi[A]car;
+      [A]Somente crê na pro[E]mes[A]sa.
 
       {soc: Coro}
-      Crê na promessa de Jesus,
-      Somente crê na promessa;
-      Bênção dos céus, vida à flux!
-      Somente crê na promessa.
+      [A]Crê na pro[C#m]mes[F#m]sa de Je[C#m]sus,
+      So[D]mente crê na pro[A]messa;
+      [E]Bênção dos céus, [A]vida à flux!
+      [A]Somente crê na pro[E]mes[A]sa.
       {eoc}
 
-      Do alto, Jesus dará poder;
-      Somente crê na promessa;
-      Na Sua alegria irás vencer;
-      Somente crê na promessa.
+      [A]Do alto, Jesus da[D]rá po[A]der;
+      [A]Somente crê na promes[E]sa;
+      [A]Na Sua alegria i[D]rás ven[A]cer;
+      [A]Somente crê na pro[E]mes[A]sa.
 
       {soc: Coro}
-      Crê na promessa de Jesus,
-      Somente crê na promessa;
-      Bênção dos céus, vida à flux!
-      Somente crê na promessa.
+      [A]Crê na pro[C#m]mes[F#m]sa de Je[C#m]sus,
+      So[D]mente crê na pro[A]messa;
+      [E]Bênção dos céus, [A]vida à flux!
+      [A]Somente crê na pro[E]mes[A]sa.
       {eoc}
 
-      A Sua graça vem receber;
-      Somente crê na promessa;
-      Tudo Jesus quer te conceder.
-      Somente crê na promessa.
+      [A]A Sua graça vem [D]rece[A]ber;
+      [A]Somente crê na promes[E]sa;
+      [A]Tudo Jesus quer te [D]conce[A]der.
+      [A]Somente crê na pro[E]mes[A]sa.
 
       {soc: Coro}
-      Crê na promessa de Jesus,
-      Somente crê na promessa;
-      Bênção dos céus, vida à flux!
-      Somente crê na promessa.
+      [A]Crê na pro[C#m]mes[F#m]sa de Je[C#m]sus,
+      So[D]mente crê na pro[A]messa;
+      [E]Bênção dos céus, [A]vida à flux!
+      [A]Somente crê na pro[E]mes[A]sa.
       {eoc}
 
-      Vem recebera paz do Senhor,
-      Somente crê na promessa;
-      Cheio serás do Consolador.
-      Somente crê na promessa.
+      [A]Vem recebera paz [D]do Se[A]nhor,
+      [A]Somente crê na promes[E]sa;
+      [A]Cheio serás do Conso[D]la[A]dor.
+      [A]Somente crê na pro[E]mes[A]sa.
 
       {soc: Coro}
-      Crê na promessa de Jesus,
-      Somente crê na promessa;
-      Bênção dos céus, vida à flux!
-      Somente crê na promessa.
+      [A]Crê na pro[C#m]mes[F#m]sa de Je[C#m]sus,
+      So[D]mente crê na pro[A]messa;
+      [E]Bênção dos céus, [A]vida à flux!
+      [A]Somente crê na pro[E]mes[A]sa.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

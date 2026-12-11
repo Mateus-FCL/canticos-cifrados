@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 83
 titulo: Não Posso Explicar
 versoes:
-  - chordpro: |-
-      Mais perto de Jesus, procuro sempre eu chegar,
-      Mais belo que o ouro do sol nado é a Ti mirar.
-      Em pensamento, sonhos, tanta glória nunca vi;
-      Pois Ele é mais belo do que eu jamais previ!
+  - tom: Bb
+    chordpro: |-
+      Mais [Bb]perto de Jesus, procuro [Eb]sempre eu che[Bb]gar,
+      Mais [Bb]belo que o ouro do sol [F]nado é a Ti mirar.
+      Em [Bb]pensamento, sonhos, tanta [Eb]glória nunca [Bb]vi;
+      Pois [Eb]Ele é mais [Bb]belo do que [F]eu jamais pre[Bb]vi!
 
       {soc: Coro}
-      Não posso explicar
-      Quão meigo é Jesus;
-      Mas, face a face, no Teu lar,
-      Eu Te verei, Jesus!
+      Não [Bb]posso expli[Eb]car
+      Quão [C]meigo é Je[F]sus;
+      Mas, [Bb]face a face, [Eb]no Teu lar,
+      Eu [Bb]Te ve[F]rei, Je[Bb]sus!
       {eoc}
 
-      A estrela resplendente da manhã á minha luz;
-      O lírio dos vales é o bom Senhor Jesus;
-      Suave e doce é o cheiro que só vem de Ti;
-      Pois Ele é mais belo do que eu jamais previ!
+      A es[Bb]trela resplendente da ma[Eb]nhã á minha [Bb]luz;
+      [Bb]O lírio dos vales é o [F]bom Senhor Jesus;
+      [Bb]Suave e doce é o cheiro [Eb]que só vem de [Bb]Ti;
+      Pois [Eb]Ele é mais [Bb]belo do que [F]eu jamais pre[Bb]vi!
 
       {soc: Coro}
-      Não posso explicar
-      Quão meigo é Jesus;
-      Mas, face a face, no Teu lar,
-      Eu Te verei, Jesus!
+      Não [Bb]posso expli[Eb]car
+      Quão [C]meigo é Je[F]sus;
+      Mas, [Bb]face a face, [Eb]no Teu lar,
+      Eu [Bb]Te ve[F]rei, Je[Bb]sus!
       {eoc}
 
-      Se mágoas vêm me perturbar, o bálsamo Ele tem;
-      Me toma nos Seus braços e, assim, descanso bem;
-      Na cruz levou Jesus o meu pecado sobre Si;
-      Pois Ele é mais belo do que eu jamais previ!
+      Se [Bb]mágoas vêm me perturbar, [Eb]o bálsamo Ele [Bb]tem;
+      Me [Bb]toma nos Seus braços e, as[F]sim, descanso bem;
+      Na [Bb]cruz levou Jesus o meu pe[Eb]cado so[Bb]bre Si;
+      Pois [Eb]Ele é mais [Bb]belo do que [F]eu jamais pre[Bb]vi!
 
       {soc: Coro}
-      Não posso explicar
-      Quão meigo é Jesus;
-      Mas, face a face, no Teu lar,
-      Eu Te verei, Jesus!
+      Não [Bb]posso expli[Eb]car
+      Quão [C]meigo é Je[F]sus;
+      Mas, [Bb]face a face, [Eb]no Teu lar,
+      Eu [Bb]Te ve[F]rei, Je[Bb]sus!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

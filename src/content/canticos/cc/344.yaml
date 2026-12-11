@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 344
 titulo: Deus Cuidará de Ti
@@ -6,36 +6,47 @@ pessoas:
   - Walter Stilman Martin (1862-1935)
   - Civilla Durfee Martin (1869-1948)
 versoes:
-  - chordpro: |-
-      Aflito e triste coração,
-      Deus cuidará de ti!
-      Por ti opera a Sua mão,
-      que cuidará de ti.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Aflito e triste [F7/13]cora[Bb]ção, [F]Deus cuida[Eb/F]rá de [Bb]ti;
+      [Bb]Por ti opera a [D7]sua [Gm7]mão, [F4]Que cuida[F]rá de [Bb]ti. [Ab/Bb]
 
-      {c: Coro}
-      Deus cuidará de ti,
-      em cada dia proverá;
-      Sim cuidará de ti,
-      Deus cuidará de ti!
+      {soc: Coro}
+      [Eb/Bb]Deus [F/Bb]cuida - [Eb/Bb]rá de [Bb]ti, Em cada [Cm/Bb]di - [F/A]a prove[Bb]rá;
+      [Eb/F]Sim, [Bb]cui - [Bb/D]da - [Eb]rá de [D7]ti, Deus [Eb]cuida[Bb/F]rá [F]de [Eb/Bb]ti. [Bb]
+      {eoc}
 
-      Na dor cruel na provação,
-      Deus cuidará de ti!
-      Socorro dá e salvação,
-      pois cuidará de ti.
+      [Bb]Na dor cruel na [F7]prova[Bb]ção, [F4]Deus cuida[F7]rá de [Bb]ti;
+      [Bb]Socorro dá e [D7]salva[Gm]ção, [F4]Pois cuida[F7]rá de [Bb]ti. [Bb7]
 
-      A tua fé Deus quer provar,
-      mas cuidará de ti!
-      O teu amor quer aumentar,
-      e cuidará de ti.
+      {soc: Coro}
+      [Eb]Deus [F/Eb]cuida[Eb]rá de [Bb]ti, [G7]Em cada [Cm]di - [F7]a prove[Bb]rá;
+      [Eb/F]Sim, [Bb]cuida[Eb]rá de [D7]ti, Deus [Eb]cuida[F4]rá [F]de [Bb]ti.
+      {eoc}
 
-      Nos seus tesouros tudo tens,
-      Deus cuidará de ti!
-      Terrestres e celestes bens,
-      Deus cuidará de ti.
+      [Bb]A tua fé Deus [F]quer pro[Bb]var, [F]Mas cuida[F7]rá de [Bb]ti;
+      [Bb]O teu amor quer [D7]aumen[Gm]tar, [F]E cuida[F7]rá de [Bb]ti. [Bb7]
 
-      O que é mister te pode dar,
-      Quem cuidará de ti!
-      Nos braços Seus te sustentar,
-      pois cuidará de ti.
+      {soc: Coro}
+      [Eb]Deus [F7]cuida[Eb]rá de [Bb]ti, [G7]Em cada [Cm]di - [F7]a prove[Bb]rá;
+      [F]Sim, [Bb]cuida[Eb]rá de [D7]ti, Deus [Eb]cuida[F4]rá [F]de [Bb]ti.
+      {eoc}
+
+      [Bb]Nos seus tesouros [F]tudo [Bb]tens, [F]Deus cuidará de [Bb]ti;
+      [Bb]Terrestres e ce[F]lestes [Bb]bens, [F]E cuidará de [Bb]ti. [Bb7]
+
+      {soc: Coro}
+      [Eb]Deus [F]cuida[Eb]rá de [Bb]ti, Em cada [F7]dia prove[Bb]rá;
+      [F]Sim, [Bb]cuida[Eb]rá de [D7]ti, Deus [Eb]cuida[Eb/F]rá de [Bb]ti.
+      {eoc}
+
+      [Bb]O que é mister te pode dar, Quem cuidará de ti;
+      Nos braços seus te sustentar, Pois cuidará de ti.
+
+      {soc: Coro}
+      [Eb]Deus cuidará de ti, Em cada dia proverá;
+      Sim, cuidará de ti, Deus cuidará de ti.
+      {eoc}
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

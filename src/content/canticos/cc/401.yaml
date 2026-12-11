@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 401
 titulo: Eu Sou de Jesus
@@ -6,24 +6,29 @@ pessoas:
   - Bentley DeForrest Ackley (1872-1958)
   - James Rowe (1865-1933)
 versoes:
-  - chordpro: |-
-      Mui triste eu andava sem gozo e sem paz,
-      Mas eu hoje tenho alegria eficaz
-      E constantemente bendigo a meu Deus,
-      E é claro o motivo, pois sou de Jesus!.
+  - tom: G
+    chordpro: |-
+      [G]Mui triste eu an[C]dava, sem [D7]gozo e sem [G]paz,
+      Mas [G]eu hoje [G/B]tenho a[A7]legria efi[D]caz,
+      E [C]constante[G/B]mente ben[D7/A]digo a meu [G]Deus,
+      E é [C]claro o mo[D7]tivo, pois [G]sou de Je[D7]sus!
 
-      {c: Coro}
-      Eu sou de Jesus aleluia, De Cristo Jesus meu Senhor;
-      Não quero falhar mas quero falar, Andar e viver com Jesus
+      {soc: Coro}
+      Eu [D7]sou de Jesus, ale[G]luia!
+      De [D7]Cristo Jesus, meu Se[G]nhor!
+      Não [G/B]quero fa[D/C]lhar, mas [G/B]quero fa[C]lar, [C#°]
+      An[G/D]dar e vi[D7]ver com Je[G]sus!
+      {eoc}
 
-      Seguro vivia nas garra do mal,
-      O mundo atirou-me no abismo fatal.
-      Agora qual ave voando nos céus,
-      Eu vivo contente, pois sou de Jesus!
+      Se[G]guro vi[C]via nas [D7]garras do [G]mal,
+      O [G]mundo ati[G/B]rou-me no a[A7]bismo fa[D]tal;
+      A[C]gora, qual [G/B]ave vo[D7/A]ando nos [G]céus,
+      Eu [C]vivo con[D7]tente, pois [G]sou de Je[D7]sus!
 
-      Oh alma turbada, porque lamentar?
-      No Mestre tu achas tesouros sem par.
-      Infinda a alegria, poder Salvação;
-      Oh! vem a Cristo sem hesitação!.
+      Oh! [G]alma tur[C]bada, por [D7]que lamen[G]tar?
+      No [G]Mestre tu a[G/B]chas te[A7]souros sem [D]par:
+      In[C]finda ale[G/B]gria, po[D7/A]der, salva[G]ção;
+      Oh! [C]vem, vem a [D7]Cristo, sem [G]hesita[D7]ção!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

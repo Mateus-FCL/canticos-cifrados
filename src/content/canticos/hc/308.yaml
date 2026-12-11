@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 308
 titulo: Só o Sangue de Jesus
 versoes:
-  - chordpro: |-
-      Só o Sangue de Jesus tem poder pra nos lavar,
-      E de toda mancha nos limpar;
-      Todo o que lavado for nesse sangue expiador.
-      Não mais teme a morte nem a dor!
+  - tom: Ab
+    chordpro: |-
+      Só o [Ab]Sangue de Jesus tem po[Db]der pra nos la[Ab]var,
+      E de [Ab]toda mancha nos lim[Eb]par;
+      Todo o [Ab]que lavado for nesse [Db]sangue expiador.
+      Não mais [Eb]teme a morte nem a [Ab]dor!
 
       {soc: Coro}
-      Só o sangue pode libertar,
-      E também nos lavar;
-      Pelo sangue vamos nós alcançar,
-      A morada de Jesus.
+      Só o [Ab]sangue [Db]pode liber[Ab]tar,
+      E [Eb]também nos [Ab]lavar;
+      Pelo [Ab]sangue [Db]vamos nós al[Ab]cançar,
+      A mo[Eb]rada de Je[Ab]sus.
       {eoc}
 
-      Só o sangue de Jesus, guarda-nos da corrupção.
-      E nos livra da vil tentação;
-      Esse sangue tem valor, pois é preço do amor
-      Com que resgatou-nos o Senhor.
+      Só o [Ab]sangue de Jesus, guarda-[Db]nos da corrup[Ab]ção.
+      E nos [Ab]livra da vil tenta[Eb]ção;
+      Esse [Ab]sangue tem valor, pois é [Db]preço do amor
+      Com que [Eb]resgatou-nos o Se[Ab]nhor.
 
       {soc: Coro}
-      Só o sangue pode libertar,
-      E também nos lavar;
-      Pelo sangue vamos nós alcançar,
-      A morada de Jesus.
+      Só o [Ab]sangue [Db]pode liber[Ab]tar,
+      E [Eb]também nos [Ab]lavar;
+      Pelo [Ab]sangue [Db]vamos nós al[Ab]cançar,
+      A mo[Eb]rada de Je[Ab]sus.
       {eoc}
 
-      Só o sangue de Jesus tem poder de preservar
-      O fiel que a Deus quer agradar;
-      Todo o ouro é sem valor pra pagar o gran favor,
-      Do eterno e divino amor!
+      Só o [Ab]sangue de Jesus tem po[Db]der de preser[Ab]var
+      O [Ab]fiel que a Deus quer agra[Eb]dar;
+      Todo o [Ab]ouro é sem valor pra pa[Db]gar o gran favor,
+      Do e[Eb]terno e divino a[Ab]mor!
 
       {soc: Coro}
-      Só o sangue pode libertar,
-      E também nos lavar;
-      Pelo sangue vamos nós alcançar,
-      A morada de Jesus.
+      Só o [Ab]sangue [Db]pode liber[Ab]tar,
+      E [Eb]também nos [Ab]lavar;
+      Pelo [Ab]sangue [Db]vamos nós al[Ab]cançar,
+      A mo[Eb]rada de Je[Ab]sus.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

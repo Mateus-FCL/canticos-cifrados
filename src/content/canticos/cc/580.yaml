@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 580
 titulo: Vem Visita a Tua Igreja
@@ -6,17 +6,16 @@ pessoas:
   - Melodia Galesa
   - Henry M. Wright (1849-1931)
 versoes:
-  - chordpro: |-
-      Vem visita a Tua igreja
-      Ó bendito Salvador!
-
-      Sem Tua Graça, ela murcha
-      Ficará e sem vigor!
-
-      Vivifica, vivifica;
-      Nossas almas ó Senhor!
-
-      Vivifica, vivifica
-      Nossas almas, ó Senhor!
+  - tom: Gm
+    chordpro: |-
+      [Gm]Vem, [Eb]vi - [D]si - [Gm]ta a [D7]tua i[Gm]gre[F/A]ja,
+      [Bb]Ó [F]ben-[Bb]di - [D7]to [Gm]Sal-[Cm]va-[D7]do[Gm]r!
+      [Gm]Sem [Eb]tua [D]gra-[Gm]ça [D7]ela [Gm]mur[F/A]cha
+      [Bb]Fi - [F]ca - [Bb]rá, [D7]e [Gm]sem [Cm]vi - [D7]go[Gm]r. [F/A]
+      [Bb]Vivi-[F]fi - [D/F#]ca, [Gm]vi - [Eb]vi - [D]fica
+      [Gm]Nos - [Gm/F]sas [Cm/Eb]al - [Cm]mas, [Eb]ó [F7]Se-[Bb]nhor! [D7/4] [D7]
+      [Gm]Vi - [Eb]vi-[D]fi - [Gm]ca, [D7]vivi - [Gm]fi[F/A]ca
+      [Bb]Nos-[F]sas [Bb]al - [D7]mas, [Gm]ó [Cm]Se-[D7]nho[Gm]r!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

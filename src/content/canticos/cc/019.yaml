@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 19
 titulo: Alegre Nova nos Chegou
@@ -6,21 +6,28 @@ pessoas:
   - Albert Lister Peace(1844-1912)
   - William E.Entzminger (1859-1930)
 versoes:
-  - chordpro: |-
-      Alegre nova nos chegou: O grande Deus assim amou,
-      A todo o mundo pecador, que deu Seu Filho benfeitor,
-      Em sua redenção.
+  - tom: G
+    chordpro: |-
+      [G]Alegre nova [C/E]nos che[D4]gou: [D]
+      O [D/C]grande [D/A]Deus as[D/F#]sim [C/D]a[D]mou
+      [D/F#]A [G]todo o [B/D#]mundo peca[Em]dor, [Em/D]
+      Que [Em/C#]deu seu Filho benfei[G/D]tor
+      Em sua [A7/9]re - [D7] - [C/G]den[G]ção.
 
-      Aquele pois que em Cristo crer, a vida eterna passa a ter,
-      Jamais a morte vai provar, no céu porém irá gozar,
-      A plena Salvação.
+      A[G]quele, pois, que em [C/E]Cristo [D4]crer, [D]
+      A [D/C]vida e[D/A]terna [D/F#]passa [C/D]a [D]ter;
+      [D/F#]Ja[G]mais a [B/D#]morte vai pro[Em]var; [Em/D]
+      No [Em/C#]céu, porém, irá go[G/D]zar A plena [A7/9]sal - [D7] - [C/G]va[G]ção.
 
-      Mister é Cristo conhecer, E dêle em tudo depender,
-      Guardar a Sua santa lei, e coroá-Lo nosso Rei
-      De todo o coração.
+      Mis[G]ter é [C/E]Cristo conhe[D4]cer, [D]
+      E [D/C]dele em [D/A]tu[D/F#]do de[C/D]pen[D]der
+      [D/F#]Guar[G]dar [B/D#]a sua santa [Em]lei, [Em/D]
+      E [Em/C#]coroá-lo nosso [G/D]Rei De todo o [A7/9]co - [D7] - [C/G]ra[G]ção.
 
-      Ó mundo todo, a Cristo vem, ao que concede todo o bem,
-      Que poderá tornar feliz a cada povo e seu país
-      Com Sua proteção.
+      Ó [G]mundo todo, a [C/E]Cristo [D4]vem, [D]
+      Ao [D/C]que con[D/A]cede [D/F#]todo [C/D]o [D]bem,
+      [D/F#]Que [G]pode[B/D#]rá tornar fe[Em]liz [Em/D]
+      A [Em/C#]cada povo e seu pa[G/D]ís Com sua [A7/9]pro - [D7] - [C/G]te[G]ção.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

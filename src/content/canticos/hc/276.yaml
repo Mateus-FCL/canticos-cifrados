@@ -1,47 +1,49 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 276
 titulo: Em Canaã Eu Entrarei
 versoes:
-  - chordpro: |-
-      Em Canaã eu entrarei, no meu país ditoso,
-      E em Sião habitarei; que paz ali terei
-      Com meu Jesus! Que gozo! Pois me dará repouso,
-      Irei cantar, então, nos céus, um hino ao meu Deus!
+  - tom: A
+    chordpro: |-
+      Em [A]Canaã eu entrarei, no [E]meu país di[A]toso,
+      E [A]em Sião habitarei; que [E]paz ali te[A]rei
+      Com [E]meu Jesus! Que gozo! Pois [A]me dará repouso,
+      I[A]rei cantar, então, nos [F#m]céus, um [D]hino [E]ao meu [A]Deus!
 
       {soc: Coro}
-      Oh! Glória a Jesus, a Jesus, a Jesus!
-      Oh! Glória a Jesus, ó meu poder e luz!
-      Os santos reunidos, no reino dos remidos,
-      Entoarão, enfim, nos céus,
-      um hino ao bom Deus!
+      [A]Oh! Glória a Jesus, [E]a Jesus, [A]a Jesus!
+      [A]Oh! Glória a [F#m]Jesus, ó [D]meu po[E]der e [A]luz!
+      Os [E]santos reunidos, no [A]reino dos remidos,
+      En[A]toarão, enfim, nos [F#m]céus,
+      um [D]hino [E]ao bom [A]Deus!
       {eoc}
 
-      Já muitas provas eu passei e lutas bem notórias;
-      Mas de andar não cansarei, até eu ver o Rei.
-      Jesus, que dá vitória, me levará em glória,
-      E entrarei no esplendor do reino do Senhor.
+      Já [A]muitas provas eu passei e [E]lutas bem no[A]tórias;
+      Mas [A]de andar não cansarei, a[E]té eu ver o [A]Rei.
+      Je[E]sus, que dá vitória, me le[A]vará em glória,
+      E [A]entrarei no esplen[F#m]dor do [D]reino [E]do Se[A]nhor.
 
       {soc: Coro}
-      Oh! Glória a Jesus, a Jesus, a Jesus!
-      Oh! Glória a Jesus, ó meu poder e luz!
-      Os santos reunidos, no reino dos remidos,
-      Entoarão, enfim, nos céus,
-      um hino ao bom Deus!
+      [A]Oh! Glória a Jesus, [E]a Jesus, [A]a Jesus!
+      [A]Oh! Glória a [F#m]Jesus, ó [D]meu po[E]der e [A]luz!
+      Os [E]santos reunidos, no [A]reino dos remidos,
+      En[A]toarão, enfim, nos [F#m]céus,
+      um [D]hino [E]ao bom [A]Deus!
       {eoc}
 
-      Mui breve Cristo voltará;
-      nas nuvens, vê-Lo-emos;
-      E o Seu povo levará, e festa haverá;
-      Ao céu nós subiremos, e lá encontraremos
-      O nosso caro e bom Jesus, verdade, vida e luz.
+      Mui [A]breve Cristo voltará;
+      nas [E]nuvens, vê-Lo-[A]emos;
+      E [A]o Seu povo levará, e [E]festa have[A]rá;
+      Ao [E]céu nós subiremos, e [A]lá encontraremos
+      O [A]nosso caro e bom Je[F#m]sus, ver[D]dade, [E]vida e [A]luz.
 
       {soc: Coro}
-      Oh! Glória a Jesus, a Jesus, a Jesus!
-      Oh! Glória a Jesus, ó meu poder e luz!
-      Os santos reunidos, no reino dos remidos,
-      Entoarão, enfim, nos céus,
-      um hino ao bom Deus!
+      [A]Oh! Glória a Jesus, [E]a Jesus, [A]a Jesus!
+      [A]Oh! Glória a [F#m]Jesus, ó [D]meu po[E]der e [A]luz!
+      Os [E]santos reunidos, no [A]reino dos remidos,
+      En[A]toarão, enfim, nos [F#m]céus,
+      um [D]hino [E]ao bom [A]Deus!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 550
 titulo: Juventude
@@ -6,37 +6,31 @@ pessoas:
   - James McGranahan (1840-1907)
   - F.P.L.
 versoes:
-  - chordpro: |-
-      Levantai-vos moços crentes, para anunciar Jesus,
-      Como Salvador do mundo, verdadeiro Guia e Luz.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Levantai-vos, [Eb]moços [Bb]crentes, [Eb]Para anunci[Bb]ar [F]Je - [C7] [F]sus
+      [Bb]Como Salva[Eb]dor do [Bb]mundo, [Eb]Verda[Bb]deiro [F4]Gui-[F]a e [Bb]Luz.
 
-      Despertai-vos levantai-vos, não há tempo que perder.
-      Se quereis servir a Cristo, tendes muito o que fazer.
-      Meditai no Seu amor, meditai no que Ele fez,
-      Pela morte no Calvário, resgatou-nos de uma vez!
+      {soc: Coro}
+      [Bb](Despertai-vos! Levantai-vos!)
+      Desper[Bb]tai-vos! Levan[F4]tai-[F]vos!
+      Não há [F]tempo que per[Bb]der.
+      Se que[Bb]reis [Bb/D]servir a [Eb]Cristo,
+      Tendes [Bb/F]muito [F]que fa[Bb]zer.
+      Medi[F7]tai no seu a[Bb]mor,
+      Medi[F7]tai no que ele [Bb]fez:
+      Pela [Bb]morte [Bb7]no Cal[Eb]vário
+      Resga[Bb/F]tou-nos [F]de uma [Bb]vez!
+      {eoc}
 
-      Sim Ele é a Luz do mundo, ele poderá dizer,
-      Só Eu dou a Vida Eterna, a qualquer que queira crer.
+      [Bb]Sim, Ele é “a [Eb]luz do [Bb]mundo”! [Eb]Ele po[Bb]derá [F]di-[C7] [F]zer:
+      [Bb]“Só Eu dou a [Eb]vida e[Bb]terna, A [Eb]qual[Bb]quer que [F4]quei-[F]ra [Bb]crer.”
 
-      Despertai-vos levantai-vos, não há tempo que perder.
-      Se quereis servir a Cristo, tendes muito o que fazer.
-      Meditai no Seu amor, meditai no que Ele fez,
-      Pela morte no Calvário, resgatou-nos de uma vez!
+      [Bb]Pois se nós es[Eb]tamos [Bb]certos, De que [Eb]Cristo é [Bb]Sal-[F]va-[C7] [F]dor,
+      [Bb]Vamos publi[Eb]cá-lo a [Bb]todos, Com [Eb]coragem [Bb]e [F4]fer-[F] [Bb]vor.
 
-      Pois se nós estamos certos, de que Cristo é salvador,
-      Vamos publicá-Lo a todos, com coragem e fervor.
-
-      Despertai-vos levantai-vos, não há tempo que perder.
-      Se quereis servir a Cristo, tendes muito o que fazer.
-      Meditai no Seu amor, meditai no que Ele fez,
-      Pela morte no Calvário, resgatou-nos de uma vez!
-
-      E se nós sinceramente, já servimos nosso Deus,
-      Exultemos na certeza, de encontrá-lo lá nos céus.
-
-      Despertai-vos levantai-vos, não há tempo que perder.
-      Se quereis servir a Cristo, tendes muito o que fazer.
-      Meditai no Seu amor, meditai no que Ele fez,
-      Pela morte no Calvário, resgatou-nos de uma vez!
+      [Bb]E se nós, sin[Eb]ceramente, [Bb]Já ser[Eb]vimos [Bb]nos-[F]so [C7] [F]Deus,
+      [Bb]Exultamos [Eb]na cer[Bb]teza, De en[Eb]contrá-lo [Bb]lá [F4]nos [F] [Bb]céus.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

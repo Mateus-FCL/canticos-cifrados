@@ -1,25 +1,27 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 618
 titulo: É Nosso o Lar
 versoes:
-  - chordpro: |-
-      É nosso lar dos céus, no qual não entra o mal,
-      Morada, junto ao santo Deus, na glória divinal.
+  - tom: F
+    chordpro: |-
+      É [F]nosso lar dos céus, no [C]qual não entra o [F]mal,
+      Mora[F]da, junto ao santo [Dm]Deus, na [Bb]glória [C]divi[F]nal.
 
-      mão do amante Pai conduz-nos para o lar:
-      Bendito lar que sempre foi de Deus o seu lugar.
+      [F]mão do amante Pai con[C]duz-nos para o [F]lar:
+      Ben[F]dito lar que sem[Dm]pre foi de [Bb]Deus o [C]seu lu[F]gar.
 
-      O sangue de Jesus já no-lo assegurou;
-      A sua morte sobre a cruz, o título firmou.
+      O [F]sangue de Jesus já [C]no-lo assegu[F]rou;
+      A [F]sua morte sobre a [Dm]cruz, o [Bb]títu[C]lo fir[F]mou.
 
-      E o bom Consolador, penhor da redenção.
-      Pra o céu nos leva com amor, paz e satisfação.
+      E o [F]bom Consolador, pe[C]nhor da reden[F]ção.
+      Pra o [F]céu nos leva com a[Dm]mor, [Bb]paz e sa[C]tisfa[F]ção.
 
-      Consolador sem par aqui será pra nós,
-      Até ouvirmos nesse lar de Cristo a terna voz.
+      Con[F]solador sem par a[C]qui será pra [F]nós,
+      A[F]té ouvirmos nesse [Dm]lar de [Bb]Cristo a [C]terna [F]voz.
 
-      Eternamente, então, folgando no Senhor,
-      No lar faremos, em canção, soar o seu louvor.
+      E[F]ternamente, então, fol[C]gando no Se[F]nhor,
+      No [F]lar faremos, em can[Dm]ção, [Bb]soar o [C]seu lou[F]vor.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

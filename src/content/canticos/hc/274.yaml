@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 274
 titulo: Jesus é a Luz do Mundo
 versoes:
-  - chordpro: |-
-      O mundo perdido em pecado se achou,
-      Jesus é a luz do mundo;
-      Mas nas densas trevas a glória brilhou,
-      Jesus é a luz do mundo!
+  - tom: F
+    chordpro: |-
+      O [F]mundo perdido em pe[C]cado se a[F]chou,
+      Je[F]sus é a luz do [C]mundo;
+      Mas [F]nas densas trevas a [C]glória bri[F]lhou,
+      Je[F]sus é a luz do [C]mun[F]do!
 
       {soc: Coro}
-      Vem para a luz, não queiras perder
-      Perfeita paz, dum novo viver:
-      Eu cego fui, mas Já posso ver,
-      Jesus é a luz do mundo!
+      [C]Vem para a luz, não [G]queiras per[C]der
+      [C]Perfeita paz, dum [G]novo vi[C]ver:
+      [F]Eu cego fui, mas [Bb]Já posso ver,
+      Je[F]sus é a luz do [C]mun[F]do!
       {eoc}
 
-      Nas trevas do mundo já temos Betel,
-      Jesus é a luz do mundo,
-      Irás pela luz se tu fores fiel,
-      Jesus é a luz do mundo!
+      Nas [F]trevas do mundo já [C]temos Be[F]tel,
+      Je[F]sus é a luz do [C]mundo,
+      I[F]rás pela luz se tu [C]fores [F]fiel,
+      Je[F]sus é a luz do [C]mun[F]do!
 
       {soc: Coro}
-      Vem para a luz, não queiras perder
-      Perfeita paz, dum novo viver:
-      Eu cego fui, mas Já posso ver,
-      Jesus é a luz do mundo!
+      [C]Vem para a luz, não [G]queiras per[C]der
+      [C]Perfeita paz, dum [G]novo vi[C]ver:
+      [F]Eu cego fui, mas [Bb]Já posso ver,
+      Je[F]sus é a luz do [C]mun[F]do!
       {eoc}
 
-      Ó cegos e presos no vale de horror,
-      Jesus é a luz do mundo,
-      E manda chamar-vos a ver Seu fulgor,
-      Jesus é a luz do mundo!
+      Ó [F]cegos e presos no [C]vale de hor[F]ror,
+      Je[F]sus é a luz do [C]mundo,
+      E [F]manda chamar-vos a [C]ver Seu ful[F]gor,
+      Je[F]sus é a luz do [C]mun[F]do!
 
       {soc: Coro}
-      Vem para a luz, não queiras perder
-      Perfeita paz, dum novo viver:
-      Eu cego fui, mas Já posso ver,
-      Jesus é a luz do mundo!
+      [C]Vem para a luz, não [G]queiras per[C]der
+      [C]Perfeita paz, dum [G]novo vi[C]ver:
+      [F]Eu cego fui, mas [Bb]Já posso ver,
+      Je[F]sus é a luz do [C]mun[F]do!
       {eoc}
 
-      Nem sol, nem luzeiros no mundo haverá
-      Jesus é a luz do mundo,
-      A luz do Seu rosto ali brilhará,
-      Jesus é a luz do mundo!
+      Nem [F]sol, nem luzeiros no [C]mundo have[F]rá
+      Je[F]sus é a luz do [C]mundo,
+      A [F]luz do Seu rosto a[C]li brilha[F]rá,
+      Je[F]sus é a luz do [C]mun[F]do!
 
       {soc: Coro}
-      Vem para a luz, não queiras perder
-      Perfeita paz, dum novo viver:
-      Eu cego fui, mas Já posso ver,
-      Jesus é a luz do mundo!
+      [C]Vem para a luz, não [G]queiras per[C]der
+      [C]Perfeita paz, dum [G]novo vi[C]ver:
+      [F]Eu cego fui, mas [Bb]Já posso ver,
+      Je[F]sus é a luz do [C]mun[F]do!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

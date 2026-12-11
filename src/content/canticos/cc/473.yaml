@@ -1,32 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 473
 titulo: Firmes na Fé
 versoes:
-  - chordpro: |-
-      Campeões da peleja sagrada
-      O clarim chama à luta os fiéis!
-      Vamos nós, nessa arena bendita,
-      Conquistar os celestes lauréis!
+  - tom: C
+    chordpro: |-
+      [C]Campeões [C/E]da pe[F]leja sa[C]gra - [Em]da
+      [Am7]O [Dm7]cla[G]rim chama a [C]luta os fi[G]éis!
+      [C]Vamos [C/E]nós nessa a[F]rena ben[C]dita
+      [Am7]Conquis[G]tar os ce[D4]les - [D]te lau[G]réis!
 
-      Sim, a luta do bem é suprema,
-      Quando, sob o comando de Deus,
-      A vitória é completa e segura,
-      Porque temos a ajuda dos céus.
+      {soc: Coro}
+      Vamos [Dm7]já, [G7] com Je[C]sus, [C/E]
+      Arvo[F]rando o glo[D/F#]rioso pen[G]dão! [G/F]
+      Contra as [C/E]trevas lu[Bb/C]te - [C7]mos com [F]Deus, [Bb7/9]
+      Sempre [C/G]juntos do [F/G]bom Capi[C]tão!
+      {eoc}
 
-      Se o labor desta causa altaneira
-      Tem espinhos que podem ferir,
-      É nos céus compensado mil vezes
-      Pela paz do celeste porvir.
+      [C]Sim, a [C/E]lu - [F]ta do [C]bem é su[Em]pre-ma,
+      [Am7]Quando, [Dm7]sob o co[G]mando de [C]De[G]us,
+      [C]A vi[C/E]tória é com[F]pleta e se[C]gura,
+      [Am7]Porque [G]temos a [D4]aju - [D]da dos [G]céus.
 
-      E, se o mundo atear os seus ódios
-      Contra nós, com maldoso desdém,
-      Não importa, isso nunca enfraquece
-      Os heróis da conquista do bem.
+      [C]Se o la[C/E]bor desta [F]causa alta[C]nei-[Em]ra,
+      [Am7]Tem es[Dm7]pinhos que [G]podem fe[C]ri[G]r,
+      [C]É nos [C/E]céus compen[F]sado mil [C]vezes
+      [Am7]Pela [G]paz do ce[D4]les-[D]te por[G]vir.
 
-      Vamos já, com Jesus,
-      Arvorando o glorioso pendão!
-      Contra as trevas lutemos com Deus,
-      Sempre juntos do bom Capitão!
+      [C]E se o [C/E]mundo a[F]tear os seus [C]ó-[Em]dios
+      [Am7]Contra [Dm7]nós, com mal[G]doso des[C]dé[G]m,
+      [C]Não im[C/E]porta, [F]isso nunca enfra[C]quece
+      [Am7]Os he[G]róis da con[D4]quis-[D]ta do [G]bem.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

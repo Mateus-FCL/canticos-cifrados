@@ -1,49 +1,51 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 541
 titulo: Calvário, Revelação de Amor
 versoes:
-  - chordpro: |-
-      No Calvário contemplamos
-      Nosso meigo Salvador!
-      - Oh! revelação de amor! -
-      O mistério há tanto oculto,
-      Deus em Cristo revelou!
-      - Oh! revelação de amor!
+  - tom: F
+    chordpro: |-
+      No Cal[F]vário contemplamos
+      Nosso [F]meigo Salva[D]dor!
+      - [Gm]Oh! re[C]velação de a[F]mor! -
+      O misté[F]rio há tanto oculto,
+      Deus em [F]Cristo reve[D]lou!
+      - [Gm]Oh! re[C]velação de a[F]mor!
 
       {soc: Coro}
-      Calvário! - Calvário!
-      - Oh! grande dor!
-      Calvário! - Calvário!
-      - Oh! revelação de amor!
+      Cal[F]vário! - Calvário!
+      - [C]Oh! grande [F]dor!
+      Cal[F]vário! - Calvário!
+      - [Gm]Oh! re[C]velação de a[F]mor!
       {eoc}
 
-      Deus amou a este mundo
-      E seu Filho ofereceu.
-      - Oh! revelação de amor! -
-      O Senhor, na cruz morrendo,
-      De nós se compadeceu!
-      - Oh! revelação de amor!
+      Deus a[F]mou a este mundo
+      E seu [F]Filho ofere[D]ceu.
+      - [Gm]Oh! re[C]velação de a[F]mor! -
+      O Se[F]nhor, na cruz morrendo,
+      De nós [F]se compade[D]ceu!
+      - [Gm]Oh! re[C]velação de a[F]mor!
 
       {soc: Coro}
-      Calvário! - Calvário!
-      - Oh! grande dor!
-      Calvário! - Calvário!
-      - Oh! revelação de amor!
+      Cal[F]vário! - Calvário!
+      - [C]Oh! grande [F]dor!
+      Cal[F]vário! - Calvário!
+      - [Gm]Oh! re[C]velação de a[F]mor!
       {eoc}
 
-      Deus, o Pai, olhou o Calvário
-      E seu Filho abandonou!
-      - Oh! revelação de amor! -
-      Mas sofrendo este abandono,
-      Cristo deu-nos seu perdão!
-      - Oh! revelação de amor!
+      Deus, o [F]Pai, olhou o Calvário
+      E seu [F]Filho abando[D]nou!
+      - [Gm]Oh! re[C]velação de a[F]mor! -
+      Mas so[F]frendo este abandono,
+      Cristo [F]deu-nos seu per[D]dão!
+      - [Gm]Oh! re[C]velação de a[F]mor!
 
       {soc: Coro}
-      Calvário! - Calvário!
-      - Oh! grande dor!
-      Calvário! - Calvário!
-      - Oh! revelação de amor!
+      Cal[F]vário! - Calvário!
+      - [C]Oh! grande [F]dor!
+      Cal[F]vário! - Calvário!
+      - [Gm]Oh! re[C]velação de a[F]mor!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

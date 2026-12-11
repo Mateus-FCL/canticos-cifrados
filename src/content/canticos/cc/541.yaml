@@ -1,39 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 541
 titulo: Pequenos Raios
 versoes:
-  - chordpro: |-
-      Deus dá às criancinhas,
-      Por onde ele as conduz,
-      O encargo tão glorioso:
-      Brilhar por seu Jesus.
-      Sejamos lindos raios
-      Da luz do Deus de amor,
-      Pra dissipar as trevas
-      Dispersas ao redor.
+  - tom: F
+    chordpro: |-
+      [F]Deus [F/A]dá às crian[C7/G]cinhas, por [C7]onde Ele as con[F]duz,
+      O en[F/A]cargo tão glori[C7/G]oso: Bri[C7]lhar por seu Je[F]sus.
+      Se[F/A]jamos lindos [C7/G]raios da [C7]luz do Deus de a[F]mor,
+      Pra [F/A]dissipar as [Gm/Bb]trevas dis[C7]persas ao re[F]dor.
 
-      Pequenos raios somos
-      Da verdadeira luz;
-      Em todos ao lugares
-      Brilhemos por Jesus. ( bis )
+      {soc: Coro}
+      Pe[F/A]quenos raios [C7/G]somos, Da [C7]verdadeira [F]luz;
+      Em [F/A]todos os lu[Gm/Bb]gares, Bri[C7]lhemos por Je[F]sus.
+      {eoc}
 
-      As nuvens tão escuras
-      Escondem nossa luz;
-      A vida tem tristezas,
-      Pesada é nossa cruz.
-      Mas, como belos raios,
-      Cumpramos a missão
-      De dar sempre alegria
-      A cada coração.
+      As [F/A]nuvens tão es[C7/G]curas es[C7]condem nossa [F]luz;
+      A [F/A]vida tem tris[C7/G]tezas, pe[C7]sada é nossa [F]cruz.
+      Mas, [F/A]como belos [C7/G]raios, cum[C7]pramos a mis[F]são
+      De [F/A]dar sempre a[Gm/Bb]legria a [C7]cada cora[F]ção.
 
-      Que grande privilégio,
-      Brilhar, sim, por Jesus
-      E desfazer as trevas,
-      Pra dar lugar à luz.
-      Com pensamentos puros
-      Vivamos em amor;
-      Sejamos raiozinhos
-      Que brilhem sem temor.
+      Que [F/A]grande privi[C7/G]légio: Bri[C7]lhar, sim, por Je[F]sus
+      E [F/A]desfazer as [C7/G]trevas pra [C7]dar lugar à [F]luz.
+      Com [F/A]pensamentos [C7/G]puros vi[C7]vamos em a[F]mor;
+      Se[F/A]jamos raio[Gm/Bb]zinhos que [C7]brilhem sem te[F]mor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

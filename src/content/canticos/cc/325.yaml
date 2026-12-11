@@ -1,32 +1,30 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 325
 titulo: Naufrágio
 versoes:
-  - chordpro: |-
-      Uma barca naufragando,
-      Quem a valerá?
-      Afundando está no abismo,
-      Quem a salvará?
+  - tom: D
+    chordpro: |-
+      [D]Uma barca naufragando, [G]Quem [D/F#] lhe [Em]va-[D]le-[A]rá?
+      [Em]Afundando está no abismo, [A7]Quem a [G/B]sal - [A/C#]va - [D]rá?
 
-      Já desfaleceu o nauta,
-      Vê-se a perecer,
-      E suplica muito ansioso:
-      'Venham me valer!'
+      {soc: Coro}
+      [D]Naufra[A7]gante, es[D]cuta, [D/F#]
+      [G]Teu bom Salva[D]dor:
+      “[D/F#]Eis-me [G]pronto pra sal[D/A]var-te,
+      Con[A7]fia só em meu a[D]mor;
+      [A7]Sim, [D]eis-[D/F#]me [G]pron - to pra sal[D/A]var-te
+      Con[A7]fia, e deixa teu te[D]mor.” [G] [D]
+      {eoc}
 
-      É revolto o mar da vida
-      Para o viajor;
-      Ao clamar, porém, socorre-o
-      Cristo, o Salvador.
+      [D]Já desfalecendo o nauta, [G]Vê [D/F#]- se a [Em]pe - [D]re - [A]cer,
+      [Em]E suplica muito ansioso: “[A7]Venham [G/B]me [A/C#]va - [D]ler!”
 
-      Enfrentando a negra morte,
-      Cheio de pavor,
-      Foi que Cristo quis salvar-te,
-      Pobre pecador.
+      [D]É revolto o mar da vida, [G]Pa [D/F#] - ra o [Em]vi - [D]a - [A]jor,
+      [Em]Ao clamar, porém, socorre-o [A7]Cristo, o [G/B]Sal - [A/C#]va - [D]dor.
 
-      Naufragante, escuta
-      Teu bom Salvador:
-      'Eis-me pronto pra salvar-te;
-      Confia, e deixa teu temor.'
+      [D]Enfrentando a negra morte, [G]Che [D/F#] - ia [Em]de [D]pa-[A]vor,
+      [Em]Foi que Cristo quis salvar-te, [A7]Pobre [G/B]pe - [A/C#]ca - [D]dor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

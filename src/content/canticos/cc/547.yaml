@@ -1,32 +1,35 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 547
 titulo: Semeando e Segando
 versoes:
-  - chordpro: |-
-      Semente lançada na terra
-      Germina e seu fruto produz:
-      As nossas ações e palavras
-      Dão ceifa de trevas ou luz.
+  - tom: G
+    chordpro: |-
+      [G]Semente lançada na [D4]ter-[D]ra,
+      [D7]Germina e seu fruto pro[G]duz;
+      [G]As nossas ações e [D4]pala-[D]vras,
+      [D7]Dão ceifa de trevas ou [G]luz.
 
-      O Joio do mal espalhado,
-      Colheita maldita dará;
-      O trigo do bem semeado,
-      Colheita de bêçãos trará.
+      {soc: Coro}
+      Que [D7]queres, ó jovem, se[G]gar?
+      A [B7]morte ou a vida se[Em]rá!
+      O [C]fruto de [C#°]certo se [G/D]colhe, De [G/B]tudo [C]que se se[D]me[G]ar.
+      {eoc}
 
-      Que queres, ó jovem, segar?
-      A morte ou a vida será!
-      O fruto decerto se colhe
-      De tudo que se semear.
+      [G]O joio do mal espa[D4]lha-[D]do,
+      [D7]Colheita maldita da[G]rá;
+      [G]O trigo do bem seme[D4]a - [D]do,
+      [D7]Colheita de bênçãos tra[G]rá.
 
-      Se, pois, tu semeias na carne,
-      A morte eternal tu terás;
-      Porém se no Espírito andares,
-      Da vida do céu gozarás.
+      [G]Se, pois, tu semeias na [D4]car-[D]ne,
+      [D7]A morte eternal tu te[G]rás;
+      [G]Porém se no Espírito an[D4]da-[D]res,
+      [D7]Da vida do céu goza[G]rás.
 
-      Semente do bem, pois, semeia,
-      Bondade e palavras de amor;
-      Feliz tu serás para sempre
-      Com Cristo Jesus, o Senhor.
+      [G]Semente do bem, pois, se[D4]me-[D]ia,
+      [D7]Bondade e palavras de a[G]mor;
+      [G]Feliz tu serás para [D4]sem-[D]pre,
+      [D7]Com Cristo Jesus, o Se[G]nhor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

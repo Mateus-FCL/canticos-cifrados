@@ -1,28 +1,30 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 584
 titulo: O Piloto
 versoes:
-  - chordpro: |-
-      Guia, Cristo, minha nau
-      Sobre o revoltoso mar,
-      Tão enfurecido e mau,
-      Quer fazê-la naufragar.
-      Vem Jesus, oh! vem guiar,
-      Minha nau vem pilotar!
+  - tom: Bb
+    chordpro: |-
+      Guia, [Bb]Cristo, [Eb]minha [Bb]nau
+      Sobre o [Eb]revol[F]toso [Bb]mar,
+      Tão en[F]furecido e [Bb]mau,
+      Quer fa[F]zê-la naufra[Bb]gar.
+      Vem Je[Bb]sus, oh! [Eb]vem [Bb]guiar,
+      Minha [Eb]nau vem [F]pilo[Bb]tar!
 
-      Como sabe serenar
-      Boa mãe o filho seu.
-      Vem, acalma, assim, o mar
-      Que se eleva até o céu.
-      Vem Jesus, oh! vem guiar,
-      Minha nau vem pilotar!
+      Como [Bb]sabe [Eb]sere[Bb]nar
+      Boa [Eb]mãe o fi[F]lho [Bb]seu.
+      Vem, a[F]calma, assim, o [Bb]mar
+      Que se e[F]leva até o [Bb]céu.
+      Vem Je[Bb]sus, oh! [Eb]vem [Bb]guiar,
+      Minha [Eb]nau vem pi[F]lo[Bb]tar!
 
-      Se, no porto quando entrar,
-      Mais o mar se enfurecer,
+      Se, no [Bb]porto [Eb]quando en[Bb]trar,
+      Mais o [Eb]mar se en[F]fure[Bb]cer,
       Que me possa deleitar
       Em ouvir Jesus dizer:
-      "Entra, pobre viajor,
-      No descanso do Senhor.”
+      "Entra, pobre [Eb]via[Bb]jor,
+      No des[Eb]canso [F]do Se[Bb]nhor.”
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

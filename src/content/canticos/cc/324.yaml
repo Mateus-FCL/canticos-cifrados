@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 324
 titulo: Refúgio Verdadeiro
@@ -6,41 +6,41 @@ pessoas:
   - J.M.Whyte
   - Manuel A.Souza (1886-1962)
 versoes:
-  - chordpro: |-
-      Seguro estou não tenho temor do mal,
-      Sim guardado pela fé em meu Jesus,
-      Não posso duvidar desse amor leal,
-      Ele em seu caminho sempre me conduz.
-      Não me deixará mas me amparará, Do pecado vil me vem livrar
-      A Sua graça não me me recusará;
-      Sim Jesus é quem me pode sustentar.
+  - tom: G
+    chordpro: |-
+      [G]Seguro estou não [G/B]tenho te[C]mor do [G]mal,
+      Sim, guar[G]dado [D/F#]pela [Em]fé em [A7]meu [Am7]Je[D7]sus,
+      Não [G]posso duvi[G/B]dar desse a[C]mor le[G]al;
+      [G/B]Ele em [C]seu ca[Am7]minho [D7]sempre me con[G]duz. [C/G] [G]
+      Não me dei[D7]xará mas me a[C/E]bri - [D/F#]ga - [G]rá,
+      [G#°]Do pe[D/A]cado vil me [A7]vem li[D]vrar. [C/E] [D/F#]
+      A [G]sua graça [G/B]não me re[C]cusa[G]rá;
+      [G/B]Sim, Je[C]sus é [Am7]quem me [D7]pode susten[G]tar. [C/G] [G]
 
-      No poder de Cristo o Mestre, minha vida salva está!
-      Do perigo que cercá-la, Ele poderá livrá-la,
-      Seu poder eterno sempre a susterá!
+      {soc: Coro}
+      No po[G]der de Cristo, o [D7]Mestre,
+      [Am7]Minha [D7]vi - da salva es[G]tá!
+      [G/B]Do pe[C]rigo que cer[G]cá-la, Ele po[G/B]derá li[D7]vrá-la:
+      [G/B]Seu po[C]der e[Am7]terno [D7]sempre a suste[G]rá. [C/G] [G]
+      {eoc}
 
-      Abrigo eterno tenho no Salvador,
-      Ele esconde a minha vida em Seu poder,
-      Eu recear não posso do malfeitor,
-      Que procura pertinaz me enfraquecer.
-      Confiado então nessa proteção, Sigo a Cristo e quero ser fiel
-      Na minha vida cheio de gratidão,
-      Sim a meu Senhor e Rei Emanuel.
+      [G]Abrigo eterno [G/B]tenho no [C]Salva[G]dor,
+      Ele es[G]conde a [D/F#]minha [Em]vida em [A7]seu [Am7]po[D7]der;
+      [G]Eu recear não [G/B]posso do [C]malfei[G]tor
+      [G/B]Que pro[C]cura per[Am7]tinaz [D7]me enfraque[G]cer. [C/G] [G]
+      Confi[D7]ado, então, nessa [C/E]pro - [D/F#]te - [G]ção,
+      [G#°]Sigo a [D/A]Cristo e [A7]quero ser fi[D]el [C/E] [D/F#]
+      Na [G]minha vida [G/B]cheio de [C]grati[G]dão;
+      [G/B]Sim, a [C]meu Se[Am7]nhor e [D7]Rei Emanu[G]el. [C/G] [G]
 
-      No poder de Cristo o Mestre, minha vida salva está!
-      Do perigo que cercá-la, Ele poderá livrá-la,
-      Seu poder eterno sempre a susterá!
-
-      Perigo algum me pode causar temor,
-      Pois meu Salvador não me abandonará.
-      Com Sua proteção e com Seu amor,
-      Dirigindo minha vida Ele estará;
-      Nunca O deixarei mas fiel serei, Sempre firme cheio de fervor.
-      A Cristo Redentor meu Senhor e Rei,
-      Eu me entregarei firmado em Seu amor.
-
-      No poder de Cristo o Mestre, minha vida salva está!
-      Do perigo que cercá-la, Ele poderá livrá-la,
-      Seu poder eterno sempre a susterá!
+      Pe[G]rigo algum me [G/B]pode cau[C]sar te[G]mor,
+      Pois meu [G]Salva[D/F#]dor não me [Em]abando[A7]na[Am7]rá; [D7]
+      Com [G]sua proteção [G/B]e com [C]seu a[G]mor,
+      [G/B]Diri[C]gindo [Am7]minha vida [D7]Ele esta[G]rá. [C/G] [G]
+      Nunca O [D7]deixarei, mas fi[C/E]el [D/F#]se - [G]rei,
+      [G#°]Sempre [D/A]firme, cheio [A7]de fer[D]vor; [C/E] [D/F#]
+      A [G]Cristo, Reden[G/B]tor, meu Se[C]nhor e [G]Rei,
+      [G/B]Eu me en[C]trega[Am7]rei, fir[D7]mado em seu a[G]mor. [C/G] [G]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

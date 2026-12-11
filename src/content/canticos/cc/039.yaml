@@ -1,47 +1,49 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 39
 titulo: A Ovelha Perdida
 versoes:
-  - chordpro: |-
-      Noventa e nove ovelhas vão
-      seguras no curral;
-      mas uma delas se afastou
-      do aprisco pastoral
-      a errar nos montes de terror,
-      distante do fiel pastor,
-      distante do fiel pastor.
+  - tom: G
+    chordpro: |-
+      [G]Noventa e nove o[D7]velhas [G]vão
+      Se[Em]guras [A7]ao cur[D7]ral;
+      Mas [G]uma [D/F#]delas se a[Em]fas[Em/D]tou
+      Do a[Am/C]prisco [D7]pasto[G]ral
+      A er[B7]rar nos [Em]montes [B7]de ter[Em]ror,
+      Dis[G]tante [Em]do [C/D]fiel pas[G]tor.
+      Dis[G]tante [Em]do [C/D]fiel pas[G]tor.
 
-      "Com a grei submissa, ó bom Pastor,
-      não te contentarás?"
-      "A errante é minha,"replicou,
-      "Pertence-me a fugaz.
-      Vou ao deserto procurar
-      a ovelha que ouço em dor gritar,
-      a ovelha que ouço em dor gritar."
+      “Com a [G]grei submissa, ó [D7]bom Pas[G]tor,
+      Não [Em]te con[A7]tenta[D7]rás?”
+      “A er[G]rante é [D/F#]minha”, re[Em]pli[Em/D]cou,
+      “Per[Am/C]tence-me [D7]a fu[G]gaz.
+      Vou [B7]ao de[Em]serto [B7]procu[Em]rar
+      A o[G]velha que [Em]ouço em [C/D]dor gri[G]tar”
+      A o[G]velha que [Em]ouço em [C/D]dor gri[G]tar”
 
-      Nenhum remido imaginou
-      quão negra escuridão,
-      quão fundas águas que passou,
-      trazendo-a à salvação.
-      E quando foi pra socorrer
-      a errante estava a perecer,
-      a errante estava a perecer.
+      Nen[G]hum remido i[D7]magi[G]nou
+      Quão [Em]negra es[A7]curi[D7]dão,
+      Quão [G]fundas [D/F#]águas [Em]que pas[Em/D]sou,
+      Tra[Am/C]zendo-a [D7]à salva[G]ção;
+      E [B7]quando [Em]foi pra [B7]socor[Em]rer,
+      A er[G]rante es[Em]tava a [C/D]pere[G]cer.
+      A er[G]rante es[Em]tava a [C/D]pere[G]cer.
 
-      "Por toda a estrada donde vem,
-      que sangue enxergo ali?"
-      "Busquei a ovelha com amor,
-      o sangue meu verti."
-      "Ferida vejo a tua mão."
-      "A angústia encheu-me o coração,
-      a angústia encheu-me o coração."
+      “Por [G]toda a estrada [D7]donde [G]vem,
+      Que [Em]sangue en[A7]xergo a[D7]li?
+      Bus[G]quei a o[D/F#]velha [Em]com a[Em/D]mor,
+      O [Am/C]sangue [D7]meu ver[G]ti”.
+      “Fe[B7]rida [Em]vejo a [B7]tua [Em]mão”
+      A an[G]gústia en[Em]cheu-me o [C/D]cora[G]ção”.
+      A an[G]gústia en[Em]cheu-me o [C/D]cora[G]ção”.
 
-      Vêm da montanha aclamações!
-      É a voz do bom Pastor!
-      Ressoa em notas triunfais
-      o salmo vencedor!
-      E os anjos cantam lá nos céus:
-      A errante já voltou a Deus,
-      a errante já voltou a Deus!"
+      Vêm [G]da montanha a[D7]clama[G]ções!
+      É a [Em]voz do [A7]bom Pas[D7]tor!
+      Res[G]soa em [D/F#]notas [Em]triun[Em/D]fais
+      O [Am/C]salmo [D7]vence[G]dor!
+      E os [B7]anjos [Em]cantam [B7]lá nos [Em]céus:
+      “A er[G]rante [Em]já vol[C/D]tou a [G]Deus”.
+      “A er[G]rante [Em]já vol[C/D]tou a [G]Deus”.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

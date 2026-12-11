@@ -1,35 +1,37 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 51
 titulo: Adoração Reconhecida
 versoes:
-  - chordpro: |-
-      Ó minh'alma, sem demora,
-      Ergue-te para entoar,
-      Os louvores do teu Cristo,
-      E Seu nome celebrar!
-      P'ra remir-te, p'ra remir-te,
-      Sua vida Ele quis dar!
+  - tom: F
+    chordpro: |-
+      Ó minh'[C]alma, [Dm]sem de[C/E]mora,
+      [F]Ergue-[Bb]te para [C]en[F]toar,
+      [F]Os lou[Dm]vores [G]do teu Cris[Am]to,
+      E Seu [C]nome [G]cele[C]brar!
+      P'[F]ra re[Bb]mir-te, [C]p'ra re[Dm]mir-te,
+      [Gm]Sua [F/C]vida E[C]le quis [F]dar!
 
-      Minha condição tão triste
-      Conheceu meu Salvador;
-      Que dos céus desceu à terra,
-      Para ser meu Redentor!
-      Oh! Quão grande! Oh! Quão grande!
-      E o amor de meu Senhor!
+      Mi[F]nha [C]condi[Dm]ção tão triste
+      Co[F]nhe[Bb]ceu meu [C]Salva[F]dor;
+      [F]Que dos [Dm]céus des[G]ceu à terra,
+      [Am]Para [C]ser meu Re[G]den[C]tor!
+      [F]Oh! Quão [Bb]grande! [C]Oh! Quão [Dm]grande!
+      E o a[F/C]mor de [C]meu Se[F]nhor!
 
-      Condenado, justamente,
-      Que podia eu fazer,
-      Dessa pena p'ra livrar-me,
-      O perdão p’ra merecer?
-      O Seu sangue, o Seu sangue,
-      Quis Jesus por mim verter!
+      [F]Condena[C]do, [Dm]justa[C/E]mente,
+      [F]Que po[Bb]dia [C]eu fa[F]zer,
+      [F]Dessa [Dm]pena p'[G]ra livrar-me,
+      [Am]O per[C]dão p’ra [G]mere[C]cer?
+      [F]O Seu [Bb]sangue, [C]o Seu [Dm]sangue,
+      [Gm]Quis Je[F/C]sus por [C]mim ver[F]ter!
 
-      Com meus crimes carregado,
-      Lá na cruz, em meu lugar,
-      Foi Jesus crucificado,
-      A minh'alma pra salvar;
-      Vinde todos! Vinde todos,
-      Já comigo, O adorar!
+      [F]Com meus [C]crimes [Dm]carre[C/E]gado,
+      [F]Lá na [Bb]cruz, em [C]meu lu[F]gar,
+      [F]Foi Je[Dm]sus cru[G]cificado,
+      [Am]A mi[C]nh'alma [G]pra sal[C]var;
+      [F]Vinde [Bb]todos! [C]Vinde [Dm]todos,
+      [Gm]Já co[F/C]migo, [C]O ado[F]rar!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,12 +1,14 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 61
 titulo: Glória a Jesus
 versoes:
-  - chordpro: |-
-      Glória, glória, aleluia!
-      Glória, glória ao nosso Salvador!
-      Glória a Jesus, glória a Jesus,
-      nosso grande Redentor!
+  - tom: G
+    chordpro: |-
+      [G]Glória, glória, ale[D]luia!
+      [Am]Glória, [D]glória ao nosso [G]Salvador!
+      [G]Glória a Je[G/B]sus, [C]glória a Jesus,
+      [G]Nosso grande [D7]Reden[G]tor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,12 +1,13 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 80
 titulo: Coração Purificado
 versoes:
-  - chordpro: |-
-      A Jesus com fé chegando,
-      acho plena salvação,
-      e seu sangue me lavando,
-      torna puro o coração.
+  - tom: G
+    chordpro: |-
+      [G]A Jesus com [C]fé che[G]gando,
+      Acho [Bm]ple - [Em]na [A7]salva[D7]ção,
+      E seu [G]sangue [C]me la[G]vando, [C]Torna [G/B]puro o [D7]cora[G]ção.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,27 +1,30 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 514
 titulo: Paz Real
 versoes:
-  - chordpro: |-
-      Oh, quando o momento chegar
-      De eu ir com Jesus habitar,
-      Em paz eu verei meu Senhor
-      Em todo o seu esplendor.
+  - tom: A
+    chordpro: |-
+      [A]Oh! quando o mo[A/C#]mento che[E7/B]gar (sim, chegar)
+      De eu [E7]ir com Jesus habi[A]tar, (habitar)
+      Em [Em]paz eu ve[A7]rei meu Se[C#7]nhor [D]
+      Em [A/E]todo o [E7]seu esplen[A]dor.
 
-      Excelsa paz
-      Hei de gozar afinal,
-      Quando eu com Jesus me encontrar
-      No reino celestial.
+      {soc: Coro}
+      [A]Ex - [A/C#]cel - [D]sa [A]paz [E]hei de gozar a[B7]fi[E]nal, (afi[E7]nal)
+      Quando [A]eu com Je[A7]sus me encon[D]trar
+      No [A/E]reino ce[E7]les[A]tial.
+      {eoc}
 
-      Que graça real, eficaz,
-      A qual me outorgou plena paz,
-      Mercê que me bom Salvador
-      Me dispensou com amor.
+      Que [A]graça re[A/C#]al, efi[E7/B]caz, (eficaz)
+      A [E7]qual me outorgou plena [A]paz, (plena paz)
+      Mer[Em]cê que meu [A7]bom Salva[C#7]dor [D]
+      Me [A/E]dispen[E7]sou com a[A]mor.
 
-      Em Cristo há perfeito perdão,
-      Há nele real salvação,
-      Há nele também essa paz
-      Que agora me satisfaz.
+      Em [A]Cristo há per[A/C#]feito per[E7/B]dão, (perdão)
+      Há [E7]nele real salva[A]ção (salvação)
+      Há [Em]nele tam[A7]bém essa [C#7]paz [D]
+      Que a[A/E]gora [E7]me satis[A]faz.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

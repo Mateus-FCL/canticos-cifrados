@@ -1,12 +1,14 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 563
 titulo: Sempre Feliz
 versoes:
-  - chordpro: |-
-      Feliz, eu sou feliz, feliz, oh! sempre mui feliz!
-      Pois Cristo veio e me salvou, meu coração lavou.
-      Feliz, eu sou feliz, oh! sempre mui feliz!
+  - tom: Eb
+    chordpro: |-
+      Fe[Eb]liz, eu sou feliz, feliz, oh! [Bb]sempre mui feliz!
+      Pois [Bb]Cristo veio e me salvou, meu [Eb]coração lavou.
+      Fe[Eb]liz, eu sou feliz, oh! [Ab]sempre mui feliz!
       Feliz, eu sou feliz, feliz, oh! sempre mui feliz!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

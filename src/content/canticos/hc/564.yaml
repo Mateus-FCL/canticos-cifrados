@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 564
 titulo: Conta as Bênçãos
 versoes:
-  - chordpro: |-
+  - tom: Eb
+    chordpro: |-
       Se da vida as vagas procelosas são,
       Se, com desalento, julgas tudo vão,
-      Conta as muitas bênçãos, dize-as duma vez,
-      E verás, surpreso, quanto Deus já fez!
+      [Eb]Conta as muitas bênçãos, dize-as [Bb]duma vez,
+      [Bb]E verás, surpreso, quanto Deus já [Eb]fez!
 
       {soc: Coro}
-      Conta as bênçãos! dize quantas são,
-      Recebidas da divina mão!
-      Vem dizê-las, todas duma vez,
-      E verás, surpreso, quanto Deus já fez!
+      [Eb]Conta as bênçãos! dize [Bb]quantas são,
+      [Bb]Recebidas da di[Eb]vina mão!
+      [Eb]Vem di[Ab]zê-[Bb]las, todas du[Eb]ma vez,
+      [Eb]E verás, sur[Ab]preso, quanto [Bb]Deus já [Eb]fez!
       {eoc}
 
-      Tens acaso mágoas? Triste é teu lidar?
-      E a cruz pesada, que tens de levar?
-      Conta as muitas bênçãos, não duvidarás,
-      E em canto alegre os dias passarás.
+      [Eb]Tens acaso mágoas? Triste é [Bb]teu lidar?
+      E a cruz pesada, que tens [Eb]de levar?
+      [Eb]Conta as muitas bênçãos, não du[Bb]vidarás,
+      [Bb]E em canto alegre os dias passa[Eb]rás.
 
       {soc: Coro}
-      Conta as bênçãos! dize quantas são,
-      Recebidas da divina mão!
-      Vem dizê-las, todas duma vez,
-      E verás, surpreso, quanto Deus já fez!
+      [Eb]Conta as bênçãos! dize [Bb]quantas são,
+      [Bb]Recebidas da di[Eb]vina mão!
+      [Eb]Vem di[Ab]zê-[Bb]las, todas du[Eb]ma vez,
+      [Eb]E verás, sur[Ab]preso, quanto [Bb]Deus já [Eb]fez!
       {eoc}
 
-      Quando vires outros com seu ouro e bens,
-      Lembra que tesouros prometidos tens!
-      Nunca os bens da terra poderão comprar
-      A mansão celeste que vais habitar.
+      [Eb]Quando vires outros com seu [Bb]ouro e bens,
+      [Bb]Lembra que tesouros prome[Eb]tidos tens!
+      [Eb]Nunca os bens da terra po[Bb]derão comprar
+      [Bb]A mansão celeste que vais habi[Eb]tar.
 
       {soc: Coro}
-      Conta as bênçãos! dize quantas são,
-      Recebidas da divina mão!
-      Vem dizê-las, todas duma vez,
-      E verás, surpreso, quanto Deus já fez!
+      [Eb]Conta as bênçãos! dize [Bb]quantas são,
+      [Bb]Recebidas da di[Eb]vina mão!
+      [Eb]Vem di[Ab]zê-[Bb]las, todas du[Eb]ma vez,
+      [Eb]E verás, sur[Ab]preso, quanto [Bb]Deus já [Eb]fez!
       {eoc}
 
-      Seja o conflito fraco ou forte aqui,
-      Não te desanimes: Deus será por ti,
-      Seu divino auxílio, minorando o mal,
-      Te dará consolo, e galardão final.
+      [Eb]Seja o conflito fraco ou [Bb]forte aqui,
+      [Bb]Não te desanimes: Deus se[Eb]rá por ti,
+      [Eb]Seu divino auxílio, mino[Bb]rando o mal,
+      [Bb]Te dará consolo, e galardão fi[Eb]nal.
 
       {soc: Coro}
-      Conta as bênçãos! dize quantas são,
-      Recebidas da divina mão!
-      Vem dizê-las, todas duma vez,
-      E verás, surpreso, quanto Deus já fez!
+      [Eb]Conta as bênçãos! dize [Bb]quantas são,
+      [Bb]Recebidas da di[Eb]vina mão!
+      [Eb]Vem di[Ab]zê-[Bb]las, todas du[Eb]ma vez,
+      [Eb]E verás, sur[Ab]preso, quanto [Bb]Deus já [Eb]fez!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

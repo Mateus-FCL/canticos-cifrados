@@ -1,42 +1,44 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 13
 titulo: Jesus Comprou-me
 versoes:
-  - chordpro: |-
-      Jesus comprou-me do mundo aqui,
-      Palavras doces são para mim;
-      Jesus comprou-me e vai me dar
-      Eterno gozo, celeste lar.
-      Jesus comprou-me e vai me dar
-      Eterno gozo, celeste lar.
+  - tom: C
+    chordpro: |-
+      [C]Jesus comprou-me [Am]do mun[D]do a[G]qui,
+      [G]Palavras [Dm]doces [G]são para [C]mim;
+      [C]Jesus com[F]prou-me e vai me [G]dar
+      [C]Eterno [G]gozo, celeste [C]lar.
+      [C]Jesus com[F]prou-me e vai me [G]dar
+      [C]Eterno [G]gozo, celeste [C]lar.
 
-      Jesus comprou-me da escravidão,
-      A paz eu gozo por Seu perdão;
-      Sou desprezado um pouco aqui,
-      Mas eu espero gozar ali.
-      Sou desprezado um pouco aqui,
-      Mas eu espero gozar ali.
+      [C]Jesus comprou-me [Am]da escra[D]vi[G]dão,
+      [G]A paz [Dm]eu gozo [G]por Seu per[C]dão;
+      [C]Sou despre[F]zado um pouco a[G]qui,
+      [C]Mas eu es[G]pero gozar a[C]li.
+      [C]Sou despre[F]zado um pouco a[G]qui,
+      [C]Mas eu es[G]pero gozar a[C]li.
 
-      Jesus comprou-me, e eu fiquei
-      P'ra sempre livre da dura lei!
-      Agora espero até Ele vir,
-      P'ra que me leve ao Seu porvir.
-      Agora espero até Ele vir,
-      P'ra que me leve ao Seu porvir.
+      [C]Jesus comprou-[Am]me, e eu [D]fi[G]quei
+      P'[G]ra sempre [Dm]livre [G]da dura [C]lei!
+      [C]Agora es[F]pero até Ele [G]vir,
+      P'[C]ra que me [G]leve ao Seu por[C]vir.
+      [C]Agora es[F]pero até Ele [G]vir,
+      P'[C]ra que me [G]leve ao Seu por[C]vir.
 
-      Ó vinde, amigos, e junto a nós,
-      Ouvi depressa do céu a voz;
-      - O que demora não chegará,
-      Porque se perde e morrerá.
-      - O que demora não chegará,
-      Porque se perde e morrerá.
+      Ó vinde, ami[Am]gos, e jun[D]to a [G]nós,
+      [G]Ouvi de[Dm]pressa [G]do céu a [C]voz;
+      - [C]O que de[F]mora não chega[G]rá,
+      [C]Porque se [G]perde e morre[C]rá.
+      - [C]O que demo[F]ra não chega[G]rá,
+      [C]Porque se [G]perde e morre[C]rá.
 
-      Jesus comprou-me e me dará
-      Lugar às mesas, que esperam lá.
-      Ouve o convite, ó pecador,
-      Pois Jesus Cristo é o Salvador.
-      Ouve o convite, ó pecador,
-      Pois Jesus Cristo é o Salvador.
+      [C]Jesus comprou-[Am]me e me [D]da[G]rá
+      [G]Lugar às [Dm]mesas, [G]que esperam [C]lá.
+      [C]Ouve o con[F]vite, ó peca[G]dor,
+      [C]Pois Jesus [G]Cristo é o Salva[C]dor.
+      [C]Ouve o con[F]vite, ó peca[G]dor,
+      [C]Pois Jesus [G]Cristo é o Salva[C]dor.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,22 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 34
 titulo: Milícia De Jesus
 versoes:
-  - chordpro: |-
-      Milhares de milhares em refulgente luz!
-      Eis os guerreiros santos, milícia de Jesus!
-      Completa, sim, completa sua longa luta aqui,
-      Com Cristo, seu Senhora Rei, vão descansar ali;
+  - tom: Bb
+    chordpro: |-
+      Mi[Eb/Bb]lhares de mi[Bb]lhares em [F]refulgente [Bb]luz!
+      Eis [C]os guerrei[A/C#]ros san[D/F#]tos, mi[F/C]lícia de Je[F]sus!
+      Comple[F]ta, sim, com[D]pleta sua [Cm]longa [Bb]luta a[F]qui,
+      Com [F]Cristo, [Bb]seu Se[Gm]nhora Rei, [Bb/F]vão descansar a[Bb]li;
 
-      Que doces sinfonias encham a terra e o céu!
-      Que coros d’aleluias rompem além do véu!
-      E que chegou o dia, o dia triunfal,
-      E Cristo reinará, enfim, em glória divina!.
+      [Eb/Bb]Que doces sinfo[Bb]nias en[F]cham a terra e o [Bb]céu!
+      Que [C]coros [A/C#]d’ale[D/F#]luias rom[F/C]pem além do [F]véu!
+      E [F]que chegou o [D]dia, o [Cm]dia [Bb]triun[F]fal,
+      E [F]Cristo [Bb]reina[Gm]rá, enfim, [Bb/F]em glória divi[Bb]na!.
 
-      Então, não há mais choro, nem há mais tentação;
-      As dores, as tristezas p’ra sempre fugirão,
-      E os remidos todos verão seu Salvador;
-      E transformados, todos, serão como o Senhor.
+      [Eb/Bb]Então, não há mais [Bb]choro, nem [F]há mais tenta[Bb]ção;
+      As [C]dores, as [A/C#]triste[D/F#]zas p’[F/C]ra sempre fugi[F]rão,
+      E [F]os remidos [D]todos ve[Cm]rão seu [Bb]Salva[F]dor;
+      E [F]transfor[Bb]mados, [Gm]todos, [Bb/F]serão como o Se[Bb]nhor.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

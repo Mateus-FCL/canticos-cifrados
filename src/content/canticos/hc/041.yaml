@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 41
 titulo: A Cristo Coroai
 versoes:
-  - chordpro: |-
-      A Cristo coroai! Que por nós encarnou,
-      E Deus, o Santo Deus e Pai, aos homens revelou.
-      Eis Sua compaixão! Eis Sua mansidão!
-      Quem vê a Cristo, vê ao Pai; sim, vê Seu coração.
+  - tom: C
+    chordpro: |-
+      A [C]Cristo co[G]roai! Que [C]por nós encar[G]nou,
+      E [C]Deus, [D]o [G]Santo [Am]Deus e [G]Pai, aos homens revelou.
+      Eis [C]Sua [Am]compai[G]xão! Eis [C]Sua [G]mansi[Dm]dão!
+      Quem [C]vê a Cristo, [G]vê ao [C]Pai; [Am]sim, vê Seu [G]cora[C]ção.
 
-      A Cristo coroai! De tudo o Criador,
-      O Filho do eterno Deus, do mundo, o Salvador, Jesus Emanuel,
-      o grande Redentor!
-      Em busca dos perdidos, vem o nosso bom Pastor.
+      A [C]Cristo co[G]roai! De [C]tudo o Cria[G]dor,
+      O [C]Fi[D]lho [G][Am]do eterno [G]Deus, do mundo, o Salvador, Je[C]sus E[Am]ma[G]nuel,
+      o [C]grande [G]Reden[Dm]tor!
+      Em [C]busca dos per[G]didos, [C]vem o [Am]nosso [G]bom Pas[C]tor.
 
-      A Cristo coroai! Que sobre a cruz, ganhou
-      Por nós eterna redenção e para o céu voltou!
-      Ele é o Rei dos reis! O Príncipe da paz!
-      Jesus, da morte, o vencedor, que a Salvação nos traz.
+      A [C]Cristo co[G]roai! Que [C]sobre a cruz, ga[G]nhou
+      Por [C][D]nós e[G]ter[Am]na reden[G]ção e para o céu voltou!
+      E[C]le é o [Am]Rei dos [G]reis! O [C]Prínci[G]pe da [Dm]paz!
+      Je[C]sus, da morte, o [G]vence[C]dor, que a [Am]Salva[G]ção nos [C]traz.
 
-      A Cristo coroai! De todos o Senhor,
-      A quem a multidão dos céus aclama com fervor!
-      Eis o Cordeiro ali, que sobre o trono está!
-      Que vive e reina lá por nós, e cedo voltará.
+      A [C]Cristo co[G]roai! De [C]todos o Se[G]nhor,
+      A [C][D]quem a [G]multi[Am]dão dos [G]céus aclama com fervor!
+      [C]Eis o Cor[Am]deiro a[G]li, que [C]sobre o [G]trono es[Dm]tá!
+      Que [C]vive e reina [G]lá por [C]nós, e [Am]cedo [G]volta[C]rá.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

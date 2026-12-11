@@ -1,33 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 65
 titulo: Jesus, o Bem Amado
 versoes:
-  - chordpro: |-
-      Jesus, teu nome satisfaz;
-      por todo o orbe espalha paz;
-      perfeito gozo e vida traz,
-      Jesus, meu bem-amado!
+  - tom: Bb
+    chordpro: |-
+      [Bb]Je[Eb/F]sus, teu [Bb]nome [G7]satis[Cm]faz;
+      Por todo o [F7]orbe es[Eb/F]palha a [Bb]paz;
+      Per[Eb/F]feito [Bb]gozo e [D7]vida [Eb]traz,
+      Je[Bb/D]sus, meu [C7]bem-a[F7]mado!
 
-      {c: Coro}
-      Cristo, nome de valor!
-      Cristo, forte Redentor!
-      Cristo, sumo e bom Pastor,
-      sou teu eternamente!
+      {soc: Coro}
+      [Bb]Cristo, [Bb/D]nome [Db°]de [Cm7]va[F7]lor!
+      [Cm7]Cristo, [Eb/F]forte [F7]Reden[Bb]tor! [Eb/F]
+      [Bb]Cristo, [D7]sumo e bom Pas[Eb]tor, [Bb/D]
+      [Cm7]Sou [Eb/F]teu [Bb/F]eter[Eb/F]namen - [Bb]te!
+      {eoc}
 
-      Pois à minha alma, ó Salvador,
-      o coração tão sofredor
-      concedes forças e vigor,
-      Jesus, meu bem-amado!
+      Pois, [Eb/F]à minha [Bb]alma, ó [G7]Salva[Cm]dor,
+      A cora[F7]ção tão [Eb/F]sofre[Bb]dor
+      Con[Eb/F]cedes [Bb]forças [D7]e vi[Eb]gor,
+      Je[Bb/D]sus, meu [C7]bem-a[F7]mado!
 
-      Aflito pela tentação,
-      me fortalece a tua mão,
-      prostrado, invoco, em oração,
-      Jesus, meu bem-amado!
+      [Eb/F]Aflito [Bb]pela [G7]tenta[Cm]ção,
+      Me ofe[F7]rece a [Eb/F]tua [Bb]mão;
+      Pros[Eb/F]tado, in[Bb]voco, em [D7]ora[Eb]ção,
+      Je[Bb/D]sus, meu [C7]bem-a[F7]mado!
 
-      Jesus, teu nome é sem igual,
-      tão carinhoso, tão leal,
-      és bom Pastor celestial,
-      Jesus, meu bem-amado!
+      [Eb/F]Jesus, teu [Bb]nome é [G7]sem i[Cm]gual,
+      Tão ca[F7]rinhoso, [Eb/F]tão le[Bb]al;
+      És [Eb/F]bom Pas[Bb]tor, ce[D7]lesti[Eb]al,
+      Je[Bb/D]sus, meu [C7]bem-a[F7]mado!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

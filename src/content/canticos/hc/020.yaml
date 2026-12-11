@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 20
 titulo: Olhai o Cordeiro De Deus
 versoes:
-  - chordpro: |-
-      Livres de pecado vós quereis ficar?
-      Olhai p'ra o Cordeiro de Deus!
-      Ele morto foi na cruz, p'ra vos salvar;
-      Olhai p'ra o Cordeiro de Deus!
+  - tom: F
+    chordpro: |-
+      [F]Livres de pecado vós quereis ficar?
+      O[F]lhai p'ra o Cordeiro de [C]Deus!
+      [F]Ele morto foi na cruz, p'ra vos sal[Dm]var;
+      O[C]lhai p'ra o Cordeiro de [F]Deus!
 
       {soc: Coro}
-      Olhai p’ra o Cordeiro de Deus,
-      Olhai p’ra o cordeiro de Deus,
-      Porque só Ele vos pode salvar.
-      Olhai p’ra o Cordeiro de Deus!
+      O[F]lhai p’ra o Cordeiro de [C]Deus,
+      O[C]lhai p’ra o cordeiro de [F]Deus,
+      [F]Porque só Ele vos [Bb]pode salvar.
+      O[C]lhai p’ra o Cordeiro de [F]Deus!
       {eoc}
 
-      Se estais tentados, em hesitação,
-      Olhai p'ra o Cordeiro de Deus!
-      Ele encherá o vosso coração.
-      Olhai p'ra o Cordeiro de Deus!
+      [F]Se estais tentados, em hesitação,
+      O[F]lhai p'ra o Cordeiro de [C]Deus!
+      [F]Ele encherá o vosso co[Dm]ração.
+      O[C]lhai p'ra o Cordeiro de [F]Deus!
 
       {soc: Coro}
-      Olhai p’ra o Cordeiro de Deus,
-      Olhai p’ra o cordeiro de Deus,
-      Porque só Ele vos pode salvar.
-      Olhai p’ra o Cordeiro de Deus!
+      O[F]lhai p’ra o Cordeiro de [C]Deus,
+      O[C]lhai p’ra o cordeiro de [F]Deus,
+      [F]Porque só Ele vos [Bb]pode salvar.
+      O[C]lhai p’ra o Cordeiro de [F]Deus!
       {eoc}
 
-      Se estais cansados e sem mais vigor,
-      Olhai pra o Cordeiro de Deus!
-      Ele vos quer dar Seu divina! amor,
-      Olhai p’ra o Cordeiro de Deus!
+      [F]Se estais cansados e sem mais vigor,
+      O[F]lhai pra o Cordeiro de [C]Deus!
+      [F]Ele vos quer dar Seu divina! a[Dm]mor,
+      O[C]lhai p’ra o Cordeiro de [F]Deus!
 
       {soc: Coro}
-      Olhai p’ra o Cordeiro de Deus,
-      Olhai p’ra o cordeiro de Deus,
-      Porque só Ele vos pode salvar.
-      Olhai p’ra o Cordeiro de Deus!
+      O[F]lhai p’ra o Cordeiro de [C]Deus,
+      O[C]lhai p’ra o cordeiro de [F]Deus,
+      [F]Porque só Ele vos [Bb]pode salvar.
+      O[C]lhai p’ra o Cordeiro de [F]Deus!
       {eoc}
 
-      Se na vossa senda sombras vêm cair,
-      Olhai pra o Cordeiro de Deus!
-      Ele, com Sua graça, tudo quer suprir.
-      Olhai p’ra o Cordeiro de Deus!
+      [F]Se na vossa senda sombras vêm cair,
+      O[F]lhai pra o Cordeiro de [C]Deus!
+      [F]Ele, com Sua graça, tudo quer su[Dm]prir.
+      O[C]lhai p’ra o Cordeiro de [F]Deus!
 
       {soc: Coro}
-      Olhai p’ra o Cordeiro de Deus,
-      Olhai p’ra o cordeiro de Deus,
-      Porque só Ele vos pode salvar.
-      Olhai p’ra o Cordeiro de Deus!
+      O[F]lhai p’ra o Cordeiro de [C]Deus,
+      O[C]lhai p’ra o cordeiro de [F]Deus,
+      [F]Porque só Ele vos [Bb]pode salvar.
+      O[C]lhai p’ra o Cordeiro de [F]Deus!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

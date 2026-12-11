@@ -1,35 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 205
 titulo: Ó Minha Alma Sem Demora
 versoes:
-  - chordpro: |-
-      Ó minha alma, sem demora
-      Ergue-te para entoar
-      Os louvores do teu Cristo
-      E seu nome celebrar!
-      Pra remir-te,
-      Sua vida te quis dar! (bis)
+  - tom: D
+    chordpro: |-
+      [D]Ó minha alma, [D/F#]sem de[G]mo-[D]ra [Bm]ergue-[G]te para [D/A]en - [A]to-[D]ar
+      [D]Os louvores [D/F#]do teu [G]Cris-[D]to [Bm]e seu [G]nome [D/A]ce - [A]le - [D]brar!
+      [D]Pra remir-te [D/F#]sua [G]vida [D/A]te [A]quis [D]dar!
+      [A]Pra re[D]mir-te [D/F#]sua [G]vida [D/A]te [A]quis [D]dar!
 
-      Minha condição tão triste
-      Conheceu meu Salvador,
-      E dos céus desceu à terra
-      Para ser meu Redentor.
-      Oh, quão grande
-      É o amor do meu Senhor! (bis)
+      [D]Minha condi[D/F#]ção tão [G]tris-[D]te, [Bm]conhe[G]ceu meu [D/A]Sal - [A]va-[D]dor,
+      [D]E dos céus des[D/F#]ceu à [G]ter-[D]ra, [Bm]Para [G]ser meu [D/A]Re-[A]den-[D]tor,
+      [D]Oh! quão grande [D/F#]é o a[G]mor do [D/A]meu [A]Se-[D]nhor!
+      [A]Oh! quão [D]grande [D/F#]é o a[G]mor do [D/A]meu [A]Se-[D]nhor!
 
-      Condenado justamente,
-      Que podia eu fazer
-      Pra livrar-me dessa pena,
-      O perdão pra merecer?
-      O seu sangue
-      Quis Jesus por mim verter! (bis)
+      [D]Condenado [D/F#]justa[G]men-[D]te, [Bm]que po[G]dia [D/A]eu [A]fa-[D]zer
+      [D]Pra livrar-me [D/F#]dessa [G]pe-[D]na, [Bm]o per[G]dão pra [D/A]me-[A]re-[D]cer?
+      [D]O seu sangue [D/F#]quis Je[G]sus por [D/A]mim [A]ver-[D]ter!
+      [A]O seu [D]sangue [D/F#]quis Je[G]sus por [D/A]mim [A]ver-[D]ter!
 
-      De meus crimes carregando,
-      Lá na cruz, em meu lugar,
-      Foi Jesus cruscificado
-      A minha alma pra salvar!
-      Vinde todos (bis)
-      Já comigo adorar!
+      [D]De meus crimes [D/F#]carre[G]ga-[D]do, [Bm]lá na [G]cruz em [D/A]meu [A]lu-[D]gar
+      [D]Foi Jesus cru[D/F#]cifi - [G]ca - [D]do, [Bm]a mi[G]nha alma [D/A]pra [A]sal-[D]var!
+      [D]Vinde todos, [D/F#]já co[G]migo [D/A]a - [A]do - [D]rar!
+      [A]Vinde [D]todos, [D/F#]já co[G]migo [D/A]a - [A]do - [D]rar!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

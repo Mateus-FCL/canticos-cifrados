@@ -1,65 +1,67 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 467
 titulo: Sobre as Ondas do Mar
 versoes:
-  - chordpro: |-
-      Oh! Por que duvidar,
-      Sobre as ondas do mar,
-      Quando Cristo caminho abriu?
-      - Quando forçado és, contra as ondas lutar,
-      Seu amor a ti quer revelar.
+  - tom: G
+    chordpro: |-
+      Oh! Por [G]que duvidar,
+      Sobre as [C]ondas do mar,
+      Quando [G]Cristo caminho a[D]briu?
+      - Quando [G]forçado és, contra as [C]ondas lutar,
+      Seu a[G]mor a ti [D]quer reve[G]lar.
 
       {soc: Coro}
-      Solta o cabo da nau
+      Solta o [G]cabo da nau
       Toma os remos na mão,
-      E navega com fé em Jesus;
-      E então, tu verás que bonança se faz
-      Pois com Ele, seguro serás.
+      E na[G]vega com fé em Je[D]sus;
+      E en[G]tão, tu verás que bo[C]nança se faz
+      Pois com E[G]le, se[D]guro se[G]rás.
       {eoc}
 
-      Trevas vêm te assustar,
-      Tempestades no mar?
-      - Da montanha o Mestre te vê;
-      E na tribulação
-      Ele vem socorrer,
-      Sua mão bem te pode suster.
+      Trevas [G]vêm te assustar,
+      Tempes[C]tades no mar?
+      - Da mon[G]tanha o Mestre te [D]vê;
+      E na [G]tribulação
+      Ele [C]vem socorrer,
+      Sua [G]mão bem te po[D]de sus[G]ter.
 
       {soc: Coro}
-      Solta o cabo da nau
+      Solta o [G]cabo da nau
       Toma os remos na mão,
-      E navega com fé em Jesus;
-      E então, tu verás que bonança se faz
-      Pois com Ele, seguro serás.
+      E na[G]vega com fé em Je[D]sus;
+      E en[G]tão, tu verás que bo[C]nança se faz
+      Pois com E[G]le, se[D]guro se[G]rás.
       {eoc}
 
-      Podes tu recordar,
-      Maravilhas, sem par?
-      - No deserto ao povo fartou;
-      E o mesmo poder
-      Ele sempre terá,
-      Pois não muda e não falhará.
+      Podes [G]tu recordar,
+      Mara[C]vilhas, sem par?
+      - No de[G]serto ao povo far[D]tou;
+      E o [G]mesmo poder
+      Ele [C]sempre terá,
+      Pois não [G]muda e [D]não falha[G]rá.
 
       {soc: Coro}
-      Solta o cabo da nau
+      Solta o [G]cabo da nau
       Toma os remos na mão,
-      E navega com fé em Jesus;
-      E então, tu verás que bonança se faz
-      Pois com Ele, seguro serás.
+      E na[G]vega com fé em Je[D]sus;
+      E en[G]tão, tu verás que bo[C]nança se faz
+      Pois com E[G]le, se[D]guro se[G]rás.
       {eoc}
 
-      Quando pedes mais fé,
-      Ele ouve, ó crê!
-      Mesmo sendo em tribulação;
-      Quando a mão de poder o teu "ego” tirar,
-      Sobre as ondas poderás andar.
+      Quando pe[G]des mais fé,
+      Ele [C]ouve, ó crê!
+      Mesmo [G]sendo em tribula[D]ção;
+      Quando a [G]mão de poder o teu "[C]ego” tirar,
+      Sobre as [G]ondas po[D]derás an[G]dar.
 
       {soc: Coro}
-      Solta o cabo da nau
+      Solta o [G]cabo da nau
       Toma os remos na mão,
-      E navega com fé em Jesus;
-      E então, tu verás que bonança se faz
-      Pois com Ele, seguro serás.
+      E na[G]vega com fé em Je[D]sus;
+      E en[G]tão, tu verás que bo[C]nança se faz
+      Pois com E[G]le, se[D]guro se[G]rás.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

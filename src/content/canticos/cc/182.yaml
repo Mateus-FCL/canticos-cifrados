@@ -1,27 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 182
 titulo: Despedida do Culto
 versoes:
-  - chordpro: |-
-      Despede-nos, ó bom Jesus,
-      No fim do teu serviço aqui;
-      Guiar-nos venha a tua luz,
-      Pra que sirvamos só a Ti.
+  - tom: A
+    chordpro: |-
+      Despe[A]de-nos, ó [C#m]bom Je[F#m]sus,
+      No [Bm]fim [F#7]do [Bm]teu ser[E4]viço a[E]qui;
+      Gui[A]ar-nos [E]venha a [E°]tua [E]luz,
+      Pra [F#m]que sirvamos [B4]só [B]a [E4]ti. [E]
 
-      Depede-nos, ó Salvador!
-      Despede-nos em teu amor;
-      Permite que nós outra vez
-      Nos ajuntemos, ó Senhor.
+      {soc: Coro}
+      Despe[E/D]de-nos, ó [A/C#]Salvador!
+      [E/D]Despe[E]de-nos em [A]teu amor;
+      [A]Per[A5+]mite [D]que [A]nós ou - [F#m]tra [D]vez, [C#7]
+      [F#m]Nos [D]ajun[A]temos, [E4]ó [E]Se-[A]nhor.
+      {eoc}
 
-      Protege-nos, ó bom Jesus,
-      E não nos largue a tua mão!
-      O teu amor só nos induz
-      A Te louvar de coração.
+      Pro[A]tege-nos, ó [C#m]bom Je[F#m]sus,
+      E [Bm]não [F#7]nos [Bm]largue a [E4]tua [E]mão!
+      O [A]teu a[E]mor só [E°]nos in[E]duz,
+      A [F#m]te louvar de [B4]co - [B]ra - [E4]ção. [E]
 
-      Pai nosso, Tu, que estás nos céus,
-      Aqui abençoar-nos vem;
-      Ó Tu, Espírito de Deus,
-      Dá-nos inspiração também.
+      Pai [A]nosso, tu, que es[C#m]tás nos [F#m]céus,
+      A[Bm]qui, [F#7]a - [Bm]bençoar-nos [E4]vem; [E]
+      Ó [A]tu, Es[E]píri[E°]to de [E]Deus,
+      Dá-[F#m]nos inspira[B4]ção [B]tam-[E4]bém. [E]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

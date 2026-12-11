@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 161
 titulo: Navegando Pra Terra Celeste
 versoes:
-  - chordpro: |-
-      Pra terra celeste meu barco andará,
-      Ali, onde os santos já estão;
-      Findando a noite, manhã romperá;
-      Então, os remidos entrarão.
+  - tom: F
+    chordpro: |-
+      Pra [F]terra celeste meu [C]barco andará,
+      A[C]li, onde os santos já es[F]tão;
+      Fin[F]dando a noite, ma[C]nhã romperá;
+      En[C]tão, os remidos entra[F]rão.
 
       {soc: Coro}
-      Sim, vou pelas terras, pelos mares também,
-      Alerta, Jesus me guiará; Ele prometeu a mim,
-      Nunca deixar-me no mundo, porém,
-      Sim, levar-me ao porto, co’alegria sem fim.
+      Sim, [F]vou pelas terras, pelos [C]mares também,
+      A[C]lerta, Jesus me guia[F]rá; Ele prometeu a mim,
+      [F]Nunca deixar-me no [C]mundo, porém,
+      Sim, [C]levar-me ao porto, co’ale[F]gria sem fim.
       {eoc}
 
-      Será jubiloso esse dia pra mim,
-      Em que eu chegar ao céu de luz;
-      Que paz e descanso, com Deus, lá sem fim!
-      Saúdo-Te já, ó meu Jesus!
+      Se[F]rá jubiloso esse [C]dia pra mim,
+      Em [C]que eu chegar ao céu de [F]luz;
+      Que [F]paz e descanso, com [C]Deus, lá sem fim!
+      [C]Saúdo-Te já, ó meu Je[F]sus!
 
       {soc: Coro}
-      Sim, vou pelas terras, pelos mares também,
-      Alerta, Jesus me guiará; Ele prometeu a mim,
-      Nunca deixar-me no mundo, porém,
-      Sim, levar-me ao porto, co’alegria sem fim.
+      Sim, [F]vou pelas terras, pelos [C]mares também,
+      A[C]lerta, Jesus me guia[F]rá; Ele prometeu a mim,
+      [F]Nunca deixar-me no [C]mundo, porém,
+      Sim, [C]levar-me ao porto, co’ale[F]gria sem fim.
       {eoc}
 
-      Ó mundo que jazes no vil tentador
-      Não quero jamais em ti morar,
-      P'ra festa celeste eu vou com fervor,
-      Louvares a Cristo irei cantar!
+      Ó [F]mundo que jazes no [C]vil tentador
+      Não [C]quero jamais em ti mo[F]rar,
+      P'ra [F]festa celeste eu [C]vou com fervor,
+      Louva[C]res a Cristo irei can[F]tar!
 
       {soc: Coro}
-      Sim, vou pelas terras, pelos mares também,
-      Alerta, Jesus me guiará; Ele prometeu a mim,
-      Nunca deixar-me no mundo, porém,
-      Sim, levar-me ao porto, co’alegria sem fim.
+      Sim, [F]vou pelas terras, pelos [C]mares também,
+      A[C]lerta, Jesus me guia[F]rá; Ele prometeu a mim,
+      [F]Nunca deixar-me no [C]mundo, porém,
+      Sim, [C]levar-me ao porto, co’ale[F]gria sem fim.
       {eoc}
 
-      Amigos, lembrai-vos que o naufragar
-      É fácil p’ra qualquer um de vós;
-      Convite, p’ras bodas, Jesus vos quer dar;
-      Lugar há bastante para nós.
+      Ami[F]gos, lembrai-vos que [C]o naufragar
+      É [C]fácil p’ra qualquer um de [F]vós;
+      Convi[F]te, p’ras bodas, Je[C]sus vos quer dar;
+      Lu[C]gar há bastante para [F]nós.
 
       {soc: Coro}
-      Sim, vou pelas terras, pelos mares também,
-      Alerta, Jesus me guiará; Ele prometeu a mim,
-      Nunca deixar-me no mundo, porém,
-      Sim, levar-me ao porto, co’alegria sem fim.
+      Sim, [F]vou pelas terras, pelos [C]mares também,
+      A[C]lerta, Jesus me guia[F]rá; Ele prometeu a mim,
+      [F]Nunca deixar-me no [C]mundo, porém,
+      Sim, [C]levar-me ao porto, co’ale[F]gria sem fim.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

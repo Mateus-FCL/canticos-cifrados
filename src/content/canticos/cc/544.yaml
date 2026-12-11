@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 544
 titulo: Avante Mocidade
@@ -6,35 +6,29 @@ pessoas:
   - Ricardo Pitrowsky(1856-1932)
   - Thomas D'Aguiar
 versoes:
-  - chordpro: |-
-      Mocidade cristã eia avante
-      Vossas forças uni prá lutar,
-      O inimigo potente se mostra
-      Mas com Cristo sois fortes, marchar!
+  - tom: C
+    chordpro: |-
+      [C]Mocidade cristã, eia avante!
+      [C/E]Vossas [G/D]forças u[G]ni pra lu[C]tar!
+      O ini[C]migo po[F]ten[C]te se [Am]mostra,
+      Mas com [Dm]Cristo sois [G7]fortes: Mar[C]char!
 
-      Mocidade cristã eia avante;
-      Contra o mal, contra o erro lutai!
-      Tendo o Santo Evangelho por arma
-      A verdade da cruz proclamai!
+      {soc: Coro}
+      Moci[C]dade cris[F]tã, [C]eia a[Am]vante!
+      Contra o [Dm]mal, contra o [G]erro lu[C]tai!
+      Tendo o [C]santo evan[F]gelho [C]por [Am]arma,
+      A ver[Dm]dade da [G]cruz procla[C]mai!
+      {eoc}
 
-      Mocidade cristã vêde o abismo
-      Onde muitos estão a cair,
-      Por faltar lhes a Luz do Evangelho
-      Não procuram a Cristo seguir!
+      Moci[C]dade cristã, vêde o abismo,
+      [C/E]Onde [G/D]muitos es[G]tão a ca[C]ir!
+      Por fal[C]tar-lhes a [F]luz do e[C]van[Am]gelho,
+      Não pro[Dm]curam a [G7]Cristo se[C]guir.
 
-      Mocidade cristã eia avante;
-      Contra o mal, contra o erro lutai!
-      Tendo o Santo Evangelho por arma
-      A verdade da cruz proclamai!
-
-      Eia jovens ativos obreiros
-      Pela causa do bem pelejai,
-      Ide aos povos levar o evangelho
-      Para a glória de Deus trabalhai!
-
-      Mocidade cristã eia avante;
-      Contra o mal, contra o erro lutai!
-      Tendo o Santo Evangelho por arma
-      A verdade da cruz proclamai!
+      [C]Eia, jovens, ativos obreiros,
+      [C/E]Pela [G/D]causa do [G]bem pele[C]jai!
+      Ide aos [C]povos le[F]var o e[C]van[Am]gelho,
+      Para a [Dm]glória de [G7]Deus traba[C]lhai!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

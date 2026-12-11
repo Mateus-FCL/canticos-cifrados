@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 440
 titulo: Faze Já o seu Querer
 versoes:
-  - chordpro: |-
-      Em viver pra Cristo firme permanecerás
-      E a paz após, tu sempre seguirás?
-      E ao pé da cruz os teus cuidados deixarás?
-      Faze já o Seu querer!
+  - tom: F
+    chordpro: |-
+      [F]Em viver pra Cristo firme [C]permanecerás
+      [C]E a paz após, tu [F]sempre seguirás?
+      [F]E ao pé da cruz os teus cui[Bb]dados deixarás?
+      [C]Faze já o Seu que[F]rer!
 
       {soc: Coro}
-      O Seu poder e Seus dons te dará;
-      De gozo, Cristo, sim, te inundará;
-      Do coração as manchas limpará
-      Fazendo tu, p’ra sempre, Seu querer!
+      O [C]Seu poder e Seus dons [F]te dará;
+      De [C]gozo, Cristo, sim, te [F]inundará;
+      Do [F]cora[C]ção as manchas [Bb]limpará
+      Fa[C]zendo tu, p’ra sempre, [C]Seu que[F]rer!
       {eoc}
 
-      Queres ir após de Cristo e carregar a cruz?
-      Queres conhecer a paz que dá Jesus?
-      Queres que te guie com a verdadeira luz?
-      Faze já o Seu querer!
+      [F]Queres ir após de Cristo e [C]carregar a cruz?
+      [C]Queres conhecer a [F]paz que dá Jesus?
+      [F]Queres que te guie com a [Bb]verdadeira luz?
+      [C]Faze já o Seu que[F]rer!
 
       {soc: Coro}
-      O Seu poder e Seus dons te dará;
-      De gozo, Cristo, sim, te inundará;
-      Do coração as manchas limpará
-      Fazendo tu, p’ra sempre, Seu querer!
+      O [C]Seu poder e Seus dons [F]te dará;
+      De [C]gozo, Cristo, sim, te [F]inundará;
+      Do [F]cora[C]ção as manchas [Bb]limpará
+      Fa[C]zendo tu, p’ra sempre, [C]Seu que[F]rer!
       {eoc}
 
-      Queres lá no céu os teus amigos encontrar?
-      Deves preparar tua vida sem tardar,
-      Queres pra Jesus a tua vida consagrar?
-      Faze já o Seu querer!
+      [F]Queres lá no céu os teus a[C]migos encontrar?
+      De[C]ves preparar tua [F]vida sem tardar,
+      [F]Queres pra Jesus a [Bb]tua vida consagrar?
+      [C]Faze já o Seu que[F]rer!
 
       {soc: Coro}
-      O Seu poder e Seus dons te dará;
-      De gozo, Cristo, sim, te inundará;
-      Do coração as manchas limpará
-      Fazendo tu, p’ra sempre, Seu querer!
+      O [C]Seu poder e Seus dons [F]te dará;
+      De [C]gozo, Cristo, sim, te [F]inundará;
+      Do [F]cora[C]ção as manchas [Bb]limpará
+      Fa[C]zendo tu, p’ra sempre, [C]Seu que[F]rer!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

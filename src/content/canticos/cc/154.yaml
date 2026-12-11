@@ -1,32 +1,38 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 154
 titulo: Firmes nas Promessas
 pessoas:
   - Russel Kelso Carter (1848-1928)
 versoes:
-  - chordpro: |-
-      Firmes nas promessas do meu Salvador,
-      Cantarei louvores ao meu Criador
-      Fico pelos séculos no seu amor,
-      Firme nas promessas de Jesus!
+  - tom: A
+    chordpro: |-
+      [A]Firme nas pro[E7/B]messas do meu [A/C#]Salva[G/A]dor, [A7]
+      [D]Cantarei lou[Bm]vores [C°]ao meu [A/C#]Cria - [D/E]dor. [E]
+      [A]Fico, pelos [E7/B]séculos do [A/C#]seu a[D#m5-/7]mor,
+      [D7+]Firme [C#m7]nas pro[Bm7]messas [D/E]de [D/F#]Je[E]sus. [D/F#] [E/G#]
 
-      {c: Coro}
-      Firme firme, firme nas promessas de Jesus Meu Mestre,
-      Firme, firme, sim firme nas promessas de Jesus!
+      {soc: Coro}
+      [A]Fir - [A5+]me, [D]fir [C#m7] - [Bm7]me, [D/A]
+      [E/G#]Firme [D/F#]nas pro[E]messas [E/D]de Je[A/C#]sus, meu [D/E]Mestre.
+      [A]Fir - [A5+]me, [D]fir [C#m7] - [Bm7]me, [G7/9]
+      Sim, [A/E]firme nas pro[D/E]messas de Je[A]sus. [D/E]
+      {eoc}
 
-      Firmes nas promessas não irei falhar,
-      Vindo as tempestades a me consternar.
-      Pelo Verbo Eterno eu hei de trabalhar, Firme nas promessas de Jesus!
+      [A]Firme nas pro[E7/B]messas, Não i[A/C#]rei fa[G/A]lhar, [A7]
+      [D]Vindo as tempes[Bm]tades [C°]a me [A/C#]conster[D/E]nar; [E]
+      [A]Pelo Verbo e[E7/B]terno eu hei de [A/C#]traba[D#m5-/7]lhar,
+      [D7M]Firme [C#m7]nas pro[Bm7]messas [D/E]de [D/F#]Je[E]sus. [D/F#] [E/G#]
 
-      Firmes nas promessas sempre vejo assim,
-      Purificação no sangue para mim.
-      Plena liberdade gozarei sem fim,
-      Firme nas promessas de Jesus!
+      [A]Firme nas pro[E7/B]messas sempre [A/C#]vejo as[G/A]sim [A7]
+      [D]Purifica[Bm]ção no [C°]sangue [A/C#]para [D/E]mim; [E]
+      [A]Plena liber[E7/B]dade goza[A/C#]rei sem [D#m5-/7]fim,
+      [D7M]Firme [C#m7]nas pro[Bm7]messas [D/E]de [D/F#]Je[E]sus. [D/F#] [E/G#]
 
-      Firmes nas promessas do Senhor Jesus,
-      Em amor ligado com a Sua cruz.
-      Cada dia mais alegro me na Luz,
-      Firme nas promessas de Jesus!
+      [A]Firme nas pro[E7/B]messas do Se[A/C#]nhor Je[G/A]sus, [A7]
+      [D]Em amor li[Bm]gado [C°]com a [A/C#]sua [D/E]cruz, [E]
+      [A]Cada dia [E7/B]mais alegro-[A/C#]me na [D#m5-/7]luz,
+      [D7M]Firme [C#m7]nas pro[Bm7]messas [D/E]de [D/F#]Je[E]sus. [D/F#] [E/G#]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

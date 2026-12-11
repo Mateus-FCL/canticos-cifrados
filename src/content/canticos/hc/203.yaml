@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 203
 titulo: Deixai as Ilusões
 versoes:
-  - chordpro: |-
-      O mundo de ilusão deixei,
-      A senda de pecado e dor,
-      Pra ir ao meu glorioso lar;
-      Ali há gozo, paz e amor.
+  - tom: G
+    chordpro: |-
+      O [G]mundo de ilusão dei[C]xei,
+      A [G]senda de pecado e [C]dor,
+      [G]Pra ir ao meu glorioso [C]lar;
+      A[D]li há [G]gozo, paz e a[C]mor.
 
       {soc: Coro}
-      No mundo não está meu lar,
-      Aqui não posso descansar;
-      Mas quero sempre avançar:
-      No céu em breve hei de entrar.
+      No [G]mundo não está meu [C]lar,
+      A[G]qui não posso descan[C]sar;
+      Mas [G]quero sempre avan[C]çar:
+      No [D]céu em [G]breve hei de en[C]trar.
       {eoc}
 
-      Alguns procuram m'impedir,
-      Na senda gloriosa andar,
-      Mas quero sempre avançar,
-      Até no lar poder entrar.
+      Al[G]guns procuram m'impe[C]dir,
+      Na [G]senda gloriosa an[C]dar,
+      Mas [G]quero sempre avan[C]çar,
+      A[D]té no [G]lar poder en[C]trar.
 
       {soc: Coro}
-      No mundo não está meu lar,
-      Aqui não posso descansar;
-      Mas quero sempre avançar:
-      No céu em breve hei de entrar.
+      No [G]mundo não está meu [C]lar,
+      A[G]qui não posso descan[C]sar;
+      Mas [G]quero sempre avan[C]çar:
+      No [D]céu em [G]breve hei de en[C]trar.
       {eoc}
 
-      Amigo que no mundo estás,
-      Não queres me acompanhar,
-      À terra do eterno amor?
-      Jesus deseja te livrar.
+      Ami[G]go que no mundo es[C]tás,
+      Não [G]queres me acompa[C]nhar,
+      À [G]terra do eterno a[C]mor?
+      Je[D]sus de[G]seja te li[C]vrar.
 
       {soc: Coro}
-      No mundo não está meu lar,
-      Aqui não posso descansar;
-      Mas quero sempre avançar:
-      No céu em breve hei de entrar.
+      No [G]mundo não está meu [C]lar,
+      A[G]qui não posso descan[C]sar;
+      Mas [G]quero sempre avan[C]çar:
+      No [D]céu em [G]breve hei de en[C]trar.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

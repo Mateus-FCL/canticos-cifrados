@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 484
 titulo: Da Linda Pátria Estou Mui Longe
@@ -6,26 +6,34 @@ pessoas:
   - Stephen C.Foster (1826-1864)
   - Justus Henry Nelson (1849-1931)
 versoes:
-  - chordpro: |-
-      Da linda pátria estou mui longe, triste eu estou,
-      Eu tenho de Jesus saudade; quando será que vou?
-      Passarinhos, belas flores, querem me encantar;
-      Oh! vão terrestres esplendores,
-      Não quero aqui ficar.
+  - tom: D
+    chordpro: |-
+      [D]Da [A]linda pátria es[D]tou [D/F#]mui [G]longe,
+      [D/A]Triste [Bm]eu es[Em]tou;[A4] [A7]
+      [D]Eu [A]tenho de Je[D]sus [D/F#]sau-[G]dade;
+      [D/A]Quan-[Bm]do se[Em]rá [A]que [D4]vou?[D]
+      [A]Passa[A/G]rinhos, [D/F#]belas [Am7]flo - [D7]res,
+      [G]Que[Em]rem me [F°]en-[D/F#]can-[A4]tar.[A7]
+      [D]Oh! [A]vãos ter[A#°]restres [Bm]es - [Bm/A]plen - [G]do-[G#°]res,
+      [D/A]Não quero a[A4]qui [A]fi-[D4]car![D]
 
-      Jesus me deu fiel promessa, vem me buscar
-      Meu coração está com pressa,
-      Eu quero ao céu voar.
-      Meus pecados são mui grandes, e culpado sou;
-      Mas o Seu sangue põe-me limpo
-      E para a pátria vou!
+      [D]Je-[A]sus me deu fi[D]el [D/F#]pro - [G]messa,
+      [D/A]Vem-[Bm]me bus[Em]car;[A4] [A7]
+      [D]Meu [A]coração es[D]tá [D/F#]com [G]pressa,
+      [D/A]Eu [Bm]quero ao [Em]céu [A]vo-[D4]ar.[D]
+      [A]Meus [A/G]pecados [D/F#]são mui [Am7]gran-[D7]des,
+      [G]E [Em]culpa - [F°]o [D/F#] [A4]sou;[A7]
+      [D]Mas [A]o seu [A#°]sangue [Bm]põe-[Bm/A]me [G]lim - [G#°]po,
+      [D/A]E para a [A4]pá-[A]tria [D4]vou.[D]
 
-      Qual filho de seu lar saudoso, eu quero ir
-      Qual passarinho para o ninho,
-      Eu quero ao céu subir.
-      Sua vinda ao mundo é certa;
-      Quando não o sei,
-      Mas Ele me achará alerta
-      E para o céu irei!
+      [D]Qual [A]filho, de seu [D]lar [D/F#]sau-[G]doso,
+      [D/A]Eu [Bm]quero [Em]ir;[A4] [A7]
+      [D]Qual [A]passarinho para [D]o [D/F#]ni[G]nho,
+      [D/A]Eu [Bm]quero ao [Em]céu [A]su-[D4]bir.[D]
+      [A]Sua [A/G]vinda ao [D/F#]mundo é [Am7]cer - [D7]ta,
+      [G]Quando, [Em]não [F°]o [D/F#] [A4]sei;[A7]
+      [D]Mas [A]ele me a[A#°]chará [Bm]a - [Bm/A]ler - [G]ta,[G#°]
+      [D/A]E para o [A4]céu [A]i - [D4]rei.[D]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

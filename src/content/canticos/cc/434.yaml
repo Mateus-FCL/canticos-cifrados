@@ -1,28 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 434
 titulo: Onde os Obreiros
 versoes:
-  - chordpro: |-
-      Oh, onde os obreiros pra trabalhar
-      Nos campos tão vastos a lourejar?!
-      A causa requer prontidão, vigor.
-      Oh, quem quer ceifar com desvelo e ardor?!
+  - tom: G
+    chordpro: |-
+      [G]Oh! onde os obreiros pra [C]tra[G]ba-lhar
+      Nos [D7]campos tão vastos a [G]lou-[C]re-[G]jar?
+      A [G]causa re[G7]quer prontid[C]ão, vigor,
+      Oh! [G/D]quem quer ceifar [C]com des[G]velo e [D7]ar-[G]dor?
 
-      {c: Coro}
-      Onde os obreiros? Oh, quem quer ir
-      Nos campos tão vastos a escassez suprir?!
-      Quem quer decidir, hoje, a se entregar,
-      E os frutos benditos arrecadar?
+      {soc: Coro}
+      [G]Onde [D]os o[G]breiros? Oh! [C/E]quem [D/F#]quer [G]ir
+      Nos [D7]campos tão [G]vastos a esca[D]ssez [A7]su-[D7]prir?
+      Quem [G]quer deci[G7]dir hoje a se en[C]tregar,
+      E os [G/D]frutos ben[G/B]di - [C]tos ar[G]re-[D7]ca-[G]dar?
+      {eoc}
 
-      O joio do mal a proliferar,
-      O trigo do Mestre quer sufocar.
-      Ceifeiros, avante, no campo entrai,
-      O dia declina, ceifai, cefai!
+      [G]O joio do mal a pro[C]li[G]fe-rar,
+      O [D7]trigo do Mestre quer [G]su-[C]fo-[G]car.
+      [G]Ceifeiros, a[G7]vante, no [C]campo entrai,
+      [G/D]O dia de[C]clina, cei[G]fai, [D7]cei-[G]fai!
 
-      Eis portas abertas à pregação!
-      Nações suspirando por Salvação!
-      Oh, onde os obreiros pra anunciar
-      De Deus o perdão de um amor sem-par?!
+      [G]Eis portas abertas à [C]pre[G]ga-ção!
+      Na[D7]ções suspirando por [G]sal-[C]va-[G]ção!
+      Oh! [G]onde os o[G7]breiros pra a[C]nunciar
+      De [G/D]Deus o per[C]dão de um a[G]mor [D7]sem [G]par?
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

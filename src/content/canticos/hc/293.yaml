@@ -1,34 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 293
 titulo: Jesus no Calvário
 versoes:
-  - chordpro: |-
-      Jesus no Calvário, por mim sofreu
-      A morte da maldição;
-      Minh’alma ganhou, com o sangue Seu
-      O preço da redenção.
-      Do alto da cruz, Jesus exclamou:
-      “Consumado está”, ao espírito rendeu;
-      O sangue verteu, a me expiou,
-      Unindo-me ao povo Seu.
+  - tom: E
+    chordpro: |-
+      Je[E]sus no Calvário, [B]por mim so[E]freu
+      A [E]morte da maldi[B]ção;
+      Minh’[A]alma ga[E]nhou, com o [A]sangue [E]Seu
+      O [B]preço da reden[E]ção.
+      Do alto da [E]cruz, Jesus excla[B]mou:
+      “Consumado es[B]tá”, ao espírito ren[E]deu;
+      O sangue ver[E]teu, a me ex[A]piou,
+      U[B]nindo-me ao povo [E]Seu.
 
-      Na cruz do Calvário, a cédula foi
-      Cravada que Ele riscou.
-      O véu se rasgou, a porta se abriu,
-      Aberta p’ra Deus ficou.
-      Sobre a cruz eu morri, com Cristo Jesus;
-      O meu “ego” falaz sobre o lenho levou.
-      A noite fugiu, e raiou a luz!
-      Por Cristo eu salvo estou.
+      Na [E]cruz do Calvário, a [B]cédula [E]foi
+      Cra[E]vada que Ele ris[B]cou.
+      O [A]véu se ras[E]gou, a [A]porta se a[E]briu,
+      A[B]berta p’ra Deus fi[E]cou.
+      Sobre a cruz eu mor[E]ri, com Cristo Je[B]sus;
+      O meu “ego” fa[B]laz sobre o lenho le[E]vou.
+      A noite fu[E]giu, e raiou a [A]luz!
+      Por [B]Cristo eu salvo es[E]tou.
 
-      Na cruz do Calvário, ao mundo morri;
-      Aqui um estranho fiquei;
-      Não vivo mais eu, com Cristo me uni;
-      Que vida excelsa achei!
-      O Cordeiro de Deus minh’alma nevou;
-      O sangue pascoal a culpa tirou,
-      O destruidor minh’alma passou, S.N.
-      Em Cristo liberto estou.
+      Na [E]cruz do Calvário, ao [B]mundo mor[E]ri;
+      A[E]qui um estranho fi[B]quei;
+      Não [A]vivo mais [E]eu, com [A]Cristo me u[E]ni;
+      Que vi[B]da excelsa a[E]chei!
+      O Cordeiro de [E]Deus minh’alma ne[B]vou;
+      O sangue pas[B]coal a culpa ti[E]rou,
+      O destrui[E]dor minh’alma pas[A]sou, S.N.
+      Em [B]Cristo liberto es[E]tou.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

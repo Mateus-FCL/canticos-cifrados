@@ -1,25 +1,27 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 608
 titulo: Se em Teu Caminho
 versoes:
-  - chordpro: |-
-      Se em teu caminho aqui
-      A escuridão e as sombras vêm,
-      E se nenhum fulgor sorri,
-      Trazendo luz do vasto além,
-      Terás a luz do Céu.
+  - tom: C
+    chordpro: |-
+      Se [C]em teu caminho a[G]qui
+      A escuri[C]dão e as [Am]sombras [G]vêm,
+      E [C]se nenhum fulgor sor[F]ri,
+      Tra[F]zen[Dm]do luz do [G]vasto a[C]lém,
+      Te[F]rás a luz do [C]Céu.
 
-      Se em teu viver aqui
-      Perseguição trouxera dor,
-      Trouxer o sofrimento a ti,
-      Oh, sim então, em teu favor
-      Virás paz do Céu.
+      Se [C]em teu viver a[G]qui
+      Persegui[C]ção trou[Am]xera [G]dor,
+      Trou[C]xer o sofrimento a [F]ti,
+      Oh, [F]sim en[Dm]tão, em [G]teu fa[C]vor
+      Vi[F]rás paz do [C]Céu.
 
-      Mas oh! se o teu sofrer
-      E a luta atroz findar aqui,
-      E a paz, enfim, puderes ter.
-      Quão calmo e bom, quão doce a ti
-      Serão lar do Céu.
+      Mas [C]oh! se o teu so[G]frer
+      E a luta a[C]troz [Am]findar a[G]qui,
+      E a [C]paz, enfim, puderes [F]ter.
+      Quão [F]calmo e [Dm]bom, quão [G]doce a [C]ti
+      Se[F]rão lar do [C]Céu.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

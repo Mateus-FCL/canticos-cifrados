@@ -1,35 +1,33 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 197
 titulo: Inabalável
 versoes:
-  - chordpro: |-
-      A cruz ainda firme está. Aleluia!
-      Aleluia!
-      E para sempre ficará. Aleluia! Aleluia!
-      Pois o inferno trabalhou,
-      Satanás rancor mostrou,
-      Mas ninguém a derribou!
-      Aleluia pela cruz!
+  - tom: Bb
+    chordpro: |-
+      [Bb]A cruz ainda [F]firme es[Bb]tá; ale[F4]lu - [F]ia! ale[Bb4]lu - [Bb]ia!
+      [Cm]E para sempre [G7]fica[Cm]rá; ale[C7]lu - [F]ia! ale[C7]lu - [F]ia!
+      Pois o in[F]ferno tra[C7]ba-[F]lhou, Sata[F]nás rancor [C7]mos[F]trou;
+      Mas nin[F7]guém a [F/Eb]derri[Bb/D]bou! [Eb]Ale - [Bb/F]luia! [F]pela [Bb]cruz!
 
-      Aleluia! Aleluia!
-      Aleluia por Jesus!
-      Aleluia! Aleluia!
-      Quem triunfa é só Jesus!
+      {soc: Coro}
+      Ale[Bb]luia! Ale[F]luia! Aleluia por Je[Bb]sus!
+      [Bb]Ale[Bb/D]luia! [Eb]Aleluia!
+      Quem tri[Bb/F]unfa é [F]só Je[Bb]sus!
+      Ale[Bb]luia! Ale[F]luia! Aleluia por Je[Bb]sus!
+      [Bb]Ale[Bb/D]luia! [Eb]Aleluia!
+      Quem tri[Bb/F]unfa é [F]só Je[Bb]sus!
+      {eoc}
 
-      É sempre vencedora a cruz. Aleluia!
-      Aleluia!
-      Pois testifica de Jesus. Aleluia! Aleluia!
-      Sua graça ali brilhou,
-      Seu amor se nos mostrou,
-      Plena paz se efetuou!
-      Aleluia pela cruz!
+      [Bb]É sempre vence[F]dora a [Bb]cruz; ale[F4]lu - [F]ia! ale[Bb4]lu - [Bb]ia!
+      [Cm]Pois testifica [G7]de Je[Cm]sus; ale[C7]lu - [F]ia! ale[C7]lu - [F]ia!
+      Sua [F]graça ali [C7]bri-[F]lhou; Seu a[F]mor se nos [C7]mos[F]trou;
+      Plena [F7]paz se e[F/Eb]fetu[Bb/D]ou! [Eb]Ale - [Bb/F]luia! [F]pela [Bb]cruz!
 
-      Ali rendeu o Salvador, aleluia, aleluia,
-      A vida pelo pecador. Aleluia! Aleluia!
-      Foi ali que triunfou,
-      Salvação nos outorgou,
-      Sim, o céu nos conquistou!
-      Aleluia pela cruz!
+      A[Bb]li rendeu o [F]Salva[Bb]dor, ale[F4]lu - [F]ia! ale[Bb4]lu - [Bb]ia!
+      A [Cm]vida pelo [G7]peca[Cm]dor; ale[C7]lu - [F]ia! ale[C7]lu - [F]ia!
+      Foi a[F]li que [C7]tri - un - [F]fou; Salva[F]ção nos ou[C7]tor[F]gou,
+      Sim, o [F7]céu nos [F/Eb]conquis[Bb/D]tou! [Eb]Ale-[Bb/F]luia! [F]pela [Bb]cruz!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 174
 titulo: Glória, Aleluia, Gloria
 versoes:
-  - chordpro: |-
-      Tenho gozo em dar louvor,
-      Glória, aleluia, glória!
-      A Jesus, meu Salvador,
-      Glória, aleluia, glória!
+  - tom: F
+    chordpro: |-
+      [F]Tenho gozo em dar louvor,
+      [C]Glória, ale[F]luia, glória!
+      [F]A Jesus, meu Salvador,
+      [C]Glória, ale[F]luia, [C]gló[F]ria!
 
       {soc: Coro}
-      Glória a Deus, Jesus me salvou!
-      Glória a Deus, Jesus me livrou!
-      Glória a Deus, que eu salvo estou!
-      Glória, aleluia, glória!
+      [Bb]Glória a Deus, Jesus [F]me salvou!
+      [C]Glória a Deus, Jesus [F]me livrou!
+      [Bb]Glória a Deus, que eu [F]salvo estou!
+      [F]Glória, aleluia, [C]gló[F]ria!
       {eoc}
 
-      Só Jesus pode salvar,
-      Glória, aleluia, glória!
-      E de todo o mal livrar,
-      Glória, aleluia, glória!
+      [F]Só Jesus pode salvar,
+      [C]Glória, ale[F]luia, glória!
+      [F]E de todo o mal livrar,
+      [C]Glória, ale[F]luia, [C]gló[F]ria!
 
       {soc: Coro}
-      Glória a Deus, Jesus me salvou!
-      Glória a Deus, Jesus me livrou!
-      Glória a Deus, que eu salvo estou!
-      Glória, aleluia, glória!
+      [Bb]Glória a Deus, Jesus [F]me salvou!
+      [C]Glória a Deus, Jesus [F]me livrou!
+      [Bb]Glória a Deus, que eu [F]salvo estou!
+      [F]Glória, aleluia, [C]gló[F]ria!
       {eoc}
 
-      Enquanto no mundo andar,
-      Glória, aleluia, glória!
-      A Jesus hei de louvar,
-      Glória, aleluia, glória!
+      [F]Enquanto no mundo andar,
+      [C]Glória, ale[F]luia, glória!
+      [F]A Jesus hei de louvar,
+      [C]Glória, ale[F]luia, [C]gló[F]ria!
 
       {soc: Coro}
-      Glória a Deus, Jesus me salvou!
-      Glória a Deus, Jesus me livrou!
-      Glória a Deus, que eu salvo estou!
-      Glória, aleluia, glória!
+      [Bb]Glória a Deus, Jesus [F]me salvou!
+      [C]Glória a Deus, Jesus [F]me livrou!
+      [Bb]Glória a Deus, que eu [F]salvo estou!
+      [F]Glória, aleluia, [C]gló[F]ria!
       {eoc}
 
-      Quando eu no céu chegar,
-      Glória, aleluia, glória!
-      Para sempre irei cantar,
-      Glória, aleluia, glória!
+      [F]Quando eu no céu chegar,
+      [C]Glória, ale[F]luia, glória!
+      [F]Para sempre irei cantar,
+      [C]Glória, ale[F]luia, [C]gló[F]ria!
 
       {soc: Coro}
-      Glória a Deus, Jesus me salvou!
-      Glória a Deus, Jesus me livrou!
-      Glória a Deus, que eu salvo estou!
-      Glória, aleluia, glória!
+      [Bb]Glória a Deus, Jesus [F]me salvou!
+      [C]Glória a Deus, Jesus [F]me livrou!
+      [Bb]Glória a Deus, que eu [F]salvo estou!
+      [F]Glória, aleluia, [C]gló[F]ria!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

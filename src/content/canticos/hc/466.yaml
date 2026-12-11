@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 466
 titulo: Que Maravilha
 versoes:
-  - chordpro: |-
-      Amigo, conheces, também enalteces
-      Jesus, o Filho de Deus?
-      Tens nEle já crido, e assim recebido
-      Jesus, o Filho de Deus?
+  - tom: Ab
+    chordpro: |-
+      A[Ab]migo, conheces, tam[Db]bém enal[Ab]teces
+      [Ab]Jesus, o Filho de [Eb]Deus?
+      Tens [C]nEle já [Fm]crido, e [Db]assim rece[Ab]bido
+      [Fm]Jesus, [Eb]o Filho de [Ab]Deus?
 
       {soc: Coro}
-      Que maravilha! Que maravilha!
-      Jesus, o Filho de Deus!
-      Oh! Eu te adoro! Sim, eu te amo!
-      Jesus, o Filho de Deus!
+      [Ab]Que maravilha! [Db]Que maravilha!
+      [Ab]Jesus, o Filho de [Eb]Deus!
+      [C]Oh! Eu te [Fm]adoro! [Db]Sim, eu te [Ab]amo!
+      [Fm]Jesus, o [Eb]Filho de [Ab]Deus!
       {eoc}
 
-      Seguir, quem almeja, e n’alma deseja
-      Jesus, o Filho de Deus?
-      Quem foi rejeitado por esse adorado
-      Jesus, o Filho de Deus?
+      Se[Ab]guir, quem almeja, e [Db]n’alma de[Ab]seja
+      [Ab]Jesus, o Filho de [Eb]Deus?
+      Quem [C]foi re[Fm]jeitado por [Db]esse ado[Ab]rado
+      [Fm]Jesus, o [Eb]Filho de [Ab]Deus?
 
       {soc: Coro}
-      Que maravilha! Que maravilha!
-      Jesus, o Filho de Deus!
-      Oh! Eu te adoro! Sim, eu te amo!
-      Jesus, o Filho de Deus!
+      [Ab]Que maravilha! [Db]Que maravilha!
+      [Ab]Jesus, o Filho de [Eb]Deus!
+      [C]Oh! Eu te [Fm]adoro! [Db]Sim, eu te [Ab]amo!
+      [Fm]Jesus, o [Eb]Filho de [Ab]Deus!
       {eoc}
 
-      Se hoje confiares, também aceitares
-      Jesus, o Filho de Deus.
-      Irás jubilando, e sempre louvando
-      Jesus, o Filho de Deus.
+      Se [Ab]hoje confiares, tam[Db]bém acei[Ab]tares
+      [Ab]Jesus, o Filho de [Eb]Deus.
+      I[C]rás ju[Fm]bilando, [Db]e sempre [Ab]louvando
+      [Fm]Jesus, o [Eb]Filho de [Ab]Deus.
 
       {soc: Coro}
-      Que maravilha! Que maravilha!
-      Jesus, o Filho de Deus!
-      Oh! Eu te adoro! Sim, eu te amo!
-      Jesus, o Filho de Deus!
+      [Ab]Que maravilha! [Db]Que maravilha!
+      [Ab]Jesus, o Filho de [Eb]Deus!
+      [C]Oh! Eu te [Fm]adoro! [Db]Sim, eu te [Ab]amo!
+      [Fm]Jesus, o [Eb]Filho de [Ab]Deus!
       {eoc}
 
-      Dos céus, muito breve, descer pra nós deve,
-      Jesus, o Filho de Deusl
-      Ó vem, eu te clamo. ó vem, pois te amo,
-      Jesus, o filho de Deus.
+      Dos [Ab]céus, muito breve, des[Db]cer pra nós [Ab]deve,
+      [Ab]Jesus, o Filho de [Eb]Deusl
+      Ó [C]vem, eu te [Fm]clamo. ó [Db]vem, pois [Ab]te amo,
+      [Fm]Jesus, o [Eb]filho de [Ab]Deus.
 
       {soc: Coro}
-      Que maravilha! Que maravilha!
-      Jesus, o Filho de Deus!
-      Oh! Eu te adoro! Sim, eu te amo!
-      Jesus, o Filho de Deus!
+      [Ab]Que maravilha! [Db]Que maravilha!
+      [Ab]Jesus, o Filho de [Eb]Deus!
+      [C]Oh! Eu te [Fm]adoro! [Db]Sim, eu te [Ab]amo!
+      [Fm]Jesus, o [Eb]Filho de [Ab]Deus!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

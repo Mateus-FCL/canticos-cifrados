@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 51
 titulo: Vida na Graça
 versoes:
-  - chordpro: |-
-      Jamais houve alguém feliz como o cristão,
-      o qual alcançou de Deus bênçãos de amor;
-      e tem verdadeira paz com seu Senhor,
-      fruindo prazer do céu, graça e perdão.
+  - tom: C
+    chordpro: |-
+      [C]Jamais [F]houve al[C]guém feliz [G7]como o cris[C]tão,
+      [C/E]O [F]qual alcan[C/G]çou de Deus [G7]bênçãos de a[C]mor;
+      E [C]tem [F]verda[C]deira paz [G7]com seu Se[C]nhor,
+      [C/E]Fru - [F]indo pra[C/G]zer do céu, [G7]graça e per[C]dão.
 
-      Prazer, alegria, amor,
-      tudo lhe dá Jesus!
-      Paz e perdão, favor,
-      goza na luz!
+      {soc: Coro}
+      [C]Pra[G7]zer, a[C]legria, amor, [G7]Tudo lhe [C]dá Jesus!
+      [F]Paz e per[C/G]dão, favor, [G7]Goza na [C]luz!
+      {eoc}
 
-      Terror já não tem de Deus; foge do mal;
-      na santa presença está; vive na luz,
-      gozando da redenção feita na cruz;
-      deseja crescer na fé, firme e leal.
+      Ter[C]ror [F]já não [C]tem Deus; [G7]foge do [C]mal;
+      [C/E]Na [F]santa pre[C/G]sença está; [G7]vive na [C]luz,
+      Go[C]zan-[F]do da [C]redenção [G7]feita na [C]cruz,
+      [C/E]De - [F]seja cres[C/G]cer na fé, [G7]firme e le[C]al.
 
-      Jesus é seu Mediador; crê no porvir;
-      da santa Palavra tem força e poder.
-      Por Cristo deseja então tudo fazer;
-      a luz da verdade quer sempre expandir.
+      Je[C]sus [F]é seu [C]mediador; [G7]crê no por[C]vir;
+      [C/E]Da [F]santa Pa[C/G]lavra tem [G7]força e po[C]der,
+      Por [C]Cris-[F]to de[C]seja, então, [G7]tudo fa[C]zer;
+      [C/E]A - [F]luz do ver[C/G]dade quer [G7]sempre expan[C]dir.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

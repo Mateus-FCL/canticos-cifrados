@@ -1,29 +1,33 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
-# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 254
 titulo: Não Venhas Tarde
 pessoas:
   - George W.Asling - Ricardo Pitrowsky (1891-1965)
 versoes:
-  - chordpro: |-
-      Depressa vem amigo, pois é bem tarde já;
-      Nas bodas do Cordeiro, lugar prá todos há!
-      Talvez tu demorando, O Espôso vá chegar
-      E quando então bateres, não poderás entrar
-      Então com que tristeza, ó alma hás de chorar;
-      Ouvindo a voz de Cristo: "É tarde para entrar"!
-      Se só te despertares na vinda de Jesus
-      Tu não terás entrada, por te faltara Luz!
-      Oh considera a mágoa, que tu terás então!
-      A porta já fechada e tu batendo em vão
-      Então com que tristeza, ó alma hás de chorar;
-      Ouvindo a voz de Cristo: "É tarde para entrar"!
-      Prepara-te ó amigo, prá vinda do Senhor;
-      Se crente pois tu fores terás o Seu favor!
-      No céu então cantando, irás de certo entrar;
-      Mas se te descuidares não hás de ali chegar.
-      Então com que tristeza, ó alma hás de chorar;
-      Ouvindo a voz de Cristo: "É tarde para entrar"!
+  - tom: Bb
+    chordpro: |-
+      [Bb]Depressa [Gm]vem, a[F]migo, Pois [Bb]é bem [Gm]tar - [C7]de [F]já,
+      Nas [D]bodas [D/F#]prepa[Gm]radas, Lu[F]gar pra [C7]todos [F]há. [F7]
+      Tal[Bb]vez, tu [Gm]demo[F]rando, O Es[D]poso [D/F#]vá che[Gm]gar,
+      [F]E [Eb]quando en[E°]tão [Bb]bate - [G7]res, Não pode[C7]rás [F7]en[Bb]trar.
+
+      {soc: Coro}
+      [Gm]Então com [D7]que tris[Gm]teza,
+      [C7]Ó alma, hás de cho[F7]rar,
+      [Bb]Ouvindo a [D7]voz de [Gm]Cris - [Bb7]to:
+      “[Eb]É [E°]tar-de [Bb]para [F]en-[Bb]trar.”
+      {eoc}
+
+      Se [Bb]só te [Gm]desper[F]tares, Na [Bb]vinda [Gm]de [C7]Je - [F]sus,
+      Tu [D]não te[D/F#]rás en[Gm]trada, Por [F]te fal[C7]tar a [F]luz. [F7]
+      Oh! [Bb]consi[Gm]dera a [F]mágoa, Que [D]tu te[D/F#]rás en[Gm]tão!
+      [F]A [Eb]porta [E°]já fe[Bb]cha - [G7]da, E tu ba[C7]tendo [F7]em [Bb]vão!
+
+      Pre[Bb]pa[Gm]ra-te, ó a[F]migo, Pra a [Bb]vinda [Gm]do [C7]Se-[F]nhor.
+      Se [D]crente, [D/F#]pois, tu [Gm]fores, Te[F]rás o [C7]seu fa[F]vor; [F7]
+      No [Bb]céu, en[Gm]tão, can[F]tando, I[D]rás de [D/F#]certo en[Gm]trar;
+      [F]Mas [Eb]se te [E°]descui[Bb]da - [G7]res, Não hás de a[C7]li [F7]che[Bb]gar.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

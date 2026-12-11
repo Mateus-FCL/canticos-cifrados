@@ -1,30 +1,30 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 219
 titulo: Vem Já
 versoes:
-  - chordpro: |-
-      Não te demores, amigo!
-      Por que te delongas assim?
-      Jesus está pronto a salvar-te.
-      Não ouves o seu "vinde a mim"?
+  - tom: A
+    chordpro: |-
+      [A]Não te de[D]mores, a[A]mi-[F#m]go! Por [Bm]que te de[E7]longas as[A]sim?
+      Je[A]sus está [E7]pronto a sal[A]var-[D/F#]te.
+      Não [A/E]ouves o [E7]seu “vinde a [A]Mim”?
 
-      Que lucrarás, meu amigo,
-      Deixando isto para amanhã?
-      As coisas do mundo perecem;
-      Sem Cristo terás vida vã.
+      {soc: Coro}
+      [A]Vem [A/C#]já, [D]vem já, vem, per[E7]dido, a Je[A]sus! [E7]
+      [A]Vem [A/C#]já, [D]vem já, [D#°]vem, per[E7]dido, a Je[D/A]sus! [A]
+      {eoc}
 
-      Não te demores, amigo!
-      O dia da morte já vem!
-      Depois que deixares o mundo,
-      Terás de prestar conta além.
+      [A]Que lucra[D]rás, meu a[A]mi - [F#m]go, Dei[Bm]xando isto pa[E7]ra ama[A]nhã?
+      As [A]coisas do [E7]mundo pe[A]re-[D/F#]cem;
+      Sem [A/E]Cristo te[E7]rás vida [A]vã.
 
-      Ó meu amigo, decide:
-      Vem logo a Jesus aceitar!
-      Despreza teus muitos pecados;
-      Jesus dá-te graça sem-par.
+      [A]Não te de[D]mores, a[A]mi - [F#m]go! O [Bm]dia da [E7]morte já [A]vem!
+      De[A]pois que dei[E7]xares o [A]mun - [D/F#]do
+      Te[A/E]rás de pres[E7]tar conta a[A]lém.
 
-      Vem já, vem já,
-      Vem, perdido, a Jesus! (bis)
+      [A]Ó meu a[D]migo, de[A]ci - [F#m]de: Vem [Bm]logo a Je[E7]sus acei[A]tar!
+      Des[A]preza teus [E7]muitos pe[A]ca - [D/F#]dos;
+      Je[A/E]sus dá-te [E7]graça sem [A]par.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

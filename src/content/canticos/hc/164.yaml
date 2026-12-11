@@ -1,34 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 164
 titulo: Paz Luz e Amor
 versoes:
-  - chordpro: |-
-      Recebi de graça, abundante paz
-      Por Deus concedida, que me satisfaz;
-      Queres recebê-la no teu coração?
-      Busca o Senhor e a Sua salvação,
-      Mais de Sua paz, mais de Sua paz,
-      Quero receber de Deus, que é veraz.
-      Maia de Sua paz, mais de Sua paz,
-      Quero receber de Deus, que é veraz.
+  - tom: G
+    chordpro: |-
+      [G]Recebi de graça, abundante [D]paz
+      [D]Por Deus concedida, que me satis[G]faz;
+      [G]Queres recebê-la no teu cora[C]ção?
+      [C]Busca o Se[D]nhor e a Sua salva[G]ção,
+      [G]Mais de Sua paz, mais de Sua paz,
+      Que[C]ro rece[G]ber de [Em]Deus, que é ve[D]raz.
+      [G]Maia de Sua paz, [B]mais de Sua paz,
+      [C]Quero rece[G]ber de Deus, que [D]é ve[G]raz.
 
-      Recebi de graça, abundante luz,
-      Luz maravilhosa, que me deu Jesus;
-      Queres recebê-la, pobre pecador?
-      Deixa, hoje mesmo, o mundo de horror.
-      Mais de Sua luz, mais de Sua luz,
-      Quero receber do Salvador Jesus,
-      Mais de Sus luz, mais de Sua luz,
-      Quero receber do Salvador Jesus.
+      [G]Recebi de graça, abundante [D]luz,
+      [D]Luz maravilhosa, que me deu Je[G]sus;
+      [G]Queres recebê-la, pobre peca[C]dor?
+      [C]Deixa, hoje [D]mesmo, o mundo de hor[G]ror.
+      [G]Mais de Sua luz, mais de Sua luz,
+      [C]Quero rece[G]ber do [Em]Salvador Je[D]sus,
+      [G]Mais de Sus luz, [B]mais de Sua luz,
+      [C]Quero rece[G]ber do Salva[D]dor Je[G]sus.
 
-      Recebi de graça abundante amor,
-      O amor divino do Consolador;
-      Queres recebê-lo? Abre o coração,
-      E terás mais gozo e veraz perdão.
-      Mais de Seu amor, mais de Seu amor,
-      Quero receber do bom Consolador,
-      Mais de Seu amor, mais de Seu amor,
-      Quero receber do bom Consolador.
+      [G]Recebi de graça abundante a[D]mor,
+      [D]O amor divino do Consola[G]dor;
+      [G]Queres recebê-lo? Abre o cora[C]ção,
+      [C]E terás mais [D]gozo e veraz per[G]dão.
+      [G]Mais de Seu amor, mais de Seu amor,
+      [C]Quero rece[G]ber do [Em]bom Consola[D]dor,
+      [G]Mais de Seu amor, [B]mais de Seu amor,
+      [C]Quero rece[G]ber do bom Con[D]sola[G]dor.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

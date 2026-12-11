@@ -1,28 +1,30 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 97
 titulo: Há um Caminho Santo
 versoes:
-  - chordpro: |-
-      Há um caminho santo, ao céu de plena luz,
-      As vezes espinhoso, à glória nos conduz;
-      E o caminho certo pra todo pecador;
-      Jesus é o Salvador, Jesus é o Salvador.
+  - tom: F
+    chordpro: |-
+      Há [F]um caminho santo, ao [Bb]céu de plena luz,
+      As [C]vezes espinhoso, à [F]glória nos conduz;
+      E [F]o caminho certo pra [Bb]todo pecador;
+      Je[C]sus é o Salvador, Jesus é o Salva[F]dor.
 
-      Há paz inabalável pra quem está na luz;
-      Por preço incomparável
-      comprou-me a mim Jesus
-      O dom do Pai amado minh'alma satisfaz,
-      Jesus é minha paz, Jesus é minha paz.
+      Há [F]paz inabalável pra [Bb]quem está na luz;
+      Por [C]preço incomparável
+      com[F]prou-me a mim Jesus
+      O [F]dom do Pai amado minh'[Bb]alma satisfaz,
+      Je[C]sus é minha paz, Jesus é minha [F]paz.
 
-      Há um poder que sara o triste coração,
-      Que dá alívio à alma, paz e consolação,
-      E guarda minha veste, também, em nívea luz;
-      Poder de meu Jesus, poder de meu Jesus!
+      Há [F]um poder que sara o [Bb]triste coração,
+      Que [C]dá alívio à alma, paz [F]e consolação,
+      E [F]guarda minha veste, tam[Bb]bém, em nívea luz;
+      Po[C]der de meu Jesus, poder de meu Je[F]sus!
 
-      Há um fim glorioso, além do escuro véu;
-      No fim do espinhoso caminho está o céu;
-      E quando for tirado o véu da escuridão,
-      Verei Jesus, então, verei Jesus, então.
+      Há [F]um fim glorioso, a[Bb]lém do escuro véu;
+      No [C]fim do espinhoso cami[F]nho está o céu;
+      E [F]quando for tirado o [Bb]véu da escuridão,
+      Ve[C]rei Jesus, então, verei Jesus, en[F]tão.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

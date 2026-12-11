@@ -1,28 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 68
 titulo: Bem-aventurados
 versoes:
-  - chordpro: |-
-      Glória seja dada a Cristo,
-      Filho eterno do bom Deus!
-      Pois remiu-nos pela graça
-      e nos fez herdeiros seus.
+  - tom: G
+    chordpro: |-
+      [G]Glória [G/B]seja [C]da - [D7]da a [G]Cristo,
+      [D]Filho e[D/C]terno do bom [D7]Deus,
+      [G]Pois re[G/B]miu-nos [C]pe - [D7]la [Em]gra - [D/F#]ça,
+      [G]E [G/B]nos [C]fez her[D4]dei-[D]ros [G]seus.
 
-      {c: Coro}
-      Salvos pela fé em Cristo,
-      salvos, sim, no sangue seu;
-      tendo nele segurança,
-      caminhemos para o céu.
+      {soc: Coro}
+      [D]Salvos [D/C]pela [G/B]fé em [D/A]Cristo,
+      [G]Salvos, sim, no [D]san[A7]gue [D]seu;
+      [G]Tendo [G/B]nele [C]se-[D7]gu-[Em]ran - [D/F#]ça,
+      [G]Ca - [G/B]mi - [C]nhemos [D4]para [D]o [G]céu.
+      {eoc}
 
-      Já se foi o tempo triste
-      em que procuramos luz!
-      Eis que longe de nós fica;
-      Cristo agora nos conduz.
+      [G]Já se [G/B]foi o [C]tem-[D7]po [G]triste,
+      [D]Em que pro[D/C]curamos [D7]luz!
+      [G]Eis que [G/B]longe [C]de [D7]nós [Em]fi - [D/F#]ca,
+      [G]Cristo [G/B]a-[C]gora [D4]nos [D]con-[G]duz.
 
-      Sim, guardados nós por Ele,
-      viveremos em amor;
-      Bem-aventurados somos;
-      entoemos-lhe louvor.
+      [G]Sim, guar[G/B]dados [C]nós [D7]por [G]Ele,
+      [D]Vive[D/C]remos em a[D7]mor;
+      [G]Bem-a [G/B]ventu[C]ra-[D7]dos [Em]so - [D/F#]mos;
+      [G]En - [G/B]to - [C]emos-[D4]lhe [D]lou-[G]vor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,33 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 376
 titulo: Salvação Perfeita
 versoes:
-  - chordpro: |-
-      Livres do medo temos ficado;
-      Cristo morreu, levando o pecado;
-      Eis o resgate: o pacto se fez;
-      Fomos remidos de uma vez!
+  - tom: D
+    chordpro: |-
+      [D]Livres do mêdo [Bm]temos [A4]fica - [A]do,
+      Cristo mor[Em]reu, le[A7]vando o [G6]peca - [D]do.
+      Eis o res[D]gate: o [D/F#]pacto se [G]fêz;
+      [Em]Fomos re[D/A]midos de [A7]uma [D]vez!
 
-      CORO:
-      De uma vez! Oh, sim, acredita!
-      Ó pecador, tens sorte bendita!
-      Tudo Jesus, por nós, satisfez!
-      Cristo salvou-nos de uma vez!
+      {soc: Coro}
+      [G/A]De uma [D]vez! [D/F#]Oh! [G]sim, acre[G/A]di - [D]ta!
+      [A/C#]Ó peca[Bm]dor, tens [E7]sorte ben[A4]di - [A]ta!
+      [G/A]Tudo Je[D]sus, por [D/F#]nós, satis[G]fez!
+      [Em]Cristo sal[D/A]vou-nos de [A7]uma [D]vez!
+      {eoc}
 
-      Ao malfeitor, que a pena merece,
-      Vida e perdão Jesus oferece;
-      Clama por graça, com avidez,
-      Cristo te acolhe de uma vez!
+      [D]Ao malfeitor, que a [Bm]pena me[A4]re - [A]ce,
+      Vida e per[Em]dão Je[A7]sus ofe[G6]re - [D]ce;
+      Clama por [D]graça [D/F#]com avi[G]dez.
+      [Em]Cristo te a[D/A]colhe de [A7]uma [D]vez!
 
-      Graça real! não há mais castigo!
-      Temos a paz sem medo e perigo!
-      Veste reais, não triste nudez;
-      Cristo enriquece de uma vez!
+      [D]Graça real! Não [Bm]há mais [A4]casti - [A]go!
+      Temos a [Em]paz sem [A7]medo e [G6]peri - [D]go!
+      Vestes re[D]ais, não [D/F#]triste nu[G]dez;
+      [Em]Cristo enri[D/A]quece de [A7]uma [D]vez!
 
-      "Filhos de Deus!" favor inaudito!
-      Deus nos amou em grau infinito!
-      Nesta clemência não há dobrez;
-      Há segurança de uma vez!
+      “[D]Filhos de Deus!” fa[Bm]vor in[A4]audi - [A]to!
+      Deus nos a[Em]mou em [A7]grau in[G6]fini - [D]to!
+      Nesta cle[D]mência [D/F#]não há do[G]brez;
+      [Em]Há segu[D/A]rança de [A7]uma [D]vez!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

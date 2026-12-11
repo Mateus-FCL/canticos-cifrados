@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 143
 titulo: O Verdadeiro Amigo
 versoes:
-  - chordpro: |-
-      Tu és pra mim o verdadeiro amigo,
-      Só em Ti, meu Redentor, vou confiar,
-      Defende-me do mundo, do perigo;
-      Ansioso, eu Te quero encontrar.
+  - tom: A
+    chordpro: |-
+      Tu [A]és pra mim o verdadeiro amigo,
+      Só em [D]Ti, meu Reden[B]tor, vou con[E]fiar,
+      De[A]fende-me do mundo, do perigo;
+      Ansio[E]so, eu Te quero encon[A]trar.
 
       {soc: Coro}
-      Vem levar me para perto
-      Do Teu grande e bondoso coração;
-      Sempre avante e bem certo,
-      Com Jesus, eu vou andando p'ra Sião.
+      Vem le[Bm]var me para [A]perto
+      Do Teu [B]grande e bondoso cora[E]ção;
+      Sempre a[A]vante e bem [D]cer[Bm]to,
+      Com Je[E]sus, eu vou andando p'ra [A]Sião.
       {eoc}
 
-      Vem já, Senhor, com Tua graça imensa
-      Ajudar-me a levar a minha cruz,
-      Fazendo-me sentir real presença,
-      Do Consolador divino, ó Jesus!
+      Vem [A]já, Senhor, com Tua graça imensa
+      Aju[D]dar-me a le[B]var a minha [E]cruz,
+      Fa[A]zendo-me sentir real presença,
+      Do Conso[E]lador divino, ó Je[A]sus!
 
       {soc: Coro}
-      Vem levar me para perto
-      Do Teu grande e bondoso coração;
-      Sempre avante e bem certo,
-      Com Jesus, eu vou andando p'ra Sião.
+      Vem le[Bm]var me para [A]perto
+      Do Teu [B]grande e bondoso cora[E]ção;
+      Sempre a[A]vante e bem [D]cer[Bm]to,
+      Com Je[E]sus, eu vou andando p'ra [A]Sião.
       {eoc}
 
-      Jesus, Tu és a minha esperança,
-      E contente eu desejo Te seguir;
-      A Ti orando, com perseverança,
-      Para que me guardes sempre de cair.
+      Je[A]sus, Tu és a minha esperança,
+      E con[D]tente eu de[B]sejo Te se[E]guir;
+      A [A]Ti orando, com perseverança,
+      Para [E]que me guardes sempre de [A]cair.
 
       {soc: Coro}
-      Vem levar me para perto
-      Do Teu grande e bondoso coração;
-      Sempre avante e bem certo,
-      Com Jesus, eu vou andando p'ra Sião.
+      Vem le[Bm]var me para [A]perto
+      Do Teu [B]grande e bondoso cora[E]ção;
+      Sempre a[A]vante e bem [D]cer[Bm]to,
+      Com Je[E]sus, eu vou andando p'ra [A]Sião.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

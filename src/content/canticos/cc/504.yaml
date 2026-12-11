@@ -1,31 +1,59 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
-# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 504
 titulo: Lá no Céu
 pessoas:
   - Tullius C.O'Kane (1830-1912) -
 versoes:
-  - chordpro: |-
-      Há um lar mui feliz lá no céu,
-      Onde não há tristeza nem dor,
-      Onde os salvos irão habitar, na presença do seu Salvador.
-      Lá no céu, lá no céu, há um lar mui feliz lá no céu,
-      Lá no céu, lá no céu, há um lar mui feliz lá no ceu.
-      Tenho amigos fiéis lá no céu,
-      Que desfrutam o gozo na Luz,
-      Já venceram os males daqui e lá cantam louvor a Jesus.
-      Lá no céu, lá no céu, tenho amigos fiéis lá no céu,
-      Lá no céu, lá no céu, tenho amigos fiéis lá no ceu.
-      Eu também vou viver lá no céu,
-      E hei de ver quem me deu Salvação,
-      Não demora o momento de eu ir, e morar lá naquela mansão.
-      Lá no céu, lá no céu, eu também vou viver lá no céu,
-      Lá no céu, lá no céu, eu também vou viver lá no ceu.
-      Nesse lar tão feliz lá no céu,
-      Nunca o mal poderá penetrar,
-      Só há glória, pureza e prazer, onde os salvos por Cristo háo de entrar.
-      Lá no céu, lá no céu, nesse lar tão feliz lá no céu,
-      Lá no céu, lá no céu, nesse lar feliz lá no ceu.
+  - tom: A
+    chordpro: |-
+      [A]Há um lar mui fe[D/E]liz lá no [A]céu,
+      Onde [E7]não há tris[Bm7]teza nem [E7]dor,
+      Onde os [A]salvos i[A7]rão habi[D]tar,
+      Na pre[A/E]sença do [E7]seu Salva[A]dor.
+
+      {soc: Coro}
+      Lá no [E7]céu, lá no [A]céu;
+      [A/C#]Há um [D]lar mui fe[A/E]liz lá no [E4]céu.[E]
+      Lá no [A]céu, [A7] lá no [D]céu;
+      Há um [A/E]lar mui fe[E7]liz lá no [A]céu.
+      {eoc}
+
+      Tenho a[A]migos fi[D/E]éis lá no [A]céu,
+      Que des[E7]frutam o [Bm7]gozo na [E7]luz;
+      Já ven[A]ceram os [A7]males da[D]qui
+      E lá [A/E]cantam lou[E7]vor a Je[A]sus.
+
+      {soc: Coro}
+      Lá no [E7]céu, lá no [A]céu;
+      [A/C#]Tenho a[D]migos fi[A/E]éis lá no [E4]céu![E]
+      Lá no [A]céu, [A7] lá no [D]céu;
+      Tenho a[A/E]migos fi[E7]éis lá no [A]céu!
+      {eoc}
+
+      Eu tam[A]bém vou vi[D/E]ver lá no [A]céu;
+      E hei de [E7]ver quem me [Bm7]deu salva[E7]ção.
+      Não de[A]mora o mo[A7]mento de eu [D]ir
+      E mo[A/E]rar lá na[E7]quela man[A]são.
+
+      {soc: Coro}
+      Lá no [E7]céu, lá no [A]céu;
+      [A/C#]Eu tam[D]bém vou vi[A/E]ver lá no [E4]céu;[E]
+      Lá no [A]céu, [A7] lá no [D]céu;
+      Eu tam[A/E]bém vou vi[E7]ver lá no [A]céu.
+      {eoc}
+
+      Nesse [A]lar tão fe[D/E]liz lá no [A]céu,
+      Nunca o [E7]mal pode[Bm7]rá pene[E7]trar;
+      Só há [A]glória, pu[A7]reza e pra[D]zer,
+      Onde os [A/E]salvos por [E7]Cristo hão de en[A]trar.
+
+      {soc: Coro}
+      Lá no [E7]céu, lá no [A]céu;
+      [A/C#]Nesse [D]lar tão fe[A/E]liz lá no [E4]céu,[E]
+      Lá no [A]céu, [A7] lá no [D]céu;
+      Nesse [A/E]lar tão fe[E7]liz lá no [A]céu.
+      {eoc}
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

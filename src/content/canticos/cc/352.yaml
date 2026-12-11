@@ -1,12 +1,14 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 352
 titulo: Seguindo a Cristo
 versoes:
-  - chordpro: |-
-      Sempre, sempre seguirei a Cristo;
-      Seja por onde for, eu o seguirei.
-      Sempre, sempre seguirei a Cristo;
-      Seja, pois, por onde for eu seguirei.
+  - tom: G
+    chordpro: |-
+      [G]Sempre! [G/B]Sempre! [C]Seguirei a [G]Cristo!
+      [D7]Seja por [G]onde for, [D7]eu O seguirei.
+      [G]Sempre! [G/B]Sempre! [C]Seguirei a [G]Cristo!
+      [C]Seja, pois, por [G]onde [C]for eu [D4]se-[D]gui-[G]rei.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

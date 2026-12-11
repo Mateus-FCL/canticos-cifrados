@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 567
 titulo: União Vital
@@ -6,26 +6,30 @@ pessoas:
   - Samuel W. Beazley
   - Manuel A.Souza (1886-1962)
 versoes:
-  - chordpro: |-
-      Duas vidas Senhor, se unem num só ser,
-      Duas almas e dois, nobres corações.
-      Pelo amor e afeição mútua assim viver,
-      Querem juntos, na paz ou nas aflições.
+  - tom: D
+    chordpro: |-
+      [D]Du-[D°]as [D]vidas, Senhor, se [G/B]unem [A/C#]num só [D]ser,
+      [A7]Duas almas e dois [A7/4]nobres [A7]cora[D]ções;
+      [D]Pelo [D°]a-[D]mor e afeição [D/F#]mútua assim vi[G]ver,
+      [Bb]Querem, [D/A]jun - [D/F#]tos na [A7/E]paz ou nas [A7]afli[D]ções.
 
-      {c: Coro}
-      Abençoa Senhor esta santa união,
-      Dando graça e favor, faze-a prosperar!
-      Na alegria na fé na consagração,
-      Que ambos sempre só queiram contigo andar!
+      {soc: Coro}
+      [D]A-[D°]ben-[D]çoa, Senhor, esta [A7/E]santa [D#°]u-[A7/E]ni[A7]ão,
+      [A7/E]Dan - [D#°]do [A7/E]graça e favor; faze-a [D]pros[D°]pe-[D]rar
+      Na [D]a - [D°]le-[D]gria, na fé, na con[C/E]sa - [D/F#]gra-[G]ção:
+      Que [Bb]ambos [D/A]sem-[D/F#]pre só
+      [A7/E]Queiram con[A7]tigo an[D]dar!
+      {eoc}
 
-      Mai um lar que se faz cheio do vigor,
-      Do caráter cristão, base principal.
-      Duma vida feliz, numa união de amor!,
-      Que abençoa, e mantem a paz conjugal.
+      [D]Mais [D°]um [D]lar que se faz [G/B]cheio [A/C#]do vi[D]gor
+      [A7]Do caráter cristão, [A7/4]base [A7]princi[D]pal
+      [D]Du-[D°]ma [D]vida feliz [D/F#]numa união de a[G]mor,
+      Que a[Bb]bençoa [D/A]e [D/F#]mantém [A7/E]a paz [A7]conju[D]gal.
 
-      Preparanste Senhor, para o gozo e paz,
-      Do Teu povo que habita esta terra aqui.
-      Essa união tão feliz, que amplas bençãos traz,
-      Gratos pois entoamos louvor a Ti.
+      [D]Pre-[D°]pa-[D]raste, Senhor, [G/B]para o [A/C#]gozo e [D]paz
+      [A7]Do teu povo que habita [A7/4]esta [A7]terra a[D]qui,
+      [D]Essa [D°]uni-[D]ão tão feliz, que [D/F#]amplas bênçãos [G]traz.
+      [Bb]Gratos, [D/A]pois, [D/F#]ento - [A7/E]amos [A7]louvor a [D]ti!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

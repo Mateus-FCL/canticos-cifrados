@@ -1,67 +1,69 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 290
 titulo: Teu Espírito Vem Derramar
 versoes:
-  - chordpro: |-
-      Ó Senhor, nós esperamos
-      Que escutes a oração;
-      Nós, Teus servos, já clamamos,
-      Com humilde coração.
+  - tom: F
+    chordpro: |-
+      Ó Se[F]nhor, nós espe[C]ramos
+      Que es[F]cutes [C]a ora[F]ção;
+      Nós, Teus [F]servos, já cla[C]mamos,
+      Com hu[F]milde [C]cora[F]ção.
 
       {soc: Coro}
-      Teu Espírito, vem, derrama,
-      Sobre cada coração!
-      E no crente, que a Ti clama,
-      Vem, confirma a petição.
+      Teu Es[F]pírito, vem, [Gm]derrama,
+      Sobre [F]cada cora[C]ção!
+      E no [F]crente, que a Ti [C]clama,
+      Vem, con[F]firma a [C]peti[F]ção.
       {eoc}
 
-      Deixa o fogo do Espírito,
-      Sim, nos corações arder,
-      P’ra que tudo que é finito,
-      Jamais possa se reter.
+      Deixa o [F]fogo do Espí[C]rito,
+      Sim, nos co[F]ra[C]ções ar[F]der,
+      P’ra que [F]tudo que é fi[C]nito,
+      Jamais [F]possa [C]se re[F]ter.
 
       {soc: Coro}
-      Teu Espírito, vem, derrama,
-      Sobre cada coração!
-      E no crente, que a Ti clama,
-      Vem, confirma a petição.
+      Teu Es[F]pírito, vem, [Gm]derrama,
+      Sobre [F]cada cora[C]ção!
+      E no [F]crente, que a Ti [C]clama,
+      Vem, con[F]firma a [C]peti[F]ção.
       {eoc}
 
-      Ó Senhor, me purifica,
-      Tira o mal que está em mim,
-      A minh’alma santifica,
-      E me guarda até o fim.
+      Ó Se[F]nhor, me puri[C]fica,
+      Tira o [F]mal que es[C]tá em [F]mim,
+      A mi[F]nh’alma santi[C]fica,
+      E me [F]guarda a[C]té o [F]fim.
 
       {soc: Coro}
-      Teu Espírito, vem, derrama,
-      Sobre cada coração!
-      E no crente, que a Ti clama,
-      Vem, confirma a petição.
+      Teu Es[F]pírito, vem, [Gm]derrama,
+      Sobre [F]cada cora[C]ção!
+      E no [F]crente, que a Ti [C]clama,
+      Vem, con[F]firma a [C]peti[F]ção.
       {eoc}
 
-      Dá-nos mais da Tua graça,
-      E enche-nos do Teu poder,
-      Do Teu templo, ó Deus, se faça
-      A Tua voz se perceber.
+      Dá-nos [F]mais da Tua [C]graça,
+      E enche-[F]nos do [C]Teu po[F]der,
+      Do Teu [F]templo, ó Deus, se [C]faça
+      A Tua [F]voz se [C]perce[F]ber.
 
       {soc: Coro}
-      Teu Espírito, vem, derrama,
-      Sobre cada coração!
-      E no crente, que a Ti clama,
-      Vem, confirma a petição.
+      Teu Es[F]pírito, vem, [Gm]derrama,
+      Sobre [F]cada cora[C]ção!
+      E no [F]crente, que a Ti [C]clama,
+      Vem, con[F]firma a [C]peti[F]ção.
       {eoc}
 
-      Dá-nos dons do Teu Espírito;
-      Faz milagres, ó Senhor,
-      Pra que tudo, que tens dito,
-      Cumpra-se, meu Redentor.
+      Dá-nos [F]dons do Teu Es[C]pírito;
+      Faz mi[F]lagres, [C]ó Se[F]nhor,
+      Pra que [F]tudo, que tens [C]dito,
+      Cumpra-[F]se, meu [C]Redentor.
 
       {soc: Coro}
-      Teu Espírito, vem, derrama,
-      Sobre cada coração!
-      E no crente, que a Ti clama,
-      Vem, confirma a petição.
+      Teu Es[F]pírito, vem, [Gm]derrama,
+      Sobre [F]cada cora[C]ção!
+      E no [F]crente, que a Ti [C]clama,
+      Vem, con[F]firma a [C]peti[F]ção.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,49 +1,52 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 575
 titulo: Republica do Brasil
 versoes:
-  - chordpro: |-
-      Seja um pálio de luz desdobrado
-      Sob a larga amplidão destes céus
-      Este canto rebel, que o passado
-      Vem remir dos mais torpes labéus!
-      Seja um hino de glória que fale
-      De esperanças de um novo porvir!
-      Com visões de triunfos embale
-      Quem por ele lutando surgir.
+  - tom: G
+    chordpro: |-
+      [G]Seja um pálio de [D]luz desdo[G]brado
+      [D7]Sob a [G]larga ampli[D]dão destes [G]céus [D7]
+      [E]Este [Am]canto re[B7]bel que o pas[Em]sado
+      [C#°]Vem re[G/D]mir dos mais [A7]torpes la[D]béus!
+      Seja um [D7]hino de glória que fale
+      De espe[G]ranças de um novo porvir!
+      [G/B]Com vi[C]sões de triunfos em[G]bale
+      [Em]Quem por [C]e - [B7]le lu[Em]tan - [D]do sur[G]gir!
 
-      {c: Coro}
-      Liberdade! Liberdade!
-      Abre as asas sobre nós!
-      Das lutas na tempestade
-      Dá que ouçamos tua voz!
+      {soc: Coro}
+      Liber[Bm]da - [Em]de! Liber[Bm]da - [Em]de!
+      Abre as [C]a - [B7]sas [Em]so-[D7]bre [G]nós!
+      [G7]Das [C]lutas na tempes[G]ta - [Em]de
+      Dá que ou[D7/4]çamos [D7]tua [G]voz!
+      {eoc}
 
-      Nós nem cremos que escravos outrora
-      Tenha havido em tão nobre país...
-      Hoje, o rubro lampejo da aurora
-      Acha irmãos, não tiranos hostis.
-      Somos todos iguais! Ao futuro
-      Saberemos, unidos, levar
-      Nosso augusto estandarte que, puro,
-      Brilha, ovante, da Pátria no altar!
+      Nós nem [G]cremos que es[D]cravos ou[G]trora
+      [D7]Tenha [G]havido em tão [D7]nobre pa[G]ís... [D7]
+      [E]Hoje o [Am]rubro lam[B7]pejo da au[Em]rora
+      [C#°]Acha ir[G/D]mãos, não ti[A7]ranos hos[D]tis.
+      Somos [D7]todos iguais! Ao futuro
+      Sabe[G]remos, unidos, levar
+      [G/B]Nosso au[C]gusto estandarte que, pu[G]ro,
+      [Em]Brilha, o[C]van-[B7]te, da [Em]Pá - [D]tria no al[G]tar!
 
-      Se é mister que de peitos valentes
-      Haja sangue no nosso pendão,
-      Sangue vivo do herói Tiradentes
-      Batizou este audaz pavilhão!
-      Mensageiro de paz, paz queremos,
-      É de amor nossa força e poder,
-      Mas da guerra nos transes supremos
-      Heis de ver-nos lutar e vencer!
+      Se é mis[G]ter que de [D]peitos va[G]lentes
+      [D7]Haja [G]sangue no [D7]nosso pen[G]dão, [D7]
+      [E]Sangue [Am]vivo do he[B7]rói Tira[Em]dentes
+      [C#°]Bati-[G/D]zou deste au[A7]daz pavi[D]lhão!
+      Mensa[D7]geiros de paz, paz queremos.
+      É de a[G]mor nossa força e poder,
+      [G/B]Mas de [C]guerra nos transes su[G]premos
+      [Em]Heis de [C]ver-[B7]nos lu[Em]tar [D]e ven[G]cer!
 
-      Do Ipiranga é preciso que o brado
-      Seja um grito soberbo de fé!
-      O Brasil já surgiu libertado,
-      Sobre as púrpuras régias de pé!
-      Eia, pois, brasileiros, avante!
-      Verdes louros colhamos louçãos!
-      Seja o nosso país, triunfante,
-      Livre terra de livres irmãos!
+      Do I[G]piranga é preci[D]oso que o [G]brado
+      [D7]Seja um [G]grito so[D]berbo de [G]fé! [D7]
+      [E]O Bra[Am]sil já sur[B7]giu liber[Em]tado
+      [C#°]Sobre as [G/D]púrpuras [A7]régias de [D]pé!
+      Eia [D7]pois, brasileiros, avante!
+      Verdes [G]louros colhamos louçãos!
+      [G/B]Seja o [C]nosso país, triun[G]fante,
+      [Em]Livre [C]ter-[B7]ra de [Em]li - [D]vres ir[G]mãos!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,19 +1,21 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
+# Revisar: só 2 de 3 partes têm cifra
 hinario: hc
 numero: 8
 titulo: Cristo, O Fiel Amigo
 versoes:
-  - chordpro: |-
-      Cristo Jesus é fiel amigo,
-      Ele só, Ele só.
-      E nas fraquezas está comigo,
-      Ele só, Ele só.
+  - tom: D
+    chordpro: |-
+      [D]Cristo Jesus é fi[A]el a[D]migo,
+      [G]Ele só, [A]Ele [D]só.
+      [D]E nas fraquezas es[A]tá co[D]migo,
+      [G]Ele só, [A]Ele [D]só.
 
       {soc: Coro}
-      E nas lutas de cada dia,
-      Cristo nunca me deixa só;
-      Pois Ele é meu seguro guia,
-      Ele só, Ele só.
+      [D]E nas lutas [G]de cada [D]dia,
+      Cristo [A]nunca me deixa [D]só;
+      Pois Ele [G]é meu seguro [D]guia,
+      [A]Ele só, Ele [D]só.
       {eoc}
 
       Não há amigo mais nobre e digno,
@@ -22,46 +24,11 @@ versoes:
       Não, não há; não, não há.
 
       {soc: Coro}
-      E nas lutas de cada dia,
-      Cristo nunca me deixa só;
-      Pois Ele é meu seguro guia,
-      Ele só, Ele só.
-      {eoc}
-
-      Ao pecador perdoar anela,
-      Ele só, Ele só;
-      E pelos Seus santos sempre vela,
-      Ele só, Ele só.
-
-      {soc: Coro}
-      E nas lutas de cada dia,
-      Cristo nunca me deixa só;
-      Pois Ele é meu seguro guia,
-      Ele só, Ele só.
-      {eoc}
-
-      Deus, em Seu Filho, se há comprazido,
-      NEle só, nEle só;
-      Mas Sua glória me há repartido,
-      DEle só, dEle só.
-
-      {soc: Coro}
-      E nas lutas de cada dia,
-      Cristo nunca me deixa só;
-      Pois Ele é meu seguro guia,
-      Ele só, Ele só.
-      {eoc}
-
-      NEle nós temos um firme guia,
-      NEle só, nEle só;
-      A noite enche de alegria,
-      Ele só, Ele só
-
-      {soc: Coro}
-      E nas lutas de cada dia,
-      Cristo nunca me deixa só;
-      Pois Ele é meu seguro guia,
-      Ele só, Ele só.
+      [D]E nas lutas [G]de cada [D]dia,
+      Cristo [A]nunca me deixa [D]só;
+      Pois Ele [G]é meu seguro [D]guia,
+      [A]Ele só, Ele [D]só.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

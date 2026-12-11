@@ -1,22 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 607
 titulo: Luz após Trevas
 versoes:
-  - chordpro: |-
-      Luz após trevas, glória após luz,
-      Ganho após perda, trono após cruz,
-      Paz após luta, fruto após flor,
-      Riso após pranto, gozo após dor.
+  - tom: Eb
+    chordpro: |-
+      [Eb]Luz após trevas, [Cm]glória após [Fm]luz,
+      [Bb]Ganho após perda, trono após [Eb]cruz,
+      [Eb]Paz após luta, fruto após flor,
+      [Ab]Riso após [Eb]pranto, [Bb]gozo após [Eb]dor.
 
-      Crente após ímpio, justo após réu,
-      Graça após ira, vista após véu,
+      [Eb]Crente após ímpio, [Cm]justo após [Fm]réu,
+      [Bb]Graça após ira, vista após [Eb]véu,
       Sol após chuva, mel após sal,
       Lar após lida, bem após mal.
 
-      Perto após longe, Cristo após eu,
-      Vida após tumba, terra após Céu,
-      Glória, paz, vida, fé, trono e luz
-      Tudo isso eu tenho, crendo em Jesus.
+      [Eb]Perto após longe, [Cm]Cristo após [Fm]eu,
+      [Bb]Vida após tumba, terra após [Eb]Céu,
+      [Eb]Glória, paz, vida, fé, trono e luz
+      [Ab]Tudo isso eu [Eb]tenho, [Bb]crendo em Je[Eb]sus.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 271
 titulo: Substituição
 versoes:
-  - chordpro: |-
-      Todo o meu tão vil pecado
-      Lanço, Cristo, sobre ti;
-      Ó Cordeiro imaculado,
-      Padeceste tu por mim!
+  - tom: A
+    chordpro: |-
+      [A]Todo [E7]o [A]meu tão [Bm]vil [F#]pe - [Bm]cado,
+      [E7]Lanço, [A]Cristo, [E7]sobre [A]ti;
+      [A]Ó [E7]Cor-[A]deiro i[Bm]ma - [F#]cu - [Bm]lado,
+      [A/C#]Pa - [D]de-[A/E]ces - [Bm/D]te [A/E]tu [E]por [A]mim!
 
-      Sou indigno, estou manchado,
-      Venho, pois, Jesus, a ti;
-      O teu sangue derramado
-      Pode bem lavar-me a mim.
+      [A]Sou [E7]in-[A]digno, es[Bm]tou [F#]man-[Bm]chado,
+      [E7]Venho, [A]pois, Je[E7]sus, a [A]ti;
+      [A]O [E7]teu [A]sangue [Bm]der-[F#]ra - [Bm]mado,
+      [A/C#]Po - [D]de [A/E]bem [Bm/D]la - [A/E]var-me [E]a [A]mim.
 
-      Pobre e já desesperado,
-      Ó Jesus, confio em ti;
-      Só por ti abençoado,
-      Tudo encontro para mim.
+      [A]Pobre [E7]e [A]já de[Bm]ses-[F#]pe - [Bm]rado,
+      [E7]O Je[A]sus, con[E7]fio em [A]ti;
+      [A]Só [E7]por [A]ti a[Bm]ben-[F#]ço - [Bm]ado,
+      [A/C#]Tudo [D]en-[A/E]con - [Bm/D]tro [A/E]pa - [E]ra [A]mim
 
-      Triste estou, mui carregado,
-      Quero descansar em ti;
-      Deste modo aliviado,
-      Me consolas tu a mim.
+      [A]Triste [E7]es-[A]tou, mui [Bm]car - [F#]re - [Bm]gado,
+      [E7]Quero [A]descan[E7]sar em [A]ti;
+      [A]Des-[E7]te [A]modo a[Bm]li - [F#]vi - [Bm]ado,
+      [A/C#]Me [D]con - [A/E]so - [Bm/D]las [A/E]tu [E]a [A]mim.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

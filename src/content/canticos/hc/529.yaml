@@ -1,12 +1,14 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 529
 titulo: Em Sua Graça
 versoes:
-  - chordpro: |-
-      Em sua graça, seu rico amor.
-      Veio do Céu a Belém meu Senhor.
-      Que maravilha! Meu Salvador
-      Por mim na cruz morreu!
+  - tom: Ab
+    chordpro: |-
+      [Ab]Em sua graça, [Eb]seu rico amor.
+      [Ab]Veio do [Db]Céu a Be[Eb]lém meu Se[Ab]nhor.
+      [Ab]Que maravilha! [Eb]Meu Salvador
+      [Ab]Por mim na [Db]cruz [Eb]mor[Ab]reu!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

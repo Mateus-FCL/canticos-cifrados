@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 123
 titulo: Cristo Voltará
 versoes:
-  - chordpro: |-
-      Um dia, Cristo voltará;
-      Ao ascender, o prometeu;
+  - tom: Ab
+    chordpro: |-
+      Um [Ab]dia, [Db]Cristo volta[Ab]rá;
+      Ao [Eb]ascender, o prometeu;
       Do modo que subiu virá;
       Há de ver o Rei Jesus, o povo Seu.
 
       {soc: Coro}
-      Mui breve sim, Jesus virá,
-      Alegre O verá Seu povo;
-      Velando, todos devem sempre estar,
-      A fim de vê-Lo voltar.
+      Mui [Db]breve sim, Je[Ab]sus virá,
+      A[Eb]legre O verá Seu [Ab]povo;
+      Ve[Db]lando, todos [Ab]devem sempre estar,
+      A [Eb]fim de vê-Lo vol[Ab]tar.
       {eoc}
 
-      Os mensageiros do Senhor,
-      Afirmam que Jesus virá;
-      E o poder Consolador
-      As fiéis promessas nos revelará.
+      Os [Ab]mensa[Db]geiros do Se[Ab]nhor,
+      A[Eb]firmam que Jesus virá;
+      [Ab]E o po[Db]der Consola[Ab]dor
+      As [Db]fiéis promessas [Eb]nos revela[Ab]rá.
 
       {soc: Coro}
-      Mui breve sim, Jesus virá,
-      Alegre O verá Seu povo;
-      Velando, todos devem sempre estar,
-      A fim de vê-Lo voltar.
+      Mui [Db]breve sim, Je[Ab]sus virá,
+      A[Eb]legre O verá Seu [Ab]povo;
+      Ve[Db]lando, todos [Ab]devem sempre estar,
+      A [Eb]fim de vê-Lo vol[Ab]tar.
       {eoc}
 
-      Oh! gozo sem comparação
-      No dia do meu Salvador,
-      Com a mui grande multidão,
-      Subiremos ao encontro do Senhor.
+      Oh! [Ab]gozo [Db]sem compara[Ab]ção
+      No [Eb]dia do meu Salvador,
+      Com [Ab]a mui [Db]grande multi[Ab]dão,
+      Subi[Db]remos ao en[Eb]contro do Se[Ab]nhor.
 
       {soc: Coro}
-      Mui breve sim, Jesus virá,
-      Alegre O verá Seu povo;
-      Velando, todos devem sempre estar,
-      A fim de vê-Lo voltar.
+      Mui [Db]breve sim, Je[Ab]sus virá,
+      A[Eb]legre O verá Seu [Ab]povo;
+      Ve[Db]lando, todos [Ab]devem sempre estar,
+      A [Eb]fim de vê-Lo vol[Ab]tar.
       {eoc}
 
-      Bem-vindo sejas, meu Senhor,
-      Em Tua gloriosa luz;
-      E nossa fá terá valor;
-      Nós dizemos: “Ora, vem Senhor Jesus”.
+      Bem-[Ab]vindo [Db]sejas, meu Se[Ab]nhor,
+      Em [Eb]Tua gloriosa luz;
+      E [Ab]nos[Db]sa fá terá va[Ab]lor;
+      Nós di[Db]zemos: “Ora, [Eb]vem Senhor Je[Ab]sus”.
 
       {soc: Coro}
-      Mui breve sim, Jesus virá,
-      Alegre O verá Seu povo;
-      Velando, todos devem sempre estar,
-      A fim de vê-Lo voltar.
+      Mui [Db]breve sim, Je[Ab]sus virá,
+      A[Eb]legre O verá Seu [Ab]povo;
+      Ve[Db]lando, todos [Ab]devem sempre estar,
+      A [Eb]fim de vê-Lo vol[Ab]tar.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

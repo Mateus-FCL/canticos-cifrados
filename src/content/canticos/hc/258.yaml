@@ -1,59 +1,61 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 258
 titulo: Na Rocha Eterna Firmado
 versoes:
-  - chordpro: |-
-      Uma Salvador meigo é Cristo Jesus,
-      Pois ele minh'alma salvou;
-      Também meus pecados tomou sobre si,
-      Na cruz quando me resgatou.
+  - tom: D
+    chordpro: |-
+      Uma [D]Salvador meigo é [G]Cristo Je[D]sus,
+      [D]Pois ele minh'alma sal[A]vou;
+      Tam[D]bém meus pecados [G]tomou sobre si,
+      Na [A]cruz quando me resga[D]tou.
 
       {soc: Coro}
-      Na rocha eterna firmado estou eu,
-      E tenho a salvação;
-      Me esconde Jesus Cristo no manto Seus,
-      Velando-me com Sua mão.
-      Velando-me com sua mão.
+      Na [A]rocha eterna fir[D]mado estou eu,
+      E [A]tenho a salva[D]ção;
+      Me es[D]conde Jesus Cristo [G]no manto Seus,
+      Ve[A]lando-me com Sua [D]mão.
+      Ve[A]lando-me com sua [D]mão.
       {eoc}
 
-      As bênçãos do Céu desfrutando eu estou,
-      Em Cristo, o Filho de Deus;
-      Alegre eu vivo e ando na luz,
-      Prossigo na senda do Céu.
+      As [D]bênçãos do Céu desfru[G]tando eu es[D]tou,
+      Em [D]Cristo, o Filho de [A]Deus;
+      A[D]legre eu vivo e [G]ando na luz,
+      Pros[A]sigo na senda do [D]Céu.
 
       {soc: Coro}
-      Na rocha eterna firmado estou eu,
-      E tenho a salvação;
-      Me esconde Jesus Cristo no manto Seus,
-      Velando-me com Sua mão.
-      Velando-me com sua mão.
+      Na [A]rocha eterna fir[D]mado estou eu,
+      E [A]tenho a salva[D]ção;
+      Me es[D]conde Jesus Cristo [G]no manto Seus,
+      Ve[A]lando-me com Sua [D]mão.
+      Ve[A]lando-me com sua [D]mão.
       {eoc}
 
-      As cargas que eu tive Jesus as tomou,
-      Agora liberto estou;
-      A graça me basta que Cristo me deu,
-      Assim para o céu presto eu vou.
+      As [D]cargas que eu tive Je[G]sus as to[D]mou,
+      A[D]gora liberto es[A]tou;
+      A [D]graça me basta que [G]Cristo me deu,
+      As[A]sim para o céu presto eu [D]vou.
 
       {soc: Coro}
-      Na rocha eterna firmado estou eu,
-      E tenho a salvação;
-      Me esconde Jesus Cristo no manto Seus,
-      Velando-me com Sua mão.
-      Velando-me com sua mão.
+      Na [A]rocha eterna fir[D]mado estou eu,
+      E [A]tenho a salva[D]ção;
+      Me es[D]conde Jesus Cristo [G]no manto Seus,
+      Ve[A]lando-me com Sua [D]mão.
+      Ve[A]lando-me com sua [D]mão.
       {eoc}
 
-      Findando a lida etão O verei,
-      com anjos e santos no Céu;
-      E hinos de glória eu entoarei,
-      Aquele que por mim morreu.
+      Fin[D]dando a lida e[G]tão O ve[D]rei,
+      com [D]anjos e santos no [A]Céu;
+      E [D]hinos de glória eu [G]entoarei,
+      A[A]quele que por mim mor[D]reu.
 
       {soc: Coro}
-      Na rocha eterna firmado estou eu,
-      E tenho a salvação;
-      Me esconde Jesus Cristo no manto Seus,
-      Velando-me com Sua mão.
-      Velando-me com sua mão.
+      Na [A]rocha eterna fir[D]mado estou eu,
+      E [A]tenho a salva[D]ção;
+      Me es[D]conde Jesus Cristo [G]no manto Seus,
+      Ve[A]lando-me com Sua [D]mão.
+      Ve[A]lando-me com sua [D]mão.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

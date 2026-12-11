@@ -1,27 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 216
 titulo: Descanso em Jesus
 versoes:
-  - chordpro: |-
-      "Vem, vem a mim, se cansado estás",
-      Diz o Filho do santo Deus;
-      "Com fé vem a mim e desfrutarás
-      O descanso que dou aos meus."
+  - tom: G
+    chordpro: |-
+      “[G]Vem, vem a mim, se can[C]sado [D7]es-[G]tás,”
+      [G/B]Diz [C]o [G]Fi-lho do [D7]san-[A7]to [D7]Deus;
+      “Com [G]fé vem a mim e des[C]fru-[D7]ta-[G]rás
+      [C]O des[G/D]canso que [D7]dou aos [G]meus.” [G7]
 
-      Deus o proclama, Cristo te chama:
-      "Vem, pecador, vem a mim!"
-      A voz te fala com terno amor:
-      "Com fé hoje vem amim!"
+      {soc: Coro}
+      [C]Deus o proclama, [G]Cristo te chama:
+      “[D]Vem peca[A7]dor, vem a [D7]mim!”
+      A [G]voz te [D]fala com [Em]terno [B7]a-[C]mor:
+      “[C#°]Com [G/D]fé hoje [C/D]vem [D7]a [G]Mim!”
+      {eoc}
 
-      "Vem, vem a mim", diz o Salvador
-      Ao pior que no mundo houver;
-      A graça de Deus chama o pecador
-      Para pleno perdão obter.
+      “[G]Vem, vem a mim,” diz o [C]Sal-[D7]va-[G]dor
+      [G/B]Ao [C]pior [G]que no [D7]mundo [A7]hou-[D7]ver;
+      A [G]graça de Deus chama o [C]pe-[D7]ca-[G]dor
+      [C]Para [G/D]pleno per[D7]dão ob[G]ter. [G7]
 
-      Não nos podemos jamais gabar
-      De fazer nossa paz com Deus;
-      Jesus essa paz veio consumar
-      Sobre a cruz a favor dos seus.
+      [G]Não nos podemos ja[C]mais [D7]ga-[G]bar
+      [G/B]De [C]fazer [G]nossa [D7]paz [A7]com [D7]Deus;
+      Je[G]sus essa paz veio [C]con-[D7]su-[G]mar
+      [C]Sobre a [G/D]cruz a fa[D7]vor dos [G]seus. [G7]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

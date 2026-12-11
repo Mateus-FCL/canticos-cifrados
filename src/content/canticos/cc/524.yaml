@@ -1,27 +1,23 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 524
 titulo: Jóias Preciosas
 versoes:
-  - chordpro: |-
-      Eis que Cristo vem à terra,
-      Buscar suas jóias,
-      Suas jóias mui preciosas,
-      De muito valor.
+  - tom: E
+    chordpro: |-
+      [E]Eis que Cristo [A/B]vem à [E]terra, Bus[B7/4]car [B7]suas [E]jóias,
+      Suas [E]jóias [A/B]mui preci[E]osas, De [B7/4]muito [B7]va-[E]lor.
 
-      Como estrelas da aurora,
-      Brilhando na fronte
-      De Jesus, lá na glória,
-      Adorno serão.
+      {soc: Coro}
+      [E/G#]Como es[A]trelas da au[E]rora, Bri[A/C#]lhando [B/D#]na [E]fronte
+      [E/G#]De Je[A]sus, lá na [E]glória, A-[A]dor[E]no se-[B7]rão. [E]
+      {eoc}
 
-      Vem buscá-las, vai levá-las
-      Ao reino celeste,
-      Suas jóias resplendentes,
-      De muito valor.
+      Vem bus[E]cá-las, [A/B]vai le[E]vá-las, Ao [B7/4]reino [B7]ce-[E]leste,
+      Suas [E]jóias [A/B]resplen[E]dentes, De [B7/4]muito [B7]va-[E]lor.
 
-      Os meninos e as meninas
-      Que servem a Cristo
-      São-lhe jóias, ricas jóias,
-      De muito valor.
+      Os me[E]ninos e [A/B]as me[E]ninas, Que [B7/4]servem a [B7]Cris[E]to
+      São-lhe [E]jóias, [A/B]ricas [E]jóias, De [B7/4]muito [B7]va-[E]lor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

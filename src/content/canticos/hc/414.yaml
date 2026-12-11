@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 414
 titulo: Tem Compaixão do Pecador
 versoes:
-  - chordpro: |-
-      Ó Salvador, ó Pai de amor?
-      Tem compaixão do pecador;
-      Sem ser em Ti não achará
-      A salvação, que Tu nos dás.
+  - tom: Bb
+    chordpro: |-
+      Ó Salva[Bb]dor, ó Pai de amor?
+      Tem compai[F]xão do peca[Bb]dor;
+      Sem ser em [Bb]Ti não acha[Eb]rá
+      A salva[F]ção, que [C]Tu [F]nos [Bb]dás.
 
       {soc: Coro}
-      Tem compaixão, ó Salvador,
-      Tem compaixão do pecador!
-      Ó vem lavar seu coração,
-      Ó vem lhe dar a salvação!
+      Tem compai[F]xão, ó Salva[Bb]dor,
+      Tem compai[C]xão do peca[F]dor!
+      Ó vem la[Bb]var seu cora[Eb]ção,
+      Ó vem lhe [F]dar a [C]sal[F]va[Bb]ção!
       {eoc}
 
-      Sem ser em Ti não há perdão
-      Pra o pecador, nem salvação;
-      Só mesmo em Ti o pecador
-      Encontrará um Salvador.
+      Sem ser em [Bb]Ti não há perdão
+      Pra o peca[F]dor, nem salva[Bb]ção;
+      Só mesmo [Bb]em Ti o peca[Eb]dor
+      Encontra[F]rá um [C]Sal[F]va[Bb]dor.
 
       {soc: Coro}
-      Tem compaixão, ó Salvador,
-      Tem compaixão do pecador!
-      Ó vem lavar seu coração,
-      Ó vem lhe dar a salvação!
+      Tem compai[F]xão, ó Salva[Bb]dor,
+      Tem compai[C]xão do peca[F]dor!
+      Ó vem la[Bb]var seu cora[Eb]ção,
+      Ó vem lhe [F]dar a [C]sal[F]va[Bb]ção!
       {eoc}
 
-      Ó Rei doa reis, tem compaixão
-      Do pecador na perdição
-      Seu coração, ó vem lavar
-      No sangue Teu purificar.
+      Ó Rei doa [Bb]reis, tem compaixão
+      Do peca[F]dor na perdi[Bb]ção
+      Seu cora[Bb]ção, ó vem la[Eb]var
+      No sangue [F]Teu puri[C][F]fi[Bb]car.
 
       {soc: Coro}
-      Tem compaixão, ó Salvador,
-      Tem compaixão do pecador!
-      Ó vem lavar seu coração,
-      Ó vem lhe dar a salvação!
+      Tem compai[F]xão, ó Salva[Bb]dor,
+      Tem compai[C]xão do peca[F]dor!
+      Ó vem la[Bb]var seu cora[Eb]ção,
+      Ó vem lhe [F]dar a [C]sal[F]va[Bb]ção!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

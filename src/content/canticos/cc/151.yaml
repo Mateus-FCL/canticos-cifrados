@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 151
 titulo: Comunhão
 versoes:
-  - chordpro: |-
-      Quão preciosas são as horas
-      Na presença de Jesus,
-      Comunhão mui deliciosa
-      De minha alma com a luz!
-      Os cuidados deste mundo
-      Não me poderão mover,
-      Pois é Ele meu abrigo
-      Quando o tentador vier (bis)
+  - tom: G
+    chordpro: |-
+      [G]Quão preciosas são as [C7M]horas,
+      Na pre[D/C]sença de Je[G/B]sus,
+      Comu[B7]nhão mui de[B/D#]lici-[Em]osa,
+      [Em/D]De mi[Em/C#]nha alma com a [C/D]luz! [D]
+      Os cui[D]dados [D/C] deste [G/B]mundo,
+      Não me po[B7]derão [B7/4]mo[B7]ver,
+      Pois é [G]Ele [G/F]meu a[C/E]brigo, Quando o [Bb/D]tentador vi[Eb]er.
+      Quando o [G/D]tenta[C/D]dor vi[G]er.
 
-      Ao sentir-me rodeado
-      De cuidados terreais,
-      Irritado, enfraquecido,
-      Em hesitações fatais,
-      A Jesus eu me dirijo,
-      Nesses tempos de aflição;
-      As palavras que Ele fala
-      Trazem-me consolação. (bis)
+      [G]Ao sentir-me rode[C7M]ado,
+      De cui[D/C]dados terre[G/B]ais,
+      Irri[B7]tado, enfra[B/D#]queci[Em]do,
+      [Em/D]Em [Em/C#]hesitações fa[C/D]tais, [D]
+      A Je[D]sus eu [D/C]me di[G/B]rijo,
+      Nesses [B7]tempos de a[B7/4]fli[B7]ção;
+      As pa[G]lavras [G/F]que Ele [C/E]fala, Trazem-[Bb/D]me conso[Eb]lação.
+      Trazem-[G/D]me con[C/D]sola[G]ção.
 
-      Se confesso meus temores,
-      toda a minha imperfeição,
-      Ele escuta com paciência
-      Essa triste confissão;
-      Com ternura repreende
-      O pecado e todo o mal;
-      Ele é sempre meu amigo,
-      O melhor e mais leal. (bis)
+      [G]Se confesso meus te[C7M]mores,
+      Toda a [D/C]minha perfei[G/B]ção,
+      Ele es[B7]cuta [B/D#]com paci[Em]ência,
+      [Em/D]Essa [Em/C#]triste confis[C/D]são; [D]
+      Com [D]ternura [D/C]repre[G/B]ende,
+      O pe[B7]cado e [B7/4]todo o [B7]mal;
+      Ele é [G]sempre [G/F]meu a[C/E]migo, O mel[Bb/D]hor e mais le[Eb]al.
+      O mel[G/D]hor e [C/D]mais le[G]al.
 
-      Se quereis saber quão doce
-      É com Deus ter comunhão,
-      Podereis, então, prová-lo,
-      E tereis compensação.
-      Procurai estar sozinhos
-      Em conversa com Jesus,
-      E tereis, na vossa vida,
-      Paz perfeita, graça e luz.
+      [G]Se quereis saber quão [C7M]doce,
+      É com [D/C]Deus ter comu[G/B]nhão
+      Pode[B7]reis, en[B/D#]tão, pro[Em]vá-lo,
+      [Em/D]E [Em/C#]tereis compensa[C/D]ção [D]
+      Pro[D]curai [D/C]estar so[G/B]zinhos,
+      Em con[B7]versa [B7/4]com Je[B7]sus
+      E te[G]reis na [G/F]vossa [C/E]vida, Paz per[Bb/D]feita, graça e [Eb]luz.
+      Paz per[G/D]feita, [C/D]graça e [G]luz.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

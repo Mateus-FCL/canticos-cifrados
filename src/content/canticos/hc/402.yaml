@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 402
 titulo: Ao Gólgota
 versoes:
-  - chordpro: |-
-      Ao Gólgota ascende alma minha,
-      Contempla ali teu Senhor,
-      Também a agonia que tinha,
-      Sofrendo por ti com amor;
-      Não vês uma rubra torrente
-      Cobrindo a terra de horror?
-      E o sangue de Cristo inocente
-      Vertido por mim, pecador.
+  - tom: Eb
+    chordpro: |-
+      Ao [Eb]Gólgota as[Fm]cende alma [Eb]minha,
+      Con[Bb]templa ali teu Se[Eb]nhor,
+      Tam[Eb]bém a ago[Fm]nia que [Eb]tinha,
+      So[Bb]frendo por ti com a[Eb]mor;
+      Não [Ab]vês uma rubra tor[Eb]rente
+      Co[Bb]brindo a terra de hor[Eb]ror?
+      E o [Ab]sangue de Cristo ino[Eb]cente
+      Ver[Bb]tido por mim, peca[Eb]dor.
 
-      Minh'alma, te lava contente
-      No sangue do teu Redentor!
-      É Cristo a senda somente.
-      Que leva ao repouso de amor;
-      Jubila no onipotente
-      Por toda a Sua mercê,
-      Também pelo dom excelente
-      De Cristo em todo o que crê!
+      Mi[Eb]nh'alma, te [Fm]lava con[Eb]tente
+      No [Bb]sangue do teu Reden[Eb]tor!
+      É [Eb]Cristo a [Fm]senda so[Eb]mente.
+      Que [Bb]leva ao repouso de a[Eb]mor;
+      Ju[Ab]bila no onipo[Eb]tente
+      Por [Bb]toda a Sua mer[Eb]cê,
+      Tam[Ab]bém pelo dom exce[Eb]lente
+      De [Bb]Cristo em todo o que [Eb]crê!
 
-      Minh’alma, ó sobe p'ra o alto!
-      Ali ouvirás o falar
-      D'Aquele a quem eu exalto;
-      Não sabes que vê teu penar?
-      Na graça divina medita,
-      Que tens em Jesus, teu Senhor;
-      Recebe a glória bendita
-      Orando a Deus, com fervor!
+      Mi[Eb]nh’alma, ó [Fm]sobe p'ra o [Eb]alto!
+      A[Bb]li ouvirás o fa[Eb]lar
+      D'A[Eb]quele a [Fm]quem eu e[Eb]xalto;
+      Não [Bb]sabes que vê teu pe[Eb]nar?
+      Na [Ab]graça divina me[Eb]dita,
+      Que [Bb]tens em Jesus, teu Se[Eb]nhor;
+      Re[Ab]cebe a glória ben[Eb]dita
+      O[Bb]rando a Deus, com fer[Eb]vor!
 
-      Hosanas ao onisciente!
-      Jesus veio aqui pra salvar
-      Minh'alma da "velha serpente”
-      Que anda no mundo a tentar;
-      Hosanas a Deus entoemos
-      Por Sua Palavra de amor;
-      Hosanas e glória rendemos,
-      A Cristo Jesus, o Senhor.
+      Ho[Eb]sanas ao [Fm]onis[Eb]ciente!
+      Je[Bb]sus veio aqui pra sal[Eb]var
+      Mi[Eb]nh'alma [Fm]da "velha ser[Eb]pente”
+      Que [Bb]anda no mundo a ten[Eb]tar;
+      Ho[Ab]sanas a Deus en[Eb]toemos
+      Por [Bb]Sua Palavra de a[Eb]mor;
+      Ho[Ab]sanas e glória ren[Eb]demos,
+      A [Bb]Cristo Jesus, o Se[Eb]nhor.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

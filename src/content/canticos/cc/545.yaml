@@ -1,27 +1,32 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 545
 titulo: Vamos à Escola
 versoes:
-  - chordpro: |-
-      Vamos, jovens alunos, à escola,
-      A Palavra de Deus estudar,
-      Boas-novas ouvirmos de Cristo,
-      E favores reais alcançar.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Vamos, jo[Eb]vens [Bb]alunos, à es[F4]co-[F]la,
+      A Pa[F]lavra de [F/A]Deus estu[Bb]dar,
+      [Bb/D]Boas [Eb]novas ou[E°]virmos de [Bb/F]Cristo,
+      E fa[F4]vores re[F]ais alcan[Bb]çar.
 
-      Oh, vem, sim, vem à escola comigo
-      Ouvir boas-novas dos céus;
-      Boas coisas ali aprendemos
-      Da bendita Palavra de Deus.
+      {soc: Coro}
+      [F7]Oh! [Bb]vem, vem, vem, vem Sim,
+      [Eb]Vem à es[Bb]cola co[Gm]mi-[F]go,
+      [Eb/F]Ouvir boas [F]novas dos [Bb]céus;
+      [Bb/D]Boas [Eb]coisas a[E°]li apren[Bb/F]demos
+      [F4]Da ben[F]dita Palavra de [Bb]Deus. [Eb/F]
+      {eoc}
 
-      Vamos, jovens alunos, à escola,
-      Pois queremos louvar ao Senhor,
-      Seus conselhos ouvir com respeito,
-      Que se ensinam ali com amor.
+      Vamos, [Bb]jo - [Eb]vens a[Bb]lunos, à es[F4]co-[F]la,
+      Pois que[F]remos lou[F/A]var ao Se[Bb]nhor,
+      [Bb/D]Seus con[Eb]selhos ou[E°]vir com res[Bb/F]peito
+      [F4]Que se en[F]sinam ali com a[Bb]mor.
 
-      Ó Jesus, sê presente na escola,
-      Inspirando-nos santo poder,
-      E que sempre, do estudo aqui feito,
-      Muito fruto possamos colher.
+      Ó Je[Bb]sus, [Eb]sê pre[Bb]sente na es[F4]co-[F]la,
+      Inspi[F]rando-nos [F/A]santo po[Bb]der,
+      [Bb/D]E que [Eb]sempre do es[E°]tudo aqui [Bb/F]feito
+      [F4]Muito [F]fruto possamos co[Bb]lher.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,37 +1,33 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 388
 titulo: O Homem Feliz
 versoes:
-  - chordpro: |-
-      Feliz é o homem que não vai
-      Conforme os ímpios vão,
-      Nem com os pecadores tem
-      Alguma comunhão. (bis)
+  - tom: A
+    chordpro: |-
+      Fe[A]liz é o [E7]homem [A]que [E7]não [F#m]vai, Con[D]forme os ímpios [A]vão,
+      Nem [A]com os [E7]peca[A]do-[E7]res [A]tem, [A/C#]Al - [D]guma [E7]comu[A]nhão,
+      [A/C#]Algu - [D7+]ma [E7]comu[A]nhão.
 
-      Porém na lei, na santa lei
-      De Deus se alegra bem;
-      E posto sempre o coração
-      Na lei divina tem. (bis)
+      Po[A]rém na [E7]lei, na [A]san - [E7]ta [F#m]lei, De [D]Deus se alegra [A]bem,
+      E [A]posto [E7]sempre [A]o [E7]co - [A]ra - [A/C#]ção, [D]Na lei [E7]divina [A]tem.
+      [A/C#]Na [D7+]lei [E7]di - vina [A]tem.
 
-      Tal homem florescendo vai
-      Qual plantação que está
-      Ao pé de um rio, e fruto bom
-      Em tempo próprio dá. (bis)
+      Tal [A]momento [E7]flores[A]cen-[E7]do [F#m]vai, Qual [D]plantação que es[A]tá
+      Ao [A]pé de um [E7]rio, e [A]fru - [E7]to [A]bom, [A/C#]Em [D]tempo [E7]próprio [A]dá,
+      [A/C#]Em [D7+]tempo [E7]próprio [A]dá.
 
-      Jamais a sua folha cai,
-      Nem murcha vem a ser,
-      E bem maduro se fará
-      O fruto que ele der. (bis)
+      Ja[A]mais a [E7]sua [A]fo - [E7]lha [F#m]cai, Nem [D]murcha vem a [A]ser,
+      E [A]bem ma[E7]duro [A]se [E7]fa - [A]rá, [A/C#]O [D]fruto que [E7]ele [A]der,
+      [A/C#]O [D7+]fruto que [E7]ele [A]der.
 
-      Os ímpios não serão assim;
-      Jamais felizes são;
-      Porém parecem com o pó
-      Que os ventos levarão. (bis)
+      Os [A]ímpios [E7]não se[A]rão [E7]as - [F#m]sim, Ja[D]mais felizes [A]são;
+      Po[A]rém pa[E7]recem [A]com [E7]o [A]pó, [A/C#]Que os [D]ventos [E7]leva[A]rão,
+      [A/C#]Que os [D7+]ventos [E7]leva[A]rão.
 
-      No juízo não subsistirão,
-      No dia do Senhor;
-      Dos justos longe ficarão,
-      Curtindo eterna dor. (bis)
+      No [A]juízo [E7]não sub[A]sis - [E7]ti - [F#m]rão, No [D]dia do Se[A]nhor;
+      Dos [A]justos [E7]longe [A]fi - [E7]ca - [A]rão, [A/C#]Cur-[D]tindo [E7]eterna [A]dor,
+      [A/C#]Cur - [D7+]tindo e[E7]terna [A]dor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

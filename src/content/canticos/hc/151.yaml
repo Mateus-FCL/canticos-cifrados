@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 151
 titulo: Fala Jesus Querido
 versoes:
-  - chordpro: |-
-      Fala, Jesus querido; fala-me, hoje sim!
-      Fala com Tua bondade; fica ao pé de mim;
-      Meu coração aberto 'stá p'ra Tua voz ouvir;
-      Enche-me de louvores e gozo p’ra Te servir.
+  - tom: Eb
+    chordpro: |-
+      [Eb]Fala, Jesus que[Fm]rido; [Bb]fala-me, hoje [Eb]sim!
+      [Eb]Fala com Tua bon[Ab]dade; [Bb]fica ao pé de [Eb]mim;
+      [Eb]Meu coração a[Fm]berto '[Bb]stá p'ra Tua voz ou[Eb]vir;
+      [Eb]Enche-me de louvo[Ab]res [Bb]e gozo p’ra Te ser[Eb]vir.
 
       {soc: Coro}
-      Fala-me suavemente! Fala, com muito amor!
-      Vencedor para sempre, livre te hei de por,
-      Fala-me cada dia, sempre em terno tom;
-      Ouvir Tua voz eu quero e neste mesmo som.
+      [Eb]Fala-me suave[Fm]mente! [Bb]Fala, com muito a[Eb]mor!
+      [Eb]Vencedor [C]para [Fm]sempre, [Bb]livre te hei de [Eb]por,
+      [Eb]Fala-me cada [Fm]dia, [Bb]sempre em terno [Eb]tom;
+      [Eb]Ouvir Tua [C]voz eu [Fm]que[Bb]ro e neste mesmo [Eb]som.
       {eoc}
 
-      Para teus filhos fala, e, no caminho bom,
-      Pela bondade os guia a pedir o santo dom;
-      Quererão consagrar-se para suas vidas dar.
-      Obedecendo a Cristo e com fervor O amar.
+      [Eb]Para teus filhos [Fm]fa[Bb]la, e, no caminho [Eb]bom,
+      [Eb]Pela bondade os [Ab]guia a [Bb]pedir o santo [Eb]dom;
+      [Eb]Quererão consa[Fm]grar-se [Bb]para suas vidas [Eb]dar.
+      [Eb]Obedecendo a [Ab]Cris[Bb]to e com fervor O a[Eb]mar.
 
       {soc: Coro}
-      Fala-me suavemente! Fala, com muito amor!
-      Vencedor para sempre, livre te hei de por,
-      Fala-me cada dia, sempre em terno tom;
-      Ouvir Tua voz eu quero e neste mesmo som.
+      [Eb]Fala-me suave[Fm]mente! [Bb]Fala, com muito a[Eb]mor!
+      [Eb]Vencedor [C]para [Fm]sempre, [Bb]livre te hei de [Eb]por,
+      [Eb]Fala-me cada [Fm]dia, [Bb]sempre em terno [Eb]tom;
+      [Eb]Ouvir Tua [C]voz eu [Fm]que[Bb]ro e neste mesmo [Eb]som.
       {eoc}
 
-      Como no tempo antigo, Tu revelaste a lei,
-      Mostra-me Tua vontade, e à Tua santa grei;
+      [Eb]Como no tempo an[Fm]tigo, [Bb]Tu revelaste [Eb]a lei,
+      [Eb]Mostra-me Tua von[Ab]ta[Bb]de, e à Tua santa [Eb]grei;
       Deixa-me gloriar-Te, quero a Ti louvar,
       Cantar alegremente e sempre Te honrar.
 
       {soc: Coro}
-      Fala-me suavemente! Fala, com muito amor!
-      Vencedor para sempre, livre te hei de por,
-      Fala-me cada dia, sempre em terno tom;
-      Ouvir Tua voz eu quero e neste mesmo som.
+      [Eb]Fala-me suave[Fm]mente! [Bb]Fala, com muito a[Eb]mor!
+      [Eb]Vencedor [C]para [Fm]sempre, [Bb]livre te hei de [Eb]por,
+      [Eb]Fala-me cada [Fm]dia, [Bb]sempre em terno [Eb]tom;
+      [Eb]Ouvir Tua [C]voz eu [Fm]que[Bb]ro e neste mesmo [Eb]som.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

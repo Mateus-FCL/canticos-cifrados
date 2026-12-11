@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 88
 titulo: Revela a Nós Senhor
 versoes:
-  - chordpro: |-
-      Jesus, meu Rei, Mestre e Senhor,
-      O Teu amor revela a mim,
-      Enquanto eu aqui viver,
-      Até eu ver da vida o fim.
+  - tom: Eb
+    chordpro: |-
+      Jesus, meu [Eb]Rei, Mestre e Senhor,
+      O Teu a[Bb]mor revela a [Eb]mim,
+      Enquanto [Eb]eu aqui viver,
+      Até eu [Bb]ver da vida o [Eb]fim.
 
       {soc: Coro}
-      Revela a nós, Senhor Jesus, meu Salvador,
-      As maravilhas mil do Teu divino amor;
-      E com veraz louvor, fervente gratidão;
-      Eleva a TI, Jesus Senhor, o nosso coração.
+      Re[Eb]vela a nós, Senhor Jesus, meu Salva[Bb]dor,
+      As maravilhas [Bb]mil do Teu divino a[Eb]mor;
+      E [Eb]com veraz louvor, fervente grati[Ab]dão;
+      E[Eb]leva a TI, Je[Bb]sus Senhor, o nosso cora[Eb]ção.
       {eoc}
 
-      As bênçãos mil do Teu amor,
-      Qual esplendor me cercarão;
-      O Teu olhar será, Jesus,
-      A grata luz do coração.
+      As bênçãos [Eb]mil do Teu amor,
+      Qual esplen[Bb]dor me cerca[Eb]rão;
+      O Teu o[Eb]lhar será, Jesus,
+      A grata [Bb]luz do cora[Eb]ção.
 
       {soc: Coro}
-      Revela a nós, Senhor Jesus, meu Salvador,
-      As maravilhas mil do Teu divino amor;
-      E com veraz louvor, fervente gratidão;
-      Eleva a TI, Jesus Senhor, o nosso coração.
+      Re[Eb]vela a nós, Senhor Jesus, meu Salva[Bb]dor,
+      As maravilhas [Bb]mil do Teu divino a[Eb]mor;
+      E [Eb]com veraz louvor, fervente grati[Ab]dão;
+      E[Eb]leva a TI, Je[Bb]sus Senhor, o nosso cora[Eb]ção.
       {eoc}
 
-      Sorrisos Teus verei brilhar,
-      Se não andar no mundo vil:
-      Desfrutarei prazer veraz,
-      Tempo de paz primaveril.
+      Sorrisos [Eb]Teus verei brilhar,
+      Se não an[Bb]dar no mundo [Eb]vil:
+      Desfruta[Eb]rei prazer veraz,
+      Tempo de [Bb]paz primave[Eb]ril.
 
       {soc: Coro}
-      Revela a nós, Senhor Jesus, meu Salvador,
-      As maravilhas mil do Teu divino amor;
-      E com veraz louvor, fervente gratidão;
-      Eleva a TI, Jesus Senhor, o nosso coração.
+      Re[Eb]vela a nós, Senhor Jesus, meu Salva[Bb]dor,
+      As maravilhas [Bb]mil do Teu divino a[Eb]mor;
+      E [Eb]com veraz louvor, fervente grati[Ab]dão;
+      E[Eb]leva a TI, Je[Bb]sus Senhor, o nosso cora[Eb]ção.
       {eoc}
 
-      E, quando for no céu morar,
-      E descansar dos dias meus,
-      Feliz viver receberei
-      De Ti, meu Rei, meu santo Deus!
+      E, quando [Eb]for no céu morar,
+      E descan[Bb]sar dos dias [Eb]meus,
+      Feliz vi[Eb]ver receberei
+      De Ti, meu [Bb]Rei, meu santo [Eb]Deus!
 
       {soc: Coro}
-      Revela a nós, Senhor Jesus, meu Salvador,
-      As maravilhas mil do Teu divino amor;
-      E com veraz louvor, fervente gratidão;
-      Eleva a TI, Jesus Senhor, o nosso coração.
+      Re[Eb]vela a nós, Senhor Jesus, meu Salva[Bb]dor,
+      As maravilhas [Bb]mil do Teu divino a[Eb]mor;
+      E [Eb]com veraz louvor, fervente grati[Ab]dão;
+      E[Eb]leva a TI, Je[Bb]sus Senhor, o nosso cora[Eb]ção.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

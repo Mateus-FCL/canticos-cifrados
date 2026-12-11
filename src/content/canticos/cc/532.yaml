@@ -1,27 +1,21 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 532
 titulo: Ó Meninos, Vinde
 versoes:
-  - chordpro: |-
-      Ó meninos, vinde agora
-      A Jesus, Salvador,
-      O qual vos espera;
-      Quer-vos dar seu amor.
+  - tom: G
+    chordpro: |-
+      [G]Ó meninos, [C/D]vinde a[G]gora, A Je[G/B]sus, [Am7]Sal - [G]va - [D/F#]dor,
+      [Am/G]O [D/F#]qual vos [D#°]es - [Em]pera; [Em/D]Quer-vos [C6]dar [G/D]seu [D]a-[G]mor.
 
-      Vinde todos sem demora,
-      Vinde já sem temer;
-      Jesus vos aceita
-      Com imenso prazer.
+      [C/D]Vinde [G]todos sem [C/D]demora, Vinde [G]já [G/B]sem [Am7]te - [G]mer; [D/F#]
+      [Am/G]Je - [D/F#]sus vos [D#°]a - [Em]ceita, [Em/D]Com i[C6]men - [G/D]so [D]pra-[G]zer.
 
-      Ele chama com ternura:
-      "Vinde todos a mim,
-      Gozar no meu seio
-      Segurança sem fim."
+      [C/D]Ele [G]chama com [C/D]ternura: “Vinde [G]to - [G/B]dos [Am7]a [G]Mim, [D/F#]
+      [Am/G]Go - [D/F#]zar no [D#°]meu [Em]seio, [Em/D]Segu-[C6]ran - [G/D]ça [D]sem [G]fim.”
 
-      Sim, Jesus nós, pequeninos,
-      Pressa temos de vir
-      A teus braços fortes,
-      Teu amor possuir.
+      [C/D]Sim, Je[G]sus, nós [C/D]pequeninos, Pressa[G]te - [G/B]mos [Am7]de [G]vir [D/F#]
+      [Am/G]A [D/F#]teus bra[D#°]ços [Em]fortes, [Em/D]Teu a[C6]mor, [G/D]pos-[D]su-[G]ir.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

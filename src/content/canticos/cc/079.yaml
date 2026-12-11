@@ -1,28 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 79
 titulo: Um Bom Amigo
 pessoas:
   - Jack P.Scholfield (1882- ? )
 versoes:
-  - chordpro: |-
-      Um bom amigo e fiel achei, Jesus meu Salvador
-      Contar aquilo que fez por mim,
-      Eu quero sim e com fervor
+  - tom: A
+    chordpro: |-
+      [A]Um bom a[A5+]mi - [A6]go, e fi[E7]el, a[A]chei: [A/C#]
+      Je[D]sus, meu [Bm]Sal - [Bm/D]va - [A/E]dor; [E7]
+      Con[A]tar [A5+]a - [A6]quilo que [E7]fez por [A]mim, [A/C#]
+      Eu [D]quero, [A/C#]sim, e [B/D#]com fer[E7]vor.
 
-      {c: Coro}
-      Graça real sem fim mostra Jesus por mim
-      Gozo me dá alegria sem par que prazer! prazer!
+      {soc: Coro}
+      [A]Graça re[E7]al, sem fim, Mostra Je[A]sus por mim;
+      [A]Gozo me [A/C#]dá, ale[D]gria sem [Bm]par! Que pra[A/E]zer, [E]pra-[A]zer!
+      {eoc}
 
-      Do mal não deixa de defender, Seguro bem estou
-      Com forte braço com Seu poder,
-      Ampara-me contente vou.
+      Do [A]mal [A5+]não [A6]deixa de [E7]defen[A]der, [A/C#]
+      Se[D]guro [Bm]bem [Bm/D]es - [A/E]tou; [E7]
+      Com [A]for - [A5+]te [A6]braço, com [E7]seu po[A]der, [A/C#]
+      Am[D]para-[A/C#]me; con[B/D#]tente [E7]vou.
 
-      E quando necessitado sou, Eu posso recorrer
-      Ao Seu tesouro celestial,
-      E bênçãos ricas recolher
+      E [A]quan-[A5+]do [A6]necessi[E7]tado [A]sou, [A/C#]
+      Eu [D]posso [Bm]re - [Bm/D]cor - [A/E]rer [E7]
+      Ao [A]seu [A5+]te - [A6]souro celes[E7]ti[A]al, [A/C#]
+      E [D]bênçãos [A/C#]ricas [B/D#]reco[E7]lher.
 
-      Em Cristo todos encontrarão, Amigo sem igual
-      Amigo que lhes concederá, Felicidade perenal
+      Em [A]Cris - [A5+]to [A6]todos en[E7]contra[A]rão [A/C#]
+      A[D]migo [Bm]sem [Bm/D]i - [A/E]gual, [E7]
+      A[A]mi - [A5+]go [A6]que lhes con[E7]cede[A]rá, [A/C#]
+      Feli[D]ci[A/C#]dade [B/D#]pere - [E7]nal.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

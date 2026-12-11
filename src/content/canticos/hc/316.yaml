@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 316
 titulo: Em Busca de Sião
 versoes:
-  - chordpro: |-
-      Saindo do Egito em busca de Sião,
-      Meu Salvador guiou-me com Sua forte mão;
-      Levou-me em vitórias pelo fogo e o mar;
-      Agora, canto a Deus, pela salvação sem par.
+  - tom: C
+    chordpro: |-
+      [C]Saindo do E[G]gito em [C]busca de Sião,
+      Meu [F]Salvador [C]guiou-me com Sua forte [G]mão;
+      Le[C]vou-me em vi[G]tórias [C]pelo fogo e o mar;
+      Ago[F]ra, canto a [C]Deus, pela [G]salvação sem [C]par.
 
       {soc: Coro}
-      Não busquem mais a Mim na escravidão,
-      Ergui a tenda, enfim, na terra de Sião.
-      Não busquem mais a Mim na escravidão,
-      Ergui a tenda, enfim, na terra de Sião.
+      Não [C]busquem [F]mais a [C]Mim na escravidão,
+      Er[F]gui a tenda, en[C]fim, [Am]na terra [D]de [G]Sião.
+      Não [C]busquem [F]mais a [C]Mim na escravidão,
+      Er[F]gui a tenda, en[C]fim, na terra [G]de [C]Sião.
       {eoc}
 
-      Mui perto de Jesus e vendo o galardão,
-      Pra Canaã eu sigo, lá está meu coração;
-      Jesus pra grande herança, há de me levar,
-      A quem deu-me esperança, eu hei de aqui louvar.
+      Mui [C]perto de Je[G]sus e [C]vendo o galardão,
+      Pra Ca[F]naã eu [C]sigo, lá está meu cora[G]ção;
+      Je[C]sus pra grande he[G]rança, [C]há de me levar,
+      A [F]quem deu-me espe[C]rança, eu [G]hei de aqui lou[C]var.
 
       {soc: Coro}
-      Não busquem mais a Mim na escravidão,
-      Ergui a tenda, enfim, na terra de Sião.
-      Não busquem mais a Mim na escravidão,
-      Ergui a tenda, enfim, na terra de Sião.
+      Não [C]busquem [F]mais a [C]Mim na escravidão,
+      Er[F]gui a tenda, en[C]fim, [Am]na terra [D]de [G]Sião.
+      Não [C]busquem [F]mais a [C]Mim na escravidão,
+      Er[F]gui a tenda, en[C]fim, na terra [G]de [C]Sião.
       {eoc}
 
       Andei eu pelos campos, onde fruto achei;
-      Em Hebron, uvas vivas também eu apanhei,
-      Aqui melhor mel, vinho e leite eu encontrei,
-      Pra escravidão do Egito jamais eu voltarei.
+      Em He[F]bron, uvas [C]vivas também eu apa[G]nhei,
+      A[C]qui melhor mel, [G]vi[C]nho e leite eu encontrei,
+      Pra es[F]cravidão do E[C]gito ja[G]mais eu volta[C]rei.
 
       {soc: Coro}
-      Não busquem mais a Mim na escravidão,
-      Ergui a tenda, enfim, na terra de Sião.
-      Não busquem mais a Mim na escravidão,
-      Ergui a tenda, enfim, na terra de Sião.
+      Não [C]busquem [F]mais a [C]Mim na escravidão,
+      Er[F]gui a tenda, en[C]fim, [Am]na terra [D]de [G]Sião.
+      Não [C]busquem [F]mais a [C]Mim na escravidão,
+      Er[F]gui a tenda, en[C]fim, na terra [G]de [C]Sião.
       {eoc}
 
-      As lutas desta vida eu não sinto mais,
-      Pois sempre vou cantando Sua graça, amor e paz;
-      Eu vou marchando para o eterno lar,
+      As [C]lutas desta [G]vida [C]eu não sinto mais,
+      Pois [F]sempre vou can[C]tando Sua graça, amor e [G]paz;
+      Eu [C]vou marchando pa[G]ra [C]o eterno lar,
       E breve, lá no céu - minha pátria - hei de estar.
 
       {soc: Coro}
-      Não busquem mais a Mim na escravidão,
-      Ergui a tenda, enfim, na terra de Sião.
-      Não busquem mais a Mim na escravidão,
-      Ergui a tenda, enfim, na terra de Sião.
+      Não [C]busquem [F]mais a [C]Mim na escravidão,
+      Er[F]gui a tenda, en[C]fim, [Am]na terra [D]de [G]Sião.
+      Não [C]busquem [F]mais a [C]Mim na escravidão,
+      Er[F]gui a tenda, en[C]fim, na terra [G]de [C]Sião.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

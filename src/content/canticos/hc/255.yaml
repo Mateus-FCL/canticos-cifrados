@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 255
 titulo: Meu Redentor
 versoes:
-  - chordpro: |-
-      Na cruz morrendo meu redentor;
-      Minhas maldades todas levou;
-      Se O recebes, tens Seu amor,
-      Pois teus pecados, Jesus perdoou.
+  - tom: C
+    chordpro: |-
+      [C]Na cruz morrendo [F]meu reden[C]tor;
+      Mi[G]nhas maldades todas le[C]vou;
+      [C]Se O recebes, [F]tens Seu amor,
+      [F]Pois teus pe[G]cados, Jesus per[C]doou.
 
       {soc: Coro}
       Quando Deus, o Sangue vir,
-      Que Jesus já verteu,
-      Passará sem te ferir,
-      No Egito assim sucedeu.
+      Que Je[G]sus já ver[C]teu,
+      Passa[C]rá sem te fe[F]rir,
+      No Egi[G]to assim suce[C]deu.
       {eoc}
 
-      Deus quer salvar ao vil malfeitor,
-      como promete, sempre fará
-      NEle confia, ó pecador,
-      E pela fé vida nova terás.
+      [C]Deus quer salvar ao [F]vil malfei[C]tor,
+      [G]como promete, sempre fa[C]rá
+      [C]NEle confia, [F]ó pecador,
+      [F]E pela [G]fé vida nova te[C]rás.
 
       {soc: Coro}
       Quando Deus, o Sangue vir,
-      Que Jesus já verteu,
-      Passará sem te ferir,
-      No Egito assim sucedeu.
+      Que Je[G]sus já ver[C]teu,
+      Passa[C]rá sem te fe[F]rir,
+      No Egi[G]to assim suce[C]deu.
       {eoc}
 
-      Breve se finda a tua luz,
-      E no juízo tu vais entrar;
-      Não te detenhas, vem a Jesus,
-      Que teus pecados deseja apagar.
+      [C]Breve se finda [F]a tua [C]luz,
+      [G]E no juízo tu vais en[C]trar;
+      [C]Não te detenhas, [F]vem a Jesus,
+      [F]Que teus pe[G]cados deseja apa[C]gar.
 
       {soc: Coro}
       Quando Deus, o Sangue vir,
-      Que Jesus já verteu,
-      Passará sem te ferir,
-      No Egito assim sucedeu.
+      Que Je[G]sus já ver[C]teu,
+      Passa[C]rá sem te fe[F]rir,
+      No Egi[G]to assim suce[C]deu.
       {eoc}
 
-      Que maravilha, que grande amor!
-      Se hoje creres, salvo serás!
+      [C]Que maravilha, [F]que grande a[C]mor!
+      [G]Se hoje creres, salvo se[C]rás!
       Cristo te chama, vem pecador,
       E gozo eterno no Céu fruirás.
 
       {soc: Coro}
       Quando Deus, o Sangue vir,
-      Que Jesus já verteu,
-      Passará sem te ferir,
-      No Egito assim sucedeu.
+      Que Je[G]sus já ver[C]teu,
+      Passa[C]rá sem te fe[F]rir,
+      No Egi[G]to assim suce[C]deu.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,27 +1,34 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 333
 titulo: Deus É Sabedor
 versoes:
-  - chordpro: |-
-      Eu sei que Deus é sabedor
-      Do meu sofrer, da minha dor;
-      Mas sei também que o meu penar
-      Em gozo pode transformar.
+  - tom: C
+    chordpro: |-
+      [C]Eu sei que [Am]Deus é [A7]sabe[Dm]dor
+      Do [G7]meu sofrer, da minha [C]dor;
+      Mas [C]sei tam[C/E]bém que o meu pe[F]nar
+      Em [D7]gozo pode transfor[G]mar.
+      Em [C]gozo [F]pode [C]trans - [G]for[C]mar.
 
-      Meu Deus, meu Pai,
-      Meu Deus de tudo é sabedor.
-      Sim, Deus, meu Pai,
-      Vem minorar a minha dor.
+      {soc: Coro}
+      [Am]Meu [Dm]Deus, [G7] meu [C]Pai, [Am]
+      Meu [G7]Deus de tudo é sabe[C]dor,
+      [Am]Sim, [Dm]Deus, [G7] meu [C]Pai, [Am]
+      Vem [Dm]minorar a [G]minha [C]dor.
+      {eoc}
 
-      Eu sei que Deus é sabedor
-      Que fui um grande pecador;
-      Mas com poder e compaixão
-      Livrou-me da destruição.
+      [C]Eu sei que [Am]Deus é [A7]sabe[Dm]dor
+      Que [G7]fui um grande peca[C]dor;
+      Mas, [C]com po[C/E]der e compai[F]xão,
+      Li[D7]vrou-me da destrui[G]ção,
+      Li[C]vrou-me [F]da des[C]tru - [G]i[C]ção,
 
-      Eu sei que Deus é sabedor
-      Das minhas faltas, meu temor;
-      Mas pronto está pra me valer,
-      De todo o mal me protege.
+      [C]Eu sei que [Am]Deus é [A7]sabe[Dm]dor
+      Das [G7]minhas faltas, meu te[C]mor;
+      Mas [C]pronto es[C/E]tá pra me va[F]ler,
+      De [D7]todo o mal me prote[G]ger,
+      De [C]todo o [F]mal me [C]pro - [G]te[C]ger.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

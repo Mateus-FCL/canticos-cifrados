@@ -1,25 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 446
 titulo: Avançai
 versoes:
-  - chordpro: |-
-      Confiando no Senhor, avançai, avançai!
-      Esperando em seu amor, avançai!
-      A Jesus sempre exaltai,
-      Seu poder anunciai,
-      Sua graça proclamai, avançai!
+  - tom: C
+    chordpro: |-
+      [C]Con[F]fi-[C]an-[F]do [C]no Senhor, a[G7]vançai! A[F/C]van[C]çai!
+      [C]Espe-[F]ran[C]do em [F]seu [C]amor; a - [G7]van-[D7]çai! [G7]
+      [G/F]A Jesus sempre [C/E]e-[F]xal-[C]tai, [G/D]seu po[G7]der a[C]nun-[F]ci-[C]ai,
+      [C]Su - [F]a [C]gra-[F]ça [C]pro-[C7]cla-[F]mai, [C]a - [G7]van - [C]çai! [F] [C]
 
-      Se vos chama a trabalhar, avançai, avançai!
-      Ide as novas proclamar, avançai!
-      Com sincera fé e amor,
-      Combatendo com fervor,
-      E, seguindo ao Salvador, avançai!
+      [C]Se [F]vos [C]cha[F]ma [C]a trabalhar, a[G7]vançai! A[F/C]van[C]çai!
+      [C]I - [F]de as [C]no-[F]vas [C]proclamar, a - [G7]van-[D7]çai! [G7]
+      [G/F]Com sincera [C/E]fé [F]e a-[C]mor, [G/D]comba[G7]tendo [C]com [F]fer-[C]vor,
+      [C]E, [F]se-[C]guin-[F]do ao [C]Sal-[C7]va-[F]dor, [C]a - [G7]van - [C]çai! [F] [C]
 
-      Cristo avisa que virá, avançai, avançai!
-      E o seu povo guiará; avançai!
-      Ele almeja vos levar
-      Para o céu, o eterno lar,
-      Onde havéis de descansar. Avançai!
+      [C]Cris-[F]to a[C]vi-[F]sa [C]que virá, a[G7]vançai! A[F/C]van[C]çai!
+      [C]E o [F]seu [C]po-[F]vo [C]guiará; [G7]a - [D7]van-[G7]çai!
+      [G/F]Ele almeja [C/E]vos [F]le-[C]var [G/D]para o [G7]céu, o e[C]ter-[F]no [C]lar,
+      [C]On-[F]de ha[C]veis [F]de [C]des-[C7]can-[F]sar, [C]a - [G7]van - [C]çai!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

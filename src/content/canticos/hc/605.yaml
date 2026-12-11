@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 605
 titulo: Quero te Servir
 versoes:
-  - chordpro: |-
-      Quero, Jesus, fazer o teu querer;
-      Quero servir-te, sim.
-      Tua palavra sempre obedecer,
-      Pois tens amado a mim.
+  - tom: Ab
+    chordpro: |-
+      [Ab]Quero, Jesus, fazer o teu querer;
+      [Db]Quero servir-te, [Ab]sim.
+      [Ab]Tua palavra sempre obedecer,
+      [Bb]Pois tens amado a [Eb]mim.
 
       {soc: Coro}
-      Quero Te servir
-      Oh! meu Salvador
-      Quero Te servir,
-      Pois és o meu Pastor.
+      [Ab]Quero Te servir
+      [Eb]Oh! meu Salva[Ab]dor
+      [Ab]Quero Te ser[Db]vir,
+      [Ab]Pois és o [Eb]meu Pas[Ab]tor.
       {eoc}
 
       Nesta jornada sempre confiarei
       No teu grandioso amor.
-      Tua mensagem sempre levarei
-      Aos que padecem dor.
+      [Ab]Tua mensagem sempre levarei
+      [Bb]Aos que padecem [Eb]dor.
 
       {soc: Coro}
-      Quero Te servir
-      Oh! meu Salvador
-      Quero Te servir,
-      Pois és o meu Pastor.
+      [Ab]Quero Te servir
+      [Eb]Oh! meu Salva[Ab]dor
+      [Ab]Quero Te ser[Db]vir,
+      [Ab]Pois és o [Eb]meu Pas[Ab]tor.
       {eoc}
 
       Um dia, aqui, as lutas findarão;
       Contigo estarei.
-      Alegre irei, sim, à feliz Sião,
-      Com tua santa grei.
+      [Ab]Alegre irei, sim, à feliz Sião,
+      [Bb]Com tua santa [Eb]grei.
 
       {soc: Coro}
-      Quero Te servir
-      Oh! meu Salvador
-      Quero Te servir,
-      Pois és o meu Pastor.
+      [Ab]Quero Te servir
+      [Eb]Oh! meu Salva[Ab]dor
+      [Ab]Quero Te ser[Db]vir,
+      [Ab]Pois és o [Eb]meu Pas[Ab]tor.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

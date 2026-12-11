@@ -1,12 +1,14 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 613
 titulo: Vitória Final
 versoes:
-  - chordpro: |-
-      Quando chegar ao fim da jornada,
-      Finda a luta e ao Céu eu for;
-      Doce será. sim, gozar o repouso
-      E as boas vindas de Cristo, Senhor.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Quando chegar ao fim da jor[Eb]nada,
+      [Bb]Finda a luta e ao Céu eu [Eb]for;
+      [Eb]Doce será. sim, go[Ab]zar o [Eb]repouso
+      [Ab]E as boas [Eb]vindas de [Bb]Cristo, Se[Eb]nhor.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

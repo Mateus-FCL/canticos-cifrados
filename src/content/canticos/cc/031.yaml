@@ -1,33 +1,38 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 31
 titulo: Lugar para Cristo
 pessoas:
   - William J.Kirkpatrick (1838-1921) - Francis Bottome (1832-1894)
 versoes:
-  - chordpro: |-
-      Tu deixaste Jesus o Teu Reino de luz,
-      E baixaste a este mundo tão vil!
-      Um presépio em Belém, Tu Jesus Sumo Bem,
-      Escolheste por berço infantil.
+  - tom: F
+    chordpro: |-
+      [F]Tu deixaste, Je[F/A]sus, [Bb]o teu [C4]rei[C]no de [F]luz,
+      [F/A]E bai[Bb]xaste a este [F/C]mundo tão [C4]vil; [C]
+      Um pre[F]sépio, em Be[F/A]lém, [Bb]tu, Je[C4]sus, [C]Sumo-[F]Bem,
+      [Bb]Escol[F/C]heste por [C4]ber[C]ço infan[F]til. [Bb/C]
 
-      {c: Coro}
-      Vem Jesus habitar comigo, Em minha alma há lugar ó vem já;
-      Vem Jesus habitar comigo, Em minha alma há lugar, oh vem já!
+      {soc: Coro}
+      [F]Vem, Je[F/A]sus, habi[Bb]tar [Am7]co - [Gm7]mi - [Bb/C]go, [F]
+      Em mi[F]nha alma há lu[F/A]gar; [Bb]ó vem [C4]já! [C]
+      [F]Vem, Je[F/A]sus, habi[Bb]tar [Am7]co - [Gm7]mi - [Bb/C]go, [F]
+      Em mi[Am7]nha [Bb7M]alma [F/C]há [C]lugar; [Bb/F]ó vem [F]já!
+      {eoc}
 
-      Alegraram-se os céus, com os santos de Deus,
-      Sim por teres nascido Jesus;
-      Vindo aos filhos de Adão conceder salvação,
-      Pela morte em resgate na cruz!
+      Ale[F]graram os [F/A]céus, [Bb]com os [C4]san - [C]tos de [F]Deus,
+      [F/A]Sim, por [Bb]teres nas[F/C]cido, Je[C4]sus, [C]
+      Vindo aos [F]filhos de A[F/A]dão [Bb]conce[C4]der [C]salva[F]ção
+      [Bb]Pela [F/C]morte, em [C4]resga - [C]te, na [F]cruz. [Bb/C]
 
-      Tu vieste Senhor, revelar nos amor,
-      E Te aprouve do mal nos salvar;
-      Mas provaste do fel do motejo cruel,
-      Morte enfim, Te fizeram provar.
+      Tu vi[F]este, Se[F/A]nhor, [Bb]reve[C4]lar-[C]nos a[F]mor,
+      [F/A]E Te a[Bb]prouve do [F/C]mal nos sal[C4]var; [C]
+      Mas pro[F]vaste do [F/A]fel, [Bb]do mo[C4]te - [C]jo cru[F]el,
+      [Bb]Morte, en[F/C]fim, te fi[C4]ze - [C]ram pro[F]var. [Bb/C]
 
-      Outra vez Tu virás, e por mim chamarás;
-      Rodeado dos anjos de Deus;
-      Oh que gozo pra mim, se disseres assim:
-      Um lugar te darei Eu nos céus.
+      Outra [F]vez tu vi[F/A]rás, [Bb]e por [C4]mim [C]chama[F]rás,
+      [F/A]Rode[Bb]ado dos [F/C]anjos de [C4]Deus; [C]
+      Oh! que [F]gozo pra [F/A]mim, [Bb]se dis[C4]se - [C]res as[F]sim:
+      [Bb]“Um [F/C]lugar te da[C4]rei [C]Eu nos [F]céus”. [Bb/C]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

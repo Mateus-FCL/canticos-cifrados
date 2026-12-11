@@ -1,27 +1,25 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 459
 titulo: Companheiras
 versoes:
-  - chordpro: |-
-      Sempre unidas, companheiras,
-      Declaremos por Jesus
-      Guerra santa contra as trevas,
-      Zelo puro pela luz.
+  - tom: G
+    chordpro: |-
+      [G]Sempre unidas, [D7]compa[G]nheiras, Decla[D7]remos por Je[G]sus
+      Guerra [G]santa [D7]contra as [G]trevas, Zelo [D7]puro pela [G]luz.
 
-      Vamos todas, vamos todas,
-      Sempre unidas pelo amor,
-      Como esposas, mães ou filhas,
-      A servir ao Salvador.
+      {soc: Coro}
+      [G/B]Vamos, [C]todas, vamos, [G]todas,
+      [Em]Sempre u[Am]nidas pe[D7]lo a[G]mor
+      [G/B]Como es[C]posas, mães ou [G]filhas,
+      [Em]A ser[Am]vir ao [D7]Salva[G]dor.
+      {eoc}
 
-      Somos fracos, bem sabemos,
-      Mas havemos de vencer,
-      Se tivermos confiança
-      E cumprirmos o dever.
+      [G]Somos fracas, [D7]bem sa[G]bemos; Mas ha[D7]vemos de ven[G]cer,
+      Se ti[G]vermos [D7]confi[G]ança, E cum[D7]prirmos o de[G]ver.
 
-      Sempre firmes na esperança
-      E na fé do Salvador,
-      Imploremos sua graça,
-      Pra vivermos em amor.
+      [G]Sempre firmes [D7]na espe[G]rança, E na [D7]fé do Salva[G]dor,
+      Implo[G]remos [D7]sua [G]graça, Pra vi[D7]vermos em a[G]mor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

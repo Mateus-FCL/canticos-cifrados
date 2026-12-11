@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 213
 titulo: Sobre a Terra Vou Andando
 versoes:
-  - chordpro: |-
-      Sobre a terra vou andando,
-      Bem alegre para o céu,
-      Satisfeito e salmodiando
-      Ao bondoso Deus;
-      Com ferozes inimigos
-      Pelejando sempre estou,
-      Mas conservo paz comigo,
-      Pois amado sou.
+  - tom: C
+    chordpro: |-
+      Sobre a [C]terra [G]vou an[C]dando,
+      Bem ale[C]gre para o [G]céu,
+      Satis[C]feito [G]e salmo[Am]diando
+      Ao bon[G]doso [C]Deus;
+      Com fe[G]rozes inimigos
+      Pele[G]jando [D]sempre es[G]tou,
+      Mas con[C]servo paz co[Am]migo,
+      [F]Pois a[G]mado [C]sou.
 
-      Meu Pastor é Pai celeste,
-      Que me guia pra Sião
-      Pelos vales e mui prestes,
-      Com segura mão;
-      Nos perigos da viagem,
-      Nas angústias e na dor,
-      Sua voz me diz: Coragem,
-      Sou teu Salvador.
+      Meu Pas[C]tor é [G]Pai ce[C]leste,
+      Que me [C]guia pra [G]Sião
+      Pelos [C]vales [G]e mui [Am]prestes,
+      Com se[G]gura [C]mão;
+      Nos pe[G]rigos da viagem,
+      Nas an[G]gústias [D]e na [G]dor,
+      Sua [C]voz me diz: Co[Am]ragem,
+      [F]Sou teu [G]Salva[C]dor.
 
-      Com Jesus eu trabalhando,
-      Persevero em oração;
-      Seu saber com fé buscando
-      Pra tornar-me são.
-      Que prazer incomparável
-      Ser guiado por Jesus.
-      Sim, por Cristo tão amável,
-      Na perene luz.
+      Com Je[C]sus eu [G]traba[C]lhando,
+      Perse[C]vero em ora[G]ção;
+      Seu sa[C]ber com [G]fé bus[Am]cando
+      Pra tor[G]nar-me [C]são.
+      Que pra[G]zer incomparável
+      Ser [G]guiado [D]por Je[G]sus.
+      Sim, por [C]Cristo tão a[Am]mável,
+      [F]Na pe[G]rene [C]luz.
 
-      Ao chegar-se nessa pátria
-      Todos prantos cessarão.
-      Já o sol divino raia,
-      Na feliz mansão.
-      Males, lutas e agonias,
-      Acabaram-se aqui;
-      Cristo vem, oh! Que alegria
-      Vamos ter ali!
+      Ao che[C]gar-se [G]nessa [C]pátria
+      Todos [C]prantos cessa[G]rão.
+      Já o [C]sol di[G]vino [Am]raia,
+      Na fe[G]liz man[C]são.
+      Males, [G]lutas e agonias,
+      Aca[G]baram-[D]se a[G]qui;
+      Cristo [C]vem, oh! Que ale[Am]gria
+      [F]Vamos [G]ter a[C]li!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

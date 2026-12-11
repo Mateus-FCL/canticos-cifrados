@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 382
 titulo: Olhando Para o Calvário
 versoes:
-  - chordpro: |-
-      Na cruz do Calvário olhando,
-      Avistei o Salvador;
-      Meu pecado expiando,
-      Revelou-se o Seu amor.
+  - tom: F
+    chordpro: |-
+      [F]Na cruz do Calvário o[Bb]lhan[F]do,
+      [Bb]Avistei o Sal[C]va[F]dor;
+      [F]Meu pecado ex[Bb]pian[F]do,
+      [Bb]Revelou-se o [C]Seu a[F]mor.
 
       {soc: Coro}
-      Lá na fonte desta luz,
-      que me trouxe um clarão,
-      Foi onde eu achei abrigo,
-      vida, paz e salvação.
+      [D]Lá na fonte desta [Gm]luz,
+      [C]que me trouxe um cla[F]rão,
+      [F]Foi onde eu achei a[Bb]bri[F]go,
+      [Bb]vida, paz e [C]salva[F]ção.
       {eoc}
 
-      Vi Jesus crucificado
-      A sofrer tão grande dor,
-      Foi Seu sangue derramado
-      Pelo pobre pecador.
+      [F]Vi Jesus cruci[Bb]fica[F]do
+      [Bb]A sofrer tão gran[C]de [F]dor,
+      [F]Foi Seu sangue derra[Bb]ma[F]do
+      [Bb]Pelo pobre [C]peca[F]dor.
 
       {soc: Coro}
-      Lá na fonte desta luz,
-      que me trouxe um clarão,
-      Foi onde eu achei abrigo,
-      vida, paz e salvação.
+      [D]Lá na fonte desta [Gm]luz,
+      [C]que me trouxe um cla[F]rão,
+      [F]Foi onde eu achei a[Bb]bri[F]go,
+      [Bb]vida, paz e [C]salva[F]ção.
       {eoc}
 
-      Ó Cordeiro imaculado,
-      Que morreste sobre a cruz!
-      Livra-me do vil pecado,
-      Ó meu Salvador Jesus!
+      Ó Cordeiro imacu[Bb]la[F]do,
+      [Bb]Que morreste so[C]bre a [F]cruz!
+      [F]Livra-me do vil [Bb]peca[F]do,
+      Ó meu Salva[C]dor Je[F]sus!
 
       {soc: Coro}
-      Lá na fonte desta luz,
-      que me trouxe um clarão,
-      Foi onde eu achei abrigo,
-      vida, paz e salvação.
+      [D]Lá na fonte desta [Gm]luz,
+      [C]que me trouxe um cla[F]rão,
+      [F]Foi onde eu achei a[Bb]bri[F]go,
+      [Bb]vida, paz e [C]salva[F]ção.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

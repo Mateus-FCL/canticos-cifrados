@@ -1,59 +1,61 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 476
 titulo: O Cego de Jericó
 versoes:
-  - chordpro: |-
-      Enquanto para Jericó
-      O bom Jesus passava,
-      Um cego, filho de Jacó,
-      Sem se cansar clamava:
+  - tom: G
+    chordpro: |-
+      Enquanto [G]para Jeri[D]có
+      O bom Je[D]sus passa[G]va,
+      Um cego, [G]filho de Ja[C]có,
+      Sem se can[D]sar clama[G]va:
 
       {soc: Coro}
-      “Jesus, ó Filho de Devi,
-      Tem compaixão de mim, Senhor!”
-      “Jesus, ó Filho de Devi,
-      Atende ao meu clamor!”
+      “Jesus, ó [G]Filho de De[D]vi,
+      Tem compai[D]xão de mim, Se[G]nhor!”
+      “Jesus, ó [G]Filho de De[C]vi,
+      Atende ao [D]meu cla[G]mor!”
       {eoc}
 
-      A multidão vendo-o clamar,
-      - "Sê quieto", lhe dizia;
-      Mas ele sem a escutar,
-      Mais forte repetia.
+      A multi[G]dão vendo-o cla[D]mar,
+      - "Sê quieto", [D]lhe di[G]zia;
+      Mas ele [G]sem a escu[C]tar,
+      Mais forte [D]repe[G]tia.
 
       {soc: Coro}
-      “Jesus, ó Filho de Devi,
-      Tem compaixão de mim, Senhor!”
-      “Jesus, ó Filho de Devi,
-      Atende ao meu clamor!”
+      “Jesus, ó [G]Filho de De[D]vi,
+      Tem compai[D]xão de mim, Se[G]nhor!”
+      “Jesus, ó [G]Filho de De[C]vi,
+      Atende ao [D]meu cla[G]mor!”
       {eoc}
 
-      Jesus então mandou chamar
-      O cego que gritava,
-      Que veio logo, sem tardar,
-      Mas “inda assim clamava”
+      Jesus en[G]tão mandou cha[D]mar
+      O cego [D]que grita[G]va,
+      Que veio [G]logo, sem tar[C]dar,
+      Mas “inda as[D]sim clama[G]va”
 
       {soc: Coro}
-      “Jesus, ó Filho de Devi,
-      Tem compaixão de mim, Senhor!”
-      “Jesus, ó Filho de Devi,
-      Atende ao meu clamor!”
+      “Jesus, ó [G]Filho de De[D]vi,
+      Tem compai[D]xão de mim, Se[G]nhor!”
+      “Jesus, ó [G]Filho de De[C]vi,
+      Atende ao [D]meu cla[G]mor!”
       {eoc}
 
-      Jesus pergunta com prazer:
-      “Que queres que te faça?"
-      "Jesus, eu quero hoje ver,
-      Por Teu poder e graça”.
-      Então Jesus lhe respondeu:
-      “Vai, a tua fé te salvou”.
-      E logo viu, o Bartimeu,
-      E ao bom Jesus louvou!
+      Jesus per[G]gunta com pra[D]zer:
+      “Que queres [D]que te fa[G]ça?"
+      "Jesus, eu [G]quero hoje [C]ver,
+      Por Teu po[D]der e gra[G]ça”.
+      Então Je[G]sus lhe respon[D]deu:
+      “Vai, a tua [D]fé te sal[G]vou”.
+      E logo [G]viu, o Barti[C]meu,
+      E ao bom Je[D]sus lou[G]vou!
 
       {soc: Coro}
-      “Jesus, ó Filho de Devi,
-      Tem compaixão de mim, Senhor!”
-      “Jesus, ó Filho de Devi,
-      Atende ao meu clamor!”
+      “Jesus, ó [G]Filho de De[D]vi,
+      Tem compai[D]xão de mim, Se[G]nhor!”
+      “Jesus, ó [G]Filho de De[C]vi,
+      Atende ao [D]meu cla[G]mor!”
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

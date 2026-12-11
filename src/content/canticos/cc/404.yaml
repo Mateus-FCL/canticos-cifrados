@@ -1,32 +1,35 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 404
 titulo: Substituição
 versoes:
-  - chordpro: |-
-      De pecados carregado,
-      Abatido e triste andei,
-      Em procura de descanso,
-      Que, entretanto, não achei.
+  - tom: G
+    chordpro: |-
+      [G]De [G/B]pecados [D7/A]carre[G]ga-[D]do, Aba[C]tido e triste [D4]an-[D]de[G]i.
+      [G]Em pro[G/B]cura [D7/A]de des[G]can-[D]so,
+      Que entre[C]tanto, [D4]não [D]a-[G]chei,
+      [G]Em pro[Bm]cura de [Em]descan[G/D]so, [G]Que entre-[D]tanto, [G]não a[D]che[G]i.
 
-      De pecados carregado,
-      A Jesus, então, clamei:
-      "Triste estou, desesperado."
-      A seus pés eu me lancei.
+      [G]De [G/B]pecados [D7/A]carre[G]ga-[D]do, A Je[C]sus então [D4]cla-[D]me[G]i:
+      “[G]Triste es[G/B]tou, de[D7/A]sespe[G]ra-[D]do,”
+      A seus [C]pés eu [D4]me [D]lan-[G]cei,
+      “[G]Triste es[Bm]tou, de[Em]sespe[G/D]rado,” [G]A seus [D]pés [G]eu me [D]lan[G]cei.
 
-      De pecados carregado,
-      A olhar não me atrevi;
-      Mas a voz do Bem-amado
-      Me falou, sim, e eu ouvi.
+      [G]De [G/B]pecados [D7/A]carre[G]ga-[D]do, A o[C]lhar não me [D4]a - [D]tre-[G]vi;
+      [G]Mas a [G/B]voz do [D7/A]Bem-A[G]ma-[D]do,
+      Me fa[C]lou, sim, e [D4]eu [D]ou-[G]vi,
+      [G]Mas a [Bm]voz do [Em]Bem-A[G/D]mado, [G]Me fa-[D]lou, [G]sim, e eu [D]ou[G]vi.
 
-      "De pecados carregado,
-      Eu, na cruz, já padeci;
-      Sobre o lenho pendurado,
-      Já fui morto, e foi por ti."
+      “[G]De [G/B]pecados [D7/A]carre[G]ga-[D]do! Eu, na [C]cruz, já [D4]pa-[D]de-[G]ci;
+      [G]Sobre o [G/B]lenho [D7/A]pendu[G]ra-[D]do,
+      Já fui [C]morto, e [D4]foi [D]por [G]ti,
+      [G]Sobre o [Bm]lenho [Em]pendu[G/D]rado, [G]Já fui [D]morto, [G]e foi por [D]ti.” [G]
 
-      De pecados carregado,
-      Ó Jesus, meu Salvador,
-      Foste em meu lugar cravado,
-      Como é grande o teu amor!
+      [G]De [G/B]pecados [D7/A]carre[G]ga-[D]do, Ó Je[C]sus, meu [D4]Sal-[D]va-[G]dor,
+      [G]Foste em [G/B]meu lu[D7/A]gar cra[G]va-[D]do,
+      Como é [C]grande o [D4]teu [D]a-[G]mor!
+      [G]Foste em [Bm]meu lu[Em]gar cra[G/D]vado,
+      [G]Como [D]é [G]grande o teu a[D]mor! [G]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

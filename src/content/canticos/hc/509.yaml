@@ -1,59 +1,61 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 509
 titulo: Ao Passar o Jordão
 versoes:
-  - chordpro: |-
-      Quando o Jordão passarmos unidos,
-      E entrarmos no céu, veremos lá,
-      Como areia da praia os remidos,
-      Oh! Que gloriosa vista será!
+  - tom: Ab
+    chordpro: |-
+      Quando o [Ab]Jordão passarmos unidos,
+      E en[Db]trarmos no céu, vere[Eb]mos lá,
+      Como a[Ab]reia da praia os re[Db]midos,
+      Oh! Que [Eb]gloriosa vista se[Ab]rá!
 
       {soc: Coro}
-      Tantos como a areia da praia!
-      Tantos como a areia do mar!
-      Que gozo sentirá
-      Todo o salvo pois verá,
-      Sim, tantos como a areia da praia!
+      [Ab]Tantos como a areia da praia!
+      [Ab]Tantos como a areia do [Eb]mar!
+      Que [Ab]gozo sentirá
+      Todo o [Db]salvo pois ve[Ab]rá,
+      Sim, [Ab]tantos como a areia da [Eb][Ab]praia!
       {eoc}
 
-      Quando virmos os salvos do mundo,
-      Que a morte jamais alcançará,
-      Se saudarem com gozo profundo,
-      Oh! Que gloriosa vista será!
+      Quando [Ab]virmos os salvos do mundo,
+      Que a [Db]morte jamais alcança[Eb]rá,
+      Se sau[Ab]darem com gozo pro[Db]fundo,
+      Oh! Que [Eb]gloriosa vista se[Ab]rá!
 
       {soc: Coro}
-      Tantos como a areia da praia!
-      Tantos como a areia do mar!
-      Que gozo sentirá
-      Todo o salvo pois verá,
-      Sim, tantos como a areia da praia!
+      [Ab]Tantos como a areia da praia!
+      [Ab]Tantos como a areia do [Eb]mar!
+      Que [Ab]gozo sentirá
+      Todo o [Db]salvo pois ve[Ab]rá,
+      Sim, [Ab]tantos como a areia da [Eb][Ab]praia!
       {eoc}
 
-      Lá na margem do rio da vida,
-      Onde paz e justiça haverá,
-      Nós veremos a terra prometida;
-      Oh! Que gloriosa vista será!
+      Lá na [Ab]margem do rio da vida,
+      Onde [Db]paz e justiça have[Eb]rá,
+      Nós ve[Ab]remos a terra prome[Db]tida;
+      Oh! Que [Eb]gloriosa vista se[Ab]rá!
 
       {soc: Coro}
-      Tantos como a areia da praia!
-      Tantos como a areia do mar!
-      Que gozo sentirá
-      Todo o salvo pois verá,
-      Sim, tantos como a areia da praia!
+      [Ab]Tantos como a areia da praia!
+      [Ab]Tantos como a areia do [Eb]mar!
+      Que [Ab]gozo sentirá
+      Todo o [Db]salvo pois ve[Ab]rá,
+      Sim, [Ab]tantos como a areia da [Eb][Ab]praia!
       {eoc}
 
-      Quando Cristo Jesus contemplarmos,
-      Coroado no céu como está,
-      E prostrado aos Seus pés adorarmos,
-      Oh! Que gloriosa vista será!
+      Quando [Ab]Cristo Jesus contemplarmos,
+      Co[Db]roado no céu como es[Eb]tá,
+      E pros[Ab]trado aos Seus pés ado[Db]rarmos,
+      Oh! Que [Eb]gloriosa vista se[Ab]rá!
 
       {soc: Coro}
-      Tantos como a areia da praia!
-      Tantos como a areia do mar!
-      Que gozo sentirá
-      Todo o salvo pois verá,
-      Sim, tantos como a areia da praia!
+      [Ab]Tantos como a areia da praia!
+      [Ab]Tantos como a areia do [Eb]mar!
+      Que [Ab]gozo sentirá
+      Todo o [Db]salvo pois ve[Ab]rá,
+      Sim, [Ab]tantos como a areia da [Eb][Ab]praia!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

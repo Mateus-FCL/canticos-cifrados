@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 375
 titulo: A Igreja Universal
 versoes:
-  - chordpro: |-
-      Na rocha firme, triunfal.
-      Está a Igreja universal;
-      Fundada foi por Ti, Jesus,
-      Ao expirares lá na cruz.
+  - tom: Ab
+    chordpro: |-
+      Na [Ab]rocha firme, [Db]triun[Ab]fal.
+      Es[Ab]tá a Igreja u[Eb]niversal;
+      Fun[Ab]dada foi por [Db]Ti, Je[Ab]sus,
+      Ao [Db]expi[Ab]rares [Eb]lá na [Ab]cruz.
 
       {soc: Coro}
-      Com Teu poder, enche meu ser;
-      Ó Deus de amor, dá-me fervor;
-      Remido estou, Teu filho sou,
-      Com Teu poder, ó vem me encher.
+      Com [Ab]Teu poder, en[Db]che meu [Ab]ser;
+      Ó [Fm]Deus de a[Eb]mor, dá-[Eb]me fervor;
+      [Ab]Remido estou, Teu [Db]filho [Ab]sou,
+      Com [Fm]Teu po[Eb]der, ó vem me en[Ab]cher.
       {eoc}
 
-      A graça imensa do bom Deus,
-      Lugar me deu, de filho Seu,
-      Com plena paz no coração,
-      Amor veraz, e salvação.
+      A [Ab]graça imen[Db]sa do bom [Ab]Deus,
+      Lu[Ab]gar me deu, de [Eb]filho Seu,
+      Com [Ab]plena paz no [Db]cora[Ab]ção,
+      A[Db]mor ve[Ab]raz, e [Eb]salva[Ab]ção.
 
       {soc: Coro}
-      Com Teu poder, enche meu ser;
-      Ó Deus de amor, dá-me fervor;
-      Remido estou, Teu filho sou,
-      Com Teu poder, ó vem me encher.
+      Com [Ab]Teu poder, en[Db]che meu [Ab]ser;
+      Ó [Fm]Deus de a[Eb]mor, dá-[Eb]me fervor;
+      [Ab]Remido estou, Teu [Db]filho [Ab]sou,
+      Com [Fm]Teu po[Eb]der, ó vem me en[Ab]cher.
       {eoc}
 
-      Eis, pedra viva agora sou;
-      No templo Seu me colocou;
-      Do corpo Seu, um membro sou,
-      O sangue Seu me consagrou.
+      Eis, [Ab]pedra viva a[Db]gora [Ab]sou;
+      No [Ab]templo Seu me [Eb]colocou;
+      Do [Ab]corpo Seu, um [Db]membro [Ab]sou,
+      O [Db]sangue [Ab]Seu me [Eb]consa[Ab]grou.
 
       {soc: Coro}
-      Com Teu poder, enche meu ser;
-      Ó Deus de amor, dá-me fervor;
-      Remido estou, Teu filho sou,
-      Com Teu poder, ó vem me encher.
+      Com [Ab]Teu poder, en[Db]che meu [Ab]ser;
+      Ó [Fm]Deus de a[Eb]mor, dá-[Eb]me fervor;
+      [Ab]Remido estou, Teu [Db]filho [Ab]sou,
+      Com [Fm]Teu po[Eb]der, ó vem me en[Ab]cher.
       {eoc}
 
-      Na rocha, não vai se abalar,
-      A Tua Igreja e vencerá;
-      Quando este mundo se acabar,
-      Contigo, ela reinará.
+      Na [Ab]rocha, não vai [Db]se aba[Ab]lar,
+      A [Ab]Tua Igreja e [Eb]vencerá;
+      Quan[Ab]do este mundo [Db]se aca[Ab]bar,
+      Con[Db]ti[Ab]go, ela [Eb]reina[Ab]rá.
 
       {soc: Coro}
-      Com Teu poder, enche meu ser;
-      Ó Deus de amor, dá-me fervor;
-      Remido estou, Teu filho sou,
-      Com Teu poder, ó vem me encher.
+      Com [Ab]Teu poder, en[Db]che meu [Ab]ser;
+      Ó [Fm]Deus de a[Eb]mor, dá-[Eb]me fervor;
+      [Ab]Remido estou, Teu [Db]filho [Ab]sou,
+      Com [Fm]Teu po[Eb]der, ó vem me en[Ab]cher.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

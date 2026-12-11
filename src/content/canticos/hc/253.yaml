@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 253
 titulo: Avante, ó Crentes
 versoes:
-  - chordpro: |-
-      Avante, ó crentes, o mal desfazendo,
-      O inimigo com a luz combateremos;
-      A peleja pois, todos, não temendo,
-      A vitória por Jesus receberemos.
+  - tom: Ab
+    chordpro: |-
+      Avante, ó [Ab]crentes, o [Eb]mal desfa[Ab]zendo,
+      O ini[Ab]migo com a luz combate[Db]remos;
+      A pe[Bb]leja pois, todos, [Eb]não temendo,
+      A vi[Eb]tória por Jesus recebe[Ab]remos.
 
       {soc: Coro}
-      Com a graça de Jesus nos firmaremos,
-      Com a graça de Jesus, combateremos,
-      Com a graça de Jesus nos venceremos,
-      Com a graça de Jesus vitória temos.
+      Com a [C]graça de Je[Fm]sus nos firmaremos,
+      Com a [Bb]graça de Jesus, combatere[Eb]mos,
+      Com a [Ab]graça de Je[F]sus nos ven[Bbm]ceremos,
+      [Db]Com a [Eb]graça [F]de Je[Bb]sus vi[Eb]tória [Ab]temos.
       {eoc}
 
-      Avante, ó crentes, marchai sem tardança,
-      Jamais do bom Jesus nós nos afastaremos,
-      Porque nEle nós temos esperança
-      E vitória nós assim alcançaremos.
+      Avante, ó [Ab]crentes, mar[Eb]chai sem tar[Ab]dança,
+      Jamais do [Ab]bom Jesus nós nos afasta[Db]remos,
+      Porque [Bb]nEle nós temos es[Eb]perança
+      E vi[Eb]tória nós assim alcança[Ab]remos.
 
       {soc: Coro}
-      Com a graça de Jesus nos firmaremos,
-      Com a graça de Jesus, combateremos,
-      Com a graça de Jesus nos venceremos,
-      Com a graça de Jesus vitória temos.
+      Com a [C]graça de Je[Fm]sus nos firmaremos,
+      Com a [Bb]graça de Jesus, combatere[Eb]mos,
+      Com a [Ab]graça de Je[F]sus nos ven[Bbm]ceremos,
+      [Db]Com a [Eb]graça [F]de Je[Bb]sus vi[Eb]tória [Ab]temos.
       {eoc}
 
-      Avante, ó crentes, fiéis corajosos,
-      Vitória por Jesus, a nós é concedida;
-      No combate, ó sede valorosos,
-      Para alcançar o galardão da vida.
+      Avante, ó [Ab]crentes, [Eb]fiéis cora[Ab]josos,
+      Vitória [Ab]por Jesus, a nós é conce[Db]dida;
+      No com[Bb]bate, ó sede va[Eb]lorosos,
+      Pa[Eb]ra alcançar o galardão da [Ab]vida.
 
       {soc: Coro}
-      Com a graça de Jesus nos firmaremos,
-      Com a graça de Jesus, combateremos,
-      Com a graça de Jesus nos venceremos,
-      Com a graça de Jesus vitória temos.
+      Com a [C]graça de Je[Fm]sus nos firmaremos,
+      Com a [Bb]graça de Jesus, combatere[Eb]mos,
+      Com a [Ab]graça de Je[F]sus nos ven[Bbm]ceremos,
+      [Db]Com a [Eb]graça [F]de Je[Bb]sus vi[Eb]tória [Ab]temos.
       {eoc}
 
-      Avante, ó crentes, dum só pensamento;
-      "O vil pecado sempre nós combateremos".
-      Pois Jesus vem, não tarda um momento,
-      Crendo em Jesus, vitória nós já temos.
+      Avante, ó [Ab]crentes, [Eb]dum só pensa[Ab]mento;
+      "O vil pe[Ab]cado sempre nós combate[Db]remos".
+      Pois Je[Bb]sus vem, não tarda um [Eb]momento,
+      Crendo [Eb]em Jesus, vitória nós já [Ab]temos.
 
       {soc: Coro}
-      Com a graça de Jesus nos firmaremos,
-      Com a graça de Jesus, combateremos,
-      Com a graça de Jesus nos venceremos,
-      Com a graça de Jesus vitória temos.
+      Com a [C]graça de Je[Fm]sus nos firmaremos,
+      Com a [Bb]graça de Jesus, combatere[Eb]mos,
+      Com a [Ab]graça de Je[F]sus nos ven[Bbm]ceremos,
+      [Db]Com a [Eb]graça [F]de Je[Bb]sus vi[Eb]tória [Ab]temos.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

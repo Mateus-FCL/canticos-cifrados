@@ -1,32 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 198
 titulo: Aleluia
 versoes:
-  - chordpro: |-
-      A mensagem do Senhor; aleluia!
-      É cheia de perdão e amor!
-      Cristo salva o pecador; aleluia!
-      Salva até por meio de um olhar!
+  - tom: G
+    chordpro: |-
+      [G]A mensagem do Se[D7]nhor; ale[G]lu - [G/B] [C]ia!
+      [Am]É [G/D]cheia de per[D7]dão e a[G]mor! [C/D]
+      [G]Cristo salva o peca[D7]dor; ale[G]lu - [G/B] [C]ia!
+      [Am]Salva a[G/D]té por meio de [D7]um o[G]lhar! [C/D]
 
-      Oh, olhai, pois, e vivei!
-      Confiai só em Jesus!
-      Ele salva o pecador; aleluia!
-      Salva até por meio de um olhar!
+      {soc: Coro}
+      [G]Oh! olhai [G/B] pois, [C]e vi[D]vei!
+      [G]Confiai só [D]em [A7]Je-[D]sus!
+      [G]Ele salva o peca[D7/A]dor; ale[G]lu - [G/B] [C]ia!
+      [Am]Salva a[G/D]té por meio de [D7]um o[G]lhar! [C/D]
+      {eoc}
 
-      Vossa culpa já levou; aleluia!
-      Jesus a satisfez na cruz;
-      Sua vida já entregou, aleluia!
-      Para vos apresentar a Deus.
+      [G]Vossa culpa já le[D7]vou; ale[G]lu - [G/B] [C]ia!
+      [Am]Je - [G/D]sus a satis[D7]fez na [G]cruz; [C/D]
+      [G]Sua vida já entre[D7]gou; ale[G]lu - [G/B] [C]ia!
+      [Am]Para [G/D]vos apresen[D7]tar a [G]Deus. [C/D]
 
-      Sua graça nos legou; aleluia!
-      Eterna vida lá nos céus;
-      Confiai só em Jesus; aleluia!
-      Convertei-vos hoje mesmo a Deus!
+      [G]Sua graça nos le[D7]gou; ale[G]lu - [G/B] [C]ia!
+      [Am]E - [G/D]terna vida [D7]lá nos [G]céus. [C/D]
+      [G]Confiai só em Je[D7]sus; ale[G]lu - [G/B] [C]ia!
+      [Am]Converte[G/D]i-vos hoje [D7]mesmo a [G]Deus. [C/D]
 
-      Aceitai a salvação; aleluia!
-      Segui os passos do Senhor;
-      Proclamai o seu perdão; aleluia!
-      Exaltai o grande Redentor!
+      [G]Aceitai a salva[D7]ção; ale[G]lu - [G/B] [C]ia!
+      [Am]Se - [G/D]gui os passos [D7]do Se[G]nhor; [C/D]
+      [G]Proclamai o seu per[D7]dão; ale[G]lu - [G/B] [C]ia!
+      [Am]E - [G/D]xaltai o grande [D7]Reden[G]tor! [C/D]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

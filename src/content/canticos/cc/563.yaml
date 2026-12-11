@@ -1,28 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 563
 titulo: Consagração de Templo
 versoes:
-  - chordpro: |-
-      Entoemos hinos de louvor a Deus
-      Pelas bênçãos que ele deu aos filhos seus,
-      Pois podemos consagrar ao Salvador
-      Este templo em sua honra e em seu louvor.
+  - tom: G
+    chordpro: |-
+      [G]Entoemos hinos [G/B]de louvor a [D/A]Deus
+      Pelas [D]bênçãos que ele [D7]deu aos filhos [G]seus,
+      Pois po[G]demos consa[G/B]grar ao Salva[C]dor
+      Este [G/D]templo em sua [D7]honra e em seu lou[G]vor.
 
-      Louvai, cantai hinos de alegria!
-      Louvai, cantai sempre em harmonia!
-      Sim, louvemos com fervor
-      A Jesus, o Salvador,
-      Pelas bênçãos que ele deu a todos nós! ( bis )
+      {soc: Coro}
+      Lou[G]vai, can[G/B]tai, hinos de a[C]legri - [D4]a! [D]
+      Lou[Am]vai, can[D7]tai, sempre em harmo[G4]ni - [G]a!
+      [G/B]Sim, lou[C6]vemos com fer[C/D]vor a [D]Jesus, o [D/C]Salva[G/B]dor,
+      Pelas [D/A]bênçãos que ele [D]deu a [D/F#]todos [G]nós!
+      {eoc}
 
-      Qual farol em densas trevas a raiar,
-      Mostra ao viajor o rumo em alto mar;
-      Desta casa a luz celeste há de luzir,
-      Para à salvação errantes conduzir.
+      [G]Qual farol em densas [G/B]trevas, a rai[D/A]ar,
+      Mostra ao [D]viajor o [D7]rumo em alto [G]mar;
+      Desta [G]casa a luz ce[G/B]leste há de lu[C]zir,
+      Para à [G/D]salvação er[D7]rantes condu[G]zir.
 
-      Nesta casa os crentes vêm, com devoção,
-      Tributar ao Deus supremo adoração;
-      Novas forças para a luta vêm buscar,
-      E em conjunto todos vêm a Deus louvar.
+      Nesta [G]casa os crentes [G/B]vêm, com devo[D/A]ção,
+      Tribu[D]tar a Deus su[D7]premo adora[G]ção;
+      Novas [G]forças para a [G/B]luta vêm bus[C]car,
+      E em con[G/D]junto todos [D7]vêm a Deus lou[G]var.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

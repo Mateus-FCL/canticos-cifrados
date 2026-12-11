@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 410
 titulo: No Serviço do Meu Rei
@@ -6,21 +6,25 @@ pessoas:
   - Bentley DeForrest Ackley (1872-1958)
   - Aifred Henry Ackley (1887-1960)
 versoes:
-  - chordpro: |-
-      No serviço do meu Rei eu sou feliz, satisfeito, abençoado;
-      Proclamando do meu Rei a Salvação, no serviço do meu Rei.
+  - tom: B
+    chordpro: |-
+      1. No ser vi [B]ço do meu Rei eu sou fe liz, Sa tis fei [F7]to, a ben
+      çoa do; Pro [B]cla man do do meu Rei a sal va ção, No ser
+      vi [F7][B]ço do meu Rei. No ser vi ço do meu Rei Mi nha
+      vi [F7][B][F][B]daem pre ga rei; Go zo, paz, fe li ci
+      da [E][E°][B/F][F7][B]de, Tem quem ser vea meu bom Rei.
 
-      {c: Coro}
-      No serviço do meu Rei, minha vida empregarei;
-      Gozo paz felicidade, tem quem serve ao meu bom Rei!
+      2. No ser vi [B]ço do meu Rei eu sou fe liz, O be dien [F7]tee co ra
+      jo so; Na tris [B]te zaou naa le gri a sei sor rir, No ser
+      vi [F7][B]ço do meu Rei.
 
-      No serviço do meu Rei eu sou feliz, obediente e corajoso;
-      Na tristeza ou na alegria sei sorrir, no serviço do meu Rei.
+      3. No ser vi [B]ço do meu Rei eu sou fe liz, Ju bi lo [F7]soe con sa
+      gra do; Ao seu la [B]do de sa fi oa to do mal, No ser
+      vi [F7][B]ço do meu Rei.
 
-      No serviço do meu Rei eu sou feliz, jubiloso e consagrado;
-      Ao Seu lado desafio todo o mal, no serviço do meu Rei.
-
-      No serviço do meu Rei eu sou feliz, venturoso e decidido;
-      Quanto tenho no serviço gastarei, no serviço do meu Rei.
+      4. No ser vi [B]ço do meu Rei eu sou fe liz, Ven tu ro [F7]soe de ci
+      di do; Quan [B]to te nho no ser vi ço gas ta rei, No ser
+      vi [F7][B]ço do meu Rei.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,34 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 600
 titulo: Mãos ao Trabalho
 versoes:
-  - chordpro: |-
-      Mãos ao trabalho, crentes,
-      Vai já passando o alvor.
-      Vamos, enquanto temos
-      Nossa vida em flor!
-      Vamos, enquanto é dia,
-      Com força trabalhar:
-      Eia que em vindo a noite,
-      Já não há lidar!
+  - tom: F
+    chordpro: |-
+      [F]Mãos ao trabalho, [Bb]cren[F]tes,
+      [C]Vai já passando o al[F]vor.
+      Va[F]mos, enquanto [Bb]te[F]mos
+      [C]Nossa vida em [F]flor!
+      [C]Vamos, enquanto é dia,
+      [F]Com força traba[C]lhar:
+      [F]Eia que em vindo a [Bb]noi[F]te,
+      [C]Já não há li[F]dar!
 
-      Mãos ao trabalho, crentes,
-      Andai, enquanto há luz:
-      Eia, que, agora é tempo
-      De servir Jesus!
-      Ide o vigor da vida
-      Todos ao bem votar.
-      Eia, que em vindo a noite,
-      Já não há lidar!
+      [F]Mãos ao trabalho, [Bb]cren[F]tes,
+      [C]Andai, enquanto há [F]luz:
+      [F]Eia, que, agora é [Bb]tem[F]po
+      [C]De servir Je[F]sus!
+      [C]Ide o vigor da vida
+      [F]Todos ao bem vo[C]tar.
+      [F]Eia, que em vindo a [Bb]noi[F]te,
+      [C]Já não há li[F]dar!
 
-      Mãos ao trabalho, crentes,
-      Breve nos chega o fim.
-      Firmes, enquanto a morte
-      Não tocar clarim!
-      Vamos, irmãos, à obra,
-      Por Cristo trabalhar:
-      Eia, que em vindo a noite,
-      Vamos descansar!
+      [F]Mãos ao trabalho, [Bb]cren[F]tes,
+      [C]Breve nos chega o [F]fim.
+      [F]Firmes, enquanto a [Bb]mor[F]te
+      [C]Não tocar cla[F]rim!
+      [C]Vamos, irmãos, à obra,
+      [F]Por Cristo traba[C]lhar:
+      [F]Eia, que em vindo a [Bb]noi[F]te,
+      [C]Vamos descan[F]sar!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

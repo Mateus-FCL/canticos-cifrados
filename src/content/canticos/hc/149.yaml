@@ -1,97 +1,99 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 149
 titulo: Canto do Pescador
 versoes:
-  - chordpro: |-
-      No meu barco a remar.
-      Sobre as ondas, pelo mar,
-      Mesmo na bonança ou no furacão
-      Não desejo mais parar;
-      Com a rede vou pescar,
-      Muitos peixes para o reino de Sião,
+  - tom: G
+    chordpro: |-
+      No meu [G]barco a remar.
+      Sobre [Am]as ondas, pelo [C]mar,
+      Mesmo [D]na bonança ou no fura[G]cão
+      Não de[G]sejo mais parar;
+      Com [Am]a rede vou pes[C]car,
+      Muitos [D]peixes para o reino de [G]Sião,
 
       {soc: Coro}
-      Vou pescar os pecadores para Crlsto,
-      Neste mundo cheio de horror;
-      Não mais desanimarei;
-      Minha rede lançarei;
-      Muitos peixes apanhando p’ra o Senhor.
+      Vou pes[G]car os pecadores para Crlsto,
+      Neste [G]mundo cheio de [A]hor[D]ror;
+      Não mais [G]desanimarei;
+      Minha [Am]rede lança[C]rei;
+      Muitos [D]peixes apanhando p’ra o Se[G]nhor.
       {eoc}
 
-      O meu barco não é bom,
-      De pescar não tenho dom.
-      E me dizem que não devo continuar;
-      Mas Jesus me quis mandar,
-      E por isso vou pescar,
-      Té que Ele se apraze em me chamar.
+      O meu [G]barco não é bom,
+      De pes[Am]car não tenho [C]dom.
+      E me [D]dizem que não devo conti[G]nuar;
+      Mas Je[G]sus me quis mandar,
+      E [Am]por isso vou pes[C]car,
+      Té que [D]Ele se apraze em me cha[G]mar.
 
       {soc: Coro}
-      Vou pescar os pecadores para Crlsto,
-      Neste mundo cheio de horror;
-      Não mais desanimarei;
-      Minha rede lançarei;
-      Muitos peixes apanhando p’ra o Senhor.
+      Vou pes[G]car os pecadores para Crlsto,
+      Neste [G]mundo cheio de [A]hor[D]ror;
+      Não mais [G]desanimarei;
+      Minha [Am]rede lança[C]rei;
+      Muitos [D]peixes apanhando p’ra o Se[G]nhor.
       {eoc}
 
-      Tem um modo o Senhor.
-      Que é próprio do amor,
-      Ele usa dos remidos o menor,
-      Todo o mundo me deixou,
-      E de mim se envergonhou,
-      Mas alegre, vou pescar, pois é melhor.
+      Tem um [G]modo o Senhor.
+      Que é [Am]próprio do a[C]mor,
+      Ele [D]usa dos remidos o me[G]nor,
+      Todo o [G]mundo me deixou,
+      E de [Am]mim se envergo[C]nhou,
+      Mas alegre, vou pescar, pois é me[G]lhor.
 
       {soc: Coro}
-      Vou pescar os pecadores para Crlsto,
-      Neste mundo cheio de horror;
-      Não mais desanimarei;
-      Minha rede lançarei;
-      Muitos peixes apanhando p’ra o Senhor.
+      Vou pes[G]car os pecadores para Crlsto,
+      Neste [G]mundo cheio de [A]hor[D]ror;
+      Não mais [G]desanimarei;
+      Minha [Am]rede lança[C]rei;
+      Muitos [D]peixes apanhando p’ra o Se[G]nhor.
       {eoc}
 
-      Se há coisa de valor,
-      E a rede de amor,
-      Cujo tio é a obra de Jesus,
-      Que puxada sempre traz
-      Os perdidos e sem paz,
-      Para receberem do Senhor, a luz.
+      Se há [G]coisa de valor,
+      E [Am]a rede de a[C]mor,
+      Cujo [D]tio é a obra de Je[G]sus,
+      Que pu[G]xada sempre traz
+      Os per[Am]didos e sem [C]paz,
+      Para [D]receberem do Senhor, a [G]luz.
 
       {soc: Coro}
-      Vou pescar os pecadores para Crlsto,
-      Neste mundo cheio de horror;
-      Não mais desanimarei;
-      Minha rede lançarei;
-      Muitos peixes apanhando p’ra o Senhor.
+      Vou pes[G]car os pecadores para Crlsto,
+      Neste [G]mundo cheio de [A]hor[D]ror;
+      Não mais [G]desanimarei;
+      Minha [Am]rede lança[C]rei;
+      Muitos [D]peixes apanhando p’ra o Se[G]nhor.
       {eoc}
 
-      Quando há um temporal,
-      E a pesca corre mal,
-      Novamente no meu barco vou pescar!
-      Pode ser que desta vez,
-      Eu não tenha mais revés
-      Pois Jesus eu levo para m'ensinar.
+      Quando [G]há um temporal,
+      E a [Am]pesca corre [C]mal,
+      Nova[D]mente no meu barco vou pes[G]car!
+      Pode [G]ser que desta vez,
+      Eu não [Am]tenha mais re[C]vés
+      Pois Je[D]sus eu levo para m'ensi[G]nar.
 
       {soc: Coro}
-      Vou pescar os pecadores para Crlsto,
-      Neste mundo cheio de horror;
-      Não mais desanimarei;
-      Minha rede lançarei;
-      Muitos peixes apanhando p’ra o Senhor.
+      Vou pes[G]car os pecadores para Crlsto,
+      Neste [G]mundo cheio de [A]hor[D]ror;
+      Não mais [G]desanimarei;
+      Minha [Am]rede lança[C]rei;
+      Muitos [D]peixes apanhando p’ra o Se[G]nhor.
       {eoc}
 
-      Acabando de pescar,
-      E deitado a pensar,
-      Tenho gozo pelo tempo que gastei;
-      Pois terei um galardão
-      Pela pesca, em Sião,
-      Pelas almas que no mundo eu ganhei.
+      Aca[G]bando de pescar,
+      E [Am]deitado a pen[C]sar,
+      Tenho [D]gozo pelo tempo que gas[G]tei;
+      Pois te[G]rei um galardão
+      Pe[Am]la pesca, em [C]Sião,
+      Pelas [D]almas que no mundo eu ga[G]nhei.
 
       {soc: Coro}
-      Vou pescar os pecadores para Crlsto,
-      Neste mundo cheio de horror;
-      Não mais desanimarei;
-      Minha rede lançarei;
-      Muitos peixes apanhando p’ra o Senhor.
+      Vou pes[G]car os pecadores para Crlsto,
+      Neste [G]mundo cheio de [A]hor[D]ror;
+      Não mais [G]desanimarei;
+      Minha [Am]rede lança[C]rei;
+      Muitos [D]peixes apanhando p’ra o Se[G]nhor.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

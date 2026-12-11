@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 366
 titulo: Firmeza
@@ -6,21 +6,29 @@ pessoas:
   - William Batchelder Bradbury (1816-1868)
   - Edward Mote (1797-1874)
 versoes:
-  - chordpro: |-
-      Em nada ponho a minha fé, Se não na graça de Jesus;
-      No sacrifício remidor, No sangue do bom Redentor.
+  - tom: G
+    chordpro: |-
+      [G]Em nada [G/B]ponho a [D4]minha [D]fé, Se[Am7]não na [D7/4]graça [D7]de Je[G]sus;
+      [G]No sacri[G/B]fício [D4]remi[D]dor,
+      [Am7]No sangue [D7/4]do [D7]bom Reden[G]tor.
 
-      {c: Coro}
-      A minha fé e o meu amor estão firmados no Senhor;
-      Estão firmados no Senhor!
+      {soc: Coro}
+      A minha [G/B]fé e o meu a[C]mor
+      Estão [G/D]fir[D4]mados no Se[D]nhor.
+      [D/C]Es - [G/B]tão fir[C7M]mados [D7]no Se[G]nhor.
+      {eoc}
 
-      Se Lhe não posso a face ver, Na Sua graça vou viver;
-      Em cada transe sem falhar, Sempre hei de nEle confiar.
+      [G]Se lhe não [G/B]posso a [D4]face [D]ver, [Am7]Na sua [D7/4]gra - ça [D7]vou vi[G]ver;
+      [G]Em cada [G/B]transe, [D4]sem fa[D]lhar,
+      [Am7]Sempre hei de [D7/4]ne - [D7]le confi[G]ar
 
-      Seu juramento é mui leal, Abriga-me no temporal;
-      Ao vir cercar-me a tentação, É Cristo a minha salvação.
+      [G]Seu jura[G/B]mento é [D4]mui le[D]al, [Am7]Abriga-me [D7/4]no tempo[D7]ral; [G]
+      [G]Ao vir cer[G/B]car-me a [D4]tenta[D]ção,
+      [Am7]É Cristo a [D7/4]mi - [D7]nha salva[G]ção
 
-      Assim que o Seu clarim soar, Irei com Ele me encontrar;
-      E gozarei da redenção, Com todos que no céu estão.
+      [G]Assim que o [G/B]seu cla[D4]rim so[D]ar, [Am7]Irei com [D7/4]ele me en[D7]con[G]trar
+      [G]E goza[G/B]rei da [D4]reden[D]ção,
+      [Am7]Com todos [D7/4]que [D7]no céu es[G]tão.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

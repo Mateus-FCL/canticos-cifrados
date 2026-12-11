@@ -1,33 +1,28 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 285
 titulo: O Alvo Supremo
 versoes:
-  - chordpro: |-
-      O mundo vil já desprezei,
-      E seu caminho abominei;
-      Mes te suplico, ó Salvador:
-      A ti me eleva, Redentor!
+  - tom: G
+    chordpro: |-
+      [G]O mundo vil já [G/B]despre[C]zei, E seu ca[G]minho a[Em]bomi[D]u;
+      Mas Te [G]suplico, ó [G/B]Salva[C]dor: A [C#°]Ti me e[G/D]leva, Re[D]den-[G]tor!
 
-      {c: Coro}
-      Mais perto, sim, mais perto, sim,
-      Oh, junto a ti me eleva a mim,
-      Ao céu em que, meu Salvador,
-      Contigo esteja sem temor!
+      {soc: Coro}
+      Mais [G]perto, sim, mais [E7]perto, [Am]sim,
+      Oh! junto a [D7]ti me eleva a [G]mim.
+      Ao céu em [G/B]que, meu Salva[C]dor,
+      [C#°]Contigo es[G/D]teja sem [D]te-[G]mor!
+      {eoc}
 
-      No mundo não encontro paz,
-      Pois ele não me satisfaz;
-      Aqui só tenho que sofrer;
-      Contigo quero, pois, viver.
+      No [G]mundo não en[G/B]contro [C]paz, Pois ele [G]não me [Em]satis[D]faz;
+      A[G]qui só tenho [G/B]que so[C]frer, Con[C#°]tigo [G/D]quero, pois, [D]vi-[G]ver.
 
-      Desejo, sim, aqui viver,
-      Por tua causa me bater;
-      Já pela fé eu avistei
-      O lar em que descansarei.
+      De[G]sejo, sim, a[G/B]qui vi[C]ver, Por tua [G]causa [Em]me ba[D]ter;
+      Já [G]pela fé eu [G/B]avis[G]tei, O [C#°]lar em [G/D]que descan[D]sa-[G]rei.
 
-      À tua glória, já no fim,
-      Ó meu Jesus, me leva, sim,
-      E me sustenta até chegar
-      Às portas do celeste lar!
+      À [G]tua glória, [G/B]já no [C]fim, Ó meu Je[G]sus, me [Em]leva, [D]sim,
+      E me sus[G]tenta a[G/B]té che[G]gar, Às [C#°]portas [G/D]do ce[D]leste [G]lar!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

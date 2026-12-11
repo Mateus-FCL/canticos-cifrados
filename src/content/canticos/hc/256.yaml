@@ -1,71 +1,73 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 256
 titulo: Abandona Este Mundo de Horror
 versoes:
-  - chordpro: |-
-      Abandona este mar,
-      Onde podes naufragar;
-      Abandona este mundo de horror,
-      A maré te levará,
-      O teu barco quebrará,
-      Ó aceita a Jesus, o Salvador!
+  - tom: Ab
+    chordpro: |-
+      Aban[Ab]dona este mar,
+      Onde [Ab]podes naufragar;
+      Aban[Eb]dona este mundo de hor[Ab]ror,
+      A ma[Ab]ré te levará,
+      O teu [Db]barco quebrará,
+      Ó a[Eb]ceita a Jesus, o Salva[Ab]dor!
 
       {soc: Coro}
-      Abandona já duma vez,
-      Este proceloso mar.
-      Hoje sem tardar;
-      do castigo eternal,
-      E de morte tão falta,
-      Foge logo pecador com rapidez,
+      Aban[Db]dona já [Ab]duma vez,
+      Este [Bb]proceloso mar.
+      Hoje [Eb]sem tardar;
+      do cas[Ab]tigo eternal,
+      E de [Db]morte tão falta,
+      Foge [Eb]logo pecador com rapi[Ab]dez,
       {eoc}
 
-      Eis faróis a clarear
-      E perigos a marcar;
-      Abandona este mundo de horror,
-      Já na barra mais além,
-      O teu barco se sustém,
-      Ó Aceite a Jesus, o Salvador!
+      Eis fa[Ab]róis a clarear
+      E pe[Ab]rigos a marcar;
+      Aban[Eb]dona este mundo de hor[Ab]ror,
+      Já na [Ab]barra mais além,
+      O teu [Db]barco se sustém,
+      Ó A[Eb]ceite a Jesus, o Salva[Ab]dor!
 
       {soc: Coro}
-      Abandona já duma vez,
-      Este proceloso mar.
-      Hoje sem tardar;
-      do castigo eternal,
-      E de morte tão falta,
-      Foge logo pecador com rapidez,
+      Aban[Db]dona já [Ab]duma vez,
+      Este [Bb]proceloso mar.
+      Hoje [Eb]sem tardar;
+      do cas[Ab]tigo eternal,
+      E de [Db]morte tão falta,
+      Foge [Eb]logo pecador com rapi[Ab]dez,
       {eoc}
 
-      Eis que vozes sem cessar,
-      Não se cansam de clamar;
-      Abandona este mundo de horror,
-      Ó amigo, ouve já,
-      Essa voz te salvará.
-      Ó aceite a Jesus, o Salvador!
+      Eis que [Ab]vozes sem cessar,
+      Não se [Ab]cansam de clamar;
+      Aban[Eb]dona este mundo de hor[Ab]ror,
+      Ó a[Ab]migo, ouve já,
+      Essa [Db]voz te salvará.
+      Ó a[Eb]ceite a Jesus, o Salva[Ab]dor!
 
       {soc: Coro}
-      Abandona já duma vez,
-      Este proceloso mar.
-      Hoje sem tardar;
-      do castigo eternal,
-      E de morte tão falta,
-      Foge logo pecador com rapidez,
+      Aban[Db]dona já [Ab]duma vez,
+      Este [Bb]proceloso mar.
+      Hoje [Eb]sem tardar;
+      do cas[Ab]tigo eternal,
+      E de [Db]morte tão falta,
+      Foge [Eb]logo pecador com rapi[Ab]dez,
       {eoc}
 
-      Não escutas a Jesus,
-      Que te chama para luz?
-      Abandona este mundo de horror,
-      Se persistes em vagar,
-      Não te poderás salvar.
-      Ó Aceite a Jesus, o Salvador!
+      Não es[Ab]cutas a Jesus,
+      Que te [Ab]chama para luz?
+      Aban[Eb]dona este mundo de hor[Ab]ror,
+      Se per[Ab]sistes em vagar,
+      Não te [Db]poderás salvar.
+      Ó A[Eb]ceite a Jesus, o Salva[Ab]dor!
 
       {soc: Coro}
-      Abandona já duma vez,
-      Este proceloso mar.
-      Hoje sem tardar;
-      do castigo eternal,
-      E de morte tão falta,
-      Foge logo pecador com rapidez,
+      Aban[Db]dona já [Ab]duma vez,
+      Este [Bb]proceloso mar.
+      Hoje [Eb]sem tardar;
+      do cas[Ab]tigo eternal,
+      E de [Db]morte tão falta,
+      Foge [Eb]logo pecador com rapi[Ab]dez,
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

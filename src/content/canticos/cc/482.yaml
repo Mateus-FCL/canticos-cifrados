@@ -1,32 +1,25 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 482
 titulo: Guia, Ó Deus
 versoes:
-  - chordpro: |-
-      Guia, ó Deus, a minha sorte
-      Nesta peregrinação;
-      Frágil sou, mas tu és forte,
-      Não me largue a tua mão!
+  - tom: E
+    chordpro: |-
+      [E]Gui[A]a, ó [E]Deus, a mi[A]nha [E]sorte, Nesta pere[F#]gri - [B7]na-[F#]ção; [B7]
+      [B/A]Frágil sou, mas [E/G#]Tu és forte, Não [A]me [E]lar-[A]gue a [E/B]tu - [B7]a [E]mão.
 
-      Nesta terra de inimigos
-      Ando às vezes com pavor;
-      Pelo meio dos perigos
-      Guia-me meu Salvador.
+      [E]Nes-[A]ta [E]terra de i[A]ni-[E]migos, Ando às [F#]vezes [B7]com [F#]pa-[B7]vor;
+      [B/A]Pelo meio [E/G#]dos perigos,
+      Gui[A]a-[E]me [A]meu [E/B]Sal-[B7]va-[E]dor.
 
-      Nutre com maná celeste
-      Meu faminto coração;
-      O meu ser de paz reveste,
-      Livra-me da tentação.
+      [E]Nu-[A]tre [E]com maná [A]ce-[E]leste, Meu fa[F#]minto [B7]co - [F#]ra - [B7]ção;
+      [B/A]O meu ser de [E/G#]paz reveste, Li[A]vra-[E]me [A]da [E/B]ten-[B7]ta-[E]ção.
 
-      Fonte cristalina abriste,
-      De onde as vivas águas vêm;
-      Nesta luta amarga e triste,
-      Faz-me aproveitá-las bem.
+      [E]Fon-[A]te [E]cristali[A]na a[E]briste, De onde as [F#]vivas [B7]á-[F#]guas [B7]vêm;
+      [B/A]Nesta luta a[E/G#]marga e triste, Faz-[A]me a[E]pro-[A]vei - [E/B]tá-[B7]las [E]bem
 
-      E, chegando ao fim da estrada,
-      O Jordão hei de passar,
-      E acharei no céu morada,
-      Que Jesus foi preparar.
+      [E]E, [A]che-[E]gando ao fim [A]da es[E]trada, o jor[F#]dão hei [B7]de [F#]pas-[B7]sar
+      [B/A]E acharei no [E/G#]céu morada, que [A]Je-[E]sus [A]foi [E/B]pre-[B7]pa-[E]rar.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

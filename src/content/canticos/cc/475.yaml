@@ -1,27 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 475
 titulo: Lutar
 versoes:
-  - chordpro: |-
-      Vamos batalhar, juntos pelejar,
-      Todos guerrear, vamos já!
-      O inimigo que com as hostes vem
-      Tão feroz e mau, quem vencerá?
+  - tom: Bb
+    chordpro: |-
+      [Bb]Vamos batalhar, [Eb]juntos pe[Bb]lejar,
+      [F]Todos guerrear, [C7]vamos [F]já!
+      [Bb]O inimigo que [Eb]com as [Bb]hostes vem
+      Tão fe[Gm]roz e [Eb]mau, quem [Bb/F]ven-[F]ce - [Bb]rá?
 
-      Vamos, crentes, vamos já avante,
-      Firmes sempre contra Satanás!
-      Jesus Cristo é nosso Comandante,
-      Vai conosco o General capaz.
+      {soc: Coro}
+      [Bb]Vamos, crentes, [F]vamos já a[Bb]vante,
+      [D7]Firmes [Gm]sempre [C7]contra Sata[F]nás!
+      [Bb]Jesus Cristo é [F]nosso Coman[Bb]dante,
+      [D7]Vai [Gm]conosco [Eb]o [Bb/F]General [F]ca-[Bb]paz.
+      {eoc}
 
-      Vamos avançar, sem temor alçar
-      E fazer brilhar nossa luz!
-      Trevas vão fugir, glórias hão de vir,
-      Venham todos proclamar Jesus!
+      [Bb]Vamos avançar, [Eb]sem temor [Bb]alçar
+      [F]E fazer bri[C7]lhar nossa [F]luz!
+      [Bb]Trevas vão fugir, [Eb]glórias [Bb]hão de vir,
+      [Gm]Venham [Eb]todos pro[Bb/F]clamar [F]Je-[Bb]sus!
 
-      Ó glorioso Pai, o fiel não cai,
-      Sempre avante vai, vencedor!
-      Quando o fim chegar desse batalhar,
-      Vem nos coroar, por teu amor!
+      [Bb]Ó glorioso Pai, [Eb]o fi[Bb]el não cai,
+      [F]Sempre avante [C7]vai, vence[F]dor!
+      [Bb]Quando o fim chegar [Eb]desse [Bb]batalhar,
+      Vem-nos [Gm]coro-[Eb]ar, por [Bb/F]teu [F]a-[Bb]mor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

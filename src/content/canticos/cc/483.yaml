@@ -1,35 +1,37 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 483
 titulo: Pátria Celestial
 versoes:
-  - chordpro: |-
-      Pátria minha, por ti suspiro;
-      Quando no teu bom descanso chegarei?
-      Os patriarcas, de Deus amigos,
-      E os bons profetas, fieis, antigos,
-      Já entraram na tua glória,
-      Contemplando, em esplendor, o grande Rei.
+  - tom: G
+    chordpro: |-
+      [G]Pátria minha, por ti sus[D7]piro;
+      Quando [G]no teu bom des[D7]canso chega[G]rei?
+      Os pa[D7]triarcas, de Deus a[G]migos,
+      E os bons pro[D7]fetas, fi[A7]éis, an[D7]tigos,
+      Já en[G]traram na tua [D7]glória,
+      Contem[G]plando, em esplen[D7]dor, o grande [G]Rei.
 
-      Os remidos, tão perseguidos,
-      Pelo sangue já venceram o Dragão;
-      Por Jesus Cristo são vencedores,
-      E agora cantam os seus louvores
-      Pátria santa, desejo ver-te,
-      Ver com Cristo a redimida multidão.
+      Os re[G]midos tão perse[D7]guidos,
+      Pelo [G]sangue já ven[D7]ceram o Dra[G]gão;
+      Por Jesus [D7]Cristo são vence[G]dores,
+      E agora [D7]cantam os [A7]seus lou[D7]vores;
+      Pátria [G]santa, desejo [D7]ver-te,
+      Ver com [G]Cristo a redi[D7]mida multi[G]dão.
 
-      Lá, o rio das águas vivas
-      Sai do trono do Cordeiro e do Senhor:
-      É iluminoso desde a nascente,
-      Com o cristal é resplandecente;
-      Pela margem daquele rio
-      Andam os remidos com o Salvador.
+      Lá, o [G]rio das águas [D7]vivas
+      Sai do [G]trono do Cor[D7]deiro e do Se[G]nhor:
+      É lumi[D7]noso desde a nas[G]cente;
+      Como cris[D7]tal é res[A7]plande[D7]cente;
+      Pela [G]margem daquele [D7]rio
+      Andam [G]os remidos [D7]com o Salva[G]dor.
 
-      Não há pranto na minha pátria,
-      Nela nunca se dará separação;
-      Ali o trono de Deus descansa;
-      Ali teremos real bonança;
-      Os remidos da minha pátria
-      Com Jesus eternamente reinarão.
+      Não há [G]pranto na minha [D7]pátria,
+      Nela [G]nunca se da[D7]rá sepa[G]ração;
+      Ali o [D7]trono de Deus des[G]cansa,
+      Ali te[D7]remos re[A7]al bo[D7]nança;
+      Os re[G]midos da minha [D7]pátria
+      Com Je[G]sus eterna[D7]mente reina[G]rão.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

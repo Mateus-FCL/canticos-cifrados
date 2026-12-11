@@ -1,32 +1,28 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 502
 titulo: Um Pouco Mais
 versoes:
-  - chordpro: |-
-      Um pouco mais, e partirei
-      Para onde não há dor;
-      Um pouco mais, e viverei
-      Com Cristo, o Salvador.
+  - tom: F
+    chordpro: |-
+      [F]Um [Bb/C]pouco [F]mais, e [Bb/C]par[F]ti[F#°]rei, [C7/G]Para [C7]onde não há [F]dor;
+      [Bb/C]Um pouco [F]mais, e vi[Bb/C]verei, [F]Com [D°]Cristo, [C7/G]o [G7]Salva[C7]dor.
 
-      Um pouco mais, e eu entrarei
-      No gozo além do véu;
-      Com os remidos estarei
-      Pra sempre ali no céu.
+      {soc: Coro}
+      Um pouco [Gm7]mais, e eu [C7]vou sau[F]dar
+      [A7]No [Dm]céu o [G7]meu Se[C7]nhor;
+      [Bb/C]E ali sem [F]fim hei de e[F/A]xal[Bb]tar
+      [Gm7]A [F/C]graça e [C7]seu a[F]mor.
+      {eoc}
 
-      Um pouco mais, e encontrarei
-      Amados fiéis;
-      Com eles sempre entoarei
-      Louvor ao Rei dos reis.
+      [F]Um [Bb/C]pouco [F]mais, e eu en[Bb/C]tra[F]rei, [F#°]No [C7/G]gozo a[C7]lém do [F]véu;
+      [Bb/C]Com [F]os re[Bb/C]midos es[F]ta[D°]rei, [C7/G]Pra [G7]sempre a[C7]li no céu.
 
-      Um pouco mais, e eu ouvirei
-      A voz do Salvador:
-      "Fiel, bom servo, vem entrar
-      No gozo do Senhor."
+      [F]Um [Bb/C]pouco [F]mais, e en[Bb/C]con[F]tra[F#°]rei, [C7/G]A - [C7]mados e fi[F]éis;
+      [Bb/C]Com [F]eles [Bb/C]sempre en[F]to[D°]a-rei, [C7/G]Lou - [G7]vor ao [C7]Rei dos reis.
 
-      Um pouco mais, eu vou saudar
-      No céu o meu Senhor;
-      E ali sem fim hei de exaltar
-      A graça e seu amor.
+      [F]Um [Bb/C]pouco [F]mais, e eu ou[Bb/C]vi[F]rei, [F#°]A [C7/G]voz do [C7]Salva[F]dor:
+      [Bb/C]“Fiel, bom [F]servo, [Bb/C]vem en[F]trar, [D°]No [C7/G]gozo [G7]do Se[C7]nhor.”
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

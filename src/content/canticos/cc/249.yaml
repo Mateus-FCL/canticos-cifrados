@@ -1,45 +1,39 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 249
 titulo: Banquete do Belsazar
 pessoas:
   - Knowles Shaw (1834-1878)
 versoes:
-  - chordpro: |-
-      Numa orgia nefanda o rebelde Belsazar,
-      Com os grandes do seu reino, todos eles a folgar;
-      Com espanto pararam quando o rei estremeceu;
-      Na parede a mão divina escrevendo apareceu
+  - tom: F
+    chordpro: |-
+      [F]Numa orgia nefanda o re[Bb/C]belde Bel[F]sazar,
+      [F/A]Com os [Bb]grandes do seu [F]reino, [C/E]Todos [Dm]eles a [G7]fol[C7]gar;
+      Com es[F]panto pararam, Quando o [Bb/C]rei estreme[F]ceu:
+      [F/A]Na pa[Bb]rede a mão di[F]vina, [B°]Escre[F/C]vendo, apa[C]re[F]ceu.
 
-      Lá no céu a mão de Deus! lá no céu a mão de Deus!
-      Vê qual seja a tua sorte, a tua vida ou morte
-      Lá no céu escreve a mão de Deus.
+      {soc: Coro}
+      [Bb/C]Lá no [F]céu a mão [C]de [F]Deus! [Bb] [F]
+      [Dm]Lá no [Gm]céu a [C7]mão de [F]Deus! [C] [F]
+      Vê qual [F]seja a [Bb]tua [F]sorte,
+      [Bb]A tua vida ou [F]morte;
+      [Bb]Lá no [F]céu es[C]creve a mão de [F]Deus. [Bb] [F]
+      {eoc}
 
-      No palácio os festivos nobres não souberam ler,
-      Tal escrita na parede, logo o rei todo a tremer;
-      Vir mandou bem depressa o cativo Daniel;
-      Que do escrito na parede, deu a tradução fiel
+      [F]No palácio, os festivos, Nobres [Bb/C]não soube[F]ram ler
+      [F/A]Tal es[Bb]crita na pa[F]rede; [C/E]Logo o [Dm]rei, todo [G7]a tre[C7]mer,
+      Vir man[F]dou bem depressa, O [Bb/C]cativo Dani[F]el
+      [F/A]Que, do es[Bb]crito na pa[F]rede, [B°]Deu a [F/C]tradu[C]ção fi[F]el.
 
-      Lá no céu a mão de Deus! lá no céu a mão de Deus!
-      Vê qual seja a tua sorte, a tua vida ou morte
-      Lá no céu escreve a mão de Deus.
+      [F]A sentença foi grave, Ao mo[Bb/C]narca dos cal[F]deus,
+      [F/A]Que vi[Bb]via no pe[F]cado, [C/E]Sem te[Dm]mor nenhum [G7]de [C7]Deus:
+      “O teu [F]reino passou-se, Na pa[Bb/C]rede escrito es[F]tá;
+      [F/A]Na ba[Bb]lança da jus[F]tiça, [B°]A tua [F/C]alma em [C]falta es[F]tá.”
 
-      A sentença foi grave ao monarca dos caldeus,
-      Que vivia no pecado sem temor nenhum de Deus;
-      O teu reino passou-se, na parede escrito está;
-      Na balança da justiça a tua alma em falta está.
-
-      Lá no céu a mão de Deus! lá no céu a mão de Deus!
-      Vê qual seja a tua sorte, a tua vida ou morte
-      Lá no céu escreve a mão de Deus.
-
-      Tua vida ó amigo, nesta hora escrita está,
-      O registro dos teus atos Deus no céu escreve já;
-      Que Jesus pois te faça tal escrita compreender;
-      Que em havendo tempo possas Sua graça receber.
-
-      Lá no céu a mão de Deus! lá no céu a mão de Deus!
-      Vê qual seja a tua sorte, a tua vida ou morte
-      Lá no céu escreve a mão de Deus.
+      [F]Tua vida, ó amigo, Nesta [Bb/C]hora escrita es[F]tá;
+      [F/A]O re[Bb]gistro dos teus [F]atos, [C/E]Deus, no [Dm]céu, es[G7]creve [C7]já;
+      Que Je[F]sus, pois, te faça, Tal es[Bb/C]crita compreen[F]der,
+      [F/A]Que, em ha[Bb]vendo tempo, [F]possas [B°]Sua [F/C]graça [C]rece[F]ber.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

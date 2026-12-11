@@ -1,26 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 455
 titulo: Heróis
 versoes:
-  - chordpro: |-
-      Erguei-vos, cristãos! O clarim já soou;
-      À guerra vos chama quem vos libertou.
-      Os lombos cingidos, nas armas pegai;
-      À sombra da cruz, corajosos, lutai!
+  - tom: A
+    chordpro: |-
+      [A]Erguei-vos, [D/E]cris-[A]tãos! O clarim já [E]so - [A]ou;
+      À [E]guerra vos [C#m]chama quem [B7/4]vos [B7]liber-[E]tou.
+      [A/C#]Os [D]lombos [E/D]cin - [A/C#]gidos, nas [D]armas [D#°]pe - [E]gai;
+      [A/C#]À [D]sombra da [A/E]cruz, cora[E]josos, lu[A]tai!
 
-      Oh, sede heróis! (bis)
-      Sim, sede heróis,
-      E por Cristo lutai!
+      {soc: Coro}
+      [A]Oh! [D/E]sede he[A]róis! Oh! [D/E]sede he[D]róis!
+      [A]Sim, [A/C#]sede he[D]róis, e por [A]Cristo [E]lu-[A]tai!
+      {eoc}
 
-      Das hostes do mal não tenhais mais temor;
-      Com zelo segui vosso bom Salvador!
-      Na santa peleja, formados, entrai;
-      À sombra da cruz, corajosos, lutai!
+      Das [A]hostes [D/E]do [A]mal não tenhais mais [E]te-[A]mor;
+      Com [E]zelo se[C#m]gui vosso [B7/4]bom [B7]Salva-[E]dor!
+      [A/C#]Na [D]santa [E/D]pe - [A/C#]leja, for[D]mados, [D#°]en - [E]trai;
+      [A/C#]À [D]sombra da [A/E]cruz, cora[E]josos, lu[A]tai!
 
-      As forças do mal ide já enfrentar;
-      Das suas prisões os cativos livrar!
-      Valentes, a vossa firmeza mostrai;
-      À sombra da cruz, corajosos, lutai!
+      As [A]forças [D/E]do [A]mal ide já en[E]fren-[A]tar;
+      Das [E]suas pri[C#m]sões os ca[B7/4]tivos [B7]li - [E]vrar!
+      [A/C#]Va - [D]lentes, [E/D]a [A/C#]vossa fir[D]meza [D#°]mos-[E]trai;
+      [A/C#]À [D]sombra da [A/E]cruz, cora[E]josos, lu[A]tai!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

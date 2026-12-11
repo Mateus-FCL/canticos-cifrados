@@ -1,22 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 175
 titulo: Minha Aspiração
 versoes:
-  - chordpro: |-
-      Cristo, bom Mestre, eis meu querer;
-      Tua vontade sempre fazer;
-      Faze-me forte pra resistir
-      Duras fraquezas que possam vir.
+  - tom: D
+    chordpro: |-
+      [D]Cristo, bom [Em/D]Mes - [D]tre, [Bm]eis meu que[A]rer: [A4] [A]
+      Tua [A4]vonta - [A]de [A/G] sempre fa[D/F#]zer; [G/A]
+      [D]Faze-me [Em/D]for - [D]te [D/F#]pra resis[G]tir
+      [G#°]Duras fra[D/A]quezas [G/A]que possam [D]vir. [G] [D]
 
-      Cristo, bom Mestre, eis meu querer;
-      Mais santidade de vida ter;
-      Faze-me firme, Cristo, meu Deus,
-      Para não deixar a senda dos céus.
+      [D]Cristo, bom [Em/D]Mes - [D]tre, [Bm]eis meu que[A]rer: [A4] [A]
+      Mais santi[A4]da - [A]de [A/G] de vida [D/F#]ter; [G/A]
+      [D]Faze-me [Em/D]fir - [D]me, [D/F#]Cristo, meu [G]Deus,
+      [G#°]Pra não dei[D/A]xar a [G/A]senda dos [D]céus. [G] [D]
 
-      Cristo, bom Mestre, eis meu querer;
-      Todas as minhas faltas vencer;
-      Faze-me rijo para lutar,
-      Para a vitória sempre ganhar.
+      [D]Cristo, bom [Em/D]Mes - [D]tre, [Bm]eis meu que[A]rer: [A4] [A]
+      Todas as [A4]mi - [A]nhas [A/G] faltas ven[D/F#]cer; [G/A]
+      [D]Faze-me [Em/D]ri - [D]jo [D/F#]para lu[G]tar,
+      [G#°]Para a vi[D/A]tória [G/A]sempre ga[D]nhar. [G] [D]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

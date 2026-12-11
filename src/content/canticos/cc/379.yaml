@@ -1,27 +1,21 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 379
 titulo: Laços Benditos
 versoes:
-  - chordpro: |-
-      Benditos laços são
-      Os do fraterno amor,
-      Que nesta santa comunhão
-      Nos unem ao Senhor.
+  - tom: F
+    chordpro: |-
+      [F]Benditos [C]laços [F]são, [F7]Os [Bb]do fra[F/C]terno a[C7]mor,
+      Que [C/Bb]nesta [F/A]santa [C7/G]comu[F]nhão, [Bb]Nos [F/C]unem [Bb]ao [C4]Se-[C]nhor. [F]
 
-      Ao mesmo trono vão
-      As nossas petições;
-      É mútuo o gozo, ou a aflição
-      Dos nossos corações.
+      Ao [F]mesmo [C]trono [F]vão, [F7]As [Bb]nossas [F/C]peti[C7]ções
+      É [C/Bb]mútuo o [F/A]gozo, ou a a[C7/G]fli[F]ção, [Bb]Dos [F/C]nossos [Bb]co-[C4]ra-[C]ções. [F]
 
-      Aqui tudo é comum,
-      O rir e o prantear;
-      Em Cristo somos todos um,
-      No gozo e no lidar.
+      A[F]qui tudo [C]é co[F]mum, [F7]O [Bb]rir e [F/C]o pran[C7]tear;
+      Em [C/Bb]Cristo [F/A]somos [C7/G]todos [F]um, [Bb]No [F/C]gozo e [Bb]no [C4]li - [C]dar. [F]
 
-      Se desta santa união
-      Nos vamos separar,
-      No céu eterna comunhão
-      Havemos de gozar.
+      Se [F]desta [C]santa u[F]nião, [F7]Nos [Bb]vamos se[F/C]pa[C7]rar,
+      No [C/Bb]céu e[F/A]terna [C7/G]comu[F]nhão, [Bb]Ha-[F/C]vemos [Bb]de [C4]go-[C]zar. [F]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

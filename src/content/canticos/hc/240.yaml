@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 240
 titulo: Oh Dia Alegre
 versoes:
-  - chordpro: |-
-      Cristo pode hoje vir,
-      Oh dia alegre! Irei amigos ver;
-      O mal terá o seu fim.
-      Se Cristo do céu descer!
+  - tom: Db
+    chordpro: |-
+      [Db]Cristo pode hoje vir,
+      [Ab]Oh dia a[Db]le[Gb]gre! Irei a[Ab]migos [Db]ver;
+      [Gb]O mal terá o seu [Db]fim.
+      Se [Eb]Cristo do céu des[Ab]cer!
 
       {soc: Coro}
-      Oh dia alegre, da vinda de Jesus!
-      Jesus vem buscar-me para os céus;
-      Ele vem breve para os Seus;
-      Oh dia alegre! Da vinda de Jesus!
+      [Db]Oh dia a[Ab]legre, da vinda de Je[Db]sus!
+      Je[Db]sus vem buscar-me [Ab]para os céus;
+      [Ab]Ele vem breve [Db]para os Seus;
+      [Db]Oh dia [Gb]alegre! [Ab]Da vinda de Je[Db]sus!
       {eoc}
 
-      Se hoje for pra meu lar,
-      Oh dia alegre! Parece-me ouvir
-      Os salvos cantando: “Vem!’
-      Quem dera pra o céu partir!
+      [Db]Se hoje for pra meu lar,
+      [Ab]Oh dia a[Db]le[Gb]gre! Parece-[Ab]me ou[Db]vir
+      [Gb]Os salvos cantando: “[Db]Vem!’
+      Quem de[Eb]ra pra o céu par[Ab]tir!
 
       {soc: Coro}
-      Oh dia alegre, da vinda de Jesus!
-      Jesus vem buscar-me para os céus;
-      Ele vem breve para os Seus;
-      Oh dia alegre! Da vinda de Jesus!
+      [Db]Oh dia a[Ab]legre, da vinda de Je[Db]sus!
+      Je[Db]sus vem buscar-me [Ab]para os céus;
+      [Ab]Ele vem breve [Db]para os Seus;
+      [Db]Oh dia [Gb]alegre! [Ab]Da vinda de Je[Db]sus!
       {eoc}
 
-      Por que ansioso estar?
-      Oh dia alegreI Há luz na margem além;
-      Temporal nunca haverá;
-      Do céu breve Cristo vem!
+      [Db]Por que ansioso estar?
+      [Ab]Oh dia a[Db]le[Gb]greI Há luz [Ab]na margem a[Db]lém;
+      [Gb]Temporal nunca have[Db]rá;
+      Do [Eb]céu breve Cristo [Ab]vem!
 
       {soc: Coro}
-      Oh dia alegre, da vinda de Jesus!
-      Jesus vem buscar-me para os céus;
-      Ele vem breve para os Seus;
-      Oh dia alegre! Da vinda de Jesus!
+      [Db]Oh dia a[Ab]legre, da vinda de Je[Db]sus!
+      Je[Db]sus vem buscar-me [Ab]para os céus;
+      [Ab]Ele vem breve [Db]para os Seus;
+      [Db]Oh dia [Gb]alegre! [Ab]Da vinda de Je[Db]sus!
       {eoc}
 
-      Fiel a Jesus estou,
-      Oh dia alegre! Livre estou pra dizer:
-      "Cristo é tudo p’ra mim”;
-      Do céu virá com poder!
+      [Db]Fiel a Jesus estou,
+      [Ab]Oh dia a[Db]legre! [Gb]Livre es[Ab]tou pra di[Db]zer:
+      "[Gb]Cristo é tudo p’ra [Db]mim”;
+      Do [Eb]céu virá com po[Ab]der!
 
       {soc: Coro}
-      Oh dia alegre, da vinda de Jesus!
-      Jesus vem buscar-me para os céus;
-      Ele vem breve para os Seus;
-      Oh dia alegre! Da vinda de Jesus!
+      [Db]Oh dia a[Ab]legre, da vinda de Je[Db]sus!
+      Je[Db]sus vem buscar-me [Ab]para os céus;
+      [Ab]Ele vem breve [Db]para os Seus;
+      [Db]Oh dia [Gb]alegre! [Ab]Da vinda de Je[Db]sus!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

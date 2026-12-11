@@ -1,32 +1,28 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 206
 titulo: Promessa Gloriosa
 versoes:
-  - chordpro: |-
-      Vitória como a de Jesus
-      Ninguém jamais ouviu;
-      Morrendo numa ignóbil cruz
-      A paz nos conseguiu!
+  - tom: G
+    chordpro: |-
+      Vi[G]tória como a [C]de Je[G]sus, Nin[D7]guém jamais ou[G]viu,
+      Mor[G]rendo numa ig[C]nóbil [G]cruz, A [A7]paz nos conse[D7]guiu!
 
-      Que bênção para o pecador
-      Poder achar perdão,
-      Gozar o dom consolador
-      Da eterna salvação!
+      {soc: Coro}
+      Oh! [G]vinde todos de [D4]graça ob[D]ter
+      Salva[D7]ção e paz, tra[G]zidas por Jesus;
+      [C/D]Oh! [G]vinde já [G/B] dele re[C]ceber
+      [C#°]O [G/D]dom que pela [D7]fé nos vem da [G]cruz!
+      {eoc}
 
-      Oh, vinde todos de graça obter
-      Salvação e paz, trazidas por Jesus;
-      Oh, vinde já dele receber
-      O dom que pela fé nos vem da cruz!
+      Que [G]bênção para o pe[C]ca[G]dor, Po[D7]der achar per[G]dão,
+      Go[G]zar o dom con[C]sola[G]dor, Da e[A7]terna salva[D7]ção!
 
-      Ó Deus, precioso é teu favor
-      Que por Jesus tu dás
-      Ao mais indigno pecador
-      Que em ti procura paz!
+      Ó [G]Deus, precioso é [C]teu fa[G]vor, Que [D7]por Jesus tu [G]dás
+      Ao [G]mais indigno pe[C]ca[G]dor, Que em [A7]ti procura [D7]paz!
 
-      Ó tu que estás na escuridão,
-      Sem Deus, sem fé, sem luz,
-      Escuta a voz de salvação,
-      E rende-te a Jesus!
+      Ó [G]tu que estás na escu[C]ri[G]dão, Sem [D7]Deus, sem fé, sem [G]luz,
+      Es[G]cuta a voz de [C]salva[G]ção, E [A7]rende-te a Je[D7]sus!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

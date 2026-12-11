@@ -1,19 +1,21 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 487
 titulo: Doxologia
 versoes:
-  - chordpro: |-
-      Glória! Glória! Glória seja ao grande Deus onipotente
-      Ao Teu nome damos glória porque és onisciente;
-      Aleluia! Aleluia a Deus Pai onipresente.
+  - tom: Eb
+    chordpro: |-
+      [Eb]Glória! Glória! Glória seja ao [Ab]grande Deus onipo[Bb]tente
+      Ao Teu [Eb]nome damos gló[Ab]ria porque és onis[Bb]ciente;
+      Ale[Eb]luia! Ale[Ab]luia a Deus [Bb]Pai onipre[Eb]sente.
 
-      Glória! Glória! Glória a Jesus, o Salvador amado,
-      Ao Teu nome damos glória, porque tens nos libertado
-      Aleluia! Aleluia a Jesus ressuscitado.
+      [Eb]Glória! Glória! Glória a Je[Ab]sus, o Salvador [Bb]amado,
+      Ao Teu [Eb]nome damos gló[Ab]ria, porque tens nos liber[Bb]tado
+      Ale[Eb]luia! Ale[Ab]luia a Je[Bb]sus ressusci[Eb]tado.
 
-      Glória! Glória! Glória seja dada ao Espírito Santo,
-      Ao Teu nome damos glória, entoamos este canto;
-      Aleluia! Aleluia ao Deus trino, ao Deus Santo.
+      [Eb]Glória! Glória! Glória seja [Ab]dada ao Espírito [Bb]Santo,
+      Ao Teu [Eb]nome damos gló[Ab]ria, entoamos este [Bb]canto;
+      Ale[Eb]luia! Ale[Ab]luia ao Deus [Bb]trino, ao Deus [Eb]Santo.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

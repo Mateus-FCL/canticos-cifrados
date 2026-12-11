@@ -1,25 +1,27 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 536
 titulo: Amigo Sem Igual
 versoes:
-  - chordpro: |-
-      Amigo sem igual!
-      Amigo sem igual!
-      Jesus morreu, em meu lugar,
-      A fim de me salvar.
-      Amigo sem igual!
-      Amigo sem igual!
-      Seu grande amor não mudará,
-      E nunca falhará.
+  - tom: G
+    chordpro: |-
+      Ami[G]go sem igual!
+      Ami[D]go sem igual!
+      Je[D]sus morreu, em meu lugar,
+      A [D]fim de me sal[G]var.
+      Ami[G]go sem igual!
+      Ami[G]go sem i[D]gual!
+      Seu [D]grande amor não [A]muda[D]rá,
+      E [D]nunca falha[G]rá.
 
-      Amigo sem igual!
-      Amigo sem igual!
-      Bem perto está e quer salvar
-      Quem nele confiar.
-      Amigo sem igual!
-      Amigo sem igual!
-      Convida com imenso amor
-      A todo o pecador.
+      Ami[G]go sem igual!
+      Ami[D]go sem igual!
+      Bem [D]perto está e quer salvar
+      Quem ne[D]le con[G]fiar.
+      Ami[G]go sem igual!
+      Ami[G]go sem i[D]gual!
+      Con[D]vida com i[A]menso a[D]mor
+      A [D]todo o peca[G]dor.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,67 +1,69 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 212
 titulo: Os Guerreiros Se Preparam
 versoes:
-  - chordpro: |-
-      Os guerreiros se preparam para a grande luta
-      É Jesus, o Capitão, que avante os levará.
-      A mílicia dos remidos marcha impoluta;
-      Certa que vitória alcançará!
+  - tom: Bb
+    chordpro: |-
+      [Bb]Os guerreiros se preparam [F]para a grande [Bb]luta
+      É Jesus, o [Bb]Capitão, que a[C]vante os leva[F]rá.
+      [Bb]A mílicia dos remidos [F]marcha impo[Bb]luta;
+      [Eb]Certa que vi[Bb]tória al[F]cança[Bb]rá!
 
       {soc: Coro}
-      Eu quero estar com Cristo,
-      Onde a luta se travar,
-      No lance imprevisto
-      Na frente m’encontrar.
-      Até que O possa ver na glória,
-      Se alegrando da vitória,
-      Onde Deus vai me coroar!
+      [Bb]Eu quero estar com Cristo,
+      Onde a [Bb]luta se tra[F]var,
+      No [F]lance impre[Bb]visto
+      Na [C]frente m’encon[F]trar.
+      Até que O [Bb]possa ver na glória,
+      Se ale[Eb]grando da vi[Bb]tória,
+      Onde [Bb]Deus vai me [F]co[Bb]roar!
       {eoc}
 
-      Eis os batalhões de Cristo prosseguindo avante,
-      Não os vês com que valor combatem contra o mal?
-      Podes tu ficar dormindo, mesmo vacilante,
-      Quando atacam outros a Belial?
+      [Bb]Eis os batalhões de Cristo [F]prosseguindo a[Bb]vante,
+      [Eb]Não os vês com [Bb]que valor com[C]batem contra o [F]mal?
+      [Bb]Podes tu ficar dormindo, [F]mesmo vaci[Bb]lante,
+      [Eb]Quando atacam ou[Bb]tros a Be[F][Bb]lial?
 
       {soc: Coro}
-      Eu quero estar com Cristo,
-      Onde a luta se travar,
-      No lance imprevisto
-      Na frente m’encontrar.
-      Até que O possa ver na glória,
-      Se alegrando da vitória,
-      Onde Deus vai me coroar!
+      [Bb]Eu quero estar com Cristo,
+      Onde a [Bb]luta se tra[F]var,
+      No [F]lance impre[Bb]visto
+      Na [C]frente m’encon[F]trar.
+      Até que O [Bb]possa ver na glória,
+      Se ale[Eb]grando da vi[Bb]tória,
+      Onde [Bb]Deus vai me [F]co[Bb]roar!
       {eoc}
 
       Dá-te pressa, não vaciles, hoje Deus te chama
-      Para vires pelejar ao lado do Senhor;
-      Entra na batalha onde mais o fogo inflama,
-      E peleja contra o vil tentador!
+      [Eb]Para vires [Bb]pelejar ao [C]lado do Se[F]nhor;
+      [Bb]Entra na batalha onde [F]mais o fogo in[Bb]flama,
+      [Eb]E peleja [Bb]contra o [F]vil tenta[Bb]dor!
 
       {soc: Coro}
-      Eu quero estar com Cristo,
-      Onde a luta se travar,
-      No lance imprevisto
-      Na frente m’encontrar.
-      Até que O possa ver na glória,
-      Se alegrando da vitória,
-      Onde Deus vai me coroar!
+      [Bb]Eu quero estar com Cristo,
+      Onde a [Bb]luta se tra[F]var,
+      No [F]lance impre[Bb]visto
+      Na [C]frente m’encon[F]trar.
+      Até que O [Bb]possa ver na glória,
+      Se ale[Eb]grando da vi[Bb]tória,
+      Onde [Bb]Deus vai me [F]co[Bb]roar!
       {eoc}
 
-      A peleja é tremenda, torna-se renhida,
-      Mas são poucos os soldados para batalhar;
+      [Bb]A peleja é tremenda, [F]torna-se re[Bb]nhida,
+      [Eb]Mas são poucos [Bb]os soldados [C]para bata[F]lhar;
       Ó vem libertar as pobres almas oprimidas
-      De quem furioso, as quer tragar!
+      [Eb]De quem furio[Bb]so, as [F]quer tra[Bb]gar!
 
       {soc: Coro}
-      Eu quero estar com Cristo,
-      Onde a luta se travar,
-      No lance imprevisto
-      Na frente m’encontrar.
-      Até que O possa ver na glória,
-      Se alegrando da vitória,
-      Onde Deus vai me coroar!
+      [Bb]Eu quero estar com Cristo,
+      Onde a [Bb]luta se tra[F]var,
+      No [F]lance impre[Bb]visto
+      Na [C]frente m’encon[F]trar.
+      Até que O [Bb]possa ver na glória,
+      Se ale[Eb]grando da vi[Bb]tória,
+      Onde [Bb]Deus vai me [F]co[Bb]roar!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 314
 titulo: O pai bondoso
 versoes:
-  - chordpro: |-
+  - tom: Eb
+    chordpro: |-
       Um Pai bondoso tenho lá no céu.
       Um Pai bondoso tenho lá no céu,
-      A Ele breve eu irei,
-      E a meu Pai, no céu verei;
-      Eu irei, eu irei, eu irei ao céu;
-      Eu irei, eu irei, eu irei ao céu;
-      Meu Pai me chama, vou andar
-      Pra Sua face contemplar.
+      [Eb]A Ele [Ab]breve eu i[Eb]rei,
+      [Bb]E a meu Pai, no céu ve[Eb]rei;
+      Eu i[Eb]rei, eu irei, eu irei ao [Bb]céu;
+      Eu i[Bb]rei, eu irei, eu irei ao [Eb]céu;
+      Meu [Eb]Pai me [Ab]chama, vou an[Eb]dar
+      Pra [Bb]Sua face contem[Eb]plar.
 
-      Um Salvador eu tenho lá no céu;
-      Um Salvador eu tenho lá no céu;
-      A Ele presto eu irei,
-      Seu esplendor no céu verei,
-      Eu verei, eu verei, eu verei no céu,
-      Eu verei, eu verei, eu verei no céu.
-      Jesus ao céu me levará
-      E grande gozo me dará.
+      [Eb]Um Salvador eu tenho lá no [Bb]céu;
+      [Bb]Um Salvador eu tenho lá no [Eb]céu;
+      [Eb]A Ele [Ab]presto eu i[Eb]rei,
+      [Bb]Seu esplendor no céu ve[Eb]rei,
+      Eu ve[Eb]rei, eu verei, eu verei no [Bb]céu,
+      Eu ve[Bb]rei, eu verei, eu verei no [Eb]céu.
+      Je[Eb]sus ao [Ab]céu me le[Eb]vará
+      E [Bb]grande gozo me da[Eb]rá.
 
-      Uma coroa tenho lá no céu:
-      Uma coroa tenho lá no céu;
-      De espinhos a teve o Salvador,
-      Mas eu terei de esplendor,
-      Eu terei, eu terei, eu terei no céu;
-      Eu terei, eu terei, eu terei no céu;
-      Jesus coroa me dará,
-      Que minha fronte cingirá.
+      [Eb]Uma coroa tenho lá no [Bb]céu:
+      [Bb]Uma coroa tenho lá no [Eb]céu;
+      De es[Eb]pinhos [Ab]a teve o Salva[Eb]dor,
+      [Bb]Mas eu terei de esplen[Eb]dor,
+      Eu te[Eb]rei, eu terei, eu terei no [Bb]céu;
+      Eu te[Bb]rei, eu terei, eu terei no [Eb]céu;
+      Je[Eb]sus co[Ab]roa me da[Eb]rá,
+      Que [Bb]minha fronte cingi[Eb]rá.
 
-      Nós nos encontraremos lá no céu;
-      Nós nos encontraremos lá no céu;
-      Unidos todos ao Senhor,
-      E cheios sempre de amor;
-      Andarei, andarei, andarei pro céu,
-      Andarei, andarei, andarei p’ro céu,
-      A paz eterna lá terei.
-      A face de Jesus verei.
+      [Eb]Nós nos encontraremos lá no [Bb]céu;
+      [Bb]Nós nos encontraremos lá no [Eb]céu;
+      U[Eb]nidos [Ab]todos ao Se[Eb]nhor,
+      E [Bb]cheios sempre de a[Eb]mor;
+      Anda[Eb]rei, andarei, andarei pro [Bb]céu,
+      Anda[Bb]rei, andarei, andarei p’ro [Eb]céu,
+      A [Eb]paz e[Ab]terna lá te[Eb]rei.
+      [Bb]A face de Jesus ve[Eb]rei.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

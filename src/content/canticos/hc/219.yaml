@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 219
 titulo: O Amor do Criador
 versoes:
-  - chordpro: |-
-      Os raios do amor de Deus,
-      Brilharam na minh’alma,
-      E o fim eu vi dos dias meus,
-      Também Um que me salva;
-      Eu tenho já do céu a luz.
-      Das trevas fui liberto,
-      Agora Cristo me conduz
-      Nas plagas do deserto!
+  - tom: Eb
+    chordpro: |-
+      Os [Eb]raios do amor de Deus,
+      Bri[Ab]lharam na mi[Bb]nh’alma,
+      E o [Eb]fim eu vi dos dias meus,
+      Tam[F]bém Um que me [Bb]salva;
+      Eu [Eb]tenho já do [Ab]céu a [Eb]luz.
+      Das [Bb]trevas fui liberto,
+      A[Eb]gora Cristo [Ab]me con[Eb]duz
+      [Fm]Nas plagas [Bb]do deser[Eb]to!
 
       {soc: Coro}
-      O Teu amor, ó Criador,
-      Se revelou ali na cruz.
-      Quando expirou em meu lugar
-      Quem me salvou: - o meu Jesus.
+      O Teu a[Eb]mor, ó Criador,
+      Se reve[Bb]lou ali na [Eb]cruz.
+      Quando expi[Eb]rou em meu lu[Ab]gar
+      Quem me sal[Bb]vou: - o meu Je[Eb]sus.
       {eoc}
 
-      Ao meu Jesus darei louvor,
-      Pois hoje compreendo,
-      Que o amor do grande Redentor,
-      Vai tudo me provendo;
-      Já dantes desta criação
-      Jesus me preparava
-      A mais perfeita salvação;
-      Oh! Quanto a mim amava!
+      Ao [Eb]meu Jesus darei louvor,
+      [Ab]Pois hoje com[Bb]preendo,
+      Que o a[Eb]mor do grande Redentor,
+      Vai [F]tudo me pro[Bb]vendo;
+      Já [Eb]dantes desta [Ab]cria[Eb]ção
+      Je[Bb]sus me preparava
+      A [Eb]mais perfeita [Ab]salva[Eb]ção;
+      Oh! [Fm]Quan[Bb]to a mim ama[Eb]va!
 
       {soc: Coro}
-      O Teu amor, ó Criador,
-      Se revelou ali na cruz.
-      Quando expirou em meu lugar
-      Quem me salvou: - o meu Jesus.
+      O Teu a[Eb]mor, ó Criador,
+      Se reve[Bb]lou ali na [Eb]cruz.
+      Quando expi[Eb]rou em meu lu[Ab]gar
+      Quem me sal[Bb]vou: - o meu Je[Eb]sus.
       {eoc}
 
-      O dom precioso de Jesus,
-      Oh! Deus, me revelaste!
-      E Teu amor, celeste luz,
-      Em mim Tu derramaste!
-      Quem medirá o amor de Deus,
-      Tão santo, insondável,
-      O qual enche os mais altos céus;
-      Amor inesgotável!
+      O [Eb]dom precioso de Jesus,
+      Oh! [Ab]Deus, me reve[Bb]laste!
+      E [Eb]Teu amor, celeste luz,
+      Em [F]mim Tu derra[Bb]maste!
+      Quem [Eb]medirá o a[Ab]mor de [Eb]Deus,
+      Tão [Bb]santo, insondável,
+      O [Eb]qual enche os [Ab]mais altos [Eb]céus;
+      A[Fm]mor i[Bb]nesgotá[Eb]vel!
 
       {soc: Coro}
-      O Teu amor, ó Criador,
-      Se revelou ali na cruz.
-      Quando expirou em meu lugar
-      Quem me salvou: - o meu Jesus.
+      O Teu a[Eb]mor, ó Criador,
+      Se reve[Bb]lou ali na [Eb]cruz.
+      Quando expi[Eb]rou em meu lu[Ab]gar
+      Quem me sal[Bb]vou: - o meu Je[Eb]sus.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

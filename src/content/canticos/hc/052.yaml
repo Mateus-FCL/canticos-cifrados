@@ -1,52 +1,54 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 52
 titulo: Tudo Está Bem
 versoes:
-  - chordpro: |-
-      Pelo amor de Deus bendito,
-      Vai tudo bem!
-      Seu amor é infinito:
-      Tudo está bem!
-      Esse amor nos tem provado.
-      Em Seu Filho muito amado,
-      Que, por nós, foi imolado.
-      Sim, sim, ‘stá bem!
+  - tom: D
+    chordpro: |-
+      [D]Pelo a[G]mor de Deus bendi[D]to,
+      [A]Vai tudo [D]bem!
+      [D]Seu a[G]mor é infi[D]nito:
+      [A]Tudo está [D]bem!
+      [D]Esse a[A]mor nos [G]tem pro[D]vado.
+      [D]Em [G/B]Seu Filho [A]muito [A/C#]amado,
+      [G]Que, por nós, [D]foi imolado.
+      [A]Sim, sim, ‘stá [D]bem!
 
-      Cristo, agora, o cetro empunha:
-      Vai tudo bem!
-      Quem morreu é quem governa:
-      Tudo está bem!
-      Seu amor é imutável,
-      Seu poder inabalável,
-      Seu cuidado é incansável,
-      Sim, sim, ‘stá bem!
+      [D]Cristo, a[G]gora, o cetro em[D]punha:
+      [A]Vai tudo [D]bem!
+      [D]Quem mor[G]reu é quem go[D]verna:
+      [A]Tudo está [D]bem!
+      [D]Seu a[A]mor [G]é imu[D]tável,
+      [D]Seu po[G/B]der i[A]naba[A/C#]lável,
+      [G]Seu cuidado é [D]incansável,
+      [A]Sim, sim, ‘stá [D]bem!
 
-      A fé canta na tristeza:
-      Vai tudo bem!
-      Canta, sim, e com firmeza:
-      Tudo está bem!
-      Pois se Deus é quem nos guia,
-      Ternamente nos vigia,
-      Com bondade, noite e dia.
-      Sim, sim, ‘stá bem!
+      [D]A fé [G]canta na tris[D]teza:
+      [A]Vai tudo [D]bem!
+      [D]Canta, [G]sim, e com fir[D]meza:
+      [A]Tudo está [D]bem!
+      [D]Pois se [A]Deus é [G]quem nos [D]guia,
+      [D]Terna[G/B]mente [A]nos vi[C#]gia,
+      [G]Com bondade, noi[D]te e dia.
+      [A]Sim, sim, ‘stá [D]bem!
 
-      Por caminhos escabrosos,
-      Vai tudo bem!
-      Ou por mares tormentosos,
-      Tudo está bem!
-      A Jesus tudo obedece;
-      Sempre o mesmo permanece!
-      Nem um só dos Seus esquece!
-      Sim, sim, ‘stá bem!
+      [D]Por ca[G]minhos esca[D]brosos,
+      [A]Vai tudo [D]bem!
+      [D]Ou por [G]mares tormen[D]tosos,
+      [A]Tudo está [D]bem!
+      [D]A Je[A]sus tu[G]do obe[D]dece;
+      [D]Sempre o [G/B]mesmo [A]perma[A/C#]nece!
+      [G]Nem um só dos [D]Seus esquece!
+      [A]Sim, sim, ‘stá [D]bem!
 
-      Quer na vida, quer na morte,
-      Vai tudo bem!
-      Quão feliz é nossa sorte!
-      Tudo está bem!
-      Pelo sangue resgatados,
-      E do mundo separados.
-      Sempre por Jesus guardados.
-      Sim, sim, ‘stá bem!
+      [D]Quer na [G]vida, quer na [D]morte,
+      [A]Vai tudo [D]bem!
+      [D]Quão fe[G]liz é nossa [D]sorte!
+      [A]Tudo está [D]bem!
+      [D]Pelo [A]sangue [G]resga[D]tados,
+      [D]E do [G/B]mundo [A]sepa[A/C#]rados.
+      [G]Sempre por Je[D]sus guardados.
+      [A]Sim, sim, ‘stá [D]bem!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

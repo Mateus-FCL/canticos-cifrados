@@ -1,37 +1,39 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 315
 titulo: Oh! Amor Bendito
 versoes:
-  - chordpro: |-
-      Oh! Amor bendito, Tu possues a mim!
-      Enches o infinito, oh! amor sem fim!
-      Vivo hoje em Cristo, vivo no Fiel;
-      Por Deus sou benquisto no Emanuel.
+  - tom: G
+    chordpro: |-
+      [G]Oh! A[D]mor bendi[G]to, Tu pos[C]sues a [D]mim!
+      [C]Enches [G]o infi[C]nito, [D]oh! amor sem [G]fim!
+      [G]Vivo [C]hoje em [E]Cris[Am]to, vivo [C]no [D]Fiel;
+      [Am]Por Deus [D]sou ben[G]quisto [C]no E[D]ma[G]nuel.
 
       {soc: Coro}
-      Oh! Amor bendito: Tu possues a mim!
-      Enches o infinito, oh! amor sem fim!
+      [G]Oh! A[D]mor ben[G]dito: Tu pos[C]sues a [D]mim!
+      [C]Enches o [G]infi[C]nito, [D]oh! amor sem [G]fim!
       {eoc}
 
-      Paz e glória eterna, há pra mim no céu,
-      Vida sempiterna com o nosso Deus.
-      Em verdade sinto vida no Senhor,
-      E do céu pressinto gozo e esplendor!
+      [G]Paz e [D]glória e[G]terna, há pra [C]mim no [D]céu,
+      [C]Vi[G]da sem[C]piterna [D]com o nosso [G]Deus.
+      [G]Em [C]verdade sin[E]to vi[Am]da no [C]Se[D]nhor,
+      [Am]E do céu [D]pressinto [G]gozo [C]e es[D]plen[G]dor!
 
       {soc: Coro}
-      Oh! Amor bendito: Tu possues a mim!
-      Enches o infinito, oh! amor sem fim!
+      [G]Oh! A[D]mor ben[G]dito: Tu pos[C]sues a [D]mim!
+      [C]Enches o [G]infi[C]nito, [D]oh! amor sem [G]fim!
       {eoc}
 
-      Coração, desfruta deste grande amor;
-      Na paz ou na luta, faz-te vencedor;
-      Que este amor é forte, viu-se ali na cruz;
-      Forte mais que a morte: O amor de Jesus!
+      [G]Cora[D]ção, des[G]fruta deste [C]grande a[D]mor;
+      [C]Na [G]paz ou [C]na luta, [D]faz-te vence[G]dor;
+      [G]Que este a[C]mor é [E]for[Am]te, viu-se a[C]li na [D]cruz;
+      [Am]Forte [D]mais que a [G]morte: [C]O amor [D]de Je[G]sus!
 
       {soc: Coro}
-      Oh! Amor bendito: Tu possues a mim!
-      Enches o infinito, oh! amor sem fim!
+      [G]Oh! A[D]mor ben[G]dito: Tu pos[C]sues a [D]mim!
+      [C]Enches o [G]infi[C]nito, [D]oh! amor sem [G]fim!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 206
 titulo: O Clarim nos Alerta
 versoes:
-  - chordpro: |-
-      O clarim já nos alerta,
-      Nosso coração desperta,
-      Pois a vinda é bem certa de Jesus;
-      De mil anjos rodeado,
-      Para o crente preparado,
-      Cristo volta coroado. Aleluia!
+  - tom: F
+    chordpro: |-
+      O cla[F]rim já nos alerta,
+      Nosso [Bb]coração des[F]perta,
+      Pois a [F]vinda é bem certa de Je[C]sus;
+      De mil an[C]jos ro[F]deado,
+      Para o [Bb]crente prepa[F]rado,
+      Cristo [F]volta [Bb]co[F]roa[C]do. Ale[F]luia!
 
       {soc: Coro}
-      Ó irmão por Deus liberto,
-      Pelo sangue estás coberto;
-      Tens o teu perdão bem certo, salvo estás;
-      Voz de júbilo ouviremos
-      E no céu nós cantaremos,
-      Cristo breve nós veremos. Aleluia!
+      Ó ir[Bb]mão por Deus liberto,
+      Pelo [F]sangue estás coberto;
+      Tens o [F]teu perdão bem certo, salvo es[C]tás;
+      Voz de [F]júbilo ouviremos
+      E no [Bb]céu nós canta[F]remos,
+      Cristo [F]breve [Bb]nós ve[F]remos. [C]Ale[F]luia!
       {eoc}
 
-      Lá nas bodas do Cordeiro,
-      Sentaremos prazenteiros;
-      Oh! Que gozo verdadeiro com Jesus!
-      Pois no céu não há mais pranto,
-      Eis que tudo será canto;
-      Cristo vem buscar os santos.Aleluia!
+      Lá nas [F]bodas do Cordeiro,
+      Senta[Bb]remos prazen[F]teiros;
+      Oh! Que [F]gozo verdadeiro com Je[C]sus!
+      Pois no [C]céu não há mais [F]pranto,
+      Eis que [Bb]tudo será [F]canto;
+      Cristo [F]vem bus[Bb]car os [F]santos.Aleluia!
 
       {soc: Coro}
-      Ó irmão por Deus liberto,
-      Pelo sangue estás coberto;
-      Tens o teu perdão bem certo, salvo estás;
-      Voz de júbilo ouviremos
-      E no céu nós cantaremos,
-      Cristo breve nós veremos. Aleluia!
+      Ó ir[Bb]mão por Deus liberto,
+      Pelo [F]sangue estás coberto;
+      Tens o [F]teu perdão bem certo, salvo es[C]tás;
+      Voz de [F]júbilo ouviremos
+      E no [Bb]céu nós canta[F]remos,
+      Cristo [F]breve [Bb]nós ve[F]remos. [C]Ale[F]luia!
       {eoc}
 
       Sim à mesa sentaremos,
       E com Cristo cearemos;
-      Quão felizes nós seremos com Jesus!
+      Quão fe[C]lizes nós seremos com Jesus!
       Para sempre gozaremos,
       E com Cristo reinaremos,
-      Sua glória fruiremos. Aleluia!
+      Sua [F]glória fruiremos. Aleluia!
 
       {soc: Coro}
-      Ó irmão por Deus liberto,
-      Pelo sangue estás coberto;
-      Tens o teu perdão bem certo, salvo estás;
-      Voz de júbilo ouviremos
-      E no céu nós cantaremos,
-      Cristo breve nós veremos. Aleluia!
+      Ó ir[Bb]mão por Deus liberto,
+      Pelo [F]sangue estás coberto;
+      Tens o [F]teu perdão bem certo, salvo es[C]tás;
+      Voz de [F]júbilo ouviremos
+      E no [Bb]céu nós canta[F]remos,
+      Cristo [F]breve [Bb]nós ve[F]remos. [C]Ale[F]luia!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,52 +1,54 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 192
 titulo: Pelo Sangue
 versoes:
-  - chordpro: |-
-      Pelo mundo brilha a luz,
-      Desde que morreu Jesus.
-      Pendurado lá na cruz do Calvário!
-      Os pecados carregou
-      E de culpa nos livrou,
-      Com o sangue que manou, no Calvário!
+  - tom: Eb
+    chordpro: |-
+      Pelo [Eb]mundo brilha a luz,
+      [Bb]Desde [Cm]que morreu Je[Ab]sus.
+      Pendu[Eb]rado lá na cruz do Cal[Bb]vário!
+      Os pe[Eb]cados carregou
+      E de [Ab]culpa nos livrou,
+      Com o [Eb]sangue que manou, no Cal[Bb]vá[Eb]rio!
 
       {soc: Coro}
-      Pelo sangue, pelo sangue,
-      Somos redimidos, sim
-      Pelo sangue carmesim;
-      Pelo sangue, pelo sangue.
-      Pelo sangue de Jesus, no Calvário!
+      Pelo [Ab]sangue, pelo [Eb]sangue,
+      Somos [Bb]redimidos, sim
+      Pelo [Eb]sangue carmesim;
+      Pelo [Ab]sangue, pelo [Eb]sangue.
+      Pelo [Eb]sangue de Jesus, no Cal[Bb]vá[Eb]rio!
       {eoc}
 
-      Antes, tinha mui temor,
-      Mas, agora, tenho amor,
-      Pois compreendo o valor do Calvário;
-      Eu vivi na perdição
-      Mas achei a salvação
-      Pela grande redenção: o Calvário!
+      Antes, [Eb]tinha mui temor,
+      [Bb]Mas, a[Cm]gora, tenho a[Ab]mor,
+      Pois com[Eb]preendo o valor do Cal[Bb]vário;
+      Eu vi[Eb]vi na perdição
+      Mas a[Ab]chei a salvação
+      Pela [Eb]grande redenção: o Cal[Bb]vá[Eb]rio!
 
       {soc: Coro}
-      Pelo sangue, pelo sangue,
-      Somos redimidos, sim
-      Pelo sangue carmesim;
-      Pelo sangue, pelo sangue.
-      Pelo sangue de Jesus, no Calvário!
+      Pelo [Ab]sangue, pelo [Eb]sangue,
+      Somos [Bb]redimidos, sim
+      Pelo [Eb]sangue carmesim;
+      Pelo [Ab]sangue, pelo [Eb]sangue.
+      Pelo [Eb]sangue de Jesus, no Cal[Bb]vá[Eb]rio!
       {eoc}
 
-      És um grande pecador?
-      Eis aqui Teu Salvador!
-      Tema do bom pregador: o Calvário.
-      O Cordeiro divinal
-      Padeceu na cruz teu mal,
-      E oferece graça tal, no Calvário.
+      És um [Eb]grande pecador?
+      [Bb]Eis a[Cm]qui Teu Salva[Ab]dor!
+      Tema [Eb]do bom pregador: o Cal[Bb]vário.
+      O Cor[Eb]deiro divinal
+      Pade[Ab]ceu na cruz teu mal,
+      E ofe[Eb]rece graça tal, no Cal[Bb]vá[Eb]rio.
 
       {soc: Coro}
-      Pelo sangue, pelo sangue,
-      Somos redimidos, sim
-      Pelo sangue carmesim;
-      Pelo sangue, pelo sangue.
-      Pelo sangue de Jesus, no Calvário!
+      Pelo [Ab]sangue, pelo [Eb]sangue,
+      Somos [Bb]redimidos, sim
+      Pelo [Eb]sangue carmesim;
+      Pelo [Ab]sangue, pelo [Eb]sangue.
+      Pelo [Eb]sangue de Jesus, no Cal[Bb]vá[Eb]rio!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

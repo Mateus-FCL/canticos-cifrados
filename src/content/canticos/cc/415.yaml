@@ -1,5 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
-# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 415
 titulo: Alerta
@@ -7,18 +6,19 @@ pessoas:
   - Johan Martin Spiess (1715-1766)
   - George Heath (1750-1822)
 versoes:
-  - chordpro: |-
-      Minha alma alerta vai,
-      Eis inimigos mil;
-      De satanás a hoste sai,
-      Com assombroso ardil!
-      Velar orar lidar,
-      Sem tréguas sem temor;
-      De dia em dia e sem cessar,
-      Prossegue em teu labor!
-      Na lida até morrer,
-      Pai sempre com teu Deus;
-      Pois Ele vai te proteger,
-      E coroar nos céus!
+  - tom: D
+    chordpro: |-
+      [D]Minha alma a[A4]ler-[A]ta [D]vai, [A/C#]Eis [Bm]ini[E4]mi-[E]gos [A4]mil; [A]
+      [D/F#]De [G]Sa - [D/F#]ta - [A7/E]nás [A/C#]a [Bm]hos - [G]te [D]sai,
+      [D/F#]Com as[G]sombroso [A4]ar-[A]dil. [D]
+
+      [D]Velar, o[A4]rar, [A]li - [D]dar, [A/C#]Sem [Bm]tréguas, [E4]sem [E]te-[A4]mor; [A]
+      [D/F#]De [G]dia [D/F#]em [A7/E]dia, [A/C#]e [Bm]sem [G]ces-[D]sar,
+      [D/F#]Pros-[G]segue em teu [A4]la - [A]bor. [D]
+
+      [D]Na lida, a[A4]té [A]mor-[D]rer, [A/C#]Vai [Bm]sempre [E4]com [E]teu [A4]Deus; [A]
+      [D/F#]Pois [G]E - [D/F#]e [A7/E]vai - te [A/C#]pro - [Bm]te - [G]ger, [D]
+      [D/F#]E [G]coroar [A4]nos [A]céus. [D]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

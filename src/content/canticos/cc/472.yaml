@@ -1,32 +1,26 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 472
 titulo: Frente Ousada
 versoes:
-  - chordpro: |-
-      Eia, às armas, camaradas!
-      Prestos já formai!
-      Destras firmes nas espadas,
-      Sem temor marchai!
+  - tom: D
+    chordpro: |-
+      [D]Eia! às armas cama[D/F#]radas! [F°]Presto [Em]já for[A7]mai!
+      [D]Destras firmes [D/F#]nas espadas, [A/E]Sem te[E7]mor mar[A]chai!
 
-      O combate já ferido
-      Com furor, sem dó!
-      Tropas, tudo jaz sumido
-      Em bulcões de pó.
+      {soc: Coro}
+      [D]Frente ousada aos [D/F#]inimigos; [G]É por nós Je[A]sus!
+      [D]Quer livrar-nos [G]dos perigos, [D/A]Quem mor[A7]reu na [D]cruz.
+      {eoc}
 
-      Contra nós a lança, irado,
-      Satanás brandiu,
-      Um dos nossos, alcançado,
-      Vacilou, caiu!
+      [D]O combate já fe[D/F#]rido, [F°]Com fu[Em]ror, sem [A7]dó!
+      [D]Tropas, tudo [D/F#]jaz sumido, [A/E]Em bul[E7]cões de [A]pó.
 
-      Não ouvis no céu brilhante
-      Toques de clarim?
-      Vem Jesus, vem triunfante!
-      Venceremos, sim!
+      [D]Contra nós a lança, i[D/F#]rado, [F°]Sata[Em]nás bran[A7]diu,
+      [D]Um dos nossos, [D/F#]alcan[A/E]çado, [E7]Vacilou, ca[A]iu!
 
-      Frente ousada aos inimigos;
-      É por nós Jesus!
-      Quer livrar-nos dos perigos
-      Quem morreu na cruz.
+      [D]Não ouvis no céu bri[D/F#]lhante, [F°]Toques [Em]de cla[A7]rim?
+      [D]Vem Jesus, vem [D/F#]triunfante! [A/E]Vence[E7]remos, [A]sim!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

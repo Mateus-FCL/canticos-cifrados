@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 157
 titulo: Cristo, em Breve, Vem!
 versoes:
-  - chordpro: |-
-      O dia vem, a clarear,
-      Já fugiu a noite, brilha a luz dalém;
-      Um grito soa: aprontar!
-      Cristo, em breve, vem!
+  - tom: G
+    chordpro: |-
+      O [G]dia vem, a [C]clarear,
+      [D]Já fugiu a noite, brilha a luz dalém;
+      Um [G]grito [C]soa: aprontar!
+      [D]Cristo, em breve, [G]vem!
 
       {soc: Coro}
-      Qual forte vendaval, rugindo Sobre o mar,
-      Escuta-se a mensagem, que do céu provém;
-      Ouvi a grande nova, que alegria traz;
-      “Cristo, em breve, vem!”
+      Qual [G]forte vendaval, ru[C]gindo Sobre o mar,
+      Es[D]cuta-se a mensagem, que do céu pro[G]vém;
+      Ou[G]vi a grande nova, [C]que alegria traz;
+      “[G]Cristo, em [D]breve, [G]vem!”
       {eoc}
 
-      Ó povos, tribos e nações
-      Que escravizados no pecado estais,
-      Ó preparei os corações!
-      Oh! Por que demorais?
+      Ó [G]povos, tri[C]bos e nações
+      [D]Que escravizados no pecado estais,
+      Ó [G]preparei os [C]corações!
+      [D]Oh! Por que demo[G]rais?
 
       {soc: Coro}
-      Qual forte vendaval, rugindo Sobre o mar,
-      Escuta-se a mensagem, que do céu provém;
-      Ouvi a grande nova, que alegria traz;
-      “Cristo, em breve, vem!”
+      Qual [G]forte vendaval, ru[C]gindo Sobre o mar,
+      Es[D]cuta-se a mensagem, que do céu pro[G]vém;
+      Ou[G]vi a grande nova, [C]que alegria traz;
+      “[G]Cristo, em [D]breve, [G]vem!”
       {eoc}
 
-      Da morte queiram acordar;
-      Trevas e pecados. é luz, hão de fugir;
-      Em breve iremos encontrar
-      Crista, que há de vir.
+      Da [G]morte queiram [C]acordar;
+      [D]Trevas e pecados. é luz, hão de fugir;
+      Em [G]breve iremos [C]encontrar
+      [D]Crista, que há de [G]vir.
 
       {soc: Coro}
-      Qual forte vendaval, rugindo Sobre o mar,
-      Escuta-se a mensagem, que do céu provém;
-      Ouvi a grande nova, que alegria traz;
-      “Cristo, em breve, vem!”
+      Qual [G]forte vendaval, ru[C]gindo Sobre o mar,
+      Es[D]cuta-se a mensagem, que do céu pro[G]vém;
+      Ou[G]vi a grande nova, [C]que alegria traz;
+      “[G]Cristo, em [D]breve, [G]vem!”
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

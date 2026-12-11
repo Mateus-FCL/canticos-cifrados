@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 241
 titulo: Marchemos Sem Temor
 versoes:
-  - chordpro: |-
-      P'ra Sião marchamos sem algum temor,
-      Por fé nos chamamos filhos do Senhor;
-      Presto caminhamos, sem pra trás olhar,
-      Com Jesus nós vamos, não podemos errar.
+  - tom: C
+    chordpro: |-
+      P'[C]ra Sião marchamos sem algum te[G]mor,
+      [G]Por fé nos chamamos [C]filhos do Senhor;
+      [C]Presto cami[F]nhamos, [D]sem pra trás o[G]lhar,
+      [C]Com Jesus nós [F]vamos, não po[G]demos er[C]rar.
 
       {soc: Coro}
-      Marchemos sem temor, repletos de valor,
-      Marchemos nas pisadas do bom Redentor;
-      Depressa, sem tardar, até no céu entrar;
-      Por Jesus podemos sempre triunfar.
+      Mar[C]chemos sem temor, re[F]pletos de valor,
+      Mar[G]chemos nas pisadas do bom [C]Redentor;
+      De[C]pressa, sem tardar, a[F]té no céu entrar;
+      [G]Por Jesus po[C]demos sempre [F][G]triun[C]far.
       {eoc}
 
-      P'ra Sião marchamos sem desanimar,
-      A verdade, vamos todos proclamar;
-      Presto caminhamos, carregando a cruz,
-      Pois nós desejamos ver no céu a Jesus.
+      [C]P'ra Sião marchamos sem desani[G]mar,
+      [G]A verdade, vamos [C]todos proclamar;
+      [C]Presto cami[F]nhamos, [D]carregando a [G]cruz,
+      [C]Pois nós dese[F]jamos ver no [G]céu a Je[C]sus.
 
       {soc: Coro}
-      Marchemos sem temor, repletos de valor,
-      Marchemos nas pisadas do bom Redentor;
-      Depressa, sem tardar, até no céu entrar;
-      Por Jesus podemos sempre triunfar.
+      Mar[C]chemos sem temor, re[F]pletos de valor,
+      Mar[G]chemos nas pisadas do bom [C]Redentor;
+      De[C]pressa, sem tardar, a[F]té no céu entrar;
+      [G]Por Jesus po[C]demos sempre [F][G]triun[C]far.
       {eoc}
 
-      P'ra Sião marchamos em celeste luz,
-      Dirigidos vamos p'Io Senhor Jesus;
-      Presto caminhamos, rasga-se o véu;
-      Já daqui estamos, pela fé, vendo o céu.
+      [C]P'ra Sião marchamos em celeste [G]luz,
+      [G]Dirigidos vamos [C]p'Io Senhor Jesus;
+      [C]Presto cami[F]nhamos, [D]rasga-se o [G]véu;
+      [C]Já daqui es[F]tamos, pela [G]fé, vendo o [C]céu.
 
       {soc: Coro}
-      Marchemos sem temor, repletos de valor,
-      Marchemos nas pisadas do bom Redentor;
-      Depressa, sem tardar, até no céu entrar;
-      Por Jesus podemos sempre triunfar.
+      Mar[C]chemos sem temor, re[F]pletos de valor,
+      Mar[G]chemos nas pisadas do bom [C]Redentor;
+      De[C]pressa, sem tardar, a[F]té no céu entrar;
+      [G]Por Jesus po[C]demos sempre [F][G]triun[C]far.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

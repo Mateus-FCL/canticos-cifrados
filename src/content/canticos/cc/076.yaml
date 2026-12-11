@@ -1,28 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 76
 titulo: Amigo Verdadeiro
 versoes:
-  - chordpro: |-
-      Há um amigo verdadeiro, Cristo, o Senhor,
-      que sofreu sobre o madeiro a nossa dor.
-      Este amigo, moribundo,
-      padecendo pelo mundo,
-      patenteia amor profundo.
-      Que grande amor!
+  - tom: D
+    chordpro: |-
+      [D]Há um [D/F#]amigo [G]verda[D]deiro, [G]Cristo, [D]o Se[A4]nhor, [A]
+      [D]Que so[D/F#]freu sobre [G]o ma[D]deiro, A [A]nossa [D]dor.
+      [A7]Este amigo moribundo, [D]Padecendo [G]pelo [D]mundo,
+      [D]Paten[D/F#]teia a[G]mor pro[G#°]fundo. [D/A]Que [A7/4]grande [A7]a - [D]mor!
 
-      Vida eterna é conhecê-lo, Cristo, o Senhor;
-      quem quiser, depressa venha ao Redentor.
-      Por nós outros derramava
-      o seu sangue, pois amava
-      os perdidos que chamava.
-      Que grande amor!
+      [D]Vida e[D/F#]terna é [G]conhe[D]cê-lo, [G]Cristo, [D]o Se[A4]nhor; [A]
+      [D]Quem qui[D/F#]ser, de[G]pressa [D]venha, [A]Ao Reden[D]tor.
+      [A7]Por nós outros derramava, [D]O seu sangue, [G]pois a[D]mava
+      [D]Os per[D/F#]didos [G]que cha[G#°]mava. [D/A]Que [A7/4]grande [A7]a - [D]mor!
 
-      Ontem, hoje e para sempre Cristo, o Senhor,
-      é o mesmo bom amigo do pecador.
-      É maná para o deserto
-      guia no maior aperto;
-      seu socorro sempre é certo.
-      Que grande amor!
+      [D]Ontem, [D/F#]hoje e [G]para [D]sempre [G]Cristo, [D]o Se[A4]nhor, [A]
+      [D]É o [D/F#]mesmo [G]bom a[D]migo, Do [A]peca[D]dor.
+      [A7]É maná para o deserto, [D]Guia no mai[G]or a[G]perto;
+      [D]Seu so[D/F#]corro [G]sempre é [G#°]certo. [D/A]Que [A7/4]grande [A7]a - [D]mor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

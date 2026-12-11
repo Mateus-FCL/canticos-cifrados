@@ -5,8 +5,8 @@ O app tem três hinários (lista em `src/lib/hinarios.ts`):
 | Sigla | Nome | Pasta | Hinos |
 |---|---|---|---|
 | HCC | Hinário para o Culto Cristão | `src/content/canticos/hcc/` | ainda nenhum |
-| HC | Harpa Cristã | `src/content/canticos/hc/` | 640 |
-| CC | Cantor Cristão | `src/content/canticos/cc/` | 581 |
+| HC | Harpa Cristã | `src/content/canticos/hc/` | 640, todos com cifra |
+| CC | Cantor Cristão | `src/content/canticos/cc/` | 581, todos com cifra |
 
 Cada hino é um arquivo `<pasta do hinário>/<número com 3 dígitos>.yaml`, por exemplo `hc/015.yaml`.
 No app, o endereço dele fica `/canticos/hc-015/`.
@@ -18,28 +18,51 @@ titulo: Conversão
 pessoas:            # autores e tradutores (opcional)
   - Isaac Watts
 versoes:
-  - chordpro: |     # só a letra: sem tom e sem compasso
-      Oh! quão cego andei e perdido vaguei,
+  - tom: E          # obrigatório quando há acordes
+    chordpro: |
+      [E]Oh! quão cego an[A]dei [E]e perdido va[B]guei,
       ...
 ```
 
-Quando o hino ganha cifra (acordes entre colchetes, como `[G]Oh! quão cego`), ele precisa de `tom`
-e `compasso`, e passa a ter troca de tom e "Letra e cifra / Só letra". A cifra entra pelo
-**Sugerir correção** e pelo painel do admin.
+Hino com cifra (acordes entre colchetes) precisa de `tom`. Ele ganha a troca de tom e o
+"Letra e cifra / Só letra", e na lista do hinário aparece o selo **Cifra**. Hino sem acordes
+fica só com a letra, sem tom. Correções entram pelo **Sugerir correção** e pelo painel do admin.
 
-## De onde vieram as letras
+## De onde vieram as letras e as cifras
+
+A letra e a cifra vêm juntas da mesma base, para cada acorde ficar na sílaba certa.
 
 | Hinário | Base pública | Observação |
 |---|---|---|
-| HC | github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa | Sem licença declarada |
-| CC | github.com/samuel-cardoso/hinario-ibbf (`src/data/hinos.json`) | 31 hinos vieram com a letra grudada; ver `hinos-para-revisar.md` |
+| HC | github.com/alvares777-IA/harpa-crista (`js/hinos-data.js`) | Cifras tiradas por OCR do livro *Harpa Cristã Cifrada* (CPAD, 2008). Sem licença declarada |
+| CC | github.com/ezequielbrilhantedev/mmibnm-app (`public/data/hinarios/cc.json`) | Sem licença declarada |
 | HCC | Nenhuma base encontrada | Os hinos entram por sugestão ou pelo painel |
 
-Cada hino guarda a origem em `direitos.origemLetra`. **Direitos autorais:** a Harpa Cristã é da
-CPAD e o HCC é da JUERP. As bases foram copiadas de sites e não dizem que podem ser reusadas.
-Antes de publicar nas lojas, é preciso a permissão (issue #20).
+Os hinos com cifra incompleta ou com acorde estranho estão em `cifras-para-revisar.md`.
+Antes das cifras, as letras tinham vindo de outras bases (DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+e samuel-cardoso/hinario-ibbf); o `hinos-para-revisar.md` é dessa época.
+
+Cada hino guarda a origem em `direitos.origemLetra` e `direitos.origemCifra`. **Direitos autorais:**
+a Harpa Cristã e a *Harpa Cristã Cifrada* são da CPAD, e o HCC é da JUERP. As bases foram copiadas
+de livros e sites e não dizem que podem ser reusadas. O app hoje é só para testes; antes de
+publicar (site aberto ou lojas), é preciso a permissão (issue #20).
 
 ## Importar de novo
+
+### As cifras
+
+Baixe os dois arquivos numa pasta **fora** do projeto e rode:
+
+```bash
+node scripts/importar-cifras.ts --harpa <hinos-data.js> --cantor <cc.json>
+```
+
+O arquivo da Harpa é JavaScript, mas o script só lê a lista como dados (não executa nada).
+Troca a letra, a cifra e o tom; título, número e autores ficam os do app. Hinos que já têm
+cifra **não são trocados** (alguém pode ter corrigido pelo painel); para trocar mesmo assim,
+acrescente `--sobrescrever`. O script refaz `docs/cifras-para-revisar.md`.
+
+### Só as letras
 
 Só é preciso se a base pública melhorar. Baixe os arquivos JSON numa pasta **fora** do projeto e rode:
 

@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 139
 titulo: Jesus, Meu Eterno Redentor
 versoes:
-  - chordpro: |-
-      Já o Filho de Deus é descido do céu;
-      A obra perfeita na cruz consumou;
-      E ali Sua carne, rasgada qual véu,
-      Vivo caminho para o céu nos consagrou.
+  - tom: C
+    chordpro: |-
+      Já o [C]Filho de Deus é descido do céu;
+      A [F]obra perfeita na [C]cruz consumou;
+      E a[C]li Sua carne, rasgada qual véu,
+      [F]Vivo ca[C]minho para o [G]céu nos consa[C]grou.
 
       {soc: Coro}
-      Jesus é meu eterno Redentor!
-      Por Seu sangue lá remido estou;
-      Deu-me paz, poder consolador;
-      Vivo contente, pois Ele me amou.
+      Je[C]sus é meu eterno Reden[F]tor!
+      [D]Por Seu sangue lá remido es[G]tou;
+      [C]Deu-me paz, poder consola[F]dor;
+      Vi[F]vo con[C]tente, pois E[G]le me a[C]mou.
       {eoc}
 
-      Por Adão, o pecado no mundo entrou;
-      Ninguém dessa lei se podia libertar;
-      Mas o Filho do homem por nós triunfou,
-      NEle podemos do mal ressuscitar.
+      Por A[C]dão, o pecado no mundo entrou;
+      Nin[F]guém dessa lei se po[C]dia libertar;
+      Mas o [C]Filho do homem por nós triunfou,
+      [F]NEle po[C]demos do [G]mal ressusci[C]tar.
 
       {soc: Coro}
-      Jesus é meu eterno Redentor!
-      Por Seu sangue lá remido estou;
-      Deu-me paz, poder consolador;
-      Vivo contente, pois Ele me amou.
+      Je[C]sus é meu eterno Reden[F]tor!
+      [D]Por Seu sangue lá remido es[G]tou;
+      [C]Deu-me paz, poder consola[F]dor;
+      Vi[F]vo con[C]tente, pois E[G]le me a[C]mou.
       {eoc}
 
-      Do inferno, que paga aos maus, há de dar,
-      Do medo da morte, esse dardo cruel,
-      Do abismo eterno te pode salvar,
-      Só Jesus Cristo, o bom Emanuel.
+      Do in[C]ferno, que paga aos maus, há de dar,
+      Do [F]medo da morte, esse [C]dardo cruel,
+      Do a[C]bismo eterno te pode salvar,
+      [F]Só Jesus [C]Cristo, o [G]bom Ema[C]nuel.
 
       {soc: Coro}
-      Jesus é meu eterno Redentor!
-      Por Seu sangue lá remido estou;
-      Deu-me paz, poder consolador;
-      Vivo contente, pois Ele me amou.
+      Je[C]sus é meu eterno Reden[F]tor!
+      [D]Por Seu sangue lá remido es[G]tou;
+      [C]Deu-me paz, poder consola[F]dor;
+      Vi[F]vo con[C]tente, pois E[G]le me a[C]mou.
       {eoc}
 
-      Bem alegres buscamos a pátria de amor,
-      A qual Deus no céu para nós preparou,
-      Onde sempre veremos o nosso Senhor,
-      Cristo Jesus, que do mal nos libertou.
+      Bem a[C]legres buscamos a pátria de amor,
+      A [F]qual Deus no céu para [C]nós preparou,
+      Onde [C]sempre veremos o nosso Senhor,
+      [F]Cristo Je[C]sus, que do [G]mal nos liber[C]tou.
 
       {soc: Coro}
-      Jesus é meu eterno Redentor!
-      Por Seu sangue lá remido estou;
-      Deu-me paz, poder consolador;
-      Vivo contente, pois Ele me amou.
+      Je[C]sus é meu eterno Reden[F]tor!
+      [D]Por Seu sangue lá remido es[G]tou;
+      [C]Deu-me paz, poder consola[F]dor;
+      Vi[F]vo con[C]tente, pois E[G]le me a[C]mou.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

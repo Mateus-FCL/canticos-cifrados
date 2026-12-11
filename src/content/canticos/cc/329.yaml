@@ -1,33 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 329
 titulo: Conta as Bênçãos
 versoes:
-  - chordpro: |-
-      Se da vida as vagas procelosas são,
-      Se com desalento julgas tudo vão
-      Conta as muitas bênçãos, dize-as duma vez,
-      Hás de ver surpreso quanto Deus já fez.
+  - tom: D
+    chordpro: |-
+      [D]Se da vida as vagas [D#°]proce[A7/E]losas são,
+      [A7]Se com desalento julgas [D]tu - [A/C#]do [D]vão,
+      [D]Conta as muitas bênçãos, [D#°]dize-as [A7/E]duma vez,
+      [A7]Hás de ver, surpreso quanto [D/A]Deus [A]já [D]fez.
 
-      {c: Coro}
-      Conta as bênçãos, conta quantas são.
-      Recebidas da divina mão.
-      Uma a uma, dize-as de uma vez,
-      Hás de ver surpreso quanto Deus já fez.
+      {soc: Coro}
+      [D]Conta as bênçãos, [D#°]conta [Em]quan-[B7]tas [Em]são,
+      [A7]Recebidas da [D]di[A7]vi-na [D]mão;
+      [D/F#]Uma a [G]uma, [A/G]dize-as de uma [D/F#]vez,
+      [D/F#]Hás de ver, sur[G]preso, [Em]quanto [D/A]Deus [A]já [D]fez.
+      {eoc}
 
-      Tens acaso mágoas, triste é teu lidar?
-      É a cruz pesada que tens de levar ?
-      Conta as muitas bênçãos, não duvidarás,
-      E em canção alegre os dias passarás.
+      [D]Tens acaso mágoas, [D#°]triste é [A7/E]teu lidar?
+      [A7]É a cruz pesada que tens [D]de [A/C#]le - [D]var?
+      [D]Conta as muitas bênçãos, [D#°]não du[A7/E]vidarás,
+      E [A7]em canção alegre os dias [D/A]pas-[A]sa-[D]rás.
 
-      Quando vires outros com seu ouro e bens,
-      Lembra que tesouros prometidos tens
-      Nunca os bens da terra poderão comprar,
-      A mansão celeste em que tu vais morar.
+      [D]Quando vires outros [D#°]com seu [A7/E]ouro e bens,
+      [A7]Lembra que tesouros prome[D]ti - [A/C#]dos [D]tens;
+      [D]Nunca os bens da terra [D#°]pode[A7/E]rão comprar
+      [A7]A mansão celeste em que tu [D/A]vais [A]mo-[D]rar.
 
-      Seja teu conflito fraco ou forte cá,
-      Não te desanimes, Deus por cima está
-      Seu divino auxílio, minorando o mal,
-      Te dará consolo e paz celestial.
+      [D]Seja teu conflito [D#°]fraco ou [A7/E]forte cá,
+      [A7]Não te desamines, Deus por [D]cima [A/C#]es - [D]tá;
+      [D]Seu divino auxílio, [D#°]mino[A7/E]rando o mal,
+      [A7]Te dará consolo e paz ce[D/A]les - [A]ti - [D]al.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

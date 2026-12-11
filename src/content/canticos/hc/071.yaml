@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 71
 titulo: Santo és Tu, Senhor
 versoes:
-  - chordpro: |-
-      Santo! Santo! Grande eterno Deus,
-      Com alegria nós Te louvamos.
-      Rei dos reis e Criador dos céus.
-      Humilhados Te adoramos;
-      Honra e glória em Ti miramos,
-      Pois foi rasgado, na cruz, o véu.
+  - tom: F
+    chordpro: |-
+      [F]Santo! Santo! [Bb]Grande eterno [F]Deus,
+      [F]Com alegria [C]nós Te louvamos.
+      [F]Rei dos reis e [Bb]Criador dos [F]céus.
+      [Bb]Humilhados [F]Te ado[C]ramos;
+      [C]Honra e [F]glória em Ti miramos,
+      [C]Pois foi ras[F]gado, [C]na cruz, o véu.
 
       {soc: Coro}
-      Santo para sempre és Tu, Senhor
-      Nas batalhas és vencedor!
+      [F]Santo para [Bb]sempre és Tu, Se[F]nhor
+      [Bb]Nas batalhas [C]és vence[F]dor!
       {eoc}
 
-      Adorai-O terra, céu e mar;
-      Toda a Igreja, seus mensageiros,
-      Reunidos, vinde suplicar
-      Dons celestes, pois sois herdeiros
-      De Deus, e com Jesus coherdeiros
-      Da glória que jamais vai findar.
+      [F]Adorai-O [Bb]terra, céu e [F]mar;
+      [F]Toda a Igreja, [C]seus mensageiros,
+      [F]Reunidos, [Bb]vinde supli[F]car
+      [Bb]Dons celestes, [F]pois sois her[C]deiros
+      [C]De Deus, e [F]com Jesus coherdeiros
+      [C]Da glória [F]que ja[C]mais vai findar.
 
       {soc: Coro}
-      Santo para sempre és Tu, Senhor
-      Nas batalhas és vencedor!
+      [F]Santo para [Bb]sempre és Tu, Se[F]nhor
+      [Bb]Nas batalhas [C]és vence[F]dor!
       {eoc}
 
-      Rei doa séc'los, grande eterno Deus!
-      Tu és veraz e incompreensível,
-      Criador da terra e dos céus;
-      És o Ancião invisível,
-      Habitas na luz inacessível,
-      Lá morarão os remidos Teus.
+      [F]Rei doa séc'los, [Bb]grande eterno [F]Deus!
+      [F]Tu és veraz e [C]incompreensível,
+      [F]Criador da [Bb]terra e dos [F]céus;
+      És o An[F]cião invi[C]sível,
+      [C]Habitas [F]na luz inacessível,
+      [C]Lá mora[F]rão os [C]remidos Teus.
 
       {soc: Coro}
-      Santo para sempre és Tu, Senhor
-      Nas batalhas és vencedor!
+      [F]Santo para [Bb]sempre és Tu, Se[F]nhor
+      [Bb]Nas batalhas [C]és vence[F]dor!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

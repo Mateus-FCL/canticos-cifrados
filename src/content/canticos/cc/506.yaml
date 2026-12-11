@@ -1,5 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
-# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 506
 titulo: Junto ao Trono
@@ -7,22 +6,39 @@ pessoas:
   - George C.Stebbins (1846-1945)
   - Elizabeth Mills (1825-1 ?)
 versoes:
-  - chordpro: |-
-      Junto ao trono de Deus preparado, tens cristão um lugar dado a ti;
-      Há prazeres, há gozo exaltado, há delícias profusas ali;
-      Sim ali, sim ali, de Seus anjos fiéis rodeado,
-      E cercado de glória e de luz, junto a Deus já te espera Jesus.
-      Não nos podem da terra os encantos, dar idéia do gozo dali;
-      Se no mundo os prazeres são tantos, são prazeres que cessam aqui;
-      Mas ali, mas ali, as venturas eternas concorrem,
-      Na existência perpétua da luz, pra tornar-te feliz com Jesus.
-      Conservemos em nossa lembrança, as riquezas do lindo país;
-      E guardemos conosco a esperança, de uma vida melhor, mais feliz;
-      Pois dali, pois dali, uma voz verdadeira não cansa,
-      De chamar-nos ao Reino da Luz, é a voz divinal de Jesus.
-      Se quizermos gozar da ventura, que no belo país haverá;
-      E somente pedir de alma pura, que Jesus Sua graça nos dá;
-      Pois ali, pois ali, todo cheio de amor de ternura,
-      Desse a mor demonstrado na cruz, nos escuta e recebe Jesus.
+  - tom: C
+    chordpro: |-
+      [C]Junto ao trono de [F]Deus prepa[C]ra - [Am]do
+      Tens, cris[Dm]tão, um lu[G]gar dado a [C]ti[G];
+      Há pra[C]zeres, há [F]gozo exal[C]tado,
+      [Am]Há de[G]lícias pro[D7]fusas a[G4]li[G];
+      Sim, a[Dm]li, [G7]sim, a[C]li, [C/E]de seus [F]anjos fi[D/F#]éis rode[G]a - [G/B]do,
+      E cer[C]cado de [C/E]glória e de [F]luz[D/F#],
+      Junto a [C/G]Deus já te es[G]pera Je[C]sus.
+
+      Não nos [C]podem da [F]terra os en[C]can[Am]tos
+      Dar i[Dm]déia do [G]gozo da[C]li[G];
+      Se no [C]mundo os pra[F]zeres são [C]tantos,
+      [Am]São pra[G]zeres que [D7]cessam a[G4]qui[G];
+      Mas a[Dm]li, [G7]mas a[C]li, [C/E]as ven[F]turas e[D/F#]ternas con[G]cor-[G/B]rem,
+      Na exis[C]tência per[C/E]pétua da [F]luz[D/F#],
+      Pra tor[C/G]nar-te fe[G]liz com Je[C]sus.
+
+      Conser[C]vemos em [F]nossa lem[C]bran-[Am]ça
+      As ri[Dm]quezas do [G]lindo pa[C]ís[G],
+      E guar[C]demos co[F]nosco a espe[C]rança
+      [Am]De [G]uma vida me[D7]lhor, mais fe[G4]liz[G];
+      Pois da[Dm]li, [G7]pois da[C]li, [C/E]Uma [F]voz verda[D/F#]deira não [G]can-[G/B]sa
+      De cha[C]mar-nos ao [C/E]reino da [F]luz[D/F#];
+      É a [C/G]voz divi[G]nal de Je[C]sus.
+
+      Se qui[C]zermos go[F]zar da ven[C]tu - [Am]ra
+      Que no [Dm]belo pa[G]ís have[C]rá[G],
+      É so[C]mente pe[F]dir de alma [C]pura,
+      [Am]Que Je[G]sus sua [D7]graça nos [G4]dá[G];
+      Pois a[Dm]li, [G7]pois a[C]li, [C/E]todo [F]cheio de a[D/F#]mor, de ter[G]nu-[G/B]ra,
+      Desse a[C]mor demons[C/E]trado na [F]cruz[D/F#],
+      Nos es[C/G]cuta e re[G]cebe Je[C]sus.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

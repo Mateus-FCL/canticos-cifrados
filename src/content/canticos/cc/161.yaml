@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 161
 titulo: Poder Espiritual
 versoes:
-  - chordpro: |-
-      Senhor Jesus, oh, vem me conceder
-      A plenitude do Consolador;
-      Dos altos céus me outorga teu poder,
-      Poder do Espírito renovador.
+  - tom: G
+    chordpro: |-
+      [G]Senhor [C]Je-[G]sus, ó [D4]vem [D]me conce[G]der
+      [G]A pleni[Em]tude [A7]do Consola[D4]dor; [D]
+      [G]Dos altos [Am/G]céus me ou[D/F#]torga [D]teu po[G]der,
+      [Em]Poder do Es[C7M]pí[D]ri - [D7]to reno[G]vador.
 
-      Senhor, aviva minha tênue fé;
-      Ateia em mim o ardor celestial;
-      O coração meu guia por mercê,
-      Extirpa, expulsa tudo o que é carnal.
+      [G]Se[C]nhor, [G]a - viva [D4]mi - [D]nha tênue [G]fé;
+      [G]Ateia em [Em]mim o ar[A7]dor celesti[D4]al; [D]
+      [G]O cora[Am/G]ção meu [D/F#]guia [D]por mer[G]cê
+      [Em]Extirpa, ex[C7M]pulsa [D]tudo o que [D7]é car[G]nal.
 
-      Vem Tu fazer em mim habitação,
-      Em templo teu transforma-me, Senhor;
-      Aqui me entrego em tua santa mão, (CORO)
-      A teu Espírito renovador.
+      [G]Vem tu [C]fa-[G]zer em [D4]mim [D]habita[G]ção,
+      [G]Em templo [Em]teu trans[A7]forma-me, Se[D4]nhor; [D]
+      [G]Aqui me en[Am/G]trego em [D/F#]tua [D]santa [G]mão
+      [Em]A teu Espí[C7M]ri - [D]to [D7]renova[G]dor.
 
-      Outorga força pra testemunhar
-      No meu viver, falar e proceder;
-      Correta vida, santa, modelar,
-      Também repleta de fervor, poder.
+      [G]Ou[C]torga [G]força [D4]pra [D]testemu[G]nhar
+      [G]No meu vi[Em]ver, fa[A7]lar e proce[D4]der; [D]
+      [G]Correta [Am/G]vida, [D/F#]santa, [D]mode[G]lar,
+      [Em]Também re[C7M]pleta [D]de fer[D7]vor, po[G]der.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

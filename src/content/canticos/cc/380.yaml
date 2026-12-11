@@ -1,52 +1,54 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 380
 titulo: Amor
 versoes:
-  - chordpro: |-
-      Qual o adorno desta vida?
-      É o amor, é o amor;
-      Alegria é concedida,
-      Pelo amor, pelo amor.
-      É benigno é paciente,
-      Não se torna maldizente;
-      Não se torna maldizente,
-      este meigo amor!
+  - tom: D
+    chordpro: |-
+      Qual o a[D]dorno [D/F#]desta [G]vi - [D]da?
+      [F#m]É o a[Bm]mor, é o [Em]a[A7]mor.
+      Ale[D]gria é [D/F#]conce[G]di - [D]da
+      [D7]Pelo a[G]mor, pelo [A7]a[D]mor.
+      [D/F#]É be[G]nigno, é pa[A/G]cien[F#m] - [Bm]te,
+      Não se [Em]torna mal[A7]dizen[D]te,
+      Não se [D]tor - [A]na [D]mal - [D/F#]di - [G]zen - [D]te
+      [D7]Este [G]meigo [A7]a[D]mor.
 
-      Com suspeitas não se alcança,
-      Doce amor, doce amor;
-      Onde houver desconfiança,
-      Ai do amor, ai do amor.
-      Pois mostremos tolerância,
-      Muitas vezes arrogância;
-      Muitas vezes arrogância,
-      murcha e mata o amor!
+      Com sus[D/E]peitas [D/F#]não se al[G]can-[D]ça,
+      [F#m]Doce a[Bm]mor, doce [Em]a[A7]mor;
+      Onde [D]hou[D/E]ver des[D/F#]confian - [G]ça, [D]ai [D7]
+      Do a[G]mor, ai [A7]do a[D]mor!
+      Pois [D/F#]mostre[G]mos tole-[A/G]rân - [F#m]cia; [Bm]
+      Muitas [Em]vezes a ar[A7]rogân[D]cia
+      Muitas [D]ve-[A]zes a [D]arro - [D/F#]gân - [G]ci[D]a
+      [D7]Murcha e [G]ma - ta [A7]o a[D]mor.
 
-      Inda quando for custoso,
-      Nutre amor, nutre amor;
-      Ao irado e mui furioso,
-      Mostra amor, mostra amor.
-      Não te des por insultado,
-      Mas responde com agrado;
-      Mas responde com agrado,
-      vence pelo amor!
+      Inda [D]quando [D/F#]for cus[G]to - [D]so,
+      [F#m]Nutre a[Bm]mor, nutre [Em]a[A7]mor!
+      Ao i[D]rado e [D/F#]mui furi[G]o - so [D]mostra [D7]
+      [G]Amor, [A7]mostra a[D]mor.
+      [D/F#]Não te [G]dês por in[A/G]sul[F#m]ta - [Bm]do,
+      Mas res[Em]ponde com a[A7]gra[D]do,
+      Mas res[D]pon-[A]de com [D]ag - [D/F#]ra - [G]do, [D]
+      [D7]Vence [G]pe - lo [A7]a[D]mor.
 
-      Não te irrites mas tolera,
-      Com amor, com amor;
-      Tudo sofre, tudo espera,
-      Pelo amor, pelo amor.
-      Desavenças e rancores,
-      Não convém a pecadores;
-      Não convém a pecadores,
-      salvos pelo amor!
+      Não te ir[D]rites, [D/F#]mas tole - [G]ra [D]
+      [F#m]Com a[Bm]mor, com [Em]a[A7]mor;
+      Tudo [D]sofre, [D/F#]tudo es[G]pe - [D]ra
+      [D7]Pelo a[G]mor, pelo [A7]a[D]mor.
+      [D/F#]Desa[G]venças e [A/G]ran[F#m]co - [Bm]res
+      Não con[Em]vém a peca[A7]do[D]res,
+      Não con[D]vém [A]a [D]pe - [D/F#]ca - [G]do - [D]res
+      [D7]Salvos [G]pe - lo [A7]a[D]mor.
 
-      Pois irmão ao teu vizinho,
-      Mostra amor, mostra amor;
-      O valor não é mesquinho,
-      Deste amor, deste amor.
-      O supremo Deus nos ama,
-      Cristo para os céus nos chama;
-      Cristo para os céus nos chama,
-      onde reina amor!
+      Pois, ir[D]mão, ao [D/F#]teu vi[G]zi - [D]nho
+      [F#m]Mostra a[Bm]mor, mostra [Em]a[A7]mor;
+      O va[D]lor não [D/F#]é mes[G]qui - [D]nho,
+      [D7]Deste a[G]mor, deste [A7]a[D]mor;
+      [D/F#]O su[G]premo Deus [A/G]nos [F#m]a - [Bm]ma,
+      Cristo [Em]para os céus nos [A7]Cha[D]ma,
+      Cristo [D]para [A]os céus [D]nos, [D/F#]Cha-[G]ma, [D]
+      [D7]Onde [G]rei-na o [A7]a[D]mor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

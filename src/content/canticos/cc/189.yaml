@@ -1,23 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 189
 titulo: Graça Inefável
 versoes:
-  - chordpro: |-
-      A graça do Senhor meu coração venceu,
-      Pois, para me salvar, seu Filho amado deu.
+  - tom: G
+    chordpro: |-
+      [G]A graça do Se[G/B]nhor, Meu [C7M]cora[C/E]ção [D/F#]ven - [G]ceu,
+      Pois [D7]para [D7/4]me sal[D7]var,
+      Seu Filho a[A7/4]ma - [A7]do [D]deu. [D4] [D]
 
-      Oh, sim, qualquer que em Cristo crer
-      Perdão eterno vai obter
-      E vida nova receber.
+      {soc: Coro}
+      [G/B]Oh! [C]sim, qualquer que, [C#°]Em [G/D]Cristo [G/B]crer,
+      [G#°]Per - [D7/A]dão [D7]eterno [G]vai ob[D7]ter,
+      [G]E [D7]vi - [G]da [C]no-va [G/D]re-[D]ce-[G]ber.
+      {eoc}
 
-      Aquele que pecar, a morte sofrerá;
-      Quem aceitar Jesus, a vida alcançará.
+      [G]Aquele que pe[G/B]car, A [C7M]morte [C/E]so - [D/F#]fre - [G]rá;
+      Quem [D7]acei[D7/4]tar Je[D7]sus,
+      A vida al[A7/4]can - [A7]ça - [D]rá. [D4] [D]
 
-      Seu sangue derramou a fim de nos salvar,
-      E da condenação nos veio assim livrar.
+      [G]Seu sangue derra[G/B]mou, A [C7M]fim de [C/E]nos [D/F#]sal - [G]var,
+      [D7]E da [D7/4]condena[D7]ção,
+      Nos veio as[A7/4]sim [A7]li - [D]vrar. [D4] [D]
 
-      Oh, vinde receber a vida e seu perdão,
-      E juntos possuir Jesus e a salvação!
+      Oh, [G]vinde rece[G/B]ber, A [C7M]vida e o [C/E]seu [D/F#]per - [G]dão,
+      [D7]E juntos [D7/4]possu[D7]ir,
+      Jesus e a [A7/4]sal - [A7]va-[D]ção! [D4] [D]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

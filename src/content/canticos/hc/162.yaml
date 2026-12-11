@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 162
 titulo: O Estandarte da Verdade
 versoes:
-  - chordpro: |-
-      Da verdade, levantemos o estandarte,
-      Arvoremos o estandarte de Jesus.
-      Proclamemos, com valor, por toda parte,
-      A mensagem soleníssima da cruz.
+  - tom: F
+    chordpro: |-
+      Da ver[F]dade, levan[Bb]temos o estan[F]darte,
+      Arvore[F]mos o estandarte de Je[C]sus.
+      Procla[F]memos, com va[Bb]lor, por toda [F]parte,
+      A men[C]sagem soleníssima da cruz.
 
       {soc: Coro}
-      O mundo está sem luz, sem paz;
-      Levemos paz, consolação,
-      A quem, na dor, no luto faz,
-      Sem luz, sem paz, sem salvação.
+      O mundo es[F]tá sem luz, sem [C]paz;
+      Levemos [C]paz, consola[F]ção,
+      A quem, na [F]dor, no luto [Bb]faz,
+      Sem luz, sem [F]paz, sem [C]salva[F]ção.
       {eoc}
 
-      Da verdade, levantemos o estandarte;
-      Proclamaremos o Senhor, que é luz e paz;
-      Pecador, ouve! Jesus tem para dar-te
-      Salvação que nEle só, encontrarás.
+      Da ver[F]dade, levan[Bb]temos o estan[F]darte;
+      Procla[F]maremos o Senhor, que é luz e [C]paz;
+      Peca[F]dor, ouve! Je[Bb]sus tem para [F]dar-te
+      Salva[C]ção que nEle só, encontrarás.
 
       {soc: Coro}
-      O mundo está sem luz, sem paz;
-      Levemos paz, consolação,
-      A quem, na dor, no luto faz,
-      Sem luz, sem paz, sem salvação.
+      O mundo es[F]tá sem luz, sem [C]paz;
+      Levemos [C]paz, consola[F]ção,
+      A quem, na [F]dor, no luto [Bb]faz,
+      Sem luz, sem [F]paz, sem [C]salva[F]ção.
       {eoc}
 
-      Do Evangelho, levantemos o estandarte,
-      Vem, desperta do teu sono, pecador;
-      Que o teu Deus, que o teu Senhor tem para dar-te
-      Copiosas bênçãos do Seu grande amor.
+      Do Evange[F]lho, levan[Bb]temos o estan[F]darte,
+      Vem, des[F]perta do teu sono, peca[C]dor;
+      Que o teu [F]Deus, que o teu Se[Bb]nhor tem para [F]dar-te
+      Co[C]piosas bênçãos do Seu grande amor.
 
       {soc: Coro}
-      O mundo está sem luz, sem paz;
-      Levemos paz, consolação,
-      A quem, na dor, no luto faz,
-      Sem luz, sem paz, sem salvação.
+      O mundo es[F]tá sem luz, sem [C]paz;
+      Levemos [C]paz, consola[F]ção,
+      A quem, na [F]dor, no luto [Bb]faz,
+      Sem luz, sem [F]paz, sem [C]salva[F]ção.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

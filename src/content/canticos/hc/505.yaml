@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 505
 titulo: As Palavras de Jesus
 versoes:
-  - chordpro: |-
-      Anelo eu ouvir a voz do meu bom Salvador,
-      Seus ditos um banquete são, banquete de amor
-      Qual o maná celestial, vigor me dão também,
-      Me trazem sempre instrução do Mestre de Belém.
+  - tom: D
+    chordpro: |-
+      A[D]nelo eu ou[Em]vir a voz do [A]meu bom Salva[D]dor,
+      Seus [D]ditos um ban[G]quete são, ban[A]quete de a[D]mor
+      Qual [D]o maná ce[Em]lestial, [A]vigor me dão tam[D]bém,
+      Me [D]trazem sempre [G]instrução do [A]Mestre de Be[D]lém.
 
       {soc: Coro}
-      As palavras do Senhor,
-      São palavras de vigor,
-      Me ensinam, me guiam,
-      Me trazem a luz, as palavras de Jesus.
+      As pa[D]lavras [Em]do Senhor,
+      São pa[A]lavras [D]de vigor,
+      Me en[D]sinam, me [Em]guiam,
+      [D/F#]Me trazem a [G]luz, as [D/A]palavras [A]de Je[D]sus.
       {eoc}
 
-      Só as palavras de Jesus infundem-me valor,
-      Afastam do meu coração os males e a dor.
-      A mansidão do Salvador me fazem conhecer,
-      O gozo divinal do céu me trazem ao meu ser.
+      Só [D]as pala[Em]vras de Jesus in[A]fundem-me va[D]lor,
+      A[D]fastam do meu co[G]ração os ma[A]les e a [D]dor.
+      A [D]mansidão do [Em]Salvador me [A]fazem conhe[D]cer,
+      O [D]gozo divi[G]nal do céu me [A]trazem ao meu [D]ser.
 
       {soc: Coro}
-      As palavras do Senhor,
-      São palavras de vigor,
-      Me ensinam, me guiam,
-      Me trazem a luz, as palavras de Jesus.
+      As pa[D]lavras [Em]do Senhor,
+      São pa[A]lavras [D]de vigor,
+      Me en[D]sinam, me [Em]guiam,
+      [D/F#]Me trazem a [G]luz, as [D/A]palavras [A]de Je[D]sus.
       {eoc}
 
-      Em todo tempo meu Jesus, palavras me dirá,
-      Nas provas elas são meu bem, sua voz me alentará,
-      Minh’alma nelas tem a paz, quem pode me turbar,
-      Jesus me dá real festim me chama pra cear.
+      Em [D]todo tempo [Em]meu Jesus, pa[A]lavras me di[D]rá,
+      Nas [D]provas elas [G]são meu bem, sua [A]voz me alenta[D]rá,
+      Minh’[D]alma nelas [Em]tem a paz, quem [A]pode me tur[D]bar,
+      Je[D]sus me dá [G]real festim me [A]chama pra [D]cear.
 
       {soc: Coro}
-      As palavras do Senhor,
-      São palavras de vigor,
-      Me ensinam, me guiam,
-      Me trazem a luz, as palavras de Jesus.
+      As pa[D]lavras [Em]do Senhor,
+      São pa[A]lavras [D]de vigor,
+      Me en[D]sinam, me [Em]guiam,
+      [D/F#]Me trazem a [G]luz, as [D/A]palavras [A]de Je[D]sus.
       {eoc}
 
-      Lugar não há. nem haverá no mundo de horror.
-      Em que o perdido tenha paz a não ser no Senhor
-      Pois, as palavras que nos diz, são fonte de poder,
-      Pra todo pobre pecador, que humilhado crer.
+      Lu[D]gar não há. nem [Em]haverá no [A]mundo de hor[D]ror.
+      Em [D]que o perdido [G]tenha paz a [A]não ser no Se[D]nhor
+      Pois, [D]as palavras [Em]que nos diz, são [A]fonte de po[D]der,
+      Pra [D]todo pobre [G]pecador, que [A]humilhado [D]crer.
 
       {soc: Coro}
-      As palavras do Senhor,
-      São palavras de vigor,
-      Me ensinam, me guiam,
-      Me trazem a luz, as palavras de Jesus.
+      As pa[D]lavras [Em]do Senhor,
+      São pa[A]lavras [D]de vigor,
+      Me en[D]sinam, me [Em]guiam,
+      [D/F#]Me trazem a [G]luz, as [D/A]palavras [A]de Je[D]sus.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

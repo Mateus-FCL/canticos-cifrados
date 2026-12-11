@@ -1,32 +1,35 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 330
 titulo: O Segredo do Viver
 versoes:
-  - chordpro: |-
-      Quando nos cercar o mal,
-      Ao rugir o temporal,
-      Em Jesus é confiar,
-      Nunca poderá falhar.
+  - tom: D
+    chordpro: |-
+      [D]Quando nos [A/C#]cer - [Bm]car [G]o [D]mal,
+      [Bm]Ao ru[Em]gir o [E7]tempo[A]ral,
+      [D]Em Jesus [A/C#]é [Bm]con - [E7]fi - [A]ar,
+      [D]Nun-[Bm]ca pode[Em]rá [A4]fa-[A]lhar. [D]
 
-      Quando a dor ou aflição
-      Vem turbar o coração,
-      É preciso confiar,
-      A Jesus tudo entregar.
+      {soc: Coro}
+      [A7]O se[Em]gredo [A7]do vi[D]ver, O se[D/F#]gredo [G]do ven[A4]cer, [A]
+      [D]É em [A/C#]Cristo [Bm]con - [E7]fi - [A]ar!
+      [Em]Nun - [D/F#]ca, [G]nunca [A4]du-[A]vi-[D]dar!
+      {eoc}
 
-      Quando fraco me sentir,
-      Quando o mundo me oprimir,
-      E pesar a minha cruz,
-      'Crê somente!' - Diz Jesus.
+      [D]Quando a [A/C#]dor [Bm]ou [G]a - [D]fli-ção
+      [Bm]Vem tur[Em]bar o [E7]cora[A]ção,
+      [D]É pre[A/C#]ciso [Bm]con - [E7]fi - [A]ar, [D]A
+      [Bm]Je - [Em]sus tudo [A4]en-[A]tre-[D]gar.
 
-      Quer nas trevas, quer na luz,
-      Sempre perto está Jesus,
-      Perto e pronto pra salvar
-      Quem somente confiar.
+      [D]Quando [A/C#]fraco [Bm]me [G]sen-[D]tir,
+      [Bm]Quando o [Em]mundo me o[E7]pri[A]mir,
+      [D]E pe[A/C#]sar [Bm]a mi - [E7]nha [A]cruz,
+      “[D]Crê [Bm]so - [Em]mente!” [A4]diz [A]Je-[D]sus.
 
-      O segredo do viver,
-      O segredo do vencer,
-      É em Cristo confiar!
-      Nunca, nunca duvidar!
+      [D]Quer nas [A/C#]trevas, [Bm]quer [G]na [D]luz,
+      [Bm]Sempre [Em]perto es[E7]tá Je[A]sus,
+      [D]Perto e [A/C#]pronto [Bm]pra [E7]sal-[A]var,
+      [D]Quem [Bm]so - [Em]mente [A4]con-[A]fi-[D]ar.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

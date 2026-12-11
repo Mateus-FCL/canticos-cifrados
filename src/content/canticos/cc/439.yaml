@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 439
 titulo: Oração pela Pátria
@@ -6,29 +6,26 @@ pessoas:
   - Emily V.Lindsey (1870-1934)
   - Salomão L.Ginsburg (1867-1927)
 versoes:
-  - chordpro: |-
-      Minha pátria para Cristo,
-      Eis a minha petição;
-      Minha pátria tão querida,
-      Eu te dei meu coração!
-      Lar prezado, lar formoso,
-      É por ti o meu amor!
-      Que o meu Deus de excelsa graça,
-      Te dispense Seu favor!
+  - tom: G
+    chordpro: |-
+      [G]Minha Pátria [Em]para [D4]Cris-[D]to! Eis a [Am]minha pe[D7]ti[G]ção:
+      Minha [G]Pátria [G/B]tão que[C]rida, eu te [A7]dei meu cora[D4]ção; [D]
+      Lar pre[G]zado, [Em]lar for[D4]mo-[D]so, é por [Am]ti o [D]meu a[G]mor;
+      Que o meu [G]Deus de ex[G/B]celsa [C]gra[C#°]ça
+      Te dis[G/D]pense [D]seu fa[G]vor.
 
-      Salve Deus a minha pátria, Minha pátria varonil;
-      Salve Deus a minha terra, Esta terra do Brasil!
+      {soc: Coro}
+      [Em]Salve [D]Deus a [D/C]minha [G/B]Pátria,
+      Minha [G]Pátria [Am7]va - [G/B]ro - [C]nil! [E7]
+      Salve [Am]Deus a [D]mi-[D/C]nha [G/B]terra, [E7]
+      Esta [Am]terra [D4]do [D]Bra-[C/G]sil. [G]
+      {eoc}
 
-      Quero pois com alegria,
-      Ver feliz a mãe gentil;
-      Por vencer seu evangelho,
-      Esta terra do Brasil!
-      Brava gente brasileira,
-      Longe vá temor servil,
-      Ou ficar a pátria salva,
-      Ou morrer pelo Brasil!
-
-      Salve Deus a minha pátria, Minha pátria varonil;
-      Salve Deus a minha terra, Esta terra do Brasil!
+      [G]Quero, pois, com a[Em]legri - [D4]a, [D]ver fe[Am]liz a [D7]mãe gen[G]til,
+      Por ven[G]cer seu e[G/B]vange[C]lho esta [A7]terra do Bra[D4]sil. [D]
+      Brava [G]gente bra[Em]silei - [D4]ra. [D]Longe [Am]vá te[D]mor ser[G]vil;
+      Ou fi[G]car a [G/B]Pátria [C]salva, [C#°]
+      ou mor[G/D]rer pe[D]lo Bra[G]sil.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

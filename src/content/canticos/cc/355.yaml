@@ -1,28 +1,30 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 355
 titulo: Luz Benigna
 versoes:
-  - chordpro: |-
-      Na escuridão, oh, brilha, meiga Luz!
-      Guiar-me vem!
-      Na negra noite brilha e me conduz;
-      Guiar-me vem!
-      Não peço luz a fim de longe ver:
-      Somente luz em cada passo ter.
+  - tom: G
+    chordpro: |-
+      [G]Na escuridão, oh! [Am7]brilha, [G/B]meiga [C]luz! [G]
+      [G]Gui - [D/F#]ar - [Em]me [D]vem!
+      Na negra [G]noite [Am7]brilha, e [G/B]me con[C]duz: [G]
+      [C/D]Guiar-me [D]vem! [G]
+      [D7]Não [A7]pe - [D7]ço [A7]luz [D7]a fim de [A7]longe [D]ver: [C/E] [D/F#]
+      [G]So - [Am7]men - [G/B]te [C]luz em cada [G]pas - [C/D]so [D7]ter. [G]
 
-      Em outro tempo não queria luz
-      Pra me guiar;
-      Não quis seguir o que me impõe a cruz:
-      Quis vacilar.
-      Sem luz eu não desejo mais andar;
-      Oh, vem, Senhor, oh, vem meus pés guiar!
+      [G]Em outro tempo [Am7]não que[G/B]ria [C]luz [G]
+      [G]Pra [D/F#]me [Em]gui - [D]ar;
+      não quis se[G]guir, O [Am7]que me im[G/B]põe a [C]cruz: [G]
+      [C/D]Quis vaci[D]lar. [G]
+      [D7]Sem [A7]luz [D7]eu [A7]não de[D7]sejo [A7]mais an[D]dar; [C/E] [D/F#]
+      [G]Oh! [Am7]vem, [G/B]Se - [C]nhor; oh! vem meus [G]pés [C/D] [D7]gui[G]ar!
 
-      Guardou-me até aqui o teu poder,
-      E guardará;
-      Teu braço vai-me ainda defender,
-      E guiará.
-      E, finda minha vida terreal,
-      Irei morar no lar celestial.
+      [G]Guardou-me até a[Am7]qui o [G/B]teu po[C]der, [G]
+      [G]E [D/F#]guar - [Em]da - [D]rá.
+      Teu braço, [G]Vai-me [Am7]ainda [G/B]defen[C]der, [G]
+      [C/D]E gui[D]ará. [G]
+      [D7]E [A7]fin - [D7]da [A7]minha [D7]vida [A7]terre[D]al, [C/E] [D/F#]
+      [G]I - [Am7]rei [G/B]mo - [C]rar no lar ce[G]les - [C/D]ti[D7]al. [G]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

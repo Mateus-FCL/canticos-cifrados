@@ -1,27 +1,25 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 221
 titulo: Convite
 versoes:
-  - chordpro: |-
-      "Vinde todos sem demora"
-      Diz o amado Redentor;
-      Ele salva, e mesmo agora
-      Vos convida com amor
+  - tom: G
+    chordpro: |-
+      “[G]Vinde todos [C]sem de[G]mora” Diz o a[G/B]mado [C]Reden[D4]tor; [D]
+      [G]Ele salva, e, [C]mesmo a[G]gora, Vos con[G/D]vida [D]com a[G]mor.
 
-      Seu convite é admirável,
-      Vinde a Cristo, o bom Senhor!
-      Seu convite é aceitável,
-      Vinde ao vosso Salvador!
+      {soc: Coro}
+      [C]Seu convite é admi[G]rável,
+      [D]Vinde a [A7]Cristo, o bom Se[D]nhor!
+      [G]Seu con[C]vite é a[G]ceitável,
+      [G/D]Vinde ao [D]vosso Salva[G]dor!
+      {eoc}
 
-      Ele está vos convidando
-      Para o divinal festim;
-      Voz eterna vos chamando:
-      "Pecadores, vinde a mim!"
+      [G]Ele está vos [C]convi[G]dando, Para o di[G/B]vi[C]nal fes[D4]tim; [D]
+      [G]Voz eterna [C]vos cha[G]mando: “Pe[G/D]cadores, [D]vinde a [G]Mim!”
 
-      Aos contritos pecadores
-      Vestes brancas ele dá;
-      Aflições, tristezas, dores,
-      Lá no céu não haverá.
+      [G]Aos contritos [C]peca[G]dores Vestes [G/B]brancas [C]ele [D4]dá; [D]
+      A[G]flições, tris[C]tezas, [G]dores, Lá no [G/D]céu não [D]have[G]rá.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

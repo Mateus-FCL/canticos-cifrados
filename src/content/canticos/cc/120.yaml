@@ -1,27 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 120
 titulo: Louvai ao Senhor
 versoes:
-  - chordpro: |-
-      Louvai ao Senhor, o Deus Onipotente,
-      Louvai, ó remidos, louvai ao Senhor!
-      Ó homens, Deus ama-vos eternamente,
-      Pois provas nos deu por Jesus, Salvador.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Louvai ao Se[Eb]nhor, o Deus [Bb]onipo[Eb]ten-[Bb]te,
+      Lou[Bb]vai, [Bb/D]ó re - [Eb]midos, lou[C7]vai ao Se[F7]nhor!
+      Ó [Bb]homens, Deus [Eb]ama-vos [Bb]eterna[Eb]men-[Bb]te,
+      Pois [G7]provas nos [C7/9]deu por Je[Cm7]sus, Sal[F7]va - [Bb]dor.
 
-      Louvai, louvai, louvai nosso Redentor!
-      Cantai, cantai, cantai sempre em seu louvor.
-      Jesus sofreu por nós na cruz,
-      Louvai, exaltai nosso Senhor!
+      {soc: Coro}
+      [Bb]Louvai, louvai, louvai nosso [Cm7]Reden[F7]tor!
+      [Cm7]Cantai, [F7]cantai, [Cm7]cantai sempre em [F7]seu lou[Bb]vor.
+      Je[G7]sus so[Cm7]freu por [Ebm]nós [F7] na [Bb]cruz,
+      [Bb]Lou[Eb]vai, [Bb]exal[G7]tai [C7/9]nosso [F7]Sal - va - [Bb]dor!
+      {eoc}
 
-      Perdão vos concede o Senhor poderoso,
-      Que Cristo por nós no madeiro alcançou;
-      Deixai vossos vícios e o mundo enganoso,
-      Fugi para Cristo, que vos libertou!
+      [Bb]Perdão vos con[Eb]cede o Se[Bb]nhor pode[Eb]ro - [Bb]so,
+      Que [Bb]Cristo [Bb/D]por [Eb]nós no ma[C7]deiro alcan[F7]çou;
+      Dei[Bb]xai vossos [Eb]vícios, e o [Bb]mundo enga[Eb]no - [Bb]so,
+      Fu[G7]gi para [C7/9]Cristo, que [Cm7]vos li[F7]ber - [Bb]tou!
 
-      Sim, Cristo vos salva de toda a maldade,
-      Vos livra dos vícios, da carne e do mal,
-      Vos tira das trevas, vos dá liberdade
-      E salva pra sempre! Que amor sem igual!
+      [Bb]Sim, Cristo vos [Eb]salva de [Bb]toda a mal[Eb]da - [Bb]de,
+      Vos [Bb]livra [Bb/D]dos [Eb]vícios, da [C7]carne e do [F7]mal,
+      Vos [Bb]tira das [Eb]trevas, vos [Bb]dá liber[Eb]da - [Bb]de
+      E [G7]salva pra [C7/9]sempre! Que a[Cm7]mor sem i[F7]gual! [Bb]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

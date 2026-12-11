@@ -1,39 +1,41 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 403
 titulo: Gozo Real
 versoes:
-  - chordpro: |-
-      Oh! Que gozo real sinto no meu ser,
-      Já tenho de Deus perdão!
-      Pois Jesus nos diz: Que qualquer que crer
-      Recebe salvação.
+  - tom: Bb
+    chordpro: |-
+      Oh! Que [Bb]gozo real sinto [C]no meu ser,
+      Já [F]tenho de Deus per[Bb]dão!
+      Pois Je[Bb]sus nos diz: Que qual[C]quer que crer
+      Re[F]cebe salva[Bb]ção.
 
       {soc: Coro}
-      Se tu crês, ó vem o passo dar,
-      Vem o passo dar, sim, vem o passo dar!
-      Se tu crês, ó vem o passo dar,
-      Pois Jesus te quer salvar.
-      2 Por amor foi Cristo, meu Redentor,
-      Da glória, aqui desceu;
-      E transforma a vida dum pecador,
-      Na graça que nos deu.
+      [Bb]Se tu crês, [G]ó [C]vem o passo dar,
+      [F]Vem o passo dar, sim, [Bb]vem o passo dar!
+      [Bb]Se tu crês, ó [Eb]vem o passo dar,
+      [F]Pois Jesus te quer sal[Bb]var.
+      2 Por a[Bb]mor foi Cristo, meu [C]Redentor,
+      Da [F]glória, aqui des[Bb]ceu;
+      E trans[Bb]forma a vida dum [C]pecador,
+      Na [F]graça que nos [Bb]deu.
       {eoc}
 
-      Que mercê, que amor o Senhor mostrou
-      Morrendo na dura cruz;
-      Sangue divina! por nós derramou,
-      O Salvador Jesus!
+      Que mer[Bb]cê, que amor o Se[C]nhor mostrou
+      Mor[F]rendo na dura [Bb]cruz;
+      Sangue [Bb]divina! por nós [C]derramou,
+      O [F]Salvador Je[Bb]sus!
 
       {soc: Coro}
-      Se tu crês, ó vem o passo dar,
-      Vem o passo dar, sim, vem o passo dar!
-      Se tu crês, ó vem o passo dar,
-      Pois Jesus te quer salvar.
-      2 Por amor foi Cristo, meu Redentor,
-      Da glória, aqui desceu;
-      E transforma a vida dum pecador,
-      Na graça que nos deu.
+      [Bb]Se tu crês, [G]ó [C]vem o passo dar,
+      [F]Vem o passo dar, sim, [Bb]vem o passo dar!
+      [Bb]Se tu crês, ó [Eb]vem o passo dar,
+      [F]Pois Jesus te quer sal[Bb]var.
+      2 Por a[Bb]mor foi Cristo, meu [C]Redentor,
+      Da [F]glória, aqui des[Bb]ceu;
+      E trans[Bb]forma a vida dum [C]pecador,
+      Na [F]graça que nos [Bb]deu.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

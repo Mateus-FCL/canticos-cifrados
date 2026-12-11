@@ -1,63 +1,65 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 14
 titulo: Gozo Em Jesus
 versoes:
-  - chordpro: |-
-      Oh! que gozo sinto em Jesus,
-      Que por mim expirou na cruz;
-      A minh’alma deu divina luz,
-      Glória a meu Jesus!
+  - tom: Ab
+    chordpro: |-
+      [Ab]Oh! que gozo sinto [Db]em Je[Ab]sus,
+      [Eb]Que por mim expi[Ab]rou na cruz;
+      [Ab]A minh’alma deu di[Db]vina [Ab]luz,
+      [Eb]Glória a meu Je[Ab]sus!
 
       {soc: Coro}
-      Quanta glória velo em Jesus,
-      Gozo santo e bendita luz,
-      Cujos raios brilham lá na cruz,
-      Na qual ,morreu Jesus.
-      Sempre avante quero eu andar,
-      Té no céu chegar.
+      [Ab]Quanta glória velo [Eb]em Jesus,
+      [Eb]Gozo santo e bendi[Ab]ta luz,
+      [Bb]Cujos raios bri[Eb]lham lá na cruz,
+      Na [Bb]qual ,morreu Je[Eb]sus.
+      [Ab]Sempre avante quero [Db]eu an[Ab]dar,
+      [Eb]Té no céu che[Ab]gar.
       {eoc}
 
-      Livre do pecado já estou,
-      Do abismo me retirou,
-      Sobre a rocha eterna me firmou;
-      Glória a meu Jesus!
+      [Ab]Livre do pecado [Db]já es[Ab]tou,
+      [Eb]Do abismo [Ab]me retirou,
+      [Ab]Sobre a rocha eterna [Db]me fir[Ab]mou;
+      [Eb]Glória a meu Je[Ab]sus!
 
       {soc: Coro}
-      Quanta glória velo em Jesus,
-      Gozo santo e bendita luz,
-      Cujos raios brilham lá na cruz,
-      Na qual ,morreu Jesus.
-      Sempre avante quero eu andar,
-      Té no céu chegar.
+      [Ab]Quanta glória velo [Eb]em Jesus,
+      [Eb]Gozo santo e bendi[Ab]ta luz,
+      [Bb]Cujos raios bri[Eb]lham lá na cruz,
+      Na [Bb]qual ,morreu Je[Eb]sus.
+      [Ab]Sempre avante quero [Db]eu an[Ab]dar,
+      [Eb]Té no céu che[Ab]gar.
       {eoc}
 
-      Divinal louvor Jesus me deu;
-      Harmonia que vem do céu;
-      Cantarei, alegre, Cristo é meu,
-      Glória a meu Jesus!
+      [Ab]Divinal louvor Je[Db]sus me [Ab]deu;
+      [Eb]Harmonia que [Ab]vem do céu;
+      [Ab]Cantarei, alegre, [Db]Cristo é [Ab]meu,
+      [Eb]Glória a meu Je[Ab]sus!
 
       {soc: Coro}
-      Quanta glória velo em Jesus,
-      Gozo santo e bendita luz,
-      Cujos raios brilham lá na cruz,
-      Na qual ,morreu Jesus.
-      Sempre avante quero eu andar,
-      Té no céu chegar.
+      [Ab]Quanta glória velo [Eb]em Jesus,
+      [Eb]Gozo santo e bendi[Ab]ta luz,
+      [Bb]Cujos raios bri[Eb]lham lá na cruz,
+      Na [Bb]qual ,morreu Je[Eb]sus.
+      [Ab]Sempre avante quero [Db]eu an[Ab]dar,
+      [Eb]Té no céu che[Ab]gar.
       {eoc}
 
-      Esta nova hei de proclamar;
-      Muitos hão de assim chegar,
-      E a glória receber, sem par,
-      Glória a meu Jesus!
+      [Ab]Esta nova hei de [Db]procla[Ab]mar;
+      [Eb]Muitos hão de as[Ab]sim chegar,
+      [Ab]E a glória rece[Db]ber, sem [Ab]par,
+      [Eb]Glória a meu Je[Ab]sus!
 
       {soc: Coro}
-      Quanta glória velo em Jesus,
-      Gozo santo e bendita luz,
-      Cujos raios brilham lá na cruz,
-      Na qual ,morreu Jesus.
-      Sempre avante quero eu andar,
-      Té no céu chegar.
+      [Ab]Quanta glória velo [Eb]em Jesus,
+      [Eb]Gozo santo e bendi[Ab]ta luz,
+      [Bb]Cujos raios bri[Eb]lham lá na cruz,
+      Na [Bb]qual ,morreu Je[Eb]sus.
+      [Ab]Sempre avante quero [Db]eu an[Ab]dar,
+      [Eb]Té no céu che[Ab]gar.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

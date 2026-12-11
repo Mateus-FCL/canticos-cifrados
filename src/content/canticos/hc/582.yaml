@@ -1,47 +1,49 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 582
 titulo: A Barca da Vida
 versoes:
-  - chordpro: |-
-      Eu tenho de andar neste mundo
-      Qual barca vogando no mar,
-      Mas sei o segredo profundo
-      De nele jamais naufragar:
+  - tom: F
+    chordpro: |-
+      Eu [F]tenho de andar neste mundo
+      Qual [F]barca vogando no [C]mar,
+      Mas [F]sei o segredo profun[G]do
+      De [G]nele jamais naufra[C]gar:
 
       {soc: Coro}
-      Cristo é o Piloto para me guiar,
-      Da vida a barca, até no Céu chegar.
+      [F]Cristo é o Pi[C]loto [F]para me [C]guiar,
+      [F]Da vida a [Bb]barca, a[F]té no [C]Céu che[F]gar.
       {eoc}
 
-      A luz que ao Céu me dirige,
-      A Santa Palavra de Deus,
-      Desvios e faltas corrige,
-      Mostrando o caminho dos céus.
+      A [F]luz que ao Céu me dirige,
+      A [F]Santa Palavra de [C]Deus,
+      Des[F]vios e faltas corri[G]ge,
+      Mos[G]trando o caminho dos [C]céus.
 
       {soc: Coro}
-      Cristo é o Piloto para me guiar,
-      Da vida a barca, até no Céu chegar.
+      [F]Cristo é o Pi[C]loto [F]para me [C]guiar,
+      [F]Da vida a [Bb]barca, a[F]té no [C]Céu che[F]gar.
       {eoc}
 
-      O mar tormentoso da vida
-      Rugindo, me busca perder,
-      Mas sempre por Cristo mantida,
-      Minh’alma bonança há de ter.
+      O [F]mar tormentoso da vida
+      Ru[F]gindo, me busca per[C]der,
+      Mas [F]sempre por Cristo manti[G]da,
+      Minh’[G]alma bonança há de [C]ter.
 
       {soc: Coro}
-      Cristo é o Piloto para me guiar,
-      Da vida a barca, até no Céu chegar.
+      [F]Cristo é o Pi[C]loto [F]para me [C]guiar,
+      [F]Da vida a [Bb]barca, a[F]té no [C]Céu che[F]gar.
       {eoc}
 
-      Assim eu não temo perigo:
-      Não vou naufragar neste mar.
-      Se Cristo Jesus vai comigo,
-      No céu, sim, eu hei de entrar.
+      As[F]sim eu não temo perigo:
+      Não [F]vou naufragar neste [C]mar.
+      Se [F]Cristo Jesus vai comi[G]go,
+      No [G]céu, sim, eu hei de en[C]trar.
 
       {soc: Coro}
-      Cristo é o Piloto para me guiar,
-      Da vida a barca, até no Céu chegar.
+      [F]Cristo é o Pi[C]loto [F]para me [C]guiar,
+      [F]Da vida a [Bb]barca, a[F]té no [C]Céu che[F]gar.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

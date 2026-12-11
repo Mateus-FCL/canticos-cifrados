@@ -1,67 +1,69 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 16
 titulo: Despertar Para o Trabalho
 versoes:
-  - chordpro: |-
-      Posso tendo as mãos vazias,
-      Com Jesus eu me encontrar?
-      Nada fiz, e vão-se os dias,
-      Que Lhe posso apresentar?
+  - tom: D
+    chordpro: |-
+      [D]Posso tendo as mãos vazias,
+      [A]Com Jesus eu me encon[D]trar?
+      [D]Nada fiz, e vão-se os dias,
+      [G]Que Lhe [A]posso apresen[D]tar?
 
       {soc: Coro}
       Posso tendo as mãos vazias,
-      Com Jesus, eu me encontrar?
+      [Bm]Com Jesus, eu me [E]encon[A]trar?
       Quantas almas poderia
-      Ao Senhor apresentar?
+      [G]Ao Se[G/A]nhor a[A]presen[D]tar?
       {eoc}
 
-      Não mais temerei a morte;
-      Vencerei por salvo estar;
-      Qual será a minha sorte,
-      Se no céu vazio entrar?
+      [D]Não mais temerei a morte;
+      [A]Vencerei por salvo es[D]tar;
+      [D]Qual será a minha sorte,
+      [G]Se no [A]céu vazio en[D]trar?
 
       {soc: Coro}
       Posso tendo as mãos vazias,
-      Com Jesus, eu me encontrar?
+      [Bm]Com Jesus, eu me [E]encon[A]trar?
       Quantas almas poderia
-      Ao Senhor apresentar?
+      [G]Ao Se[G/A]nhor a[A]presen[D]tar?
       {eoc}
 
-      No celeste lar entrando,
-      Como irei ao Salvador?
-      Quantas almas irei levando,
-      Para meu fiel Senhor?
+      [D]No celeste lar entrando,
+      [A]Como irei ao Salva[D]dor?
+      [D]Quantas almas irei levando,
+      [G]Para [A]meu fiel Se[D]nhor?
 
       {soc: Coro}
       Posso tendo as mãos vazias,
-      Com Jesus, eu me encontrar?
+      [Bm]Com Jesus, eu me [E]encon[A]trar?
       Quantas almas poderia
-      Ao Senhor apresentar?
+      [G]Ao Se[G/A]nhor a[A]presen[D]tar?
       {eoc}
 
-      Do pecado, preso em elos,
-      Passei anos em vão labor;
-      Quem me dera reavê-los,
-      P’ra servir ao meu Senhor.
+      [D]Do pecado, preso em elos,
+      [A]Passei anos em vão la[D]bor;
+      [D]Quem me dera reavê-los,
+      P’[G]ra ser[A]vir ao meu Se[D]nhor.
 
       {soc: Coro}
       Posso tendo as mãos vazias,
-      Com Jesus, eu me encontrar?
+      [Bm]Com Jesus, eu me [E]encon[A]trar?
       Quantas almas poderia
-      Ao Senhor apresentar?
+      [G]Ao Se[G/A]nhor a[A]presen[D]tar?
       {eoc}
 
-      Despertemos, Já é dia;
-      Trabalhemos, com fervor;
-      E levemos, com alegria,
-      Muitas almas ao Senhor.
+      [D]Despertemos, Já é dia;
+      [A]Trabalhemos, com fer[D]vor;
+      [D]E levemos, com alegria,
+      [G]Muitas [A]almas ao Se[D]nhor.
 
       {soc: Coro}
       Posso tendo as mãos vazias,
-      Com Jesus, eu me encontrar?
+      [Bm]Com Jesus, eu me [E]encon[A]trar?
       Quantas almas poderia
-      Ao Senhor apresentar?
+      [G]Ao Se[G/A]nhor a[A]presen[D]tar?
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

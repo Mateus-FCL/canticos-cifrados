@@ -1,52 +1,54 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 463
 titulo: O Povo de Abraão
 versoes:
-  - chordpro: |-
-      Como o povo de Abraão
-      Para a terra de Sião
-      Entre os povos inimigos viajou;
-      Hoje eu cheio de amor,
+  - tom: Bb
+    chordpro: |-
+      Como o [Bb]povo de Abraão
+      Para a [F]terra de Sião
+      Entre os [Bb]povos ini[Eb]migos [F]via[Bb]jou;
+      Hoje eu [Bb]cheio de amor,
       E de fé no Salvador,
       Caminhando para o céu, contente vou.
 
       {soc: Coro}
-      Lá no céu, lá no céu,
-      As tristezas eu jamais conhecerei;
-      Ruas áureas brilham lá,
-      Na cidade de Jeová;
-      Sempre alegre, vou marchando para o céu!
+      Lá no [Bb]céu, lá no [F]céu,
+      As [Bb]tristezas eu jamais conhece[F]rei;
+      Ruas [Bb]áureas brilham lá,
+      Na ci[F]dade de Jeová;
+      Sempre a[Bb]legre, vou mar[Eb]chando [F]para o [Bb]céu!
       {eoc}
 
-      Sustentado pelo amor
-      Do bendito Salvador,
+      Susten[Bb]tado pelo amor
+      Do ben[F]dito Salvador,
       Vigiando, sempre orando, certo vou;
       Dirigido pela luz
-      Da presença de Jesus,
-      Caminhando para o céu, eu sempre estou.
+      Da pre[F]sença de Jesus,
+      Cami[Bb]nhando para o [Eb]céu, eu [F]sempre es[Bb]tou.
 
       {soc: Coro}
-      Lá no céu, lá no céu,
-      As tristezas eu jamais conhecerei;
-      Ruas áureas brilham lá,
-      Na cidade de Jeová;
-      Sempre alegre, vou marchando para o céu!
+      Lá no [Bb]céu, lá no [F]céu,
+      As [Bb]tristezas eu jamais conhece[F]rei;
+      Ruas [Bb]áureas brilham lá,
+      Na ci[F]dade de Jeová;
+      Sempre a[Bb]legre, vou mar[Eb]chando [F]para o [Bb]céu!
       {eoc}
 
-      Lá no céu eu chegarei,
-      Sua glória gozarei
-      Com aqueles que servirem ao Senhor;
-      Quero sempre trabalhar
-      Para O glorificar,
-      Pra que todos vejam em mim o Seu amor.
+      Lá no [Bb]céu eu chegarei,
+      Sua [F]glória gozarei
+      Com a[Bb]queles que ser[Eb]virem [F]ao Se[Bb]nhor;
+      Quero [Bb]sempre trabalhar
+      Para [F]O glorificar,
+      Pra [Bb]que todos vejam em [Eb]mim o [F]Seu a[Bb]mor.
 
       {soc: Coro}
-      Lá no céu, lá no céu,
-      As tristezas eu jamais conhecerei;
-      Ruas áureas brilham lá,
-      Na cidade de Jeová;
-      Sempre alegre, vou marchando para o céu!
+      Lá no [Bb]céu, lá no [F]céu,
+      As [Bb]tristezas eu jamais conhece[F]rei;
+      Ruas [Bb]áureas brilham lá,
+      Na ci[F]dade de Jeová;
+      Sempre a[Bb]legre, vou mar[Eb]chando [F]para o [Bb]céu!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

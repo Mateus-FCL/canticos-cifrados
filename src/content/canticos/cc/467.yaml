@@ -1,13 +1,14 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 467
 titulo: Avante com Alegria
 versoes:
-  - chordpro: |-
-      Eia, avante, sempre alegres,
-      Vai conosco o Salvador;
-      Ele nunca deixará,
-      Nunca desamparará,
-      Quem confia no seu grande amor!
+  - tom: C
+    chordpro: |-
+      [C]Eia, avante, [F]sempre a[C]legres,
+      [G]Vai co[D7]nosco o Salva[G]dor;
+      Ele [C]nunca dei[C/E]xará, Nunca [F]desampara[C]rá,
+      Quem con[C]fia [F]no seu [G]grande a[C]mor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

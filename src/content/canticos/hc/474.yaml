@@ -1,28 +1,30 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 474
 titulo: Paz, Doce Paz
 versoes:
-  - chordpro: |-
-      Paz, doce paz! Que brota, lá da cruz;
-      Nos trouxe paz o sangue de Jesus.
+  - tom: C
+    chordpro: |-
+      [C]Paz, [G]doce [C]paz! Que bro[F]ta, lá da [F/C][C]cruz;
+      Nos [F][D/F#]trouxe [C/G]paz o sangue [C/G]de [G]Je[C]sus.
 
-      Paz, doce paz! Andar no Teu querer,
-      De Cristo, a nós a paz vai nos trazer.
+      [C]Paz, [G]doce [C]paz! An[F]dar no Teu que[F/C][C]rer,
+      De [F][D/F#]Cristo, a [C/G]nós a paz vai [C/G]nos [G]tra[C]zer.
 
-      Paz, doce paz! Pra todo o pecador!
-      Descanso e paz tereis no Salvador.
+      [C]Paz, [G]doce [C]paz! Pra [F]todo o peca[F/C][C]dor!
+      Des[F]can[D/F#]so e [C/G]paz tereis no [C/G]Sal[G]va[C]dor.
 
-      Paz, doce paz! Paz na separação,
-      A paz de Cristo dá consolação!
+      [C]Paz, [G]doce [C]paz! Paz [F]na sepa[F/C]ra[C]ção,
+      A [F]paz [D/F#]de [C/G]Cristo dá con[C/G]sola[G][C]ção!
 
-      Paz, doce paz! Enquanto ao meu porvir,
-      Jesus, paz, sempre me fará fruir.
+      [C]Paz, [G]doce [C]paz! En[F]quanto ao meu por[F/C][C]vir,
+      Je[F]sus, [D/F#]paz, [C/G]sempre me fa[C/G]rá [G][C]fruir.
 
-      Paz, doce paz! Não temo a morte, a dor,
-      Jesus venceu a morte e seu terror.
+      [C]Paz, [G]doce [C]paz! Não te[F]mo a morte, [F/C]a [C]dor,
+      Je[F]sus [D/F#]ven[C/G]ceu a morte e [C/G]seu [G]ter[C]ror.
 
-      Paz, doce paz! Não tardará Jesus,
-      E nos dará celeste paz e luz. Amém.
+      [C]Paz, [G]doce [C]paz! Não [F]tardará [F/C]Je[C]sus,
+      E [F][D/F#]nos da[C/G]rá celes[C/G]te [G]paz [C]e [F]luz. A[C]mém.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

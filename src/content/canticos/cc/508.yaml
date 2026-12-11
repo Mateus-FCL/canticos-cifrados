@@ -1,31 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 508
 titulo: Terra Feliz
 versoes:
-  - chordpro: |-
-      Eu avisto uma terra feliz,
-      Onde irei para sempre morar;
-      Há mansões neste lindo país,
-      Que Jesus foi ao céu preparar.
+  - tom: G
+    chordpro: |-
+      [G]Eu avisto uma [C]terra fe[G]liz,
+      Onde i[Bm]rei para [Em]sempre mo[Am]rar:[D]
+      Há man[G]sões nesse [C]lindo pa[G]ís,
+      Que Je[Em]sus foi pra [D]mim prepa[G]rar.
 
-      Vou morar vou morar, Nesta terra celeste porvir;
-      Vou morar, vou morar, Nesta terra celeste porvir!
+      {soc: Coro}
+      [C/D]Vou mo[G]rar! vou mo[D7]rar
+      Nessa [Am]terra ce[D7]leste por[G]vir!
+      Vou mo[F/G]rar! [G7] vou mo[C]rar
+      Nessa [G/D]terra ce[D7]leste por[G]vir!
+      {eoc}
 
-      Cantarei neste lindo país,
-      Belos hinos ao meu Salvador;
-      Pois ali viverei bem feliz,
-      Sem angústias, tristezas nem dor.
+      Canta[G]rei nesse [C]lindo pa[G]ís
+      [Bm]Belos [Em]hinos ao [Am]meu Salva[D]dor,
+      Pois a[G]li vive[C]rei bem fe[G]liz,
+      Sem an[Em]gústias, tris[D]tezas, nem [G]dor.
 
-      Vou cantar vou cantar, Nesta terra celeste porvir;
-      Vou cantar, vou cantar, Nesta terra celeste porvir!
+      {soc: Coro}
+      [C/D]Vou can[G]tar! vou can[D7]tar
+      Nessa [Am]terra ce[D7]leste por[G]vir!
+      Vou can[F/G]tar! [G7] vou can[C]tar
+      Nessa [G/D]terra ce[D7]leste por[G]vir!
+      {eoc}
 
-      Deixarei este mundo afinal,
-      Para ir a Jesus adorar;
-      Nessa linda cidade real,
-      Mil venturas sem fim vou gozar.
+      Deixa[G]rei este [C]mundo, afi[G]nal,
+      Para [Bm]ir a Je[Em]sus ado[Am]rar.[D]
+      Nessa [G]linda ci[C]dade re[G]al,
+      Em ven[Em]turas sem [D]fim vou es[G]tar.
 
-      Vou gozar vou gozar, Nesta terra celeste porvir;
-      Vou gozar, vou gozar, Nesta terra celeste porvir!
+      {soc: Coro}
+      [C/D]Vou go[G]sar! vou go[D7]sar
+      Nessa [Am]terra ce[D7]leste por[G]vir!
+      Vou go[F/G]sar! [G7] vou go[C]sar
+      Nessa [G/D]terra ce[D7]leste por[G]vir!
+      {eoc}
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

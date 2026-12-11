@@ -1,45 +1,53 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 200
 titulo: Cristo Meu Salvador
 versoes:
-  - chordpro: |-
-      Cristo, meu Salvador, veio a Belém,
-      Para sofrer zombaria e desdém;
-      Veio por causa do amor que me tem,
-      A procurar-me a mim!
-      A procurar-me a mim!
-      A procurar-me a mim!
-      Veio por causa do amor que me tem,
-      A procurar-me a mim!
+  - tom: G
+    chordpro: |-
+      [G]Cristo, meu [G/B]Salvador, [C]veio a Belém,
+      [G]Para so[Em]frer zomba[D4]ria e des[D]dém.
+      [G]Veio por [G/B]causa do a[C]mor que me [C/E]tem,
+      [G/D]A procu[D7]rar-me a [G]mim!
 
-      Cristo, meu Salvador, morto na cruz,
-      Deu-me a alegria do reino de luz,
-      E no caminho do céu me conduz;
-      Tudo ele faz por mim!
-      Tudo ele faz por mim!
-      Tudo ele faz por mim!
-      E no caminho do céu me conduz;
-      Tudo ele faz por mim!
+      {soc: Coro}
+      [D]A procu[D/F#]rar-me a [G]mim! [D]A procu[D/F#]rar-me a [G]mim!
+      [G]Veio por [G/B]causa do a[C]mor que me [C/E]tem,
+      [G/D]A procu[D7]rar-me a [G]mim!
+      {eoc}
 
-      Cristo, meu Salvador, chama por ti,
-      Ele te diz: 'Com amor te remi.'
-      Vem, pois Jesus já fez tanto por ti.
-      Não te demores mais!
-      Não te demores mais!
-      Não te demores mais!
-      Vem, pois Jesus já fez tanto por ti.
-      Não te demores mais!
+      [G]Cristo, meu [G/B]Salvador, [C]morto na cruz,
+      [G]Deu-me a ale[Em]gria do [D4]reino de [D]luz,
+      [G]E no ca[G/B]minho do [C]céu me con[C/E]duz;
+      [G/D]Tudo Ele [D7]faz por [G]mim!
 
-      Cristo, meu Salvador, inda virá
-      Com os remidos; que glória será!
-      Eu face a face verei a Jeová,
-      Quando me vier buscar!
-      Quando me vier buscar!
-      Quando me vier buscar!
-      Eu face a face verei a Jeová,
-      Quando me vier buscar!
+      {soc: Coro}
+      [D]Tudo Ele [D/F#]faz por [G]mim! [D]Tudo Ele [D/F#]faz por [G]mim!
+      [G]E no ca[G/B]minho do [C]céu me con[C/E]duz;
+      [G/D]Tudo Ele [D7]faz por [G]mim!
+      {eoc}
 
-      E.E.Hasty
+      [G]Cristo, meu [G/B]Salvador, [C]chama por ti;
+      [G]Ele te [Em]diz: com a[D4]mor te re[D]mi.
+      [G]Vem, pois Je[G/B]sus já fêz [C]tanto por [C/E]ti.
+      [G/D]Não te de[D7]mores [G]mais!
+
+      {soc: Coro}
+      [D]Não te de[D/F#]mores [G]mais! [D]Não te de[D/F#]mores [G]mais!
+      [G]Vem, pois Je[G/B]sus já fêz [C]tanto por [C/E]ti.
+      [G/D]Não te de[D7]mores [G]mais!
+      {eoc}
+
+      [G]Cristo, meu [G/B]Salvador, [C]inda virá
+      [G]Com os re[Em]midos; que [D4]glória se[D]rá!
+      [G]Eu face a [G/B]face ve[C]rei a Jeo[C/E]vá,
+      [G/D]Quando me [D7]vier bus[G]car!
+
+      {soc: Coro}
+      [D]Quando me [D/F#]vier bus[G]car! [D]Quando me [D/F#]vier bus[G]car!
+      [G]Eu face a [G/B]face ve[C]rei a Jeo[C/E]vá,
+      [G/D]Quando me [D7]vier bus[G]car!
+      {eoc}
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

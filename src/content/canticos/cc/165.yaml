@@ -1,34 +1,33 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 165
 titulo: Oração
 versoes:
-  - chordpro: |-
-      Pai celeste, Deus bendito,
-      Manisfesta teu amor!
-      A teus pés eis-nos prostrados,
-      Implorando teu favor!
-      Aos que jazem no pecado,
-      Mostra a luz da salvação.
-      Vem brilhar em nossas almas,
-      Tu, ó Sol da retidão!
+  - tom: G
+    chordpro: |-
+      [G]Pai ce[G/B]leste, [C]Deus ben[D7]dito,
+      [G]Mani[Em]fes - [Am]ta [D7]teu a[G]mor!
+      [G]A teus [G/B]pés ei-[C]nos pros[D7]trados,
+      [G]Implo[Em]ran - [Am]do [D7]teu fa[G]vor!
+      [D]Aos que ja[A7]zem [D]no [G]pe-[A4]ca - [A]do,
+      [D]Mostra a luz [G]da [C]sal-[G]va-[D]ção.
+      [G]Vem bri[G/B]lhar em [C]nossas [D7]almas, [G]Tu ó [Em]sol [Am]da [D7]reti[G]dão.
 
-      Nesta vida tão penosa,
-      Vem, Senhor, nos consolar;
-      Aos aflitos e cansados,
-      Mostra seu amor sem par!
-      Nas fraquezas dá conforto,
-      Aumentando nossa fé,
-      E firmando, com bondade,
-      Sobre a rocha nosso pé!
+      [G]Nesta [G/B]vida [C]tão pe[D7]nosa,
+      [G]Vem, Se[Em]nhor, [Am]nos [D7]conso[G]lar
+      [G]Aos a[G/B]flitos [C]e can[D7]sados,
+      [G]Mostra [Em]teu [Am]a - [D7]mor sem [G]par!
+      [D]Nas fra[A7]que[D]zas [G]dá [A4]con-for - [A]to,
+      [D]Aumen[G]tando [C]nos-[G]sa [D]fé,
+      [G]E fir[G/B]mando [C]com bon[D7]dade, [G]Sobre [Em]a [Am]ro-[D7]cha nosso [G]pé.
 
-      Nossas culpas e delitos
-      Tu nos podes perdoar!
-      Vem guiar-nos no caminho
-      Que conduz ao santo lar!
-      Por Jesus, teu Filho amado,
-      Nosso eterno Sumo bem,
-      Tudo nós Te suplicamos,
-      Glória a Ti, Senhor, Amém!
+      [G]Nossas [G/B]culpas [C]e de[D7]litos,
+      [G]Tu nos [Em]po - [Am]des [D7]perdo[G]ar!
+      [G]Vem gui[G/B]ar-nos [C]no ca[D7]minho,
+      [G]Que con[Em]duz [Am]ao [D7]santo [G]lar.
+      [D]Por Je[A7]sus, [D]teu [G]Fi-[A4]lho a[A]ma-do,
+      [D]Nosso e[G]terno [C]Su-[G]mo [D]bem,
+      [G]Tudo [G/B]nós Te [C]supli[D7]camos, [G]Glória a [Em]Ti, [Am]Se - [D7]nhor A[G]mém.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

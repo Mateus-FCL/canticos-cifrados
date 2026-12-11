@@ -1,39 +1,32 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 246
 titulo: Vem Agora
 versoes:
-  - chordpro: |-
-      Vem a Cristo, vem agora.
+  - tom: G
+    chordpro: |-
+      [G]Vem a Cristo, [C/D]vem a[G]gora.
+      Vem, oh! [G/B]vem [Am7] pe - [G]ca - [D/F#]dor!...
 
-      Vem, oh vem pecador!.
-      Vem,vem confiadamente a Jesus o Senhor.
+      {soc: Coro}
+      [Am/G]Vem, [D/F#]vem confi[D#°]ada[Em]mente
+      [Em/D]A Je[C6]sus, [G/D]o [D]Se - [G]nhor!
+      {eoc}
 
-      Crendo nEle ficas salvo.
+      [C/D]Crendo [G]nele [C/D]ficas [G]salvo.
+      Vem, oh! [G/B]vem [Am7] pe - [G]ca - [D/F#]dor!...
 
-      Vem, oh vem pecador!.
-      Vem,vem confiadamente a Jesus o Senhor.
+      [C/D]Deus não [G]quer que [C/D]tu te [G]percas.
+      Vem, oh! [G/B]vem [Am7] pe - [G]ca - [D/F#]dor!...
 
-      Deus não quer que tu te percas.
+      [C/D]Cristo [G]pode, [C/D]sim, sal[G]var-te.
+      Vem, oh! [G/B]vem [Am7] pe - [G]ca - [D/F#]dor!...
 
-      Vem, oh vem pecador!.
-      Vem,vem confiadamente a Jesus o Senhor.
+      [C/D]O Se[G]nhor não [C/D]te re[G]jeita.
+      Vem, oh! [G/B]vem [Am7] pe - [G]ca - [D/F#]dor!...
 
-      Cristo pode, sim salvar-te
-
-      Vem, oh vem pecador!.
-      Vem,vem confiadamente a Jesus o Senhor.
-
-      O Senhor não te rejeita.
-
-      Vem, oh vem pecador!.
-      Vem,vem confiadamente a Jesus o Senhor.
-
-      Ele almeja perdoar-te
-
-      Vem, oh vem pecador!.
-      Vem,vem confiadamente a Jesus o Senhor.
-
-      P.Castro
+      [C/D]Ele al[G]meja [C/D]perdo[G]ar-te.
+      Vem, oh! [G/B]vem [Am7] pe - [G]ca - [D/F#]dor!...
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

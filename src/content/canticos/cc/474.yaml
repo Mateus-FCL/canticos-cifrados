@@ -1,31 +1,35 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 474
 titulo: Eia, ao Combate
 versoes:
-  - chordpro: |-
-      Eia, ao combate! Em vibrações constantes, já
-      Vos chama o toque do clarim a ir!
-      Na grande luta, Cristo triunfante, sim,
-      Terá de contra o rei do mal sair.
+  - tom: C
+    chordpro: |-
+      [C]Eia, ao [C°]com-[C]bate! Em vibra[C°]ções cons[C]tantes, já
+      [G7/D]Vos [G]chama o [D7]toque do cla[G4]rim a [G]ir!
+      Na [C]gran - [E7/B]de [Am]lu - [Am/G]ta, [F]Cristo triun[D/F#]fante, sim,
+      [C/G]Te[F/A]rá de [F/G]contra o rei do [C]mal sa[F/G]ir.
 
-      Eia, ao combate, vós, ó crentes;
-      Os inimigos destroçar!
-      Em cada dia, o que confia
-      Ao lado de Jesus lutar!
-      Eia, ao combate, firmes, fortes
-      E corajosos, avançar!
-      O Onipotente é suficiente
-      Para à vitória nos guiar!
+      {soc: Coro}
+      Eia, ao com[C]bate, [G7/D]vós, ó [C/E]crentes,
+      Os ini[C]migos [C#°]des-[G7/D]tro-çar
+      Em cada [G7]dia, o que con[Dm7]fia,
+      Ao [G]lado de Jesus lu[C]tar! [C#°] [G7/D]
+      [G]Eia, ao [C]com[G7/D]bate, firmes, [C/E]fortes,
+      E cora[Bb/C]jo[C7]sos, avan[F]çar!
+      O Onipo[Eb°]tente é sufici[C/E]en[Am7]te,
+      Para a vi[Dm7]tória [G]nos gui[C]ar! [F/G]
+      {eoc}
 
-      Eia, avançar! Unidos todos em Jesus
-      Triunfaremos; Deus conosco está!
-      E com as armas preparadas pelo Rei,
-      Na liça combatamos por Jeová!
+      [C]Eia, a[C°]van-[C]çar! Unidos todos [C°]em Je[C]sus
+      Tri[G7/D]unfa-[G]remos; [D7]Deus conosco es[G4]tá[G]!
+      [C]E [E7/B]com [Am]as [Am/G]ar - [F]mas prepa[D/F#]radas pelo Rei,
+      [C/G]Na [F/A]liça com[F/G]bata[C]mos por Jeo[F/G]vá!
 
-      Eia, avançar! Pois Cristo as trevas vai vencer;
-      Não tardará a vir aniquilar
-      As hostes do maligno e todo o seu poder,
-      E, com seu povo, em paz irá reinar!
+      [C]Eia, a[C°]van-[C]çar! Pois Cristo as trevas [C°]vai ven[C]cer;
+      Não [G7/D]tarda[G]rá a [D7]vir ani[G4]qui[G]lar
+      [C]As [E7/B]hos - [Am]tes [Am/G]do ma[F]ligno e todo o [D/F#]seu poder,
+      [C/G]E, [F/A]com seu [F/G]povo, em [C]paz irá rei[F/G]nar!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

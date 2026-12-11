@@ -1,79 +1,81 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 351
 titulo: A Felicidade da Salvação
 versoes:
-  - chordpro: |-
-      São felizes os que têm o alegre som
-      Da salvação real do nosso Deus.
-      Pois eles têm ouvido num suave tom,
-      A multidão que canta lá no céu.
+  - tom: F
+    chordpro: |-
+      [F]São felizes os que têm o [Bb]alegre [Gm]som
+      Da [C]salvação real do nosso [F]Deus.
+      [F]Pois eles têm ouvido num [Bb]suave tom,
+      A [G]multidão que canta lá no [C]céu.
 
       {soc: Coro}
-      Já os filhos de Deus bem alegres estão,
-      Porém no céu prazer melhor terão,
-      Os gozos do cristão, apenas gotas são
-      Do mar de bênçãos, em Sião!
+      Já os [F]filhos de Deus bem alegres es[C]tão,
+      Po[C]rém no céu prazer melhor te[F]rão,
+      Os [F]gozos do cristão, [Bb]apenas gotas são
+      Do [C]mar de bênçãos, em [F]Sião!
       {eoc}
 
-      Secam-se do mundo os mananciais por fim,
-      Deixando aqui somente sequidão,
-      Porém, as fontes divinais não são assim,
-      Pois sempre águas vivas manarão.
+      [F]Secam-se do mundo os manan[Bb]ciais por [Gm]fim,
+      Dei[C]xando aqui somente sequi[F]dão,
+      [F]Porém, as fontes divinais não [Bb]são assim,
+      Pois [G]sempre águas vivas mana[C]rão.
 
       {soc: Coro}
-      Já os filhos de Deus bem alegres estão,
-      Porém no céu prazer melhor terão,
-      Os gozos do cristão, apenas gotas são
-      Do mar de bênçãos, em Sião!
+      Já os [F]filhos de Deus bem alegres es[C]tão,
+      Po[C]rém no céu prazer melhor te[F]rão,
+      Os [F]gozos do cristão, [Bb]apenas gotas são
+      Do [C]mar de bênçãos, em [F]Sião!
       {eoc}
 
-      Paulo e Silas, eis que na cadeia estão,
-      No tronco têm seguros mãos e pés,
-      Mas sem se importarem, mesmo na prisão,
-      Entoam hinos ao Senhor, com fé!
+      [F]Paulo e Silas, eis que na ca[Bb]deia es[Gm]tão,
+      No [C]tronco têm seguros mãos e [F]pés,
+      [F]Mas sem se importarem, mes[Bb]mo na prisão,
+      En[G]toam hinos ao Senhor, com [C]fé!
 
       {soc: Coro}
-      Já os filhos de Deus bem alegres estão,
-      Porém no céu prazer melhor terão,
-      Os gozos do cristão, apenas gotas são
-      Do mar de bênçãos, em Sião!
+      Já os [F]filhos de Deus bem alegres es[C]tão,
+      Po[C]rém no céu prazer melhor te[F]rão,
+      Os [F]gozos do cristão, [Bb]apenas gotas são
+      Do [C]mar de bênçãos, em [F]Sião!
       {eoc}
 
-      Eis Estêvão numa grande exultação,
-      Embora às pedradas sucumbiu,
-      Porque do Espírito cheio teve a visão:
-      O Salvador à dextra de Deus, viu!
+      [F]Eis Estêvão numa grande e[Bb]xulta[Gm]ção,
+      Em[C]bora às pedradas sucum[F]biu,
+      [F]Porque do Espírito cheio teve [Bb]a visão:
+      O [G]Salvador à dextra de Deus, [C]viu!
 
       {soc: Coro}
-      Já os filhos de Deus bem alegres estão,
-      Porém no céu prazer melhor terão,
-      Os gozos do cristão, apenas gotas são
-      Do mar de bênçãos, em Sião!
+      Já os [F]filhos de Deus bem alegres es[C]tão,
+      Po[C]rém no céu prazer melhor te[F]rão,
+      Os [F]gozos do cristão, [Bb]apenas gotas são
+      Do [C]mar de bênçãos, em [F]Sião!
       {eoc}
 
-      Muitos séculos têm-se passado já,
-      Depois que Estêvão, pela fé morreu,
-      Mas salvação igual Jesus ainda dá,
-      A todos crentes e fiéis em Deus.
+      [F]Muitos séculos têm-se pas[Bb]sado [Gm]já,
+      De[C]pois que Estêvão, pela fé mor[F]reu,
+      [F]Mas salvação igual Jesus [Bb]ainda dá,
+      A [G]todos crentes e fiéis em [C]Deus.
 
       {soc: Coro}
-      Já os filhos de Deus bem alegres estão,
-      Porém no céu prazer melhor terão,
-      Os gozos do cristão, apenas gotas são
-      Do mar de bênçãos, em Sião!
+      Já os [F]filhos de Deus bem alegres es[C]tão,
+      Po[C]rém no céu prazer melhor te[F]rão,
+      Os [F]gozos do cristão, [Bb]apenas gotas são
+      Do [C]mar de bênçãos, em [F]Sião!
       {eoc}
 
-      Qual pombinho já em canto divinal,
-      Que louva: "Aleluia”, em nosso ser;
-      Se perguntares: “Onde apanharei igual?”
-      “No Gólgota” nós vamos responder.
+      [F]Qual pombinho já em canto [Bb]divi[Gm]nal,
+      Que [C]louva: "Aleluia”, em nosso [F]ser;
+      [F]Se perguntares: “Onde apanha[Bb]rei igual?”
+      “No [G]Gólgota” nós vamos respon[C]der.
 
       {soc: Coro}
-      Já os filhos de Deus bem alegres estão,
-      Porém no céu prazer melhor terão,
-      Os gozos do cristão, apenas gotas são
-      Do mar de bênçãos, em Sião!
+      Já os [F]filhos de Deus bem alegres es[C]tão,
+      Po[C]rém no céu prazer melhor te[F]rão,
+      Os [F]gozos do cristão, [Bb]apenas gotas são
+      Do [C]mar de bênçãos, em [F]Sião!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

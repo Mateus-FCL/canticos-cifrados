@@ -1,34 +1,33 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 107
 titulo: Esperando
 versoes:
-  - chordpro: |-
-      Bem ansiosos aguardamos
-      Tua vinda, ó bom Jesus,
-      Quando em majestade e glória
-      Tu voltares lá dos céus!
-      Removida, então, veremos
-      Toda dor, toda aflição;
-      Exultando, aplaudiremos
-      Tua glorificação!
+  - tom: G
+    chordpro: |-
+      [G]Bem ansi[C/G]osos [G]aguar[Em]da-[D]mos,
+      Tua [C/D]vinda, ó bom Je[G]sus,
+      Quando em [C/G]majes[G]tade e [Em]gló-[D]ria,
+      Tu vol[A7]tares lá dos [D7]céus!
+      Remo[Am]vida, en[D]tão, ve[G]remos,
+      Toda dor, toda [A7]afli[D7]ção;
+      [C/D]Exul[G]tando a[G/B]plaudi[C]remos [E7]Tua [Am]glori - [C/D]fica-[G]ção!
 
-      Bem ansiosos aguardamos
-      Tua vinda, ó bom Jesus;
-      Pois, assim como subiste,
-      Voltarás do altos céus.
-      E nós, tuas testemunhas,
-      Com prazer e exaltação,
-      Exultando, aplaudiremos
-      Tua glorificação!
+      [G]Bem ansi[C/G]osos [G]aguar[Em]da-[D]mos,
+      Tua [C/D]vinda, ó bom Je[G]sus,
+      Pois, as[C/G]sim [G]como su[Em]bis - [D]te,
+      Volta[A7]rás dos altos [D7]céus.
+      E nós, [Am]tuas [D]teste[G]munhas,
+      Com prazer e e[A7]xalta[D7]ção,
+      [C/D]Exul[G]tando a[G/B]plaudi[C]remos [E7]Tua [Am]glori - [C/D]fica-[G]ção!
 
-      Bem ansiosos aguardamos
-      Tua vinda, ó bom Jesus;
-      Com os nossos bem amados
-      Gozaremos tua luz.
-      Quando Tu, Jesus, voltares,
-      Desfarás toda opressão;
-      Exultando, aplaudiremos
-      Tua glorificação!
+      [G]Bem ansi[C/G]osos [G]aguar[Em]da-[D]mos,
+      Tua [C/D]vinda, ó bom Je[G]sus,
+      Com os [C/G]nossos [G]bem-a[Em]ma-[D]dos,
+      Goza[A7]remos tua [D7]luz.
+      Quando [Am]tu, Je[D]sus, vol[G]tares,
+      Desfarás toda o[A7]pres[D7]são;
+      [C/D]Exul[G]tando a[G/B]plaudi[C]remos [E7]Tua [Am]glori - [C/D]fica-[G]ção!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

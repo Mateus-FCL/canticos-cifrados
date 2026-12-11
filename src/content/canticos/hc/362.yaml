@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 362
 titulo: "O Espírito Diz: Vem!"
 versoes:
-  - chordpro: |-
-      O Espírito e a Noiva dizem:
-      "Vem beber da água da vida”;
-      Que voz de amor do Salvador,
-      A uma alma perdida!
+  - tom: Eb
+    chordpro: |-
+      O Es[Eb]pírito e a Noiva dizem:
+      "Vem be[Cm]ber da [F]água [Bb]da vida”;
+      Que [Bb]voz de amor do [Eb]Salvador,
+      A [F]uma alma per[Bb]dida!
 
       {soc: Coro}
       O Espírito diz: Vem! A Noiva diz: Vem!
-      E toma de graça da água dá vida.
-      O Espírito diz: Vem! A Noiva diz: Vem!
-      E toma de graça da água da vida.
+      E [Ab]toma de [Eb]graça [Cm]da á[F]gua dá [Bb]vida.
+      O Es[Eb]pírito diz: Vem! A [Bb]Noiva diz: [Eb]Vem!
+      E [Ab]toma [Eb/Bb]de gra[Cm]ça da [Bb]água da vi[Eb]da.
       {eoc}
 
-      E o que escuta diga: Vem!
-      E fale da paz obtida,
-      Pois recebeu e já bebeu
-      Da água que lhe deu vida.
+      E o [Eb]que escuta diga: Vem!
+      [Cm]E fale da [F]paz ob[Bb]tida,
+      Pois [Bb]recebeu [Eb]e já bebeu
+      Da [F]água que lhe deu [Bb]vida.
 
       {soc: Coro}
       O Espírito diz: Vem! A Noiva diz: Vem!
-      E toma de graça da água dá vida.
-      O Espírito diz: Vem! A Noiva diz: Vem!
-      E toma de graça da água da vida.
+      E [Ab]toma de [Eb]graça [Cm]da á[F]gua dá [Bb]vida.
+      O Es[Eb]pírito diz: Vem! A [Bb]Noiva diz: [Eb]Vem!
+      E [Ab]toma [Eb/Bb]de gra[Cm]ça da [Bb]água da vi[Eb]da.
       {eoc}
 
-      Ó pecador sedento, vem!
-      A fonte das águas puras!
-      Vem te saciar, vem sem tardar,
-      Ó infeliz criatura!
+      Ó [Eb]pecador sedento, vem!
+      A [Cm]fonte das [F]águas [Bb]puras!
+      Vem [Bb]te saciar, vem [Eb]sem tardar,
+      Ó [F]infeliz cria[Bb]tura!
 
       {soc: Coro}
       O Espírito diz: Vem! A Noiva diz: Vem!
-      E toma de graça da água dá vida.
-      O Espírito diz: Vem! A Noiva diz: Vem!
-      E toma de graça da água da vida.
+      E [Ab]toma de [Eb]graça [Cm]da á[F]gua dá [Bb]vida.
+      O Es[Eb]pírito diz: Vem! A [Bb]Noiva diz: [Eb]Vem!
+      E [Ab]toma [Eb/Bb]de gra[Cm]ça da [Bb]água da vi[Eb]da.
       {eoc}
 
-      Se tu quiseres, hoje: Vem!
-      A Cristo, alma sequiosa;
-      Tu beberás, te fartarás
-      Da água maravilhosa!
+      [Eb]Se tu quiseres, hoje: Vem!
+      A [Cm]Cristo, [F]alma se[Bb]quiosa;
+      Tu [Bb]beberás, te [Eb]fartarás
+      Da [F]água maravi[Bb]lhosa!
 
       {soc: Coro}
       O Espírito diz: Vem! A Noiva diz: Vem!
-      E toma de graça da água dá vida.
-      O Espírito diz: Vem! A Noiva diz: Vem!
-      E toma de graça da água da vida.
+      E [Ab]toma de [Eb]graça [Cm]da á[F]gua dá [Bb]vida.
+      O Es[Eb]pírito diz: Vem! A [Bb]Noiva diz: [Eb]Vem!
+      E [Ab]toma [Eb/Bb]de gra[Cm]ça da [Bb]água da vi[Eb]da.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

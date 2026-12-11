@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 24
 titulo: Deus É Amor
@@ -6,21 +6,32 @@ pessoas:
   - George Coles Stebbins (1846-1945)
   - John Bowring (1792-1872)
 versoes:
-  - chordpro: |-
-      Deus é amor, a Sua graça conquistou meu coração;
-      Concedeu me vida eterna, paz e luz e salvação.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Deus [F7]é a[Bb]mor. A [F7]sua [Eb]gra[Bb]ça
+      [Bb]Con[Eb]quis[Bb]tou meu [F7]co[C7]ra[F7]ção;
+      [Bb]Con[F7]ce[Bb]deu-me [F7]vida e[Eb]ter[Bb]na,
+      [Bb7]Paz e [Cm/Eb]luz [E°]e [Bb]sal[F7]va[Bb]ção.
 
-      {c: Coro}
-      Deus é amor sim, Deus é amor!
-      Deus é amor sim, Deus é amor
+      {soc: Coro}
+      [Bb7]Deus é [Eb]amor, [Bb/F]sim, [C7/G]Deus é a[F7]mor.
+      [Bb]Deus [Bb7]é [Eb]amor, [E°]sim, [Bb]Deus [F7]é a[Bb]mor.
+      {eoc}
 
-      Deus é amor, eis tudo acaba neste mundo de amargor;
-      Só perdura inalterável, Seu infindo e eterno amor.
+      [Bb]Deus [F7]é a[Bb]mor. Eis [F7]tudo a[Eb]ca[Bb]ba
+      [Bb]Neste [Eb]mun[Bb]do de [F7]a[C7]mar[F7]gor;
+      [Bb]Só [F7]per[Bb]dura inal[F7]te[Eb]rá[Bb]vel
+      [Bb7]Seu [Cm/Eb]in[E°]fin - do e [Bb]e[F7]ter - no a[Bb]mor.
 
-      Deus é amor, pois cuida sempre do Seu filho bom fiel;
-      Ele inspira, guia e livra como ao povo de Israel.
+      [Bb]Deus [F7]é a[Bb]mor, pois [F7]cuida [Eb]sem[Bb]pre.
+      [Bb]Do [Eb]seu [Bb]filho [F7]bom, [C7]fi[F7]el,
+      [Bb]Ele [F7]ins[Bb]pira, [F7]guia e [Eb]li[Bb]vra;
+      [Bb7]Como ao [Cm/Eb]po[E°]vo de [Bb]Is[F7]ra[Bb]el.
 
-      Deus é amor, vem auxilia a este pobre pecador;
-      Perdoado agora almeja proclamar o Teu amor.
+      [Bb]Deus [F7]é a[Bb]mor. Vem, [F]auxi[Eb]li[Bb]a
+      [Bb]A [Eb]este [Bb]pobre [F7]pe[C7]ca[F7]dor;
+      [Bb]Per[F7]do - [Bb]ado, a[F7]gora al[Eb]me[Bb]ja,
+      [Bb7]Pro[Cm/Eb]clamar [E°]o [Bb]teu [F7]a[Bb]mor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

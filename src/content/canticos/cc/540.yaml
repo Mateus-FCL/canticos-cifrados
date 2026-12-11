@@ -1,32 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 540
 titulo: Oração de Criança
 versoes:
-  - chordpro: |-
-      Jesus escuta o rogar terninho
-      Da criancinha na petição;
-      Tmbém conhece seus bons intentos,
-      Os pensamentos do coração.
+  - tom: D
+    chordpro: |-
+      [D]Je[A7]sus es[D]cuta o ro[A7]gar ter[D]ninho,[Bm]
+      Da crian[A7]cinha na peti[D]ção
+      Tam[A7]bém co[D]nhece seus [A7]bons in[D]tentos,[Bm]
+      Os pensa[A7]mentos do cora[D]ção.
 
-      Não é bastante quando ajoelhamos
-      Que pareçamos a Deus orar;
-      Com a nossa boca também devia
-      Em harmonia nossa alma estar.
+      {soc: Coro}
+      Jesus es[A7]cuta o rogar ter[G]ni-[D]nho
+      [G]Da crian[D]cinha na pe[A7]ti[G/D]ção [D]
+      Também co[A7]nhece seus bons in[G]ten-[D]tos,
+      [G]Os pensa[D]men-[G]tos do co[A7]ra[D]ção.
+      {eoc}
 
-      Jesus sem falta valer-nos pode,
-      E proteger-nos sempre ele quer;
-      Qualquer menino que a Cristo peça
-      Terá auxílio que lhe é mister.
+      [D]Não [A7]é bas[D]tante quando a[A7]joe[D]lhamos[Bm]
+      Que pare[A7]çamos a Deus o[D]rar;
+      Com a [A7]nossa [D]boca tam[A7]bém de[D]via[Bm]
+      Em harmo[A7]nia nossa alma es[D]tar.
 
-      A Deus contemos as nossas mágoas,
-      Bem confiandos no seu amor;
-      O que convenha receberemos,
-      Se fé nós temos no Salvador.
+      [D]Je[A7]sus sem [D]falta va[A7]ler-nos [D]pode,[Bm]
+      E prote[A7]ger-nos sempre ele [D]quer;
+      Qual[A7]quer me[D]nino que a [A7]Cristo [D]peça[Bm]
+      Terá au[A7]xílio que lhe é mis[D]ter.
 
-      Jesus escuta o rogar terninho
-      Da criancinha na petição;
-      Também conhece seus bons intentos,
-      Os pensamentos do coração.
+      [D]A [A7]Deus con[D]temos as [A7]nossas [D]mágoas,[Bm]
+      Bem confi[A7]ados no seu a[D]mor;
+      O [A7]que con[D]venha rece[A7]be[D]remos,[Bm]
+      Se fé nós [A7]temos no Salva[D]dor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

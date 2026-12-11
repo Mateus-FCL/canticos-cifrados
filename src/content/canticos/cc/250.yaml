@@ -1,24 +1,26 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 250
 titulo: Quase Induzido
 pessoas:
   - Philip Paul Bliss (1838-1876)
 versoes:
-  - chordpro: |-
-      Quase induzido a crer em Jesus,
-      Quase induzido a andar na Luz;
-      Não queiras replicar quando tiver vagar;
-      Espero então chegar para Jesus!
+  - tom: G
+    chordpro: |-
+      “[G]Quase in[C]du[G]zido” [Em]a [C]crer [D]em Je[G]sus;
+      “[G]Quase in[C]du[G]zi - [Em]do” a an[D]dar na [G]luz!
+      [C]Não queiras re[G]plicar: “Quan[D7]do ti ver [Am/G]va[G]gar,
+      [G]Espe[C]ro en[Cm]tão chegar [G]para [D]Je[G]sus!”
 
-      Quase induzido ó coração,
-      Quase induzido faz decisão;
-      Hoje o bom Salvador, com voz de terno amor;
-      Convida o pecador, escuta e vem!
+      “[G]Quase in[C]du[G]zi-[Em]do!” [C]Ó [D]cora[G]ção!
+      “[G]Quase in[C]du[G]zi-[Em]do!” Faz [D]deci[G]são.
+      [C]Hoje o bom [G]Salvado, [D7]com voz de [Am/G]terno a[G]mor,
+      [G]Con-[C]vida o [Cm]peca[G]dor; [D]escuta e [G]vem!
 
-      Quase induzido decide já,
-      Quase induzido tarde será;
-      Quase te enganará, quase não servirá;
-      Quase te lançará na perdição!
+      “[G]Quase in[C]du[G]zi-[Em]do!” [C]De-[D]cide [G]já!
+      “[G]Quase in[C]du[G]zi - [Em]do!” [D]Tarde se[G]rá!
+      “[C]Quase” te enga[G]nará, “Qua[D7]se” não servi[Am/G]rá, [G]
+      “[G]Qua-[C]se” te [Cm]lança[G]rá na [D]perdi[G]ção!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

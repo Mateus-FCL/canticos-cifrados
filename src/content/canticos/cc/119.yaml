@@ -1,27 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 119
 titulo: Fidelidade
 versoes:
-  - chordpro: |-
-      Por meus delitos expirou
-      Jesus, a Vida e Luz;
-      Ele o castigo meu levou
-      Na ensanguentada cruz.
+  - tom: F
+    chordpro: |-
+      [F]Por meus de[C7]litos expi[F]rou,
+      Jesus, a [Dm]Vida e [C7]Luz;
+      [F]Ele o cas[Bb]tigo meu le[F]vou,
+      Na en[C7]sangüentada [F]cruz.
 
-      Oh, faz-me forte em confessar
-      A Ti, Jesus, Senhor!
-      Oh, faz-me pronto a confiar
-      Em teu excelso amor!
+      {soc: Coro}
+      [F]Oh, faz-me [C7]forte em confes[F]sar,
+      A ti, Je[Dm]sus, Se[C7]nhor!
+      [F]Oh, faz-me [Bb]pronto a confi[F]ar,
+      Em [C7]teu excelso a[F]mor!
+      {eoc}
 
-      E eu hei de ter não fraca voz,
-      Que trema, ao confessar,
-      A quem, com morte tão atroz,
-      Minha alma quis salvar?
+      E [F]eu hei de [C7]ter tão fraca [F]voz,
+      Que trema, ao [Dm]confes[C7]sar,
+      [F]A quem, com [Bb]morte tão a[F]troz,
+      Minha [C7]alma quis sal[F]var?
 
-      Pois eu desejo aqui cantar,
-      Tão grande Salvador;
-      E, quando for no céu morar,
-      Louvá-Lo-ei melhor.
+      [F]Pois eu de[C7]sejo aqui can[F]tar,
+      Tão grande [Dm]Salva[C7]dor;
+      [F]E, quando [Bb]for no céu mo[F]rar,
+      Lou[C7]vá-lo-ei mel[F]hor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

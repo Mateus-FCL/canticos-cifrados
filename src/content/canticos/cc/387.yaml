@@ -1,28 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 387
 titulo: Contentamento
 versoes:
-  - chordpro: |-
-      Minha alma deleita-se em Cristo;
-      Afável é ele para mim;
-      Viver na sua intimidade
-      Dá gozo real e sem fim.
+  - tom: D
+    chordpro: |-
+      [D]Minha alma de[G]leita-se em [D]Cristo; A[A7]fável é Ele pra [D]mim;
+      Vi[D]ver na sua [G]intimi[D]dade, Dá [E7]gozo real, e sem [A7]fim.
 
-      Muito contente estou,
-      Pois que Jesus me amou,
-      Pra si me chamou,
-      Por filho tomou,
-      Feliz, tão feliz eu sou.
+      {soc: Coro}
+      [D]Muito contente es[A7]tou, Pois que Jesus me a[D]mou,
+      [D/F#]Pra si me cha[G6]mou, por [A7]filho to[Bm]mou,
+      [D/A]Feliz, tão [A7]feliz eu [D]sou.
+      {eoc}
 
-      Por sua bondade admirável,
-      Eu vivo a fruir seu amor;
-      A sua presença conserva
-      Minha alma na fé, com fervor.
+      Por [D]sua bon[G]dade admi[D]rável, Eu [A7]vivo a fruir seu a[D]mor;
+      A [D]sua pre[G]sença con[D]serva, Mi[E7]nha alma na fé, com fer[A7]vor.
 
-      Um dia serei semelhante
-      A Cristo, meu reto Senhor;
-      Com ele terei eu morada,
-      Oh, graças a meu Salvador!
+      Um [D]dia se[G]rei seme[D]lhante, A [A7]Cristo, meu reto Se[D]nhor;
+      Com [D]Ele te[G]rei eu mo[D]rada, Oh! [E7]graças a meu Salva[A7]dor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

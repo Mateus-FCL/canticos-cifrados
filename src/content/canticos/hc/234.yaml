@@ -1,47 +1,49 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 234
 titulo: O Gozo Dos Santos
 versoes:
-  - chordpro: |-
-      O gozo dos santos é o amor de Jesus.
-      Grande é este amor que paz nos produz!
-      A fonte da vida, que nos dá vigor,
-      É o sangue de Cristo vertido em dor!
+  - tom: C
+    chordpro: |-
+      O [C]gozo dos santos é o a[G]mor de Je[C]sus.
+      Grande [F]é este a[C]mor que [G]paz nos pro[C]duz!
+      A [C]fonte da vida, que [G]nos dá vi[C]gor,
+      É o [F]sangue de [C]Cristo ver[G]tido em [C]dor!
 
       {soc: Coro}
-      Oh! Vê ali na cruz a graça de Jesus,
-      Amor potente, que gozo produz!
+      Oh! [C]Vê ali na cruz [G]a graça [C]de Jesus,
+      [F]Amor po[C]tente, que [G]gozo pro[C]duz!
       {eoc}
 
-      Ó vê, "eis o Homem" que padece ali,
-      Coberto de sangue, ferido por ti.
-      Estampa na face tão enorme dor
-      De ‘spinhos coroa possui meu Senhor!
+      [C]Ó vê, "eis o Homem" que pa[G]dece a[C]li,
+      Co[F]berto de [C]sangue, fe[G]rido por [C]ti.
+      Es[C]tampa na face [G]tão enorme [C]dor
+      De ‘s[F]pinhos co[C]roa pos[G]sui meu Se[C]nhor!
 
       {soc: Coro}
-      Oh! Vê ali na cruz a graça de Jesus,
-      Amor potente, que gozo produz!
+      Oh! [C]Vê ali na cruz [G]a graça [C]de Jesus,
+      [F]Amor po[C]tente, que [G]gozo pro[C]duz!
       {eoc}
 
-      Com cravos, furados tem os pés e as mãos;
-      Pregado no lenho, em grande aflição;
-      Aberto Seu lado co'a lança Cruel
-      Sai água e sangue do Emanuel!
+      Com [C]cravos, furados tem os [G]pés e as [C]mãos;
+      Pre[F]gado no [C]lenho, em [G]grande afli[C]ção;
+      A[C]berto Seu lado co'a [G]lança [C]Cruel
+      Sai á[F]gua e [C]sangue do [G]Ema[C]nuel!
 
       {soc: Coro}
-      Oh! Vê ali na cruz a graça de Jesus,
-      Amor potente, que gozo produz!
+      Oh! [C]Vê ali na cruz [G]a graça [C]de Jesus,
+      [F]Amor po[C]tente, que [G]gozo pro[C]duz!
       {eoc}
 
-      Por Cristo Cumprida foi a obra de amor,
-      Morreu qual Cordeiro, por ti pecador;
-      Confiando agora na obra da Cruz,
-      A vida nós temos por Cristo Jesus.
+      Por [C]Cristo Cumprida foi a [G]obra de a[C]mor,
+      Mor[F]reu qual Cor[C]deiro, por [G]ti peca[C]dor;
+      Con[C]fiando agora na [G]obra da [C]Cruz,
+      A [F]vida nós [C]temos por [G]Cristo Je[C]sus.
 
       {soc: Coro}
-      Oh! Vê ali na cruz a graça de Jesus,
-      Amor potente, que gozo produz!
+      Oh! [C]Vê ali na cruz [G]a graça [C]de Jesus,
+      [F]Amor po[C]tente, que [G]gozo pro[C]duz!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,27 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
+# Revisar: acordes não entendidos e tirados: (F7)
 hinario: cc
 numero: 465
 titulo: Igual a Daniel
 versoes:
-  - chordpro: |-
-      Meu irmão, procura ser
-      Igual a Daniel!
-      Resoluto em combater
-      O usurpador cruel!
+  - tom: Bb
+    chordpro: |-
+      [Bb]Meu irmão, procura [Gm]ser, [F7]Igual a Dani[Bb]el!
+      [Eb]Resoluto em com[Bb]ba[Gm]ter, O [C7]usurpador cru[F7]el!
 
-      Faze com o Daniel!
-      Serve o eterno Deus;
-      Entre os infiéis, fiel,
-      Marcha para os céus!
+      {soc: Coro}
+      [Bb]Faze como Dani[Gm]el! [F7]Serve o eterno [Bb]Deus;
+      [Eb]Entre os infi[Cm]éis, fiel, [F7]Marcha para os [Bb]céus! 
+      {eoc}
 
-      Em coragem singular,
-      Leal sê tu ao Rei!
-      Sempre ousado em proclamar
-      Jesus a sua lei!
+      [Bb]Em coragem singu[Gm]lar, [F7]Leal sê tu ao [Bb]Rei!
+      [Eb]Sempre ousado em pro[Bb]cla[Gm]mar, Je[C7]sus e sua [F7]lei!
 
-      Fortalece o coração,
-      E deixa a timidez!
-      Muitos males cairão
-      Perante a intrepidez!
+      [Bb]Fortalece o cora[Gm]ção; E [F7]deixa a timi[Bb]dez!
+      [Eb]Muitos males [Bb]cai - [Gm]rão, Pe[C7]rante a intrepi[F7]dez!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

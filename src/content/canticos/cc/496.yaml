@@ -1,27 +1,27 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 496
 titulo: Rio da Vida
 versoes:
-  - chordpro: |-
-      Há um rio cristalino
-      Onde os santos viverão,
-      Nasce no divino trono
-      Para gozo do cristão.
+  - tom: D
+    chordpro: |-
+      [D]Há um rio cris[F#m]tali - [Bm]no, [Em]Onde os [Em/D]santos vive[A7]rão,
+      [D]Nasce no divino [F#m]tro - [Bm]no,
+      [Em]Para [A7]gozo [D]do cris[D/F#]tão.
 
-      Esse gozo nós teremos,
-      Por Jesus, o bom Senhor;
-      Para sempre viveremos
-      Com o nosso Redentor.
+      {soc: Coro}
+      [G]Esse [G/A]gozo nós te[D]re-[Bm]mos,
+      [Em]Por Je[A7]sus, o bom Se[D]nhor; [D7]
+      [G]Para [G/A]sempre vive[D]re-[Bm]mos, Com o [Em]nosso [A7]Reden[D]tor.
+      {eoc}
 
-      Junto às margens desse rio
-      Os remidos andarão,
-      Sempre a Cristo ali servindo,
-      Com sincera devoção.
+      [D]Junto às margens desse [F#m]ri - [Bm]o, [Em]Os re[Em/D]midos anda[A7]rão,
+      [D]Sempre a Cristo ali ser[F#m]vin - [Bm]do,
+      [Em]Com sin[A7]cera [D]devo[D/F#]ção.
 
-      Nós veremos breve o rio,
-      Finda a peregrinação,
-      E louvores sempiternos
-      Nossos lábios cantarão.
+      [D]Nós veremos breve o [F#m]ri - [Bm]o, [Em]Finda a [Em/D]peregrina[A7]ção,
+      [D]E louvores sempi[F#m]ter - [Bm]nos,
+      [Em]Nossos [A7]lábios [D]canta[D/F#]rão.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

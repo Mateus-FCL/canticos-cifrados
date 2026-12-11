@@ -1,31 +1,28 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 286
 titulo: Junto a Ti
 versoes:
-  - chordpro: |-
-      Minha possessão eterna,
-      És o meu maior amor;
-      Bem maior que o bem da vida,
-      És, meu Deus, meu Salvador.
+  - tom: G
+    chordpro: |-
+      [G]Minha posses[D7]são e[G]terna, És o [Bm]meu [Em]maior [Am]a[D7]mor;
+      Bem [G]maior que o [G/F]bem da [C/E]vida,
+      [Cm/Eb]És, meu [G/D]Deus, meu [D]Salva[G]dor.
 
-      O prazer ou o descanso
-      Não te venho suplicar;
-      Quero trabalhar sofrendo,
-      Mas contigo sempre andar.
+      {soc: Coro}
+      Junto a [D7]ti, junto a [G]ti, Junto a [Bm]ti, [Em]junto a [Am]ti, [D7]
+      Quero an[G]dar con[G/F]tigo [C/E]sempre
+      [Cm/Eb]Na jor[G/D]nada [D]minha a[G]qui.
+      {eoc}
 
-      Pelo vale tão sombrio
-      E também terrível mar
-      Queira tua mão divina
-      Sempre, sempre me guiar.
+      O pra[G]zer ou [D7]o des[G]canso, Não te [Bm]venho [Em]supli[Am]car; [D7]
+      Quero [G]traba[G/F]lhar so[C/E]frendo, [Cm/Eb]Mas con[G/D]tigo [D]sempre an[G]dar.
 
-      Quando pelas santas portas
-      Da feliz Jerusalém
-      Eu puder entrar na glória,
-      Gozarei o eterno bem.
+      Pelo [G]vale [D7]tão som[G]brio, E tam[Bm]bém [Em]terrível [Am]mar [D7]
+      Queira [G]tua [G/F]mão di[C/E]vina [Cm/Eb]Sempre, [G/D]sempre [D]me gui[G]ar.
 
-      Junto a ti, junto a ti, ( bis )
-      Quero andar contigo sempre
-      Na jornada minha aqui.
+      Quando [G]pelas [D7]santas [G]portas, Da fe[Bm]liz [Em]Jerusa[Am]lém [D7]
+      Eu pu[G]der en[G/F]trar na [C/E]glória, [Cm/Eb]Goza-[G/D]rei o e[D]terno [G]bem.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

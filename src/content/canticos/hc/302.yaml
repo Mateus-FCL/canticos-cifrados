@@ -1,71 +1,73 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 302
 titulo: Não Murmures; Canta
 versoes:
-  - chordpro: |-
-      No mundo murmura-se tanto,
-      Entre os que cristãos dizem ser;
-      Em vez de Iouvores há pranto,
-      Fraqueza em lugar de poder.
+  - tom: Eb
+    chordpro: |-
+      No [Eb]mundo murmura-se [Fm]tanto,
+      En[Bb]tre os que cristãos dizem [Eb]ser;
+      Em [Eb]vez de Iouvores há [Fm]pranto,
+      Fra[Bb]queza em lugar de po[Eb]der.
       Murmuram - assim no deserto,
       Em Mara, Israel murmurou;
-      Oh! Não vêem que Deus está perto;
-      Jamais Seu auxilio negou.
+      Oh! [Eb]Não vêem que Deus está [Fm]perto;
+      Ja[Bb]mais Seu auxilio ne[Eb]gou.
 
       {soc: Coro}
-      Em vez de murmurares, canta
-      Um hino de louvor a Deus;
-      Jesus quer te dar vida santa,
-      Qual noiva levar-te p’ra os céus.
+      Em [Ab]vez de murmurares, [Eb]canta
+      Um [Bb]hino de louvor a [Eb]Deus;
+      Je[Ab]sus quer te dar vida [Eb]santa,
+      Qual [Bb]noiva levar-te p’ra os [Eb]céus.
       {eoc}
 
-      Tu vives, irmão, murmurando,
-      Tal como um escravo do mal;
-      Se Deus a tua fé stá provando,
-      Tu não tens razão para tal.
-      Deus castiga aquele a quem ama,
-      De ti. também não se esqueceu;
-      Qual pai amoroso te chama,
-      E cuida, sim, do que é Seu.
+      [Eb]Tu vives, irmão, murmu[Fm]rando,
+      Tal [Bb]como um escravo do [Eb]mal;
+      Se [Eb]Deus a tua fé stá [Fm]provando,
+      Tu [Bb]não tens razão para [Eb]tal.
+      Deus [Cm]castiga aquele a [G]quem ama,
+      [Fm]De ti. também não se esque[G]ceu;
+      Qual [Eb]pai amoroso te [Fm]chama,
+      E [Bb]cuida, sim, do que é [Eb]Seu.
 
       {soc: Coro}
-      Em vez de murmurares, canta
-      Um hino de louvor a Deus;
-      Jesus quer te dar vida santa,
-      Qual noiva levar-te p’ra os céus.
+      Em [Ab]vez de murmurares, [Eb]canta
+      Um [Bb]hino de louvor a [Eb]Deus;
+      Je[Ab]sus quer te dar vida [Eb]santa,
+      Qual [Bb]noiva levar-te p’ra os [Eb]céus.
       {eoc}
 
-      E mesmo se as ondas rugirem.
-      No revolto e bravio mar,
-      Os céus poderás ver se abrirem,
-      Se um hino tua alma cantar,
-      Não temas ciladas, nem morte,
-      Pra cima tu deves olhar;
-      O leme segura bem forte,
-      Até do céu a luz raiar.
+      E [Eb]mesmo se as ondas ru[Fm]girem.
+      No [Bb]revolto e bravio [Eb]mar,
+      Os [Eb]céus poderás ver se a[Fm]brirem,
+      Se um [Bb]hino tua alma can[Eb]tar,
+      Não [Cm]temas ciladas, nem [G]morte,
+      [Fm]Pra cima tu deves o[G]lhar;
+      O [Eb]leme segura bem [Fm]forte,
+      A[Bb]té do céu a luz [Eb]raiar.
 
       {soc: Coro}
-      Em vez de murmurares, canta
-      Um hino de louvor a Deus;
-      Jesus quer te dar vida santa,
-      Qual noiva levar-te p’ra os céus.
+      Em [Ab]vez de murmurares, [Eb]canta
+      Um [Bb]hino de louvor a [Eb]Deus;
+      Je[Ab]sus quer te dar vida [Eb]santa,
+      Qual [Bb]noiva levar-te p’ra os [Eb]céus.
       {eoc}
 
-      Se um hino cantar tu puderes,
-      Nas horas de grande aflição.
-      Então voarás, se quiseres,
-      Até a celeste mansão;
-      Nas asas da águia levado.
-      Bem perto do mar de cristal
-      E por fim então libertado,
-      A terra, chegar, celestial.
+      Se [Eb]um hino cantar tu pu[Fm]deres,
+      Nas [Bb]horas de grande afli[Eb]ção.
+      En[Eb]tão voarás, se qui[Fm]seres,
+      A[Bb]té a celeste man[Eb]são;
+      [Cm]Nas asas da águia le[G]vado.
+      Bem [Fm]perto do mar de cris[G]tal
+      E [Eb]por fim então liber[Fm]tado,
+      A [Bb]terra, chegar, celes[Eb]tial.
 
       {soc: Coro}
-      Em vez de murmurares, canta
-      Um hino de louvor a Deus;
-      Jesus quer te dar vida santa,
-      Qual noiva levar-te p’ra os céus.
+      Em [Ab]vez de murmurares, [Eb]canta
+      Um [Bb]hino de louvor a [Eb]Deus;
+      Je[Ab]sus quer te dar vida [Eb]santa,
+      Qual [Bb]noiva levar-te p’ra os [Eb]céus.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

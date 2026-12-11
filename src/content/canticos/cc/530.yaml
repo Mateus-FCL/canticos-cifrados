@@ -1,32 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 530
 titulo: Soldado Infantil
 versoes:
-  - chordpro: |-
-      Sou um soldado de Jesus Cristo,
-      Na luta insisto e tenho valor;
-      Eu sou pequeno, mas a meu lado
-      Vai meu amado Rei, meu Senhor.
+  - tom: D
+    chordpro: |-
+      [D]Sou um sol[D/F#]dado [G]de Jesus [D]Cristo,
+      [A/C#]Na luta in[Bm]sisto e [E]tenho va[A4]lor; [A]
+      [G/A]Eu sou pe[D]que - [D/F#]no, [G]mas a meu [D]lado
+      [Bm]Vai meu a[Em/B]mado [G/A]Rei, meu Se[D]nhor.
 
-      Hostes ferozes dos inimigos,
-      Eu as persigo e posso vencer;
-      Luto por Cristo, o Rei poderoso,
-      Nele acharei a força e poder.
+      {soc: Coro}
+      [G/A]Todos mar[D]chemos [G]para a pe[D]leja,
+      [D/F#]Tendo em com[G]bate [E7]trombeta e [A]luz;
+      [A/G]Firmes, a[D/F#]vante, [G]pois que a vi[D/A]tória
+      [D/C]É para a [Em/B]glória [G/A]do Rei Je[D]sus.
+      {eoc}
 
-      Para o combate vou preparado,
-      E meu escudo carrego já;
-      Sua Palavra serve de espada.
-      Foi-me doada por Deus, Jeová.
+      [D]Hostes fe[D/F#]rozes [G]dos ini[D]migos,
+      [A/C#]Eu as per[Bm]sigo e [E]posso ven[A4]cer; [A]
+      [G/A]Luto por [D]Cris - [D/F#]to, o [G]Rei pode[D]roso,
+      [Bm]Nele acha[Em/B]rei a [G/A]força e o po[D]der.
 
-      Marcho ditoso com estas armas,
-      Pois a vitória eu alcançarei;
-      E são e salvo, cheio de vida,
-      Na santa causa me gastarei.
+      [D]Para o com[D/F#]bate [G]vou prepa[D]rado,
+      [A/C#]E meu es[Bm]cudo [E]carrego [A4]já; [A]
+      [G/A]Sua pa[D]la - [D/F#]vra [G]serve de es[D]pada,
+      [Bm]Foi-me do[Em/B]ada [G/A]por Deus, Jeo[D]vá
 
-      Todos marchemos para a peleja,
-      Tendo em combate trombeta e luz;
-      Firmes, avante, pois que a vitória
-      É para a glória do Rei Jesus.
+      [D]Marcho di[D/F#]toso [G]com essas [D]armas,
+      [A/C#]Pois a vi[Bm]tória eu [E]alcança[A4]rei; [A]
+      [G/A]E são e [D]sal - [D/F#]vo, [G]cheio de [D]vida,
+      [Bm]Na santa [Em/B]causa, [G/A]me gasta[D]rei
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

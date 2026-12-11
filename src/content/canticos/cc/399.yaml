@@ -1,32 +1,26 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 399
 titulo: Cantarei de Cristo
 versoes:
-  - chordpro: |-
-      Cantarei de Jesus Cristo,
-      Que sofreu pra me salvar;
-      Ele sobre a cruz foi morto
-      Pra da pena me livrar.
+  - tom: G
+    chordpro: |-
+      [G]Cantarei de [Em]Jesus [D]Cristo, Que so[Am]freu pra [D]me sal[G]var,
+      Ele [G]sobre a [Em]cruz foi [D]morto, Pra da [Am]pena [D]me li[G]vrar.
 
-      Cantarei de Jesus Cristo,
-      Sua graça exaltarei;
-      Encontrou-me muito aflito,
-      E descanso nele achei.
+      {soc: Coro}
+      [G/B]Canta[C]rei que Jesus [G]Cristo, Com a[D]mor me resga[G]tou;
+      [G/B]Ele [C]sobre a cruz foi [G]morto; Meus pe[D]cados apa[G]gou. [C] [G]
+      {eoc}
 
-      Cantarei que Jesus Cristo
-      Com amor me resgatou;
-      Ele sobre a cruz foi morto;
-      Meus pecados apagou.
+      [G]Cantarei de [Em]Jesus [D]Cristo, Sua [Am]graça e[D]xalta[G]rei;
+      [G]Encon[Em]trou-me [D]muito aflito, E des[Am]canso [D]nele a[G]chei.
 
-      Cantarei de sua graça
-      Que rebelde me encontrou;
-      Com amor e piedade
-      Ele me regenerou.
+      [G]Cantarei de [Em]sua [D]graça, Que re[Am]belde [D]me encon[G]trou;
+      Com [G]amor e [Em]pie[D]dade, Ele [Am]me [D]regene[G]rou.
 
-      Cantarei no céu a Cristo,
-      Bendirei seu grande amor;
-      Humilhou-se pra salvar-me;
-      Louvarei com zelo e ardor.
+      [G]Cantarei no [Em]céu a [D]Cristo, Bendi[Am]rei seu [D]grande a[G]mor;
+      [G]Humi[Em]lhou-se [D]pra salvar-me; Lou[Am]varei com [D]zelo e ar[G]dor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

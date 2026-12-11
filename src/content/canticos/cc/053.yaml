@@ -1,40 +1,39 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 53
 titulo: Os Filhos de Sião
 versoes:
-  - chordpro: |-
-      Ó filhos de Sião,
-      honrai o Rei dos reis;
-      louvores altos lhe cantai,
-      louvores altos lhe cantai.
-      Guardai as santas leis,
-      guardai as santas leis.
+  - tom: G
+    chordpro: |-
+      [G]Ó filhos [D7]de Si[G]ão, Hon[G/B]rai o [C]Rei dos [D]reis;
+      Lou[G]vores [C]altos [A/C#]lhe cantai,
+      Lou[D]vores [A/C#]altos lhe can[D]tai,
+      Guar[G]dai as [D7]santas [G]leis [C]
+      Guar[G/D]dai as [D7]santas [G]leis
 
-      Sião é a nossa
-      santa e gloriosa cidade,
-      também perene morada
-      dos crentes em nosso Jesus.
+      {soc: Coro}
+      [G]Sião é a nossa santa e gloriosa ci[D7]dade,
+      Tam[G]bém pe[G7]rene mo[C]rada
+      Dos [G]crentes em [D7]nosso Je[G]sus.
+      {eoc}
 
-      Os que do mundo são
-      a Deus não dão louvor;
-      mas filhos do celeste Rei,
-      mas filhos do celeste Rei,
-      louvai ao Salvador,
-      louvai ao Salvador.
+      [G]Os que do [D7]mundo [G]são, A [G/B]Deus não [C]dão lou[D]vor;
+      Mas [G]filhos [C]do ce[A/C#]leste Rei,
+      Mas [D]filhos [A/C#]do celeste [D]Rei,
+      Lou[G]vai ao [D7]Salva[G]dor! [C]
+      Lou[G/D]vai ao [D7]Salva[G]dor!
 
-      Dos montes de Sião
-      provém delícias tais,
-      que de prazer nos enchem mais,
-      que de prazer nos enchem mais
-      que gozos terreais,
-      que gozos terreais.
+      [G]Dos montes [D7]de Si[G]ão Pro[G/B]vêm de[C]lícias [D]tais,
+      Que [G]de pra[C]zer nos [A/C#]enchem mais
+      Que [D]de pra[A/C#]zer nos enchem [D]mais
+      Que [G]gozos [D7]terre[G]ais [C]
+      Que [G/D]gozos [D7]terre[G]ais
 
-      Ó venham-no louvar
-      os que seus filhos são,
-      e se ergam já a demandar,
-      e se ergam já a demandar
-      às plagas de Sião,
-      às plagas de Sião!
+      Oh, [G]venham-[D7]no lou[G]var Os [G/B]que seus [C]filhos [D]são,
+      E se [G]ergam [C]já a [A/C#]demandar
+      E se [D]ergam [A/C#]já a deman[D]dar
+      Às [G]plagas [D7]de Si[G]ão! [C]
+      Às [G/D]plagas [D7]de Si[G]ão!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,5 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
-# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 169
 titulo: Mais de Cristo
@@ -7,16 +6,21 @@ pessoas:
   - John Robson Sweney (1837-1899)
   - Eliza Edmunds Hewitt (1851-1920)
 versoes:
-  - chordpro: |-
-      Mais de Cristo eu quero ver, mais do Seu amor obter,
-      Mais da Sua compaixão, mais da Sua mansidão.
-      Mais, mais de Cristo; mais mais de Cristo
-      Mais do Seu puro e santo amor,
-      Mais de Ti mesmo ó Salvador!
-      Mais de Cristo compreender, quero a Cristo obedecer,
-      Sempre perto dEle andar, Seu amor manifestar.
-      Mais, mais de Cristo; mais mais de Cristo
-      Mais do Seu puro e santo amor,
-      Mais de Ti mesmo ó Salvador!
+  - tom: G
+    chordpro: |-
+      [G]Mais de Cristo eu [C]quero [G]ver, [D7]Mais do seu a[G]mor obter,
+      [G]Mais da [D/F#]sua [Em]compai[G7]xão,
+      [Am/G]Mais da [G/D]sua [C/D]mansi[G]dão.
+
+      {soc: Coro}
+      [G]Mais, mais de Cristo! [D7]Mais, mais de [G]Cristo!
+      [G]Mais do seu [D/F#]puro e [Em]santo a[G7]mor,
+      [Am/G]Mais de ti [G/D]mesmo, ó [C/D]Salva[G]dor!
+      {eoc}
+
+      [G]Mais de Cristo compre[C]en[G]der, [D7]Quero a Cristo o[G]bedecer,
+      [G]Sempre [D/F#]perto [Em]dele an[G7]dar,
+      [Am/G]Seu [G/D]amor mani[C/D]fes[G]tar.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

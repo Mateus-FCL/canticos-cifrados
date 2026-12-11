@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 57
 titulo: Vivifica-nos Senhor
 versoes:
-  - chordpro: |-
-      Deus presente está conosco.
-      Pronto todos a salvar;
-      Sobre as almas sequiosas,
-      Quer Sua bênção derramar.
+  - tom: Ab
+    chordpro: |-
+      Deus pre[Ab]sente está co[Eb]nosco.
+      Pronto [Eb]todos a sal[Ab]var;
+      Sobre [Ab]as almas se[Eb]quiosas,
+      Quer Sua [Bb]bênção derra[Eb]mar.
 
       {soc: Coro}
-      Manda, ó manda as ricas chuvas
-      Da Tua bênção, Salvador!
-      Imploramos! Esperamos!
-      Viviflca-nos, Senhor!
+      Manda, ó [Eb]manda as ricas [Ab]chuvas
+      Da Tua [Ab]bênção, Salva[Eb]dor!
+      Implo[Ab]ramos! Espe[Db]ramos!
+      Vi[Bbm]viflca-[Eb]nos, Se[Ab]nhor!
       {eoc}
 
-      Eis a Ti, Senhor, erguemos
-      Nossos pobres corações;
-      Na Tua grande e rica graça,
-      Ouve as nossas petições!
+      Eis [Ab]a Ti, Senhor, er[Eb]guemos
+      Nossos [Eb]pobres cora[Ab]ções;
+      Na Tua [Ab]grande e rica [Eb]graça,
+      Ouve as [Bb]nossas peti[Eb]ções!
 
       {soc: Coro}
-      Manda, ó manda as ricas chuvas
-      Da Tua bênção, Salvador!
-      Imploramos! Esperamos!
-      Viviflca-nos, Senhor!
+      Manda, ó [Eb]manda as ricas [Ab]chuvas
+      Da Tua [Ab]bênção, Salva[Eb]dor!
+      Implo[Ab]ramos! Espe[Db]ramos!
+      Vi[Bbm]viflca-[Eb]nos, Se[Ab]nhor!
       {eoc}
 
-      Torna a nossa fé mais viva,
-      Mais ardente o nosso amor;
-      Enche-nos de santo zelo,
-      De coragem e fervor.
+      Torna a [Ab]nossa fé mais [Eb]viva,
+      Mais ar[Eb]dente o nosso a[Ab]mor;
+      Enche-[Ab]nos de santo [Eb]zelo,
+      De co[Bb]ragem e fer[Eb]vor.
 
       {soc: Coro}
-      Manda, ó manda as ricas chuvas
-      Da Tua bênção, Salvador!
-      Imploramos! Esperamos!
-      Viviflca-nos, Senhor!
+      Manda, ó [Eb]manda as ricas [Ab]chuvas
+      Da Tua [Ab]bênção, Salva[Eb]dor!
+      Implo[Ab]ramos! Espe[Db]ramos!
+      Vi[Bbm]viflca-[Eb]nos, Se[Ab]nhor!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

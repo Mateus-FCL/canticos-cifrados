@@ -1,25 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 256
 titulo: Inda Há Lugar
 versoes:
-  - chordpro: |-
-      Inda há lugar; o régio Salvador
-      Chama ao banquete o pobre pecador.
+  - tom: F
+    chordpro: |-
+      [F]Inda [F°]há lu[F]gar; o [Dm]régio Salva[C]dor
+      [C7]Chama ao ban[F4]que - [F]te o [C]pobre [G7]peca[C]dor!
 
-      Vem, vem; oh, vem!
-      No céu inda há lugar!
+      {soc: Coro}
+      [F]Vem, vem; [Am]oh! [Dm]vem!
+      No [F]céu inda [C]há lu[F]gar!
+      {eoc}
 
-      Eis o convite, escuta a voz de Deus!
-      Oh, vinde a Cristo, vinde para os céus!
+      [F]Eis [F°]o con[F]vite, es[Dm]cuta a voz de [C]Deus!
+      [C7]Oh! vinde a [F4]Cris-[F]to, [C]vinde [G7]para os [C]céus!
 
-      Ávido vem, e cheio de fervor
-      Ouve o bem-vindo de celeste amor.
+      [F]Á - [F°]vido [F]vem, e [Dm]cheio de fer[C]vor
+      [C7]Ouve o bem[F4]vin - [F]do [C]de ce[G7]leste a[C]mor.
 
-      Hoje há lugar; desperta, meu irmão,
-      Pois quem demora arrisca a salvação.
+      [F]Hoje [F°]há lu[F]gar, des[Dm]perta, meu ir[C]mão!
+      [C7]Pois, quem de[F4]mo - [F]ra, ar[C]risca a [G7]salva[C]ção.
 
-      Bem cedo a porta tem de se fechar,
-      E se dirá então: 'Não há lugar.'
+      [F]Bem [F°]cedo a [F]porta [Dm]tem de se fe[C]char
+      [C7]E se di[F4]rá [F] en[C]tão: “Não [G7]há lu[C]gar.”
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

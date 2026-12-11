@@ -1,33 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 35
 titulo: Incomparável
 versoes:
-  - chordpro: |-
-      O grande amor de meu Jesus,
-      por mim morrendo sobre a cruz,
-      da perdição pra me salvar,
-      quem poderá contar?
+  - tom: G
+    chordpro: |-
+      O [G]grande amor do [C/G]meu Je[G]sus,
+      Por [G]mim mor[Em]rendo [A7]sobre a [D7/4]cruz, [D7]
+      Da [G]perdição pra [C/G]me sal[G]var, [D7] [G]
+      [C]Quem [G]pode[D4/7]rá - [D7]con[G]tar?
 
-      {c: Coro}
-      Quem pode o seu amor contar?
-      Quem pode o seu amor contar?
-      O grande amor do Salvador
-      quem poderá contar?
+      {soc: Coro}
+      Quem [G]pode o [B7]seu amor con[Em]tar?
+      Quem [C]pode o [G/B]seu amor con[D4/7]tar? [D7]
+      O [G]grande amor do [C/G]Salva[G]dor [D7] [G]
+      [C/G]Quem [G]pode[A7]rá [D7]con[G]tar?
+      {eoc}
 
-      O cálix que Jesus bebeu,
-      a maldição que padeceu
-      na cruz por mim pra me salvar,
-      quem poderá contar?
+      Que [G]cálix que Je[C/G]sus be[G]beu,
+      A [G]mal[Em]dição [A7]que pade[D4/7]ceu [D7]
+      Na [G]cruz por mim, pra [C/G]me sal[G]var, [D7] [G]
+      [C]Quem [G]pode[D4/7]rá - [D7]con[G]tar?
 
-      A zombaria tão cruel,
-      a cruz sangrenta, o amargo fel,
-      que ali sofreu pra me salvar,
-      quem poderá contar?
+      A [G]zombaria [C/G]tão cru[G]el,
+      A [G]cruz san[Em]grenta, o a[A7]margo [D4/7]fel, [D7]
+      Que a[G]li sofreu pra [C/G]me sal[G]var, [D7] [G]
+      [C]Quem [G]pode[D4/7]rá - [D7]con[G]tar?
 
-      Incomparável Salvador,
-      quão inefável teu amor!
-      Quão impossível de sondar!
-      Imensidão sem par!
+      Incom[G]parável [C/G]Salva[G]dor,
+      Quão [G]ine[Em]fável [A7]teu a[D4/7]mor! [D7]
+      Quão [G]impossível [C/G]de son[G]dar! [D7] [G]
+      [C]I[G]mensi[D4/7]dão - [D7]sem [G]par!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

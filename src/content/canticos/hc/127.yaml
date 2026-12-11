@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 127
 titulo: O Senhor da Ceifa Chama
 versoes:
-  - chordpro: |-
-      O Senhor da ceifa está chamando:
-      “Quem quer ir por Mim a procurar
-      Almas que no mundo, vão chorando;
-      Sem da salvação participar?”
+  - tom: G
+    chordpro: |-
+      [G]O Senhor da ceifa está cha[C]mando:
+      “[D]Quem quer ir por Mim a procu[G]rar
+      [G]Almas que no mundo, vão cho[C]rando;
+      [D]Sem da salvação partici[G]par?”
 
       {soc: Coro}
-      Fala Deus! Fala Deus!
-      Toca-me com brasa do altar;
-      Fala Deus! Fala Deus!
-      Sim, alegre, atendo ao Teu mandar.
+      Fala [G]Deus! Fala [D]Deus!
+      [D]Toca-me com brasa do al[G]tar;
+      Fala [G]Deus! Fala [C]Deus!
+      [D]Sim, alegre, atendo ao Teu man[G]dar.
       {eoc}
 
-      O profeta a Deus se aproximando,
-      Considera-se um pecador,
-      Mas, o fogo santo o queimando,
-      Torna-o útil para seu Senhor.
+      [G]O profeta a Deus se aproxi[C]mando,
+      [D]Considera-se um peca[G]dor,
+      [G]Mas, o fogo santo o quei[C]mando,
+      [D]Torna-o útil para seu Se[G]nhor.
 
       {soc: Coro}
-      Fala Deus! Fala Deus!
-      Toca-me com brasa do altar;
-      Fala Deus! Fala Deus!
-      Sim, alegre, atendo ao Teu mandar.
+      Fala [G]Deus! Fala [D]Deus!
+      [D]Toca-me com brasa do al[G]tar;
+      Fala [G]Deus! Fala [C]Deus!
+      [D]Sim, alegre, atendo ao Teu man[G]dar.
       {eoc}
 
-      Muitos são os que vão expirando
-      Sem ter esperança de ver Deus:
-      Vai depressa lhes anunciando,
-      Que Jesus os leva para os céus.
+      [G]Muitos são os que vão expi[C]rando
+      [D]Sem ter esperança de ver [G]Deus:
+      [G]Vai depressa lhes anun[C]ciando,
+      [D]Que Jesus os leva para os [G]céus.
 
       {soc: Coro}
-      Fala Deus! Fala Deus!
-      Toca-me com brasa do altar;
-      Fala Deus! Fala Deus!
-      Sim, alegre, atendo ao Teu mandar.
+      Fala [G]Deus! Fala [D]Deus!
+      [D]Toca-me com brasa do al[G]tar;
+      Fala [G]Deus! Fala [C]Deus!
+      [D]Sim, alegre, atendo ao Teu man[G]dar.
       {eoc}
 
-      Breve, os trabalhos serão findos,
-      Bênçãos vão os servos desfrutar;
-      E Jesus os saudará: “Bem-vindos",
-      Esta glória espero alcançar.
+      [G]Breve, os trabalhos serão [C]findos,
+      [D]Bênçãos vão os servos desfru[G]tar;
+      [G]E Jesus os saudará: “Bem-[C]vindos",
+      [D]Esta glória espero alcan[G]çar.
 
       {soc: Coro}
-      Fala Deus! Fala Deus!
-      Toca-me com brasa do altar;
-      Fala Deus! Fala Deus!
-      Sim, alegre, atendo ao Teu mandar.
+      Fala [G]Deus! Fala [D]Deus!
+      [D]Toca-me com brasa do al[G]tar;
+      Fala [G]Deus! Fala [C]Deus!
+      [D]Sim, alegre, atendo ao Teu man[G]dar.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

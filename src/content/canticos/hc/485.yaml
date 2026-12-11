@@ -1,71 +1,73 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 485
 titulo: Andando Para o Céu
 versoes:
-  - chordpro: |-
-      'Stou andando para o céu
-      Onde os santos já estão:
-      'Stou alegre e satisfeito!
-      Minha pátria é Sião,
-      Morte lá não entrará;
-      Que alegria ali será!
+  - tom: Eb
+    chordpro: |-
+      'Stou an[Eb]dando para o céu
+      Onde os [Bb]santos já es[Eb]tão:
+      'Stou a[Bb]legre e satis[Eb]feito!
+      Minha [Eb]pátria é Sião,
+      Mor[Bb]te lá não entra[Eb]rá;
+      Que ale[Bb]gria ali se[Eb]rá!
 
       {soc: Coro}
-      Oh! Glória! Aleluia!
-      Meu desejo é estar no céu;
-      ‘Stou alegre é satisfeito;
-      Oh! Glória! Aleluia!
-      Meu desejo é estar no céu;
-      Que alegria ali será!
+      Oh! [Ab]Glória! Aleluia!
+      Meu de[Eb]sejo é estar no céu;
+      ‘Stou a[Bb]legre é satis[Eb]feito;
+      Oh! [Ab]Glória! Aleluia!
+      Meu de[Eb]sejo é estar no céu;
+      Que ale[Bb]gria ali se[Eb]rá!
       {eoc}
 
-      'Stou andando para o céu,
-      Onde as ruas de ouro são;
-      'Stou alegre e satisfeito!
-      Tenho ali feliz mansão,
-      Meu Jesus lá estará!
-      Que alegria ali será!
+      'Stou an[Eb]dando para o céu,
+      Onde as [Bb]ruas de ouro [Eb]são;
+      'Stou a[Bb]legre e satis[Eb]feito!
+      Tenho a[Eb]li feliz mansão,
+      Meu Je[Bb]sus lá esta[Eb]rá!
+      Que ale[Bb]gria ali se[Eb]rá!
 
       {soc: Coro}
-      Oh! Glória! Aleluia!
-      Meu desejo é estar no céu;
-      ‘Stou alegre é satisfeito;
-      Oh! Glória! Aleluia!
-      Meu desejo é estar no céu;
-      Que alegria ali será!
+      Oh! [Ab]Glória! Aleluia!
+      Meu de[Eb]sejo é estar no céu;
+      ‘Stou a[Bb]legre é satis[Eb]feito;
+      Oh! [Ab]Glória! Aleluia!
+      Meu de[Eb]sejo é estar no céu;
+      Que ale[Bb]gria ali se[Eb]rá!
       {eoc}
 
-      'Stou andando para o céu,
-      Onde reina gozo e paz,
-      ‘Stou alegre e satisfeito!
-      Gozo santo e veraz
-      Todo o crente ali terá,
-      Que alegria ali será!
+      'Stou an[Eb]dando para o céu,
+      Onde [Bb]reina gozo e [Eb]paz,
+      ‘Stou a[Bb]legre e satis[Eb]feito!
+      Gozo [Eb]santo e veraz
+      Todo o [Bb]crente ali te[Eb]rá,
+      Que ale[Bb]gria ali se[Eb]rá!
 
       {soc: Coro}
-      Oh! Glória! Aleluia!
-      Meu desejo é estar no céu;
-      ‘Stou alegre é satisfeito;
-      Oh! Glória! Aleluia!
-      Meu desejo é estar no céu;
-      Que alegria ali será!
+      Oh! [Ab]Glória! Aleluia!
+      Meu de[Eb]sejo é estar no céu;
+      ‘Stou a[Bb]legre é satis[Eb]feito;
+      Oh! [Ab]Glória! Aleluia!
+      Meu de[Eb]sejo é estar no céu;
+      Que ale[Bb]gria ali se[Eb]rá!
       {eoc}
 
-      ‘Stou andando para o céu,
-      Para ver meu Salvador;
-      ‘Stou alegre e satisfeito!
-      Cantarei o Seu louvor,
-      Pois minh’alma alegre está;
-      Que alegria ali será!
+      ‘Stou an[Eb]dando para o céu,
+      Para [Bb]ver meu Salva[Eb]dor;
+      ‘Stou a[Bb]legre e satis[Eb]feito!
+      Canta[Eb]rei o Seu louvor,
+      Pois mi[Bb]nh’alma alegre es[Eb]tá;
+      Que ale[Bb]gria ali se[Eb]rá!
 
       {soc: Coro}
-      Oh! Glória! Aleluia!
-      Meu desejo é estar no céu;
-      ‘Stou alegre é satisfeito;
-      Oh! Glória! Aleluia!
-      Meu desejo é estar no céu;
-      Que alegria ali será!
+      Oh! [Ab]Glória! Aleluia!
+      Meu de[Eb]sejo é estar no céu;
+      ‘Stou a[Bb]legre é satis[Eb]feito;
+      Oh! [Ab]Glória! Aleluia!
+      Meu de[Eb]sejo é estar no céu;
+      Que ale[Bb]gria ali se[Eb]rá!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

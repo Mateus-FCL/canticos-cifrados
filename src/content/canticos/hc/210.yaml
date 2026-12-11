@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 210
 titulo: Fala, fala, Senhor
 versoes:
-  - chordpro: |-
-      Fala, fala, Senhor, nesta hora,
-      Que ansioso te quero ouvir;
-      Teu falar dá valor e restaura,
-      E mais sábio me faz no porvir.
+  - tom: G
+    chordpro: |-
+      Fala, [G]fala, Senhor, nesta [D]hora,
+      Que ansio[D]so te quero ou[G]vir;
+      Teu fa[C]lar dá valor e res[G]taura,
+      E mais [D]sábio me faz no por[G]vir.
 
       {soc: Coro}
-      Oh! Bendito o Teu nome em eterno,
-      Que Tu falas a quem escutar,
-      De saúde e repouso superno,
-      De alegria e paz eternal.
+      Oh! Ben[G]dito o Teu nome em e[D]terno,
+      Que Tu [D]falas a quem escu[G]tar,
+      De [C]saúde e repouso su[G]perno,
+      De ale[D]gria e paz eter[G]nal.
       {eoc}
 
-      Fala, fala, Senhor, que conservo
-      Tuas palavras de vida e vigor;
-      Estou pronto a seguir-Te com zelo,
-      Pelas Tuas veredas de amor.
+      Fala, [G]fala, Senhor, que con[D]servo
+      Tuas pa[D]lavras de vida e vi[G]gor;
+      Estou [C]pronto a seguir-Te com [G]zelo,
+      Pelas [D]Tuas veredas de a[G]mor.
 
       {soc: Coro}
-      Oh! Bendito o Teu nome em eterno,
-      Que Tu falas a quem escutar,
-      De saúde e repouso superno,
-      De alegria e paz eternal.
+      Oh! Ben[G]dito o Teu nome em e[D]terno,
+      Que Tu [D]falas a quem escu[G]tar,
+      De [C]saúde e repouso su[G]perno,
+      De ale[D]gria e paz eter[G]nal.
       {eoc}
 
-      Fala, fala, Senhor, que eu ouço
-      Tuas palavras com todo fervor,
-      Pois conduzem ao eterno repouso,
-      São conselhos mui ricos de amor.
+      Fala, [G]fala, Senhor, que eu [D]ouço
+      Tuas pa[D]lavras com todo [G]fervor,
+      Pois con[C]duzem ao eterno re[G]pouso,
+      São con[D]selhos mui ricos de a[G]mor.
 
       {soc: Coro}
-      Oh! Bendito o Teu nome em eterno,
-      Que Tu falas a quem escutar,
-      De saúde e repouso superno,
-      De alegria e paz eternal.
+      Oh! Ben[G]dito o Teu nome em e[D]terno,
+      Que Tu [D]falas a quem escu[G]tar,
+      De [C]saúde e repouso su[G]perno,
+      De ale[D]gria e paz eter[G]nal.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

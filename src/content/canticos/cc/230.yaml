@@ -1,34 +1,37 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 230
 titulo: Deus Chamando
 versoes:
-  - chordpro: |-
-      Deus sempre insiste em me chamar,
-      E eu inda estou a demorar;
-      O aviso devo eu atender
-      E para o Salvador correr.
+  - tom: G
+    chordpro: |-
+      [G]Deus sempre insiste em [C]me [D7]cha-[G]mar,
+      [D7]Eu inda es[Em]tou [A7]a de[D4]mo[D]rar;
+      O a[G]viso devo [C]eu [D7]aten-[G]der
+      [Am/C]E para o [G/D]Salvador [D7]cor-[G]rer.
 
-      Ei-lo a convidar-me!
-      Ele quer solvar-me!
-      E, com persistência, Deus me chama sempre;
-      Com ternura chama,
-      Com amor me chama,
-      O Senhor insiste sempre em me chamar.
+      {soc: Coro}
+      [G]Ei-lo a convidar-me! [D7]Ele quer salvar-me!
+      [Em]E com [D]per-[A7]sis - [D7]tência,
+      Deus me [G]chama sempre;
+      [G]Com ternura chama, [G/B]com a[C]mor me chama,
+      [G]O Senhor insiste [C/D]sempre em [D7]me cha[G]mar.
+      {eoc}
 
-      Deus sempre insiste em me advertir,
-      E eu sempre recusando ouvir;
-      Assim não devo proceder,
-      Mas, sim, ao Salvador correr.
+      [G]Deus sempre insiste em [C]me [D7]ad-ver-[G]tir,
+      [D7]E eu sempre re[Em]cusando ou[A7]vir; [D4] [D]
+      As[G]sim não devo [C]pro-[D7]ce-[G]der,
+      [Am/C]Mas, sim, ao [G/D]Salvador [D7]cor-[G]rer.
 
-      Deus inda continua a instar,
-      E eu é que não o deixo entrar;
-      Porém não cessa de bater,
-      Deseja tanto me valer.
+      [G]Deus inda conti[C]nua a [D7]ins-[G]tar,
+      [D7]E eu é que [Em]não o [A7]deixo en[D4]trar; [D]
+      Po[G]rém não cessa [C]de [D7]ba-[G]ter,
+      [Am/C]Deseja [G/D]tanto me [D7]va - [G]ler.
 
-      Eu vou, enfim, me decidir;
-      Quero a Jesus a porta abrir,
-      Eu quero ouvir o seu chamar
-      E sem demora me entregar.
+      [G]Eu vou, enfim, me [C]de - [D7]ci - [G]dir,
+      [D7]Quero a Je[Em]sus a [A7]porta a[D4]brir, [D]
+      [G]Eu quero ouvir o [C]seu [D7]cha-[G]mar
+      [Am/C]E sem de[G/D]mora me en[D7]tre-[G]gar.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,32 +1,26 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 348
 titulo: Confiando
 versoes:
-  - chordpro: |-
-      Confiando em meu Jesus,
-      Dele vêm-me paz e luz;
-      Quando vem a provação,
-      Ele dá-me sua mão.
+  - tom: G
+    chordpro: |-
+      [G]Confi[C]ando em meu Je[D7]sus, [G]Dele [C]vêm-me paz e [G]luz; [D7]
+      [G]Quando [Am]vem a pro[C]vação, [G]Ele dá-me a [D]sua [G]mão.
 
-      Dá-nos o Consolador,
-      Que nos enche de fervor,
-      E não deixa tropeçar
-      Quando o tentador chegar.
+      {soc: Coro}
+      [G]Confiemos [D7]nele já, [B/D#]Vence[Em]dores [A/C#]nos fa[D]rá;
+      [G]A[D7/A]través da [G/B]pro[C]vação, [G/D]Dá-nos [C7M]força e [C/D]dire[G]ção.
+      {eoc}
 
-      E se nele eu confiar,
-      Poderei, então, cantar,
-      Quando o temporal bater,
-      Venha, sim, o que vier!
+      [G]Dá-nos [C]o Conso[D7]la[G]dor, [C]Que nos enche [G]de fer[D7]vor,
+      [G]E não [Am]deixa tro[C]peçar, [G]Quando o tenta[D]dor che[G]gar.
 
-      Oh, enquanto aqui viver.
-      Confiança eu hei de ter!
-      Quando a vida terminar,
-      Lá na glória irei cantar.
+      [G]E se [C]nele eu con[D7]fi[G]ar, [C]Poderei en[G]tão can[D7]tar:
+      [G]Quando o [Am]tempo[C]ral bater, [G]Venha, sim, o [D]que vi[G]er!
 
-      Confiemos nele já,
-      Vencedores nos fará;
-      Através da provação
-      Dá-nos força e direção.
+      [G]Oh! en[C]quanto a[D7]qui vi[G]ver, [C]Confiança eu [G]hei de [D7]ter,
+      [G]Quando a [Am]vida ter[C]minar, [G]Lá na glória i[D]rei can[G]tar.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 171
 titulo: Um Pecador Remido
 versoes:
-  - chordpro: |-
-      Era um pecador, andava sem Jesus,
-      Não tinha esperança, nem divina luz;
-      Hoje sou remido, Cristo me salvou,
-      Co’o Seu sangue me lavou!
+  - tom: Bb
+    chordpro: |-
+      [Bb]Era um pecador, andava sem Je[Cm]sus,
+      [F]Não tinha esperança, nem divina [Bb]luz;
+      [Bb]Hoje sou remido, Cristo me sal[Eb]vou,
+      [F]Co’o Seu sangue me la[Bb]vou!
 
       {soc: Coro}
       Que amor me concedeu Jesus,
-      Gozo santo e celeste luz;
-      Cristo, breve, do céu descerá,
-      E consigo, então, me levará.
+      Go[F]zo santo e celeste [Bb]luz;
+      [Bb]Cristo, breve, do céu desce[Eb]rá,
+      [Cm]E consigo, en[F]tão, me leva[Bb]rá.
       {eoc}
 
-      O Consolador já veio em mim morar,
-      A Palavra santa veio iluminar;
-      Quero ser guiado por tão clara luz,
-      Que a Cristo me conduz.
+      [Bb]O Consolador já veio em mim mo[Cm]rar,
+      [F]A Palavra santa veio ilumi[Bb]nar;
+      [Bb]Quero ser guiado por tão clara [Eb]luz,
+      [F]Que a Cristo me con[Bb]duz.
 
       {soc: Coro}
       Que amor me concedeu Jesus,
-      Gozo santo e celeste luz;
-      Cristo, breve, do céu descerá,
-      E consigo, então, me levará.
+      Go[F]zo santo e celeste [Bb]luz;
+      [Bb]Cristo, breve, do céu desce[Eb]rá,
+      [Cm]E consigo, en[F]tão, me leva[Bb]rá.
       {eoc}
 
-      Vem, Jesus amado, vem sem demorar,
-      Eu estou ansioso pra no céu entrar;
-      Vem sem mais tardança, faz raiar a luz,
-      "Ora vem, Senhor Jesus"
+      [Bb]Vem, Jesus amado, vem sem demo[Cm]rar,
+      [F]Eu estou ansioso pra no céu en[Bb]trar;
+      [Bb]Vem sem mais tardança, faz raiar a [Eb]luz,
+      "[F]Ora vem, Senhor Je[Bb]sus"
 
       {soc: Coro}
       Que amor me concedeu Jesus,
-      Gozo santo e celeste luz;
-      Cristo, breve, do céu descerá,
-      E consigo, então, me levará.
+      Go[F]zo santo e celeste [Bb]luz;
+      [Bb]Cristo, breve, do céu desce[Eb]rá,
+      [Cm]E consigo, en[F]tão, me leva[Bb]rá.
       {eoc}
 
-      Queres, pecador, gozar a salvação?
-      Vem a Cristo, hoje, receber perdão,
-      Cristo te aceita, pobre pecador,
-      Nos Seus braços de amor!
+      [Bb]Queres, pecador, gozar a salva[Cm]ção?
+      [F]Vem a Cristo, hoje, receber per[Bb]dão,
+      [Bb]Cristo te aceita, pobre peca[Eb]dor,
+      [F]Nos Seus braços de a[Bb]mor!
 
       {soc: Coro}
       Que amor me concedeu Jesus,
-      Gozo santo e celeste luz;
-      Cristo, breve, do céu descerá,
-      E consigo, então, me levará.
+      Go[F]zo santo e celeste [Bb]luz;
+      [Bb]Cristo, breve, do céu desce[Eb]rá,
+      [Cm]E consigo, en[F]tão, me leva[Bb]rá.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

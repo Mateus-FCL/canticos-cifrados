@@ -1,71 +1,73 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 225
 titulo: Sê Valente
 versoes:
-  - chordpro: |-
-      Na batalha contra o mal, sê valente!
-      Segue em marcha triunfal, sê valente!
-      Olha o alvo que á Jesus,
-      Que à vitória te conduz;
-      Ó não deixes tua cruz,
-      Sê valente!
+  - tom: Ab
+    chordpro: |-
+      Na [Ab]batalha contra o mal, sê valente!
+      Segue em mar[Eb]cha triunfal, sê valente!
+      Olha o [Ab]alvo que á Jesus,
+      Que à vi[Db]tória te conduz;
+      Ó não [Ab]deixes tua cruz,
+      Sê va[Eb]len[Ab]te!
 
       {soc: Coro}
-      Sê valente! Pelejando por Jesus,
-      Sê valente! Nunca rejeitando a cruz!
-      Firme sempre no amor,
-      Com indômito valor,
-      Cheio do Consolador,
-      Sê valente!
+      Sê va[Ab]lente! Pelejando por Je[Eb]sus,
+      Sê va[Eb]lente! Nunca rejeitando a [Ab]cruz!
+      Firme [Ab]sempre no amor,
+      Com in[Db]dômito valor,
+      Cheio [Ab]do Consola[Fm]dor,
+      Sê va[Eb]len[Ab]te!
       {eoc}
 
-      Se o maligno t’enfrentar, sê valente!
-      Lutarás sem recuar, sÊ valente!
-      Seja aqui, ou onde for,
-      Escudado no Senhor.
-      Mostrarás o teu valor;
-      Sê valente!
+      Se o ma[Ab]ligno t’enfrentar, sê valente!
+      Luta[Eb]rás sem recuar, [A]sÊ valente!
+      Seja a[Ab]qui, ou onde for,
+      Escu[Db]dado no Senhor.
+      Mostra[Ab]rás o teu valor;
+      Sê va[Eb]len[Ab]te!
 
       {soc: Coro}
-      Sê valente! Pelejando por Jesus,
-      Sê valente! Nunca rejeitando a cruz!
-      Firme sempre no amor,
-      Com indômito valor,
-      Cheio do Consolador,
-      Sê valente!
+      Sê va[Ab]lente! Pelejando por Je[Eb]sus,
+      Sê va[Eb]lente! Nunca rejeitando a [Ab]cruz!
+      Firme [Ab]sempre no amor,
+      Com in[Db]dômito valor,
+      Cheio [Ab]do Consola[Fm]dor,
+      Sê va[Eb]len[Ab]te!
       {eoc}
 
-      Co'altruísmo, com poder,sê valente!
-      Franco, sem o mal temer, sê valente!
-      Aos caídos em redor.
-      Manifesta-lhes o amor;
-      E serás um vencedor;
-      Sê valente!
+      Co'al[Ab]truísmo, com poder,sê valente!
+      Franco, [Eb]sem o mal temer, sê valente!
+      Aos [Ab]caídos em redor.
+      Mani[Db]festa-lhes o amor;
+      E se[Ab]rás um vencedor;
+      Sê va[Eb]len[Ab]te!
 
       {soc: Coro}
-      Sê valente! Pelejando por Jesus,
-      Sê valente! Nunca rejeitando a cruz!
-      Firme sempre no amor,
-      Com indômito valor,
-      Cheio do Consolador,
-      Sê valente!
+      Sê va[Ab]lente! Pelejando por Je[Eb]sus,
+      Sê va[Eb]lente! Nunca rejeitando a [Ab]cruz!
+      Firme [Ab]sempre no amor,
+      Com in[Db]dômito valor,
+      Cheio [Ab]do Consola[Fm]dor,
+      Sê va[Eb]len[Ab]te!
       {eoc}
 
-      O Evangelho a proclamar, sê valente!
-      No Brasil, em terra ou mar, sê valente!
-      Tua vida enobrecer!
-      Sempre com Jesus viver,
-      E a ti também vencer;
-      Sê valente!
+      O Evan[Ab]gelho a proclamar, sê valente!
+      No Bra[Eb]sil, em terra ou mar, sê valente!
+      Tua [Ab]vida enobrecer!
+      Sempre [Db]com Jesus viver,
+      E [Ab]a ti também vencer;
+      Sê va[Eb]len[Ab]te!
 
       {soc: Coro}
-      Sê valente! Pelejando por Jesus,
-      Sê valente! Nunca rejeitando a cruz!
-      Firme sempre no amor,
-      Com indômito valor,
-      Cheio do Consolador,
-      Sê valente!
+      Sê va[Ab]lente! Pelejando por Je[Eb]sus,
+      Sê va[Eb]lente! Nunca rejeitando a [Ab]cruz!
+      Firme [Ab]sempre no amor,
+      Com in[Db]dômito valor,
+      Cheio [Ab]do Consola[Fm]dor,
+      Sê va[Eb]len[Ab]te!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 227
 titulo: Deus Amou de Tal Maneira
 versoes:
-  - chordpro: |-
-      Deus amou de tal maneira
-      Este mundo sofredor.
-      Que à humanidade inteira,
-      Deus Seu Filho para Salvador.
+  - tom: Eb
+    chordpro: |-
+      Deus a[Eb]mou de tal ma[Ab]neira
+      Este [Bb]mundo sofre[Eb]dor.
+      Que à hu[Eb]manidade in[Ab]teira,
+      Deus Seu [Bb]Filho para Salva[Eb]dor.
 
       {soc: Coro}
-      E agora nunca mais perece
-      O que crê, mais vida eterna tem;
-      Quem em Cristo permanece.
-      Vai ser coroado além.
-      O pecado na cruz foi vencido,
-      Podes, pele fé, vencer também;
-      De justiça, ó sê vestido,
-      E receberás coroe além.
+      E a[Eb]gora nunca mais perece
+      O que [Eb]crê, mais vida eterna tem;
+      Quem em [Bb]Cristo perma[Eb]nece.
+      Vai ser [F]coroado a[Bb]lém.
+      O pe[Eb]cado na cruz foi vencido,
+      Podes, [Eb]pele fé, vencer também;
+      De jus[Bb]tiça, ó sê ves[Eb]tido,
+      [Ab]E re[Bb]ceberás coroe a[Eb]lém.
       {eoc}
 
-      Prisioneiro do pecado,
-      Vagas sem esperança ter;
-      Mas Jesus foi enviado,
-      Para liberdade te trazer.
+      Prisio[Eb]neiro do pe[Ab]cado,
+      Vagas [Bb]sem esperança [Eb]ter;
+      Mas Je[Eb]sus foi en[Ab]viado,
+      Pa[Bb]ra liberdade te tra[Eb]zer.
 
       {soc: Coro}
-      E agora nunca mais perece
-      O que crê, mais vida eterna tem;
-      Quem em Cristo permanece.
-      Vai ser coroado além.
-      O pecado na cruz foi vencido,
-      Podes, pele fé, vencer também;
-      De justiça, ó sê vestido,
-      E receberás coroe além.
+      E a[Eb]gora nunca mais perece
+      O que [Eb]crê, mais vida eterna tem;
+      Quem em [Bb]Cristo perma[Eb]nece.
+      Vai ser [F]coroado a[Bb]lém.
+      O pe[Eb]cado na cruz foi vencido,
+      Podes, [Eb]pele fé, vencer também;
+      De jus[Bb]tiça, ó sê ves[Eb]tido,
+      [Ab]E re[Bb]ceberás coroe a[Eb]lém.
       {eoc}
 
-      Tu que vives desviado
-      Sem a paz de Deus gozar,
-      Ouve a voz do Pai amado,
-      Que te espera para te abraçar.
+      Tu que [Eb]vives des[Ab]viado
+      Sem a [Bb]paz de Deus go[Eb]zar,
+      Ouve a [Eb]voz do Pai a[Ab]mado,
+      Que te es[Bb]pera para te abra[Eb]çar.
 
       {soc: Coro}
-      E agora nunca mais perece
-      O que crê, mais vida eterna tem;
-      Quem em Cristo permanece.
-      Vai ser coroado além.
-      O pecado na cruz foi vencido,
-      Podes, pele fé, vencer também;
-      De justiça, ó sê vestido,
-      E receberás coroe além.
+      E a[Eb]gora nunca mais perece
+      O que [Eb]crê, mais vida eterna tem;
+      Quem em [Bb]Cristo perma[Eb]nece.
+      Vai ser [F]coroado a[Bb]lém.
+      O pe[Eb]cado na cruz foi vencido,
+      Podes, [Eb]pele fé, vencer também;
+      De jus[Bb]tiça, ó sê ves[Eb]tido,
+      [Ab]E re[Bb]ceberás coroe a[Eb]lém.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

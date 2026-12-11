@@ -1,32 +1,28 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 350
 titulo: Quero o Salvador
 versoes:
-  - chordpro: |-
-      Quero o Salvador comigo;
-      Só com ele eu posso andar;
-      Quero conhecê-lo perto,
-      No seu braço descançar.
+  - tom: D
+    chordpro: |-
+      [D]Quero o Salva[G]dor co[D]migo, [D/F#]Só com [A/E]ele eu [A]posso an[D]dar.
+      Quero [D]conhe[G]cê-lo [D]perto, [D/F#]No seu [A/E]braço [E7]descan[A]sar.
 
-      Quero o Salvador comigo,
-      Pois tão fraca é minha fé;
-      Sua voz me dá conforto,
-      Quando me vacila o pé.
+      {soc: Coro}
+      Confi[A/C#]ado no Se[D]nhor,
+      [D/F#]Conso[G]lado em seu [A7]a[D]mor, [A/E] [D/F#]
+      Segui[D]rei no [D/F#]meu ca[G(5b)]mi - [G]nho,
+      [Em]Sem tris[D/A]teza e [A7/13]sem [A7] te[D]mor.
+      {eoc}
 
-      Quero o Salvador comigo,
-      Dia a dia em meu viver,
-      Na tristeza, no trabalho,
-      No conflito e no prazer.
+      [D]Quero o [G]Salvador co[D]migo, [D/F#]Pois tão [A/E]fraca é [A]minha [D]fé.
+      Sua [D]voz me [G]dá con[D]forto, [D/F#]Quando [A/E]me va[E7]cila o [A]pé.
 
-      Quero o Salvador comigo,
-      Sábio guia e Bom Pastor,
-      Té passar além da morte,
-      Longe do perigo e dor.
+      [D]Quero o [G]Salvador co[D]migo, [D/F#]Dia a [A/E]dia em [A]meu vi[D]ver,
+      Na [D]tris[G]teza, no tra[D]balho, [D/F#]No con[A/E]flito e [E7]no pra[A]zer.
 
-      Confiado no Senhor,
-      Consolado em seu amor,
-      Seguirei no meu caminho,
-      Sem tristeza e sem temor.
+      [D]Quero o [G]Salvador co[D]migo, [D/F#]Sábio [A/E]guia e [A]bom Pas[D]tor,
+      Té pas[D]sar a[G]lém da [D]morte, [D/F#]Longe [A/E]do pe[E7]rigo e [A]dor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,25 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 448
 titulo: Ide
 versoes:
-  - chordpro: |-
-      Cristo, divino Rei, para os perdidos
-      Lauto banquete mandou preparar;
-      Ide, pois, servos seus, ide apressados,
-      Os convidados fazei, pois, entrar.
+  - tom: A
+    chordpro: |-
+      [A]Cristo, di[A/C#]vino Rei, [D]para os per[A]didos
+      [E7]Lauto ban[A]quete man[F#m]dou [B7]prepa[E]rar;
+      [A]Ide, pois, [A/C#]servos seus, [D]ide apres[A]sados,
+      [E/D]Os convi[A/C#]dados fa[D6]zei, [E7]pois, en[A]trar.
 
-      Ide, pois, servos seus, ide apressados!
-      Cristo os famintos quer hoje fartar.
+      {soc: Coro}
+      [E7]Ide, pois, [A]servos seus, [E]Ide a[E/D]pres[A/C#]sados!
+      [D]Cristo os fa[A]mintos, Quer [D6]ho - [E7]je far[A]tar!
+      {eoc}
 
-      Se eles recusam vir, oh, com paciência
-      Novos convites a eles levai!
-      Sede animosos, ainda que zombem,
-      Vosso convite de amor renovai!
+      Se [A]eles re[A/C#]cusam vir, [D]oh! com paci[A]ência
+      [E7]Novos con[A]vites a [F#m]e - [B7]les le[E]vai!
+      [A]Sede ani[A/C#]mosos, sim, [D]ainda que [A]zombem
+      [E/D]Vosso con[A/C#]vite de a[D6]mor [E7]reno[A]vai!
 
-      Cristo vos manda ir pelas estradas,
-      Mancos e cegos à ceia trazer;
-      Ide, pois, servos seus, ide apressados!
-      Cristo nas bodas a todos quer ver.
+      [A]Cristo vos [A/C#]manda ir [D]pelas es[A]tradas,
+      [E7]Mancos e [A]cegos à [F#m]ce - [B7]ia tra[E]zer;
+      [A]Ide, pois, [A/C#]servos seus, [D]ide apres[A]sados!
+      [E/D]Cristo nas [A/C#]bodas a [D6]to - [E7]dos quer [A]ver.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

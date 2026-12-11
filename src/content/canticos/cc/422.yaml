@@ -1,31 +1,35 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 422
 titulo: Trabalho Cristão
 versoes:
-  - chordpro: |-
-      Vamos nós trabalhar, somos servos de Deus;
-      Com o Mestre seguir no caminho dos céus;
-      Com o seu bom conselho o vigor renovar,
-      E fazer prontamente o que Cristo mandar!
+  - tom: F
+    chordpro: |-
+      [F]Vamos nós traba[F/A]lhar, somos [Bb7M]servos de [F/C]Deus,
+      Com o [C7/G]Mestre se[C7]guir no ca[Bb]mi - [Bb/C]nho dos [F]céus;
+      Com o [F]seu bom con[F/A]selho o vi[Bb7M]gor reno[F/C]var,
+      E fa[C]zer pronta[G7]mente o que [C]Cris-[G7]to Man[C]dar! [C7]
 
-      No labor, com fervor, a seguir a Jesus,
-      Com esperança e fé e com oração,
-      Até que volte o Redentor.
+      {soc: Coro}
+      No la[F]bor, [F4] [F]com fer[C]vor, a ser[Gm]vir [C7]a Je[F]sus,
+      Com espe[F]rança [C]e [F]fé
+      [F/A]E com [Bb]o - [D7]ra - [Gm]ção, [G#°]a - [F/A]té que [Bb]volte o [F/C]Re-[C]den-[F]tor.
+      {eoc}
 
-      Vamos nós trabalhar, os famintos fartar,
-      Para a fonte os sedentos depressa levar;
-      Só na cruz do Senhor nossa glória será,
-      Pois Jesus salvação pela graça nos dá!
+      [F]Vamos nós traba[F/A]lhar, os fa[Bb7M]mintos far[F/C]tar;
+      Para a [C7/G]fonte os se[C7]dentos de[Bb]pres - [Bb/C]sa le[F]var;
+      Só na [F]cruz do Se[F/A]nhor nossa [Bb7M]glória se[F/C]rá,
+      Pois Je[C]sus salva[G7]ção pela [C]gra - [G7]ça nos [C]dá! [C7]
 
-      Vamos nós trabalhar para Cristo, o Senhor;
-      Contra o reino das trevas será vencedor;
-      Ele, então, para sempre exaltado será,
-      Pois real salvação pela graça nos dá!
+      [F]Vamos nós traba[F/A]lhar para [Bb7M]Cristo, o Se[F/C]nhor,
+      Contra o [C7/G]reino das [C7]trevas se[Bb]rá [Bb/C]vence-[F]dor,
+      Êle en[F]tão para [F/A]sempre exal[Bb7M]tado se[F/C]rá,
+      Pois re[C]al salva[G7]ção pela [C]gra-[G7]ça nos [C]dá! [C7]
 
-      Vamos nós trabalhar, ajudados por Deus,
-      Que coroa real nos dará lá nos céus;
-      Na mansão dos fiéis o descanso será,
-      Pois Jesus salvação pela graça nos dá!
+      [F]Vamos nós traba[F/A]lhar, aju[Bb7M]dados por [F/C]Deus,
+      Que co[C7/G]roa re[C7]al nos da[Bb]rá [Bb/C]lá nos [F]céus;
+      Na man[F]são dos fi[F/A]éis o des[Bb7M]canso se[F/C]rá,
+      Pois Je[C]sus salva[G7]ção pela [C]gra-[G7]ça nos [C]dá! [C7]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

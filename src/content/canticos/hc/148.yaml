@@ -1,67 +1,69 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 148
 titulo: Bendirei a Jesus
 versoes:
-  - chordpro: |-
-      Louvarei meu Guia sábio,
-      Louvarei, louvarei;
-      Bendirei, com alma e lábios,
-      Bendirei Jesus.
+  - tom: Eb
+    chordpro: |-
+      [Eb]Louvarei meu Guia sábio,
+      [Bb]Louvarei, louva[Eb]rei;
+      [Eb]Bendirei, com alma e lábios,
+      [Bb]Bendirei Je[Eb]sus.
 
       {soc: Coro}
-      Aleluia! Louvo a Jesus!
-      Deu-me salvação na cruz!
-      Aleluia a quem me conduz!
-      Glória a meu Jesus!
+      [Eb]Ale[Ab]luia! Louvo a Je[Eb]sus!
+      [Eb]Deu-me salva[Bb]ção na cruz!
+      [Eb]Ale[Ab]luia a quem me con[Eb]duz!
+      [Bb]Glória a meu Je[Eb]sus!
       {eoc}
 
-      Louvarei a quem me ampara,
-      Louvarei, louvarei;
-      Nada dEle me separa;
-      Bendirei Jesus.
+      [Eb]Louvarei a quem me ampara,
+      [Bb]Louvarei, louva[Eb]rei;
+      [Eb]Nada dEle me separa;
+      [Bb]Bendirei Je[Eb]sus.
 
       {soc: Coro}
-      Aleluia! Louvo a Jesus!
-      Deu-me salvação na cruz!
-      Aleluia a quem me conduz!
-      Glória a meu Jesus!
+      [Eb]Ale[Ab]luia! Louvo a Je[Eb]sus!
+      [Eb]Deu-me salva[Bb]ção na cruz!
+      [Eb]Ale[Ab]luia a quem me con[Eb]duz!
+      [Bb]Glória a meu Je[Eb]sus!
       {eoc}
 
-      A quem leva os meus cuidados,
-      Louvarei, louvarei;
-      Me sustenta os pés cansados,
-      Bendirei Jesus.
+      [Eb]A quem leva os meus cuidados,
+      [Bb]Louvarei, louva[Eb]rei;
+      [Eb]Me sustenta os pés cansados,
+      [Bb]Bendirei Je[Eb]sus.
 
       {soc: Coro}
-      Aleluia! Louvo a Jesus!
-      Deu-me salvação na cruz!
-      Aleluia a quem me conduz!
-      Glória a meu Jesus!
+      [Eb]Ale[Ab]luia! Louvo a Je[Eb]sus!
+      [Eb]Deu-me salva[Bb]ção na cruz!
+      [Eb]Ale[Ab]luia a quem me con[Eb]duz!
+      [Bb]Glória a meu Je[Eb]sus!
       {eoc}
 
-      A quem dá-me aqui vitória,
-      Louvarei, louvarei;
-      Dar-me-à coroa e glória;
-      Bendirei Jesus.
+      [Eb]A quem dá-me aqui vitória,
+      [Bb]Louvarei, louva[Eb]rei;
+      [Eb]Dar-me-à coroa e glória;
+      [Bb]Bendirei Je[Eb]sus.
 
       {soc: Coro}
-      Aleluia! Louvo a Jesus!
-      Deu-me salvação na cruz!
-      Aleluia a quem me conduz!
-      Glória a meu Jesus!
+      [Eb]Ale[Ab]luia! Louvo a Je[Eb]sus!
+      [Eb]Deu-me salva[Bb]ção na cruz!
+      [Eb]Ale[Ab]luia a quem me con[Eb]duz!
+      [Bb]Glória a meu Je[Eb]sus!
       {eoc}
 
-      Meu sublime Rei glorioso,
-      Louvarei, louvarei;
-      Em celeste coro e gozo.
-      Bendirei Jesus.
+      [Eb]Meu sublime Rei glorioso,
+      [Bb]Louvarei, louva[Eb]rei;
+      [Eb]Em celeste coro e gozo.
+      [Bb]Bendirei Je[Eb]sus.
 
       {soc: Coro}
-      Aleluia! Louvo a Jesus!
-      Deu-me salvação na cruz!
-      Aleluia a quem me conduz!
-      Glória a meu Jesus!
+      [Eb]Ale[Ab]luia! Louvo a Je[Eb]sus!
+      [Eb]Deu-me salva[Bb]ção na cruz!
+      [Eb]Ale[Ab]luia a quem me con[Eb]duz!
+      [Bb]Glória a meu Je[Eb]sus!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

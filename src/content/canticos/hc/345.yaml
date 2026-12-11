@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 345
 titulo: Oh! Tenho Gozo
 versoes:
-  - chordpro: |-
-      Oh! Tenho gozo no meu coração,
-      Também a vida, e santo fervor;
-      Pois Cristo me deu real salvação
-      E a certeza dum reino de amor!
+  - tom: F
+    chordpro: |-
+      [F]Oh! Tenho gozo no meu cora[C]ção,
+      [C]Também a vida, e santo fer[F]vor;
+      [F]Pois Cristo me deu [D]real salva[Gm]ção
+      [Bb]E a cer[F]teza dum [C]reino de a[F]mor!
 
-      No mundo nunca irás conhecer
-      O gozo santo do meu Salvador,
-      Que já desfruta, sim, todo o que crer,
-      E vive sempre repleto de amor.
+      [F]No mundo nunca irás conhe[C]cer
+      [C]O gozo santo do meu Salva[F]dor,
+      [F]Que já desfruta, sim, [D]todo o que [Gm]crer,
+      [Bb]E vive [F]sempre re[C]pleto de a[F]mor.
 
-      Louvemos juntos o Rei de Israel,
-      Por Sua graça, que nos dá vigor,
-      Pois Ele esconde o crente fiel,
-      Em Suas asas de paz e amor.
+      [F]Louvemos juntos o Rei de Is[C]rael,
+      [C]Por Sua graça, que nos dá vi[F]gor,
+      [F]Pois Ele esconde o [D]crente [Gm]fiel,
+      [Bb]Em Suas [F]asas de [C]paz e a[F]mor.
 
-      O Pai Eterno Seu povo selou,
-      Com a promessa do Consolador;
-      Oh! Foi de graça, que Deus me salvou
-      Por Seu imenso e santo amor!
+      [F]O Pai Eterno Seu povo se[C]lou,
+      [C]Com a promessa do Consola[F]dor;
+      [F]Oh! Foi de graça, que [D]Deus me sal[Gm]vou
+      [Bb]Por Seu i[F]menso e [C]santo a[F]mor!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

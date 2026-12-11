@@ -1,32 +1,32 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 361
 titulo: Por Mim
 versoes:
-  - chordpro: |-
-      Salvação Jesus me dá;
-      Com amor me guiará;
-      Para o céu me levará!
-      Tu não queres a Cristo seguir?
+  - tom: Bb
+    chordpro: |-
+      [Bb]Salvação Je[Bb/D]sus me [F4/C]dá; [F]Com a[Cm]mor me gui[F]ará; [E°] [Bb/F]
+      [Bb]Para o [Bb/D]céu me [F7/C]leva - rá!
+      Tu não [C7]queres, a Cristo, se[F4]guir? [F7]
 
-      Que poder me dá Jesus
-      Para andar em sua luz
-      E levar a minha cruz!
-      Tu não queres a Cristo seguir?
+      {soc: Coro}
+      [Bb]Cristo Je[F7/C]sus, [F7]meu Salva[Bb]dor,
+      [Bb/D]Vela por [F7/C]mim, [F7]vela por [Bb]mim
+      [Bb/D]Cristo Je[C/E]sus, [F/Eb]meu Salva[Bb/D]dor,
+      [Eb]Tudo o que [E°]é [Bb/F]bom [Eb/F]fará [F]por [Bb]mim.
+      {eoc}
 
-      Cristo já por mim morreu;
-      Sua graça concedeu;
-      E por mim na cruz venceu.
-      Tu não queres a Cristo seguir?
+      [Bb]Que po[Bb/D]der me [F4/C]dá Je[F]sus, [Cm]Para an[F]dar em [E°]sua [Bb/F]luz
+      E le[Bb]var a [Bb/D]minha [F7/C]cruz!
+      Tu não [C7]queres, a Cristo, se[F4]guir? [F7]
 
-      Eu no céu irei morar;
-      Com os anjos vou cantar;
-      A Jesus irei louvar.
-      Tu não queres a Cristo seguir?
+      [Bb]Cristo [Bb/D]já por mim [F4/C]morreu; [F]Sua [Cm]graça con[F]ce[E°]deu; [Bb/F]
+      E [Bb]por [Bb/D]mim na cruz ven[F7/C]ceu.
+      Tu não [C7]queres, a Cristo, se[F4]guir? [F7]
 
-      Cristo Jesus, meu Salvador,
-      Vela por mim, vela por mim,
-      Cristo Jesus, meu Salvador,
-      Tudo o que é bom fará por mim.
+      [Bb]Eu no [Bb/D]céu i[F4/C]rei mo[F]rar; Com os [Cm]anjos [F]vou can[E°]tar; [Bb/F]
+      A Je[Bb]sus [Bb/D]irei lou[F7/C]var.
+      Tu não [C7]queres, a Cristo, se[F4]guir? [F7]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

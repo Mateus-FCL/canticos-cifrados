@@ -1,52 +1,54 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 566
 titulo: Paz Perfeita, Sim, Busquei
 versoes:
-  - chordpro: |-
-      Paz perfeita, sim, busquei,
-      E jamais a encontrei,
-      Pois o preço não queria eu pagar.
-      Longe de Deus a vagar,
-      Sua promessa a rejeitar.
-      Do pecado não querendo me apartar.
+  - tom: Eb
+    chordpro: |-
+      Paz per[Eb]feita, sim, busquei,
+      E ja[Ab]mais a encon[Eb]trei,
+      Pois o [Bb]preço não queria eu pa[Eb]gar.
+      Longe [Eb]de Deus a vagar,
+      Sua pro[Ab]messa a rejei[Eb]tar.
+      Do pe[Bb]cado não querendo me apar[Eb]tar.
 
       {soc: Coro}
-      Mas agora estou vivendo pra Jesus,
-      Esconder-me quero junto à sua Cruz.
-      Inda que sofrendo dor,
-      Quero estar com meu Jesus:
-      Encontrei por fim a vida em meu Senhor.
+      Mas a[Eb]gora estou vi[C]vendo pra Je[Fm]sus,
+      Escon[Bb]der-me quero junto à sua [Eb]Cruz.
+      Inda [Eb]que sofrendo [Ab]dor,
+      Quero es[Ab]tar com meu Je[Eb]sus:
+      Encon[Bb]trei por fim a vida em meu Se[Eb]nhor.
       {eoc}
 
-      Eu estava em oração,
-      Deus tocou meu coração
-      E me disse: “Põe tua vida no altar
-      Para eu santificar!”
-      O pecado então deixei:
-      Minha vida a Deus eu logo dediquei.
+      Eu es[Eb]tava em oração,
+      Deus to[Ab]cou meu cora[Eb]ção
+      E me [Bb]disse: “Põe tua vida no al[Eb]tar
+      Pa[Eb]ra eu santificar!”
+      O pe[Ab]cado então dei[Eb]xei:
+      Minha [Bb]vida a Deus eu logo dedi[Eb]quei.
 
       {soc: Coro}
-      Mas agora estou vivendo pra Jesus,
-      Esconder-me quero junto à sua Cruz.
-      Inda que sofrendo dor,
-      Quero estar com meu Jesus:
-      Encontrei por fim a vida em meu Senhor.
+      Mas a[Eb]gora estou vi[C]vendo pra Je[Fm]sus,
+      Escon[Bb]der-me quero junto à sua [Eb]Cruz.
+      Inda [Eb]que sofrendo [Ab]dor,
+      Quero es[Ab]tar com meu Je[Eb]sus:
+      Encon[Bb]trei por fim a vida em meu Se[Eb]nhor.
       {eoc}
 
-      Com seu sangue me comprou,
-      O meu ser purificou.
-      - Uma vida de -vitória encontrei.
-      “Teus pecados perdoei
+      Com seu [Eb]sangue me comprou,
+      O meu [Ab]ser purifi[Eb]cou.
+      - Uma [Bb]vida de -vitória encon[Eb]trei.
+      “Teus pe[Eb]cados perdoei
       Pelo muito que te amei”
       Ternamente me falou o Grande Rei.
 
       {soc: Coro}
-      Mas agora estou vivendo pra Jesus,
-      Esconder-me quero junto à sua Cruz.
-      Inda que sofrendo dor,
-      Quero estar com meu Jesus:
-      Encontrei por fim a vida em meu Senhor.
+      Mas a[Eb]gora estou vi[C]vendo pra Je[Fm]sus,
+      Escon[Bb]der-me quero junto à sua [Eb]Cruz.
+      Inda [Eb]que sofrendo [Ab]dor,
+      Quero es[Ab]tar com meu Je[Eb]sus:
+      Encon[Bb]trei por fim a vida em meu Se[Eb]nhor.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

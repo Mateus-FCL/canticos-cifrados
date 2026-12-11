@@ -1,40 +1,42 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 420
 titulo: O Que Buscas Ansioso?
 versoes:
-  - chordpro: |-
+  - tom: C
+    chordpro: |-
       O que buscas ansioso
       Ó perdido pecador?
-      Tudo que tens por precioso,
-      Murchará qual linda flor!
-      Quando teu fim chegar,
-      Quando teu fim chegar,
-      Há de cessar o teu gozo,
-      Mas vai o crente entrar,
-      Mas vai o crente entrar,
-      Num lar eterno de repouso!
+      [C]Tudo que tens por precioso,
+      [F]Murcha[C]rá qual [D]linda [G]flor!
+      [C]Quando teu fim chegar,
+      Quando teu [F]fim chegar,
+      [C]Há de ces[G]sar o teu [C]gozo,
+      [C]Mas vai o crente entrar,
+      [C]Mas vai o [F]crente entrar,
+      [G]Num lar eterno de repou[C]so!
 
-      Neste mundo há belas flores,
-      Que nos querem seduzir,
-      Mas espinhos tÊm, que dores,
-      Hão de sempre produzir;
-      Mas Cristo, o Salvador,
-      Mas Cristo, o Salvador,
-      De Saron é linda rosa,
-      Tem excelente odor,
-      Tem excelente odor,
-      E alegra a alma desditosa!
+      [C]Neste mundo há belas flores,
+      [F]Que nos querem [C]seduzir,
+      [C]Mas espinhos tÊm, que dores,
+      [F]Hão de [C]sempre [D]produ[G]zir;
+      [C]Mas Cristo, o Salvador,
+      Mas Cristo, o [F]Salvador,
+      [C]De Saron [G]é linda [C]rosa,
+      [C]Tem excelente odor,
+      [C]Tem exce[F]lente odor,
+      [G]E alegra a alma desdito[C]sa!
 
-      Larga o mundo e o pecado
-      Que te trazem perdição;
-      E aceita de bom grado
-      A Jesus no coração.
-      Vida eternal terás;
-      Vida eternal terás;
-      Sim, fruirás santo gozo;
-      Cristo será tua paz,
-      Cristo será tua paz,
-      E os altos céus o teu repouso.
+      [C]Larga o mundo e o pecado
+      [F]Que te trazem [C]perdição;
+      [C]E aceita de bom grado
+      [F]A Je[C]sus no [D]cora[G]ção.
+      [C]Vida eternal terás;
+      Vida eter[F]nal terás;
+      [C]Sim, frui[G]rás santo [C]gozo;
+      [C]Cristo será tua paz,
+      [C]Cristo se[F]rá tua paz,
+      [G]E os altos céus o teu repou[C]so.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

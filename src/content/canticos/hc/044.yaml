@@ -1,71 +1,73 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 44
 titulo: Oh! Que Glória!
 versoes:
-  - chordpro: |-
-      Meu Senhor, que me salvaste,
-      Teu, e Teu somente, eu sou;
-      Com Teu sangue me saraste;
-      Glória, glória a Ti Te dou.
+  - tom: G
+    chordpro: |-
+      Meu Se[G]nhor, que me salvaste,
+      [Em]Teu, e [Am]Teu [D]somente, eu [G]sou;
+      Com Teu [G]sangue me saraste;
+      [Em]Glória, [A]glória a [D]Ti Te [G]dou.
 
       {soc: Coro}
-      Oh! Que glória! Oh! Que glória!
-      Gozo em meu coração!
-      Eu confio em Jesus,
-      E, crendo, tenho salvação.
-      Oh! Que glória! Oh! Que glória!
-      Gozo em meu coração!
-      Eu confio em Jesus,
-      E em Seu sangue achei perdão.
+      Oh! Que [D]glória! Oh! Que [G]glória!
+      Gozo em [A]meu cora[D]ção!
+      Eu [G]confio em Jesus,
+      [Em]E, crendo, [A]tenho [D]salva[G]ção.
+      Oh! Que [D]glória! Oh! Que [G]glória!
+      Gozo em [A]meu cora[D]ção!
+      Eu [G]confio em Jesus,
+      [Em]E em Seu [A]sangue a[D]chei per[G]dão.
       {eoc}
 
-      Para obter tão grande gozo,
-      Muito e muito trabalhei;
-      Mas debalde todo esforço,
-      Crendo só é que o achei.
+      Para ob[G]ter tão grande gozo,
+      [Em]Muito e [Am]mui[D]to traba[G]lhei;
+      Mas de[G]balde todo esforço,
+      [Em]Crendo [A]só é [D]que o a[G]chei.
 
       {soc: Coro}
-      Oh! Que glória! Oh! Que glória!
-      Gozo em meu coração!
-      Eu confio em Jesus,
-      E, crendo, tenho salvação.
-      Oh! Que glória! Oh! Que glória!
-      Gozo em meu coração!
-      Eu confio em Jesus,
-      E em Seu sangue achei perdão.
+      Oh! Que [D]glória! Oh! Que [G]glória!
+      Gozo em [A]meu cora[D]ção!
+      Eu [G]confio em Jesus,
+      [Em]E, crendo, [A]tenho [D]salva[G]ção.
+      Oh! Que [D]glória! Oh! Que [G]glória!
+      Gozo em [A]meu cora[D]ção!
+      Eu [G]confio em Jesus,
+      [Em]E em Seu [A]sangue a[D]chei per[G]dão.
       {eoc}
 
-      Confiando, confiando,
-      Sempre e só, Jesus, em Ti,
-      Teu poder e Tua graça
-      Podem bem guardar-me a mim.
+      Con[G]fiando, confiando,
+      [Em]Sempre [Am]e só, [D]Jesus, em [G]Ti,
+      Teu po[G]der e Tua graça
+      [Em]Podem [A]bem guar[D]dar-me a [G]mim.
 
       {soc: Coro}
-      Oh! Que glória! Oh! Que glória!
-      Gozo em meu coração!
-      Eu confio em Jesus,
-      E, crendo, tenho salvação.
-      Oh! Que glória! Oh! Que glória!
-      Gozo em meu coração!
-      Eu confio em Jesus,
-      E em Seu sangue achei perdão.
+      Oh! Que [D]glória! Oh! Que [G]glória!
+      Gozo em [A]meu cora[D]ção!
+      Eu [G]confio em Jesus,
+      [Em]E, crendo, [A]tenho [D]salva[G]ção.
+      Oh! Que [D]glória! Oh! Que [G]glória!
+      Gozo em [A]meu cora[D]ção!
+      Eu [G]confio em Jesus,
+      [Em]E em Seu [A]sangue a[D]chei per[G]dão.
       {eoc}
 
-      Consagrado ao Teu serviço,
-      Quero eu pra Ti viver;
-      Dando sempre o testemunho
-      De Tua graça e Teu poder.
+      Consa[G]grado ao Teu serviço,
+      [Em]Que[Am]ro eu [D]pra Ti vi[G]ver;
+      Dando [G]sempre o testemunho
+      [Em]De Tua [A]graça e [D]Teu po[G]der.
 
       {soc: Coro}
-      Oh! Que glória! Oh! Que glória!
-      Gozo em meu coração!
-      Eu confio em Jesus,
-      E, crendo, tenho salvação.
-      Oh! Que glória! Oh! Que glória!
-      Gozo em meu coração!
-      Eu confio em Jesus,
-      E em Seu sangue achei perdão.
+      Oh! Que [D]glória! Oh! Que [G]glória!
+      Gozo em [A]meu cora[D]ção!
+      Eu [G]confio em Jesus,
+      [Em]E, crendo, [A]tenho [D]salva[G]ção.
+      Oh! Que [D]glória! Oh! Que [G]glória!
+      Gozo em [A]meu cora[D]ção!
+      Eu [G]confio em Jesus,
+      [Em]E em Seu [A]sangue a[D]chei per[G]dão.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

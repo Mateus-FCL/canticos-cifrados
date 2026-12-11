@@ -1,67 +1,69 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 346
 titulo: É Meu o Céu
 versoes:
-  - chordpro: |-
-      Que alegria agora, é meu o céu,
-      Pois Jesus rasgou o sagrado véu;
-      A condenação não mais temerei,
-      E meu Redentor sempre louvarei.
+  - tom: Eb
+    chordpro: |-
+      Que ale[Eb]gria agora, é [Ab]meu o céu,
+      Pois Je[Eb]sus rasgou o sagrado [Bb]véu;
+      A con[Eb]denação não mais [Ab]temerei,
+      E meu [Eb]Reden[Ab]tor sempre [Bb]louva[Eb]rei.
 
       {soc: Coro}
-      Lá no céu eu descansarei
-      Com Jesus, o nosso Rei;
-      Vem a Deus, ó pecador,
-      Pois no céu te espera com amor.
+      Lá no [Eb]céu eu descansa[Bb]rei
+      Com Je[Bb]sus, o nosso [Eb]Rei;
+      Vem a [Eb]Deus, ó peca[Bb]dor,
+      Pois no [Bb]céu te espera com a[Eb]mor.
       {eoc}
 
-      Pelo mundo eu solitário andei,
-      Fora de Sodoma o céu avistei,
-      Pois olhei pra cima, p’ra meu Jesus,
-      Que por mim morreu na sangrenta cruz.
+      Pelo [Eb]mundo eu soli[Ab]tário andei,
+      Fora [Eb]de Sodoma o céu avis[Bb]tei,
+      Pois o[Eb]lhei pra cima, p’ra [Ab]meu Jesus,
+      Que por [Eb]mim mor[Ab]reu na san[Bb]grenta [Eb]cruz.
 
       {soc: Coro}
-      Lá no céu eu descansarei
-      Com Jesus, o nosso Rei;
-      Vem a Deus, ó pecador,
-      Pois no céu te espera com amor.
+      Lá no [Eb]céu eu descansa[Bb]rei
+      Com Je[Bb]sus, o nosso [Eb]Rei;
+      Vem a [Eb]Deus, ó peca[Bb]dor,
+      Pois no [Bb]céu te espera com a[Eb]mor.
       {eoc}
 
-      Eu sou um soldado pra combater.
-      E com Deus irei todo o mal vencer;
-      A bandeira é o sangue de Jesus,
-      Que por mim vertido foi lá na cruz.
+      Eu sou [Eb]um soldado pra [Ab]combater.
+      E com [Eb]Deus irei todo o mal ven[Bb]cer;
+      A ban[Eb]deira é o san[Ab]gue de Jesus,
+      Que por [Eb]mim ver[Ab]tido foi [Bb]lá na [Eb]cruz.
 
       {soc: Coro}
-      Lá no céu eu descansarei
-      Com Jesus, o nosso Rei;
-      Vem a Deus, ó pecador,
-      Pois no céu te espera com amor.
+      Lá no [Eb]céu eu descansa[Bb]rei
+      Com Je[Bb]sus, o nosso [Eb]Rei;
+      Vem a [Eb]Deus, ó peca[Bb]dor,
+      Pois no [Bb]céu te espera com a[Eb]mor.
       {eoc}
 
       Quando um dia eu venha a perecer,
       Sim, meu coração cesse de bater,
-      Subirei ao céu, sem nenhum temor,
-      Descansado nos braços do Senhor.
+      Subi[Eb]rei ao céu, sem [Ab]nenhum temor,
+      Descan[Eb]sado nos [Ab]braços [Bb]do Se[Eb]nhor.
 
       {soc: Coro}
-      Lá no céu eu descansarei
-      Com Jesus, o nosso Rei;
-      Vem a Deus, ó pecador,
-      Pois no céu te espera com amor.
+      Lá no [Eb]céu eu descansa[Bb]rei
+      Com Je[Bb]sus, o nosso [Eb]Rei;
+      Vem a [Eb]Deus, ó peca[Bb]dor,
+      Pois no [Bb]céu te espera com a[Eb]mor.
       {eoc}
 
-      Ante o trono alegre eu estarei,
-      E com Deus irei todo o mal vencer;
-      Hei de ver as palmas da multIdão
-      Que aleluias à Deus, sempre cantarão.
+      Ante o [Eb]trono alegre [Ab]eu estarei,
+      E com [Eb]Deus irei todo o mal ven[Bb]cer;
+      Hei de [Eb]ver as palmas da [Ab]multIdão
+      Que ale[Eb]luias à [Ab]Deus, sempre [Bb]canta[Eb]rão.
 
       {soc: Coro}
-      Lá no céu eu descansarei
-      Com Jesus, o nosso Rei;
-      Vem a Deus, ó pecador,
-      Pois no céu te espera com amor.
+      Lá no [Eb]céu eu descansa[Bb]rei
+      Com Je[Bb]sus, o nosso [Eb]Rei;
+      Vem a [Eb]Deus, ó peca[Bb]dor,
+      Pois no [Bb]céu te espera com a[Eb]mor.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

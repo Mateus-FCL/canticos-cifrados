@@ -1,35 +1,30 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 164
 titulo: Vivificação
 versoes:
-  - chordpro: |-
-      Tu, que sobre a amarga cruz
-      Revelaste teu amor,
-      Tu, que vives, ó Jesus,
-      Vivifica-nos, Senhor!
+  - tom: G
+    chordpro: |-
+      [G]Tu que sobre a a[D7]marga [G]cruz, Reve[D7]laste teu a[G]mor,
+      [D7]Tu, que [G]vives, [D7]ó Je[G]sus! Vivi[D]fica-[A7]nos, Se[D]nhor!
 
-      Eis o mundo tentador
-      Procurando nos trair!
-      Sem teu fogo abrasador
-      Presto estamos a cair.
+      {soc: Coro}
+      [G/B]Vem, oh! [C]vem Je[E7]sus, Se[Am]nhor,
+      [Cm]Nossas [D7]almas desper[G]tar!
+      Com teu [G/B]puro e santo a[C]mor,
+      [D7]Vem, oh! [G]vem nos [D7]infla[G]mar;
+      [E7]Oh! [Am]vem! [Cm]oh! [G/D]vem!
+      [Am]Nossas almas [D4]in-[D]fla-[G]mar!
+      {eoc}
 
-      Quantos que corriam bem
-      Já não mais Contigo vão!
-      Outros seguem, mas também
-      frios, sem amor estão.
+      [D7]Eis o [G]mundo [D7]tenta[G]dor, Procu[D7]rando nos tra[G]ir!
+      [D7]Sem teu [G]fogo a[D7]brasa[G]dor, Perto es[D]tamos [A7]a ca[D]ir.
 
-      Vem agora consumir
-      Tudo quanto, ó Salvador,
-      Quer, altivo, resistir
-      Ao teu brando e doce amor!
+      [D7]Quantos, [G]que cor[D7]riam [G]bem, Já não [D7]mais contigo [G]vão!
+      [D7]Outros [G]seguem, [D7]mas tam[G]bém, Frios, [D]sem a[A7]mor es[D]tão.
 
-      {c: Coro}
-      Vem, oh, vem, Jesus, Senhor,
-      Nossas almas despertar!
-      Com teu puro e santo amor,
-      Vem, oh, vem nos inflamar,
-      Oh, vem, oh,vem
-      Nossas almas inflamar!
+      [D7]Vem a[G]gora [D7]consu[G]mir, Tudo [D7]quanto, ó Salva[G]dor,
+      [D7]Quer, al[G]tivo, [D7]resis[G]tir, Ao teu [D]brando e [A7]doce a[D]mor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

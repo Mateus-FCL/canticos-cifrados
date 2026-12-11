@@ -1,32 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 145
 titulo: Batismo
 versoes:
-  - chordpro: |-
-      Às águas do Jordão desceu
-      Jesus, o Redentor,
-      O Deus eterno, que morreu
-      Por nós em santo amor.
+  - tom: F
+    chordpro: |-
+      [F]As águas [C7]do jor[F4]dão des[F]ceu, Jesus, o [Dm]Reden[C]tor,
+      [F/A]O Deus e[Bb]terno, que mor[F/C]reu, Por [C7]nós em santo a[F]mor.
 
-      O exemplo seu devemos ter
-      Por norma a nos cingir;
-      O salvo pelo seu poder
-      Seus passos quer seguir.
+      O e[F]xemplo [C7]seu de[F4]vemos [F]ter, Por norma a [Dm]nos cin[C]gir;
+      [F/A]O salvo [Bb]pelo seu po[F/C]der, Seus [C7]passos quer se[F]guir.
 
-      Por nós morreu Jesus, na cruz,
-      E nos remiu do mal;
-      Abriu caminho que conduz
-      À vida divinal.
+      [F]Por nós mor[C7]reu Je[F4]sus na [F]cruz, E nos re[Dm]miu do [C]mal;
+      [F/A]Abriu ca[Bb]minho que con[F/C]duz, À [C7]vida divi[F]nal.
 
-      Morremos ao pecado vil,
-      Pra nunca mais voltar,
-      E os erros deste mundo hostil
-      Queremos desprezar.
+      [F]Morremos [C7]ao pe[F4]cado [F]vil, Pra nunca [Dm]mais vol[C]tar,
+      [F/A]E os erros [Bb]deste mundo hos[F/C]til, Que[C7]remos despre[F]zar.
 
-      A vida nova vamos ter,
-      Ao bem nos dedicar,
-      Em santidade e amor viver,
-      Do amor de Deus falar.
+      [F]A vida [C7]nova [F4]vamos [F]ter, Ao bem nos [Dm]dedi[C]car,
+      [F/A]Em santi[Bb]dade e amor vi[F/C]ver, Do a[C7]mor de Deus fa[F]lar.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

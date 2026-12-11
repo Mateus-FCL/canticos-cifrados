@@ -1,40 +1,35 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 456
 titulo: O Estandarte
 versoes:
-  - chordpro: |-
-      O estandarte desta igreja
-      Levantemos sem temor!
-      Ela é a muito amada esposa
-      Do bendito Salvador.
-      É Jesus o comandante
-      Verdadeiro, que a conduz.
-      Somos nós os seus soldados,
-      Nesta igreja de Jesus.
+  - tom: Bb
+    chordpro: |-
+      [Bb]O Estandarte [F]desta i[Bb]greja, [Eb]Levantemos sem te[Bb]mor!
+      [Bb]Ela é a muito a[F]mada
+      Es[Bb]posa, [F]Do ben[C7]dito Salva[F]dor.
+      [F7]É Jesus o comandante, [Bb]Verda[Gm]deiro, que [C7]a con[F]duz.[F7]
+      [Bb]Somos nós os [Bb7]seus sol[Eb]dados,
+      [Bb/F]Nesta i[Eb/F]greja de Je[Bb]sus.
 
-      {c: Coro}
-      Resolutos, avançai,
-      Trabalhando por Jesus!
-      O estandarte levantai,
-      Espalhando a sua luz!
+      {soc: Coro}
+      Reso[Bb]lutos a[Eb/F]vançai, Traba[Bb]lhando por Je[F7]sus!
+      O estan[Bb]darte le[Bb7]van[Eb]tai, Espa[Bb/F]lhando a [Eb/F]sua [Bb]luz!
+      {eoc}
 
-      Ó igreja, dediquemos
-      Nossos corpos ao Senhor!
-      Não devemos ser escravos
-      Do sagaz enganador.
-      As riquezas são-nos dadas
-      Pela terna mão real,
-      E o Senhor do céu observa
-      Se fazemos bem ou mal.
+      [Bb]Ó igreja, [F]dedi[Bb]quemos, [Eb]Nossos corpos ao Se[Bb]nhor!
+      [Bb]Não devemos [F]ser es[Bb]cravos,
+      [F]Do [C7]sagaz enga[F]nador.
+      [F7]As riquezas são nos [Bb]dadas, [Gm]Pela terna [C7]mão re[F]al,[F7]
+      [Bb]E o Se[Bb7]nhor do céu ob[Eb]serva,
+      [Bb/F]Se fa[Eb/F]zemos bem [Bb]ou mal.
 
-      Graça e glória a Ti pertencem,
-      Ó esposa do Senhor!
-      Sê então um instrumento
-      De salvar o pecador;
-      Pois até os fins do mundo
-      Cristo mesmo reinará,
-      E o domínio do evangelho
-      Toda a terra abrangerá.
+      [Bb]Graça e glória a [F]ti per[Bb]tencem, [Eb]Ó Esposa do Se[Bb]nhor!
+      [Bb]Sê então um [F]instru[Bb]mento,
+      [F]De [C7]salvar o peca[F]dor;
+      [F7]Pois até os fins do [Bb]mundo, [Gm]Cristo mesmo [C7]reina[F]rá,[F7]
+      [Bb]E o do[Bb7]mínio do evan[Eb]gelho,
+      [Bb/F]Toda a [Eb/F]terra abran[Bb]gerá.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

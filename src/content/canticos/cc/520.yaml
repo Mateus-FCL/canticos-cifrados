@@ -1,25 +1,19 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 520
 titulo: Canaã Celeste
 versoes:
-  - chordpro: |-
-      Há uma terra de prazer,
-      De gozo e de fulgor,
-      Onde os remidos hão de ver
-      Jesus, seu Benfeitor.
-      A noite não existe lá,
-      Nem dores, nem pavor;
-      Mas só venturas haverá
-      Com Cristo, o Redentor.
+  - tom: D
+    chordpro: |-
+      [D]Há uma ter[G/A]ra [D]de prazer, [A/C#]de [Bm]gozo e de [A/C#]ful - [D]gor,
+      [D]Onde os remi[G/A]dos [D]hão de ver [A/C#]Je - [Bm]sus, seu Ben[A/C#]fei - [D]tor.
+      A [A7]noite não e[D]xiste lá, nem [A7]dores, nem pa[D4]vor; [D]
+      [A7]Mas só ven[D]tu-[D7]ras [G]haverá com [D]Cristo, o Re[A7]den-[D]tor.
 
-      Em breve havemos de passar
-      As águas do Jordão,
-      E, extasiados, contemplar
-      A eterna habitação;
-      Ah, que prazer será ouvir
-      De Cristo a saudação!
-      E tudo nos irá sorrir
-      Em brilho e exultação.
+      [D]Em breve have[G/A]mos [D]de passar, [A/C#]As [Bm]águas do [A/C#]Jor-[D]dão,
+      E [D]extasia[G/A]dos [D]contemplar [A/C#]a e - [Bm]terna habi[A/C#]ta - [D]ção;
+      Ah! [A7]quê prazer se[D]rá ouvir de [A7]Cristo a sauda[D4]ção! [D]
+      [A7]E tudo nos [D]i - [D7]rá [G]sorrir em [D]brilho e exul[A7]ta-[D]ção.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

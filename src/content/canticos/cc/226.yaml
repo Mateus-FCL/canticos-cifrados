@@ -1,37 +1,41 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 226
 titulo: Dá Teu Coração
 versoes:
-  - chordpro: |-
-      Queres o teu vil pecado vencer?
-      Dá teu coração a Jesus.
-      Queres também seu favor receber?
-      Dá teu coração a Jesus.
+  - tom: G
+    chordpro: |-
+      [G]Queres o teu vi pe[C]cado ven[G]cer?
+      Dá [D7]teu coração a Je[G]sus.
+      [G]Queres também seu fa[C]vor rece[G]ber?
+      Dá [D]teu cora[A7]ção a [D]Je[D7]sus.
 
-      Já chega de hesitação!
-      Já chega de oposição!
-      Oh, busca em Cristo o perdão,
-      E dá-lhe teu coração
+      {soc: Coro}
+      [G]Já [C]chega de [G]hesitação!
+      [G/B]Já [C]chega de [A7]oposi[D]ção! [D/C]
+      [G/B]Oh! [G7]busca em [C]Cristo o per[B7]dão,
+      [Am/C]E [G/D]dá-lhe [D7]teu cora[G]ção!
+      {eoc}
 
-      Em santidade desejas viver?
-      Dá teu coração a Jesus.
-      Queres do Espírito Santo o poder?
-      Dá teu coração a Jesus.
+      [G]Em santidade de[C]sejas vi[G]ver?
+      Dá [D7]teu coração a Je[G]sus.
+      [G]Queres do Espírito [C]Santo o po[G]der?
+      Dá [D]teu cora[A7]ção a [D]Je[D7]sus.
 
-      A tempestade não quer acalmar?
-      Dá teu coração a Jesus.
-      Queres as tuas paixões refrear?
-      Dá teu coração a Jesus.
+      [G]A tempestade não [C]quer acal[G]mar?
+      Dá [D7]teu coração a Je[G]sus.
+      [G]Queres as tuas pai[C]xões refre[G]ar?
+      Dá [D]teu cora[A7]ção a [D]Je[D7]sus.
 
-      Dos teus amigos alguém te traiu?
-      Dá teu coração a Jesus.
-      Busca a amizade de quem te remiu,
-      Dá teu coração a Jesus.
+      [G]Dos teus amigos al[C]guém te tra[G]iu?
+      Dá [D7]teu coração a Je[G]sus.
+      [G]Busca a amizade de [C]quem te re[G]miu;
+      Dá [D]teu cora[A7]ção a [D]Je[D7]sus.
 
-      Queres no céu a teu Deus exaltar?
-      Dá teu coração a Jesus.
-      Queres a glória divina alcançar?
-      Dá teu coração a Jesus.
+      [G]Queres no céu a teu [C]Deus exal[G]tar?
+      Dá [D7]teu coração a Je[G]sus.
+      [G]Queres a glória di[C]vina alcan[G]çar?
+      Dá [D]teu cora[A7]ção a [D]Je[D7]sus.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

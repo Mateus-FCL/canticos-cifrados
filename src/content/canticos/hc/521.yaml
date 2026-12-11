@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 521
 titulo: Vem o Passo Dar!
 versoes:
-  - chordpro: |-
-      Com teu pecado vem já pra Jesus.
-      Ele te quer perdoar.
-      Deixa as trevas, vem já para a luz;
-      Vem tua vida salvar.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Com teu pe[Eb]cado vem [Bb]já pra Jesus.
+      [Bb]Ele te [F]quer per[Bb]doar.
+      [Bb]Deixa as [Eb]trevas, [Bb]vem já para a luz;
+      [F]Vem tua vida sal[Bb]var.
 
       {soc: Coro}
       Vem! Vem! Vem o passo dar!
-      Vem teu coração entregar;
-      Vem Já dizer: “Jesus me salvou,
-      Do meu pecado limpo estou”.
+      [F]Vem teu coração entregar;
+      [Bb]Vem Já dizer: “Je[Eb]sus me salvou,
+      [Bb/F]Do meu pecado [F]limpo es[Bb]tou”.
       {eoc}
 
-      Contra o pecado outra fonte não há,
-      Só Jesus pode limpar;
-      Dos teus temores e culpas, vem já
-      NEle te refugiar.
+      [Bb]Contra o pe[Eb]cado outra [Bb]fonte não há,
+      [Bb]Só Jesus [F]pode lim[Bb]par;
+      [Bb]Dos teus te[Eb]mores e [Bb]culpas, vem já
+      [F]NEle te refu[Bb]giar.
 
       {soc: Coro}
       Vem! Vem! Vem o passo dar!
-      Vem teu coração entregar;
-      Vem Já dizer: “Jesus me salvou,
-      Do meu pecado limpo estou”.
+      [F]Vem teu coração entregar;
+      [Bb]Vem Já dizer: “Je[Eb]sus me salvou,
+      [Bb/F]Do meu pecado [F]limpo es[Bb]tou”.
       {eoc}
 
-      Oh! Que oferta por ti fez Jesus,
-      Para te purificar!
-      Deu o Seu sangue no alto da cruz;
-      Vem tua alma lavar!
+      [Bb]Oh! Que o[Eb]ferta [Bb]por ti fez Jesus,
+      [Bb]Para te [F]purifi[Bb]car!
+      [Bb]Deu o Seu [Eb]sangue no [Bb]alto da cruz;
+      [F]Vem tua alma la[Bb]var!
 
       {soc: Coro}
       Vem! Vem! Vem o passo dar!
-      Vem teu coração entregar;
-      Vem Já dizer: “Jesus me salvou,
-      Do meu pecado limpo estou”.
+      [F]Vem teu coração entregar;
+      [Bb]Vem Já dizer: “Je[Eb]sus me salvou,
+      [Bb/F]Do meu pecado [F]limpo es[Bb]tou”.
       {eoc}
 
-      Vem dar o passo, sem hesitação,
-      Jesus te quer perdoar;
-      Agora mesmo toma a salvação
-      Vem tua vida salvar.
+      [Bb]Vem dar o [Eb]passo, sem [Bb]hesitação,
+      [Bb]Jesus te [F]quer per[Bb]doar;
+      [Bb]Agora [Eb]mesmo to[Bb]ma a salvação
+      [F]Vem tua vida sal[Bb]var.
 
       {soc: Coro}
       Vem! Vem! Vem o passo dar!
-      Vem teu coração entregar;
-      Vem Já dizer: “Jesus me salvou,
-      Do meu pecado limpo estou”.
+      [F]Vem teu coração entregar;
+      [Bb]Vem Já dizer: “Je[Eb]sus me salvou,
+      [Bb/F]Do meu pecado [F]limpo es[Bb]tou”.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

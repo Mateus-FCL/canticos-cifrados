@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 305
 titulo: Campeões da luz
 versoes:
-  - chordpro: |-
-      Soldados somos de Jesus
-      E campeões do bem, da luz;
-      Nos exércitos de Deus,
-      Batalhamos pelos céus,
-      Cantando, vamos combater.
-      O vil pecado e seu poder;
-      A batalha ganha está;
-      A vitória Deus nos dá.
+  - tom: G
+    chordpro: |-
+      Soldados [G]somos de Jesus
+      E cam[G]peões do bem, da [D]luz;
+      Nos e[D]xércitos de Deus,
+      Bata[D]lhamos pelos [G]céus,
+      Cantando, [G]vamos combater.
+      O vil pe[G]cado e seu po[C]der;
+      A ba[C]talha ganha es[G]tá;
+      A vi[C]tória [D]Deus nos [G]dá.
 
       {soc: Coro}
-      Breve vamos terminar a batalha aqui,
-      E p ‘ra sempre descansar com Jesus ali;
-      Todos os que são fiéis ao bom Capitão,
-      Hão de receber lauréis como galardão.
+      [G]Breve vamos terminar a batalha a[D]qui,
+      [D]E p ‘ra sempre descansar com Jesus a[G]li;
+      [G]Todos os que são fiéis ao bom Capi[C]tão,
+      [C]Hão de rece[G]ber lauréis [D]como galar[G]dão.
       {eoc}
 
-      Levai o escudo, sim, da fé,
-      Pois a peleja dura é,
-      Mas promessa temos nós
-      De jamais lutarmos sós.
-      - As flechas do mal não temer,
-      Mas combater até vencer,
-      Olham os campeões p’ros céus,
-      A vitória vem de Deus.
+      Levai o es[G]cudo, sim, da fé,
+      Pois a pe[G]leja du[D]ra é,
+      Mas pro[D]messa temos nós
+      De ja[D]mais lutarmos [G]sós.
+      - As flechas [G]do mal não temer,
+      Mas comba[G]ter até ven[C]cer,
+      Olham os [C]campeões p’ros [G]céus,
+      A vi[C]tória [D]vem de [G]Deus.
 
       {soc: Coro}
-      Breve vamos terminar a batalha aqui,
-      E p ‘ra sempre descansar com Jesus ali;
-      Todos os que são fiéis ao bom Capitão,
-      Hão de receber lauréis como galardão.
+      [G]Breve vamos terminar a batalha a[D]qui,
+      [D]E p ‘ra sempre descansar com Jesus a[G]li;
+      [G]Todos os que são fiéis ao bom Capi[C]tão,
+      [C]Hão de rece[G]ber lauréis [D]como galar[G]dão.
       {eoc}
 
-      Se alguém cansado se encontrar,
-      Sem forças para pelejar,
-      O Senhor quer te ajudar
-      A vitória alcançar;
-      O mal vencendo avançai,
-      E hinos a Jesus cantai,
-      E da salvação falai;
-      Almas ao Senhor levai.
+      Se alguém can[G]sado se encontrar,
+      Sem forças [G]para pele[D]jar,
+      O Se[D]nhor quer te ajudar
+      A vi[D]tória alcan[G]çar;
+      O mal ven[G]cendo avançai,
+      E hinos [G]a Jesus can[C]tai,
+      E da [C]salvação fa[G]lai;
+      Almas [C]ao Se[D]nhor le[G]vai.
 
       {soc: Coro}
-      Breve vamos terminar a batalha aqui,
-      E p ‘ra sempre descansar com Jesus ali;
-      Todos os que são fiéis ao bom Capitão,
-      Hão de receber lauréis como galardão.
+      [G]Breve vamos terminar a batalha a[D]qui,
+      [D]E p ‘ra sempre descansar com Jesus a[G]li;
+      [G]Todos os que são fiéis ao bom Capi[C]tão,
+      [C]Hão de rece[G]ber lauréis [D]como galar[G]dão.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 170
 titulo: Ao Calvário de Horror
 versoes:
-  - chordpro: |-
-      Como havia trevas no meu coração,
-      Quando Jesus Cristo me salvou;
-      Pela luz divina, com a Sua mão,
-      Todas as minhas trevas dissipou!
+  - tom: G
+    chordpro: |-
+      [G]Como havia trevas [C]no meu cora[G]ção,
+      [G]Quando Jesus Cristo [D]me sal[G]vou;
+      [C]Pela luz di[G]vina, [D]com a Sua [G]mão,
+      [C]Todas as minhas [G]trevas [D]dissi[G]pou!
 
       {soc: Coro}
       Ao Calvário de horror, subiu Jesus,
-      Levando a cruz, levando a cruz;
-      Ao Calvário de horror, subiu Jesus,
+      Le[D]vando a cruz, le[G]vando a [D]cruz;
+      [G]Ao Calvário de horror, subiu Jesus,
       Levando a minha cruz!
       {eoc}
 
-      Vindo um perdido ao Senhor Jesus,
-      Achará o gozo divina!,
-      E na sua alma raiará á luz,
-      Luz que vem do céu, luz eternal!
+      [G]Vindo um perdido [C]ao Senhor Je[G]sus,
+      [G]Achará o gozo [D]divi[G]na!,
+      [C]E na sua [G]alma [D]raiará á [G]luz,
+      [C]Luz que vem do [G]céu, luz e[D]ter[G]nal!
 
       {soc: Coro}
       Ao Calvário de horror, subiu Jesus,
-      Levando a cruz, levando a cruz;
-      Ao Calvário de horror, subiu Jesus,
+      Le[D]vando a cruz, le[G]vando a [D]cruz;
+      [G]Ao Calvário de horror, subiu Jesus,
       Levando a minha cruz!
       {eoc}
 
       É maravilhoso o amor de Deus,
       Que mandou Seu Filho p'ra salvar
-      Todo o perdido pecador ou réu,
-      Que a Sua graça aceitar!
+      [C]Todo o per[G]dido [D]pecador ou [G]réu,
+      [C]Que a Sua [G]graça a[D]cei[G]tar!
 
       {soc: Coro}
       Ao Calvário de horror, subiu Jesus,
-      Levando a cruz, levando a cruz;
-      Ao Calvário de horror, subiu Jesus,
+      Le[D]vando a cruz, le[G]vando a [D]cruz;
+      [G]Ao Calvário de horror, subiu Jesus,
       Levando a minha cruz!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

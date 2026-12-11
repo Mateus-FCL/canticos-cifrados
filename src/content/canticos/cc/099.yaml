@@ -1,25 +1,30 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 99
 titulo: Ressurreição
 pessoas:
   - Robert Lowry (1826-1899)
 versoes:
-  - chordpro: |-
-      Eis morto o Salvador, na sepultura!
-      Mas com poder vigor, ressuscitou.
+  - tom: C
+    chordpro: |-
+      [C]Eis morto o [F]Salva[C]dor, [G7]Na sepul[F/C]tu - [C]ra!
+      [F]Mas com po[C]der, vigor, [Am]Res-[G]sus-[D7]ci-[G]tou.
 
-      {c: Coro}
-      Da sepultura saiu,
-      Com triunfo e glória ressurgiu
-      Ressurgiu, vencendo a morte e seu poder!
-      Pode agora a todos vida conceder,
-      Ressurgiu, ressurgiu, Aleluia ressurgiu
+      {soc: Coro}
+      [C]Da sepul[G]tura sa[C]iu!
+      Com triunfo e [F]glória ressur[C]giu!
+      Ressur[G7]giu, vencendo a
+      Morte e o [Am]seu [F]po-[C]der;
+      Pode a[F]gora a [D7]todos vida [G]con-[D7]ce-[G7]der!
+      Ressur[C]giu! [C7]Ressur[F]giu! [Dm]
+      [C/G]Ale[G]luia! Ressur[C]giu!
+      {eoc}
 
-      Tomaram precaução, com Seu sepulcro;
-      Mas, tudo foi em vão, para o reter
+      [C]Tomaram pre[F]cau[C]ção, [G7]Com seu se[F/C]pul-[C]cro;
+      [F]Mas tudo [C]foi em vão, [Am]Para [G]O [D7]re - [G]ter.
 
-      A morte conquistou, com grande glória!
-      Oh graças, alcançou, vida eternal
+      [C]A morte [F]conquis[C]tou, [G7]Com grande [F/C]gló - [C]ria!
+      [F]Oh! graças, [C]alcançou, [Am]Vida [G]e - [D7]ter - [G]nal.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

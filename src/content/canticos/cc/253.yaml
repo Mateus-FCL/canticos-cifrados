@@ -1,34 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 253
 titulo: Não Havia Lugar
 versoes:
-  - chordpro: |-
-      Não teve um palácio no mundo o Senhor,
-      Nem honras Lhe deram de Rei, Salvador;
-      Mas a manjedoura só pode encontrar;
-      Porque não havia mais outro lugar
+  - tom: G
+    chordpro: |-
+      [G]Não [G/B]teve um pa[D7/A]lá[D]cio [G]no [G/B]mundo, o Se[D7/A]nhor,
+      [Em]Nem honras lhe [Em/D]deram [C]de [Am]Rei, Salva[B7]dor;
+      [D7]Mas a manje[G]doura [D7]só pode encon[G]trar,
+      [G7]Porque não [C]havi - [C#°]a [G/D]mais [D7]outro lu[G]gar.
 
-      Não há lugar prá Cristo, em tua vida e lar?
-      Terás então de ouvir dizer: no céu não tens lugar.
+      {soc: Coro}
+      Não [D7]há lugar pra [G]Cris-[Em]to, Em [A7]tua vida e [D]lar?
+      Te[G]rás en[B7]tão de ou[C]vir di[B7]zer: “No [C]céu [G/D]não tens [D7]lu[G]gar.”
+      {eoc}
 
-      Aqui nos prazeres tu queres viver,
-      Gastando os talentos e todo teu ser?
-      Porque continuas no triste pecar?
-      Porque não concedes a Cristo lugar?
+      [G]A[G/B]qui, nos pra[D7/A]ze[D]res [G]tu [G/B]queres vi[D7/A]ver,
+      [Em]Gastando os ta[Em/D]lentos [C]e [Am]todo o teu [B7]ser?
+      [D7]Por que conti[G]nuas [D7]no triste pe[G]car?
+      [G7]Por que não [C]con[C#°]ce-des [G/D]a [D7]Cristo lu[G]gar?
 
-      Não há lugar prá Cristo, em tua vida e lar?
-      Terás então de ouvir dizer: no céu não tens lugar.
-
-      Oh! quão infelizes as almas sem luz,
-      Ingratas, perdidas, sem paz sem Jesus!
-      Sim, Cristo hoje mesmo deseja habitar;
-      Em ti meu amigo oh dá-Lhe lugar!
-
-      Não há lugar prá Cristo, em tua vida e lar?
-      Terás então de ouvir dizer: no céu não tens lugar.
-
-      E.Grace Updegraff
-      A.L.Skilton
+      [G]Oh! [G/B]quão infe[D7/A]li[D]zes [G]as [G/B]almas sem [D7/A]luz,
+      [Em]Ingratas, per[Em/D]didas, [C]sem [Am]paz, sem Je[B7]sus!
+      [D7]Sim, Cristo hoje [G]mesmo de[D7]seja habi[G]tar
+      [G7]Em ti, meu a[C]mi - [C#°]go. [G/D]Oh! [D7]dá-lhe lu[G]gar!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

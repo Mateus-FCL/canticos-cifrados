@@ -1,28 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 292
 titulo: Perto de Jesus
 versoes:
-  - chordpro: |-
-      Meu Senhor, sou teu, tua voz ouvi
-      a chamar-me com amor;
-      mas de Ti mais perto eu almejo estar,
-      ó bendito Salvador!
+  - tom: G
+    chordpro: |-
+      [G]Meu Se[D4]nhor, sou [D]teu, tua [Em]voz ou[G7]vi
+      A cha[C]mar-me com a[G]mor;
+      Mas de [D4]Ti mais [D]perto eu al[Em]mejo es[G7]tar,
+      Ó ben[C]dito [D7]Salva[G]dor!
 
-      {c: Coro}
-      Mais perto da tua cruz,
-      quero estar, ó Salvador!
-      Mais perto para a tua cruz,
-      leva-me, ó meu Senhor!
+      {soc: Coro}
+      Mais [G]per - [G/B]to [C]da tua [G]cruz,
+      [G/B]Quero es[C]tar, [G/B]ó [Am]Sal - [G]va - [D/F#]dor! [C/E] [D]
+      Mais [G]per - [G/B]to [C]da [G/B]tua [Am]cruz, [Cm/Eb]
+      [G/D]Leva-me, ó [D4]meu [D] Se[G]nhor!
+      {eoc}
 
-      A seguir-te só me consagro já,
-      constrangido pelo amor;
-      e meu coração bem contente está
-      em servir-te a ti, Senhor!
+      [G]A se[D4]guir-te [D]só me con[Em]sagro [G7]já,
+      Constran[C]gi - do pelo a[G]mor
+      E meu [D4]cora[D]ção bem con[Em]tente es[G7]tá
+      Em ser[C]vir-te a [D7]ti, Se[G]nhor!
 
-      Oh! que pura e santa delícia é
-      aos teus santos pés me achar,
-      e com viva e mui reverente fé
-      com o Salvador falar!
+      [G]Oh! que [D4]pura e [D]santa de[Em]lícia [G7]é
+      Aos teus [C]santos pés me a[G]char,
+      E com [D4]viva e [D]mui reve[Em]rente [G7]fé
+      Com o [C]Salva[D7]dor fa[G]lar!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

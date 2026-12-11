@@ -1,40 +1,42 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 28
 titulo: Deus Vai Te Guiar
 versoes:
-  - chordpro: |-
-      Andas carregado de tristeza e dor,
-      Sem nenhum auxílio, nem um Salvador?
-      Ouve a mensagem de teu bom Jesus,
-      E tem mais coragem, leva a tua cruz.
+  - tom: Db
+    chordpro: |-
+      [Db]Andas carregado de tris[Ab]teza e dor,
+      [Ab]Sem nenhum auxílio, nem um Salva[Db]dor?
+      [Db]Ouve a mensagem de teu bom Je[Gb]sus,
+      [Gb]E tem mais co[Db]ra[Ab]gem, leva a tua [Db]cruz.
 
       {soc: Coro}
-      Deus vai te guiar com Sua forte mão;
-      Podes descansar na tribulação;
-      Seja tua vida livre de pesar;
-      Em tristeza e lida Deus vai te guiar.
+      [Db]Deus vai te guiar [Gb]com Sua [Ab]forte [Db]mão;
+      [Ab]Podes descansar na tribula[Db]ção;
+      [Db]Seja tua vida livre de pe[Gb]sar;
+      [Gb]Em tristeza e [Db]lida [Ab]Deus vai te [Db]guiar.
       {eoc}
 
-      Toda carga por ti, Ele quer levar; Alma dolorida, ouve o Seu falar;
+      [Db]Toda carga por ti, Ele [Ab]quer levar; Alma dolorida, ouve o Seu falar;
       Senda espinhosa Ele já andou,
       Morte afrontosa por ti suportou.
 
       {soc: Coro}
-      Deus vai te guiar com Sua forte mão;
-      Podes descansar na tribulação;
-      Seja tua vida livre de pesar;
-      Em tristeza e lida Deus vai te guiar.
+      [Db]Deus vai te guiar [Gb]com Sua [Ab]forte [Db]mão;
+      [Ab]Podes descansar na tribula[Db]ção;
+      [Db]Seja tua vida livre de pe[Gb]sar;
+      [Gb]Em tristeza e [Db]lida [Ab]Deus vai te [Db]guiar.
       {eoc}
 
-      Se estás tentado, Deus te ajudará, Sempre confiando, te libertará;
-      As pisadas segue do teu Salvador, Crendo em Deus, prossegue, seja como for.
+      Se estás tentado, Deus te ajudará, Sempre [Gb]confiando, te libertará;
+      As pisadas segue do teu Salvador, Crendo em Deus, pros[Db]se[Ab]gue, seja como [Db]for.
 
       {soc: Coro}
-      Deus vai te guiar com Sua forte mão;
-      Podes descansar na tribulação;
-      Seja tua vida livre de pesar;
-      Em tristeza e lida Deus vai te guiar.
+      [Db]Deus vai te guiar [Gb]com Sua [Ab]forte [Db]mão;
+      [Ab]Podes descansar na tribula[Db]ção;
+      [Db]Seja tua vida livre de pe[Gb]sar;
+      [Gb]Em tristeza e [Db]lida [Ab]Deus vai te [Db]guiar.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

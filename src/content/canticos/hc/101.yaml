@@ -1,46 +1,48 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 101
 titulo: A Unção Real
 versoes:
-  - chordpro: |-
-      Qual órfãos não nos deixou o Senhor,
-      Mas como nos prometeu,
-      Mandou-nos o bom Consolador,
-      Que nos encheu do poder do céu,
-      Do Seu divinal amor!
+  - tom: Bb
+    chordpro: |-
+      Qual [Bb]órfãos [Eb]não nos dei[Bb]xou [D°]o Se[Bb]nhor,
+      Mas [Gm]como [C]nos prome[F]teu,
+      Man[Bb]dou-nos o bom Conso[F]lador,
+      Que [F]nos encheu do po[Bb]der do [Eb]céu,
+      [Bb]Do Seu divi[F]nal a[Bb]mor!
 
       {soc: Coro}
-      Recebestes já a unção real
-      Do Espírito Consolador?
-      Deus quer te usar para outros salvar,
-      Se recebes o Consolador.
+      Rece[F]bestes já a un[Bb]ção real
+      Do Es[C]pírito Consola[F]dor?
+      Deus [Bb]quer te usar para outros sal[Eb]var,
+      Se re[F]cebes o [C]Conso[F]la[Bb]dor.
       {eoc}
 
-      O crentes, Deus vos convida também
-      A vir buscar Seu poder;
-      E para todo, que humilde vem
-      O Santo Hóspede receber:
-      Orando se obtém.
+      O [Bb]crentes, [Eb]Deus vos con[Bb]vi[D°]da tam[Bb]bém
+      A [Gm]vir bus[C]car Seu po[F]der;
+      E [Bb]para todo, que hu[F]milde vem
+      O [F]Santo Hóspede [Bb]rece[Eb]ber:
+      O[Bb/F]rando se [F]ob[Bb]tém.
 
       {soc: Coro}
-      Recebestes já a unção real
-      Do Espírito Consolador?
-      Deus quer te usar para outros salvar,
-      Se recebes o Consolador.
+      Rece[F]bestes já a un[Bb]ção real
+      Do Es[C]pírito Consola[F]dor?
+      Deus [Bb]quer te usar para outros sal[Eb]var,
+      Se re[F]cebes o [C]Conso[F]la[Bb]dor.
       {eoc}
 
-      Um Pentecoste, Jesus prometeu,
-      A cada um coração;
-      Prostrados, roguemos, pois a Deus,
-      Com fé. em potente oração,
-      Pra viro poder do céu.
+      Um [Bb]Pente[Eb]coste, Je[Bb]sus [D°]prome[Bb]teu,
+      A [Gm]cada [C]um cora[F]ção;
+      Pros[Bb]trados, roguemos, [F]pois a Deus,
+      Com [F]fé. em poten[Bb]te ora[Eb]ção,
+      [Bb/F]Pra viro po[F]der do [Bb]céu.
 
       {soc: Coro}
-      Recebestes já a unção real
-      Do Espírito Consolador?
-      Deus quer te usar para outros salvar,
-      Se recebes o Consolador.
+      Rece[F]bestes já a un[Bb]ção real
+      Do Es[C]pírito Consola[F]dor?
+      Deus [Bb]quer te usar para outros sal[Eb]var,
+      Se re[F]cebes o [C]Conso[F]la[Bb]dor.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

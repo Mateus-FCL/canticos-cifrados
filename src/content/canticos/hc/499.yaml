@@ -1,35 +1,37 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 499
 titulo: A Santa Bíblia
 versoes:
-  - chordpro: |-
-      Santa Bíblia, para mim,
-      És o meu tesouro, sim;
-      Tu conténs a lei de Deus
-      E me mostras lindos céus;
-      Tu me dizes quem eu sou,
-      Donde vim, pra onde vou!
+  - tom: Ab
+    chordpro: |-
+      [Ab]Santa Bí[Db]blia, para [Ab]mim,
+      És o [Db]meu te[Eb]souro, [Ab]sim;
+      [Ab]Tu con[Eb]téns a lei de Deus
+      [Ab]E me [Eb]mostras lindos céus;
+      [Ab]Tu me dizes [Db]quem eu [Ab]sou,
+      [Ab]Donde [Db]vim, pra [Eb]onde [Ab]vou!
 
-      Tu repreendes meu falar,
-      Me exortas sem cessar.
-      Alumias os meus pés,
-      E me guias, pela fé,
-      Para as fontes de amor,
-      Do bendito Salvador!
+      [Ab]Tu repreendes [Db]meu fa[Ab]lar,
+      [Ab]Me e[Db]xortas [Eb]sem ces[Ab]sar.
+      [Ab]Alu[Eb]mias os meus pés,
+      [Ab]E me [Eb]guias, pela fé,
+      [Ab]Para as fon[Db]tes de a[Ab]mor,
+      [Ab]Do ben[Db]dito [Eb]Salva[Ab]dor!
 
-      És a voz dos altos céus,
-      Do Espírito de Deus.
-      Que vigor pra alma dá,
-      Quando em aflição está;
-      Me ensinas triunfar
-      Dentre os mortos, do pecar!
+      És a voz dos [Db]altos [Ab]céus,
+      [Ab]Do Es[Db]píri[Eb]to de [Ab]Deus.
+      [Ab]Que vi[Eb]gor pra alma dá,
+      [Ab]Quando em a[Eb]flição está;
+      [Ab]Me ensinas [Db]triun[Ab]far
+      [Ab]Dentre os [Db]mortos, [Eb]do pe[Ab]car!
 
-      Por Tua santa letra sei,
-      Que com Cristo reinarei;
-      Eu que tão indigno sou,
-      Por Tua luz, ao céu eu vou;
-      Santa Bíblia para mim,
-      És o meu tesouro, sim!
+      [Ab]Por Tua santa [Db]letra [Ab]sei,
+      [Ab]Que com [Db]Cristo [Eb]reina[Ab]rei;
+      [Ab]Eu que [Eb]tão indigno sou,
+      [Ab]Por Tua [Eb]luz, ao céu eu vou;
+      [Ab]Santa Bíblia [Db]para [Ab]mim,
+      És o [Db]meu te[Eb]souro, [Ab]sim!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 468
 titulo: Cristo Está Chamando
 versoes:
-  - chordpro: |-
-      Queres tu seguir a Cristo,
-      E andar na Sua luz?
-      Queres ser por todos visto
-      Carregando a tua cruz?
+  - tom: G
+    chordpro: |-
+      [G]Queres tu seguir a [C]Cristo,
+      [C]E andar na [D]Sua [G]luz?
+      [G]Queres ser por todos [Em]vis[A]to
+      [G]Carregando a [D]tua [G]cruz?
 
       {soc: Coro}
-      Jesus Cristo está chamando,
-      Quer da morte te livrar;
-      Com paciência te esperando,
-      Vem, p’ra Ele te salvar.
+      [D]Jesus Cristo está cha[G]mando,
+      [C]Quer da morte te li[D]vrar;
+      [G]Com paciência te espe[C]rando,
+      [D]Vem, p’ra Ele te sal[G]var.
       {eoc}
 
-      Queres hoje dar o passo
-      E tornares-te cristão?
-      Do pecado, rompe o laço
-      E terás a salvação.
+      [G]Queres hoje dar o [C]passo
+      [C]E tornares-[D]te cris[G]tão?
+      [G]Do pecado, rompe o [Em]la[A]ço
+      [G]E terás a [D]salva[G]ção.
 
       {soc: Coro}
-      Jesus Cristo está chamando,
-      Quer da morte te livrar;
-      Com paciência te esperando,
-      Vem, p’ra Ele te salvar.
+      [D]Jesus Cristo está cha[G]mando,
+      [C]Quer da morte te li[D]vrar;
+      [G]Com paciência te espe[C]rando,
+      [D]Vem, p’ra Ele te sal[G]var.
       {eoc}
 
-      Por que tens tu resistido,
-      Esta voz de compaixão?
-      Sê do amor de Deus vencido,
-      Vem, recebe a salvação.
+      [G]Por que tens tu resis[C]tido,
+      [C]Esta voz de [D]compai[G]xão?
+      [G]Sê do amor de Deus ven[Em]ci[A]do,
+      [G]Vem, recebe a [D]salva[G]ção.
 
       {soc: Coro}
-      Jesus Cristo está chamando,
-      Quer da morte te livrar;
-      Com paciência te esperando,
-      Vem, p’ra Ele te salvar.
+      [D]Jesus Cristo está cha[G]mando,
+      [C]Quer da morte te li[D]vrar;
+      [G]Com paciência te espe[C]rando,
+      [D]Vem, p’ra Ele te sal[G]var.
       {eoc}
 
-      O que pede, aqui recebe,
-      O perdão no sangue Seu;
-      Quem da água viva bebe,
-      Jubilo terá no céu!
+      [G]O que pede, aqui re[C]cebe,
+      [C]O perdão no [D]sangue [G]Seu;
+      [G]Quem da água viva [Em]be[A]be,
+      [G]Jubilo te[D]rá no [G]céu!
 
       {soc: Coro}
-      Jesus Cristo está chamando,
-      Quer da morte te livrar;
-      Com paciência te esperando,
-      Vem, p’ra Ele te salvar.
+      [D]Jesus Cristo está cha[G]mando,
+      [C]Quer da morte te li[D]vrar;
+      [G]Com paciência te espe[C]rando,
+      [D]Vem, p’ra Ele te sal[G]var.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

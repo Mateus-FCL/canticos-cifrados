@@ -1,48 +1,38 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 316
 titulo: Deus É por Mim
 versoes:
-  - chordpro: |-
-      É Deus por mim; não temo
-      O mundo e seu furor;
-      Minha alma está segura,
-      Na graça do Senhor.
-      Sou pelo Rei amado,
-      O meu amigo é Deus.
-      E raivem inimigos,
-      Valido sou dos céus.
+  - tom: C
+    chordpro: |-
+      [C]É Deus por mim, [F]não [C]temo,
+      [C/E]O [F]mundo [G]e [Am]seu [F]fu - [C/G]ror; [G7]
+      Mi[C]nha alma está [F]se-[C]gura, [C/E]Na [F]graça do [C/G]Se-[G7]nhor. [C]
+      Sou, [G7]pelo [G/F]Rei, a[C/E]mado, O [G7/D]meu amigo é [C]Deus. [G7]
+      E [C]raivem [C/E]ini[F]migos, Va[C/G]lido sou [G7]dos [C]céus.
 
-      Firmado na esperança
-      Do Salvador Jesus,
-      Por ele assegurado,
-      Jamais me falta luz;
-      Nele é que me glorio,
-      Eu, triste pecador;
-      Seu sangue mui precioso
-      Tem divinal valor.
+      {soc: Coro}
+      Ale[G7]luia, ale[C]luia! O [G7]meu amigo é [C]Deus!
+      [C/E]A[F]le - luia, ale[C/G]luia! [F6]Valido [G7]sou dos [C]céus!
+      {eoc}
 
-      Se Deus me justifica,
-      Quem me condenará?
-      Do grande amor de Cristo
-      Ninguém me apartará;
-      A morte, a vida, os homens,
-      Tristeza e tentação,
-      Em vão procuram todos
-      Romper esta união.
+      [C]Firmado na es[F]pe-[C]rança,
+      [C/E]Do [F]Sal - [G]va - [Am]dor [F]Je - [C/G]sus, [G7]
+      Por [C]Ele assegu - [F]ra[C]do, [C/E]Ja - [F]mais me fal - [C/G]ta [G7]luz; [C]
+      [G7]Nele é [G/F]que me glo[C/E]rio, Eu, [G7/D]triste peca-[C]dor; [G7]
+      [C]Seu sangue [C/E]mui pre[F]cioso, Tem [C/G]divinal [G7]va - [C]lor.
 
-      Celeste luz me inunda
-      De paz e salvação;
-      De santo regozijo
-      Me pulsa o coração;
-      O sol que me ilumina
-      É Cristo, o meu Senhor;
-      O gozo que me alegra
-      É seu constante amor.
+      [C]Se Deus me jus[F]ti - [C]fica,
+      [C/E]Quem [F]me [G]con-[Am]de - [F]na - [C/G]rá? [G7]
+      Do [C]grande amor [F]de [C]Cristo, [C/E]Nin[F]guém me a[C/G]par - [G7]ta - [C]rá;
+      [G7]A morte, a [G/F]vida, os [C/E]homens, Tris[G7/D]teza e ten[C]ta - ção, [G7]
+      Em [C]vão pro[C/E]curam [F]todos, Rom[C/G]per esta [G7]uni - [C]ão.
 
-      Aleluia! Aleluia!
-      O meu amigo é Deus!
-      Aleluia! Aleluia!
-      Valido sou dos céus!
+      [C]Celeste luz me [F]i - [C]nunda,
+      [C/E]De [F]paz [G]e [Am]sal - [F]va - [C/G]ção; [G7]
+      De [C]santo rego - [F]zi[C]jo, [C/E]Me [F]pulsa o [C/G]co - [G7]ra - [C]ção.
+      O [G7]sol que me [G/F]ilu[C/E]mina, É [G7/D]Cristo, o meu [C]Se-nhor; [G7]
+      O [C]gozo que me [C/E]a - [F]legra, É [C/G]seu constante [G7]a - [C]mor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

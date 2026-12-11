@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 17
 titulo: Pensando Em Jesus
 versoes:
-  - chordpro: |-
-      Nas horas que passo pensando em Jesus
-      As trevas desfaço, buscando a luz;
-      Que horas de vida, tão doces p'ra mim,
-      Jesus me convida, que eu suba p'ra Si!
+  - tom: F
+    chordpro: |-
+      Nas [F]horas que passo pensando em Jesus
+      As [F]trevas desfaço, buscando a [C]luz;
+      Que [F]horas de vida, tão [G]doces p'ra [C]mim,
+      Je[Bb]sus me con[F]vida, que eu [C]suba p'ra [F]Si!
 
-      Da vida voando, sem nenhum temor;
-      Acima buscando do véu o amor;
-      Que doce ventura, que aspecto feliz,
-      Que nova natura minh'alma bendiz.
+      Da [F]vida voando, sem nenhum temor;
+      A[F]cima buscando do véu o a[C]mor;
+      Que [F]doce ventura, que as[G]pecto fe[C]liz,
+      Que [Bb]nova na[F]tura minh'[C]alma ben[F]diz.
 
-      Do mar o bramido, da brisa o langor
-      Da ave o carpido de doce amor,
-      Me falam sentidos acordes dos céus,
-      Me trazem aos ouvidos os hinos de Deus!
+      Do [F]mar o bramido, da brisa o langor
+      Da [F]ave o carpido de doce a[C]mor,
+      Me [F]falam sentidos a[G]cordes dos [C]céus,
+      Me [Bb]trazem aos ou[F]vidos os [C]hinos de [F]Deus!
 
-      Minh’alma ansiosa já quer percorrer
-      A senda gloriosa que eu hei de ver;
-      Que coisa tão bela; oh! que luz sem véu!
-      Jesus me revela mistérios do céu.
+      Minh’[F]alma ansiosa já quer percorrer
+      A [F]senda gloriosa que eu hei de [C]ver;
+      Que [F]coisa tão bela; oh! [G]que luz sem [C]véu!
+      Je[Bb]sus me re[F]vela mis[C]térios do [F]céu.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

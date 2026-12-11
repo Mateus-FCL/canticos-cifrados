@@ -1,12 +1,14 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 91
 titulo: Sangue de Jesus
 versoes:
-  - chordpro: |-
-      O sangue tão precioso de Jesus
-      do pecado purifica;
-      o sangue de Jesus purifica,
-      mesmo, mesmo a mim.
+  - tom: Bb
+    chordpro: |-
+      [Bb]O sangue [F7]tão pre[Eb]cioso de Je[Bb]sus
+      Do pe[Cm]cado puri[F7]fi - [Bb]ca;
+      O [Bb]sangue [F7]de Je[Eb]sus me puri[Bb]fica;
+      [Cm]Mesmo, [F7]mesmo a [Bb]mim.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

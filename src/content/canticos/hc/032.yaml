@@ -1,67 +1,69 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 32
 titulo: Meu Cristo! Meu Cristo!
 versoes:
-  - chordpro: |-
-      Quem do céu por mim desceu,
-      Tudo em meu lugar sofreu,
-      E por mim na cruz morreu?
-      Foi Cristo! Foi Cristo!
+  - tom: G
+    chordpro: |-
+      [G]Quem do [C]céu por [D]mim des[Em]ceu,
+      [C]Tudo em meu lu[G]gar so[D]freu,
+      [G]E por [C]mim na [G/B]cruz mor[C]reu?
+      Foi [G]Cris[C]to! Foi [D]Cris[G]to!
 
       {soc: Coro}
-      Os meus pecados expiou:
-      De toda a pena me livrou!
-      Da maldição me resgatou,
-      Meu Cristo! Meu Cristo!
+      Os [Bm]meus pecados [D]ex[G]piou:
+      De [D]toda a pena me li[G]vrou!
+      Da [G]maldi[C]ção me resga[G]tou,
+      Meu [D]Cristo! Meu Cris[G]to!
       {eoc}
 
       Quem me trouxe, qual pastor,
       Seu cordeiro com amor?
-      Quem quis ser meu Salvador?
-      Foi Cristo! Foi Cristo!
+      [G]Quem quis [C]ser meu [G/B]Salva[C]dor?
+      Foi [G]Cris[C]to! Foi [D]Cris[G]to!
 
       {soc: Coro}
-      Os meus pecados expiou:
-      De toda a pena me livrou!
-      Da maldição me resgatou,
-      Meu Cristo! Meu Cristo!
+      Os [Bm]meus pecados [D]ex[G]piou:
+      De [D]toda a pena me li[G]vrou!
+      Da [G]maldi[C]ção me resga[G]tou,
+      Meu [D]Cristo! Meu Cris[G]to!
       {eoc}
 
-      Quem com branda compaixão,
-      Derreteu meu coração?
-      Deu-me plena salvação?
-      Foi Cristo! Foi Cristo!
+      [G]Quem com [C]branda [D]compai[Em]xão,
+      [C]Derreteu meu [G]cora[D]ção?
+      [G]Deu-me [C]plena [G/B]salva[C]ção?
+      Foi [G]Cris[C]to! Foi [D]Cris[G]to!
 
       {soc: Coro}
-      Os meus pecados expiou:
-      De toda a pena me livrou!
-      Da maldição me resgatou,
-      Meu Cristo! Meu Cristo!
+      Os [Bm]meus pecados [D]ex[G]piou:
+      De [D]toda a pena me li[G]vrou!
+      Da [G]maldi[C]ção me resga[G]tou,
+      Meu [D]Cristo! Meu Cris[G]to!
       {eoc}
 
-      Quem diz: “Não te deixarei,
-      Nem te desampararei,
-      Sempre te socorrerei?”
-      É Cristo! E Cristo!
+      [G]Quem diz: “[C]Não te [D]deixa[Em]rei,
+      [C]Nem te desam[G]para[D]rei,
+      [G]Sempre [C]te so[G/B]corre[C]rei?”
+      É [G]Cris[C]to! E [D]Cris[G]to!
 
       {soc: Coro}
-      Os meus pecados expiou:
-      De toda a pena me livrou!
-      Da maldição me resgatou,
-      Meu Cristo! Meu Cristo!
+      Os [Bm]meus pecados [D]ex[G]piou:
+      De [D]toda a pena me li[G]vrou!
+      Da [G]maldi[C]ção me resga[G]tou,
+      Meu [D]Cristo! Meu Cris[G]to!
       {eoc}
 
       Quem é digno de louvor?
       Quem merece o meu amor?
-      É Jesus, meu Salvador,
-      Meu Cristo! Meu Cristo!
+      É Je[C]sus, [G/B]meu Salva[C]dor,
+      Meu [D]Cristo! Meu Cris[G]to!
 
       {soc: Coro}
-      Os meus pecados expiou:
-      De toda a pena me livrou!
-      Da maldição me resgatou,
-      Meu Cristo! Meu Cristo!
+      Os [Bm]meus pecados [D]ex[G]piou:
+      De [D]toda a pena me li[G]vrou!
+      Da [G]maldi[C]ção me resga[G]tou,
+      Meu [D]Cristo! Meu Cris[G]to!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

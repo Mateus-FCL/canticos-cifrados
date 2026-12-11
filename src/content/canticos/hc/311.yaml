@@ -1,61 +1,63 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 311
 titulo: Jesus, Meu Salvador
 versoes:
-  - chordpro: |-
-      Jesus salvou-me do mundo,
-      Ele é tão doce pra mim;
-      Amor, Lhe tenho, profundo,
-      Por Sua graça sem fim;
-      Quando ia eu no deserto,
-      Sem gozo, paz e sem luz,
-      Ele buscou-me, por certo,
-      Té que achou-me - Jesus!
+  - tom: Bb
+    chordpro: |-
+      [Bb]Jesus salvou-me do mundo,
+      [Bb]Ele é tão doce pra [Cm]mim;
+      [F]Amor, Lhe tenho, profundo,
+      [F]Por Sua graça sem [Bb]fim;
+      [Bb]Quando ia [F]eu no de[Bb]serto,
+      [Bb]Sem gozo, paz e sem [Eb]luz,
+      Ele buscou-me, por [Bb]certo,
+      [C]Té que achou-me - Je[F]sus!
 
       {soc: Coro}
-      Jesus, Jesus, Tu és meu Salvador,
-      Jesus, Jesus, só Teu serei, Senhor.
-      Na senda mui verdadeira,
-      Guia-me Tua mão,
+      [Bb]Jesus, Jesus, Tu és meu Salva[Cm]dor,
+      [F]Jesus, Jesus, só Teu serei, Se[Bb]nhor.
+      [Bb]Na senda [F]mui verda[Bb]deira,
+      [Bb]Guia-me Tua [Eb]mão,
       E ao findar minha carreira,
-      Receberei galardão.
+      [Bb]Recebe[F]rei galar[Bb]dão.
       {eoc}
 
-      Jesus de Saron é a rosa,
-      Lírio suave é p’ra mim;
-      Ele é a rocha preciosa,
-      Onde há gozo sem fim;
-      É da manhã a estrela,
-      Na noite escura e sem luz,
-      Tenho doçura em vê-la,
-      Pois ela é meu Jesus!
+      [Bb]Jesus de Saron é a rosa,
+      [Bb]Lírio suave é p’ra [Cm]mim;
+      [F]Ele é a rocha preciosa,
+      [F]Onde há gozo sem [Bb]fim;
+      É da ma[F]nhã a es[Bb]trela,
+      [Bb]Na noite escura e sem [Eb]luz,
+      Tenho doçura em [Bb]vê-la,
+      [C]Pois ela é meu Je[F]sus!
 
       {soc: Coro}
-      Jesus, Jesus, Tu és meu Salvador,
-      Jesus, Jesus, só Teu serei, Senhor.
-      Na senda mui verdadeira,
-      Guia-me Tua mão,
+      [Bb]Jesus, Jesus, Tu és meu Salva[Cm]dor,
+      [F]Jesus, Jesus, só Teu serei, Se[Bb]nhor.
+      [Bb]Na senda [F]mui verda[Bb]deira,
+      [Bb]Guia-me Tua [Eb]mão,
       E ao findar minha carreira,
-      Receberei galardão.
+      [Bb]Recebe[F]rei galar[Bb]dão.
       {eoc}
 
-      Na manjedoura nascendo,
-      No mundo, só batalhou;
-      Em meu lugar padecendo,
-      Sangue por mim derramou,
-      Ressurgiu da sepultura,
-      Subindo à dextra de Deus;
-      Breve virá das alturas,
-      Descendo em nuvens dos céus.
+      [Bb]Na manjedoura nascendo,
+      [Bb]No mundo, só bata[Cm]lhou;
+      [F]Em meu lugar padecendo,
+      [F]Sangue por mim derra[Bb]mou,
+      [Bb]Ressurgiu [F]da sepul[Bb]tura,
+      [Bb]Subindo à dextra de [Eb]Deus;
+      [E°]Breve virá das al[Bb]turas,
+      [C]Descendo em nuvens dos [F]céus.
 
       {soc: Coro}
-      Jesus, Jesus, Tu és meu Salvador,
-      Jesus, Jesus, só Teu serei, Senhor.
-      Na senda mui verdadeira,
-      Guia-me Tua mão,
+      [Bb]Jesus, Jesus, Tu és meu Salva[Cm]dor,
+      [F]Jesus, Jesus, só Teu serei, Se[Bb]nhor.
+      [Bb]Na senda [F]mui verda[Bb]deira,
+      [Bb]Guia-me Tua [Eb]mão,
       E ao findar minha carreira,
-      Receberei galardão.
+      [Bb]Recebe[F]rei galar[Bb]dão.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

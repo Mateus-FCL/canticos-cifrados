@@ -1,27 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 202
 titulo: Jesus Tem o Poder
 versoes:
-  - chordpro: |-
-      Jesus tem o poder de as culpas perdoar
-      a quem, arrependido, a Deus, com fé se confessar.
-      Jesus tem o poder, oh! graças ao Senhor!
-      De dar completa absolvição ao pobre pecador.
+  - tom: G
+    chordpro: |-
+      [G]Jesus tem o poder, De as [D7]culpas perdo[G]ar
+      A [D7]quem, arrepen[G]dido, a Deus, Com [D7]fé se [A7]confes[D7]sar.
+      Je[G]sus tem o poder, Oh! [D7]graças ao Se[G]nhor!
+      De [D]dar com[D/C]pleta [G/B]absolvi[C]ção, Ao [G/D]pobre [D7]peca[G]dor.
 
-      Sim, Cristo tem poder! Onipotente é!
-      Por esse seu poder merece a nossa fé!
-      Sim, Cristo tem poder! Só nele confiai!
-      Perante o seu poder humildes adorai!
+      {soc: Coro}
+      Sim, [G]Cristo tem po[G/B]der! [D7/A]Onipotente [D7]é!
+      Por [Am]esse [Am/G]seu po[D7/F#]der, [D7]Merece a [D7/F#]nossa [G]fé!
+      Sim, [G]Cristo tem po[G/B]der! [D7/A]Só nele confi[D7]ai! [D/C]
+      Pe[G/B]rante o [C]seu po[G/D]der, Humildes [D7]ado[G]rai!
+      {eoc}
 
-      Jesus tem o poder, real de converter
-      o mais rebelde pecador, tornando-o novo ser.
-      Jesus tem o poder de sempre nos guardar,
-      e assim ninguém das suas mãos nos pode arrebatar!
+      Je[G]sus tem o poder, Re[D7]al de conver[G]ter
+      O [D7]mais rebelde pe[G]cador, Tor[D7]nando-o [A7]novo [D7]ser.
+      Je[G]sus tem o poder, De [D7]sempre nos guar[G]dar,
+      E as[D]sim nin[D/C]guém das [G/B]suas [C]mãos, Nos [G/D]pode ar[D7]reba[G]tar!
 
-      Jesus tem o poder de dar-nos proteção!
-      A atribulados corações dará consolação!
-      Jesus tem o poder de, quando o fim chegar,
-      cercar-nos de alegria e paz e a glória nos levar!
+      Je[G]sus tem o poder, De [D7]dar-nos prote[G]ção!
+      A a[D7]tribulados [G]corações, Da[D7]rá con[A7]sola[D7]ção!
+      Je[G]sus tem o poder De, [D7]quando o fim che[G]gar,
+      Cer[D]car-nos de a[D/C]legria e [G/B]paz, [C]E, a [G/D]glória [D7]nos le[G]var!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

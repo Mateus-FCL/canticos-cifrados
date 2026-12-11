@@ -1,49 +1,51 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 159
 titulo: Cantai, ó Peregrinos
 versoes:
-  - chordpro: |-
-      Cantai, ó peregrinos, na lida não canseis
-      A vossa fé crescendo, as harpas já tocai
-      Eu sobre o monte santo e glorioso estou,
-      E para a minha pátria celestial já vou.
+  - tom: F
+    chordpro: |-
+      Can[F]tai, ó peregri[C]nos, na [F]lida [Dm]não can[C]seis
+      A [Bb]vossa fé cres[F]cendo, as [G]harpas já to[C]cai
+      Eu [C]sobre o monte [F]santo e glorioso es[A]tou,
+      E [F]para a minha pátria ce[C]lestial já [F]vou.
 
       {soc: Coro}
-      Cantai, continuamente,
-      louvai p’ra todo o sempre;
-      Meu coração transborda com divinal louvor.
-      Cantai, continuamente,
-      Louvai p’ra todo o sempre;
-      Meu coração transborda com divinal louvor.
+      [F]Can[C]tai, continua[F]mente,
+      [F]lou[C]vai p’ra todo o [F]sempre;
+      [C]Meu coração trans[F][Dm]borda com [C]divinal louvor.
+      [F]Can[C]tai, continua[F]mente,
+      [F]Lou[C]vai p’ra todo o [F]sempre;
+      [C]Meu coração trans[F][Dm]borda com [C]divinal lou[F]vor.
       {eoc}
 
-      Cantai, ó peregrinos, enquanto aqui estais;
-      Cantai, a Jesus Cristo, enquanto assim passais;
-      Cantei a velha história de Deus e Seu amor;
-      O coro sempiterno responde, com fervor.
+      Can[F]tai, ó peregri[C]nos, en[F]quanto a[Dm]qui es[C]tais;
+      Can[Bb]tai, a Jesus [F]Cristo, en[G]quanto assim pas[C]sais;
+      Can[C]tei a velha his[F]tória de Deus e Seu a[A]mor;
+      O [F]coro sempiterno res[C]ponde, com fer[F]vor.
 
       {soc: Coro}
-      Cantai, continuamente,
-      louvai p’ra todo o sempre;
-      Meu coração transborda com divinal louvor.
-      Cantai, continuamente,
-      Louvai p’ra todo o sempre;
-      Meu coração transborda com divinal louvor.
+      [F]Can[C]tai, continua[F]mente,
+      [F]lou[C]vai p’ra todo o [F]sempre;
+      [C]Meu coração trans[F][Dm]borda com [C]divinal louvor.
+      [F]Can[C]tai, continua[F]mente,
+      [F]Lou[C]vai p’ra todo o [F]sempre;
+      [C]Meu coração trans[F][Dm]borda com [C]divinal lou[F]vor.
       {eoc}
 
-      Cantai, ó peregrinos, em breve estareis,
-      Cantando melhor hino, junto ao Rei dos reis,
-      Com os que foram antes, e nos esperam lá,
-      Encontraremos todos, e nada turbará.
+      Can[F]tai, ó peregri[C]nos, em [F]bre[Dm]ve esta[C]reis,
+      Can[Bb]tando melhor hi[F]no, jun[G]to ao Rei dos [C]reis,
+      Com [C]os que foram [F]antes, e nos esperam [A]lá,
+      En[F]contraremos todos, e [C]nada turba[F]rá.
 
       {soc: Coro}
-      Cantai, continuamente,
-      louvai p’ra todo o sempre;
-      Meu coração transborda com divinal louvor.
-      Cantai, continuamente,
-      Louvai p’ra todo o sempre;
-      Meu coração transborda com divinal louvor.
+      [F]Can[C]tai, continua[F]mente,
+      [F]lou[C]vai p’ra todo o [F]sempre;
+      [C]Meu coração trans[F][Dm]borda com [C]divinal louvor.
+      [F]Can[C]tai, continua[F]mente,
+      [F]Lou[C]vai p’ra todo o [F]sempre;
+      [C]Meu coração trans[F][Dm]borda com [C]divinal lou[F]vor.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

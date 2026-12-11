@@ -1,26 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 97
 titulo: Jesus Veio Aqui
 pessoas:
   - Henry Barraclough (1891- ?)
 versoes:
-  - chordpro: |-
-      Oh como é tão singular Jesus, esbelto e mui gentil;
-      No rosto traz uma rara luz, fanal do mundo vil!
+  - tom: D
+    chordpro: |-
+      [D]Oh, como é [A7]tão singu[D]lar [A7]Je-[D]sus,
+      [D/F#]Es-[G]belto [D/F#]e [Em]mui [D]gen-[A]til!
+      No [D]rosto [A7]traz uma [D]ra - [C#7]ra [F#m]luz,
+      [G]Fa - [D/A]nal [G]no [A4]mun-[A]do [D]vil!
 
-      {c: Coro}
-      Da Sua glória celestial, Veio Jesus aqui;
-      A Sua graça divinal, fe-lo ao mundo vir.
+      {soc: Coro}
+      [D]Da sua glória ce[D/F#]les - [F°]ti - [Em]al, [A7]Veio Jesus a[D]qui;
+      [D]A [A7]sua [D]graça [C#7]di - [F#m]vi[G]nal, [D/A] [G]Fê-lo [A4]ao [A]mundo [D]vir!
+      {eoc}
 
-      A Sua vida gastou aqui, perdidos prá salvar;
-      Na cruz sangrenta se deu a Si, afim de os resgatar.
+      A [D]sua [A7]vida gas[D]tou [A7]a - [D]qui,
+      [D/F#]Per - [G]di - [D/F#]dos [Em]pra [D]sal-[A]var;
+      Na [D]cruz san[A7]grenta se [D]deu [C#7] a [F#m]si,
+      [G]A [D/A]fim [G]de os [A4]res[A]ga[D]tar.
 
-      O povo com apatia viu, a prova desse amor;
-      E Sua graça jamais mediu, um mundo pecador.
+      O [D]povo, [A7]com apa[D]ti - [A7]a, [D]viu,
+      [D/F#]A - [G]pro - [D/F#]va [Em]desse [D]a - [A]mor;
+      E [D]sua [A7]graça ja[D]mais [C#7] me[F#m]diu,
+      [G]Um [D/A]mun[G]do [A4]pe[A]ca[D]dor.
 
-      No céu agora Jesus está, mas breve há de voltar;
-      E à glória os salvos transportará,
-      Onde hão de descansar
+      No [D]céu a[A7]gora Je[D]sus [A7]es - [D]tá,
+      [D/F#]Mas [G]breve [D/F#]há [Em]de [D]vol-[A]tar,
+      E à [D]glória os [A7]salvos trans[D]por - [C#7]ta[F#m]rá,
+      [G]Onde [D/A]hão [G]de [A4]des-[A]can-[D]sar.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

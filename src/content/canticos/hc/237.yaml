@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 237
 titulo: O Gozo de Estar Preparado
 versoes:
-  - chordpro: |-
-      O Noivo estamos prontos pra encontrar,
-      Eis que do céu virá.
-      Com nossas luzes vamos esperar,
-      Jesus não tardará!
+  - tom: G
+    chordpro: |-
+      O [G]Noivo estamos prontos [C]pra encon[G]trar,
+      Eis [G]que do céu vi[D]rá.
+      Com [G]nossas luzes vamos [C]espe[G]rar,
+      Je[G/D]sus não [D]tarda[G]rá!
 
       {soc: Coro}
-      Oh! que gozo preparado está,
-      Para os servos do Senhor Jesus;
-      Breve Cristo do céu voltará
-      Em gloriosa luz!
+      [G]Oh! que gozo prepa[C]rado es[G]tá,
+      [G]Para os servos do Se[C]nhor Je[D]sus;
+      [G]Breve Cristo do céu [C]volta[G]rá
+      [G/D]Em glo[D]riosa [G]luz!
       {eoc}
 
-      Coroa nós teremos lá no céu,
-      Se Cristo em nós viver;
-      Em breve Ele vem rompendo o véu,
-      O mal vem desfazer!
+      Co[G]roa nós teremos [C]lá no [G]céu,
+      Se [G]Cristo em nós vi[D]ver;
+      Em [G]breve Ele vem rom[C]pendo o [G]véu,
+      O [G/D]mal vem [D]desfa[G]zer!
 
       {soc: Coro}
-      Oh! que gozo preparado está,
-      Para os servos do Senhor Jesus;
-      Breve Cristo do céu voltará
-      Em gloriosa luz!
+      [G]Oh! que gozo prepa[C]rado es[G]tá,
+      [G]Para os servos do Se[C]nhor Je[D]sus;
+      [G]Breve Cristo do céu [C]volta[G]rá
+      [G/D]Em glo[D]riosa [G]luz!
       {eoc}
 
-      Lá em Sião nós vamos encontrar
-      Com nosso Redentor;
-      Na glória eterna vamos desfrutar
-      Do divinal amor!
+      Lá [G]em Sião nós vamos [C]encon[G]trar
+      Com [G]nosso Reden[D]tor;
+      Na [G]glória eterna vamos [C]desfru[G]tar
+      [G/D]Do divi[D]nal a[G]mor!
 
       {soc: Coro}
-      Oh! que gozo preparado está,
-      Para os servos do Senhor Jesus;
-      Breve Cristo do céu voltará
-      Em gloriosa luz!
+      [G]Oh! que gozo prepa[C]rado es[G]tá,
+      [G]Para os servos do Se[C]nhor Je[D]sus;
+      [G]Breve Cristo do céu [C]volta[G]rá
+      [G/D]Em glo[D]riosa [G]luz!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

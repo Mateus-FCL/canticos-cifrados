@@ -1,34 +1,30 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 519
 titulo: Perante o Rei
 versoes:
-  - chordpro: |-
-      Estarei perante o Rei,
-      Com os anjos cantarei,
-      No porvir, no porvir;
-      Com Jesus irei aos céus,
-      Dando sempre glória a Deus.
-      No porvir, no porvir.
+  - tom: G
+    chordpro: |-
+      [G]Estarei pe[D7]rante o [G]Rei, [G/B]Com os [C]anjos canta[G]rei,
+      No por[D7]vir, no por[G]vir;
+      Com Je[G]sus i[D7]rei aos [G]céus, [G/B]Dando [C]sempre glória a [G]Deus,
+      No por[D7]vir, no por[G]vir;
 
-      Estarei perante o Rei,
-      Com os anjos cantarei
-      Glória, glória a Cristo, o Rei!
-      Aleluia! Aleluia!
-      Estarei perante o Rei.
+      {soc: Coro}
+      Esta[G]rei pe[D7]rante o [G]Rei, com os [D7]anjos cantarei
+      Glória, glória a [C]Cristo, o [G]Rei!
+      Ale[G]luia! A[D7]le[G]luia! [C]Esta[G]rei pe[D7]rante o [G]Rei.
+      {eoc}
 
-      Novos hinos cantarei,
-      Na presença do meu Rei,
-      No porvir, no porvir;
-      Onde não há pranto e dor,
-      Só há gozo, paz e amor,
-      No porvir, no porvir.
+      Novos [G]hinos [D7]canta[G]rei, [G/B]Na pre[C]sença do meu [G]Rei,
+      No por[D7]vir, no por[G]vir;
+      Onde [G]não há [D7]pranto e [G]dor, [G/B]Só há [C]gozo, paz e a[G]mor,
+      No por[D7]vir, no por[G]vir;
 
-      Quando então eu acordar,
-      E no paraíso entrar
-      No porvir, no porvir;
-      Com os santos cantarei,
-      Na presença do meu Rei,
-      No porvir, no porvir.
+      Quando en[G]tão eu [D7]acor[G]dar, [G/B]E no pa[C]raíso en[G]trar
+      No por[D7]vir, no por[G]vir;
+      Com os [G]santos [D7]canta[G]rei, [G/B]Na pre[C]sença do meu [G]Rei,
+      No por[D7]vir, no por[G]vir;
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

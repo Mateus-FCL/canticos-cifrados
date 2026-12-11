@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 78
 titulo: Meu Forte Redentor
 versoes:
-  - chordpro: |-
-      Vagando eu em grande escuridão,
-      O Salvador me encontrou,
-      Perdido, mesmo, sem ter salvação;
-      A minh’alma Seu sangue lavou.
+  - tom: Eb
+    chordpro: |-
+      Va[Eb]gando eu em [Bb]grande escuridão,
+      O [Bb]Salvador me encon[Eb]trou,
+      Per[Eb]dido, mesmo, [Cm]sem ter salvação;
+      A mi[Bb]nh’alma Seu sangue lavou.
 
       {soc: Coro}
-      Jesus é o meu forte Redentor;
-      Ele é meu grande Salvador,
-      Que me libertou na cruz, com mui amor,
-      Cristo é meu Rei e meu Senhor.
+      Jesus é [Eb]o meu forte Reden[Fm]tor;
+      E[Bb]le é meu grande Salva[Eb]dor,
+      Que me [Eb]libertou na [C]cruz, com mui a[Fm]mor,
+      Cris[Bb]to é meu Rei e meu Se[Eb]nhor.
       {eoc}
 
-      Nos meus pecados e vil turbação,
-      A luz mostrou-me, o Senhor;
-      E fez-me ver que ali na perdição
-      Me alcançava Seu grande amor.
+      Nos [Eb]meus pecados [Bb]e vil turbação,
+      A [Bb]luz mostrou-me, o Se[Eb]nhor;
+      E [Eb]fez-me ver que [Cm]ali na perdição
+      Me alcan[Bb]çava Seu grande amor.
 
       {soc: Coro}
-      Jesus é o meu forte Redentor;
-      Ele é meu grande Salvador,
-      Que me libertou na cruz, com mui amor,
-      Cristo é meu Rei e meu Senhor.
+      Jesus é [Eb]o meu forte Reden[Fm]tor;
+      E[Bb]le é meu grande Salva[Eb]dor,
+      Que me [Eb]libertou na [C]cruz, com mui a[Fm]mor,
+      Cris[Bb]to é meu Rei e meu Se[Eb]nhor.
       {eoc}
 
-      Eu gozo desta grande salvação,
-      Meu nome já no céu está;
-      E recebi a divina! unção,
-      Que aos fiéis ainda Deus dá.
+      Eu [Eb]gozo desta [Bb]grande salvação,
+      Meu [Bb]nome já no céu es[Eb]tá;
+      E [Eb]recebi a [Cm]divina! unção,
+      Que aos [Bb]fiéis ainda Deus dá.
 
       {soc: Coro}
-      Jesus é o meu forte Redentor;
-      Ele é meu grande Salvador,
-      Que me libertou na cruz, com mui amor,
-      Cristo é meu Rei e meu Senhor.
+      Jesus é [Eb]o meu forte Reden[Fm]tor;
+      E[Bb]le é meu grande Salva[Eb]dor,
+      Que me [Eb]libertou na [C]cruz, com mui a[Fm]mor,
+      Cris[Bb]to é meu Rei e meu Se[Eb]nhor.
       {eoc}
 
-      Num dia alegre, Cristo voltará,
-      E para o céu eu subirei;
+      Num [Eb]dia alegre, [Bb]Cristo voltará,
+      E [Bb]para o céu eu subi[Eb]rei;
       Meu corpo transformado, então será,
       Qual o de Cristo Jesus. o meu Rei.
 
       {soc: Coro}
-      Jesus é o meu forte Redentor;
-      Ele é meu grande Salvador,
-      Que me libertou na cruz, com mui amor,
-      Cristo é meu Rei e meu Senhor.
+      Jesus é [Eb]o meu forte Reden[Fm]tor;
+      E[Bb]le é meu grande Salva[Eb]dor,
+      Que me [Eb]libertou na [C]cruz, com mui a[Fm]mor,
+      Cris[Bb]to é meu Rei e meu Se[Eb]nhor.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

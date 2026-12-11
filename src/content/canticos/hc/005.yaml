@@ -1,19 +1,21 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
+# Revisar: só 2 de 3 partes têm cifra
 hinario: hc
 numero: 5
 titulo: Ó Desce Fogo Santo
 versoes:
-  - chordpro: |-
-      Espírito, alma e corpo,
-      Oferto a Ti, Senhor,
-      Como hóstia verdadeira,
-      Em oblação de amor.
+  - tom: F
+    chordpro: |-
+      [F]Espírito, [Bb]alma e [F]corpo,
+      Oferto a [C]Ti, Se[F]nhor,
+      [F]Como hóstia [Bb]verdadei[F]ra,
+      Em obla[C]ção de a[F]mor.
 
       {soc: Coro}
-      Eu tudo a Deus consagro
-      Em Cristo, o vivo altar;
-      Ó desce, fogo santo,
-      Do céu vem tu selar!
+      [F]Eu tudo a [Bb]Deus con[F]sagro,
+      Em [C]Cristo, o vivo al[F]tar;
+      [F]Ó desce, [Bb]fogo [F]santo,
+      Do [C]céu vem Tu se[F]lar!
       {eoc}
 
       Sou teu, ó Jesus Cristo!
@@ -22,22 +24,11 @@ versoes:
       Pois de Ti sempre sou.
 
       {soc: Coro}
-      Eu tudo a Deus consagro
-      Em Cristo, o vivo altar;
-      Ó desce, fogo santo,
-      Do céu vem tu selar!
-      {eoc}
-
-      Espírito divino,
-      Do Pai a promissão;
-      Sedenta a alma pede,
-      A Ti, a santa unção.
-
-      {soc: Coro}
-      Eu tudo a Deus consagro
-      Em Cristo, o vivo altar;
-      Ó desce, fogo santo,
-      Do céu vem tu selar!
+      [F]Eu tudo a [Bb]Deus con[F]sagro,
+      Em [C]Cristo, o vivo al[F]tar;
+      [F]Ó desce, [Bb]fogo [F]santo,
+      Do [C]céu vem Tu se[F]lar!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,63 +1,65 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 201
 titulo: A Decisão
 versoes:
-  - chordpro: |-
-      Oh! Dia alegre! Eu abracei
-      Jesus, e nEle salvação!
-      O gozo deste coração
-      Eu mais e mais publicarei.
+  - tom: G
+    chordpro: |-
+      Oh! [G]Dia alegre! Eu abracei
+      Je[D]sus, e [C]nEle [D]salva[G]ção!
+      O [G]gozo deste coração
+      Eu [D]mais e [C]mais pu[D]blica[G]rei.
 
       {soc: Coro}
-      Dia feliz! Dia feliz!
-      Quando em Jesus me satisfiz!
-      Jesus me ensina a vigiar.
-      E confiante nEle, orar,
-      Dia feliz! Dia feliz!
-      Quando em Jesus me satisfiz!
+      [G]Dia feliz! Dia feliz!
+      Quan[D]do em Je[C]sus me [D]satis[G]fiz!
+      Je[G]sus me ensina a [C]vi[G]giar.
+      E [G]confiante nE[C]le, o[G]rar,
+      [G]Dia feliz! Dia feliz!
+      Quan[D]do em Je[C]sus me [D]satis[G]fiz!
       {eoc}
 
-      Completa a grande transação,
-      Jesus é meu, eu do Senhor!
-      Chamou-me a voz do Seu amor;
-      Cedi à imensa atração.
+      Comple[G]ta a grande transação,
+      Je[D]sus é [C]meu, eu [D]do Se[G]nhor!
+      Cha[G]mou-me a voz do Seu amor;
+      Ce[D]di à i[C]mensa [D]atra[G]ção.
 
       {soc: Coro}
-      Dia feliz! Dia feliz!
-      Quando em Jesus me satisfiz!
-      Jesus me ensina a vigiar.
-      E confiante nEle, orar,
-      Dia feliz! Dia feliz!
-      Quando em Jesus me satisfiz!
+      [G]Dia feliz! Dia feliz!
+      Quan[D]do em Je[C]sus me [D]satis[G]fiz!
+      Je[G]sus me ensina a [C]vi[G]giar.
+      E [G]confiante nE[C]le, o[G]rar,
+      [G]Dia feliz! Dia feliz!
+      Quan[D]do em Je[C]sus me [D]satis[G]fiz!
       {eoc}
 
-      Descansa, ó alma! O Salvador
-      E teu sustento, o pão dos céus;
-      E quem possui o eterno Deus,
-      Resiste a todo o tentador.
+      Des[G]cansa, ó alma! O Salvador
+      E [D]teu sus[C]tento, o [D]pão dos [G]céus;
+      E [G]quem possui o eterno Deus,
+      Re[D]siste a [C]todo o [D]tenta[G]dor.
 
       {soc: Coro}
-      Dia feliz! Dia feliz!
-      Quando em Jesus me satisfiz!
-      Jesus me ensina a vigiar.
-      E confiante nEle, orar,
-      Dia feliz! Dia feliz!
-      Quando em Jesus me satisfiz!
+      [G]Dia feliz! Dia feliz!
+      Quan[D]do em Je[C]sus me [D]satis[G]fiz!
+      Je[G]sus me ensina a [C]vi[G]giar.
+      E [G]confiante nE[C]le, o[G]rar,
+      [G]Dia feliz! Dia feliz!
+      Quan[D]do em Je[C]sus me [D]satis[G]fiz!
       {eoc}
 
-      Meu sacro voto, excelso Deus,
-      De dia em dia afirmarei!
-      E além da morte exultarei,
-      Teu filho e súdito dos céus.
+      Meu [G]sacro voto, excelso Deus,
+      De [D]dia em [C]dia a[D]firma[G]rei!
+      E a[G]lém da morte exultarei,
+      Teu [D]filho e [C]súdi[D]to dos [G]céus.
 
       {soc: Coro}
-      Dia feliz! Dia feliz!
-      Quando em Jesus me satisfiz!
-      Jesus me ensina a vigiar.
-      E confiante nEle, orar,
-      Dia feliz! Dia feliz!
-      Quando em Jesus me satisfiz!
+      [G]Dia feliz! Dia feliz!
+      Quan[D]do em Je[C]sus me [D]satis[G]fiz!
+      Je[G]sus me ensina a [C]vi[G]giar.
+      E [G]confiante nE[C]le, o[G]rar,
+      [G]Dia feliz! Dia feliz!
+      Quan[D]do em Je[C]sus me [D]satis[G]fiz!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

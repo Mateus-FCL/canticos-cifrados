@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 237
 titulo: Tão Perto
@@ -6,29 +6,28 @@ pessoas:
   - Robert Lowry (1826-1899)
   - Fanny J.Crosby (1820-1915)
 versoes:
-  - chordpro: |-
-      Tão perto do reino mas sem salvação,
-      Tão perto porém sem Jesus, sem perdão!
-      Deixai os pecados e o vosso temor
-      Chegai-vos agora a Jesus, Salvador!
+  - tom: D
+    chordpro: |-
+      [D]Tão perto do reino, mas [A7]sem [G/B]sal - [A/C#]va - [D]ção!
+      [D/F#]Tão [G]perto, porém sem Je[D/A]sus, sem per[A]dão!
+      [D]Deixai os pecados e o [C/E]vosso [D/F#]te - [G]mor!
+      [A/G]Che - [D/F#]gai-vos a[G]gora a Je[G/A]sus, Salva[D]dor!
 
-      Oh! vinde a Jesus, chegai-vos,
-      Chegai-vos ao bom Salvador
+      {soc: Coro}
+      [A7]Oh! [A/C#]vinde a Je[D]sus!
+      [D/F#]Che[G]gai-[D]vos, [D/F#]Che[G]gai-[D]vos
+      Ao [A7]bom Salva[D]dor!
+      {eoc}
 
-      Tão perto que ouvis os remidos cantar,
-      Da graça de Cristo que os veio salvar!
-      E ainda quereis no pecado viver,
-      Enquanto o perdão Deus vos quer conceder?
+      [D]Tão perto que ouvis os re[A7]mi - [G/B]dos [A/C#]can - [D]tar
+      [D/F#]Da [G]graça de Cristo que os [D/A]veio sal[A]var!
+      [D]E ainda quereis no pe[C/E]cado [D/F#]vi - [G]ver,
+      [A/G]En - [D/F#]quanto o per[G]dão Deus vos [G/A]quer conce[D]der?
 
-      Oh! vinde a Jesus, chegai-vos,
-      Chegai-vos ao bom Salvador
-
-      Morrer sem ser salvo, sem paz, sem Jesus,
-      Perdidos pra sempre em tormentos, sem Luz!
-      Oh! considerai ao convite atendei
-      E sem mais demora a Jesus vos rendei!
-
-      Oh! vinde a Jesus, chegai-vos,
-      Chegai-vos ao bom Salvador
+      [D]Morrer sem ser salvo, sem [A7]paz, [G/B]sem [A/C#]Je - [D]sus,
+      [D/F#]Per - [G]didos pra sempre, em tor[D/A]mentos, sem [A]luz!
+      [D]Oh! considerai! Ao con[C/E]vite [D/F#]a - ten - [G]dei,
+      [A/G]E [D/F#]sem mais de[G]mora a Je[G/A]sus vos ren[D]der!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,34 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 505
 titulo: Jerusalém
 versoes:
-  - chordpro: |-
-      Jerusalém excelsa,
-      Gloriamo-nos em ti,
-      Afável esperança
-      De todo crente aqui.
-      Radiante é tua porta,
-      Que ao longe já se vê,
-      Por onde tem entrada
-      O que no Cristo crê.
+  - tom: C
+    chordpro: |-
+      [C]Jerusa[F]lém ex[G]cel-[C]sa, gloriamo-[E7]nos em [F]ti,
+      [C]A[E7]fável [Am]esperan - [G/B]ça de [C]todo [D7]crente a[G4]qui.[G]
+      [F]Radi[Am]ante é [E7]tu - [Am]a [G]por - [C]ta, que ao [Am]longe [D7]já [G]se [G/F]vê,
+      [C/E]Por [E7]onde tem [Am]entra - [F6]da o [C/G]que no [G]Cristo [C]crê.
 
-      A cruz e sua glória
-      E o grande Redentor
-      Em ti são exaltados
-      Em cantos de louvor.
-      Que gozo tu me inspiras,
-      Eterna habitação,
-      Pois sei que em ti se finda
-      A peregrinação!
+      [C]A [F]cruz e [G]sua [C]gló - ria e o grande [E7]Reden[F]tor
+      [C]Em [E7]ti são [Am]exalta - [G/B]dos em [C]cantos [D7]de lou[G4]vor.[G]
+      [F]Que [Am]gozo [E7]tu me [Am]inspi - ras, e[G]terna [C]habi - [Am]ta - [D7]ção,[G] [G/F]
+      [C/E]Pois [E7]sei que em [Am]ti se [F6]fin - [C/G]da a pere[G]grina[C]ção!
 
-      Ó doce lar amado,
-      Descanso meu serás,
-      Quando eu tiver herdado
-      Teu bem e tua paz.
-      Ó coração, que gemes
-      Na dor que te desfaz,
-      Com Deus, que te redime,
-      Feliz, então, serás.
+      [C]Ó [F]doce [G]lar [C]ama-do, des[E7]canso [F]meu serás,
+      [C]Quando [E7]eu ti[Am]ver [G/B]herda - [C]do teu [D7]bem e [G4]tua [G]paz.
+      [F]Ó [Am]cora[E7]ção que [Am]ge - mes, na [G]dor que [C]te [Am]des-[D7]faz,[G] [G/F]
+      [C/E]Com [E7]Deus, que [Am]te re[F6]di - [C/G]me, feliz, en[G]tão, se[C]rás.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

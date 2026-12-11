@@ -1,30 +1,26 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 542
 titulo: Jesus e as Crianças
 versoes:
-  - chordpro: |-
-      Cristo tem amor por mim,
-      Com certeza creio assim;
-      Por amor de mim morreu,
-      Vivo está por mim no céu.
+  - tom: D
+    chordpro: |-
+      [D]Cristo tem a[A7]mor por [D]mim, [G]Com certeza [D4]creio as[D]sim;
+      [D]Por amor de [A7]mim mor[D]reu, [G]Vivo es[D]tá por [A7]mim no [D]céu.
 
-      Sim, Jesus me tem amor,
-      Pois se fez meu Salvador;
-      Hoje ainda tem prazer
-      De crianças receber.
+      {soc: Coro}
+      [D]Ama os me[G]ninos, [D]ama as me[A7]ninas,
+      [D]Ama os me[G]ninos, Je[D]sus, o [A7]Salva[D]dor.
+      {eoc}
 
-      Pra gozar seu rico amor,
-      Hei de amar meu Salvador,
-      E desejo anunciar
-      Seu amor tão singular.
+      [D]Sim, Jesus me [A7]tem a[D]mor, [G]Pois se fez meu [D4]Salva[D]dor.
+      [D]Hoje ainda [A7]tem pra[D]zer, [G]De cri[D]anças [A7]rece[D]ber.
 
-      Meu Senhor Jesus está
-      Ao meu lado e levará,
-      Afinal, ao céu de luz,
-      Os que resgatou na cruz.
+      [D]Pra gozar seu [A7]rico a[D]mor, [G]Hei de amar meu [D4]Salva[D]dor,
+      [D]E desejo a[A7]nunci[D]ar, [G]Seu a[D]mor tão [A7]singu[D]lar.
 
-      Ama os meninos, ama as meninas,
-      Ama os meninos, Jesus, o Salvador. ( bis )
+      [D]Meu Senhor Je[A7]sus es[D]tá, [G]Ao meu lado e [D4]leva[D]rá,
+      [D]Afinal, ao [A7]céu de [D]luz, [G]Os que [D]resga[A7]tou na [D]cruz.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

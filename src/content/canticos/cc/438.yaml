@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 438
 titulo: Disse Jesus
@@ -6,26 +6,44 @@ pessoas:
   - Horation R.Palmer (1834-1907)
   - Manuel A.de Souza (1886-1962)
 versoes:
-  - chordpro: |-
-      Disse Jesus: "Ide por todo o mundo e pregai o Eterno Dom"
-      Da salvação que com amor profundo dá o Deus gracioso e bom.
-      Tendo na cruz a afirmação do amor, proclamai o dom do Redentor
-      Oh! conquistai almas perdidas buscai, o pecador enfermo quase moribundo
+  - tom: G
+    chordpro: |-
+      [G]Disse Je[C/D]sus: Ide por [G]todo o mundo
+      [G]E pre[D/F#]gai o e[Em]ter - [A7]no [D7]dom
+      [Am]Da salvação que com amor pro[Am/C]fundo
+      [D4]Dá o Deus gra[D]cioso e [D7/9-]bom; [G]
+      [G]Tendo na [Bm/F#]cruz a afirma[Em]ção do amor,
+      [Am7]Proclamai o [C]dom do Reden[B7/4]tor. [B7]
+      [G]Oh! conquis[D]tai almas per[Em]didas, bus[B7]cai
+      O pe[C]cador en[C#°]fermo, [G/D]quase mori[D7/9-]bun - [G]do!
 
-      {c: Coro}
-      Vamos irmãos levar essa Luz ao mundo inteiro,
-      Vamos irmãos contar que esse Dom é verdadeiro!
-      Vamos irmãos pregar mui confiados no Cordeiro,
-      Que na cruz já fez a nossa redenção!
+      {soc: Coro}
+      [G]Vamos, irmãos,
+      Levar essa luz ao mundo in[D4]tei-[D]ro!
+      [D]Vamos, irmãos,
+      Contar que esse dom é verda[G4]dei-[G]ro!
+      [G]Vamos, ir[D]mãos,
+      pregar [Bm/F#]mui confi[Em]ados no Cor[Bm]deiro
+      [C]Que na [C#°]cruz já [G/D]fez a nossa [D4]reden[D]ção! [G]
+      {eoc}
 
-      Todos unidos neste grande intento proclamemos salvação!
-      Sem recuar, sempre mostrando alento, sim cumpramos a missão.
-      Que o Salvador, Cristo Jesus nos deu, Ele está também no posto Seu.
-      Diz-nos o Rei: Sempre convosco estarei, vamos irmãos por Cristo neste pensamento
+      [G]Todos u[C/D]nidos neste [G]grande intento
+      [G]Procla[D/F#]memos [Em]sal - [A7]va - [D7]ção!
+      [Am]Sem recuar, sempre mostrando a[Am/C]lento,
+      [D4]Sim, cum[D]pramos a mis[D7/9-]são [G]
+      [G]Que o Salva[Bm/F#]dor, Cristo Je[Em]sus nos deu!
+      [Am7]Ele está tam[C]bém no posto [B7/4]seu. [B7]
+      [G]Diz-nos o [D]Rei: “Sempre con[Em]vosco esta[B7]rei.”
+      Vamos, ir[C]mãos, por [C#°]Cristo [G/D]neste pensa[D7/9-]men - [G]to!
 
-      Firmes levemos a mensagem santa do evangelho de Jesus!
-      Esta mensagem divinal que encanta e que o pecador conduz.
-      Cheia de bençãos do glorioso Deus, que descobre os escolhidos Seus.
-      Cheios de amor, traz-nos do céu o fragor da compaixão de Deus e dá-nos graça tanta!
+      [G]Firmes, le[C/D]vemos a men[G]sagem santa
+      [G]Do e[D/F#]vange[Em]lho de [A7]Je - [D7]sus!
+      [Am]Esta mensagem divinal que en[Am/C]canta
+      [D4]E que o pe[D]cador con[D7/9-]duz; [G]
+      [G]Cheia de [Bm/F#]bênçãos do glo[Em]rioso Deus,
+      [Am7]Que descobre os [C]escolhidos [B7/4]seus, [B7]
+      [G]Cheia de a[D]mor, traz-nos do [Em]céu o fra[B7]gor
+      Da compai[C]xão de [C#°]Deus e [G/D]dá-nos graça [D7/9-]tan - [G]ta!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

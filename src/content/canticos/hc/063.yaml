@@ -1,61 +1,63 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 63
 titulo: Acordai, Acordai
 versoes:
-  - chordpro: |-
-      Eis marchamos para aquele bom país,
-      Onde o crente (sim, é Cristo quem o diz),
-      Com seu Salvador pra sempre ali feliz,
-      Vai com Ele descansar.
-      Trabalhemos, pois, com zelo e com vigor,
-      Constrangidos pelo Seu imenso amor;
-      Trabalhemos pelo nosso Salvador:
-      Eis que a vida vai findar!
+  - tom: Ab
+    chordpro: |-
+      Eis mar[Ab]chamos para a[Bbm]quele bom país,
+      Onde o [Eb]crente (sim, é [Ab]Cristo quem o diz),
+      Com seu [Ab]Salvador pra [Bbm]sempre ali feliz,
+      Vai com E[Eb]le descan[Ab]sar.
+      Traba[Ab]lhemos, pois, com [Bbm]zelo e com vigor,
+      Constran[Eb]gidos pelo [Ab]Seu imenso amor;
+      Traba[Ab]lhemos pelo [Bbm]nosso Salvador:
+      Eis que a [Eb]vida vai fin[Ab]dar!
 
       {soc: Coro}
-      Acordai! Acordai! Despertai! Despertai!
-      E cantai! Sim, cantai! O Senhor não tardará.
-      Eis marchamos para aquele bom país,
-      Onde o crente (sim, é Cristo quem o diz),
-      Com seu Salvador, p’ra sempre ali feliz,
-      Vai com Ele descansar.
+      Acor[Ab]dai! Acordai! Desper[Eb]tai! Desper[Ab]tai!
+      E can[Ab]tai! Sim, cantai! O Se[Bb]nhor não tarda[Eb]rá.
+      Eis mar[Ab]chamos para a[Bbm]quele bom país,
+      Onde o [Eb]crente (sim, é [Ab]Cristo quem o diz),
+      Com seu [Ab]Salvador, p’ra [Bbm]sempre ali feliz,
+      Vai com [Eb]Ele descan[Ab]sar.
       {eoc}
 
-      Eis conosco nosso insigne Capitão,
-      Que nos assegura eterna salvação!
-      Eis da santa fé, o invicto pavilhão!
-      Vamos, vamos trabalhar!
-      Eis avante! Nada temos que temer;
-      Por Jesus, havemos sempre de vencer,
-      Trabalhemos, pois até o amanhecer,
-      E o trabalho aqui findar!
+      Eis co[Ab]nosco nosso [Bbm]insigne Capitão,
+      Que nos [Eb]assegura e[Ab]terna salvação!
+      Eis da [Ab]santa fé, o [Bbm]invicto pavilhão!
+      Vamos, [Eb]vamos traba[Ab]lhar!
+      Eis a[Ab]vante! Na[Bbm]da temos que temer;
+      Por Je[Eb]sus, havemos [Ab]sempre de vencer,
+      Traba[Ab]lhemos, pois [Bbm]até o amanhecer,
+      E o tra[Eb]balho aqui fin[Ab]dar!
 
       {soc: Coro}
-      Acordai! Acordai! Despertai! Despertai!
-      E cantai! Sim, cantai! O Senhor não tardará.
-      Eis marchamos para aquele bom país,
-      Onde o crente (sim, é Cristo quem o diz),
-      Com seu Salvador, p’ra sempre ali feliz,
-      Vai com Ele descansar.
+      Acor[Ab]dai! Acordai! Desper[Eb]tai! Desper[Ab]tai!
+      E can[Ab]tai! Sim, cantai! O Se[Bb]nhor não tarda[Eb]rá.
+      Eis mar[Ab]chamos para a[Bbm]quele bom país,
+      Onde o [Eb]crente (sim, é [Ab]Cristo quem o diz),
+      Com seu [Ab]Salvador, p’ra [Bbm]sempre ali feliz,
+      Vai com [Eb]Ele descan[Ab]sar.
       {eoc}
 
-      Revestidos da couraça de Jesus,
-      Como servos Seus e filhos, sim, da luz,
-      Gloriando-nos em Cristo e Sua cruz!
-      Vamos, vamos, trabalhar!
-      Os perdidos, vamos com amor buscar,
-      Aos desesperados, vamos declarar
-      Que Jesus ‘stá pronto todos a salvar!
-      Ó sim, vamos trabalhar!
+      Reves[Ab]tidos da cou[Bbm]raça de Jesus,
+      Como [Eb]servos Seus e [Ab]filhos, sim, da luz,
+      Glo[Ab]riando-nos em [Bbm]Cristo e Sua cruz!
+      Vamos, [Eb]vamos, traba[Ab]lhar!
+      Os per[Ab]didos, vamos [Bbm]com amor buscar,
+      Aos de[Eb]sesperados, [Ab]vamos declarar
+      Que Je[Ab]sus ‘stá pron[Bbm]to todos a salvar!
+      Ó sim, [Eb]vamos traba[Ab]lhar!
 
       {soc: Coro}
-      Acordai! Acordai! Despertai! Despertai!
-      E cantai! Sim, cantai! O Senhor não tardará.
-      Eis marchamos para aquele bom país,
-      Onde o crente (sim, é Cristo quem o diz),
-      Com seu Salvador, p’ra sempre ali feliz,
-      Vai com Ele descansar.
+      Acor[Ab]dai! Acordai! Desper[Eb]tai! Desper[Ab]tai!
+      E can[Ab]tai! Sim, cantai! O Se[Bb]nhor não tarda[Eb]rá.
+      Eis mar[Ab]chamos para a[Bbm]quele bom país,
+      Onde o [Eb]crente (sim, é [Ab]Cristo quem o diz),
+      Com seu [Ab]Salvador, p’ra [Bbm]sempre ali feliz,
+      Vai com [Eb]Ele descan[Ab]sar.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

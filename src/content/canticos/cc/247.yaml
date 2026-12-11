@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 247
 titulo: Vem Filho Perdido
@@ -6,29 +6,32 @@ pessoas:
   - William H.Doane (1832-1915)
   - Ellen H.Gates (1835-1907)
 versoes:
-  - chordpro: |-
-      Vem filho perdido, ó pródigo vem.
-      Ruína te espera nas trevas de além.
-      Tu de medo tremendo, e de fome gemendo.
+  - tom: D
+    chordpro: |-
+      [D]Vem, filho perdido, [D/F#]ó [G]pró-[D]digo [A]vem!
+      Ru[D]ína te espera [D/F#]nas [G]tre-[D]vas a[A]lém:
+      Tu, de [A/G]medo tre[D/F#]mendo,
+      E de [A/E]fome ge[D]men[D/F#]do.
 
-      Ó filho perdido, vem pródigo vem! Vem, vem, pródigo vem!
+      {soc: Coro}
+      [G]Ó filho per[D/A]dido, [A]Vem, pródigo, [D]vem! [D/F#]
+      [G]Vem! [D]Vem! [A7]pródigo, [D]vem!
+      {eoc}
 
-      Vem filho perdido, ó pródigo vem.
-      Teu pai te convida, querendo-te bem.
-      Vestes há para ornar-te, ricos dons, vem fartar-te.
+      [D]Vem, filho perdido, [D/F#]ó [G]pró-[D]digo [A]vem!
+      Teu [D]Pai te convida, [D/F#]que-[G]ren[D]do-te [A]bem!
+      Vestes [A/G]há para or[D/F#]nar-te,
+      Ricos [A/E]dons, vem far[D]tar-[D/F#]te.
 
-      Ó filho perdido, vem pródigo vem! Vem, vem, pródigo vem!
+      [D]Vem, filho perdido, [D/F#]sim, [G]volta [D]a Je[A]sus!
+      Bon[D]dade infinita se [D/F#]a - [G]vis - [D]ta na [A]cruz.
+      Em mi[A/G]séria va[D/F#]gando,
+      Tuas [A/E]culpas cho[D]ran[D/F#]do!
 
-      Vem filho perdido, sim volta a Jesus.
-      Bondade infinita se avista na cruz.
-      Em miséria vagando, tuas culpas chorando.
-
-      Ó filho perdido, vem pródigo vem! Vem, vem, pródigo vem!
-
-      Ó pródigo escuta as vozes de amor.
-      Oh! rompe as ciladas do vil tentador.
-      Pois em csa há bastante, e tu andas errante?.
-
-      Ó filho perdido, vem pródigo vem! Vem, vem, pródigo vem!
+      Ó [D]pródigo, escuta [D/F#]as [G]vo-[D]zes de a[A]mor!
+      Oh! [D]rompe as ciladas [D/F#]do [G]vil [D]tenta[A]dor!
+      Pois em [A/G]casa há bas[D/F#]tante,
+      E tu [A/E]andas er[D]ran[D/F#]te?
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

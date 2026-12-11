@@ -1,40 +1,42 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 113
 titulo: O Celeste Diretor
 versoes:
-  - chordpro: |-
-      Dia a dia vem guiar-me
-      Meu Jesus e meu Senhor!
-      Não sou meu, pois me compraste
-      Com Teu sangue redentor;
-      Quero a Ti viver unido,
-      Pela vida até ao fim;
-      Que se torne assim verdade,
-      “Não mais eu, mas Cristo em mim”.
-      Que se torne assim verdade.
-      “Não mais eu, mas Cristo em mim”.
+  - tom: Ab
+    chordpro: |-
+      Dia a [Ab]dia vem guiar-me
+      Meu Je[Eb]sus e meu Se[Ab]nhor!
+      Não sou [Db]meu, pois me com[Eb]praste
+      Com Teu [Bb]sangue reden[Eb]tor;
+      Quero a [Ab]Ti viver unido,
+      Pe[Ab]la vida até ao [Eb]fim;
+      Que se [Ab]torne assim ver[Db]dade,
+      “Não mais [Eb]eu, mas Cristo em [Ab]mim”.
+      Que se [Ab]torne assim ver[Db]dade.
+      “Não mais [Eb]eu, mas Cristo em [Ab]mim”.
 
-      Cada instante vem guiar-me.
-      O celeste Diretor!
-      Já fizeste em mim morada,
-      Tu és meu Dominador;
-      ó transforma minha vida;
-      Seja meu o Teu querer;
-      Quero andar, passo por passo,
-      Confiando em Teu poder.
-      Quero andar, passo por passo,
-      Confiando em Teu poder.
+      Cada ins[Ab]tante vem guiar-me.
+      O ce[Eb]leste Dire[Ab]tor!
+      Já fi[Db]zeste em mim mo[Eb]rada,
+      Tu és [Bb]meu Domina[Eb]dor;
+      ó trans[Ab]forma minha vida;
+      Seja [Ab]meu o Teu que[Eb]rer;
+      Quero an[Ab]dar, passo por [Db]passo,
+      Con[Eb]fiando em Teu po[Ab]der.
+      Quero an[Ab]dar, passo por [Db]passo,
+      Con[Eb]fiando em Teu po[Ab]der.
 
       Se maior intimidade
       Para mim possível for;
-      Quero mais ser atraído
-      A Ti, meigo Salvador!
-      Ah! Que fique em Ti morando
-      Meu secreto pavilhão,
-      Escondido, inteiramente,
-      Em Ti, minha salvação,
-      Escondido, inteiramente,
-      Em Ti, minha salvação.
+      Quero [Db]mais ser a[Eb]traído
+      A Ti, [Bb]meigo Salva[Eb]dor!
+      Ah! Que [Ab]fique em Ti morando
+      Meu se[Ab]creto pavi[Eb]lhão,
+      Escon[Ab]dido, inteira[Db]mente,
+      Em Ti, [Eb]minha salva[Ab]ção,
+      Escon[Ab]dido, inteira[Db]mente,
+      Em Ti, [Eb]minha salva[Ab]ção.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

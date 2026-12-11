@@ -1,22 +1,23 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
+# Revisar: só 2 de 3 partes têm cifra
 hinario: hc
 numero: 15
 titulo: Conversão
 pessoas:
   - D.I.W Dr Isaac Watts
 versoes:
-  - chordpro: |-
-      Oh! quão cego andei e perdido vaguei,
-      Longe, longe do meu Salvador!
-      Mas do céu Ele desceu, e Seu sangue verteu
-      Pra salvar um tão pobre pecador.
+  - tom: E
+    chordpro: |-
+      [E]Oh! quão cego an[A]dei [E]e perdido va[B]guei,
+      [E]Longe, longe do [F#m]meu Salva[B]dor!
+      Mas do [E]céu Ele des[A]ceu, [E]e Seu sangue ver[B]teu
+      [E]Pra salvar um tão [B]pobre peca[E]dor.
 
       {soc: Coro}
-      Foi na cruz, foi na cruz,
-      onde um dia eu vi
-      Meu pecado castigado em Jesus;
-      Foi ali, pela fé, que os olhos abri,
-      E agora me alegro em Sua luz
+      Foi na [E]cruz, foi na [A]cruz, onde [E]um dia eu [B]vi
+      Meu pe[E]cado casti[F#m]gado em Je[B]sus;
+      Foi a[E]li, pela [A]fé, que os [E]olhos a[B]bri,
+      E a[E]gora me a[B]legro em Sua [E]luz.
       {eoc}
 
       Eu ouvia falar dessa graça sem par,
@@ -25,37 +26,11 @@ versoes:
       Ao Senhor, que por mim morreu na cruz.
 
       {soc: Coro}
-      Foi na cruz, foi na cruz,
-      onde um dia eu vi
-      Meu pecado castigado em Jesus;
-      Foi ali, pela fé, que os olhos abri,
-      E agora me alegro em Sua luz
-      {eoc}
-
-      Mas um dia senti meu pecado, e vi
-      Sobre mim a espada da lei;
-      Apressado fugi, em Jesus me escondi,
-      E abrigo seguro nEle achei.
-
-      {soc: Coro}
-      Foi na cruz, foi na cruz,
-      onde um dia eu vi
-      Meu pecado castigado em Jesus;
-      Foi ali, pela fé, que os olhos abri,
-      E agora me alegro em Sua luz
-      {eoc}
-
-      Quão ditoso, então, este meu coração,
-      Conhecendo o excelso amor
-      Que levou meu Jesus a sofrer lá na cruz;
-      P'ra salvar a um tão pobre pecador.
-
-      {soc: Coro}
-      Foi na cruz, foi na cruz,
-      onde um dia eu vi
-      Meu pecado castigado em Jesus;
-      Foi ali, pela fé, que os olhos abri,
-      E agora me alegro em Sua luz
+      Foi na [E]cruz, foi na [A]cruz, onde [E]um dia eu [B]vi
+      Meu pe[E]cado casti[F#m]gado em Je[B]sus;
+      Foi a[E]li, pela [A]fé, que os [E]olhos a[B]bri,
+      E a[E]gora me a[B]legro em Sua [E]luz.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

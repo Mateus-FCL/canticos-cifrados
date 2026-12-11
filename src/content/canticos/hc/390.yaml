@@ -1,38 +1,40 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 390
 titulo: Um Coração Bondoso
 versoes:
-  - chordpro: |-
-      Um coração, bondoso sim, custa dor, obter;
-      Ser manso, amoroso e santo em todo o ser;
-      Manando nova vida ao coração - dá luz.
-      E toda a minha lida será só em Jesus.
+  - tom: D
+    chordpro: |-
+      Um [D]coração, bondoso sim, [G]custa dor, ob[D]ter;
+      Ser [A]manso, amoroso e santo em todo o [D]ser;
+      Ma[D]nando nova vida ao [G]coração - dá luz.
+      E [D]toda a minha [A]lida será só em Je[D]sus.
 
-      Quem quer seguir os pessos
-      de nosso pai Abraão,
-      No coração, os laços, então, se quebrarão;
-      Isaque é oferecido em cima do altar;
-      Jacó, com gran gemido, Raquel vai enterrar.
+      Quem [D]quer seguir os pessos
+      de [G]nosso pai A[D]braão,
+      No [A]coração, os laços, então, se quebra[D]rão;
+      I[D]saque é oferecido em [G]cima do altar;
+      Ja[D]có, com gran ge[A]mido, Raquel vai enter[D]rar.
 
-      Se grande é o sacrifício - Isaque no altar,
-      Se torna em beneficio pra quem o ofertar,
-      Pois tem profunda calma e paz celestial,
-      Também de Deus alcança, aprovação real.
+      Se [D]grande é o sacrifí[G]cio - Isaque no al[D]tar,
+      Se [A]torna em beneficio pra quem o ofer[D]tar,
+      Pois [D]tem profunda calma e [G]paz celestial,
+      Tam[D]bém de Deus al[A]cança, aprovação [D]real.
 
-      Na cova, Jeremias, lamenta grande dor,
-      Na escuridão não via o bom Consolador;
-      Sim, grandes amarguras se tornam em prazer,
-      Vêm anjos das alturas “O sonhador” a ver.
+      Na [D]cova, Jeremias, la[G]menta grande [D]dor,
+      Na es[A]curidão não via o bom Consola[D]dor;
+      Sim, [D]grandes amarguras se [G]tornam em prazer,
+      Vêm [D]anjos das al[A]turas “O sonhador” a [D]ver.
 
-      Arão foi castigado por sua rebelião,
-      E, triste, humilhado, aceita exortação;
-      Consagra tua vida pra Deus melhor honrar;
-      Assim em dor e lida, precisas te guardar.
+      A[D]rão foi castigado por [G]sua rebe[D]lião,
+      E, [A]triste, humilhado, aceita exorta[D]ção;
+      Con[D]sagra tua vida pra [G]Deus melhor honrar;
+      As[D]sim em dor e li[A]da, precisas te guar[D]dar.
 
-      Acima nuvens densas o sol sempre a brilhar;
-      Promessas mais imensas não podem a ti falhar.
-      Põe plena confiança em quem não pode errar,
-      Jesus, já sem tardança vem tua dor sarar.
+      A[D]cima nuvens densas o [G]sol sempre a bri[D]lhar;
+      Pro[A]messas mais imensas não podem a ti fa[D]lhar.
+      Põe [D]plena confiança em [G]quem não pode errar,
+      Je[D]sus, já sem tar[A]dança vem tua dor sa[D]rar.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

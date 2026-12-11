@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 81
 titulo: Amigo Incomparável
@@ -6,31 +6,34 @@ pessoas:
   - George C.Hugg (1848-1907 )
   - Johson Oatman Jr (1856-1926)
 versoes:
-  - chordpro: |-
-      Nenhum amigo há igual a Cristo!
-      Não nenhum, não nenhum!
-      Outro não há que minha alma salve!
-      Não nenhum, não nenhum!
+  - tom: F
+    chordpro: |-
+      [F]Nenhum [F7]amigo há [Bb]igual a [F]Cristo!
+      [Dm]Não, nen[C7]hum! Não nen[F]hum!
+      [F]Outro não [F7]há que minha [Bb]alma [F]salve!
+      [Dm]Não, nen[C7]hum! Não, nen[F]hum!
 
-      {c: Coro}
-      Cristo sabe das nossas lutas,
-      Guiará até o fim chegar
-      Nenhum amigo há igual a Cristo,
-      Não nenhum, não nenhum!
+      {soc: Coro}
+      [F]Cristo [Am]sabe das [Dm]nossas [C7]lu - [F]tas;
+      [F]Guia[Am]rá até o [Dm]fim [G/B]che - [C7]gar;
+      [F]Nenhum [F7]amigo há [Bb]igual a [F]Cristo,
+      [Dm]Não, nen[C7]hum! Não, nen[F]hum!
+      {eoc}
 
-      Nenhum momento Ele me abandona!
-      Não nenhum não nenhum
-      Não há desgosto que não suavize
-      Não nenhum não nenhum
+      [F]Nenhum mo[F7]mento Ele me [Bb]abando[F]na!
+      [Dm]Não, nen[C7]hum! Não nen[F]hum!
+      [F]Não há des[F7]gosto que não [Bb]suavi[F]ze!
+      [Dm]Não, nen[C7]hum! Não nen[F]hum!
 
-      Nenhum amigo há tão nobre e santo!
-      Não nenhum, não nenhum!
-      Também não há tão humilde e manso!
-      Não nenhum, não nenhum!
+      [F]Nenhum a[F7]migo há tão [Bb]nobre e [F]santo!
+      [Dm]Não, nen[C7]hum! Não nen[F]hum!
+      [F]Também não [F7]há tão hu[Bb]milde e [F]manso!
+      [Dm]Não, nen[C7]hum! Não nen[F]hum!
 
-      Crente nenhum é desamparado!
-      Não nenhum, não nenhum!
-      Nenhum ansioso há que é rejeitado!
-      Não nenhum, não nenhum!
+      [F]Crente nen[F7]hum é desam[Bb]para[F]do!
+      [Dm]Não, nen[C7]hum! Não nen[F]hum!
+      [F]Nenhum an[F7]sioso há que é [Bb]rejei[F]tado!
+      [Dm]Não, nen[C7]hum! Não nen[F]hum!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

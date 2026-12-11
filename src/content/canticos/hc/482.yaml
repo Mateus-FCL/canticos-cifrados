@@ -1,37 +1,39 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 482
 titulo: Comunhão
 versoes:
-  - chordpro: |-
-      Bendito Jesus, nós chamamos por Ti,
-      Cercamos Tua mesa, Senhor;
-      Por Teu Paracleto nos preside aqui;
-      Vem encher-nos de santo fervor.
+  - tom: C
+    chordpro: |-
+      Ben[C]dito Jesus, nós cha[F]mamos por [C]Ti,
+      Cer[C]camos Tua mesa, Se[G]nhor;
+      Por [C]Teu Paracleto nos [F]preside aqui;
+      Vem en[G]cher-nos de santo fer[C]vor.
 
-      A grande ternura do Teu coração
-      Chamou-nos aqui, oh! Senhor!
-      Pra nós celebrarmos em santa união,
-      Tua morte, oh! bom Redentor!
+      A [C]grande ternura do [F]Teu cora[C]ção
+      Cha[C]mou-nos aqui, oh! Se[G]nhor!
+      Pra [C]nós celebrarmos em [F]santa união,
+      Tua [G]morte, oh! bom Reden[C]tor!
 
-      Os pés dos Teus servos lavando, Senhor,
-      Quiseste o exemplo nos dar,
-      Da Tua humildade, do Teu grande amor,
-      Que entre nós deve sempre reinar.
+      Os [C]pés dos Teus servos la[F]vando, Se[C]nhor,
+      Qui[C]seste o exemplo nos [G]dar,
+      Da [C]Tua humildade, do [F]Teu grande amor,
+      Que entre [G]nós deve sempre rei[C]nar.
 
-      Abençoaste o pão e o partiste a dizer:
-      “Tomai o meu corpo e comei,
-      E todas as vezes, pois é o dever,
-      Em memória de Mim o fazei”.
+      A[C]bençoaste o pão e o par[F]tiste a di[C]zer:
+      “To[C]mai o meu corpo e co[G]mei,
+      E [C]todas as vezes, pois [F]é o dever,
+      Em me[G]mória de Mim o fa[C]zei”.
 
-      O cálice da Nova Aliança de amor,
-      No Teu sangue, ó meigo Jesus,
-      Nos encha de graça, de novo vigor,
-      Nos anime na senda da luz!
+      O [C]cálice da Nova A[F]liança de a[C]mor,
+      No [C]Teu sangue, ó meigo Je[G]sus,
+      Nos [C]encha de graça, de [F]novo vigor,
+      Nos a[G]nime na senda da [C]luz!
 
-      Queremos, Jesus, neste ato de amor,
-      O Teu memorial celebrar;
-      Pra nós ele tem um infinito valor,
-      Um valor que jamais vai cessar.
+      Que[C]remos, Jesus, neste [F]ato de a[C]mor,
+      O [C]Teu memorial cele[G]brar;
+      Pra [C]nós ele tem um infi[F]nito valor,
+      Um va[G]lor que jamais vai ces[C]sar.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

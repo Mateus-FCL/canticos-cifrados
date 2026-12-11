@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 638
 titulo: Hino Nacional Brasileiro
 versoes:
-  - chordpro: |-
-      Ouviram do Ipiranga as margens plácidas
-      De um povo heróico o brado retumbante,
-      E o sol da liberdade, em raios fúlgidos,
-      Brilhou no céu da Pátria nesse instante.
-      Se o penhor dessa igualdade
-      Conseguimos conquistar com braço forte,
-      Em teu seio, ó liberdade,
-      Desafia o nosso peito á própria morte!
-      O Pátria amada, idolatrada, salve! salve!
-      Brasil, um sonho intenso, um raio vívido
-      De amor e de esperança à terra desce,
-      Se em teu formoso céu, risonho e límpido,
-      A imagem do Cruzeiro resplandece.
-      Gigante pela própria natureza,
-      És belo, és forte, impávido, colosso,
-      E o teu futuro espelha essa grandeza.
+  - tom: F
+    chordpro: |-
+      Ou[F]viram do Ipiranga as margens plácidas
+      De um povo heróico o brado retum[C]bante,
+      E o [C]sol da liberdade, em raios fúlgidos,
+      Brilhou no céu da Pátria nesse ins[F]tante.
+      Se o pe[A]nhor dessa i[Dm]gualdade
+      Conse[A]guimos conquistar com braço [Dm]forte,
+      Em teu [G]seio, ó liber[C]dade,
+      Desa[G]fia o nosso peito á própria [C]morte!
+      O Pátria a[C7]mada, idolatrada, salve! salve!
+      Bra[F]sil, um sonho intenso, um raio vívido
+      De amor e de esperança à terra [C]desce,
+      Se em [C]teu formoso céu, risonho e límpido,
+      A imagem do Cruzeiro resplan[F]dece.
+      Gi[F]gante pela própria natu[Bb]reza,
+      És [G]belo, és forte, impávido, co[C]losso,
+      E o [A]teu futuro espelha essa gran[Dm]deza.
 
       {soc: Coro}
-      Terra adorada, entre outras mil és tu, Brasil,
-      Ó Pátria amada!
-      Dos filhos deste solo és mãe gentil,
-      Pátria amada, Brasil!
+      Terra ado[F]rada, entre outras mil és tu, Bra[Bb]sil,
+      Ó Pátria a[F]mada!
+      Dos filhos [F]deste solo és [Bb]mãe gen[F]til,
+      Pátria a[C]mada, Bra[F]sil!
       {eoc}
 
-      Deitado eternamente em berço esplêndido,
-      Ao som do mar e à luz do céu profundo,
-      Fulguras, ó Brasil, florão da América,
-      Iluminado ao sol do Novo Mundo!
-      Do que a terra mais garrida
-      Teus risonhos, lindos campos têm mais flores,
-      “Nossos bosques têm mais vida,
-      Nossa vida”, no teu seio, “mais amores”.
-      Ó Pátria amada, idolatrada, salve! salve!
-      Brasil, de amor eterno seja símbolo
-      O lábaro que ostentas estrelado,
-      E diga o verde louro desta flâmula:
-      “Paz no futuro e glória no passado".
-      Mas, se ergues da justiça a clava forte,
-      Verás que um filho teu não foge à luta,
-      Nem teme, quem te adora, a própria morte.
+      Dei[F]tado eternamente em berço esplêndido,
+      Ao som do mar e à luz do céu pro[C]fundo,
+      Ful[C]guras, ó Brasil, florão da América,
+      Iluminado ao sol do Novo [F]Mundo!
+      Do que a [A]terra mais [Dm]garrida
+      Teus ri[A]sonhos, lindos campos têm mais [Dm]flores,
+      “Nossos [G]bosques têm mais [C]vida,
+      Nossa [G]vida”, no teu seio, “mais amo[C]res”.
+      Ó Pátria a[C7]mada, idolatrada, salve! salve!
+      Bra[F]sil, de amor eterno seja símbolo
+      O lábaro que ostentas estre[C]lado,
+      E [C]diga o verde louro desta flâmula:
+      “Paz no futuro e glória no pas[F]sado".
+      Mas, se [F]ergues da justiça a clava [Bb]forte,
+      Ve[G]rás que um filho teu não foge à [C]luta,
+      Nem [A]teme, quem te adora, a própria [Dm]morte.
 
       {soc: Coro}
-      Terra adorada, entre outras mil és tu, Brasil,
-      Ó Pátria amada!
-      Dos filhos deste solo és mãe gentil,
-      Pátria amada, Brasil!
+      Terra ado[F]rada, entre outras mil és tu, Bra[Bb]sil,
+      Ó Pátria a[F]mada!
+      Dos filhos [F]deste solo és [Bb]mãe gen[F]til,
+      Pátria a[C]mada, Bra[F]sil!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

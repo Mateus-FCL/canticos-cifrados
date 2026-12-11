@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 207
 titulo: Jerusalém Divina
 versoes:
-  - chordpro: |-
-      Jerusalém divina
-      Visão de paz ditosa,
-      De Cristo, santa esposa,
-      Radiante de esplendor;
-      Tens fontes cristalinas,
-      São vivos teus altares
-      E os anjos, aos milhares,
-      Te cingem ao redor.
+  - tom: D
+    chordpro: |-
+      Je[D]rusalém di[G]vina
+      Vi[D]são de [E]paz di[A]tosa,
+      De [D]Cristo, santa es[G]posa,
+      Ra[A]diante de esplen[D]dor;
+      Tens [D]fontes [G/D]crista[D]linas,
+      São [D]vivos teus al[A]tares
+      E os [D]anjos, aos mi[G]lhares,
+      Te [A]cingem ao re[D]dor.
 
-      Mansão do Rei bendito,
-      São doze tuas portas
-      Que sempre são transpostas
-      Por seres imortais;
-      Teus livros têm escritos
-      Os nomes dos remidos;
-      Em ti, serão ouvidos
-      Os hinos celestiais.
+      Man[D]são do Rei ben[G]dito,
+      São [D]doze [E]tuas [A]portas
+      Que [D]sempre são trans[G]postas
+      Por [A]seres imor[D]tais;
+      Teus [D]li[G/D]vros têm es[D]critos
+      Os [D]nomes dos re[A]midos;
+      Em [D]ti, serão ou[G]vidos
+      Os [A]hinos celes[D]tiais.
 
-      Teus Santos moradores,
-      Um glorioso canto
-      Proferem ao Deus santo
-      Que já lhes perdoou;
-      Entoam mil louvores
-      A Cristo, qual cordeiro,
-      Que manso, num madeiro
-      Por eles se imolou!
+      Teus [D]Santos mora[G]dores,
+      Um [D]glo[E]rioso [A]canto
+      Pro[D]ferem ao Deus [G]santo
+      Que [A]já lhes per[D]doou;
+      En[D]toam [Gm]mil lou[D]vores
+      A [D]Cristo, qual cor[A]deiro,
+      Que [D]manso, num ma[G]deiro
+      [A]Por eles se imo[D]lou!
 
-      Ao mesmo Cristo amemos,
-      Ao mesmo Deus temamos,
-      Nós que por fé andamos,
-      Levando a Sua cruz;
-      E prontos fruiremos,
-      Os teus umbrais passados,
-      Mil gozos preparados,
-      Na glória, com Jesus!
+      Ao [D]mesmo Cristo a[G]memos,
+      Ao [D]mesmo [E]Deus te[A]mamos,
+      Nós [D]que por fé an[G]damos,
+      Le[A]vando a Sua [D]cruz;
+      E [D]prontos [G/D]frui[D]remos,
+      Os [D]teus umbrais pas[A]sados,
+      Mil [D]gozos prepa[G]rados,
+      Na [A]glória, com Je[D]sus!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

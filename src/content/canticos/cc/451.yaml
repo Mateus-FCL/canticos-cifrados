@@ -1,31 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 451
 titulo: Os que Confiam
 versoes:
-  - chordpro: |-
-      Ceifeiros da seara santa
-      Sois poucos, débeis sois;
-      Porém, é forte vosso Mestre;
-      Avante! Avante, pois!
+  - tom: G
+    chordpro: |-
+      [G]Ceifeiros da se[C]ara [G]santa, Sois [G/B]pou[C]cos, [G]dé-beis [D7]sois;
+      Po[Am]rém, é forte vosso [D]Mestre; Avante! A[A7]vante, [D]pois!
 
-      Os que confiam no Senhor
-      Obterão vigor,
-      Forças novas hão de ter,
-      Subirão até as alturas,
-      Andarão alegres sempre
-      Correrão sem se cansar. (bis)
-      Correrão e sem fadiga,
-      Como águias voarão.
+      {soc: Coro}
+      Os [G]que confiam [C]no [G]Se[C]nhor
+      Ob[G]te[Em]rão [D]vi-gor.
+      [Am]Forças novas hão de [D]ter,
+      [A7]Subirão até às al[D]turas,
+      Anda[G]rão [D7]alegres [G]sempre,
+      Corre[Em]rão sem [G7]se can[C]sar.
+      [E7]Anda[Am]rão alegres [D7]sempre,
+      Corre[D]rão sem [A7]se can[D]sar.
+      Corre[G]rão e [B7]sem fa[Em]di - [C]ga,
+      Como [G/D]águias [D]voa[G]rão.
+      {eoc}
 
-      Cansados, tristes, sem alento,
-      Deixai de lamentar;
-      Por vós está Jesus, o Mestre;
-      Por que desanimar?
+      [G]Cansados, tristes, [C]sem a[G]lento, Dei[G/B]xai [C]de [G]la - men - [D7]tar;
+      Por [Am]vós está Jesus, o [D]Mestre; Por que de[A7]sani[D]mar?
 
-      Jesus está conosco sempre
-      Na luta contra o mal;
-      Coragem, pois, irmãos, avante
-      Na obra sem igual!
+      Je[G]sus está co[C]nosco [G]sempre, Na [G/B]luta [C]contra [G]o [D7]mal;
+      Co[Am]ragem, pois, irmãos, a[D]vante, Na obra [A7]sem i[D]gual!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 26
 titulo: A Formosa Jerusálem
 versoes:
-  - chordpro: |-
-      Quão glorioso, cristão, é pensares
-      Na cidade que não tem igual,
-      Onde os muros são de puro jaspe.
-      E as ruas de ouro e cristal;
-      Pensa como será glorioso
-      Ver-se a triunfal multidão.
+  - tom: C
+    chordpro: |-
+      Quão glorio[C]so, cris[G]tão, é pen[C]sares
+      Na ci[C]dade que não tem i[G]gual,
+      Onde os mu[G]ros são de puro jaspe.
+      E as ruas de ouro e cris[C]tal;
+      Pensa [C]como se[G]rá glo[C]rioso
+      Ver-se [C]a triunfal multi[F]dão.
       Que cantando, aguarda a chegada
       Dos que vencem a tribulação.
 
-      Pensa como será glorioso
-      Ver o rio da vida e luz,
-      Cujas margens juncadas de lírios,
-      São a glória de nosso Jesus;
-      Haverá lá perpétua aurora,
-      Pois Deus mesmo a alumiará;
-      E o Cordeiro, com Sua esposa,
-      Noite e dia resplandecerá.
+      Pensa [C]como se[G]rá glo[C]rioso
+      Ver o [C]rio da vida e [G]luz,
+      Cujas [G]margens juncadas de lírios,
+      São a glória de nosso Je[C]sus;
+      Have[C]rá lá per[G]pétua au[C]rora,
+      Pois [C]Deus mesmo a alumia[F]rá;
+      E o Cor[F]deiro, com Sua es[C]posa,
+      Noite e [G]dia resplandece[C]rá.
 
-      Pensa na celestial melodia
-      Que a terra encherá, de Beulá;
-      E das harpas a doce harmonia
-      Ao passar o Jordão se ouvirá.
-      Mesmo em dores que levam à morte,
-      Sê constante, não voltes atrás,
-      Tua herança, tua eterna sorte,
-      É Jesus, o Fiel, o Veraz.
+      Pensa [C]na celes[G]tial melo[C]dia
+      Que a [C]terra encherá, de Beu[G]lá;
+      E das [G]harpas a doce harmonia
+      Ao passar o Jordão se ouvi[C]rá.
+      Mesmo em [C]dores que [G]levam à [C]morte,
+      Sê cons[C]tante, não voltes a[F]trás,
+      Tua he[F]rança, tua eterna [C]sorte,
+      É Je[G]sus, o Fiel, o Ve[C]raz.
 
-      Se é glorioso pensar nas grandezas,
-      Nos prazeres que acodem aqui,
-      Qual será desfrutar as riquezas
-      Que esperam os salvos, ali?
-      Os encantos do mundo não podem
-      Ofuscar essa glória dalém;
-      Não almejas viver, ó amigo,
-      Nessa formosa Jerusalém?
+      Se é glo[C]rioso pen[G]sar nas gran[C]dezas,
+      Nos [C]prazeres que acodem a[G]qui,
+      Qual se[G]rá desfrutar as riquezas
+      Que esperam os salvos, a[C]li?
+      Os en[C]cantos do [G]mundo não [C]podem
+      Ofus[C]car essa glória da[F]lém;
+      Não al[F]mejas viver, ó a[C]migo,
+      Nessa [G]formosa Jerusa[C]lém?
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 286
 titulo: Não Tarda Vir Jesus!
 versoes:
-  - chordpro: |-
-      Ó Jesus, nesta terra,
-      Há só tristeza e dor;
-      Os Ímpios fazem guerra
-      Aos santos do Senhor.
+  - tom: Ab
+    chordpro: |-
+      Ó Jesus, [Db]nesta [Ab]terra,
+      [Eb]Há só tristeza e [F°][Ab]dor;
+      [Ab]Os Ímpios [Db]fazem [Ab]guerra
+      [Fm]Aos santos [Bb]do Se[Eb]nhor.
 
       {soc: Coro}
-      Cristo volta
-      Em fulgurante luz;
-      O mar já se revolta,
-      Não tarda vir Jesus!
+      [Eb]Cristo [Ab]volta
+      [Ab]Em fulgurante [Eb]luz;
+      [Ab]O mar já [Db]se re[Ab]volta,
+      Não tarda [Bb]vir [Eb]Je[Ab]sus!
       {eoc}
 
-      Do mundo nós não somos,
-      Mas do Senhor Jesus;
-      Remidos todos fomos
-      Com sangue, lá na cruz!
+      [Ab]Do mundo [Db]nós não [Ab]somos,
+      [Eb]Mas do Senhor Je[F°][Ab]sus;
+      [Ab]Remidos [Db]todos [Ab]fomos
+      [Fm]Com sangue, [Bb]lá na [Eb]cruz!
 
       {soc: Coro}
-      Cristo volta
-      Em fulgurante luz;
-      O mar já se revolta,
-      Não tarda vir Jesus!
+      [Eb]Cristo [Ab]volta
+      [Ab]Em fulgurante [Eb]luz;
+      [Ab]O mar já [Db]se re[Ab]volta,
+      Não tarda [Bb]vir [Eb]Je[Ab]sus!
       {eoc}
 
-      No mundo tenebroso
-      Não vamos descansar,
-      Mas para o céu, de gozo,
-      Queremos já voar!
+      [Ab]No mundo [Db]tene[Ab]broso
+      [Eb]Não vamos descan[Ab]sar,
+      [Ab]Mas para o [Db]céu, de [Ab]gozo,
+      [Fm]Queremos [Bb]já [Eb]voar!
 
       {soc: Coro}
-      Cristo volta
-      Em fulgurante luz;
-      O mar já se revolta,
-      Não tarda vir Jesus!
+      [Eb]Cristo [Ab]volta
+      [Ab]Em fulgurante [Eb]luz;
+      [Ab]O mar já [Db]se re[Ab]volta,
+      Não tarda [Bb]vir [Eb]Je[Ab]sus!
       {eoc}
 
-      Olhamos para cima
-      Donde virá Jesus;
-      Pois isto nos anima
-      Para viver na luz.
+      [Ab]Olhamos [Db]para [Ab]cima
+      [Eb]Donde virá Je[Ab]sus;
+      [Ab]Pois isto [Db]nos a[Ab]nima
+      [Fm]Para vi[Bb]ver na [Eb]luz.
 
       {soc: Coro}
-      Cristo volta
-      Em fulgurante luz;
-      O mar já se revolta,
-      Não tarda vir Jesus!
+      [Eb]Cristo [Ab]volta
+      [Ab]Em fulgurante [Eb]luz;
+      [Ab]O mar já [Db]se re[Ab]volta,
+      Não tarda [Bb]vir [Eb]Je[Ab]sus!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

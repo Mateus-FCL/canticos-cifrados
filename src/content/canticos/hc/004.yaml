@@ -1,19 +1,21 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
+# Revisar: só 2 de 4 partes têm cifra
 hinario: hc
 numero: 4
 titulo: Deus Velará Por Ti
 versoes:
-  - chordpro: |-
-      Não desanimes, Deus proverá;
-      Deus velará por ti;
-      Sob Suas asas te acolherá;
-      Deus velará por ti.
+  - tom: G
+    chordpro: |-
+      [G]Não desanimes, [C]Deus proverá;
+      [G]Deus velará [D]por ti;
+      [G]Sob Suas asas [C]te acolherá;
+      [D]Deus velará [G]por ti.
 
       {soc: Coro}
-      Deus cuidará de ti
-      No teu viver, no teu sofrer;
-      Seu olhar te acompanhará;
-      Deus velará por ti.
+      [G]Deus cuidará de [C]ti.
+      No teu vi[G]ver, no teu so[D]frer;
+      [G]Seu olhar te acompa[C]nhará;
+      [D]Deus velará [G]por ti.
       {eoc}
 
       Se o coração palpitar de dor,
@@ -22,46 +24,23 @@ versoes:
       Deus velará por ti.
 
       {soc: Coro}
-      Deus cuidará de ti
-      No teu viver, no teu sofrer;
-      Seu olhar te acompanhará;
-      Deus velará por ti.
+      [G]Deus cuidará de [C]ti.
+      No teu vi[G]ver, no teu so[D]frer;
+      [G]Seu olhar te acompa[C]nhará;
+      [D]Deus velará [G]por ti.
       {eoc}
 
       Nos desalentos, nas provações,
       Deus velará por ti;
-      Lembra-te dEle nas tentações;
+      Lembra-te d'Ele nas tentações;
       Deus velará por ti.
 
       {soc: Coro}
-      Deus cuidará de ti
-      No teu viver, no teu sofrer;
-      Seu olhar te acompanhará;
-      Deus velará por ti.
-      {eoc}
-
-      Tudo o que pedes, Ele fará;
-      Deus velará por ti;
-      E o que precisas, não negará.
-      Deus velará por ti.
-
-      {soc: Coro}
-      Deus cuidará de ti
-      No teu viver, no teu sofrer;
-      Seu olhar te acompanhará;
-      Deus velará por ti.
-      {eoc}
-
-      Como estiveres, não temas, vem!
-      Deus velará por ti;
-      Ele te entende e te ama bem!
-      Deus velará por ti.
-
-      {soc: Coro}
-      Deus cuidará de ti
-      No teu viver, no teu sofrer;
-      Seu olhar te acompanhará;
-      Deus velará por ti.
+      [G]Deus cuidará de [C]ti.
+      No teu vi[G]ver, no teu so[D]frer;
+      [G]Seu olhar te acompa[C]nhará;
+      [D]Deus velará [G]por ti.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

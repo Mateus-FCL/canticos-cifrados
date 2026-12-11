@@ -1,46 +1,48 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 514
 titulo: Em Glória Esplendente
 versoes:
-  - chordpro: |-
-      Em glória esplendente, na nuvem luzente,
-      Ao mundo virá, outra vez, o Senhor;
-      O santo Cordeiro, que lá no madeiro,
-      Verteu o Seu sangue purificador.
+  - tom: Eb
+    chordpro: |-
+      Em [Eb]glória esplen[Ab]dente, [Eb]na nuvem luzente,
+      Ao [Cm]mundo vi[Bb]rá, outra [F]vez, o Se[Bb]nhor;
+      O [Eb]santo Cor[Ab]deiro, [Eb]que lá no ma[Ab]dei[Bb]ro,
+      Ver[Cm]teu o Seu [Ab]sangue pu[Bb]rifica[Eb]dor.
 
       {soc: Coro}
-      Se Cristo agora voltar, tu’alma irá jubilar?
-      Tens lâmpada pronta e as vestes também,
-      P’ra ires com Cristo além?
-      Não mais te demores, mas vem a Jesus.
-      A fim de acender tua luz.
+      Se [Eb]Cristo agora vol[Bb]tar, tu’alma irá jubi[Eb]lar?
+      Tens [Eb]lâmpada pronta e as [Ab]vestes tam[F]bém,
+      P’ra [Bb]ires com Cristo a[Eb]lém?
+      Não [Eb]mais te demores, mas [Ab]vem a Je[F]sus.
+      A [Bb]fim de acender tua [Eb]luz.
       {eoc}
 
-      Começando a ira, perece a mentira,
-      No dia da vinda de Cristo, o Senhor;
+      Co[Eb]meçando a i[Ab]ra, pe[Eb]rece a mentira,
+      [Cm]No dia da [Bb]vinda de [F]Cristo, o Se[Bb]nhor;
       O mundo, enganado, no vício e pecado,
       Não vai tomar parte nas bodas de amor.
 
       {soc: Coro}
-      Se Cristo agora voltar, tu’alma irá jubilar?
-      Tens lâmpada pronta e as vestes também,
-      P’ra ires com Cristo além?
-      Não mais te demores, mas vem a Jesus.
-      A fim de acender tua luz.
+      Se [Eb]Cristo agora vol[Bb]tar, tu’alma irá jubi[Eb]lar?
+      Tens [Eb]lâmpada pronta e as [Ab]vestes tam[F]bém,
+      P’ra [Bb]ires com Cristo a[Eb]lém?
+      Não [Eb]mais te demores, mas [Ab]vem a Je[F]sus.
+      A [Bb]fim de acender tua [Eb]luz.
       {eoc}
 
-      A graça perfeita, não temendo, aceita,
-      Pois breve Jesus há de vir, lá do céu;
-      Ó veste tu'alma, com graça e com calma.
-      De dia e de noite, orando ao teu Deus.
+      A [Eb]graça per[Ab]feita, [Eb]não temendo, aceita,
+      Pois [Cm]breve Je[Bb]sus há de [F]vir, lá do [Bb]céu;
+      Ó [Eb]veste [Ab]tu'alma, com [Eb]graça e com [Ab]cal[Bb]ma.
+      De [Cm]dia e de [Ab]noite, o[Bb]rando ao teu [Eb]Deus.
 
       {soc: Coro}
-      Se Cristo agora voltar, tu’alma irá jubilar?
-      Tens lâmpada pronta e as vestes também,
-      P’ra ires com Cristo além?
-      Não mais te demores, mas vem a Jesus.
-      A fim de acender tua luz.
+      Se [Eb]Cristo agora vol[Bb]tar, tu’alma irá jubi[Eb]lar?
+      Tens [Eb]lâmpada pronta e as [Ab]vestes tam[F]bém,
+      P’ra [Bb]ires com Cristo a[Eb]lém?
+      Não [Eb]mais te demores, mas [Ab]vem a Je[F]sus.
+      A [Bb]fim de acender tua [Eb]luz.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,22 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 590
 titulo: Contentamento
 versoes:
-  - chordpro: |-
-      Eu já contente estou: Tenho Jesus!
-      Com alegria vou: Tenho Jesus!
-      Gozo que o mundo traz, bem cedo se desfaz:
-      Tenho perfeita paz, paz em Jesus.
+  - tom: Eb
+    chordpro: |-
+      [Eb]Eu já contente estou: [Bb]Tenho Je[Eb]sus!
+      [Eb]Com alegria vou: [Bb]Tenho Je[Eb]sus!
+      [Bb]Gozo que o [Eb]mundo traz, [Ab]bem ce[Eb]do se des[Bb]faz:
+      [Eb]Tenho perfeita [Cm]paz, [Bb]paz em Je[Eb]sus.
 
-      Eu posso envelhecer, nunca Jesus!
-      Eu posso empobrecer, nunca Jesus!
-      Tudo me suprirá, sempre me valerá,
-      Nada me faltará, tendo Jesus.
+      [Eb]Eu posso envelhecer, [Bb]nunca Je[Eb]sus!
+      [Eb]Eu posso empobrecer, [Bb]nunca Je[Eb]sus!
+      [Bb]Tudo [Eb]me suprirá, [Ab]sempre me [Eb]vale[Bb]rá,
+      [Eb]Nada me fal[Cm]ta[Bb]rá, tendo Je[Eb]sus.
 
-      Vai tudo aqui findar, menos Jesus!
-      Quando o Juiz chegar: é meu Jesus!
-      Bem grato me há de ser quando meu Rei descer.
-      Certo Ele irá dizer: “Sou teu Jesus!”
+      [Eb]Vai tudo aqui findar, [Bb]menos Je[Eb]sus!
+      [Eb]Quando o Juiz che[Bb]gar: é meu Je[Eb]sus!
+      [Bb]Bem grato [Eb]me há de ser [Ab]quando meu [Eb]Rei des[Bb]cer.
+      [Eb]Certo Ele irá di[Cm]zer: “[Bb]Sou teu Je[Eb]sus!”
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

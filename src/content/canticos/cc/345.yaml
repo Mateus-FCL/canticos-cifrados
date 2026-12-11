@@ -1,32 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 345
 titulo: Contar a Jesus
 versoes:
-  - chordpro: |-
-      A Jesus Cristo contarei tudo
-      Que haja em meu peito a me perturbar;
-      Os meus cuidados, meus sofrimentos,
-      Só Ele os pode suavizar.
+  - tom: D
+    chordpro: |-
+      [G/A]A Jesus [D]Cristo [G/A]contarei [A7]tu - [D]do
+      Que [G/A]haja em meu [D]peito [F#m]a [Bm7]me pertur[Em]bar; [A]
+      [G/A]Os meus cui[D]dados, [A7/4]meus sofri[A#°]men - [Bm7]tos,
+      [Bb]Só ele os [D/A]pode [G/A]suavi[D]zar.
 
-      A Jesus Cristo, meu Bem-Amado,
-      Narrarei sempre minha aflição;
-      Aos meus cuidados, aos meus tormentos,
-      Só Ele pode dar solução.
+      {soc: Coro}
+      [G/A]A Jesus [D]Cristo, [D/F#]meu Bem-A[G]mado,
+      [Em]Narrarei [D/F#]sempre [Bm7]minha afli[G/B]ção;
+      [A7/4]Aos meus cui[D]dados, [A7/4]aos meus tor[A#°]men - [Bm7]tos,
+      [Bb]Só ele [D/A]pode [G/A]dar solu[D]ção.
+      {eoc}
 
-      A Jesus Cristo contarei tudo;
-      Ele é Amigo firme e leal.
-      Basta pedir-lhe, que, sem demora,
-      Aos meus pesares dá fim cabal.
+      [G/A]A Jesus [D]Cristo [G/A]contarei [A7]tu - [D]do
+      [G/A]Ele é A[D]mi - [F#m]go [Bm7]firme e le[Em]al. [A]
+      [G/A]Basta pe[D]dir-lhe, [A7/4]que sem de[A#°]mo - [Bm7]ra
+      [Bb]Aos meus pe[D/A]sares [G/A]dá fim ca[D]bal.
 
-      Sempre tentado, sei que preciso
-      De um protetor que possa valer;
-      Só meu Amado, que é invencível,
-      Pode, portanto, me proteger.
+      [G/A]Sempre ten[D]tado, sei que pre[A7]ci - [D]so
+      De [G/A]um prote[D]tor [F#m]que [Bm7]possa va[Em]ler; [A]
+      [G/A]Só meu A[D]mado, [A7/4]que é in[A#°]venci - [Bm7]vel,
+      [Bb]Pode, por[D/A]tanto, [G/A]me prote[D]ger.
 
-      Deste caminho os maus me desejam,
-      Pois, desviar e me demover;
-      Mas Jesus Cristo, forte e zeloso,
-      Sempre me ajuda a permanecer.
+      [G/A]Deste ca[D]minho, os maus me de[A7]se - [D]jam,
+      [G/A]Pois, desvi[D]ar [F#m]e [Bm]me demo[Em]ver; [A]
+      [G/A]Mas Jesus [D]Cristo, [A7/4]forte e ze[A#°]lo - [Bm7]so,
+      [Bb]Sempre me a[D/A]juda a [G/A]permane[D]cer.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

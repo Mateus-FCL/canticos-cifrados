@@ -1,35 +1,38 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 402
 titulo: Escrava Resgatada
 pessoas:
   - Robert Lowry (1826-1899)
 versoes:
-  - chordpro: |-
-      Eis a escrava resgatada,
-      grande preço Cristo deu,
-      Não foi ouro nem foi prata,
-      foi Seu sangue que verteu.
+  - tom: D
+    chordpro: |-
+      [D]Eis a escrava [A7]resga[D]ta - [D/F#]da,
+      [Em]Grande [Em/D]preço Cristo [A/C#]deu, [G/B] [A]
+      [D]Não foi ouro, [A7]nem foi [D]pra - [D/F#]ta,
+      Foi seu [Em]sangue [A7]que ver[D]teu. [D/F#]
 
-      {c: Coro}
-      De maneira tal me amaste,
-      que por mim Senhor morreste;
-      Prá remir me do pecado,
-      Tu sofreste em meu lugar.
+      {soc: Coro}
+      [G]De maneira tal a[D/F#]maste,
+      [Em]Que por [A7]mim, Senhor, mor[D]res-[D7]te,
+      [G]Pra remir-me do [D/F#]peca - [Bm]do
+      Tu so[Em]freste em [A7]meu lu[D]gar.
+      {eoc}
 
-      Pois agora que sou Tua,
-      sem jamais a Ti perder,
-      Quero meu Senhor servir-Te,
-      grata e só por Ti viver.
+      [D]Pois agora [A7]que sou [D]tu - [D/F#]a,
+      [Em]Sem ja[Em/D]mais a ti per[A/C#]der, [G/B] [A]
+      [D]Quero, meu Se[A7]nhor, ser[D]vir - [D/F#]te,
+      Grata, e [Em]só por [A7]ti [D]vi[D/F#]ver.
 
-      Quero receber Teu jugo,
-      em teus passos caminhar;
-      Só a Ti eu me subjugo,
-      vou contigo em paz morar.
+      [D]Quero rece[A7]ber teu [D]ju - [D/F#]go,
+      [Em]Em teus [Em/D]passos cami[A/C#]nhar; [G/B] [A]
+      [D]Só a ti eu [A7]me sub[D]ju - [D/F#]go,
+      Vou con[Em]tigo em [A7]paz mo[D]rar. [D/F#]
 
-      Eis que estou aqui na terra,
-      esperando teu voltar,
-      Levarás então a escrava,
-      que no céu vai habitar.
+      [D]Eis que estou a[A7]qui na [D]ter - [D/F#]ra,
+      [Em]Espe[Em/D]rando o teu vol[A/C#]tar, [G/B] [A]
+      [D]Levarás en[A7]tão a es[D]cra - [D/F#]va,
+      Que no [Em]céu vai [A7]habi[D]tar. [D/F#]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

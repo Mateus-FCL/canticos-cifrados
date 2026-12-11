@@ -1,39 +1,43 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 515
 titulo: Na Glória
 versoes:
-  - chordpro: |-
-      Oh, vai me encontrar na glória
-      Da Jerusalém do céu,
-      Lá na habitação notória
-      Que Jesus nos prometeu!
-      Lá encontrarás amigos,
-      Que serão, em Cristo, irmãos;
-      Cantaremos belos hinos;
-      Vai de todo o coração!
+  - tom: G
+    chordpro: |-
+      [G]Oh! vai me en[G/B]contrar na [C6]glória,
+      [A/C#] [D]Da Je[D/F#]rusalém do [G]céu,
+      [G]Lá na ha[G/B]bitação no[C6]tória,
+      [A/C#] [D]Que Je[D/F#]sus nos prome[G]teu!
+      [Em]Lá en[C]contrarás a[B7]migos,
+      [Em]Que [Em/D]se[Em/C#]rão, em [D4]Cristo, ir[D]mãos;
+      [G]Canta[G/B]remos belos [C6]hinos;
+      [A/C#] [D]Vai de [D/F#]todo o cora[C/G]ção[G]!
 
-      Sim, te encontrarei na glória,
-      Na brilhante glória além!
-      Sim, te encontrarei na glória
-      Da feliz Jerusalém!
+      {soc: Coro}
+      [C]Sim, te encontrarei na [B7]glória,
+      [Em]Na [Em/D]bri - [C#m5-/7]lhante glória a[D4]lém! [D]
+      [G]Sim, te en[G/B]contrarei na [C6]glória, [A/C#]
+      [D]Da [D/F#]feliz Jeru[C/G]sa[G]lém!
+      {eoc}
 
-      Oh, vai me encontrar na glória,
-      Pois eu te conhecerei
-      Pelo brilho da vitória
-      Que Alcançares com teu Rei!
-      Hei de achar mais harmonia
-      No cantar que ali ouvir,
-      Quando à santa companhia
-      Tua voz também se unir.
+      [G]Oh! vai me en[G/B]contrar na [C6]glória;
+      [A/C#] [D]Pois eu [D/F#]te conhece[G]rei
+      [G]Pelo [G/B]brilho da vi[C6]tória,
+      [A/C#] [D]Que al[D/F#]cançares com teu [G]Rei!
+      [Em]Hei de a[C]char mais harmo[B7]nia,
+      [Em]No [Em/D]can[Em/C#]tar que a[D4]li ou[D]vir,
+      [G]Quando à [G/B]santa compa[C6]nhia,
+      [A/C#] [D]Tua [D/F#]voz também se u[C/G]nir[G].
 
-      Oh, vai me encontrar na glória;
-      Muito anseio ver-te lá,
-      Pois da vida a triste história
-      A ninguém perturbará!
-      Vai com fé e de alma pura
-      À feliz Jerusalém;
-      Gozo eterno, paz, ventura,
-      Tu terás na glória além.
+      [G]Oh! vai me en[G/B]contrar na [C6]glória;
+      [A/C#] [D]Muito an[D/F#]seio ver-te [G]lá,
+      [G]Pois da [G/B]vida a triste his[C6]tória,
+      [A/C#] [D]A nin[D/F#]guém perturba[G]rá!
+      [Em]Vai com [C]fé e de alma [B7]pura,
+      [Em]À [Em/D]fe - [Em/C#]liz Jeru[D4]sa[D]lém;
+      [G]Gozo e[G/B]terno, paz, ven[C6]tura,
+      [A/C#] [D]Tu te[D/F#]rás na glória a[C/G]lém[G].
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

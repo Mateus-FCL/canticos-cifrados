@@ -1,20 +1,22 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 367
 titulo: Espírito Consolador
 versoes:
-  - chordpro: |-
-      Espírito Consolador, divino e eterna!,
-      Preciosa fonte de amor e vida imortal.
+  - tom: A
+    chordpro: |-
+      Es[A]píri[E]to Con[A]sola[F#m]dor, di[A]vino e [D]eter[E]na!,
+      Pre[A]ciosa fonte [D]de amor e [E]vida imor[A]tal.
 
-      Com símbolos que o Salvador morrendo nos deixou,
-      Celebraremos Seu amor, que na cruz demonstrou.
+      Com [A]símbo[E]los que o [A]Salva[F#m]dor mor[A]rendo [D]nos dei[E]xou,
+      Ce[A]lebraremos [D]Seu amor, que [E]na cruz demons[A]trou.
 
-      Tu, pão da vida Redentor! Em nosso coração
-      Infunde graça, com fervor, e celestial unção.
+      Tu, [A]pão da [E]vida [A]Re[F#m]dentor! Em [A]nosso [D]cora[E]ção
+      In[A]funde graça, [D]com fervor, e [E]celestial un[A]ção.
 
-      Acende em nós fogo eficaz de fé e de valor;
-      Concede-nos perdão e paz, humilhação e amor.
-      Amém.
+      A[A]cende em [E]nós fo[A]go efi[F#m]caz de [A]fé e [D]de va[E]lor;
+      Con[A]cede-nos per[D]dão e paz, hu[E]milhação e a[A][D]mor.
+      A[A]mém.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

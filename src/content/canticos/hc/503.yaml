@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 503
 titulo: Vidas Consagradas ao Trabalho
 versoes:
-  - chordpro: |-
-      Cristo busca corações já puros,
-      Que proclamem sempre o perdão da cruz,
-      Que aos transgressores mostre os bens futuros,
-      Pra voltarem do pecado para luz!
+  - tom: Db
+    chordpro: |-
+      [Db]Cristo bus[Db]ca [Ab]corações já [Db]puros,
+      [Db]Que proclamem sempre [Eb]o perdão da [Ab]cruz,
+      [Ab]Que aos transgres[Db]sores [Bbm]mostre os bens futuros,
+      [Gb]Pra voltarem [Db]do pe[Gb]cado [Ab]para [Db]luz!
 
       {soc: Coro}
-      Ide trabalhar além nos campos do Senhor,
-      Que para a sega se apresentam brancos Já;
-      Depressa ao labor, ordena Jeová,
-      Desfrutareis, então, Seu grande amor!
+      [Db]Ide trabalhar além nos campos do Se[Ab]nhor,
+      [Ab]Que para a sega se apresentam brancos [Db]Já;
+      De[Ab]pressa ao la[Db]bor, or[Ab]dena Jeo[Db]vá,
+      [Gb]Desfrutareis, en[Gb]tão, Seu [Ab]grande a[Db]mor!
       {eoc}
 
-      Lábios puros Cristo necessita,
-      Que com gozo falem desta salvação;
-      Línguas cheias duma graça infinita,
-      Que proclamem aos cativos, redenção!
+      [Db]Lá[Db°]bios pu[Db]ros [Ab]Cristo neces[Db]sita,
+      [Db]Que com gozo falem [Eb]desta salva[Ab]ção;
+      [Ab]Línguas cheias [Db]duma [Bbm]graça infinita,
+      [Gb]Que proclamem [Db]aos ca[Gb]tivos, [Ab]reden[Db]ção!
 
       {soc: Coro}
-      Ide trabalhar além nos campos do Senhor,
-      Que para a sega se apresentam brancos Já;
-      Depressa ao labor, ordena Jeová,
-      Desfrutareis, então, Seu grande amor!
+      [Db]Ide trabalhar além nos campos do Se[Ab]nhor,
+      [Ab]Que para a sega se apresentam brancos [Db]Já;
+      De[Ab]pressa ao la[Db]bor, or[Ab]dena Jeo[Db]vá,
+      [Gb]Desfrutareis, en[Gb]tão, Seu [Ab]grande a[Db]mor!
       {eoc}
 
-      Cristo busca mãos, mas consagradas,
-      Para trabalhar com santa prontidão;
-      Pedem vosso auxilio messes já douradas,
-      Os trigais maduros breve Cairão!
+      [Db]Cristo bus[Db]ca [Ab]mãos, mas consa[Db]gradas,
+      [Db]Para trabalhar com [Eb]santa pronti[Ab]dão;
+      [Ab]Pedem vosso au[Db]xi[Bbm]lio messes já douradas,
+      [Gb]Os trigais ma[Db]duros [Gb]breve [Ab]Cai[Db]rão!
 
       {soc: Coro}
-      Ide trabalhar além nos campos do Senhor,
-      Que para a sega se apresentam brancos Já;
-      Depressa ao labor, ordena Jeová,
-      Desfrutareis, então, Seu grande amor!
+      [Db]Ide trabalhar além nos campos do Se[Ab]nhor,
+      [Ab]Que para a sega se apresentam brancos [Db]Já;
+      De[Ab]pressa ao la[Db]bor, or[Ab]dena Jeo[Db]vá,
+      [Gb]Desfrutareis, en[Gb]tão, Seu [Ab]grande a[Db]mor!
       {eoc}
 
-      Vidas santas Cristo necessita,
-      Que aos pecadores mostrem Seu poder,
-      Em Jesus firmadas e também contritas,
-      Para que por elas, faça Seu querer.
+      [Db]Vi[Db°]das san[Db]tas [Ab]Cristo neces[Db]sita,
+      [Db]Que aos pecadores [Eb]mostrem Seu po[Ab]der,
+      [Ab]Em Jesus fir[Db]ma[Bbm]das e também contritas,
+      [Gb]Para que por [Db]elas, [Gb]faça [Ab]Seu que[Db]rer.
 
       {soc: Coro}
-      Ide trabalhar além nos campos do Senhor,
-      Que para a sega se apresentam brancos Já;
-      Depressa ao labor, ordena Jeová,
-      Desfrutareis, então, Seu grande amor!
+      [Db]Ide trabalhar além nos campos do Se[Ab]nhor,
+      [Ab]Que para a sega se apresentam brancos [Db]Já;
+      De[Ab]pressa ao la[Db]bor, or[Ab]dena Jeo[Db]vá,
+      [Gb]Desfrutareis, en[Gb]tão, Seu [Ab]grande a[Db]mor!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 266
 titulo: Tal Qual Estou
@@ -6,25 +6,27 @@ pessoas:
   - William B.Bradbury(1816-1868)
   - Chalotte Elliott (1789-1871)
 versoes:
-  - chordpro: |-
-      Tal qual estou eis-me Senhor,
-      Pois o Teu sangue remidor
-      Verteste pelo pecador;
-      Ó Salvador me achego a Ti!
+  - tom: D
+    chordpro: |-
+      [D]Tal qual estou eis-[A7]me, Se[D]nhor,
+      Pois [A7]o teu sangue [G]remi[D]dor
+      [D]Ver[D/F#]teste [G]pelo pecador;
+      Ó [D/A]Salvador, me a[A7]chego a [D]Ti!
 
-      Tal qual estou sem esperar,
-      Que possa a vida melhorar
-      Em Ti só quero confiar;
-      Ó Salvador me achego a Ti!
+      Tal [D]qual estou, sem [A7]espe[D]rar,
+      Que [A7]possa a vida [G]melho[D]rar,
+      Em [D]Ti só [D/F#]quero [G]confiar,
+      Ó [D/A]Salvador, me a[A7]chego a [D]Ti!
 
-      Tal qual estou e sem poder,
-      As faltas podes preencher
-      E tudo quanto me é mister;
-      Ó Salvador me achego a Ti!
+      Tal [D]qual estou, e [A7]sem po[D]der,
+      As [A7]faltas podes [G]preen[D]cher,
+      [D]E tudo [D/F#]quanto me é [G]mister;
+      Ó [D/A]Salvador, me a[A7]chego a [D]Ti!
 
-      Tal qual estou me aceitarás,
-      E Tu minha alma limparás
-      Com Teu amor me cobrirás;
-      Ó Salvador me achego a Ti!
+      Tal [D]qual estou me a[A7]ceita[D]rás;
+      E [A7]tu minha alma [G]limpa[D]rás,
+      Com [D]teu a[D/F#]mor me [G]cobrirás;
+      Ó [D/A]Salvador, me a[A7]chego a [D]Ti!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

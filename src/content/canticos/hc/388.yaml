@@ -1,34 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 388
 titulo: Canta, ó Crente
 versoes:
-  - chordpro: |-
-      Canta com vida, ó crente!
-      Doce será Cantar!
-      Anda só para a frente,
-      Deixa o teu pesar;
-      Canta nas noites tristes,
-      Canta no sol, na luz;
-      O mal assim resistes:
-      Canta pra Jesus!
+  - tom: F
+    chordpro: |-
+      [F]Canta com vida, ó [Bb]cren[F]te!
+      [C]Doce será Can[F]tar!
+      [F]Anda só para a [Bb]fren[F]te,
+      [C]Deixa o teu pe[F]sar;
+      [C]Canta nas noites tristes,
+      [F]Canta no sol, [G]na [C]luz;
+      [F]O mal assim re[Bb]sis[F]tes:
+      [C]Canta pra Je[F]sus!
 
-      Canta com vida, á crente,
-      Alegra o coração!
-      Louva ao Deus clemente,
-      Com feliz canção!
-      Cheio está o mundo
-      De turbação e dor;
-      Canta o amor profundo
-      Do teu Salvador.
+      [F]Canta com vida, á [Bb]cren[F]te,
+      A[C]legra o cora[F]ção!
+      [F]Louva ao Deus cle[Bb]men[F]te,
+      [C]Com feliz can[F]ção!
+      [C]Cheio está o mundo
+      [F]De turbação [G]e [C]dor;
+      [F]Canta o amor pro[Bb]fun[F]do
+      [C]Do teu Salva[F]dor.
 
-      Canta com vida, ó crente!
-      Deus teu socorro é;
-      Guarda-te a mão potente,
-      Se tiveres fé.
-      Cristo, sim, te levanta,
-      Quando medroso estás,
-      Se confiando cantas
-      Seu amor veraz.
+      [F]Canta com vida, ó [Bb]cren[F]te!
+      [C]Deus teu socorro [F]é;
+      [F]Guarda-te a mão po[Bb]ten[F]te,
+      [C]Se tiveres [F]fé.
+      [C]Cristo, sim, te levanta,
+      [F]Quando medroso [G]es[C]tás,
+      [F]Se confiando [Bb]can[F]tas
+      [C]Seu amor ve[F]raz.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

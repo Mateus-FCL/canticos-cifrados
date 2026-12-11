@@ -1,79 +1,81 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 409
 titulo: Trabalhadores do Evangelho
 versoes:
-  - chordpro: |-
-      Trabalhadores do Evangelho,
-      Em breve ceifareis;
-      Quer fracos vós sejais, ou velhos,
-      Do céu vigor tereis.
+  - tom: Ab
+    chordpro: |-
+      Tra[Ab]balhadores do Evangelho,
+      Em breve ceifa[Eb]reis;
+      Quer [Eb]fracos vós sejais, ou velhos,
+      Do [Bb]céu vigor te[Eb]reis.
 
       {soc: Coro}
-      Os que esperam no Senhor
-      Novas forças obterão;
-      Como águias voarão,
-      Subirão para as alturas;
-      Correrão sem se cansar,
-      Sem fatigar hão de andar;
-      Correrão sem se cansar,
-      Sem fatigar hão de andar;
-      Correrão sem se cansar,
-      Até no céu chegar!
+      Os [Ab]que esperam no Senhor
+      Novas [Ab]forças obte[Eb]rão;
+      Como á[Eb]guias voarão,
+      Subi[Bb]rão para as altu[Eb]ras;
+      Corre[Ab]rão sem se cansar,
+      Sem fa[Ab]tigar hão de an[Db]dar;
+      Corre[Eb]rão sem se cansar,
+      Sem fati[Eb]gar hão [Bb]de an[Eb]dar;
+      Corre[Ab]rão sem se can[Db]sar,
+      A[Eb]té no céu che[Ab]gar!
       {eoc}
 
-      No bom trabalho, quantas vezes,
-      Estamos a falhar,
-      Sempre devemos nos revezes
-      Em Cristo confiar.
+      No [Ab]bom trabalho, quantas vezes,
+      Estamos a fa[Eb]lhar,
+      Sem[Eb]pre devemos nos revezes
+      Em [Bb]Cristo con[Eb]fiar.
 
       {soc: Coro}
-      Os que esperam no Senhor
-      Novas forças obterão;
-      Como águias voarão,
-      Subirão para as alturas;
-      Correrão sem se cansar,
-      Sem fatigar hão de andar;
-      Correrão sem se cansar,
-      Sem fatigar hão de andar;
-      Correrão sem se cansar,
-      Até no céu chegar!
+      Os [Ab]que esperam no Senhor
+      Novas [Ab]forças obte[Eb]rão;
+      Como á[Eb]guias voarão,
+      Subi[Bb]rão para as altu[Eb]ras;
+      Corre[Ab]rão sem se cansar,
+      Sem fa[Ab]tigar hão de an[Db]dar;
+      Corre[Eb]rão sem se cansar,
+      Sem fati[Eb]gar hão [Bb]de an[Eb]dar;
+      Corre[Ab]rão sem se can[Db]sar,
+      A[Eb]té no céu che[Ab]gar!
       {eoc}
 
-      Jesus está ao nosso lado.
-      Sua força nos dará;
-      O nosso Salvador amado,
-      Sim, tudo suprirá.
+      Je[Ab]sus está ao nosso lado.
+      Sua força nos da[Eb]rá;
+      O [Eb]nosso Salvador amado,
+      Sim, [Bb]tudo supri[Eb]rá.
 
       {soc: Coro}
-      Os que esperam no Senhor
-      Novas forças obterão;
-      Como águias voarão,
-      Subirão para as alturas;
-      Correrão sem se cansar,
-      Sem fatigar hão de andar;
-      Correrão sem se cansar,
-      Sem fatigar hão de andar;
-      Correrão sem se cansar,
-      Até no céu chegar!
+      Os [Ab]que esperam no Senhor
+      Novas [Ab]forças obte[Eb]rão;
+      Como á[Eb]guias voarão,
+      Subi[Bb]rão para as altu[Eb]ras;
+      Corre[Ab]rão sem se cansar,
+      Sem fa[Ab]tigar hão de an[Db]dar;
+      Corre[Eb]rão sem se cansar,
+      Sem fati[Eb]gar hão [Bb]de an[Eb]dar;
+      Corre[Ab]rão sem se can[Db]sar,
+      A[Eb]té no céu che[Ab]gar!
       {eoc}
 
-      Em Cristo sempre confiando
-      Socorro vamos ter;
-      O Salvador do céu baixando
-      Virá nos socorrer!
+      Em [Ab]Cristo sempre confiando
+      Socorro vamos [Eb]ter;
+      O [Eb]Salvador do céu baixando
+      Vi[Bb]rá nos socor[Eb]rer!
 
       {soc: Coro}
-      Os que esperam no Senhor
-      Novas forças obterão;
-      Como águias voarão,
-      Subirão para as alturas;
-      Correrão sem se cansar,
-      Sem fatigar hão de andar;
-      Correrão sem se cansar,
-      Sem fatigar hão de andar;
-      Correrão sem se cansar,
-      Até no céu chegar!
+      Os [Ab]que esperam no Senhor
+      Novas [Ab]forças obte[Eb]rão;
+      Como á[Eb]guias voarão,
+      Subi[Bb]rão para as altu[Eb]ras;
+      Corre[Ab]rão sem se cansar,
+      Sem fa[Ab]tigar hão de an[Db]dar;
+      Corre[Eb]rão sem se cansar,
+      Sem fati[Eb]gar hão [Bb]de an[Eb]dar;
+      Corre[Ab]rão sem se can[Db]sar,
+      A[Eb]té no céu che[Ab]gar!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

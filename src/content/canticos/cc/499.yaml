@@ -1,33 +1,35 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 499
 titulo: Tudo Feliz
 versoes:
-  - chordpro: |-
-      Se infeliz nos corre a vida terreal,
-      Temos de deixá-la um dia,
-      Para irmos logo ao lar celestial,
-      Onde tudo é mui feliz.
+  - tom: C
+    chordpro: |-
+      [C]Se infeliz nos corre [C#°]a [G7/D]vida terreal,
+      [G7]Temos de deixá-la um [C]dia,
+      [C]Para irmos logo ao [C7]lar ce[F]lestial,
+      [G7]Onde tudo é mui fe[C]liz.
 
-      Muitos são os males nesta vida aqui;
-      Temos de deixá-la um dia;
-      Alegria plena vamos ter ali,
-      Onde tudo é mui feliz.
+      {soc: Coro}
+      [C]Vamos ver Jesus a[G7]li, [Dm]Sua santa [G]paz fru[C]ir,
+      [C]E com Ele es[C/E]tar seu [F]rosto [C/E]contem[D7]plar,
+      [G7]Grande gozo desfru[C]tar.
+      {eoc}
 
-      A vitória certa que Jesus nos dá,
-      Hemos de gozá-la um dia;
-      A peleja finda, calma nos virá
-      Onde tudo é mui feliz.
+      [C]Muitos são os [C#°]males [G7/D]nesta vida aqui;
+      [G7]Temos de deixá-la um [C]dia;
+      [C]Alegria plena [C7]vamos ter a[F]li,
+      [G7]Onde tudo é mui fe[C]liz.
 
-      Todos os remidos se conhecerão,
-      Sim, ali no céu, um dia;
-      Na alegria santa sempre viverão,
-      Onde tudo é mui feliz.
+      [C]A vitória [C#°]certa [G7/D]que Jesus nos dá,
+      [G7]Hemos de gozá-la um [C]dia;
+      [C]A peleja finda, [C7]calma nos vi[F]rá
+      [G7]Onde tudo é mui fe[C]liz.
 
-      Vamos ver Jesus ali,
-      Sua santa paz fluir,
-      E com ele estar,
-      Seu rosto contemplar,
-      Grande gozo desfrutar.
+      [C]Todos os re[C#°]midos [G7/D]se conhecerão,
+      [G7]Sim, ali no céu, um [C]dia;
+      [C]Na alegria santa [C7]sempre vive[F]rão,
+      [G7]Onde tudo é mui fe[C]liz.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

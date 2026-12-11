@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 116
 titulo: Desejo da Alma
@@ -6,21 +6,28 @@ pessoas:
   - William H.Doane (1832-1915)
   - Fanny Jane Crosby (1820-1915)
 versoes:
-  - chordpro: |-
-      Vem Espírito divino, grande Ensinador!
-      Vem, descobre as nossas almas, Cristo o Salvador
+  - tom: G
+    chordpro: |-
+      [G]Vem, Es[C]pírito di[G]vino, [D7]Grande Ensina[G]dor!
+      [G]Vem! des[C]cobre às nossas [G]almas,
+      [D7]Cristo, o Salva[G]dor!
 
-      {c: Coro}
-      Cristo, Mestre, ouve com favor!
-      Em poder e graça insigne obre o Teu amor
+      {soc: Coro}
+      [G]Cris - [G/B]to, [C]Mestre, [G/D]Ouve com [Em]fa - [D]vor!
+      [G]Em po[C]der e graça in[G]signe, [D7]Obre o teu a[G]mor!
+      {eoc}
 
-      Vem demole os alicerces, da enganosa paz;
-      Aos errados concedendo Salvação veraz.
+      [G]Vem! de[C]mole os ali[G]cerces, [D7]Da enganosa [G]paz,
+      [G]Aos er[C]rados conce[G]dendo,
+      [D7]Salvação ve[G]raz!
 
-      Vem reveste a Tua igreja, de poder e luz;
-      Vem atrai os pecadores, ao Senhor Jesus.
+      [G]Vem! re[C]veste a tua i[G]greja, [D7]De poder e [G]luz!
+      [G]Vem! a[C]trai os peca[G]dores,
+      [D7]Ao Senhor Je[G]sus!
 
-      Maravilhas sobernas, outros povos vem;
-      Oh! derrama a mesma benção, sobre nós também.
+      [G]Mara[C]vilhas sobe[G]ranas, [D7]Outros povos [G]vêem;
+      [G]Oh, der[C]rama a mesma [G]bênção,
+      [D7]Sobre nós tam[G]bém!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

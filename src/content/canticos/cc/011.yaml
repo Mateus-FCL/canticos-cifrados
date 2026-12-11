@@ -1,29 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 11
 titulo: Ao Deus Trino
 pessoas:
   - Luther O.Emerson (1820-1915) - William E.Entzminger (1859-1930)
 versoes:
-  - chordpro: |-
-      Ó Deus bom Pai e benfeitor;
-      A Ti rendemos com ardor
-      Louvor leal sem fim,
-      Senhor de todos nós Sustentador!
+  - tom: Bb
+    chordpro: |-
+      [Bb]Ó [Eb]Deus, bom [Bb]Pai e [Eb]Ben[Gm7]fei - [F/A] - [Bb]tor,
+      [F]A ti [Bb]ren[F]demos [Bb]com [F]ar[Bb]dor
+      Lou[Eb]vor [Gm7]leal [F]sem [C7]fim, Se[F7]nhor,
+      [Bb]De [Eb]todos [Bb]nós [F/A] [Gm7] [Gm/F] [C/E]Sus[F7]ten[Eb/Bb]ta[Bb]dor.
 
-      E Tu Deus Filho ó bom Jesus;
-      Por nós sofreste numa cruz,
-      De Ti nos vem a clara luz,
-      Que nossos pés aos céus conduz!
+      [Bb]E [Eb]Tu, Deus [Bb]Filho, [Eb]ó [Gm7]bom [F/A]Je[Bb]sus!
+      [F]Por nós [Bb]so[F]freste [Bb]nu[F]ma [Bb]cruz;
+      De [Eb]ti nos [Gm7]vem [F]a [C7]clara [F7]luz
+      [Bb]Que [Eb]nossos [Bb]pés [F/A] [Gm7] [Gm/F] [C/E]aos [F7]céus [Eb/Bb]con[Bb]duz.
 
-      Tu Deus Espírito veraz;
-      Oh! nossas almas satisfaz,
-      Com gozo com divina paz,
-      E as nossas aflições desfaz!
+      [Bb]Tu, [Eb]Deus, Es[Bb]píri[Eb]to [Gm7]ve - [F/A] - [Bb]raz,
+      [F]Oh! nos[Bb]sas [F]almas [Bb]sa[F]tis[Bb]faz
+      Com [Eb]gozo, [Gm7]com [F]divi[C7]na [F7]paz,
+      [Bb]E [Eb]as [Bb]nossas [F/A]a - [Gm7] [Gm/F] [C/E]fli[F7]ções [Eb/Bb]des[Bb]faz.
 
-      Ó infinito e excelso Deus;
-      Amparamos embora réus,
-      Com bençãos lá dos céus,
-      A todos nós, os filhos Teus!
+      [Bb]Ó [Eb]infi[Bb]nito e [Eb]ex[Gm7]cel[F/A]so [Bb]Deus
+      [F]Ampa[Bb]ra-[F]nos, em[Bb]bo[F]ra [Bb]réus,
+      Com [Eb]bênçãos, [Gm7]lá [F]dos [C7]altos [F7]céus,
+      [Bb]A [Eb]todos [Bb]nós, [F/A] [Gm7] [Gm/F] [C/E]os [F7]fi[Eb/Bb]lhos [Bb]teus.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

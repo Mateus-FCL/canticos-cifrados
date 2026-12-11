@@ -1,22 +1,27 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 568
 titulo: Casamento
 versoes:
-  - chordpro: |-
-      Benigno Salvador, com tua aprovação,
-      Consagra em doce amor teus servos nesta união;
-      E sobre os noivos faz descer
-      A graça que lhes é mister.
+  - tom: D
+    chordpro: |-
+      [D]Benigno [A/C#]Salva[Bm]dor, [A]com [G]tu-a a [D/F#]a - [Em]pro - [D]va-[A]ção,
+      [A]Con - [A/G]sa[D/F#]gra em [G]doce [D/F#]a - [E7]mor
+      [E/D]teus [A/C#]ser-[D]vos [A/E]nesta [E7]u - [A4]ni[A]ão;
+      [D/F#]E [G]sobre [A/G]os [D/F#]noivos [Am7]faz des[D]cer
+      [D/F#]A [G]gra - [A7]ça [Bm]que [Em/G]lhes [D/A]é [A]mis-[D]ter.
 
-      Em paz os faze andar, unidos no Senhor,
-      E a vida aqui passar em terno e santo amor;
-      Ligados no temor de Deus,
-      Caminhem juntos para os céus.
+      [D]Em paz os [A/C#]faze an[Bm]dar, [A]u - [G]ni - [D/F#]dos [Em]no [D]Se-[A]nhor,
+      [A]E [A/G]a [D/F#]vida a[G]qui [D/F#]pas - [E7]sar
+      [E/D]em [A/C#]ter-[D]no e [A/E]santo [E7]a-[A4]mor; [A]
+      [D/F#]Li - [G]ga - [A/G]dos [D/F#]no te[Am7]mor de [D]Deus,
+      [D/F#]Ca - [G]mi-[A7]nhem [Bm]jun - [Em/G]tos [D/A]para [A]os [D]céus.
 
-      Oh, vem reger seu lar, em que serás o Rei!
-      Seus corações mantém fiéis à tua lei;
-      Socorre-os, pois, na tentação,
-      Consola-os na tribulação.
+      [D]Oh! vem re[A/C#]ger seu [Bm]lar, [A]em [G]que [D/F#]se - [Em]rás [D]o [A]Rei!
+      [A]Seus [A/G]cora[D/F#]ções [G]man - [D/F#]tém [E7]
+      [E/D]Fi - [A/C#]éis [D]à [A/E]tu - [E7]a [A4]lei; [A]
+      [D/F#]So - [G]corre-[A/G]os, [D/F#]pois, na ten[Am7]ta[D]ção,
+      [D/F#]Con - [G]sola-[A7]os [Bm]na [Em/G]tri - [D/A]bu - [A]la-[D]ção.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

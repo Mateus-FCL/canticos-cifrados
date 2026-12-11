@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 47
 titulo: Alegria Perene
@@ -6,23 +6,28 @@ pessoas:
   - Melodia americana
   - Samuel Medley(1738-1799)
 versoes:
-  - chordpro: |-
-      Desperta e canta com fervor, sim ó minha alma a teu Senhor
-      Pois muitos e preciosos bens a ti tem dado com amor.
+  - tom: G
+    chordpro: |-
+      [G]Desperta e can[Em]ta [D]com fervor,
+      [D/C]Sim, [G/B]ó minha al[C]ma, a [G/D]teu [D7]Se[G]nhor;
+      Pois [G/B]muitos e pre[D/C]ciosos bens
+      [G/B]A ti tem da - [C]do [G/D]com [D7]a - [G]mor.
 
-      Oh! que grande amor! oh! que imenso amor;
-      De Cristo pelo pecador!
+      {soc: Coro}
+      [D7]Oh, que grande amor!
+      [D/C]Oh, que imenso amor
+      De [G/B]Cristo [C]pe - lo [G/D]pe - [D7]ca - [G]dor!
+      {eoc}
 
-      Perdido Cristo me encontrou, e dispensou me com paixão;
-      Por Seu tão grande amor de Pai tirou-me desta condição.
+      Per[G]dido, Cris[Em]to me [D]encontrou,
+      [D/C]E [G/B]dispensou-[C]me [G/D]com-[D7]pai[G]xão;
+      Por [G/B]seu tão grande a[D/C]mor de pai
+      Ti[G/B]rou-me des - [C]ta [G/D]con - [D7]di - [G]ção.
 
-      Oh! que grande amor! oh! que imenso amor;
-      De Cristo pelo pecador!
-
-      Eu sei que é mau meu coração, propende sempre para o mal!
-      Mas Ele em paz me guardará com Seu amor que é perenal.
-
-      Oh! que grande amor! oh! que imenso amor;
-      De Cristo pelo pecador!
+      Eu [G]sei que é mau [Em]meu [D]coração;
+      [D/C]Pro - [G/B]pende sem[C]pre [G/D]para [D7]o [G]mal,
+      Mas [G/B]Ele em paz me [D/C]guardará.
+      Com [G/B]seu amor [C]que é [G/D]pe - [D7]re - [G]nal.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

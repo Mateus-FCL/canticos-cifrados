@@ -1,25 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 233
 titulo: Por que Não Já
 versoes:
-  - chordpro: |-
-      Ó corações, considerai
-      A voz de amor do vosso Deus!
-      As vossas culpas, Oh, chorai!
-      Quereis perdão? Por que não já?
+  - tom: D
+    chordpro: |-
+      [D]Ó corações, con[A7]side[D]rai!
+      A [G]voz de amor do [D/A]vosso [A7]Deus
+      As vossas [A7]culpas, [A#°]oh! cho[Bm]rai!
+      Que[G]reis per[D/A]dão? Por [A7]que não [D]já?
 
-      Por que não já? Por que não já?
-      Quereis perdão? Por que não já?
+      {soc: Coro}
+      Por que não [D/F#]já? Por [G]que não [D]já?
+      Quereis per[A]dão? Por [E7]que não [A7]já?
+      Por que não [D]já? Por [D/F#]que não [G]já?
+      [G#°]Quereis per[D/A]dão? Por [A7]que não [D]já?
+      {eoc}
 
-      Pois o amanhã não sei se vem,
-      Também não sei o que trará;
-      A vida é incerta a vós também.
-      Quereis perdão? Por que não já?
+      [D]Pois amanhã não [A7]sei se [D]vem;
+      Tam[G]bém não sei o [D/A]que tra[A7]rá.
+      A vida é in[A7]certa a [A#°]vós tam[Bm]bém.
+      Que[G]reis per[D/A]dão? Por [A7]que não [D]já?
 
-      O bom Senhor ao pecador
-      A graça não recusará;
-      Uni-vos, pois, ao Salvador.
-      Quereis perdão? Por que não já?
+      [D]O bom Senhor ao [A7]peca[D]dor
+      A [G]graça não re[D/A]cusa[A7]rá,
+      Uni-vos, [A7]pois, ao [A#°]Salva[Bm]dor.
+      Que[G]reis per[D/A]dão? Por [A7]que não [D]já?
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

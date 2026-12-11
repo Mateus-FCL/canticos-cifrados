@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 82
 titulo: Um Meigo Salvador
 versoes:
-  - chordpro: |-
-      Um Salvador meigo eu tenho,
-      A quem antes não conheci;
-      Agora, alegre, eu venho
-      Contando a todos que O vi.
+  - tom: G
+    chordpro: |-
+      Um [G]Salvador [D]meigo eu [G]tenho,
+      A [G]quem antes [A]não conhe[D]ci;
+      A[Am]gora, alegre, eu [B]ve[Em]nho
+      Con[A]tando a todos que O [D]vi.
 
       {soc: Coro}
-      Todos, todos verão,
-      Todos, todos verão;
-      Jesus glorioso e bondoso,
-      Sim, todos, todos verão.
+      [G]Todos, todos ve[Am]rão,
+      [D]Todos, todos ve[G]rão;
+      Je[G]sus glorioso e bon[C]doso,
+      Sim, [D]todos, todos ve[G]rão.
       {eoc}
 
-      De todos, é o mais formoso,
-      Imagem da glória de Deus;
-      Tornou-me alegre e ditoso,
-      E herdeiro da glória dos céus.
+      De [G]todos, [D]é o mais for[G]moso,
+      I[G]magem da gló[A]ria de [D]Deus;
+      Tor[Am]nou-me alegre e di[B]to[Em]so,
+      E her[A]deiro da glória dos [D]céus.
 
       {soc: Coro}
-      Todos, todos verão,
-      Todos, todos verão;
-      Jesus glorioso e bondoso,
-      Sim, todos, todos verão.
+      [G]Todos, todos ve[Am]rão,
+      [D]Todos, todos ve[G]rão;
+      Je[G]sus glorioso e bon[C]doso,
+      Sim, [D]todos, todos ve[G]rão.
       {eoc}
 
-      Se os ímpios me armarem cilada.
-      Na senda que hei de trilhar,
-      Jesus me dará boa espada,
-      E os laços eu hei de cortar.
+      Se os [G]ímpios me ar[D]marem ci[G]lada.
+      Na [G]senda que [A]hei de tri[D]lhar,
+      Je[Am]sus me dará boa es[B]pa[Em]da,
+      E os [A]laços eu hei de cor[D]tar.
 
       {soc: Coro}
-      Todos, todos verão,
-      Todos, todos verão;
-      Jesus glorioso e bondoso,
-      Sim, todos, todos verão.
+      [G]Todos, todos ve[Am]rão,
+      [D]Todos, todos ve[G]rão;
+      Je[G]sus glorioso e bon[C]doso,
+      Sim, [D]todos, todos ve[G]rão.
       {eoc}
 
-      A vida e o amor Tu me deste,
-      Porque Tu amaste a mim,
-      Tornou, sim, a glória celeste,
-      Minha sorte bendita, enfim.
+      A [G]vida e o a[D]mor Tu me [G]deste,
+      Por[G]que Tu a[A]maste a [D]mim,
+      Tor[Am]nou, sim, a glória ce[B]les[Em]te,
+      Minha [A]sorte bendita, en[D]fim.
 
       {soc: Coro}
-      Todos, todos verão,
-      Todos, todos verão;
-      Jesus glorioso e bondoso,
-      Sim, todos, todos verão.
+      [G]Todos, todos ve[Am]rão,
+      [D]Todos, todos ve[G]rão;
+      Je[G]sus glorioso e bon[C]doso,
+      Sim, [D]todos, todos ve[G]rão.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 477
 titulo: Sede Fortes
 versoes:
-  - chordpro: |-
+  - tom: F
+    chordpro: |-
       Sede fortes, irmãos na lida,
       E Cristo quem vos conduz;
-      Garantindo eterna vida,
-      Aos que trilharem na luz.
+      [C]Garantindo eterna vida,
+      [C]Aos que trilharem na [F]luz.
 
       {soc: Coro}
-      Sim, andai na luz de Cristo,
-      Libertos da eterna dor;
-      Buscai, vós que a tendes visto,
-      A glória do Redentor!
+      [F]Sim, andai na luz de Cristo,
+      [F]Libertos [Dm]da eterna [Gm]dor;
+      Bus[C]cai, vós que a tendes [F]visto,
+      A [Gm]glória [C]do Reden[F]tor!
       {eoc}
 
-      Sede santos, velai orando,
-      Amai com santo fervor;
-      Muitos ficarão chorando,
-      Na vinda do Salvador.
+      [F]Sede santos, velai orando,
+      [F]Amai com santo fer[C]vor;
+      [C]Muitos ficarão chorando,
+      [C]Na vinda do Salva[F]dor.
 
       {soc: Coro}
-      Sim, andai na luz de Cristo,
-      Libertos da eterna dor;
-      Buscai, vós que a tendes visto,
-      A glória do Redentor!
+      [F]Sim, andai na luz de Cristo,
+      [F]Libertos [Dm]da eterna [Gm]dor;
+      Bus[C]cai, vós que a tendes [F]visto,
+      A [Gm]glória [C]do Reden[F]tor!
       {eoc}
 
-      Os fiéis adormecidos,
-      A voz do anjo ouvirão;
-      Transformados os remidos,
-      A Cristo encontrarão.
+      [F]Os fiéis adormecidos,
+      [F]A voz do anjo ouvi[C]rão;
+      [C]Transformados os remidos,
+      [C]A Cristo encontra[F]rão.
 
       {soc: Coro}
-      Sim, andai na luz de Cristo,
-      Libertos da eterna dor;
-      Buscai, vós que a tendes visto,
-      A glória do Redentor!
+      [F]Sim, andai na luz de Cristo,
+      [F]Libertos [Dm]da eterna [Gm]dor;
+      Bus[C]cai, vós que a tendes [F]visto,
+      A [Gm]glória [C]do Reden[F]tor!
       {eoc}
 
-      E vereis naquele dia
-      Sua glória em esplendor,
-      Fruireis paz e alegria,
-      Nos braços do Salvador.
+      [F]E vereis naquele dia
+      [F]Sua glória em esplen[C]dor,
+      [C]Fruireis paz e alegria,
+      [C]Nos braços do Salva[F]dor.
 
       {soc: Coro}
-      Sim, andai na luz de Cristo,
-      Libertos da eterna dor;
-      Buscai, vós que a tendes visto,
-      A glória do Redentor!
+      [F]Sim, andai na luz de Cristo,
+      [F]Libertos [Dm]da eterna [Gm]dor;
+      Bus[C]cai, vós que a tendes [F]visto,
+      A [Gm]glória [C]do Reden[F]tor!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

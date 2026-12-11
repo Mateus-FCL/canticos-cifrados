@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 358
 titulo: Senhor, Manda Teu Poder
 versoes:
-  - chordpro: |-
-      Os fiéis oravam unidos
-      Num cenáculo ao Senhor,
-      Quando foi do céu descido
-      O real Consolador!
+  - tom: F
+    chordpro: |-
+      Os [F]fiéis oravam unidos
+      Num ce[C]náculo ao Se[F]nhor,
+      Quando [F]foi do céu descido
+      O [C]real Consola[F]dor!
 
       {soc: Coro}
-      Senhor, manda já o Teu poder.
-      Senhor, manda já o Teu poder.
-      Senhor, manda já o Teu poder,
-      E batiza cada Um!
+      [F]Senhor, manda já o Teu poder.
+      [C]Senhor, manda [F]já o Teu poder.
+      [F]Senhor, manda já o Teu poder,
+      E ba[C]tiza cada [F]Um!
       {eoc}
 
-      Qual um Vento veemente,
-      O poder a casa encheu;
-      Línguas vieram sobre os crentes,
-      Mas de fogo, lá do céu!
+      Qual um [F]Vento veemente,
+      O po[C]der a casa en[F]cheu;
+      Línguas [F]vieram sobre os crentes,
+      Mas de [C]fogo, lá do [F]céu!
 
       {soc: Coro}
-      Senhor, manda já o Teu poder.
-      Senhor, manda já o Teu poder.
-      Senhor, manda já o Teu poder,
-      E batiza cada Um!
+      [F]Senhor, manda já o Teu poder.
+      [C]Senhor, manda [F]já o Teu poder.
+      [F]Senhor, manda já o Teu poder,
+      E ba[C]tiza cada [F]Um!
       {eoc}
 
-      Noutras línguas, sim, falaram.
-      Como Cristo concedeu;
-      Do Espírito transbordaram,
-      Exaltando o Rei do céu!
+      Noutras [F]línguas, sim, falaram.
+      Como [C]Cristo conce[F]deu;
+      Do Es[F]pírito transbordaram,
+      Exal[C]tando o Rei do [F]céu!
 
       {soc: Coro}
-      Senhor, manda já o Teu poder.
-      Senhor, manda já o Teu poder.
-      Senhor, manda já o Teu poder,
-      E batiza cada Um!
+      [F]Senhor, manda já o Teu poder.
+      [C]Senhor, manda [F]já o Teu poder.
+      [F]Senhor, manda já o Teu poder,
+      E ba[C]tiza cada [F]Um!
       {eoc}
 
-      O poder foi prometido
-      Para os servos do Senhor:
-      E p’ra todos concedido,
-      Se o pedirem com fervor!
+      O po[F]der foi prometido
+      Para os [C]servos do Se[F]nhor:
+      E p’ra [F]todos concedido,
+      Se o pe[C]direm com fer[F]vor!
 
       {soc: Coro}
-      Senhor, manda já o Teu poder.
-      Senhor, manda já o Teu poder.
-      Senhor, manda já o Teu poder,
-      E batiza cada Um!
+      [F]Senhor, manda já o Teu poder.
+      [C]Senhor, manda [F]já o Teu poder.
+      [F]Senhor, manda já o Teu poder,
+      E ba[C]tiza cada [F]Um!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

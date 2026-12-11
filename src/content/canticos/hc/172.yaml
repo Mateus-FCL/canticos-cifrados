@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 172
 titulo: Ó Vem Te Entregar
 versoes:
-  - chordpro: |-
-      Ó pecador, cansado e abatido,
-      que neste mundo vagas, sem consolação!
-      Se queres ser, de graça, revestido,
-      Aceita Cristo, e Sua salvação.
+  - tom: G
+    chordpro: |-
+      Ó peca[G]dor, cansado e abatido,
+      que neste [D]mundo vagas, sem con[G]solação!
+      Se queres [G]ser, de graça, reves[C]tido,
+      Aceita [D]Cristo, e Sua salva[G]ção.
 
       {soc: Coro}
-      Ó vem te entregar
-      Ao grande Salvador,
-      Que veio te salvar,
-      E te espera, cheio de amor.
+      Ó [G]vem te entre[C]gar
+      Ao [D]grande Salva[G]dor,
+      Que [G]veio te sal[C]var,
+      E te es[D]pera, cheio de a[G]mor.
       {eoc}
 
-      Ó pecador, se estás desanimado,
-      Porque o mal domina todo o teu ser,
-      Ó crê em Cristo, o crucificado,
-      E contra o vício tu terás poder.
+      Ó peca[G]dor, se estás desanimado,
+      Porque o [D]mal domina todo [G]o teu ser,
+      Ó crê em [G]Cristo, o crucifi[C]cado,
+      E contra o [D]vício tu terás po[G]der.
 
       {soc: Coro}
-      Ó vem te entregar
-      Ao grande Salvador,
-      Que veio te salvar,
-      E te espera, cheio de amor.
+      Ó [G]vem te entre[C]gar
+      Ao [D]grande Salva[G]dor,
+      Que [G]veio te sal[C]var,
+      E te es[D]pera, cheio de a[G]mor.
       {eoc}
 
-      Ó pecador, por que não te entregas
-      A Jesus Cristo, o bondoso Salvador?
-      Que, vindo a morte, grato te carrega
-      Ao Paraíso, ao país de amor!
+      Ó peca[G]dor, por que não te entregas
+      A Jesus [D]Cristo, o bondoso [G]Salvador?
+      Que, vindo a [G]morte, grato te car[C]rega
+      Ao Pa[D]raíso, ao país de a[G]mor!
 
       {soc: Coro}
-      Ó vem te entregar
-      Ao grande Salvador,
-      Que veio te salvar,
-      E te espera, cheio de amor.
+      Ó [G]vem te entre[C]gar
+      Ao [D]grande Salva[G]dor,
+      Que [G]veio te sal[C]var,
+      E te es[D]pera, cheio de a[G]mor.
       {eoc}
 
-      Se comoção tu sentes em tu’alma,
-      E queres hoje receber a salvação,
-      Aceita Cristo, com fá e com calma,
-      Vem te entregar, de todo o coração.
+      Se como[G]ção tu sentes em tu’alma,
+      E queres [D]hoje receber a [G]salvação,
+      Aceita [G]Cristo, com fá e com [C]calma,
+      Vem te entre[D]gar, de todo o cora[G]ção.
 
       {soc: Coro}
-      Ó vem te entregar
-      Ao grande Salvador,
-      Que veio te salvar,
-      E te espera, cheio de amor.
+      Ó [G]vem te entre[C]gar
+      Ao [D]grande Salva[G]dor,
+      Que [G]veio te sal[C]var,
+      E te es[D]pera, cheio de a[G]mor.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

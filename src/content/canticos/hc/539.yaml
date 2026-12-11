@@ -1,22 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 539
 titulo: Ao Pensar na Dor Crucial
 versoes:
-  - chordpro: |-
-      Ao pensar no sofrer e na dor crucial
-      Que na cruz suportou por amor nosso Rei,
-      Próprio eu, vida, enfim, e prazer mundanal,
-      Coisas vãs aqui nunca mais amarei.
+  - tom: F
+    chordpro: |-
+      Ao pen[F]sar no sofrer e na [Bb]dor [C]cru[F]cial
+      Que na [F]cruz supor[Bb]tou por a[F]mor nosso [C]Rei,
+      Próprio [F]eu, vida, enfim, e pra[Bb]zer [C]munda[F]nal,
+      Coisas [Bb]vãs a[F]qui nunca [C]mais ama[F]rei.
 
-      Destas mãos, destes pés sangue está a jorrar,
-      Manancial de poder, e de paz, e de amor.
-      Sempre irei nesta cruz do Senhor me gloriar,
-      Neste amor sem fim pelo vil pecador.
+      Destas [F]mãos, destes pés sangue es[Bb]tá [C]a jor[F]rar,
+      Manan[F]cial de po[Bb]der, e de [F]paz, e de a[C]mor.
+      Sempre i[F]rei nesta cruz do Se[Bb]nhor [C]me glo[F]riar,
+      Neste a[Bb]mor sem [F]fim pelo [C]vil peca[F]dor.
 
-      Nem do Céu a extensão é capaz de conter
-      A amplidão sem igual e o poder deste amor.
-      Lá no Céu, pela fé neste amor e poder,
-      Estarei aos pés do meu bom Salvador.
+      Nem do [F]Céu a extensão é ca[Bb]paz [C]de con[F]ter
+      A ampli[F]dão sem i[Bb]gual e o po[F]der deste a[C]mor.
+      Lá no [F]Céu, pela fé neste a[Bb]mor [C]e po[F]der,
+      Esta[Bb]rei aos [F]pés do meu [C]bom Salva[F]dor.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

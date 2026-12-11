@@ -1,22 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 173
 titulo: Mais Amor
 versoes:
-  - chordpro: |-
-      Ó meu Deus, Te peço: Dá-me mais amor,
-      Pois no teu serviço quero ter fervor!
-      Em teu Filho creio, nEle esperarei;
-      Cumpre o que Te rogo, meu bendito Rei.
+  - tom: C
+    chordpro: |-
+      [C]Ó meu Deus, Te [F]pe - [C]ço: dá-me [G]mais [F/A]a - [G/B]mor,
+      [C]Pois no teu ser[F]vi - [C]ço quero [G]ter [F/A]fer - [G/B]vor
+      [G/F]Em teu Filho [C/E]creio, nele es[Dm7]pe - [Dm/C]ra - [G/B]rei;
+      [C]Cumpre [G/B]o [Am]que [Em]te [F]ro - [Dm]go, [C/G]meu ben[F/G]di - [G7]to [C]Rei.
 
-      Em Jesus confio, pois que me salvou;
-      Derramou seu sangue, seu amor mostrou,
-      E das densas trevas para a sua luz
-      Me tirou, e agora sempre me conduz.
+      [C]Em Jesus con[F]fi - [C]o, pois que [G]me [F/A]sal - [G/B]vou
+      [C]Derramou seu [F]san[C]gue, seu a[G]mor [F/A]mos-[G/B]trou.
+      [G/F]E das densas [C/E]trevas para a [Dm7]su - [Dm/C]a [G/B]luz
+      [C]Me [G/B]ti - [Am]rou, [Em]e [F]a - [Dm]go - [C/G]ra sempre [F/G]me [G7]con-[C]duz
 
-      Sempre hei de segui-Lo, sim, de coração,
-      Pois que me protege sua forte mão;
-      Ele é poderoso para me guiar
-      Sempre no caminho em que convém andar.
+      [C]Sempre hei de se[F]guí-[C]lo, sim, de [G]co - [F/A]ra - [G/B]ção;
+      [C]Pois que me pro[F]te - [C]ge sua [G]for - [F/A]te [G/B]mão;
+      [G/F]Ele é pode[C/E]roso para [Dm7]me [Dm/C]gui - [G/B]ar
+      [C]Sem[G/B]pre [Am]no [Em]ca-[F]minho [Dm]em [C/G]que con[F/G]vém [G7]an-[C]dar.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

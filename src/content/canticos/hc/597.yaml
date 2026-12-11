@@ -1,22 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 597
 titulo: Graça Dou
 versoes:
-  - chordpro: |-
-      Graças dou por esta vida: pelo bem que revelou.
-      Graças dou pelo futuro, e por tudo que passou.
-      Pelas bênçãos derramadas, pela dor, pela aflição,
-      Pela graça revelada! - graças dou pelo perdão.
+  - tom: Bb
+    chordpro: |-
+      Graças [Bb]dou por esta [F]vida: pelo bem que reve[Bb]lou.
+      Graças [Bb]dou pelo fu[Eb]turo, e por [F]tudo que pas[Bb]sou.
+      Pelas [Eb]bênçãos derra[Bb]madas, pela dor, pela afli[F]ção,
+      Pela [Bb]graça reve[Eb]lada! - graças [F]dou pelo per[Bb]dão.
 
-      Graças pelo azul celeste e por nuvens que há também,
-      Pelas rosas do caminho, por espinhos que elas têm,
-      Pela escuridão da noite, pela estrela que brilhou,
-      Pela prece respondida, pelo sonho que falhou.
+      Graças [Bb]pelo azul ce[F]leste e por nuvens que há tam[Bb]bém,
+      Pelas [Bb]rosas do ca[Eb]minho, por es[F]pinhos que elas [Bb]têm,
+      Pela es[Eb]curidão da [Bb]noite, pela estrela que bri[F]lhou,
+      Pela [Bb]prece respon[Eb]dida, pelo [F]sonho que fa[Bb]lhou.
 
-      Pela cruz e o sofrimento e por toda provação,
-      Pelo amor que é sem medida, pela paz no coração,
-      Pela lágrima vertida, pelo alivio que é sem par.
-      Pelo dom da eterna vida, sempre graças hei de dar!
+      Pela [Bb]cruz e o sofri[F]mento e por toda prova[Bb]ção,
+      Pelo a[Bb]mor que é sem me[Eb]dida, pela [F]paz no cora[Bb]ção,
+      Pela [Eb]lágrima ver[Bb]tida, pelo alivio que é sem [F]par.
+      Pelo [Bb]dom da eterna [Eb]vida, sempre [F]graças hei de [Bb]dar!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

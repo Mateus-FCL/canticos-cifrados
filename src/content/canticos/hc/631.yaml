@@ -1,67 +1,69 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 631
 titulo: Neste Lugar
 versoes:
-  - chordpro: |-
-      Eis plantada neste dia,
-      Qual semente singular,
-      Esta pedra - que alegria
-      Faz o povo aqui cantar!
+  - tom: Bb
+    chordpro: |-
+      [Bb]Eis plantada neste dia,
+      [Eb]Qual se[C]mente singu[F]lar,
+      [Bb]Esta pedra - que alegria
+      [C]Faz o povo aqui can[F]tar!
 
       {soc: Coro}
-      Ouvi, oh! Terra e toda gente,
-      O louvor, a gratidão
-      A Jesus e ao Pai somente
-      Pelas almas que virão!
+      Ou[F]vi, oh! Terra e toda [Bb]gente,
+      [Gm]O lou[A]vor, a grati[D]dão
+      [Bb]A Jesus e ao Pai so[Eb]mente
+      [Cm]Pelas almas [F]que vi[Bb]rão!
       {eoc}
 
-      Tantas vidas tão vazias
-      Ou repletas de aflição,
-      Neste templo, novos dias
-      No Senhor desfrutarão!
+      [Bb]Tantas vidas tão vazias
+      [Eb]Ou re[C]pletas de afli[F]ção,
+      [Bb]Neste templo, novos dias
+      [C]No Senhor desfruta[F]rão!
 
       {soc: Coro}
-      Ouvi, oh! Terra e toda gente,
-      O louvor, a gratidão
-      A Jesus e ao Pai somente
-      Pelas almas que virão!
+      Ou[F]vi, oh! Terra e toda [Bb]gente,
+      [Gm]O lou[A]vor, a grati[D]dão
+      [Bb]A Jesus e ao Pai so[Eb]mente
+      [Cm]Pelas almas [F]que vi[Bb]rão!
       {eoc}
 
-      Quantos jovens sem futuro
-      A esta Casa hão de chegar
-      -E desfeito o negro muro
-      Paz e amor vão respirar!
+      [Bb]Quantos jovens sem futuro
+      [Eb]A esta [C]Casa hão de che[F]gar
+      -[Bb]E desfeito o negro muro
+      [C]Paz e amor vão respi[F]rar!
 
       {soc: Coro}
-      Ouvi, oh! Terra e toda gente,
-      O louvor, a gratidão
-      A Jesus e ao Pai somente
-      Pelas almas que virão!
+      Ou[F]vi, oh! Terra e toda [Bb]gente,
+      [Gm]O lou[A]vor, a grati[D]dão
+      [Bb]A Jesus e ao Pai so[Eb]mente
+      [Cm]Pelas almas [F]que vi[Bb]rão!
       {eoc}
 
-      Mães e esposas suspirosas
-      A clamar, aqui virão;
-      Logo após. vitoriosas,
-      Glória e glória ao Rei darão!
+      [Bb]Mães e esposas suspirosas
+      [Eb]A cla[C]mar, aqui vi[F]rão;
+      [Bb]Logo após. vitoriosas,
+      [C]Glória e glória ao Rei da[F]rão!
 
       {soc: Coro}
-      Ouvi, oh! Terra e toda gente,
-      O louvor, a gratidão
-      A Jesus e ao Pai somente
-      Pelas almas que virão!
+      Ou[F]vi, oh! Terra e toda [Bb]gente,
+      [Gm]O lou[A]vor, a grati[D]dão
+      [Bb]A Jesus e ao Pai so[Eb]mente
+      [Cm]Pelas almas [F]que vi[Bb]rão!
       {eoc}
 
-      Muitos seres quebrantados,
-      Nesta Casa de Oração,
-      Pelo Espírito visitados,
-      “Aleluia!” exclamarão.
+      [Bb]Muitos seres quebrantados,
+      [Eb]Nesta [C]Casa de Ora[F]ção,
+      [Bb]Pelo Espírito visitados,
+      “[C]Aleluia!” exclama[F]rão.
 
       {soc: Coro}
-      Ouvi, oh! Terra e toda gente,
-      O louvor, a gratidão
-      A Jesus e ao Pai somente
-      Pelas almas que virão!
+      Ou[F]vi, oh! Terra e toda [Bb]gente,
+      [Gm]O lou[A]vor, a grati[D]dão
+      [Bb]A Jesus e ao Pai so[Eb]mente
+      [Cm]Pelas almas [F]que vi[Bb]rão!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

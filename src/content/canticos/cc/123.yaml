@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 123
 titulo: Bendito Cordeiro
@@ -6,31 +6,41 @@ pessoas:
   - Henry Southwick Perkins (1833-1914)
   - Eden Reeder Latta (1839- ?)
 versoes:
-  - chordpro: |-
-      Seja bendito o Cordeiro, que na cruz por nós padeceu,
-      Seja bendito o Seu sangue que por nós pecadores verteu.
-      Eis nesse sangue lavados, com roupas que tão alvas são,
-      Os pecadores remidos, que perante seu Deus hoje estão!
+  - tom: D
+    chordpro: |-
+      [D]Seja bendito Cor[F#m]dei - [Bm]ro,
+      Que na [Em]cruz por nós pade[A4]ceu! [A]
+      [D]Seja bendito o seu [F#m]san - [Bm]gue,
+      Que por [Em]nós, peca[A]dores, ver[D]teu! [C/E]
+      [D/F#]Eis [G]nesse sangue la[D]va - [Am7]dos, [D7]
+      [G]Com roupas [E/G#]que tão alvas [A4]são, [A]
+      [D]Os pecadores re[F#m]mi - [B7]dos,
+      Que pe[Em]rante seu [A]Deus hoje es[D]tão! [A] [G/B] [A/C#]
 
-      Alvo mais que a neve, alvo mais que a neve,
-      Sim nesse sangue lavado, mais alvo que a neve serei!
+      {soc: Coro}
+      [D]Alvo [D/F#] mais que a [A/E]ne - [A]ve!
+      [Em]Alvo [A7] mais que a [D]ne[D#°] - [Em]ve! [A7]
+      [D]Sim, nesse [D/F#]sangue la[G]va - [Em]do,
+      [F°]Mais [D/F#]al - [Bm]vo que a [Em]ne - [A7]ve se[D]rei! [G] [D]
+      {eoc}
 
-      Quão espinhosa a coroa, que Jesus por nós suportou,
-      Oh quão profundas as chagas, Que nos provam o quanto Ele amou.
-      Eis nessas chagas pureza, para o mais torpe pecador,
-      Pois que mais alvos que a neve,
-      O Teu sangue nos torna Senhor!
+      [D]Quão espinhosa a co[F#m]ro - [Bm]a,
+      Que Je[Em]sus por nós supor[A4]tou! [A]
+      [D]Oh, quão profundas as [F#m]cha - [Bm]gas,
+      Que nos [Em]provam o [A]quanto ele a[D]mou! [C/E]
+      [D/F#]Eis, [G]nessas chagas, pu[D]re - [Am7]za, [D7]
+      [G]Para o mais [E/G#]torpe peca[A4]dor, [A]
+      [D]Pois que mais alvos que a [F#m]ne - [B7]ve,
+      O teu [Em]sangue nos [A]torna, Se[D]nhor! [A] [G/B] [A/C#]
 
-      Alvo mais que a neve, alvo mais que a neve,
-      Sim nesse sangue lavado, mais alvo que a neve serei!
-
-      Se nós a Ti confessarmos, e seguirmos a Tua luz,
-      Tu não somente perdoas, purificas também ó Jesus.
-      Sim e todo o pecado, que maravilha desse amor,
-      Pois que mais alvo que a neve
-      O Teu sangue nos torna Senhor!
-
-      Alvo mais que a neve, alvo mais que a neve,
-      Sim nesse sangue lavado, mais alvo que a neve serei!
+      [D]Se nós a ti confes[F#m]sar - [Bm]mos,
+      E se[Em]guirmos na tua [A4]luz, [A]
+      [D]Tu não somente per[F#m]do - [Bm]as,
+      Puri[Em]ficas tam[A]bém, ó Je[D]sus, [C/E]
+      [D/F#]Sim, [G]e de todo pe[D]ca - [Am7]do! [D7]
+      [G]Que mara[E/G#]vilha desse a[A4]mor! [A]
+      [D]Pois que mais alvos que a [F#m]ne - [B7]ve,
+      O teu [Em]sangue nos [A]torna, Se[D]nhor! [A] [G/B] [A/C#]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

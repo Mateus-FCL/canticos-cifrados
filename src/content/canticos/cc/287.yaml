@@ -1,34 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 287
 titulo: Com Jesus
 versoes:
-  - chordpro: |-
-      Triste e sombrio foi meu viver,
-      Longe de ti, meu Salvador;
-      Paz e perdão de ti venho obter,
-      Junto de ti, Senhor.
-      Foi grande a luta da provação,
-      Tenho sofrido muita aflição;
-      Pra confortar o meu coração,
-      Eu venho a ti, Senhor!
+  - tom: A
+    chordpro: |-
+      [A]Triste e som[A/C#]brio [D]foi meu vi[A]ver,
+      [A]Lon - [E/G#]ge [D/F#]de [E7]ti, meu Salva[A]dor
+      [A]Paz e per[A/C#]dão de [D]ti venho ob[A]ter,
+      [F#m]Junto de [E4]ti, [E]Se-[A]nhor. [A/C#]
+      [D]Foi grande a luta [A]da provação,
+      [E7]Tenho sofrido [B7]muita afli[E7]ção;
+      [A]Pra confor[A/C#]tar o [D]meu cora[A]ção,
+      [D/F#]Eu venho a [E]ti, Se[A]nhor.
 
-      Minhas vaidades atirarei
-      Longe de mim, ó Salvador;
-      Pois teu querer será minha lei,
-      Servir-te-ei, Senhor.
-      O teu amor desejo provar,
-      A tua graça quero gozar.
-      Sempre contigo almejo ficar,
-      Teu sempre quero ser.
+      [A]Minhas vai[A/C#]dades [D]atira[A]rei
+      [A]Lon-[E/G#]ge [D/F#]de [E7]mim, ó Salva[A]dor;
+      [A]Pois teu que[A/C#]rer se[D]rá minha [A]lei,
+      [F#m]Servir-te-[E4]ei, [E]Se-[A]nhor. [A/C#]
+      [D]O teu amor de[A]sejo provar,
+      [E7]A tua graça [B7]quero go[E7]zar,
+      [A]Sempre con[A/C#]tigo al[D]mejo fi[A]car;
+      [D/F#]Teu sempre [E]quero [A]ser.
 
-      Medo da morte nunca terei;
-      Perto de mim tu sempre estás,
-      Pois ao teu lar decerto eu irei,
-      Tu me receberás.
-      Junto a ti, pois, quero viver,
-      Junto a ti eu vou combater,
-      Junto a ti vencer ou morrer,
-      Cristo, meu Salvador.
+      [A]Medo da [A/C#]morte [D]nunca te[A]rei,
+      [A]Per - [E/G#]to [D/F#]de [E7]mim tu sempre es[A]tás;
+      [A]Pois ao teu [A/C#]lar de [D]certo eu i[A]rei,
+      [F#m]Tu me re[E4]ce-[E]be-[A]rás. [A/C#]
+      [D]Junto de ti, pois, [A]quero viver,
+      [E7]Junto de ti eu [B7]vou comba[E7]ter,
+      [A]Junto de [A/C#]ti ven[D]cer ou mor[A]rer,
+      [D/F#]Cristo, meu [E]Salva[A]dor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

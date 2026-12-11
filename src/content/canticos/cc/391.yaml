@@ -1,47 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 391
 titulo: Estou Contente
 versoes:
-  - chordpro: |-
-      Oh, como estou contente,
-      Feliz, meu coração!
-      Porque Jesus, meu Mestre,
-      Ouviu minha oração;
-      E livre já das trevas,
-      Agora vejo a luz;
-      Bendito seja Cristo,
-      Por mim levou a cruz!
+  - tom: C
+    chordpro: |-
+      [C]Oh! como es[G]tou con[C]tente, fe[G4]liz meu [G]cora[C]ção!
+      Por[C]que Je[F]sus meu [C]Mestre ou[Am]viu minha o[D7]ra[G7]ção;
+      E [Dm]livre [G7]já das [C]trevas, a[Dm]gora [G7]vejo a [C]luz;
+      Ben[C]dito [F]seja [C]Cristo, por [G4]mim le[G]vou a [C]cruz!
 
-      Desamparado estive,
-      Mas Cristo me buscou;
-      Estive desviado,
-      Mas Ele me encontrou;
-      Seu sangue tão precioso
-      Da morte me remiu;
-      Em hora tão radiante
-      Da culpa me eximiu!
+      {soc: Coro}
+      Canta[C]rei na [F]sua [C]glória, [C4] [C]Canta[F]remos ale[C]luia
+      [D7]Jubilosos, lá no [G7]céu.
+      Canta[C]rei na [F]sua [C]glória, [F] [C]Canta[F]remos ale[C]luia
+      [F6]Jubi[G7]losos, lá no [C]céu.
+      {eoc}
 
-      Perante o trono branco,
-      Oh, bem queria eu
-      Ver todos os remidos
-      Na glória lá no céu!
-      Oh, que inefável gozo
-      Ao ver meu Salvador,
-      E as hostes mui gloriosas
-      Cantando seu louvor!
+      [C]Desampa[G]rado es[C]tive, mas [G4]Cristo [G]me bus[C]cou;
+      [C]Es[F]tive des[C]viado, mas [Am]Ele me en[D7]con[G7]trou;
+      Seu [Dm]sangue [G7]tão pre[C]cioso da [Dm]morte [G7]me re[C]miu;
+      [C]Em [F]hora tão ra[C]diante, da [G4]culpa me e[G]xi[C]miu!
 
-      Eu viverei pra Cristo
-      Enquanto aqui ficar,
-      Té quando ao lar celeste
-      Meu Mestre me chamar;
-      Feliz e sempre alegre
-      Serei no eterno lar,
-      Cantando as aleluias
-      Ao Redentor sem-par!
+      [C]Pe[G]rante o [C]trono branco, oh! [G4]bem que[G]ria [C]eu
+      [C]Ver [F]todos os [C]remidos na [Am]glória [D7]lá no [G7]céu!
+      Oh! [Dm]que ine[G7]fável [C]gozo ao [Dm]ver meu [G7]Salva[C]dor,
+      E as [C]hostes [F]mui glori[C]osas can[G4]tando [G]seu lou[C]vor!
 
-      Cantarei na sua glória,
-      Cantaremos aleluia,
-      Jubilosos, lá no céu. (bis)
+      [C]Eu vi[G]verei pra [C]Cristo en[G4]quanto a[G]qui fi[C]car,
+      Té [C]quando ao [F]lar ce[C]leste meu [Am]Mestre [D7]me cha[G7]mar;
+      Fe[Dm]liz e [G7]sempre a[C]legre se[Dm]rei no e[G7]terno [C]lar,
+      Can[C]tando as [F]aleluias [C]ao Re[G4]dentor [G]sem [C]par!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

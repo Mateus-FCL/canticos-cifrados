@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 469
 titulo: Ao Estrugir a Trombeta
 versoes:
-  - chordpro: |-
-      Quando a angelical trombeta neste mundo estrugir,
-      O meu nome ouvirei Jesus chamar;
-      Pois eu creio na promessa, e que Deus a vai cumprir
-      Quando ouvir Jesus meu nome proclamar!
+  - tom: Eb
+    chordpro: |-
+      Quando a an[Eb]gelical trombeta neste mundo estrugir,
+      O meu [Eb]nome ouvirei Jesus cha[Bb]mar;
+      Pois eu [Eb]creio na promessa, e que Deus a vai cumprir
+      Quando ou[Eb]vir Jesus meu nome proclamar!
 
       {soc: Coro}
-      Glória! Glória! Aleluia!
-      O meu nome ouvirei Jesus chamar;
-      Glória! Glória! Aleluia!
-      Eu espero ouvir Jesus a me chamar.
+      [Eb]Glória! Glória! Aleluia!
+      O meu [Eb]nome ouvirei Jesus cha[Bb]mar;
+      [Eb]Glória! Glória! Aleluia!
+      Eu es[Bb]pero ouvir Jesus a me cha[Eb]mar.
       {eoc}
 
-      Quando o céu for enrolado e o sol não der mais luz,
-      O meu nome ouvirei Jesus chamar;
-      Passarão a terra, o mar, mas permanecerá Jesus,
-      Que meu nome vai na glória pronunciar.
+      Quando o [Eb]céu for enrolado e o sol não der mais luz,
+      O meu [Eb]nome ouvirei Jesus cha[Bb]mar;
+      Passa[Eb]rão a terra, o mar, mas permanecerá Jesus,
+      Que meu no[Eb]me vai na glória pronunciar.
 
       {soc: Coro}
-      Glória! Glória! Aleluia!
-      O meu nome ouvirei Jesus chamar;
-      Glória! Glória! Aleluia!
-      Eu espero ouvir Jesus a me chamar.
+      [Eb]Glória! Glória! Aleluia!
+      O meu [Eb]nome ouvirei Jesus cha[Bb]mar;
+      [Eb]Glória! Glória! Aleluia!
+      Eu es[Bb]pero ouvir Jesus a me cha[Eb]mar.
       {eoc}
 
-      Oh! Que música suave há de ser pra eu ouvir
-      O meu nome Jesus Cristo anunciar,
-      Oh! Que gozo vai minha alma lá nos altos céus fruir
-      Quando o Cristo o meu nome proclamar!
+      Oh! Que [Eb]música suave há de ser pra eu ouvir
+      O meu [Eb]nome Jesus Cristo anun[Bb]ciar,
+      Oh! Que [Eb]gozo vai minha alma lá nos altos céus fruir
+      Quando o [Eb]Cristo o meu nome proclamar!
 
       {soc: Coro}
-      Glória! Glória! Aleluia!
-      O meu nome ouvirei Jesus chamar;
-      Glória! Glória! Aleluia!
-      Eu espero ouvir Jesus a me chamar.
+      [Eb]Glória! Glória! Aleluia!
+      O meu [Eb]nome ouvirei Jesus cha[Bb]mar;
+      [Eb]Glória! Glória! Aleluia!
+      Eu es[Bb]pero ouvir Jesus a me cha[Eb]mar.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

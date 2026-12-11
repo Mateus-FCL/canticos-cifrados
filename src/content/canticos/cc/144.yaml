@@ -1,24 +1,20 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
-# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 144
 titulo: Vera Páscoa
 pessoas:
   - Anônimo
 versoes:
-  - chordpro: |-
-      Ó Jesus ó vera páscoa,
-      Suspirada dos antigos,
-      Ó Cordeiro eterno e meigo,
-      Digna-Te assistir aqui!
-      Bom Jesus, ó pão divino,
-      Pela fé Te apropriamos,
-      És nas almas o alimento
-      Que sustenta o nosso amor!
-      Bom Jesus ó vinho puro
-      Fonte de perene gôzo,
-      Faze que nossa alma viva
-      Para Ti de Ti em Ti.
-      Thomas Cairns
+  - tom: D
+    chordpro: |-
+      [D]Ó Jesus! Ó [A7]verá [D]Páscoa, Suspi[A7]rada [E7]dos an[A7]tigos!
+      Ó cor[D]deiro e[D/F#]terno e [G]meigo, [D]Digna-te as[A7]sistir a[D]qui!
+
+      [D]Bom Jesus, ó [A7]pão di[D]vino! Pela [A7]fé te a[E7]propria[A7]mos;
+      És nas [D]almas o a[D/F#]li-[G]mento, [D]Que sus[A7]tenta o nosso a[D]mor.
+
+      [D]Bom Jesus ó [A7]vinho [D]puro, Fonte [A7]de pe[E7]rene [A7]gozo!
+      Faze [D]que nossa alma [G]viva, [D]Para [A7]ti, de ti, em [D]ti
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

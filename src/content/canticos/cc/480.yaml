@@ -1,5 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
-# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 480
 titulo: Favor
@@ -7,22 +6,26 @@ pessoas:
   - Lowel Mason (1792-1872)
   - Jane Cross Simpson (1811-1886)
 versoes:
-  - chordpro: |-
-      Deus de paz aos peregrinos,
-      Ouve com benigno amor,
-      E protege os pequeninos, dando-lhes favor,
-      E protege os pequeninos, dando-lhes favor.
-      Jesus Cristo, Luz divina,
-      Bênçãos dá ao pecador,
-      Traze-o à fonte cristalina, dá lhe Teu favor,
-      Traze-o à fonte cristalina, dá lhe Teu favor.
-      Verbo Eterno Deus bondoso,
-      Ao cansado viajor,
-      Manifesta-Te amoroso, dando-lhe favor,
-      Manifesta-Te amoroso, dando-lhe favor.
-      Rei divino Rei amado,
-      Sê o nosso protetor,
-      Guarda-nos do vil pecado, dá-nos Teu favor,
-      Guarda-nos do vil pecado, dá-nos Teu favor.
+  - tom: D
+    chordpro: |-
+      [D]Deus de paz, aos pere[A7]gri-[D]nos,[A7]
+      [D]Ouve [Bm]com [E7]be - [F#m]nigno [E]a-[A]mor,
+      [D]E pro[G]tege os pe[D]queni[A7]nos, [Bm]dando-[A7]lhes fa[D]vor.
+      [D]E pro[G]tege os pe[D]queni[A7]nos, [Bm]dando-[A7]lhes fa[D]vor.
+
+      [D]Jesus Cristo, [A7]luz di[D]vi - [A7]na,
+      [D]Bên[Bm]çãos [E7]dá [F#m]ao [E]pe - ca - [A]dor;
+      [D]Traze-o à [G]fonte cris[D]tali[A7]na, [Bm]dá-[A7]lhe teu fa[D]vor.
+      [D]Traze-o à [G]fonte cris[D]tali[A7]na, [Bm]dá-[A7]lhe teu fa[D]vor.
+
+      [D]Verbo eterno, [A7]Deus bon[D]do - [A7]so,
+      [D]Ao [Bm]cansa - [E7]do [F#m]vi - [E]a - [A]jor;
+      [D]Mani[G]festa-te amo[D]ro[A7]so, [Bm]dando-[A7]lhe fa[D]vor.
+      [D]Mani[G]festa-te amo[D]ro[A7]so, [Bm]dando-[A7]lhe fa[D]vor.
+
+      [D]Rei divino, [A7]Rei ama[D]do, [A7]Sê o [D]nos - [Bm]so [E7]pro - [F#m]te - [E]tor; [A]
+      [D]Guarda-[G]nos do [D]vil peca[A7]do; [Bm]dá-[A7]nos teu fa[D]vor.
+      [D]Guarda-[G]nos do [D]vil peca[A7]do; [Bm]dá-[A7]nos teu fa[D]vor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,34 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 315
 titulo: Meu Clamor
 versoes:
-  - chordpro: |-
-      Neste mundo, mar profundo,
-      Não me deixes perecer;
-      Sê comigo, bom Amigo,
-      Ó Jesus, eterno Ser!
-      Desta vida minha ida
-      Pouco tardará a chegar;
-      E, entretanto, Cristo santo,
-      Guarda-me pra não pecar.
+  - tom: G
+    chordpro: |-
+      [G]Neste mundo, [D]mar pro[Em]fundo,
+      [C]Não me [G]deixes pere[D]cer;
+      Sê co[G]migo, [D]bom A[Em]migo,
+      [C]Ó Je[G]sus, e[D]terno [G]Ser!
+      Desta [G]vida [Am/G]minha [D/F#]ida,
+      Pouco [Am]tarda[D]rá che[G]gar;
+      E, entre[G]tanto, [G/B]Cristo [C]santo,
+      [Cm6]Guarda-[G/D]me pra [D]não pe[G]car.
 
-      Deus clemente, onipotente,
-      Livra-me da perdição,
-      E que goze eternamente
-      Da celeste habitação;
-      Que minha alma em doce calma,
-      Frua teu imenso amor;
-      E, exaltando-te, louvando,
-      Viva sempre, Redentor.
+      [C/D]Deus cle[G]mente, oni[D]poten[Em]te,
+      [C]Livra-[G]me da perdi[D]ção,
+      E que [G]goze e[D]terna[Em]mente,
+      [C]Da ce[G]leste habi[D]ta[G]ção;
+      Que mi[G]nha alma em [Am/G]doce [D/F#]calma,
+      Frua [Am]teu i[D]menso a[G]mor;
+      E, exal[G]tando-[G/B]Te, lou[C]vando,
+      [Cm6]Viva [G/D]sempre, [D]Reden[G]tor.
 
-      Meu Jesus, ó meu bom Mestre,
-      Sê meu Guia e Protetor;
-      Nesta vida, triste lida,
-      Dá amparo ao pecador!
-      Humilhado, consternado,
-      Te dirijo o meu clamor;
-      Em tormentos, meus lamentos
-      Oh, escuta bom Senhor!
+      [C/D]Meu Je[G]sus, ó [D]meu bom [Em]Mestre,
+      [C]Sê meu [G]Guia e Prote[D]tor;
+      Nesta [G]vida, [D]triste [Em]lida,
+      [C]Dá am[G]paro ao [D]peca[G]dor!
+      Humi[G]lhado, [Am/G]conster[D/F#]nado,
+      Te di[Am]rijo o [D]meu cla[G]mor,
+      Em tor[G]mentos, [G/B]meus la[C]mentos.
+      [Cm6]Oh! es[G/D]cuta, [D]bom Se[G]nhor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

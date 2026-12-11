@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 140
 titulo: A Segurança do Crente
 versoes:
-  - chordpro: |-
-      De mal nenhum eu temerei,
-      Em mim está Jesus:
-      Jamais perturbação terei,
-      Pois vivo já na luz.
+  - tom: Ab
+    chordpro: |-
+      De [Ab]mal nenhum eu temerei,
+      Em [Eb]mim está Je[Ab]sus:
+      Ja[Ab]mais perturbação terei,
+      Pois [Eb]vivo já na [Ab]luz.
 
       {soc: Coro}
-      Sinto paz mui profunda enfim,
-      Sinto paz proveniente da cruz,
-      Pela fé sinto viver em mim,
-      Meu Jesus, meu Jesus.
+      Sinto [Db]paz mui profunda en[Ab]fim,
+      Sinto [Eb]paz prove[Bb]niente da [Eb]cruz,
+      Pela [Ab]fé sinto viver em [Db]mim,
+      Meu Je[Eb]sus, meu Je[Ab]sus.
       {eoc}
 
-      Jesus me trouxe salvação;
-      Também, me disse assim:
-      Me busca na tribulação,
-      Pra teres paz em Mim.
+      Je[Ab]sus me trouxe salvação;
+      Tam[Eb]bém, me disse as[Ab]sim:
+      Me [Ab]busca na tribulação,
+      Pra [Eb]teres paz em [Ab]Mim.
 
       {soc: Coro}
-      Sinto paz mui profunda enfim,
-      Sinto paz proveniente da cruz,
-      Pela fé sinto viver em mim,
-      Meu Jesus, meu Jesus.
+      Sinto [Db]paz mui profunda en[Ab]fim,
+      Sinto [Eb]paz prove[Bb]niente da [Eb]cruz,
+      Pela [Ab]fé sinto viver em [Db]mim,
+      Meu Je[Eb]sus, meu Je[Ab]sus.
       {eoc}
 
-      Na grande festa do perdão,
-      No Seu real poder,
-      Me concedeu admissão,
-      Quem quis por mim morrer.
+      Na [Ab]grande festa do perdão,
+      No [Eb]Seu real po[Ab]der,
+      Me [Ab]concedeu admissão,
+      Quem [Eb]quis por mim mor[Ab]rer.
 
       {soc: Coro}
-      Sinto paz mui profunda enfim,
-      Sinto paz proveniente da cruz,
-      Pela fé sinto viver em mim,
-      Meu Jesus, meu Jesus.
+      Sinto [Db]paz mui profunda en[Ab]fim,
+      Sinto [Eb]paz prove[Bb]niente da [Eb]cruz,
+      Pela [Ab]fé sinto viver em [Db]mim,
+      Meu Je[Eb]sus, meu Je[Ab]sus.
       {eoc}
 
-      Já tenho uma viva fé,
-      Que não confundirá;
-      O amor de Deus, que puro é,
-      De paz me encherá.
+      Já [Ab]tenho uma viva fé,
+      Que [Eb]não confundi[Ab]rá;
+      O a[Ab]mor de Deus, que puro é,
+      De [Eb]paz me enche[Ab]rá.
 
       {soc: Coro}
-      Sinto paz mui profunda enfim,
-      Sinto paz proveniente da cruz,
-      Pela fé sinto viver em mim,
-      Meu Jesus, meu Jesus.
+      Sinto [Db]paz mui profunda en[Ab]fim,
+      Sinto [Eb]paz prove[Bb]niente da [Eb]cruz,
+      Pela [Ab]fé sinto viver em [Db]mim,
+      Meu Je[Eb]sus, meu Je[Ab]sus.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

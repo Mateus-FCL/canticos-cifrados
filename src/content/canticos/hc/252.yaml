@@ -1,67 +1,69 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 252
 titulo: Santo, Santo és Tu Senhor
 versoes:
-  - chordpro: |-
-      Santo, santo és Tu, Senhor,
-      Em Teu louvor eu vou cantar
-      Com esperança, ó Deus de amor;
-      Tu me queres consolar;
-      Eu te peço, ó meu Jesus,
-      Só Tu és meu Salvador,
-      Que me faças andar na luz;
-      Santo és, meu Redentor!
+  - tom: A
+    chordpro: |-
+      Santo, [A]santo és Tu, Senhor,
+      Em Teu louvor eu vou can[Bm]tar
+      Com espe[E]rança, ó Deus de amor;
+      Tu me queres conso[A]lar;
+      Eu te [A]peço, ó meu Jesus,
+      Só Tu és meu Salva[D]dor,
+      Que me [D]faças andar na [A]luz;
+      Santo [D]és, meu [E]Reden[A]tor!
 
       {soc: Coro}
-      Ao meu Jesus eu cantarei
-      Entrando na feliz Sião;
-      Oh! Santo, santo, proclamarei
-      Na minha eternal mansão,
-      Com os anjos e serafins,
-      Santo! Sempre vou cantar
+      Ao meu Je[A]sus eu cantarei
+      Entrando [A]na feliz [Bm]Sião;
+      Oh! Santo, [E]santo, proclamarei
+      Na minha [E]eternal man[A]são,
+      Com os an[A]jos e serafins,
+      Santo! [A]Sempre vou can[D]tar
       Com Arcanjos e querubins;
-      A Jesus eu vou adorar.
+      A Je[E]sus eu vou ado[A]rar.
       {eoc}
 
-      Santo, santo, eu cantarei,
-      ao meu Jesus, que me salvou,
-      E só nEle confiarei,
-      Pois minh'alma resgatou;
-      Dá-me o pão do Céu p'ra comer.
-      O maná celestial,
-      P'ra Teu povo fortalecer,
-      Com o Teu poder vital.
+      Santo, [A]santo, eu cantarei,
+      ao meu Jesus, que me sal[Bm]vou,
+      E só [E]nEle confiarei,
+      Pois minh'alma resga[A]tou;
+      Dá-me o [A]pão do Céu p'ra comer.
+      O maná celes[D]tial,
+      P'ra Teu [D]povo fortale[A]cer,
+      Com o [D]Teu po[E]der vi[A]tal.
 
       {soc: Coro}
-      Ao meu Jesus eu cantarei
-      Entrando na feliz Sião;
-      Oh! Santo, santo, proclamarei
-      Na minha eternal mansão,
-      Com os anjos e serafins,
-      Santo! Sempre vou cantar
+      Ao meu Je[A]sus eu cantarei
+      Entrando [A]na feliz [Bm]Sião;
+      Oh! Santo, [E]santo, proclamarei
+      Na minha [E]eternal man[A]são,
+      Com os an[A]jos e serafins,
+      Santo! [A]Sempre vou can[D]tar
       Com Arcanjos e querubins;
-      A Jesus eu vou adorar.
+      A Je[E]sus eu vou ado[A]rar.
       {eoc}
 
-      Em Jesus, só, hei de buscar,
-      A Sua força divinal,
-      Que avante me vai levar,
-      Para o reino eternal;
-      Oh! quão doce é Teu pão,
-      Que nos dá real vigor
-      No deserto; consolação,
-      Que nos enche de fervor.
+      Em Je[A]sus, só, hei de buscar,
+      A Sua força divi[Bm]nal,
+      Que a[E]vante me vai levar,
+      Para o reino eter[A]nal;
+      Oh! quão [A]doce é Teu pão,
+      Que nos dá real vi[D]gor
+      No de[D]serto; consola[A]ção,
+      Que nos [D]enche [E]de fer[A]vor.
 
       {soc: Coro}
-      Ao meu Jesus eu cantarei
-      Entrando na feliz Sião;
-      Oh! Santo, santo, proclamarei
-      Na minha eternal mansão,
-      Com os anjos e serafins,
-      Santo! Sempre vou cantar
+      Ao meu Je[A]sus eu cantarei
+      Entrando [A]na feliz [Bm]Sião;
+      Oh! Santo, [E]santo, proclamarei
+      Na minha [E]eternal man[A]são,
+      Com os an[A]jos e serafins,
+      Santo! [A]Sempre vou can[D]tar
       Com Arcanjos e querubins;
-      A Jesus eu vou adorar.
+      A Je[E]sus eu vou ado[A]rar.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

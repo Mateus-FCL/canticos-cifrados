@@ -1,17 +1,19 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 74
 titulo: Graça a Deus
 versoes:
-  - chordpro: |-
-      Graças ao bom Salvador,
-      que me livra do furor
-      do feroz destruidor!
-      Graças, graças a Jesus!
+  - tom: G
+    chordpro: |-
+      [G]Graças [D4]ao [D]bom [C/D]Sal - [D]va - [G]dor,
+      [D]Que [D/C]me [G/B]livra [C]do [Am]fu - [D7]ror
+      [D7]Do fe[G]roz destru[D7]i - [Em]dor! [C]Graças,
+      [G/D]Graças [D4]a [D]Je - [G]sus!
 
-      Graças ao fiel Pastor,
-      que morreu por grande amor
-      deste pobre pecador!
-      Graças, graças a Jesus!
+      [G]Graças [D4]ao [D]fi - [C/D]el [D]Pas - [G]tor,
+      [D]Que [D/C]mor - [G/B]reu por [C]grande [Am]a - [D7]mor
+      [D7]Deste [G]pobre pe[D7]ca[Em]dor! [C]Graças,
+      [G/D]Graças [D4]a [D]Je - [G]sus!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

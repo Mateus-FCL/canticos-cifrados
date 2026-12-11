@@ -1,59 +1,61 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 336
 titulo: Oração de Elias
 versoes:
-  - chordpro: |-
-      Elias no Carmelo orou
-      Com insistência a Deus;
-      Curvado ao pó, com fé clamou
-      Por chuva lá dos céus.
+  - tom: F
+    chordpro: |-
+      E[F]lias [C]no Car[F]melo orou
+      Com [Bb]insistência a [F]Deus;
+      Cur[Bb]vado ao [C]pó, [Dm]com fé cla[C/E]mou
+      Por [F]chuva [C]lá dos [F]céus.
 
       {soc: Coro}
-      Chuva, manda Senhor,
-      A chuva do Santo Consolador;
+      [F]Chu[Bb]va, [F]manda [C]Senhor,
+      A [F]chuva do [Bb]Santo [C]Consolador;
       Manda chuva forte, Salvador:
-      Na Tua lgreja faz descer
-      A chuva de poder.
+      Na [Bb]Tua l[C]greja [Dm]faz des[C/E]cer
+      A [F]chuva [C]de po[F]der.
       {eoc}
 
-      Vai, servo meu, do monte olhar
-      Se nuvens negras vêm;
-      Pois pode agora Deus mandar
-      A chuva a nós também.
+      Vai, [F]servo [C]meu, do [F]monte olhar
+      Se [Bb]nuvens negras [F]vêm;
+      Pois [Bb]pode a[C]gora [Dm]Deus man[C/E]dar
+      A [F]chuva a [C]nós tam[F]bém.
 
       {soc: Coro}
-      Chuva, manda Senhor,
-      A chuva do Santo Consolador;
+      [F]Chu[Bb]va, [F]manda [C]Senhor,
+      A [F]chuva do [Bb]Santo [C]Consolador;
       Manda chuva forte, Salvador:
-      Na Tua lgreja faz descer
-      A chuva de poder.
+      Na [Bb]Tua l[C]greja [Dm]faz des[C/E]cer
+      A [F]chuva [C]de po[F]der.
       {eoc}
 
-      Uma nuvem surge qual u'a mão,
-      No horizonte além,
-      Ao longe ouve-se um trovão:
-      Sim, muita chuva vem.
+      Uma [F]nuvem [C]surge [F]qual u'a mão,
+      No [Bb]horizonte a[F]lém,
+      [Bb]Ao longe [C]ouve-[Dm]se um tro[C/E]vão:
+      Sim, [F]muita [C]chuva [F]vem.
 
       {soc: Coro}
-      Chuva, manda Senhor,
-      A chuva do Santo Consolador;
+      [F]Chu[Bb]va, [F]manda [C]Senhor,
+      A [F]chuva do [Bb]Santo [C]Consolador;
       Manda chuva forte, Salvador:
-      Na Tua lgreja faz descer
-      A chuva de poder.
+      Na [Bb]Tua l[C]greja [Dm]faz des[C/E]cer
+      A [F]chuva [C]de po[F]der.
       {eoc}
 
-      Ó crente frio, vai buscar
-      A Deus em oração,
-      E tua vida consagrar,
-      P’re receber a unção.
+      Ó [F]crente [C]frio, [F]vai buscar
+      A [Bb]Deus em ora[F]ção,
+      E [Bb]tua [C]vida [Dm]consa[C/E]grar,
+      P’re [F]rece[C]ber a un[F]ção.
 
       {soc: Coro}
-      Chuva, manda Senhor,
-      A chuva do Santo Consolador;
+      [F]Chu[Bb]va, [F]manda [C]Senhor,
+      A [F]chuva do [Bb]Santo [C]Consolador;
       Manda chuva forte, Salvador:
-      Na Tua lgreja faz descer
-      A chuva de poder.
+      Na [Bb]Tua l[C]greja [Dm]faz des[C/E]cer
+      A [F]chuva [C]de po[F]der.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

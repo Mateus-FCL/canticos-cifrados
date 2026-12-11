@@ -1,32 +1,34 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 412
 titulo: A Música dos Salvos
 versoes:
-  - chordpro: |-
-      Ah, que canto que, soando,
-      Enche os ares de dulçor!
-      São os salvos, entoando
-      Hinos ao seu Redentor.
+  - tom: C
+    chordpro: |-
+      [C]Ah! que [G4]can-[G]to que, so[F]an-[C]do,
+      Enche os [G7]ares de dul[C]çor!
+      [C]São os [G4]sal - [G]vos, ento[F]an-[C]do, Hinos [G7]ao seu Reden[C]tor.
 
-      Ele, o Deus excelso, amou-nos,
-      Dignos nós da perdição;
-      Com poder real salvou-nos
-      Da perpétua maldição.
+      {soc: Coro}
+      [C/E]Ouve as [F]vozes da vi[F]tó-[C]ria,
+      [C/E]Em ca[F]minho para a [F]gló-[C]ria,
+      Procla[C]mando a [C/E]doce his[F]tória,
+      De Je[C/G]sus e [G7]seu a[C]mor!
+      Procla[C]mando a [C/E]doce his[F]tória,
+      De Je[C/G]sus e [G7]seu a[C]mor!
+      {eoc}
 
-      Graça excelsa! Deus aceita
-      Os rebeldes com favor!
-      Nunca o Salvador rejeita
-      O contrito pecador.
+      [C]Ele, o [G4]Deus [G]excelso, a[F]mou-[C]nos,
+      Dignos [G7]nós da perdi[C]ção;
+      [C]Com po[G4]der [G]real sal[F]vou-[C]nos, Da per[G7]pétua maldi[C]ção.
 
-      Vinde todos! Sem limite
-      É a sua compaixão!
-      Eis o divinal convite!
-      Abraçai a salvação.
+      [C]Graça ex[G4]cel-[G]sa! Deus a[F]cei-[C]ta,
+      Os re[G7]beldes com fa[C]vor!
+      [C]Nunca o [G4]sal - [G]vador re[F]jei - [C]ta, O con[G7]trito peca[C]dor.
 
-      Ouve as vozes da vitória,
-      Em caminho para a glória,
-      Proclamando a doce história (bis)
-      De Jesus e seu amor!
+      [C]Vinde [G4]to - [G]dos! Sem li[F]mi - [C]te,
+      É a [G7]sua compai[C]xão!
+      [C]Eis [G4]o [G]di - vinal con[F]vi - [C]te!, Abra[G7]çai a salva[C]ção!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

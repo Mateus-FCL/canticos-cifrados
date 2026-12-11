@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 146
 titulo: Caminho brilhante
 versoes:
-  - chordpro: |-
+  - tom: G
+    chordpro: |-
       Por um caminho brilhante vou,
       De majestosa luz;
-      Pelo caminho que já trilhou,
-      Nossa Senhor Jesus;
-      Sem me lembrar do que se passou,
-      Bem feliz canto, sim,
-      Pois filho do Rei do~ reis eu sou:
-      Cristo é meu, por fim;
+      [C]Pelo ca[Am]minho que [D]já trilhou,
+      [D]Nossa Senhor Je[G]sus;
+      [G]Sem me lembrar do que se passou,
+      [G]Bem feliz canto, [C]sim,
+      [C]Pois filho do Rei do~ [G]reis eu sou:
+      [Em]Cristo é [D]meu, por [G]fim;
 
       {soc: Coro}
-      Meu, por fim; meu, por fim!
-      Cristo da morte livrou-me, sim!
-      Me ouviu, me remiu,
-      Cristo é meu, por fim!
+      [G]Meu, por fim; [D]meu, por fim!
+      [Em]Cristo da [A]morte li[D]vrou-me, sim!
+      [G]Me ouviu, [G]me re[C]miu,
+      [Em]Cristo é [D]meu, por [G]fim!
       {eoc}
 
-      No mundo não tenho mais prazer,
-      Purificado estou,
-      Nunca jamais hei de perecer,
-      Pois Jesus me livrou;
-      Ele me ama e me quer bem,
-      Tudo é para mim;
-      NEle encontro louvor, também.
-      Cristo é meu, por fim.
+      [G]No mundo não tenho mais prazer,
+      [G]Purificado es[C]tou,
+      [C]Nunca ja[Am]mais hei de [D]perecer,
+      [D]Pois Jesus me li[G]vrou;
+      [G]Ele me ama e me quer bem,
+      [G]Tudo é para [C]mim;
+      NE[C]le encontro lou[G]vor, também.
+      [Em]Cristo é [D]meu, por [G]fim.
 
       {soc: Coro}
-      Meu, por fim; meu, por fim!
-      Cristo da morte livrou-me, sim!
-      Me ouviu, me remiu,
-      Cristo é meu, por fim!
+      [G]Meu, por fim; [D]meu, por fim!
+      [Em]Cristo da [A]morte li[D]vrou-me, sim!
+      [G]Me ouviu, [G]me re[C]miu,
+      [Em]Cristo é [D]meu, por [G]fim!
       {eoc}
 
-      Quem de Jesus me separará?
-      Tenho-O no coração;
-      Ele nas trevas me guiará
-      Para a feliz Sião.
-      Sempre contente, sem vacilar,
-      Venço o mal, assim;
-      Tenho prazer se na luz andar.
-      Cristo é meu, por fim.
+      [G]Quem de Jesus me separará?
+      [G]Tenho-O no cora[C]ção;
+      [C]Ele nas [Am]trevas me [D]guiará
+      [D]Para a feliz [G]Sião.
+      [G]Sempre contente, sem vacilar,
+      [G]Venço o mal, as[C]sim;
+      [C]Tenho prazer se na [G]luz andar.
+      [Em]Cristo é [D]meu, por [G]fim.
 
       {soc: Coro}
-      Meu, por fim; meu, por fim!
-      Cristo da morte livrou-me, sim!
-      Me ouviu, me remiu,
-      Cristo é meu, por fim!
+      [G]Meu, por fim; [D]meu, por fim!
+      [Em]Cristo da [A]morte li[D]vrou-me, sim!
+      [G]Me ouviu, [G]me re[C]miu,
+      [Em]Cristo é [D]meu, por [G]fim!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

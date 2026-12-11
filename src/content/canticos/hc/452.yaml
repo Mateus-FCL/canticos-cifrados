@@ -1,12 +1,14 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 452
 titulo: Seguirei a Cristo
 versoes:
-  - chordpro: |-
-      Sempre! Sempre! Seguirei a Cristo!
-      Onde quer que Ele for, O seguirei,
-      Sempre! Sempre! Seguirei a Cristo!
-      Onde quer que Ele for, O seguirei!
+  - tom: Ab
+    chordpro: |-
+      [Ab]Sempre! Sempre! [Db]Seguirei a [Ab]Cristo!
+      [Eb]Onde quer que Ele for, O seguirei,
+      [Ab]Sempre! Sempre! [Db]Seguirei a [Ab]Cristo!
+      [Db]Onde quer que [Ab]Ele for, O [Eb]segui[Ab]rei!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

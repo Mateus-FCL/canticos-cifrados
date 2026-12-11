@@ -1,27 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 462
 titulo: Unidos
 versoes:
-  - chordpro: |-
-      Irmãos fiéis, uni-vos já
-      Pra trabalhar por nosso Deus,
-      E combater, com todo ardor,
-      O rei do mal e os servos seus!
+  - tom: C
+    chordpro: |-
+      [C]Irmãos fiéis, u[G7]ni-vos [C]já
+      Para traba[G7]lhar por nosso [C]Deus,
+      E com[C]bater com [C/E]todo ar[F6]dor
+      O [G7]rei do mal e os [C]servos [F]seus! [C]
 
-      Unidos vamos já, pois Deus conosco está
-      Em combater o mal! Vitória nos dará!
-      Firmados no Senhor, lutemos com ardor,
-      Seguindo sempre a Cristo, o forte Redentor.
+      {soc: Coro}
+      [C]Unidos vamos já! Pois Deus conosco está
+      Em [G7]combater o mal! Vi[F]tória nos da[C]rá!
+      Fir[C]mados no Senhor, lutemos [C/E]com ar[F]dor,
+      Se[G7]guindo sempre a Cristo, o [C]forte [F]Re-den-[C]tor.
+      {eoc}
 
-      Vitória, pois, com Cristo, o Rei,
-      Os seus fiéis alcançarão;
-      Em seu poder, os guiará!
-      Avante, pois, em união!
+      Vi[C]tória, pois, com [G7]Cristo, o [C]Rei,
+      Os seus fi[G7]éis alcança[C]rão;
+      Em seu po[C]der os [C/E]guia[F6]rá!
+      A[G7]vante, pois, em [C]uni[F]ão! [C]
 
-      Ó Salvador, teu reino aqui
-      Ajuda-nos a promover!
-      Dá-nos fervor e inspiração
-      Pra executar o teu querer!
+      Ó Salva[C]dor, teu [G7]reino a[C]qui
+      Aju[G7]da-nos a promo[C]ver!
+      Dá-nos fer[C]vor e [C/E]inspira[F6]ção
+      Pra execu[G7]tar o teu que[C]rer! [F] [C]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

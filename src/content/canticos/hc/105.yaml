@@ -1,39 +1,41 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 105
 titulo: A Gloriosa Esperança
 versoes:
-  - chordpro: |-
-      Possuis em ti, ó pecador,
-      A gloriosa esperança?
-      E Cristo tua confiança,
-      Que te sustenta com vigor?
-      A minha é Jesus, á Jesus, é Jesus,
-      A minha é Jesus,
-      Que me concede segurança.
+  - tom: G
+    chordpro: |-
+      Possuis em [G]ti, ó pecador,
+      A glo[G]riosa espe[D]ran[G]ça?
+      E Cristo [D]tua con[G]fiança,
+      Que te sus[D]tenta com vi[G]gor?
+      A [G]minha é Je[D]sus, á Je[G]sus, é Je[D]sus,
+      A [G]minha é Jesus,
+      Que me con[G]cede segu[D]ran[G]ça.
 
-      Se nada mais te satisfaz,
-      Aqui no mundo, ó perdido,
-      E se te sentes abatido,
-      Qual há de ser a tua paz?
-      A minha é Jesus, é Jesus, á Jesus,
-      A minha é Jesus,
-      Que não me deixa desvalido.
+      Se nada [G]mais te satisfaz,
+      Aqui no [G]mundo, ó per[D]di[G]do,
+      E se te [D]sentes aba[G]tido,
+      Qual há de [D]ser a tua [G]paz?
+      A [G]minha é Je[D]sus, é Je[G]sus, á Je[D]sus,
+      A mi[G]nha é Jesus,
+      Que não me [G]deixa desva[D]li[G]do.
 
-      E quando o teu fim chegar,
-      E te cobrir o véu da morte,
-      Qual há de ser a tua sorte?
-      Irás sofrer? Irás gozar?
-      A minha é Jesus, é Jesus, é Jesus,
-      A minha é Jesus,
-      Que me tornou, de fraco, forte.
+      E quando [G]o teu fim chegar,
+      E te co[G]brir o véu da [D]mor[G]te,
+      Qual há [D]de ser a tua [G]sorte?
+      Irás so[D]frer? Irás go[G]zar?
+      A [G]minha é Je[D]sus, é Je[G]sus, é Je[D]sus,
+      A mi[G]nha é Jesus,
+      Que me tor[G]nou, de fraco, [D]for[G]te.
 
-      Vem a Jesus, vem pecador,
-      Vem dar o teu primeiro passo;
-      Qual é a força do teu braço,
-      Que te fará um vencedor?
-      A minha é Jesus, é Jesus, é Jesus,
-      A minha é Jesus,
+      Vem a Je[G]sus, vem pecador,
+      Vem dar o [G]teu primeiro [D]pas[G]so;
+      Qual é a [D]força do teu [G]braço,
+      Que te fa[D]rá um vence[G]dor?
+      A [G]minha é Je[D]sus, é Je[G]sus, é Je[D]sus,
+      A mi[G]nha é Jesus,
       Por ela quebro todos os laços.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

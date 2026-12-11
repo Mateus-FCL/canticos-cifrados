@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 61
 titulo: Deus Tomará Conta de Ti
 versoes:
-  - chordpro: |-
-      Em todo o tempo, irmão, o Senhor
-      Tomará conta de ti.
-      Cristo, que fala de vida e amor,
-      Tomará conta de ti.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Em todo o [Eb]tempo, ir[Bb]mão, o Senhor
+      [Bb]Tomará [F]conta [Bb]de ti.
+      [Bb]Cristo, que [Eb]fala de [Bb]vida e amor,
+      [F]Tomará conta de [Bb]ti.
 
       {soc: Coro}
-      Deus tomará conta de ti,
-      Deus tomará conta de ti,
-      NEle descansa, sempre aqui,
-      Pois tem cuidado Deus, de ti.
+      [Bb]Deus tomará conta de ti,
+      [F]Deus tomará conta de ti,
+      [Bb]NEle descansa, [Eb]sempre aqui,
+      [Bb/F]Pois tem cuidado [F]Deus, de [Bb]ti.
       {eoc}
 
-      Em toda prova, irmão, o Senhor
-      Tomará conta de ti
-      Cristo, que é teu amado Pastor,
-      Tomará conta de ti.
+      [Bb]Em toda [Eb]prova, ir[Bb]mão, o Senhor
+      [Bb]Tomará [F]conta [Bb]de ti
+      [Bb]Cristo, [Eb]que é teu a[Bb]mado Pastor,
+      [F]Tomará conta [Bb]de ti.
 
       {soc: Coro}
-      Deus tomará conta de ti,
-      Deus tomará conta de ti,
-      NEle descansa, sempre aqui,
-      Pois tem cuidado Deus, de ti.
+      [Bb]Deus tomará conta de ti,
+      [F]Deus tomará conta de ti,
+      [Bb]NEle descansa, [Eb]sempre aqui,
+      [Bb/F]Pois tem cuidado [F]Deus, de [Bb]ti.
       {eoc}
 
-      Em toda parte, irmão, o Senhor
-      Tomará conta de ti.
-      Cristo, que nos dá poder e valor,
-      Tomará conta de ti.
+      [Bb]Em toda [Eb]parte, ir[Bb]mão, o Senhor
+      [Bb]Tomará [F]conta [Bb]de ti.
+      [Bb]Cristo, que [Eb]nos dá po[Bb]der e valor,
+      [F]Tomará conta [Bb]de ti.
 
       {soc: Coro}
-      Deus tomará conta de ti,
-      Deus tomará conta de ti,
-      NEle descansa, sempre aqui,
-      Pois tem cuidado Deus, de ti.
+      [Bb]Deus tomará conta de ti,
+      [F]Deus tomará conta de ti,
+      [Bb]NEle descansa, [Eb]sempre aqui,
+      [Bb/F]Pois tem cuidado [F]Deus, de [Bb]ti.
       {eoc}
 
-      Chegando a morte, irmão, o Senhor
-      Tomará conta de ti.
-      Cristo será teu fiel condutor:
-      Tomará conta de ti.
+      [Bb]Chegando a [Eb]morte, ir[Bb]mão, o Senhor
+      [Bb]Tomará [F]conta [Bb]de ti.
+      [Bb]Cristo se[Eb]rá teu [Bb]fiel condutor:
+      [F]Tomará conta de [Bb]ti.
 
       {soc: Coro}
-      Deus tomará conta de ti,
-      Deus tomará conta de ti,
-      NEle descansa, sempre aqui,
-      Pois tem cuidado Deus, de ti.
+      [Bb]Deus tomará conta de ti,
+      [F]Deus tomará conta de ti,
+      [Bb]NEle descansa, [Eb]sempre aqui,
+      [Bb/F]Pois tem cuidado [F]Deus, de [Bb]ti.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

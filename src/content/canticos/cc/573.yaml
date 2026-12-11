@@ -1,37 +1,27 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 573
 titulo: Dormindo no Senhor
 versoes:
-  - chordpro: |-
-      Dormindo no Senhor,
-      Bendito é nosso irmão;
-      Perante o trono, vencedor,
-      Desfruta a salvação.
+  - tom: C
+    chordpro: |-
+      [C]Dormindo no [F]Se-[C]nhor, [Am]Bendito é [D7]nosso ir[G4]mão;[G]
+      [C]Perante o trono, [F]vence[C]dor, [Em]Des-[F]fruta a [C/G]sal-[C]va-[C]ção.
 
-      Dormindo no Senhor,
-      Liberto já do mal,
-      Deixando o mundo e seu labor,
-      Descansa em paz real.
+      [C]Dormindo no [F]Se-[C]nhor, [Am]Liberto [D7]já do [G4]mal,[G]
+      [C]Deixando o mundo e [F]seu la[C]bor, [Em]Des-[F]cansa em [C/G]paz [C]re-[C]al.
 
-      Dormindo no Senhor -
-      Oh, santa e calma paz! -
-      O gozo do divino amor
-      Sua alma satisfaz.
+      [C]Dormindo no [F]Se-[C]nhor, [Am]Oh! santa e [D7]calma [G4]paz![G]
+      [C]O gozo do di[F]vino a[C]mor, [Em]Sua [F]alma [C/G]sa-[C]tis-[C]faz.
 
-      Dormindo no Senhor -
-      É doce assim morrer!
-      Do crente a morte é sem terror,
-      É ir com Deus viver.
+      [C]Dormindo no [F]Se-[C]nhor, [Am]É doce as[D7]sim mor[G4]rer![G]
+      [C]Do crente a morte é [F]sem ter[C]ror, [Em]É [F]ir com [C/G]Deus [C]vi-[C]ver.
 
-      Os mortos no Senhor
-      Hão de ressuscitar;
-      Oh, vem, bendito Salvador!
-      Teus santos acordar!
+      [C]Os mortos no [F]Se-[C]nhor, [Am]Hão de ressus[D7]ci[G4]tar;[G]
+      [C]Oh! vem, bendito [F]Salva[C]dor! [Em]Teus [F]santos [C/G]a - [C]cor-[C]dar!
 
-      Os mortos viverão;
-      E os vivos, com fulgor,
-      Ao teu encontro subirão.
-      Não tardes, ó Senhor!
+      [C]Os mortos vi[F]ve-[C]rão; E os [Am]vivos, com ful[D7]gor[G4] [G]
+      [C]Ao teu encontro [F]subi[C]rão, [Em]Não [F]tardes, [C/G]ó [C]Se-[C]nhor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

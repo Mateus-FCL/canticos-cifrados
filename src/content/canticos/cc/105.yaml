@@ -1,16 +1,14 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 105
 titulo: Feliz
 versoes:
-  - chordpro: |-
-      Jesus sendo meu,
-      sou muito feliz!
-      Eu vou para o céu,
-      meu lindo país;
-      eu não o mereço,
-      sou vil pecador,
-      mas, crendo, conheço
-      meu bom Salvador!
+  - tom: Bb
+    chordpro: |-
+      [Bb]Jesus sen[F7]do [Bb]meu, sou [Gm]muito [F7]fe - [Bb]liz!
+      [F7]Eu [Bb]vou [F/A]para [Gm]o [F]céu, meu [C7]lindo pa[F7]ís;
+      [D7]Eu [Gm]não o [D7]me - [Gm]reço, [F7]sou [Bb]vil [C7]peca - [F7]dor,
+      [Bb/D]Mas, [Eb]crendo, co[F7]nheço meu [Eb]bom Sal[F7]va - [Bb]dor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

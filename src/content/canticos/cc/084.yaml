@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 84
 titulo: A Cruz
 versoes:
-  - chordpro: |-
-      Cristo, em tua cruz há glória,
-      dominando o caos maior;
-      toda a luz da sacra história
-      se concentra ao seu redor.
+  - tom: C
+    chordpro: |-
+      [C]Cristo, em tua [G7]cruz há [C]glória,
+      Do[F]mi[C]nan[G]do o [C]ca - [Am]os [D]mai[G]or;
+      [C]Toda a luz da [G7]sacra his[C]tória,
+      Se [F]con-[C]centra ao [G7/13]seu [G7]re - [C]dor.
 
-      Se me abatem vis temores,
-      e a esperança se desfaz,
-      é na cruz que encontro flores;
-      dela vem prazer e paz.
+      [C]Se me abatem [G7]vis te[C]mores,
+      E a es[F]pe[C]ran[G]ça [C]se [Am] [D]des[G]faz,
+      [C]É na cruz que en[G7]contro [C]flores;
+      De[F]la [C]vem pra[G7/13]zer [G7]e [C]paz.
 
-      Se o sol brilha da ventura,
-      alegrando o meu viver,
-      lá da cruz a luz fulgura
-      e me traz maior prazer.
+      [C]Se o sol brilha [G7]da ven[C]tura,
+      [F]A[C]le[G]gran[C]do [Am]o meu [D]vi - [G]ver,
+      [C]Lá da cruz a [G7]luz ful[C]gura,
+      E [F]me [C]traz mai[G7/13]or [G7]pra - [C]zer
 
-      Por igual, já são benditas
-      a ventura e a dor, na cruz;
-      alegrias inauditas
-      nela trouxe o bom Jesus.
+      [C]Por igual, já [G7]são ben[C]ditas,
+      A [F]ven-[C]tura [G]e [C]a [Am]dor, [D]na [G]cruz;
+      [C]Ale[G7]grias [C]inauditas,
+      Ne[F]la [C]trouxe o [G7/13]bom [G7]Je - [C]sus.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

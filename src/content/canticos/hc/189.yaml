@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 189
 titulo: Glória ao Salvador
 versoes:
-  - chordpro: |-
-      Chegado à cruz do meu bom Senhor,
-      Prostrado aos pés do Redentor,
-      Ele ouviu todo meu clamor
-      Glória ao Salvador.
+  - tom: Ab
+    chordpro: |-
+      [Ab]Chegado à cruz do meu [Db]bom Se[Ab]nhor,
+      [Ab]Prostrado aos pés do Reden[Eb]tor,
+      [Ab]Ele ouviu todo [Db]meu cla[Ab]mor
+      [Eb]Glória ao Salva[Ab]dor.
 
       {soc: Coro}
-      Glória ao Salvador!
-      Glória ao Salvador
-      Agora sei que Ele me salvou
-      Glória ao Salvador!
+      [Db]Glória ao Salva[Ab]dor!
+      [Ab]Glória ao Salva[Eb]dor
+      [Ab]Agora sei que Ele [Db]me sal[Ab]vou
+      [Eb]Glória ao Salva[Ab]dor!
       {eoc}
 
-      Que maravilha! Jesus me amou,
-      Tudo de graça me perdoou;
-      Quebrou meus laços e me livrou;
-      Glória ao Salvador!
+      [Ab]Que maravilha! Je[Db]sus me a[Ab]mou,
+      [Ab]Tudo de graça me per[Eb]doou;
+      [Ab]Quebrou meus laços e [Db]me li[Ab]vrou;
+      [Eb]Glória ao Salva[Ab]dor!
 
       {soc: Coro}
-      Glória ao Salvador!
-      Glória ao Salvador
-      Agora sei que Ele me salvou
-      Glória ao Salvador!
+      [Db]Glória ao Salva[Ab]dor!
+      [Ab]Glória ao Salva[Eb]dor
+      [Ab]Agora sei que Ele [Db]me sal[Ab]vou
+      [Eb]Glória ao Salva[Ab]dor!
       {eoc}
 
-      Junto à cruz, inda há lugar,
-      Vem, ó aflito, sem demorar,
-      Cristo está pronto pra te salvar,
-      Vinde ao Salvador!
+      [Ab]Junto à cruz, inda [Db]há lu[Ab]gar,
+      [Ab]Vem, ó aflito, sem demo[Eb]rar,
+      [Ab]Cristo está pronto [Db]pra te sal[Ab]var,
+      [Eb]Vinde ao Salva[Ab]dor!
 
       {soc: Coro}
-      Glória ao Salvador!
-      Glória ao Salvador
-      Agora sei que Ele me salvou
-      Glória ao Salvador!
+      [Db]Glória ao Salva[Ab]dor!
+      [Ab]Glória ao Salva[Eb]dor
+      [Ab]Agora sei que Ele [Db]me sal[Ab]vou
+      [Eb]Glória ao Salva[Ab]dor!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

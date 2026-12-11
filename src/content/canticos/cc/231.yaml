@@ -1,5 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
-# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 231
 titulo: Vem Filho Vem
@@ -7,22 +6,24 @@ pessoas:
   - Ira David Sankey (1840-1908)
   - Horatius Bonar (1808-1889)
 versoes:
-  - chordpro: |-
-      Do país distante, onde tu não tens
-      Pai nem pão nem casa, vem filho vem!
-      Tu serás benvindo no celeste lar,
-      Deus o beijo de perdão, te espera dar!
-      Oh! se tal convite, tratas com desdém
-      Triste a tua sorte, vem filho vem!
-      Tu serás benvindo no celeste lar,
-      Deus o beijo de perdão, te espera dar!
-      Eis a porta aberta, sabes para quem?
-      Para os pecadores, vem filho vem!
-      Tu serás benvindo no celeste lar,
-      Deus o beijo de perdão, te espera dar!
-      Oh! contempla a mesa, que fartura tem
-      Tus estás faminto, vem filho vem!
-      Tu serás benvindo no celeste lar,
-      Deus o beijo de perdão, te espera dar!
+  - tom: F
+    chordpro: |-
+      [F]Do país dis[C/E]tante, [Dm]Onde [Bb]tu não [A]tens [A/C#]
+      [Bb]Pai, nem [C/Bb]pão, nem [F/A]casa, Vem, [C7/G]fi - [C7]lho, [F]vem!
+
+      {soc: Coro}
+      [F]Tu se[Dm]rás ben[Am7]vin[Eb]do [D]No ce[Gm]leste [Gm/F]lar,
+      [C/E]Deus o [C]beijo [F]de [F/A]per - [Bb]dão, [B°]Te es[F/C]pe - [C7]ra [F]dar.
+      {eoc}
+
+      [F]Oh! se tal con[C/E]vite, [Dm]Tratas [Bb]com des[A]dém, [A/C#]
+      [Bb]Triste a [C/Bb]tua [F/A]sorte! Vem, [C7/G]fi - [C7]lho, [F]vem!
+
+      [F]Eis a porta a[C/E]berta, [Dm]Sabes [Bb]para [A]quem? [A/C#]
+      [Bb]Para os [C/Bb]peca[F/A]dores! Vem, [C7/G]fi - [C7]lho, [F]vem!
+
+      [F]Oh! contempla a [C/E]mesa, [Dm]Que far[Bb]tura [A]tem! [A/C#]
+      [Bb]Tu es[C/Bb]tás fa[F/A]minto; Vem, [C7/G]fi - [C7]lho, [F]vem!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

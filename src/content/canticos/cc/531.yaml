@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 531
 titulo: Teu Cantinho
@@ -6,20 +6,22 @@ pessoas:
   - Edwin O.Excell (1851-1921)
   - Emily H.Miller (1833-1913)
 versoes:
-  - chordpro: |-
-      Cristo é que nos manda como luz brilhar,
-      Para o pecador ao céu encaminhar;
-      É um previlégio que Jesus nos deu,
-      Tu no teu cantinho e eu no meu.
+  - tom: G
+    chordpro: |-
+      [G]Cristo é quem nos manda [Em]como [D4]luz bri[D]lhar
+      [Am]Para o peca[D]dor ao [Am/G]céu encami[G]nhar.
+      É um privi[G/B]légio [C]que Jesus nos [G]deu;
+      Tu no [C/D]teu [G]canti - [C]nho e [G/D]eu [D]no [G]meu.
 
-      Cheio o mundo todo está de escuridão,
-      Mas as nossas luzes trevas desfarão;
-      Elas são benditas, Cristo no-las deu,
-      Tu no teu cantinho e eu no meu.
+      [G]Cheio o mundo todo es[Em]tá de es[D4]curi[D]dão,
+      [Am]Mas as nossas [D]luzes [Am/G]trevas desfa[G]rão,
+      Elas são ben[G/B]ditas, [C]Cristo no-las [G]deu;
+      Tu no [C/D]teu [G]canti - [C]nho e [G/D]eu [D]no [G]meu.
 
-      Cada pequenino tem o seu dever,
-      De Jesus amar e sempre obedecer;
-      Essa luz alcemos, que Jesus nos deu,
-      Tu no teu cantinho e eu no meu.
+      [G]Cada pequenino [Em]tem o [D4]seu de[D]ver
+      [Am]De Jesus a[D]mar e [Am/G]sempre obede[G]cer;
+      Essa luz al[G/B]cemos, [C]que Jesus nos [G]deu,
+      Tu no [C/D]teu [G]canti - [C]nho e [G/D]eu [D]no [G]meu.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

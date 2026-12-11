@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 385
 titulo: Louvor
@@ -6,41 +6,34 @@ pessoas:
   - Manuel Avelino de Souza (1886-1962)
   - Charles H.Gabriel (1856-1932)
 versoes:
-  - chordpro: |-
-      Vamos nós louvar a Deus, vamos, vamos
-      Ao Senhor de toda a Luz, santo, santo
-      Cantem louvem lá nos céus, nosso Deus e Rei Jesus
-      Exaltado seja Deus, Santo, santo.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Vamos nós lou[Eb/F]var a [Bb]Deus, vamos, va[Bb/D]mos;
+      Ao Se[F4]nhor de toda a [F]luz, santo, [C7]san-[F]to!
+      [F/Eb]Cantem, [Bb/D]louvem, [F7/C]lá nos [Bb]céus [G7]Nosso [Cm7]Deus [Dm5-/7]e [Cm/Eb]Rei Jesus!
+      Exal[Bb/F]tado [F#°]seja [Gm]Deus, santo, [F4]san - [F]to! [Bb] [Eb/F]
 
-      Exaltado, seja nosso Deus e Pai, Exaltado, para sempre O exaltai,
-      Cantem louvem lá nos céus nosso Deus e Rei Jesus!
-      Exaltado seja Deus, santo santo!
+      {soc: Coro}
+      [Bb]Exaltado seja [Bb/D]nosso [Db°]Deus e [F7/C]Pai!
+      [Cm7]Exaltado para [F]sempre, oh! exal[Bb]tai!
+      [F/Eb]Cantem, [Bb/D]louvem, [F7/C]lá nos [Bb]céus [G7]Nosso [Cm7]Deus [Dm5-/7]e [Cm/Eb]Rei Jesus!
+      Exal[Bb/F]tado [F#°]seja [Gm]Deus, santo, [F4]san - [F]to! [Bb] [Eb/F]
+      {eoc}
 
-      Deus o nosso eterno Pai, Santo, santo
-      Deu-nos bençãos por Jesus, vêde, vêde!
-      Ao Senhor glorificai, vós os salvos pela cruz
-      Sim conosco glória dai, vinde, vinde.
+      [Bb]Deus, o nosso e[Eb/F]terno [Bb]Pai, santo, san[Bb/D]to,
+      Deu-nos [F4]bênçãos por Je[F]sus, vêde, [C7]vê - [F]de!
+      [F/Eb]Ao Se[Bb/D]nhor glo[F7/C]ri - fi[Bb]cai, [G7]Vós, os [Cm7]salvos [Dm5-/7]pela [Cm/Eb]cruz,
+      Sim, co[Bb/F]nosco [F#°]glória [Gm]dai, vinde, [F4]vin - [F]de! [Bb] [Eb/F]
 
-      Exaltado, seja nosso Deus e Pai, Exaltado, para sempre O exaltai,
-      Cantem louvem lá nos céus nosso Deus e Rei Jesus!
-      Exaltado seja Deus, santo santo!
+      [Bb]Exaltemos [Eb/F]nosso [Bb]Deus, santo, san[Bb/D]to;
+      Exal[F4]temos com fer[F]vor, hoje, [C7]ho - [F]je!
+      [F/Eb]Tribu - [Bb/D]temos [F7/C]todos [Bb]nós, [G7]Hinos [Cm7]santos [Dm5-/7]de [Cm/Eb]louvor,
+      Sim, lou[Bb/F]vor em [F#°]alta [Gm]voz, hoje, [F4]ho - [F]je! [Bb] [Eb/F]
 
-      Exaltemos nosso Deus, santo, santo;
-      Exaltemos com fervor, hoje, hoje.
-      Tributemos todos nós, hinos santos de louvor
-      Sim louvor em alta voz, hoje hoje.
-
-      Exaltado, seja nosso Deus e Pai, Exaltado, para sempre O exaltai,
-      Cantem louvem lá nos céus nosso Deus e Rei Jesus!
-      Exaltado seja Deus, santo santo!
-
-      Ao Senhor de todo amor, Deus de glória
-      Deus de Luz de Deus de paz, cantem glória
-      Hoje nós também louvor vimos dar-Te que Te apraz
-      Pois nos deste Salvador, muitas bençãos.
-
-      Exaltado, seja nosso Deus e Pai, Exaltado, para sempre O exaltai,
-      Cantem louvem lá nos céus nosso Deus e Rei Jesus!
-      Exalta?do seja Deus, santo santo!
+      Ao Se[Bb]nhor de [Eb/F]todo a[Bb]mor, Deus de [Bb/D]glória,
+      Deus de [F4]luz, e Deus de [F]paz, cantem [C7]gló-[F]ria!
+      [F/Eb]Hoje [Bb/D]nós tam[F7/C]bém lou[Bb]vor [G7]Vimos [Cm7]dar-Te [Dm5-/7]que te a[Cm/Eb]praz,
+      Pois nos [Bb/F]deste, [F#°]Salva[Gm]dor, muitas [F4]bên - [F]çãos. [Bb] [Eb/F]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

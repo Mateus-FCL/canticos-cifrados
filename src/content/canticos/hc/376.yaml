@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 376
 titulo: Vamos Todos Trabalhar
 versoes:
-  - chordpro: |-
-      Vamos todos trabalhar para o Senhor Jesus,
-      Nosso guia Ele é, para o campo nos conduz,
-      Prontos nós devemos 'star, pois Jesus não vai tardar.
-      Subiremos para o céu, onde vamos habitar.
+  - tom: F
+    chordpro: |-
+      [F]Vamos todos [Bb]traba[F]lhar [C]para o Senhor Jesus,
+      [F]Nosso guia Ele é, [C]para o campo nos con[F]duz,
+      [C]Prontos [G]nós de[C]vemos 'star, [G]pois Jesus não vai tar[C]dar.
+      [F]Subi[Dm]re[F/A]mos para o [Bb]céu, [C]onde vamos habi[F]tar.
 
-      Reunidos em amor, com Jesus, o Salvador,
-      Vamos sempre nos lembrar das palavras do Senhor:
-      “Orfãos não vos deixarei, mas ao Pai, Eu rogarei,
-      Dar-vos o Consolador, que do céu enviarei”
+      [F]Reunidos [Bb]em a[F]mor, [C]com Jesus, o Salvador,
+      [F]Vamos sempre nos lembrar [C]das palavras do Se[F]nhor:
+      “Orfãos [G]não vos [C]deixarei, [G]mas ao Pai, Eu roga[C]rei,
+      [F]Dar-[Dm]vos o Con[F/A]sola[Bb]dor, [C]que do céu envia[F]rei”
 
-      Aos discípulos ordenou, logo após ressuscitar:
-      O Evangelho de amor, ide a todos, sim, pregar,
-      O que crê se salvará, e sinais receberá,
-      Pelo Espírito de Deus, novas línguas falará”.
+      [F]Aos discípulos [Bb]orde[F]nou, [C]logo após ressuscitar:
+      [F]O Evangelho de a[C]mor, ide a todos, sim, pre[F]gar,
+      [C]O que [G]crê se [C]salvará, [G]e sinais recebe[C]rá,
+      [F]Pelo Es[Dm]pí[F/A]rito de [Bb]Deus, [C]novas línguas fala[F]rá”.
 
-      Este selo de amor foi mandado por Jesus,
-      O cenác’lo todo encheu de poder do céu, de luz,
-      Compungidos, os judeus, creram no Rei divinal;
-      Aceitaram a Jesus pelo poder do sinal.
+      [F]Este selo [Bb]de a[F]mor [C]foi mandado por Jesus,
+      [F]O cenác’lo todo encheu [C]de poder do céu, de [F]luz,
+      [C]Compun[G]gidos, [C]os judeus, [G]creram no Rei divi[C]nal;
+      [F]Acei[Dm]ta[F/A]ram a Je[Bb]sus [C]pelo poder do si[F]nal.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

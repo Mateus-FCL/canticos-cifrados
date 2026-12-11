@@ -1,32 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 359
 titulo: Jesus Como Guia
 versoes:
-  - chordpro: |-
-      Jesus me guia, que prazer!
-      Palavra de consolação!
-      Em todo transe em que estiver,
-      Me guia sempre a sua mão.
+  - tom: D
+    chordpro: |-
+      [D]Jesus me [D/F#]guia, que [G]prazer!
+      [D]Palavra de con[Bm]sola[A]ção.
+      Em [D]todo [D/F#]transe em que es[G]tiver,
+      [D/A]Me guia [Bm]sempre a [A4]su - [A]a [D]mão.
 
-      Às vezes, quando em aflições,
-      No meio de perigo e dor,
-      Por água mansa ou bravo mar,
-      Me guia a mão do meu Senhor.
+      {soc: Coro}
+      Je[D]sus me gui - [A]a, [A/G]que [D/F#]pra-[G]zer! [D]
+      [G]É [D]sua [Bm]mão que me [E7/9]con[A7]duz.
+      [A/G]Em [D/F#]cada [A/G]passo que [D/F#]é [G]mis-[D/A]ter
+      [G]Que [D/A]me di[Bm]rija [A4]meu [A] Je[D]sus.
+      {eoc}
 
-      Ajuda-me a não murmurar,
-      Qualquer que for a condição;
-      Contente vou, pois guiarás
-      Por tua mui bondosa mão.
+      [D]Às vezes, [D/F#]quando em a[G]flições,
+      No [D]meio de pe[Bm]rigo e [A]dor,
+      Por [D]água [D/F#]mansa ou [G]bravo mar
+      Me [D/A]guia a [Bm]mão do [A4]meu [A] Se[D]nhor.
 
-      E quando a morte a mim vier
-      E a minha vida aqui ceifar,
-      Por Ti guardado, meu Senhor,
-      Contigo espero então morar.
+      [D]Ajuda-me a [D/F#]não mur[G]murar,
+      Qual[D]quer que for a [Bm]condi[A]ção
+      Con[D]tente [D/F#]vou, pois gui[G]arás,
+      Por [D/A]tua [Bm]mui bon[A4]do - [A]sa [D]mão.
 
-      Jesus me guia, que prazer!
-      É sua mão que me conduz.
-      Em cada passo me é mister
-      Que me dirija meu Jesus.
+      [D]E quando a [D/F#]morte a [G]mim vier
+      E a [D]minha vida a[Bm]qui cei[A]far,
+      Por [D]Ti guar[D/F#]dado, [G]meu Senhor,
+      Con[D/A]tigo es[Bm]pero en[A4]tão [A] mo[D]rar.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

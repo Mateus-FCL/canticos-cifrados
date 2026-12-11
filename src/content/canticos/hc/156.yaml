@@ -1,63 +1,65 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 156
 titulo: A Ovelha Perdida
 versoes:
-  - chordpro: |-
-      O bom Pastor buscou-me
-      Já longe do redil,
-      E com ternura achou-me,
-      Caído, triste, vil!
-      As chagas com amor pensou,
-      E ao lar nos braços me levou.
+  - tom: G
+    chordpro: |-
+      O [G]bom Pastor bus[D]cou-me
+      Já [D]longe do re[G]dil,
+      E [G]com ternura a[C]chou-me,
+      [D]Caído, [A]triste, [D]vil!
+      As [D]chagas [G]com a[D]mor pen[G]sou,
+      E ao [A]lar nos braços [D][A]me le[D]vou.
 
       {soc: Coro}
-      Sim, Jesus amou-me,
-      Com amor buscou-me,
-      Ele mesmo restaurou-me a Deus;
-      Por Seu sangue, restaurou-me a Deus.
+      [G]Sim, Jesus a[D]mou-me,
+      [D]Com amor bus[G]cou-me,
+      [G]Ele mesmo [D]restau[G]rou-me a [D]Deus;
+      [G]Por Seu [C]sangue, [D]restaurou-me a [G]Deus.
       {eoc}
 
-      Seguiu-me, bem distante
-      Do Seu lugar, no céu,
-      E disse, em voz amante:
-      “Achei-te, tu és Meu”.
-      Jamais senti tão grande amor
-      Como este do meu bom Pastor.
+      Se[G]guiu-me, bem dis[D]tante
+      Do [D]Seu lugar, no [G]céu,
+      E [G]disse, em voz a[C]mante:
+      “A[D]chei-te, [A]tu és [D]Meu”.
+      Ja[D]mais sen[G]ti tão [D]grande a[G]mor
+      Como [A]este do meu [D]bom [A]Pas[D]tor.
 
       {soc: Coro}
-      Sim, Jesus amou-me,
-      Com amor buscou-me,
-      Ele mesmo restaurou-me a Deus;
-      Por Seu sangue, restaurou-me a Deus.
+      [G]Sim, Jesus a[D]mou-me,
+      [D]Com amor bus[G]cou-me,
+      [G]Ele mesmo [D]restau[G]rou-me a [D]Deus;
+      [G]Por Seu [C]sangue, [D]restaurou-me a [G]Deus.
       {eoc}
 
-      Por Ele sou querido,
-      Que graça singular!
-      Pois Ele foi ferido,
-      A fim de me salvar;
-      Assim, ovelha dEle sou,
-      E com o Seu rebanho vou.
+      Por [G]Ele sou que[D]rido,
+      Que [D]graça singu[G]lar!
+      Pois [G]Ele foi fe[C]rido,
+      A [D]fim de [A]me sal[D]var;
+      As[D]sim, o[G]velha [D]dEle [G]sou,
+      E [A]com o Seu re[D]ba[A]nho [D]vou.
 
       {soc: Coro}
-      Sim, Jesus amou-me,
-      Com amor buscou-me,
-      Ele mesmo restaurou-me a Deus;
-      Por Seu sangue, restaurou-me a Deus.
+      [G]Sim, Jesus a[D]mou-me,
+      [D]Com amor bus[G]cou-me,
+      [G]Ele mesmo [D]restau[G]rou-me a [D]Deus;
+      [G]Por Seu [C]sangue, [D]restaurou-me a [G]Deus.
       {eoc}
 
-      Prossigo alegre agora;
-      Deus dá poder cabal
-      E graça salvadora;
-      Protege-me do mal,
+      Pros[G]sigo alegre a[D]gora;
+      Deus [D]dá poder ca[G]bal
+      E [G]graça salva[C]dora;
+      Pro[D]tege-[A]me do [D]mal,
       O bom Pastor comigo está,
       Meus passos Ele guiará.
 
       {soc: Coro}
-      Sim, Jesus amou-me,
-      Com amor buscou-me,
-      Ele mesmo restaurou-me a Deus;
-      Por Seu sangue, restaurou-me a Deus.
+      [G]Sim, Jesus a[D]mou-me,
+      [D]Com amor bus[G]cou-me,
+      [G]Ele mesmo [D]restau[G]rou-me a [D]Deus;
+      [G]Por Seu [C]sangue, [D]restaurou-me a [G]Deus.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

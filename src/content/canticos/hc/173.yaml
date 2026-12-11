@@ -1,52 +1,54 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 173
 titulo: Os Santos Louvam Ao Senhor
 versoes:
-  - chordpro: |-
-      Pronto 'stamos p’ra louvar Jesus, o Salvador,
-      Glória a Jesus e aleluia!
-      E havemos de cantar ao nosso Redentor,
-      Glória a Jesus e aleluia!
+  - tom: Eb
+    chordpro: |-
+      Pronto 's[Eb]tamos p’ra louvar Jesus, o [Ab]Salva[Eb]dor,
+      [Eb]Glória a Jesus e ale[Bb]luia!
+      E ha[Eb]vemos de cantar ao nosso [Ab]Reden[Eb]tor,
+      [Eb]Glória a Jesus e ale[Bb][Eb]luia!
 
       {soc: Coro}
-      Têm os santos do Senhor
-      O direito de cantar
-      Que Jesus, com grande amor,
-      Veio à terra p ‘ra salvar;
-      Nossa alma resgatou,
-      Com Seu sangue nos lavou;
-      Glória a Jesus e aleluia!
+      Têm os [Eb]santos do Senhor
+      O di[Ab]reito de can[Eb]tar
+      Que Je[Eb]sus, com grande amor,
+      Veio à [Eb]terra p ‘ra sal[Bb]var;
+      Nos[Eb]sa alma resgatou,
+      Com Seu [Ab]sangue nos la[Eb]vou;
+      [Eb]Glória a Jesus e ale[Bb][Eb]luia!
       {eoc}
 
-      A certeza temos já da nossa redenção,
-      Glória a Jesus e aleluia!
-      E, cantando, vamos indo p’ra feliz Sião;
-      Glória a Jesus e aleluia!
+      A cer[Eb]teza temos já da nossa [Ab]reden[Eb]ção,
+      [Eb]Glória a Jesus e ale[Bb]luia!
+      E, can[Eb]tando, vamos indo p’ra fe[Ab]liz [Eb]Sião;
+      [Eb]Glória a Jesus e ale[Bb][Eb]luia!
 
       {soc: Coro}
-      Têm os santos do Senhor
-      O direito de cantar
-      Que Jesus, com grande amor,
-      Veio à terra p ‘ra salvar;
-      Nossa alma resgatou,
-      Com Seu sangue nos lavou;
-      Glória a Jesus e aleluia!
+      Têm os [Eb]santos do Senhor
+      O di[Ab]reito de can[Eb]tar
+      Que Je[Eb]sus, com grande amor,
+      Veio à [Eb]terra p ‘ra sal[Bb]var;
+      Nos[Eb]sa alma resgatou,
+      Com Seu [Ab]sangue nos la[Eb]vou;
+      [Eb]Glória a Jesus e ale[Bb][Eb]luia!
       {eoc}
 
-      Temos firmes as promessas que Deus nos quis dar,
-      Glória a Jesus e aleluia!
-      Por Jesus, aqui, podemos sempre triunfar,
-      Glória a Jesus e aleluia!
+      Temos [Eb]firmes as promessas que Deus [Ab]nos quis [Eb]dar,
+      [Eb]Glória a Jesus e ale[Bb]luia!
+      Por Je[Eb]sus, aqui, podemos sempre [Ab]triun[Eb]far,
+      [Eb]Glória a Jesus e ale[Bb][Eb]luia!
 
       {soc: Coro}
-      Têm os santos do Senhor
-      O direito de cantar
-      Que Jesus, com grande amor,
-      Veio à terra p ‘ra salvar;
-      Nossa alma resgatou,
-      Com Seu sangue nos lavou;
-      Glória a Jesus e aleluia!
+      Têm os [Eb]santos do Senhor
+      O di[Ab]reito de can[Eb]tar
+      Que Je[Eb]sus, com grande amor,
+      Veio à [Eb]terra p ‘ra sal[Bb]var;
+      Nos[Eb]sa alma resgatou,
+      Com Seu [Ab]sangue nos la[Eb]vou;
+      [Eb]Glória a Jesus e ale[Bb][Eb]luia!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

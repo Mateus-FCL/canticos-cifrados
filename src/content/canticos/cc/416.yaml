@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 416
 titulo: Filhos da Luz
@@ -6,41 +6,39 @@ pessoas:
   - Desconhecido
   - Sarah P.Kalley (1825-1907)
 versoes:
-  - chordpro: |-
-      Filhos da Luz que desfrutais perdão,
-      amados do Senhor;
-      Erguei-vos com fervor e retidão,
-      vivei prá Seu louvor.
-      Conforme a glória desta herança,
-      marchai com toda a confiança;
-      Marchai com toda a confiança,
-      andando em Luz, andando em Luz.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Filhos da luz, que [Bb/D]desfrutais per[Eb]dão,
+      A[Bb]mados [F7]do Se-[Bb]nhor,
+      Er[Bb]guei-vos [Bb/D]com fer[Eb]vor e reti[Bb]dão, Vivei pra [F7]seu lou-[Bb]vor!
+      [Bb/D]Conforme a [F7/C]gló - [Bb]ria [F7/C]desta [C#°]he - [Bb/D]rança,
+      [Bb/D]Marchai com [F7/C]toda [Bb]a [F7/C]con - [C#°]fi - [Bb/D]ança,
+      Mar[Bb]chai com [Bb7]to - da a con[Eb]fian[E°]ça,
+      [Bb/F]Andando em luz; an[F7]dando em [Bb]luz.
 
-      Filhos da Luz em santidade e paz,
-      vós precisais andar;
-      Pedindo auxílio estável e eficaz,
-      pois tendes de lutar.
-      Contra inimigos arrojados, deveis
-      estar bem preparados;
-      Deveis estar bem preparados,
-      vivei na Luz, vivei na Luz.
+      [Bb]Filhos da luz, em [Bb/D]santidade e [Eb]paz
+      Vós [Bb]preci[F7]sais an-[Bb]dar,
+      Pe[Bb]dindo au[Bb/D]xílio es[Eb]tável e efi[Bb]caz; Pois tendes [F7]de lu-[Bb]tar
+      [Bb/D]Contra ini[F7/C]mi - [Bb]gos [F7/C]ar - [C#°]ro - [Bb/D]jados;
+      [Bb/D]Deveis es[F7/C]tar [Bb]bem [F7/C]pre - [C#°]pa - [Bb/D]rados,
+      De[Bb]veis es[Bb7]tar bem prepa[Eb]ra[E°]dos.
+      [Bb/F]Vivei na luz; vi[F7]vei na [Bb]luz.
 
-      Filhos da Luz nascidos sois de Deus,
-      fugi de todo o mal;
-      Com santo zelo demandai aos céus,
-      à casa paternal.
-      E vigilantes, não dormindo,
-      as horas com temor remindo;
-      As horas com temor remindo,
-      andai na Luz, andai na Luz.
+      [Bb]Filhos da luz, nas[Bb/D]cidos sois de [Eb]Deus,
+      Fu[Bb]gi de [F7]todo o [Bb]mal;
+      Com santo [Bb]zelo [Bb/D]demandai aos [Eb]céus, À casa [Bb]pa - [F7]ter - [Bb]nal!
+      [Bb/D]E vigi[F7/C]lan - [Bb]tes, [F7/C]não [C#°]dor - [Bb/D]mindo,
+      [Bb/D]As horas [F7/C]com [Bb]te - [F7/C]mor [C#°]re - [Bb/D]mindo,
+      As [Bb]horas [Bb7]com temor re[Eb]min[E°]do,
+      [Bb/F]Andai na luz; an[F7]dai na [Bb]luz.
 
-      Filhos da Luz quando afinal chegar,
-      o dia do Senhor;
-      Bendito o servo que Ele então achar,
-      servindo-O com amor.
-      Pois com prazer no céu entrando,
-      os salvos cantm exaltando;
-      Os salvos cantam exaltando,
-      a Deus em Luz, a Deus em Luz.
+      [Bb]Filhos da luz, quando a[Bb/D]final che[Eb]gar
+      O [Bb]dia [F7]do Se-[Bb]nhor,
+      Ben[Bb]dito o [Bb/D]servo que Ele en[Eb]tão a[Bb]char Servindo-o [F7]com a - [Bb]mor!
+      [Bb/D]Pois com pra[F7/C]zer [Bb]no [F7/C]céu [C#°]en - [Bb/D]trando,
+      [Bb/D]Os salvos [F7/C]can - [Bb]tam [F7/C]e - [C#°]xal - [Bb/D]tando,
+      Os [Bb]salvos [Bb7]can - tam exal[Eb]tan[E°]do
+      [Bb/F]A Deus, em luz; a [F7]Deus, em [Bb]luz.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

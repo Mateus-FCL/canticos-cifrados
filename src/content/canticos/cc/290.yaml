@@ -1,25 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 290
 titulo: Cristo, Meu Mestre
 versoes:
-  - chordpro: |-
-      Cristo, meu Mestre, meu amigo sem igual,
-      Tu dás descanso, salvação real.
-      Quando sou provado, e já vou desfalecer,
-      Tu, meu Cristo amado, vens me socorrer.
+  - tom: D
+    chordpro: |-
+      [D]Cris - [G]to meu [A4]Mes-[A]tre, meu a[A7]migo [A/C#]sem i[D]gual,
+      [D/F#]Tu [G]dás [G#°] des[A]canso, salva[Em]ção [A7]re - [D]al.
+      Quando [D/F#]sou pro[G]vado, [E7]e já [A7]vou desfale[D]cer,
+      Tu, meu [D/F#]Cristo a[G]mado, [G#°] [D/A]vens me [A]socor[D]rer.
 
-      Perto, mui perto, eu chegar-me vou a ti:
-      Perto, mui perto, vem, Senhor, a mim.
+      {soc: Coro}
+      [D]Perto, mui [A7]perto, Eu che[A/C#]gar-me vou a [D]ti;
+      [D]Perto, [B7]mui [Em]perto, [A7]Vem, Se[D]nhor, [A]a [D]mim.
+      {eoc}
 
-      Só tu me amparás: quando perseguido sou,
-      Em ti, ó Cristo, socorrer-me vou.
-      Pois em ti eu posso resistir à tentação,
-      Sim, em ti obtendo força, paz, perdão.
+      [D]Só [G]Tu me [A4]ampa-[A]ras: quando [A7]persegui[A/C#]do [D]sou,
+      [D/F#]Em [G]ti, [G#°] ó [A]Cristo, socor[Em]rer-[A7]me [D]vou!
+      Pois em [D/F#]ti eu [G]posso re[E7]sistir [A7]à tenta[D]ção,
+      Sim, em [D/F#]ti ob[G]tenho [G#°] [D/A]força, [A]paz, per[D]dão.
 
-      Cristo, meu Mestre, que mais gozo posso ter
-      Que no teu reino tua glória ver?
-      Em teu seio quero minha fronte reclinar,
-      Para ter descanso desse labutar.
+      [D]Cris - [G]to meu [A4]Mes-[A]tre, que mais [A7]gozo [A/C#]posso [D]ter,
+      [D/F#]Que [G]no [G#°] teu [A]reino tua [Em]gló - [A7]ria [D]ver?
+      Em teu [D/F#]seio [G]quero [E7]minha [A7]fronte recli[D]nar,
+      Para ob[D/F#]ter des[G]canso [G#°] [D/A]desse [A]labu[D]tar.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

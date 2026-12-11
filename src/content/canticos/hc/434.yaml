@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 434
 titulo: A Teus Pés
 versoes:
-  - chordpro: |-
-      A Teus pés, ó Jesus Cristo,
-      Tua face buscarei,
-      Escutando qual Maria,
-      As palavras de amor;
-      A Teus pés, ó Jesus Cristo,
-      Meu passado esquecerei,
-      Pois Tua mão fiel e terna,
-      Tem me salvo do temor.
+  - tom: F
+    chordpro: |-
+      [F]A Teus pés, ó Jesus Cristo,
+      [C]Tua face busca[F]rei,
+      [F]Escutando qual Maria,
+      [C]As palavras de a[F]mor;
+      [Bb]A Teus pés, ó Jesus [F]Cristo,
+      [C]Meu passado esquece[F]rei,
+      [Bb]Pois Tua mão fiel e [F]terna,
+      [C]Tem me salvo do te[F]mor.
 
-      A Teus pés, ó Jesus Cristo,
-      Acho terna compaixão,
-      Para todos meus pesares
-      Meus conflitos, minha dor;
-      Livra-me, ó Jesus Cristo,
-      De cuidados, de aflição,
-      E concede-me constante
-      Teu poder consolador!
+      [F]A Teus pés, ó Jesus Cristo,
+      [C]Acho terna compai[F]xão,
+      [F]Para todos meus pesares
+      [C]Meus conflitos, minha [F]dor;
+      [Bb]Livra-me, ó Jesus [F]Cristo,
+      [C]De cuidados, de afli[F]ção,
+      [Bb]E concede-me cons[F]tante
+      [C]Teu poder consola[F]dor!
 
-      A Teus pés, ó Jesus Cristo,
-      Eu desfruto Teu amor,
-      Em Teus olhos há doçura
-      Em Teu seio proteção;
-      Dá-me, ó Cristo, a Tua mente.
-      Dá-me graça e fervor,
-      E que o mundo possa sempre
-      Ver em mim a salvação.
+      [F]A Teus pés, ó Jesus Cristo,
+      [C]Eu desfruto Teu a[F]mor,
+      [F]Em Teus olhos há doçura
+      [C]Em Teu seio prote[F]ção;
+      [Bb]Dá-me, ó Cristo, a Tua [F]mente.
+      [C]Dá-me graça e fer[F]vor,
+      [Bb]E que o mundo possa [F]sempre
+      [C]Ver em mim a salva[F]ção.
 
-      A Teus pés, ó Jesus Cristo,
-      Tenho um gozo divinal!
-      A Teus pés encontro abrigo,
-      Oh! Bondoso Salvador!
-      Só em Ti, ó Jesus Cristo,
-      Há consolo sem igual,
-      Para minh'alma abatida.
-      Neste mundo de horror.
+      [F]A Teus pés, ó Jesus Cristo,
+      [C]Tenho um gozo divi[F]nal!
+      [F]A Teus pés encontro abrigo,
+      [C]Oh! Bondoso Salva[F]dor!
+      [Bb]Só em Ti, ó Jesus [F]Cristo,
+      [C]Há consolo sem i[F]gual,
+      [Bb]Para minh'alma aba[F]tida.
+      [C]Neste mundo de hor[F]ror.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 257
 titulo: Quem É que Vai
 versoes:
-  - chordpro: |-
-      Quem é que vai com Jesus estar
-      Lá no céu? Lá no céu?
-      Quem dessa graça vai desfrutar?
-      Vais tu? Vou eu? Vais tu? Vou eu?
-      Quem vai provar esse santo amor,
-      Longe de toda a tristeza e dor,
-      Junto com Cristo, seu Salvador?
-      Vais tu? Vou eu? Vais tu? Vou eu?
+  - tom: F
+    chordpro: |-
+      [F]Quem é que vai com Je[Am]sus es[Dm]tar
+      [Bb7M]Lá no [Bb/C]céu? [C7]Lá no [F]céu?
+      [F]Quem dessa graça vai [Am]desfru[Dm]tar?
+      Vais [C]tu? Vou [F]eu? Vais [C7]tu? Vou [F]eu?
+      [Bb]Quem vai pro[C/Bb]var esse [Am]santo a[Dm]mor,
+      [Gm]Longe de [C7]toda a tris[F]teza e [F/A]dor,
+      [Bb]Junto com [C/Bb]Cristo seu [Am]Salva[Dm]dor?
+      Vais [C]tu? Vou [F]eu? Vais [C7]tu? Vou [F]eu?
 
-      Logo o cristão vai deixar a cruz
-      Lá no céu, lá no céu,
-      Ter a coroa de glória e luz -
-      Vais tu? Vou eu? Vais tu? Vou eu?
-      Vai, sim, de Cristo o semblante ver,
-      Suas palavras ouvir, e ter
-      Gozo de celestial prazer?
-      Vais tu? Vou eu? Vais tu? Vou eu?
+      [F]Logo o cristão vai dei[Am]xar a [Dm]cruz
+      [Bb7M]Lá no [Bb/C]céu? [C7]Lá no [F]céu?
+      [F]Ter a coroa de [Am]glória e [Dm]luz.
+      Vais [C]tu? Vou [F]eu? Vais [C7]tu? Vou [F]eu?
+      [Bb]Vai sim, de [C/Bb]Cristo o sem[Am]blante [Dm]ver,
+      [Gm]Suas pa[C7]lavras ou[F]vir e [F/A]ter
+      [Bb]Gozo de [C/Bb]celestial [Am]pra[Dm]zer?
+      Vais [C]tu? Vou [F]eu? Vais [C7]tu? Vou [F]eu?
 
-      Quem vai ainda querer entrar
-      Lá no céu? Lá no céu?
-      Pois se dirá: 'Não há mais lugar.'
-      Vais tu? Vou eu? Vais tu? Vou eu?
-      Quem vai parar na miséria atroz,
-      Sem mais ouvir a celeste voz?
-      Vai, por desgraça, qualquer de nós?
-      Vais Tu? Vou eu? Vais tu? Vou eu?
+      [F]Quem vai ainda que[Am]rer en[Dm]trar
+      [Bb7M]Lá no [Bb/C]céu? [C7]Lá no [F]céu?
+      [F]Pois se dirá: “Não há [Am]mais lu[Dm]gar.”
+      Vais [C]tu? Vou [F]eu? Vais [C7]tu? Vou [F]eu?
+      [Bb]Quem vai pa[C/Bb]rar na mi[Am]séria a[Dm]troz,
+      [Gm]Sem mais ou[C7]vir a ce[F]leste [F/A]voz?
+      [Bb]Vai, por des[C/Bb]graça, qual[Am]quer de [Dm]nós?
+      Vais [C]tu? Vou [F]eu? Vais [C7]tu? Vou [F]eu?
 
-      Quem vai ter parte na adoração,
-      Lá no céu? Lá no céu?
-      Que os redimidos a Deus darão?
-      Vais tu? Vou eu? Vais tu? Vou eu?
-      Quem, com o coro celestial,
-      Parte terá no louvor real,
-      Livre de todo o poder do mal?
-      Vais tu? Vou eu? Vais tu? Vou eu?
+      [F]Quem vai ter parte na [Am]ado[Dm]ração,
+      [Bb7M]Lá no [Bb/C]céu? [C7]Lá no [F]céu?
+      [F]Que os redimidos a [Am]Deus da[Dm]rão?
+      Vais [C]tu? Vou [F]eu? Vais [C7]tu? Vou [F]eu?
+      [Bb]Quem, com o [C/Bb]coro ce[Am]les[Dm]tial,
+      [Gm]Parte te[C7]rá no lou[F]vor re[F/A]al,
+      [Bb]Livre de [C/Bb]todo o po[Am]der do [Dm]mal?
+      Vais [C]tu? Vou [F]eu? Vais [C7]tu? Vou [F]eu?
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

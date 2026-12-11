@@ -1,39 +1,41 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 191
 titulo: O Meu Jesus
 versoes:
-  - chordpro: |-
-      O meu Jesus, por mim, morreu
-      Na cruz, com dor horrenda;
-      Ali em meu lugar sofreu,
-      Angustia mui tremenda!
-      Quem poderei no mundo achar.
-      Que a meu Jesus vá comparar?
-      Jesus. Jesus, somente vou amar!
+  - tom: C
+    chordpro: |-
+      O [C]meu Jesus, por [F]mim, mor[C]reu
+      Na [F]cruz, com [C]dor hor[G]renda;
+      A[C]li em meu lu[F]gar so[C]freu,
+      An[C]gustia [G]mui tremen[C]da!
+      Quem [G]poderei no [Am]mundo achar.
+      Que a [C]meu Jesus vá compa[G]rar?
+      Je[C]sus. Je[F]sus, so[C]mente [G]vou a[C]mar!
 
-      O meu Jesus está no céu,
-      intercessor potente,
-      Por mim, pedindo sempre a Deus.
-      A graça, amor fervente.
-      Ninguém jamais ao Pai conduz
-      O pecador, senão Jesus;
-      Jesus, Jesus, a Deus, ó me introduz!
+      O [C]meu Jesus es[F]tá no [C]céu,
+      in[F]terces[C]sor po[G]tente,
+      Por [C]mim, pedindo [F]sempre a [C]Deus.
+      A [C]graça, a[G]mor ferven[C]te.
+      Nin[G]guém jamais ao [Am]Pai conduz
+      O [C]pecador, senão Je[G]sus;
+      Je[C]sus, Je[F]sus, a [C]Deus, ó [G]me intro[C]duz!
 
-      O meu Jesus ressuscitou,
-      Em corpo glorioso,
-      Também, por mim, a Deus pagou
-      Um preço fabuloso!
-      Qual dos mortais vou encontrar
-      Que a meu Jesus vou igualar?
-      Jesus, Jesus, não posso comparar!
+      O [C]meu Jesus res[F]susci[C]tou,
+      Em [F]corpo [C]glo[G]rioso,
+      Tam[C]bém, por mim, a [F]Deus pa[C]gou
+      Um [C]preço fa[G]bulo[C]so!
+      Qual [G]dos mortais [Am]vou encontrar
+      Que a [C]meu Jesus vou igua[G]lar?
+      Je[C]sus, Je[F]sus, não [C]posso [G]compa[C]rar!
 
-      Jesus do céu há de voltar,
-      Em majestade e glória,
-      Então Seus anjos irão cantar
-      O hino da vitória,
-      Jesus, enfim, vai suplantar
-      O Anticristo, e reinar.
-      Jesus, Jesus, ó vem me arrebatar!
+      Je[C]sus do céu há [F]de vol[C]tar,
+      Em ma[F]jes[C]tade e [G]glória,
+      En[C]tão Seus anjos i[F]rão can[C]tar
+      O [C]hino [G]da vitó[C]ria,
+      Je[G]sus, enfim, vai [Am]suplantar
+      O [C]Anticristo, e rei[G]nar.
+      Je[C]sus, Je[F]sus, ó [C]vem me ar[G]reba[C]tar!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

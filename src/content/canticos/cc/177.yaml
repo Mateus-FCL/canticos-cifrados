@@ -1,34 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 177
 titulo: Alvorada
 versoes:
-  - chordpro: |-
-      Apenas rompe a aurora,
-      Em Ti eu penso, ó Deus,
-      E a Ti levanto logo
-      Os lassos olhos meus;
-      Minha alma tão sequiosa
-      Por seu Deus suspirou;
-      Até meu ser inteiro
-      Com ânsia O desejou.
+  - tom: D
+    chordpro: |-
+      [D]Apenas [A]rompe [A#°]a [Bm]auro - [D7]ra, Em [G]ti eu [G/A]penso, ó [D]Deus,
+      E a [D]ti le[A]van - [A#°]to [Bm]lo - [F#m]go, Os lassos [C#7]olhos [F#m]meus.
+      [A7]Minha [D]alma [A/G]tão [G#°]sequi[A]o - [D]sa, Por [D/F#]seu Deus [G]suspi[A4]rou; [A]
+      A[D]té meu [D/F#]ser in[G]tei - [C7/9]ro, Com [D/A]ânsia o [A7]dese[D]jou.
 
-      Em terra mui deserta
-      E cheia de aridez,
-      Em que não há estrada
-      E em que nem água vês,
-      A tua fortaleza
-      Desejo ver aqui,
-      E teu poder e glória,
-      Como eu no templo vi.
+      Em [D]terra [A]mui [A#°]de - [Bm]ser - [D7]ta, E [G]cheia de [G/A]ari[D]dez,
+      Em [D]que não [A]há [A#°]es - [Bm]tra - [F#m]da, E em que nem [C#7]água [F#m]vês;
+      [A7]A [D]tua [A/G]for - [G#°]ta - [A]leza, De[D]sejo [D/F#]ver [G]a - [A4]qui, [A]
+      E [D]teu po[D/F#]der e [G]gló - [C7/9]ria, Como [D/A]eu no [A7]templo [D]vi.
 
-      Tu tens misericórida
-      Que excede a tudo que há;
-      Por isso a minha boca
-      Teu Nome louvará.
-      Durante a vida inteira
-      Te quero engrandecer,
-      E ao céu, para invocar-Te,
-      Humildes mãos erguer.
+      Tu tens [D]mi[A]se - [A#°]ri - [Bm]cór - [D7]dia, Que ex[G]cede a [G/A]tudo que [D]há;
+      Por [D]isso a [A]mi - [A#°]nha [Bm]bo - [F#m]ca, Teu nome [C#7]louva[F#m]rá.
+      [A7]Du - [D]rante a [A/G]vida [G#°]in - [A]teira, Te [D]quero en[D/F#]gran - [G]de - [A4]cer, [A]
+      E ao [D]céu, para in[D/F#]vo[G]car - [C7/9]te, Hu[D/A]mildes [A7]mãos er[D]guer.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

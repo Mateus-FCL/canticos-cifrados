@@ -1,59 +1,61 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 303
 titulo: Precisamos de Jesus
 versoes:
-  - chordpro: |-
-      Quando o sol brilhar em qualquer lugar,
-      Tu precisas de Jesus;
-      Quando escurecer, tudo fenecer.
-      Tu precisas de Jesus!
+  - tom: G
+    chordpro: |-
+      Quando o [G]sol brilhar em qualquer lugar,
+      [G]Tu precisas [Em]de Je[D]sus;
+      Quando escu[G]recer, tudo fenecer.
+      [G]Tu precisas [D]de Je[G]sus!
 
       {soc: Coro}
-      Eu preciso de Jesus,
-      Tu precisas de Jesus;
-      Pecador, vem para a luz
+      [G]Eu preciso de Je[D]sus,
+      [D]Tu precisas de Je[G]sus;
+      [G]Pecador, vem para a luz
       Que resplandeceu na cruz;
-      Tu precisas de Jesus!
+      [G]Tu precisas [D]de Je[G]sus!
       {eoc}
 
-      Pra obter perdão, plena salvação,
-      Tu precisas de Jesus;
-      Para caminhar firme, sem errar;
-      Tu precisas de Jesus!
+      Pra ob[G]ter perdão, plena salvação,
+      [G]Tu preci[Em]sas de Je[D]sus;
+      Para [G]caminhar firme, sem errar;
+      [G]Tu precisas [D]de Je[G]sus!
 
       {soc: Coro}
-      Eu preciso de Jesus,
-      Tu precisas de Jesus;
-      Pecador, vem para a luz
+      [G]Eu preciso de Je[D]sus,
+      [D]Tu precisas de Je[G]sus;
+      [G]Pecador, vem para a luz
       Que resplandeceu na cruz;
-      Tu precisas de Jesus!
+      [G]Tu precisas [D]de Je[G]sus!
       {eoc}
 
-      Mesmo havendo paz, calma mui veraz,
-      Tu precisas de Jesus;
-      Na perseguição, na tribulação,
-      Tu precisas de Jesus!
+      Mesmo ha[G]vendo paz, calma mui veraz,
+      [G]Tu preci[Em]sas de Je[D]sus;
+      Na per[G]seguição, na tribulação,
+      [G]Tu precisas [D]de Je[G]sus!
 
       {soc: Coro}
-      Eu preciso de Jesus,
-      Tu precisas de Jesus;
-      Pecador, vem para a luz
+      [G]Eu preciso de Je[D]sus,
+      [D]Tu precisas de Je[G]sus;
+      [G]Pecador, vem para a luz
       Que resplandeceu na cruz;
-      Tu precisas de Jesus!
+      [G]Tu precisas [D]de Je[G]sus!
       {eoc}
 
-      Quando a morte entrar em teu próprio lar,
-      Tu precisas de Jesus;.
-      Ante o tribunal, decisão final,
-      Tu precisas de Jesus!
+      Quando a [G]morte entrar em teu próprio lar,
+      [G]Tu precisas [Em]de Je[D]sus;.
+      Ante o [G]tribunal, decisão final,
+      [G]Tu precisas [D]de Je[G]sus!
 
       {soc: Coro}
-      Eu preciso de Jesus,
-      Tu precisas de Jesus;
-      Pecador, vem para a luz
+      [G]Eu preciso de Je[D]sus,
+      [D]Tu precisas de Je[G]sus;
+      [G]Pecador, vem para a luz
       Que resplandeceu na cruz;
-      Tu precisas de Jesus!
+      [G]Tu precisas [D]de Je[G]sus!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

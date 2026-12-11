@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 339
 titulo: Não Consintas
@@ -6,26 +6,28 @@ pessoas:
   - I.Allan Sankey (1874- ? )
   - Fanny Jane Crosby (1820-1915)
 versoes:
-  - chordpro: |-
-      Oh não consintas tristezas,
-      dentro do teu coração,
-      Tendo fé firme no Mestre,
-      segue-O sem hesitação
+  - tom: Bb
+    chordpro: |-
+      [Bb]Oh! não con[Eb]sintas triste - [Bb]zas, [Bb/D]Dentro [Eb]do teu cora[Eb/F]ção; [Bb]
+      [Gm]Ten[F]do fé [F/Eb]firme no [Bb/D]Mes - [Gm]tre,
+      [F]Segue-O sem [C7]hesita[F]ção. [F7]
 
-      {c: Coro}
-      Não consentir, não consentir,
-      Que qualquer dor ou tristeza, venha apagar teu amor.
-      Oh não temer, nunca ceder,
-      Em teus apertos te lembra, que Cristo é teu Protetor!
+      {soc: Coro}
+      [Bb]Não [Eb/F] consen[Bb]tir! [Bb/D]Não [Eb]consentir!
+      [F]Que qualquer [F/Eb]dor ou tris[Bb/D]te - [Gm]za
+      [F]Venha apa[C7]gar teu a[F]mor! [F7]
+      [Bb]Oh! [Eb/F] não te[Bb]mer! [Bb/D]Nunca [Eb]ce[D]der!
+      [Cm]Em teus a[F/Eb]pertos te [Bb/D]lem - [Gm]bra,
+      [Cm7]Que Cristo [F]é teu Prote[Bb]tor.
+      {eoc}
 
-      Se por acaso desgostos,
-      vierem trazer-te temor,
-      Nunca te esqueças de Cristo,
-      que é teu maior Protetor.
+      [Bb]Se por acaso [Eb]desgos - [Bb]tos, [Bb/D]Vie[Eb]rem trazer-te te[Eb/F]mor, [Bb]
+      [Gm]Nun[F]ca te es[F/Eb]queças de [Bb/D]Cris - [Gm]to,
+      Que é [F]teu mai[C7]or Prote[F]tor [F7]
 
-      Deixa pois tua tristeza,
-      toda incerteza e temor,
-      Paz e prazer tu em breve,
-      receberás do Senhor.
+      [Bb]Deixa, pois, [Eb]tua tris[Bb]te - [Bb/D]za, [Eb]Toda incer[Eb/F]teza e te[Bb]mor;
+      [Gm]Paz [F]e pra[F/Eb]zer tu em [Bb/D]bre - [Gm]ve,
+      [F]Recebe[C7]rás do Se[F]nhor. [F7]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

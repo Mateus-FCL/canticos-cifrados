@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 318
 titulo: Ao Lar Paternal
 versoes:
-  - chordpro: |-
-      Quero vos contar a história dum varão,
-      Que Jesus outrora relatou.
-      O qual tinha dois filhos em feliz mansão,
-      Té que o mais jovem o deixou.
+  - tom: F
+    chordpro: |-
+      Quero [F]vos contar a história dum varão,
+      Que Je[F]sus outrora rela[C]tou.
+      O qual [C]tinha dois filhos [F]em feliz mansão,
+      Té [Bb]que o mais jovem [C]o dei[F]xou.
 
       {soc: Coro}
-      Filho desleal ao lar paternal,
-      Queiras hoje regressar!
-      Pois o Pai está por ti esperando lá;
-      Pecador, á volta p’ra teu lar!
+      Filho [C]desleal ao lar [F]paternal,
+      Queiras [F]hoje regres[C]sar!
+      Pois o [F]Pai está por ti [Bb]esperando lá;
+      Peca[C]dor, á volta p’ra teu [F]lar!
       {eoc}
 
-      O mais moço disse ao seu bondoso pai:
-      "A herança minha queiras dar";
-      E a sua fazenda, alegremente vai
-      Num pais distante desfrutar.
+      O mais [F]moço disse ao seu bondoso pai:
+      "A he[F]rança minha queiras [C]dar";
+      E a [C]sua fazenda, a[F]legremente vai
+      Num [Bb]pais distante [C]desfru[F]tar.
 
       {soc: Coro}
-      Filho desleal ao lar paternal,
-      Queiras hoje regressar!
-      Pois o Pai está por ti esperando lá;
-      Pecador, á volta p’ra teu lar!
+      Filho [C]desleal ao lar [F]paternal,
+      Queiras [F]hoje regres[C]sar!
+      Pois o [F]Pai está por ti [Bb]esperando lá;
+      Peca[C]dor, á volta p’ra teu [F]lar!
       {eoc}
 
-      O incauto jovem os seus bens esbanjou
-      Com seus camaradas, no prazer;
-      Eis que vindo a fome, do seu pai se lembrou
-      Que pudera sempre o sustar.
+      O in[F]cauto jovem os seus bens esbanjou
+      Com seus [F]camaradas, no pra[C]zer;
+      Eis que [C]vindo a fome, do [F]seu pai se lembrou
+      Que pu[Bb]dera sempre [C]o sus[F]tar.
 
       {soc: Coro}
-      Filho desleal ao lar paternal,
-      Queiras hoje regressar!
-      Pois o Pai está por ti esperando lá;
-      Pecador, á volta p’ra teu lar!
+      Filho [C]desleal ao lar [F]paternal,
+      Queiras [F]hoje regres[C]sar!
+      Pois o [F]Pai está por ti [Bb]esperando lá;
+      Peca[C]dor, á volta p’ra teu [F]lar!
       {eoc}
 
-      O perdido filho, ao lar por fim, voltou,
-      Mui arrependido do que fez;
-      E o pai contente, amoroso o beijou,
-      Pois seu filho via outra vez!
+      O perdi[F]do filho, ao lar por fim, voltou,
+      Mui ar[F]rependido do que [C]fez;
+      E o [C]pai contente, amo[F]roso o beijou,
+      Pois seu [Bb]filho via [C]outra [F]vez!
 
       {soc: Coro}
-      Filho desleal ao lar paternal,
-      Queiras hoje regressar!
-      Pois o Pai está por ti esperando lá;
-      Pecador, á volta p’ra teu lar!
+      Filho [C]desleal ao lar [F]paternal,
+      Queiras [F]hoje regres[C]sar!
+      Pois o [F]Pai está por ti [Bb]esperando lá;
+      Peca[C]dor, á volta p’ra teu [F]lar!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

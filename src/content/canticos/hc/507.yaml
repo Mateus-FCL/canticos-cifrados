@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 507
 titulo: Jesus Salva
 versoes:
-  - chordpro: |-
-      O Salvador te quer salvar,
-      Ó pecador, vem sem tardar;
-      Recebe no teu coração
-      A gloriosa salvação!
+  - tom: Ab
+    chordpro: |-
+      O [Ab]Salvador te [Eb]quer salvar,
+      Ó [Eb]pecador, vem [Ab]sem tardar;
+      Re[Ab]cebe no teu [Db]coração
+      A [Eb]gloriosa [Ab]salvação!
 
       {soc: Coro}
-      Jesus salva, Jesus salva,
-      Jesus salva o pecador.
-      Ele te ama, hoje te chama,
-      Com Sua voz de amor;
-      Jesus salva, Jesus salva,
-      Jesus salva o pecador.
-      Vem tu agora, vem sem demora,
-      Te entregar ao Senhor.
+      Jesus [Ab]salva, Jesus [Eb]salva,
+      Je[Ab/Eb]sus salva o peca[Ab]dor.
+      Ele te [Eb]ama, hoje te [Ab]chama,
+      Com [Ab]Sua voz de a[Eb]mor;
+      Jesus [Ab]salva, Jesus [Eb]salva,
+      Jesus [Ab]salva o pecador.
+      Vem tu a[Db]gora, vem sem de[Ab]mora,
+      Te entre[Db]gar ao Se[Ab]nhor.
       {eoc}
 
-      O Salvador te chama, vem,
-      Recebe logo o sumo bem;
-      A salvação, o dom de Deus,
-      A Jesus Cristo, o Rei dos céus.
+      O [Ab]Salvador te [Eb]chama, vem,
+      Re[Eb]cebe logo o [Ab]sumo bem;
+      A [Ab]salvação, o [Db]dom de Deus,
+      A [Eb]Jesus Cristo, o [Ab]Rei dos céus.
 
       {soc: Coro}
-      Jesus salva, Jesus salva,
-      Jesus salva o pecador.
-      Ele te ama, hoje te chama,
-      Com Sua voz de amor;
-      Jesus salva, Jesus salva,
-      Jesus salva o pecador.
-      Vem tu agora, vem sem demora,
-      Te entregar ao Senhor.
+      Jesus [Ab]salva, Jesus [Eb]salva,
+      Je[Ab/Eb]sus salva o peca[Ab]dor.
+      Ele te [Eb]ama, hoje te [Ab]chama,
+      Com [Ab]Sua voz de a[Eb]mor;
+      Jesus [Ab]salva, Jesus [Eb]salva,
+      Jesus [Ab]salva o pecador.
+      Vem tu a[Db]gora, vem sem de[Ab]mora,
+      Te entre[Db]gar ao Se[Ab]nhor.
       {eoc}
 
       O Salvador, chorando está,
       Por que não te entregas já?
-      Vem hoje mesmo a Jesus.
-      Vem receber celeste luz!
+      Vem [Ab]hoje mesmo [Db]a Jesus.
+      Vem [Eb]receber ce[Ab]leste luz!
 
       {soc: Coro}
-      Jesus salva, Jesus salva,
-      Jesus salva o pecador.
-      Ele te ama, hoje te chama,
-      Com Sua voz de amor;
-      Jesus salva, Jesus salva,
-      Jesus salva o pecador.
-      Vem tu agora, vem sem demora,
-      Te entregar ao Senhor.
+      Jesus [Ab]salva, Jesus [Eb]salva,
+      Je[Ab/Eb]sus salva o peca[Ab]dor.
+      Ele te [Eb]ama, hoje te [Ab]chama,
+      Com [Ab]Sua voz de a[Eb]mor;
+      Jesus [Ab]salva, Jesus [Eb]salva,
+      Jesus [Ab]salva o pecador.
+      Vem tu a[Db]gora, vem sem de[Ab]mora,
+      Te entre[Db]gar ao Se[Ab]nhor.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

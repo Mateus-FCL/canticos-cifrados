@@ -1,32 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 418
 titulo: Disposição de Trabalhar
 versoes:
-  - chordpro: |-
-      Bendito Senhor, nosso Rei Jesus,
-      Dirige-nos pelo teu grande amor,
-      Contempla-nos, dá-nos divina luz,
-      Protege-nos, dando-nos teu favor.
+  - tom: D
+    chordpro: |-
+      [D]Bendito Senhor, nosso [D/F#]Rei [F°]je - [Em]sus,
+      Di[A7]rige-nos pelo teu [G/D]grande [D°]a-[D]mor,
+      Con[D]templa-nos, [D/F#]dá-nos di[G(5b)]vina [G]luz;
+      Pro[G#°]tege-nos, [D/A]dando-nos [A4]teu [A]fa-[D]vor.
 
-      Oh, vem, sim, querido Senhor,
-      Ouvir-nos em nossa oração,
-      E dá-nos da tua presença o penhor,
-      E dá-nos também direção.
+      {soc: Coro}
+      Oh! [D]vem, sim, que[G/D]rido Se[D]nhor, [D/F#]
+      Ou[Em]vir-nos, em [A7]nossa ora[D]ção,
+      E [D]dá-nos, da [D/F#]tua pre[G]sença o pe[D]nhor
+      E [G]dá-nos tam[D]bém di[A7]re-[D]ção.
+      {eoc}
 
-      Nós vimos a ti, Redentor, pedir
-      Poder e coragem no labutar;
-      Jesus, em teus passos queremos ir,
-      Contigo queremos viver, lutar.
+      [D]Nós vimos a Ti, Reden[D/F#]tor, [F°]pe - [Em]dir
+      [A7]Poder e coragem no [G/D]la - [D°]bu - [D]tar;
+      [D]Jesus, em teus [D/F#]passos que[G(5b)]remos [G]ir.
+      [G#°]Contigo que[D/A]remos vi[A4]ver, [A]lu-[D]tar.
 
-      Pois grande é a vinha, Jesus Senhor,
-      Os frutos maduros caindo estão.
-      Oh, vem, pois, encher-nos de fé e amor,
-      A fim de colhê-los com prontidão.
+      Pois [D]grande é a vinha, Je[D/F#]sus [F°]Se - [Em]nhor,
+      Os [A7]frutos maduros [G/D]caindo [D°]es-[D]tão,
+      Oh! [D]vem pois en[D/F#]cher-nos de [G(5b)]fé e a[G]mor,
+      A [G#°]fim de co[D/A]lhê-los, com [A4]pron-[A]ti-[D]dão.
 
-      Os rogos atende dos servos teus,
-      Que invocam teu nome com devoção,
-      Sustenta-nos, cheios do amor de Deus,
-      Concede-nos sempre maior visão.
+      Os [D]rogos atende dos [D/F#]ser - [F°]vos [Em]teus,
+      Que in[A7]vocam teu nome com [G/D]de - [D°]vo - [D]ção,
+      Sus[D]tenta-nos, [D/F#]cheios do a[G(5b)]mor de [G]Deus.
+      Con[G#°]cede-nos [D/A]sempre mai[A4]or [A]vi - [D]são.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

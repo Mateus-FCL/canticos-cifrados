@@ -1,67 +1,69 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 525
 titulo: Vencendo Vem Jesus
 versoes:
-  - chordpro: |-
-      Já refulge a glória eterna
+  - tom: Bb
+    chordpro: |-
+      Já re[Bb]fulge a glória eterna
       De Jesus, o Rei dos reis!
-      Breve os reinos deste mundo
-      Seguirão as suas leis!
-      Os sinais da sua vinda
-      Mais se mostram cada vez:
-      Vencendo vem Jesus!
+      Breve os [Eb]reinos deste mundo
+      Segui[Bb]rão as suas leis!
+      Os si[Bb]nais da sua vinda
+      Mais se [Bb]mostram [D]cada [Gm]vez:
+      Ven[Eb]cendo [Bb/F]vem Je[F][Bb]sus!
 
       {soc: Coro}
-      Glória! glória! Aleluia!
-      Glória! glória! Aleluia!
-      Glória! glória! Aleluia!
-      Vencendo vem Jesus!
+      [Bb]Glória! glória! Aleluia!
+      [Eb]Glória! glória! Ale[Bb]luia!
+      [Bb]Glória! glória! Ale[Bb][Gm]luia!
+      [Gm]Ven[Eb]cendo [Bb/F]vem Je[F][Bb]sus!
       {eoc}
 
-      O clarim que chama os crentes
+      O cla[Bb]rim que chama os crentes
       A batalha já soou:
-      Cristo, à frente do seu povo,
-      Multidões já conquistou.
-      O inimigo, em retirada,
-      Seu furor já demonstrou:
-      Vencendo vem Jesus!
+      Cristo, à [Eb]frente do seu povo,
+      Multi[Bb]dões já conquistou.
+      O ini[Bb]migo, em retirada,
+      Seu fu[Bb]ror já [D]demons[Gm]trou:
+      Ven[Eb]cendo [Bb/F]vem [F]Je[Bb]sus!
 
       {soc: Coro}
-      Glória! glória! Aleluia!
-      Glória! glória! Aleluia!
-      Glória! glória! Aleluia!
-      Vencendo vem Jesus!
+      [Bb]Glória! glória! Aleluia!
+      [Eb]Glória! glória! Ale[Bb]luia!
+      [Bb]Glória! glória! Ale[Bb][Gm]luia!
+      [Gm]Ven[Eb]cendo [Bb/F]vem Je[F][Bb]sus!
       {eoc}
 
-      Eis que em glória refulgente
+      Eis que em [Bb]glória refulgente
       Sobre as nuvens descerá,
-      E as nações e os reis da terra
-      Com poder governará.
-      Sim, em paz e santidade
-      Toda a terra regerá:
-      Vencendo vem Jesus!
+      E as na[Eb]ções e os reis da terra
+      Com po[Bb]der governará.
+      Sim, em [Bb]paz e santidade
+      Toda a [Bb]terra [D]rege[Gm]rá:
+      Ven[Eb]cendo [Bb/F]vem [F]Je[Bb]sus!
 
       {soc: Coro}
-      Glória! glória! Aleluia!
-      Glória! glória! Aleluia!
-      Glória! glória! Aleluia!
-      Vencendo vem Jesus!
+      [Bb]Glória! glória! Aleluia!
+      [Eb]Glória! glória! Ale[Bb]luia!
+      [Bb]Glória! glória! Ale[Bb][Gm]luia!
+      [Gm]Ven[Eb]cendo [Bb/F]vem Je[F][Bb]sus!
       {eoc}
 
-      E por fim entronizado
+      E por [Bb]fim entronizado
       As nações irá julgar:
-      Todos, grandes e pequenos,
-      O Juiz hão de encarar.
-      E os remidos triunfantes,
-      Lá no Céu irão cantar:
-      - “Venceu o Rei Jesus!”
+      Todos, [Eb]grandes e pequenos,
+      O [Bb]Juiz hão de encarar.
+      E os re[Bb]midos triunfantes,
+      Lá no [Bb]Céu i[D]rão can[Gm]tar:
+      - “[Gm]Ven[Eb]ceu [Bb/F]o Rei [F]Je[Bb]sus!”
 
       {soc: Coro}
-      Glória! glória! Aleluia!
-      Glória! glória! Aleluia!
-      Glória! glória! Aleluia!
-      Vencendo vem Jesus!
+      [Bb]Glória! glória! Aleluia!
+      [Eb]Glória! glória! Ale[Bb]luia!
+      [Bb]Glória! glória! Ale[Bb][Gm]luia!
+      [Gm]Ven[Eb]cendo [Bb/F]vem Je[F][Bb]sus!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

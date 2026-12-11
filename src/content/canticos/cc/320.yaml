@@ -1,30 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 320
 titulo: Abrigo Feliz
 versoes:
-  - chordpro: |-
-      Abrigado em meu Jesus, há descanso e paz.
-      Tenho alívio quando aflito,
-      Paz dará se estou contrito,
-      Abrigado em meu Jesus, há descanso e paz.
-      Confiando em seu amor, tenho paz.
+  - tom: F
+    chordpro: |-
+      [F]Abrigado em [C7]meu Je[F]sus, Há des[Bb]cando [C7]e [F]paz.
+      Tenho a[C7]lívio quando a[C/Bb]flito, Paz da[F/A]rá se es[C7/G]tou con[F]trito,
+      Abri[F]gado em [C7]meu Je[F]sus, Há des[Bb]canso e [F]paz.
+      Confi[F]ando em [Am7]seu a[Dm7]mor, [C7]tenho [F]paz. [Bb] [F]
 
-      Tenho paz e perdão e prazer,
-      Abrigado no Senhor;
-      Tenho paz e perdão e prazer,
-      Confiando em seu amor. ( bis )
+      {soc: Coro}
+      Tenho [C7]paz e per[F]dão [C7] [F]e pra[C7]zer, [F] [F7] [Bb]
+      [Bb/C]A[F]brigado [C]no Se[F]nhor.
+      Tenho [C7]paz e per[F]dão [C7] [F]e pra[C7]zer, [F] [F7] [Bb]
+      [Bb/C]Confi[F]ando em [C]seu a[F]mor.
+      {eoc}
 
-      Garantido por Jesus, há perdão, perdão;
-      Há perdão real, perfeito
-      E poder pra andar direito;
-      Garantido por Jesus, há perdão, perdão.
-      Confiando em seu amor, há perdão.
+      [F]Garantido [C7]por Je[F]sus, Há per[Bb]dão, [C7]per-[F]dão.
+      Há per[C7]dão real, per[C/Bb]feito, E po[F/A]der pra an[C7/G]dar di[F]reito;
+      Garan[F]tido [C7]por Je[F]sus, Há per[Bb]dão, per-[F]dão.
+      Confi[F]ando em [Am7]seu a[Dm7]mor, [C7]há per[F]dão. [Bb] [F]
 
-      Trabalhando por Jesus, há prazer, prazer;
-      É prazer contra a história
-      De Jesus, o Rei da glória;
-      Trabalhando por Jesus, há prazer, prazer;
-      Confiando em seu amor, há prazer.
+      [F]Trabalhando [C7]por Je[F]sus, Há pra[Bb]zer, [C7]pra-[F]zer.
+      É pra[C7]zer contar a his[C/Bb]tória, De Je[F/A]sus, o [C7/G]Rei da [F]glória;
+      Traba[F]lhando [C7]por Je[F]sus, Há pra[Bb]zer, pra-[F]zer.
+      Confi[F]ando em [Am7]seu a[Dm7]mor, [C7]há pra[F]zer. [Bb] [F]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,71 +1,73 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 465
 titulo: Ele Sofreu Por mim
 versoes:
-  - chordpro: |-
-      Eu li que Jesus fora preso;
-      De dor a minh'alma vibrou;
-      Eu antes assim não sentia,
-      Agora isto a mim empolgou,
-      Eu li que Ele foi conduzido
-      À corte de Jerusalém;
-      Ali padeceu grande afronta.
-      Foi c'roado de espinhos também.
+  - tom: F
+    chordpro: |-
+      Eu [F]li que Je[C]sus fora [F]preso;
+      De [C]dor a minh'alma vi[F]brou;
+      Eu [F]antes as[C]sim não sen[F]tia,
+      Ago[C]ra isto a mim empol[F]gou,
+      [Bb]Eu li que Ele foi condu[F]zido
+      À [F]corte de Jerusa[C]lém;
+      A[F]li pade[Bb]ceu grande a[F]fronta.
+      Foi c'[C]roado de espinhos tam[F]bém.
 
       {soc: Coro}
-      Eu sei que eu era culpado,
-      Mas Ele sofreu já por mim;
-      Eu sei que Ele era inocente,
-      Padecendo tudo assim.
+      Eu [Bb]sei que eu era cul[F]pado,
+      Mas E[F]le sofreu já por [C]mim;
+      Eu [F]sei que Ele [Bb]era ino[F]cente,
+      Pa[C]decendo tudo as[F]sim.
       {eoc}
 
-      Eu li que Jesus foi julgado;
-      U'a cruz mui pesada levou,
-      E nela, por mim expirando,
-      Os meus vis pecados tomou;
-      Enquanto na cruz, pendurado,
-      U'a lança Seu lado furou;
-      Na esponja Lhe deram vinagre,
-      E Ele, por mim, o tragou
+      Eu [F]li que Je[C]sus foi jul[F]gado;
+      U'a [C]cruz mui pesada le[F]vou,
+      E [F]nela, por [C]mim expi[F]rando,
+      Os [C]meus vis pecados to[F]mou;
+      En[Bb]quanto na cruz, pendu[F]rado,
+      U'a [F]lança Seu lado fu[C]rou;
+      Na es[F]ponja Lhe [Bb]deram vi[F]nagre,
+      E [C]Ele, por mim, o tra[F]gou
 
       {soc: Coro}
-      Eu sei que eu era culpado,
-      Mas Ele sofreu já por mim;
-      Eu sei que Ele era inocente,
-      Padecendo tudo assim.
+      Eu [Bb]sei que eu era cul[F]pado,
+      Mas E[F]le sofreu já por [C]mim;
+      Eu [F]sei que Ele [Bb]era ino[F]cente,
+      Pa[C]decendo tudo as[F]sim.
       {eoc}
 
-      Depois José de Arimatéia
-      E outros discípulos também
-      Puseram-No, em um sepulcro,
-      E os guardas vigiavam bem:
-      Enquanto no mundo, Ele disse,
-      Que havia de ressuscitar,
-      E Deus fez então um milagre.
-      Fazendo-O dos mortos tornar!
+      De[F]pois José [C]de Arima[F]téia
+      E [C]outros discípulos tam[F]bém
+      Pu[F]seram-No, [C]em um se[F]pulcro,
+      E os [C]guardas vigiavam [F]bem:
+      En[Bb]quanto no mundo, Ele [F]disse,
+      Que ha[F]via de ressusci[C]tar,
+      E [F]Deus fez en[Bb]tão um mi[F]lagre.
+      Fa[C]zendo-O dos mortos tor[F]nar!
 
       {soc: Coro}
-      Eu sei que eu era culpado,
-      Mas Ele sofreu já por mim;
-      Eu sei que Ele era inocente,
-      Padecendo tudo assim.
+      Eu [Bb]sei que eu era cul[F]pado,
+      Mas E[F]le sofreu já por [C]mim;
+      Eu [F]sei que Ele [Bb]era ino[F]cente,
+      Pa[C]decendo tudo as[F]sim.
       {eoc}
 
-      Os guardas ainda vigiavam,
-      Quando um anjo veio do céu,
-      E a pedra que estava na porta,
-      Com grande poder removeu;
-      Depressa os laços caíram;
-      O plano de Deus era assim;
-      E a luz e a vida resplendem,
-      E isto foi tudo por mim!
+      Os [F]guardas [C]ainda vi[F]giavam,
+      Quan[C]do um anjo veio do [F]céu,
+      E a [F]pedra que es[C]tava na [F]porta,
+      Com [C]grande poder remo[F]veu;
+      De[Bb]pressa os laços [F]caíram;
+      O [F]plano de Deus era as[C]sim;
+      [F]E a luz e [Bb]a vida res[F]plendem,
+      E [C]isto foi tudo por [F]mim!
 
       {soc: Coro}
-      Eu sei que eu era culpado,
-      Mas Ele sofreu já por mim;
-      Eu sei que Ele era inocente,
-      Padecendo tudo assim.
+      Eu [Bb]sei que eu era cul[F]pado,
+      Mas E[F]le sofreu já por [C]mim;
+      Eu [F]sei que Ele [Bb]era ino[F]cente,
+      Pa[C]decendo tudo as[F]sim.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

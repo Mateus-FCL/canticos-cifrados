@@ -1,32 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 270
 titulo: Resolução
 versoes:
-  - chordpro: |-
-      Jesus, Senhor, me chego a ti;
-      Oh, dá-me alívio mesmo aqui!
-      O teu favor estende a mim;
-      Aceita um pecador!
+  - tom: E
+    chordpro: |-
+      [E]Jesus, Senhor, me a[B7]chego a [E]Ti,
+      Oh! [E/G#]dá-me alívio [B7/F#]mesmo a[E]qui,
+      O [A]teu favor es[E]tende a mim,
+      A[B4]ceita um pe[B]ca[E]dor!
 
-      As minhas culpas grandes são;
-      Mas tu, que não morreste em vão,
-      Me podes conceder perdão;
-      Aceita um pecador!
+      {soc: Coro}
+      Eu [E]venho [B7]como es[E]tou,
+      Eu [B7]venho como es[E]tou, [E/G#]
+      Por[A]que Je[A#°]sus por [E/B]mim morreu;
+      Eu [B4]venho [B]como es[E]tou.
+      {eoc}
 
-      Eu nada posso merecer,
-      Tu vês-me prestes a morrer;
-      Jesus, a ti me vou render;
-      Aceita um pecador!
+      [E]As minhas culpas [B7]grandes [E]são;
+      Mas, [E/G#]Tu, que não mor[B7/F#]reste em [E]vão,
+      Me [A]podes conce[E]der perdão;
+      A[B4]ceita um pe[B]ca[E]dor!
 
-      Sim, venho agora, Redentor;
-      Só tu, Jesus, és meu Senhor;
-      Oh, vem salvar-me em teu amor;
-      Aceita um pecador!
+      [E]Eu nada posso [B7]mere[E]cer,
+      Tu [E/G#]vês-me prestes [B7/F#]a mor[E]rer,
+      Je[A]sus, a Ti me [E]vou render,
+      A[B4]ceita um pe[B]ca[E]dor!
 
-      Eu venho como estou;
-      Eu venho como estou;
-      Porque Jesus por mim morreu,
-      Eu venho como estou.
+      Sim, [E]venho agora, [B7]Reden[E]tor;
+      Só [E/G#]Tu, Jesus, és [B7/F#]meu Se[E]nhor,
+      Oh! [A]vem salvar-me em [E]teu amor,
+      A[B4]ceita um pe[B]ca[E]dor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app
