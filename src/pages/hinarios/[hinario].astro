@@ -55,13 +55,7 @@ const itens = itensDaLista((await getCollection('canticos')).filter((c) => c.dat
               )}
               <span class="texto">
                 <span class="titulo">{item.titulo}</span>
-                {/* Hino com cifra (tem tom): selo "Cifra" e o tom; sem cifra, só o título. */}
-                {item.tom && (
-                  <span class="detalhes">
-                    <span class="selo-cifra">Cifra</span>
-                    <span class="tom">{rotuloTom(item.tom)}</span>
-                  </span>
-                )}
+                {item.tom && <span class="tom">{rotuloTom(item.tom)}</span>}
               </span>
             </span>
             <span class="seta" aria-hidden="true">
@@ -343,23 +337,6 @@ const itens = itensDaLista((await getCollection('canticos')).filter((c) => c.dat
     font-size: var(--texto-titulo);
     font-weight: var(--peso-forte);
     line-height: var(--entrelinha-titulo);
-  }
-
-  .detalhes {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: var(--espaco-1) var(--espaco-2);
-    margin-top: var(--espaco-1);
-  }
-
-  .selo-cifra {
-    padding: 0 var(--espaco-2);
-    border: var(--borda-largura) solid var(--cor-acorde);
-    border-radius: var(--raio);
-    color: var(--cor-acorde);
-    font-size: var(--texto-min);
-    font-weight: var(--peso-forte);
   }
 
   .tom {

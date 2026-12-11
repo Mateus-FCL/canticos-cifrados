@@ -3,18 +3,13 @@ import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import { HINARIOS } from '../lib/hinarios';
 
-// Quantos hinos cada hinário tem no app e quantos já têm cifra (hinário vazio aparece como "Em breve").
+// Quantos hinos cada hinário tem no app (hinário vazio aparece como "Em breve").
 const hinos = await getCollection('canticos');
-const cartoes = HINARIOS.map((hinario) => {
-  const doHinario = hinos.filter((h) => h.data.hinario === hinario.id);
-  return { ...hinario, total: doHinario.length, comCifra: doHinario.filter((h) => h.data.versoes[0]?.tom).length };
-});
-const resumo = ({ total, comCifra }: { total: number; comCifra: number }) => {
-  if (total === 0) return 'Em breve';
-  const hinosTexto = total === 1 ? '1 hino' : `${total} hinos`;
-  if (comCifra === 0) return hinosTexto;
-  return `${hinosTexto} · ${comCifra === total ? 'todos com cifra' : `${comCifra} com cifra`}`;
-};
+const cartoes = HINARIOS.map((hinario) => ({
+  ...hinario,
+  total: hinos.filter((h) => h.data.hinario === hinario.id).length,
+}));
+const resumo = (total: number) => (total === 0 ? 'Em breve' : total === 1 ? '1 hino' : `${total} hinos`);
 ---
 
 <Base titulo="Hinários" aba="canticos">
@@ -43,7 +38,7 @@ const resumo = ({ total, comCifra }: { total: number; comCifra: number }) => {
               </span>
               <span class="texto">
                 <span class="nome">{hinario.nome}</span>
-                <span class="total">{resumo(hinario)}</span>
+                <span class="total">{resumo(hinario.total)}</span>
               </span>
             </span>
             <span class="seta" aria-hidden="true">

@@ -25,7 +25,7 @@ versoes:
 ```
 
 Hino com cifra (acordes entre colchetes) precisa de `tom`. Ele ganha a troca de tom e o
-"Letra e cifra / Só letra", e na lista do hinário aparece o selo **Cifra**. Hino sem acordes
+"Letra e cifra / Só letra", e na lista do hinário aparece o tom ao lado do título. Hino sem acordes
 fica só com a letra, sem tom. Correções entram pelo **Sugerir correção** e pelo painel do admin.
 
 ## De onde vieram as letras e as cifras
