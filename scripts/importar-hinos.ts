@@ -83,7 +83,7 @@ const linhas = [
   '# Hinos para revisar',
   '',
   'Gerado por `scripts/importar-hinos.ts`. Estes hinos vieram com problema na base pública.',
-  'Para arrumar: abra o hino no app, toque em "Sugerir correção" e aprove no painel do admin.',
+  'Para arrumar: abra `/sugerir/?corrigir=<id do hino>` (ex.: `/sugerir/?corrigir=hc-001`), corrija e aprove no painel do admin.',
   '',
   ...revisar.map((h) => `- **${hinarioPorId(h.hinario)?.sigla} ${h.numero}** · ${h.titulo}: ${h.revisar}`),
   '',

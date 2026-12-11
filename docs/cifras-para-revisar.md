@@ -1,7 +1,7 @@
 # Cifras para revisar
 
 Gerado por `scripts/importar-cifras.ts`. Nestes hinos a cifra da base pública veio incompleta ou com erro.
-Para arrumar: abra o hino no app, toque em "Sugerir correção" e aprove no painel do admin.
+Para arrumar: abra `/sugerir/?corrigir=<id do hino>` (ex.: `/sugerir/?corrigir=hc-001`), corrija e aprove no painel do admin.
 
 - **HC 1** · Chuvas de Graça: só 2 de 5 partes têm cifra
 - **HC 2** · Saudosa Lembrança: só 2 de 4 partes têm cifra

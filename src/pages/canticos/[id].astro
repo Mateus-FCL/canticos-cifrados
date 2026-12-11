@@ -112,14 +112,6 @@ const temAcordes = secoes.some((s) => s.linhas.some((l) => l.segmentos.some((seg
     }
   </article>
 
-  <section class="corrigir" aria-labelledby="titulo-corrigir">
-    <h2 id="titulo-corrigir">Achou um erro?</h2>
-    <p>Na letra, num acorde ou no tom? Sugira a correção; uma pessoa responsável confere.</p>
-    <a class="botao" data-variante="secundario" href={`/sugerir/?corrigir=${encodeURIComponent(cantico.id)}`}>
-      Sugerir correção
-    </a>
-  </section>
-
   <dialog class="tela tela-tom" aria-labelledby="titulo-tom">
     <div class="tela-corpo">
       <div class="tela-cabecalho">
@@ -591,23 +583,6 @@ const temAcordes = secoes.some((s) => s.linhas.some((l) => l.segmentos.some((seg
 
   .aviso-bpm h2 {
     font-size: var(--texto-titulo);
-  }
-
-  .corrigir {
-    display: grid;
-    gap: var(--espaco-3);
-    margin-block: var(--espaco-5);
-    padding: var(--espaco-4);
-    border: var(--borda-largura) solid var(--cor-superficie);
-    border-radius: var(--raio);
-  }
-
-  .corrigir h2 {
-    font-size: var(--texto-corpo);
-  }
-
-  .corrigir p {
-    color: var(--cor-texto-secundario);
   }
 
   /* A letra do cântico segue o nível escolhido (1 a 5), por cima da fonte do sistema. */
