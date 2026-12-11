@@ -1,0 +1,31 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 508
+titulo: Terra Feliz
+versoes:
+  - chordpro: |-
+      Eu avisto uma terra feliz,
+      Onde irei para sempre morar;
+      Há mansões neste lindo país,
+      Que Jesus foi ao céu preparar.
+
+      Vou morar vou morar, Nesta terra celeste porvir;
+      Vou morar, vou morar, Nesta terra celeste porvir!
+
+      Cantarei neste lindo país,
+      Belos hinos ao meu Salvador;
+      Pois ali viverei bem feliz,
+      Sem angústias, tristezas nem dor.
+
+      Vou cantar vou cantar, Nesta terra celeste porvir;
+      Vou cantar, vou cantar, Nesta terra celeste porvir!
+
+      Deixarei este mundo afinal,
+      Para ir a Jesus adorar;
+      Nessa linda cidade real,
+      Mil venturas sem fim vou gozar.
+
+      Vou gozar vou gozar, Nesta terra celeste porvir;
+      Vou gozar, vou gozar, Nesta terra celeste porvir!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

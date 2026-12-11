@@ -1,0 +1,22 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 171
+titulo: Avivamento
+pessoas:
+  - William H.Doane (1832-1915) - Albert Midlane (1825-1909)
+versoes:
+  - chordpro: |-
+      Aviva-nos Senhor, Oh! dá nos Teu poder;
+      De Santidade fé e amor, Reveste nosso ser!
+
+      {c: Coro}
+      Aviva-nos Senhor, eis nossa petição;
+      Ateia o fogo do alto céu, em cada coração!
+
+      Desperta-nos Senhor, Oh! faze nos fruir;
+      As ricas bençãos divinais, primícias do porvir!
+
+      Renova-nos Senhor, inspira mais amor;
+      Mais zelo graça e abnegação, A bem do pecador!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

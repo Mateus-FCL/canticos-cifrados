@@ -1,0 +1,22 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 175
+titulo: Minha Aspiração
+versoes:
+  - chordpro: |-
+      Cristo, bom Mestre, eis meu querer;
+      Tua vontade sempre fazer;
+      Faze-me forte pra resistir
+      Duras fraquezas que possam vir.
+
+      Cristo, bom Mestre, eis meu querer;
+      Mais santidade de vida ter;
+      Faze-me firme, Cristo, meu Deus,
+      Para não deixar a senda dos céus.
+
+      Cristo, bom Mestre, eis meu querer;
+      Todas as minhas faltas vencer;
+      Faze-me rijo para lutar,
+      Para a vitória sempre ganhar.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

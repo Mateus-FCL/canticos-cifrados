@@ -1,0 +1,33 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 443
+titulo: Eis os Milhões
+versoes:
+  - chordpro: |-
+      Eis os milhões, que em terras tão medonhas,
+      Jazem perdidos, sem o salvador!
+      Quem lhes irá as novas proclamando,
+      Que Jesus Cristo salva o pecador?
+
+      {c: Coro}
+      "Todo o poder o Pai me deu,
+      Na terra, bem assim no céu!
+      Ide, pois anunciar o evangelho,
+      E sempre Eu estou convosco!"
+
+      Portas abertas, eis por todo o mundo!
+      Servos, erguei-vos, eia avante andai!
+      Crentes em Cristo, uni as vossas forças,
+      Da escravidão os povos libertai!
+
+      "Oh! Vinde a mim", a voz divina clama,
+      "Vinde!", clamai em nome de Jesus!
+      Que pra salvar-nos do castigo eterno,
+      Seu sangue derramou por nós na cruz.
+
+      Ó Deus, apressa o dia tão glorioso,
+      Em que os remidos todos se unirão
+      Num coro excelso, santo jubiloso;
+      Pra todo o sempre glória a Ti darão!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

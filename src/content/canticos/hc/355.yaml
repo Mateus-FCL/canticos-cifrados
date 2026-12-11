@@ -1,0 +1,67 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 355
+titulo: Fala do Amor de Cristo
+versoes:
+  - chordpro: |-
+      Fala do amor de Cristo
+      Ao triste pecador,
+      Amor por todos visto
+      Na cruz do Redentor;
+      Com alegria canta
+      A paz que vem do céu;
+      A tua voz levanta
+      Em glória a Deus.
+
+      {soc: Coro}
+      Cristo na cruz ganhou-nos
+      Eterna salvação.
+      Com sangue Seu lavou-nos
+      O Rei da redenção!
+      No templo, o véu rasgado;
+      Caminho abriu Jesus
+      Na cruz, inaugurado
+      P’ro céu de luz!
+      {eoc}
+
+      Para os aflitos, canta,
+      As bênçãos que em Deus há;
+      Da cruz pendão levanta
+      Pois ânimo nos dá.
+      Canta para os perdidos
+      A graça de Jesus;
+      Seu sangue já vertido,
+      Que flui da cruz!
+
+      {soc: Coro}
+      Cristo na cruz ganhou-nos
+      Eterna salvação.
+      Com sangue Seu lavou-nos
+      O Rei da redenção!
+      No templo, o véu rasgado;
+      Caminho abriu Jesus
+      Na cruz, inaugurado
+      P’ro céu de luz!
+      {eoc}
+
+      Canta com esperança,
+      Na escuridão também,
+      Canta com confiança,
+      Há vida no além;
+      Canta no alvor do dia,
+      E quando a noite vem;
+      Em Cristo, harmonia
+      Com Deus se obtém!
+
+      {soc: Coro}
+      Cristo na cruz ganhou-nos
+      Eterna salvação.
+      Com sangue Seu lavou-nos
+      O Rei da redenção!
+      No templo, o véu rasgado;
+      Caminho abriu Jesus
+      Na cruz, inaugurado
+      P’ro céu de luz!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

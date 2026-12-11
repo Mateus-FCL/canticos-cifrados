@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 429
+titulo: Escuta o Evangelho
+versoes:
+  - chordpro: |-
+      O pecador desejoso
+      De verdadeiro perdão,
+      A voz de Cristo, ditoso,
+      Escuta com atenção!
+
+      {soc: Coro}
+      Escuta o Evangelho
+      Do Filho de Deus,
+      O divinal conselho,
+      Que vem dos mais altos céus!
+      {eoc}
+
+      Hoje, com fé e de graça
+      Vem aceitar o perdão,
+      De Cristo, pois te abraça,
+      Dando-te a salvação!
+
+      {soc: Coro}
+      Escuta o Evangelho
+      Do Filho de Deus,
+      O divinal conselho,
+      Que vem dos mais altos céus!
+      {eoc}
+
+      Cristo Jesus tem vertido
+      Seu sangue com grande dor,
+      Para salvar-te, perdido,
+      E te encher de amor!
+
+      {soc: Coro}
+      Escuta o Evangelho
+      Do Filho de Deus,
+      O divinal conselho,
+      Que vem dos mais altos céus!
+      {eoc}
+
+      Se tu contrito aceitas
+      De Cristo, o Seu perdão,
+      Terás então paz perfeita
+      E gozo da salvação.
+
+      {soc: Coro}
+      Escuta o Evangelho
+      Do Filho de Deus,
+      O divinal conselho,
+      Que vem dos mais altos céus!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

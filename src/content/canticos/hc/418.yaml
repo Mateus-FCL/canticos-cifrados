@@ -1,0 +1,58 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 418
+titulo: Sou Um Soldado
+versoes:
+  - chordpro: |-
+      Sou um soldado de Jesus
+      E servo do Senhor;
+      Não temerei levar a cruz,
+      Sofrendo grande dor.
+
+      {soc: Coro}
+      Depois da batalha me coroará,
+      Deus me coroará;
+      Deus me coroará;
+      Depois da batalha me coroará,
+      Na celestial mansão;
+      Lá verei o meu Rei,
+      E terei meu galardão,
+      Depois de batalha me coroará,
+      Na cidade de Sião!
+      {eoc}
+
+      Lutaram outros sem temor,
+      Mui forte hei de ser;
+      Pelejarei por meu Senhor,
+      Confiando em Seu poder.
+
+      {soc: Coro}
+      Depois da batalha me coroará,
+      Deus me coroará;
+      Deus me coroará;
+      Depois da batalha me coroará,
+      Na celestial mansão;
+      Lá verei o meu Rei,
+      E terei meu galardão,
+      Depois de batalha me coroará,
+      Na cidade de Sião!
+      {eoc}
+
+      Se eu for fiel ao meu Jesus
+      E não voltar pra trás,
+      Alcançarei no céu de luz,
+      Lugar de santa paz.
+
+      {soc: Coro}
+      Depois da batalha me coroará,
+      Deus me coroará;
+      Deus me coroará;
+      Depois da batalha me coroará,
+      Na celestial mansão;
+      Lá verei o meu Rei,
+      E terei meu galardão,
+      Depois de batalha me coroará,
+      Na cidade de Sião!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

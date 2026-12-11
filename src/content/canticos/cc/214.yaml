@@ -1,0 +1,27 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 214
+titulo: Cristo Chama por Ti
+pessoas:
+  - Bentley DEForrest Ackley (1872-1958)
+  - M.Avelino de Souza (1886-1962)
+versoes:
+  - chordpro: |-
+      Cristo com amor divinal, chama por ti que amor sem igual;
+      Ele te dá salvação eternal; vem pecador, agora!
+
+      {c: Coro}
+      Vem a Jesus o bom Salvador,
+      Ele por ti já sofreu grande dor;
+      Sangue verteu no Calvário, dá-te perdão plenário!
+
+      Oh não desprezes tal prova de amor, vem ó vem já a Cristo o Senhor;
+      Ele te chama vem já pecador, como é propícia a hora!
+
+      Vem meu amigo que a morte a ninguém mostra-se compassiva e convem;
+      Que te despertes que o mal aí vem, vem ó vem sem demora!
+
+      Hoje tu tens a melhor ocasião de te entregares de coração;
+      Vem a Jesus que te dá Salvação, vai-se o bom tempo embora!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

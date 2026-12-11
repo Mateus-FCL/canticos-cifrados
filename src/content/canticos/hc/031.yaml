@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 31
+titulo: Glória ao Meu Jesus
+versoes:
+  - chordpro: |-
+      Por mim sofreu o Salvador,
+      Glória! Glória ao meu Jesus!
+      Louvai, comigo, ao Redentor!
+      Glória! Glória ao meu Jesus!
+
+      {soc: Coro}
+      Jesus! Jesus! Ó Salvador;
+      É doce o nome do Senhor;
+      Abrasa -me com santo amor;
+      Glória! Glória ao meu Senhor.
+      {eoc}
+
+      C'oa meus pecados carregou,
+      Glória! Glória ao meu Jesus!
+      E sobre a cruz me resgatou.
+      Glória! Glória ao meu Jesus!
+
+      {soc: Coro}
+      Jesus! Jesus! Ó Salvador;
+      É doce o nome do Senhor;
+      Abrasa -me com santo amor;
+      Glória! Glória ao meu Senhor.
+      {eoc}
+
+      Eu sei que perdoado estou,
+      Glória! Glória ao meu Jesus!
+      E, com certeza, ao céu eu vou!
+      Glória! Glória ao meu Jesus!
+
+      {soc: Coro}
+      Jesus! Jesus! Ó Salvador;
+      É doce o nome do Senhor;
+      Abrasa -me com santo amor;
+      Glória! Glória ao meu Senhor.
+      {eoc}
+
+      E, quando a guerra aqui findar,
+      Glória! Glória ao meu Jesus!
+      No céu, melhor, eu vou cantar,
+      Glória! Glória ao meu Jesus!
+
+      {soc: Coro}
+      Jesus! Jesus! Ó Salvador;
+      É doce o nome do Senhor;
+      Abrasa -me com santo amor;
+      Glória! Glória ao meu Senhor.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

@@ -1,0 +1,71 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 283
+titulo: O Pastor e as Ovelhas
+versoes:
+  - chordpro: |-
+      Ama o Pastor as ovelhas,
+      Com um amor paternal,
+      Ama o Pastor seu rebanho,
+      Com um amor sem igual;
+      Ama o Pastor inda outras,
+      Que desgarradas estão,
+      E comovido as procura,
+      Por onde quer qu’elas vão.
+
+      {soc: Coro}
+      Pelos desertos errantes,
+      Vêem-se a sofrer penas mil,
+      Ele ao achá-las, nos ombros
+      Leva-as ditoso, ao redil.
+      {eoc}
+
+      Ama o Pastor seus cordeiros,
+      Com inefável amor,
+      Aos que, às vezes, perdidos,
+      Gemendo se ouvem de dor.
+      Vede o Pastor comovido
+      Pelas colinas vagar,
+      E os cordeiros nos ombros,
+      Vede-O, levando ao lugar.
+
+      {soc: Coro}
+      Pelos desertos errantes,
+      Vêem-se a sofrer penas mil,
+      Ele ao achá-las, nos ombros
+      Leva-as ditoso, ao redil.
+      {eoc}
+
+      Ama as noventa e nove,
+      Que no redil abrigou;
+      Ama a que, desgarrada.
+      No campo se desviou;
+      "Ó minha ovelha perdida!"
+      Clama o dolente Pastor;
+      Quem irá em sua ajuda,
+      Para salvá-la, Senhor?
+
+      {soc: Coro}
+      Pelos desertos errantes,
+      Vêem-se a sofrer penas mil,
+      Ele ao achá-las, nos ombros
+      Leva-as ditoso, ao redil.
+      {eoc}
+
+      São delicados teus pastos,
+      Mui quietas tuas águas são;
+      Eis-nos aqui. ó bom Mestre,
+      Dá-nos veraz direção,
+      Faz-nos obreiros zelosos,
+      Enche-nos de santo amor,
+      Pelas ovelhas perdidas
+      Do Teu redil, bom Senhor.
+
+      {soc: Coro}
+      Pelos desertos errantes,
+      Vêem-se a sofrer penas mil,
+      Ele ao achá-las, nos ombros
+      Leva-as ditoso, ao redil.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

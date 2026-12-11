@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 255
+titulo: Meu Redentor
+versoes:
+  - chordpro: |-
+      Na cruz morrendo meu redentor;
+      Minhas maldades todas levou;
+      Se O recebes, tens Seu amor,
+      Pois teus pecados, Jesus perdoou.
+
+      {soc: Coro}
+      Quando Deus, o Sangue vir,
+      Que Jesus já verteu,
+      Passará sem te ferir,
+      No Egito assim sucedeu.
+      {eoc}
+
+      Deus quer salvar ao vil malfeitor,
+      como promete, sempre fará
+      NEle confia, ó pecador,
+      E pela fé vida nova terás.
+
+      {soc: Coro}
+      Quando Deus, o Sangue vir,
+      Que Jesus já verteu,
+      Passará sem te ferir,
+      No Egito assim sucedeu.
+      {eoc}
+
+      Breve se finda a tua luz,
+      E no juízo tu vais entrar;
+      Não te detenhas, vem a Jesus,
+      Que teus pecados deseja apagar.
+
+      {soc: Coro}
+      Quando Deus, o Sangue vir,
+      Que Jesus já verteu,
+      Passará sem te ferir,
+      No Egito assim sucedeu.
+      {eoc}
+
+      Que maravilha, que grande amor!
+      Se hoje creres, salvo serás!
+      Cristo te chama, vem pecador,
+      E gozo eterno no Céu fruirás.
+
+      {soc: Coro}
+      Quando Deus, o Sangue vir,
+      Que Jesus já verteu,
+      Passará sem te ferir,
+      No Egito assim sucedeu.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

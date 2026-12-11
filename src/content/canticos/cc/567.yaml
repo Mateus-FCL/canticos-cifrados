@@ -1,0 +1,31 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 567
+titulo: União Vital
+pessoas:
+  - Samuel W. Beazley
+  - Manuel A.Souza (1886-1962)
+versoes:
+  - chordpro: |-
+      Duas vidas Senhor, se unem num só ser,
+      Duas almas e dois, nobres corações.
+      Pelo amor e afeição mútua assim viver,
+      Querem juntos, na paz ou nas aflições.
+
+      {c: Coro}
+      Abençoa Senhor esta santa união,
+      Dando graça e favor, faze-a prosperar!
+      Na alegria na fé na consagração,
+      Que ambos sempre só queiram contigo andar!
+
+      Mai um lar que se faz cheio do vigor,
+      Do caráter cristão, base principal.
+      Duma vida feliz, numa união de amor!,
+      Que abençoa, e mantem a paz conjugal.
+
+      Preparanste Senhor, para o gozo e paz,
+      Do Teu povo que habita esta terra aqui.
+      Essa união tão feliz, que amplas bençãos traz,
+      Gratos pois entoamos louvor a Ti.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

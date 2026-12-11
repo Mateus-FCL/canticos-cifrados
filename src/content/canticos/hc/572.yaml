@@ -1,0 +1,11 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 572
+titulo: A Porta Sou
+versoes:
+  - chordpro: |-
+      'A porta sou eu'. diz o Senhor,
+      Alguém entrando por mim, por mim,
+      Salvo será, salvo será; salvar-se-á
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

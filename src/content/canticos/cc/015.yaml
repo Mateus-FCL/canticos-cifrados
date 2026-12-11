@@ -1,0 +1,31 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 15
+titulo: Exultação
+pessoas:
+  - Fanny Jane Crosby (1820-1915)
+  - William Howard Doane (1832-1915)
+versoes:
+  - chordpro: |-
+      A Deus demos glória, com grande fervor;
+      Seu Filho bendito por nós todos deu,
+      A graça concede ao mais vil pecador,
+      Abrindo-lhe a porta de entrada no céu.
+
+      {c: Coro}
+      Exultai! Exultai! vinde todos louvar
+      A Jesus, Salvador, A Jesus, Redentor;
+      A Deus demos glória, porquanto no céu,
+      Seu Filho bendito, por nós todos deu.
+
+      Oh! graça real, foi assim que Jesus,
+      Morrendo, seu sangue por nós derramou!
+      Herança nos céus, com os santos em luz,
+      Comprou-nos Jesus, pois o preço pagou.
+
+      A crer nos convida tal rasgo de amor,
+      Nos merecimentos do Filho de Deus;
+      E quem, pois, confia no seu Salvador,
+      Vai vê-lo sentado na glória dos céus.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

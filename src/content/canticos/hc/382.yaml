@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 382
+titulo: Olhando Para o Calvário
+versoes:
+  - chordpro: |-
+      Na cruz do Calvário olhando,
+      Avistei o Salvador;
+      Meu pecado expiando,
+      Revelou-se o Seu amor.
+
+      {soc: Coro}
+      Lá na fonte desta luz,
+      que me trouxe um clarão,
+      Foi onde eu achei abrigo,
+      vida, paz e salvação.
+      {eoc}
+
+      Vi Jesus crucificado
+      A sofrer tão grande dor,
+      Foi Seu sangue derramado
+      Pelo pobre pecador.
+
+      {soc: Coro}
+      Lá na fonte desta luz,
+      que me trouxe um clarão,
+      Foi onde eu achei abrigo,
+      vida, paz e salvação.
+      {eoc}
+
+      Ó Cordeiro imaculado,
+      Que morreste sobre a cruz!
+      Livra-me do vil pecado,
+      Ó meu Salvador Jesus!
+
+      {soc: Coro}
+      Lá na fonte desta luz,
+      que me trouxe um clarão,
+      Foi onde eu achei abrigo,
+      vida, paz e salvação.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

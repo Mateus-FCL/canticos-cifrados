@@ -1,0 +1,27 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 309
+titulo: Consagrando-nos
+versoes:
+  - chordpro: |-
+      Consagrando-nos a ti,
+      Implorando tua proteção;
+      Oh, presente sê aqui,
+      Concedendo tua direção!
+
+      Cada vez mais e mais
+      Mostra-nos o teu favor;
+      Une-nos em ti, Senhor,
+      Pelos laços do divino amor.
+
+      Através da provação
+      Guia sempre, sempre com amor;
+      Guarda-nos o coração,
+      Revestindo-o sempre de fervor.
+
+      Habilita-nos, Senhor,
+      Outorgando sempre mais poder;
+      Ao teu povo, bom Pastor,
+      Imploramos bênçãos conceder.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

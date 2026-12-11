@@ -1,0 +1,59 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 144
+titulo: Vem à Assembléia de Deus
+versoes:
+  - chordpro: |-
+      À Assembléia de Deus, vem comigo,
+      Ouvir a Palavra de Deus;
+      E terás a certeza, contigo,
+      Que Jesus é o caminho dos céus.
+
+      {soc: Coro}
+      Ó vem, vem, vem, vem!
+      Vem à Assembléia e louvemos
+      Ao nosso bom Deus Redentor,
+      Pois maior alegria não temos,
+      Que fruir Seu imenso amor.
+      {eoc}
+
+      Vem, irmão, à Assembléia dos Santos,
+      Sentir o poder do Senhor
+      E ali entoar lindos cantos
+      Exultando no Consolador.
+
+      {soc: Coro}
+      Ó vem, vem, vem, vem!
+      Vem à Assembléia e louvemos
+      Ao nosso bom Deus Redentor,
+      Pois maior alegria não temos,
+      Que fruir Seu imenso amor.
+      {eoc}
+
+      Na Assembléia de Deus tu estejas
+      Humilde aos pés do Senhor:
+      Santidade convém à Igreja,
+      P'ra gozarmos celeste amor.
+
+      {soc: Coro}
+      Ó vem, vem, vem, vem!
+      Vem à Assembléia e louvemos
+      Ao nosso bom Deus Redentor,
+      Pois maior alegria não temos,
+      Que fruir Seu imenso amor.
+      {eoc}
+
+      Nós sentimos a santa presença
+      Do nosso querido Jesus;
+      Anulada foi tua sentença:
+      Deixa as trevas e vem para a luz.
+
+      {soc: Coro}
+      Ó vem, vem, vem, vem!
+      Vem à Assembléia e louvemos
+      Ao nosso bom Deus Redentor,
+      Pois maior alegria não temos,
+      Que fruir Seu imenso amor.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

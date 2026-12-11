@@ -1,0 +1,37 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 245
+titulo: Cristo Vai Passar
+pessoas:
+  - J.H.Tenney
+  - Elisha A.Hoffmann(1839-1929)
+versoes:
+  - chordpro: |-
+      Há hoje alguem esperando para Jesus encontrar?
+      Venha sem mais demorar-se, Cristo vai hoje passar.
+      Ei-Lo de mãos estendidas, cheio de graça sem par.
+      Oh que ventura inaudita, Cristo vai hoje passar.
+
+      Cristo vai hoje passar, passar, passar!
+      Passa de amor transbordando, todos a Si convidando.
+      O Mestre vai hoje passar, sim hoje Ele vai passar
+
+      Há inda alguem duvidando do Seu poder de salvar?
+      Pois venha experimenta-lo, Cristo vai hoje passar.
+      O Seu poder é divino, o Seu amor é sem par.
+      Oh coração quebrantado, Cristo vai hoje passar.
+
+      Cristo vai hoje passar, passar, passar!
+      Passa de amor transbordando, todos a Si convidando.
+      O Mestre vai hoje passar, sim hoje Ele vai passar
+
+      Há inda alguem demorando para Jesus aceitar?
+      Eis que o Senhor está perto, Ele vai hoje passar.
+      Oh pecador desditoso, não cesses pois de clamar.
+      Vem tuas culpas chorando, Cristo vai hoje passar!
+
+      Cristo vai hoje passar, passar, passar!
+      Passa de amor transbordando, todos a Si convidando.
+      O Mestre vai hoje passar, sim hoje Ele vai passar
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

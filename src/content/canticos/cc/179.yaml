@@ -1,0 +1,17 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 179
+titulo: Fim do Culto
+versoes:
+  - chordpro: |-
+      Teu culto findo aqui,
+      Despede-nos, Senhor;
+      Dirigi-nos, até o fim,
+      Por teu excelso amor.
+
+      Queremos em amor
+      De teu favor viver.
+      De teu Espírito gozar,
+      E a graça receber.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

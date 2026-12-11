@@ -1,0 +1,61 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 311
+titulo: Jesus, Meu Salvador
+versoes:
+  - chordpro: |-
+      Jesus salvou-me do mundo,
+      Ele é tão doce pra mim;
+      Amor, Lhe tenho, profundo,
+      Por Sua graça sem fim;
+      Quando ia eu no deserto,
+      Sem gozo, paz e sem luz,
+      Ele buscou-me, por certo,
+      Té que achou-me - Jesus!
+
+      {soc: Coro}
+      Jesus, Jesus, Tu és meu Salvador,
+      Jesus, Jesus, só Teu serei, Senhor.
+      Na senda mui verdadeira,
+      Guia-me Tua mão,
+      E ao findar minha carreira,
+      Receberei galardão.
+      {eoc}
+
+      Jesus de Saron é a rosa,
+      Lírio suave é p’ra mim;
+      Ele é a rocha preciosa,
+      Onde há gozo sem fim;
+      É da manhã a estrela,
+      Na noite escura e sem luz,
+      Tenho doçura em vê-la,
+      Pois ela é meu Jesus!
+
+      {soc: Coro}
+      Jesus, Jesus, Tu és meu Salvador,
+      Jesus, Jesus, só Teu serei, Senhor.
+      Na senda mui verdadeira,
+      Guia-me Tua mão,
+      E ao findar minha carreira,
+      Receberei galardão.
+      {eoc}
+
+      Na manjedoura nascendo,
+      No mundo, só batalhou;
+      Em meu lugar padecendo,
+      Sangue por mim derramou,
+      Ressurgiu da sepultura,
+      Subindo à dextra de Deus;
+      Breve virá das alturas,
+      Descendo em nuvens dos céus.
+
+      {soc: Coro}
+      Jesus, Jesus, Tu és meu Salvador,
+      Jesus, Jesus, só Teu serei, Senhor.
+      Na senda mui verdadeira,
+      Guia-me Tua mão,
+      E ao findar minha carreira,
+      Receberei galardão.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

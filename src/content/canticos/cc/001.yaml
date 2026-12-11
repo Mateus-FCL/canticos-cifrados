@@ -1,0 +1,30 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 1
+titulo: Antífona
+pessoas:
+  - William H.Monk (1823-1889)
+  - H.Maxwell Wright (1849-1931)
+versoes:
+  - chordpro: |-
+      A Ti ó Deus, fiel e bom Senhor,
+      Eterno Pai, supremo Benfeitor
+      Nós os Teus servos, vimos dar louvor,
+      Aleluia, Aleluia
+
+      A Ti Deus Filho, Salvador Jesus
+      Da graça a fonte, da verdade a Luz,
+      Por Teu amor medido pela cruz,
+      Aleluia, Aleluia
+
+      A Ti ó Deus, real Consolador,
+      Divino fogo santificador
+      Que nos anima e nos acende o amor,
+      Aleluia, Aleluia
+
+      A Ti Deus Trino poderoso Deus,
+      Que estás presente sempre junto aos Teus,
+      A ministrar as bençãos lá dos céus
+      Aleluia, Aleluia
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

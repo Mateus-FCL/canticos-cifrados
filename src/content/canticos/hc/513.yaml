@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 513
+titulo: Minha Alma Quer Ter
+versoes:
+  - chordpro: |-
+      Vem, ó meu bom Jesus, me consolar;
+      Vem, leva-me daqui, pra contigo estar.
+
+      {soc: Coro}
+      Minh’alma Te quer, vem ó meu Jesus sem par!
+      Vem, leva-me daqui, p’ra contigo estar.
+      {eoc}
+
+      Que sofrimento atroz eu sinto aqui.
+      Longe da pátria além, choro eu por Ti.
+
+      {soc: Coro}
+      Minh’alma Te quer, vem ó meu Jesus sem par!
+      Vem, leva-me daqui, p’ra contigo estar.
+      {eoc}
+
+      Quero descanso ter ao pé de Ti.
+      Desejo só partir deste mundo aqui.
+
+      {soc: Coro}
+      Minh’alma Te quer, vem ó meu Jesus sem par!
+      Vem, leva-me daqui, p’ra contigo estar.
+      {eoc}
+
+      Nada me satisfaz longe do lar,
+      Que preparaste ali, para eu morar.
+
+      {soc: Coro}
+      Minh’alma Te quer, vem ó meu Jesus sem par!
+      Vem, leva-me daqui, p’ra contigo estar.
+      {eoc}
+
+      Que glória, que prazer eu sentirei,
+      Quando eu daqui, partir, com o eterno Rei.
+
+      {soc: Coro}
+      Minh’alma Te quer, vem ó meu Jesus sem par!
+      Vem, leva-me daqui, p’ra contigo estar.
+      {eoc}
+
+      Vem, ora vem, Senhor, é Rei dos céus!
+      Vem já me libertar, para estar com Deus.
+
+      {soc: Coro}
+      Minh’alma Te quer, vem ó meu Jesus sem par!
+      Vem, leva-me daqui, p’ra contigo estar.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

@@ -1,0 +1,28 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 327
+titulo: O Piloto
+versoes:
+  - chordpro: |-
+      Guia, Cristo, minha nau
+      Sobre o revoltoso mar;
+      Tão enfurecido e mau,
+      Quer fazê-la naufragar.
+      Vem, Jesus, oh, vem guiar,
+      Minha nau vem pilotar!
+
+      Como sabe serenar
+      Boa mãe o filho seu,
+      Vem, acalma, assim, o mar,
+      Que se eleva até o céu.
+      Vem, Jesus, oh, vem guiar,
+      Minha nau vem pilotar!
+
+      Se no porto, quando entrar,
+      Mais o mar se enfurecer,
+      Que me possa deleitar
+      Em ouvir Jesus dizer:
+      'Entra, pobre viajor,
+      No descanso do Senhor.'
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

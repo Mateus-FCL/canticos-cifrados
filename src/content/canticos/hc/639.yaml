@@ -1,0 +1,75 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 639
+titulo: Hino da Independência
+versoes:
+  - chordpro: |-
+      Já podeis da Pátria filhos
+      Ver contente a mãe gentil,
+      Já raiou a liberdade
+      No horizonte do Brasil!
+      Já raiou a liberdade
+      Já raiou a liberdade
+      No horizonte do Brasil.
+
+      {soc: Coro}
+      Brava gente brasileira
+      Longe vá temor servil
+      Ou ficar a Pátria livre
+      Ou morrer pelo Brasil
+      Ou ficar a Pátria livre
+      Ou morrer pelo Brasil
+      {eoc}
+
+      Mal soou na serra ao longe
+      Nosso grito varonil;
+      Nos imensos ombros, logo,
+      A cabeça ergue o Brasil!
+      Nos imensos ombros, logo,
+      Nos imensos ombros, logo,
+      A cabeça ergue o Brasil.
+
+      {soc: Coro}
+      Brava gente brasileira
+      Longe vá temor servil
+      Ou ficar a Pátria livre
+      Ou morrer pelo Brasil
+      Ou ficar a Pátria livre
+      Ou morrer pelo Brasil
+      {eoc}
+
+      Os grilhões que nos forjava
+      Da perfídia astuto ardil
+      Houve mão mais poderosa
+      Zombou deles o Brasil.
+      Houve mão mais poderosa
+      Houve mão mais poderosa
+      Zombou deles o Brasil!
+
+      {soc: Coro}
+      Brava gente brasileira
+      Longe vá temor servil
+      Ou ficar a Pátria livre
+      Ou morrer pelo Brasil
+      Ou ficar a Pátria livre
+      Ou morrer pelo Brasil
+      {eoc}
+
+      Parabéns, ó brasileiros
+      Já com garbo juvenil
+      Do Universo entre as nações
+      Resplandece a do Brasil.
+      Do Universo entre as nações
+      Do Universo entre as nações
+      Resplandece a do Brasil.
+
+      {soc: Coro}
+      Brava gente brasileira
+      Longe vá temor servil
+      Ou ficar a Pátria livre
+      Ou morrer pelo Brasil
+      Ou ficar a Pátria livre
+      Ou morrer pelo Brasil
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

@@ -1,0 +1,30 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 17
+titulo: O Amor de Deus
+pessoas:
+  - Phillip P.Bliss (1838-1876)
+  - Stuart E.McNair (1867-1959)
+versoes:
+  - chordpro: |-
+      Decorridos eras são, desde que aos judeus;
+      Cristo fez proclamação do grande amor de Deus.
+      Que profundo amor se via, quando aqui andou
+      Terna, santa simpatia Ele nos mostrou!
+
+      Veio aos cegos vista dar, Luz nas trevas ser;
+      Pecadores quis salvar, perdidos recolher.
+      Que profundo amor se via, quando aqui andou
+      Terna, santa simpatia Ele nos mostrou!
+
+      Nunca os pobres desprezou, sempre os recebeu;
+      Paga sempre recusou, de graça tudo deu.
+      Que profundo amor se via, quando aqui andou
+      Terna, santa simpatia Ele nos mostrou!
+
+      Tempos já passados são, Cristo o mesmo é;
+      Vida, vista Salvação, obtem se pela fé.
+      Que profundo amor se via, quando aqui andou
+      Terna, santa simpatia Ele nos mostrou!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

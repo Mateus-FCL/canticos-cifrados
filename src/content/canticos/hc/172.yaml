@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 172
+titulo: Ó Vem Te Entregar
+versoes:
+  - chordpro: |-
+      Ó pecador, cansado e abatido,
+      que neste mundo vagas, sem consolação!
+      Se queres ser, de graça, revestido,
+      Aceita Cristo, e Sua salvação.
+
+      {soc: Coro}
+      Ó vem te entregar
+      Ao grande Salvador,
+      Que veio te salvar,
+      E te espera, cheio de amor.
+      {eoc}
+
+      Ó pecador, se estás desanimado,
+      Porque o mal domina todo o teu ser,
+      Ó crê em Cristo, o crucificado,
+      E contra o vício tu terás poder.
+
+      {soc: Coro}
+      Ó vem te entregar
+      Ao grande Salvador,
+      Que veio te salvar,
+      E te espera, cheio de amor.
+      {eoc}
+
+      Ó pecador, por que não te entregas
+      A Jesus Cristo, o bondoso Salvador?
+      Que, vindo a morte, grato te carrega
+      Ao Paraíso, ao país de amor!
+
+      {soc: Coro}
+      Ó vem te entregar
+      Ao grande Salvador,
+      Que veio te salvar,
+      E te espera, cheio de amor.
+      {eoc}
+
+      Se comoção tu sentes em tu’alma,
+      E queres hoje receber a salvação,
+      Aceita Cristo, com fá e com calma,
+      Vem te entregar, de todo o coração.
+
+      {soc: Coro}
+      Ó vem te entregar
+      Ao grande Salvador,
+      Que veio te salvar,
+      E te espera, cheio de amor.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

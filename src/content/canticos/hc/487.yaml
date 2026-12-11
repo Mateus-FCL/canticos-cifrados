@@ -1,0 +1,19 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 487
+titulo: Doxologia
+versoes:
+  - chordpro: |-
+      Glória! Glória! Glória seja ao grande Deus onipotente
+      Ao Teu nome damos glória porque és onisciente;
+      Aleluia! Aleluia a Deus Pai onipresente.
+
+      Glória! Glória! Glória a Jesus, o Salvador amado,
+      Ao Teu nome damos glória, porque tens nos libertado
+      Aleluia! Aleluia a Jesus ressuscitado.
+
+      Glória! Glória! Glória seja dada ao Espírito Santo,
+      Ao Teu nome damos glória, entoamos este canto;
+      Aleluia! Aleluia ao Deus trino, ao Deus Santo.
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

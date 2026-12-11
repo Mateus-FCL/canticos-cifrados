@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 262
+titulo: Senhor, Estás Comigo
+versoes:
+  - chordpro: |-
+      Senhor, estás comigo em todo tempo,
+      Fazendo-me feliz no sofrimento,
+      O dá-me cada dia o Teu sustento
+      E graça p’ra cumprir Teu mandamento.
+
+      {soc: Coro}
+      Sim, estás comigo em todo tempo,
+      Tu es o meu maná, meu alimento;
+      Jesus, estás comigo em todo tempo,
+      O dá-me Tua vida; Teu Sustento.
+      {eoc}
+
+      Contigo, ó Senhor, vou caminhando,
+      O Evangelho santo proclamando:
+      A face do Senhor Jesus buscando,
+      E sempre do pecado me guardando.
+
+      {soc: Coro}
+      Sim, estás comigo em todo tempo,
+      Tu es o meu maná, meu alimento;
+      Jesus, estás comigo em todo tempo,
+      O dá-me Tua vida; Teu Sustento.
+      {eoc}
+
+      Por Deus estamos nós santificados
+      Em Ti, Jesus, que nos tens resgatado
+      Do mundo e de todo o vil pecado,
+      Também o nosso ser vivificado.
+
+      {soc: Coro}
+      Sim, estás comigo em todo tempo,
+      Tu es o meu maná, meu alimento;
+      Jesus, estás comigo em todo tempo,
+      O dá-me Tua vida; Teu Sustento.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

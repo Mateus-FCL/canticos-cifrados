@@ -1,0 +1,33 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 35
+titulo: Incomparável
+versoes:
+  - chordpro: |-
+      O grande amor de meu Jesus,
+      por mim morrendo sobre a cruz,
+      da perdição pra me salvar,
+      quem poderá contar?
+
+      {c: Coro}
+      Quem pode o seu amor contar?
+      Quem pode o seu amor contar?
+      O grande amor do Salvador
+      quem poderá contar?
+
+      O cálix que Jesus bebeu,
+      a maldição que padeceu
+      na cruz por mim pra me salvar,
+      quem poderá contar?
+
+      A zombaria tão cruel,
+      a cruz sangrenta, o amargo fel,
+      que ali sofreu pra me salvar,
+      quem poderá contar?
+
+      Incomparável Salvador,
+      quão inefável teu amor!
+      Quão impossível de sondar!
+      Imensidão sem par!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

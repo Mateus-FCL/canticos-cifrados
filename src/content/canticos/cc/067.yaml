@@ -1,0 +1,29 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 67
+titulo: Cristo Exaltado
+pessoas:
+  - Peter Philip Bilhorn (1867-1959)
+  - Stuart E.McNair (1861-1936)
+versoes:
+  - chordpro: |-
+      Eis entronizado à destra do bom Deus
+      Como Rei eterno, Cristo lá nos céus;
+      Ele é Rei da Glória que a satã venceu;
+      Feita tal vitória, Deus o recebeu.
+
+      {c: Coro}
+      Pela graça sim, pelo Seu amor
+      Seja dado a Cristo cordial louvor
+
+      Veio resgatar nos pela Sua cruz,
+      Quer apresentar nos em celeste Luz
+      Pela Sua morte, pelo seu sofrer;
+      O inimigo nunca poderá vencer.
+
+      Mas o seu serviço continua ali,
+      Poderá valer nos entretanto aqui
+      Por nós advogando com o Pai está;
+      Ele nos ajuda e sempre ajudará.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

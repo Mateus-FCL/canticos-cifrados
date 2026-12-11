@@ -10,7 +10,7 @@ export interface ItemLista {
 /** O mínimo de uma entrada da coleção que a lista precisa. */
 interface EntradaCantico {
   id: string;
-  data: { numero?: number | undefined; titulo: string; versoes: { tom: string }[] };
+  data: { numero?: number | undefined; titulo: string; versoes: { tom?: string | undefined }[] };
 }
 
 const colacao = new Intl.Collator('pt-BR', { sensitivity: 'base' });

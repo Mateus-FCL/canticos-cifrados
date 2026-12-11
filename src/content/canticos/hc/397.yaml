@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 397
+titulo: O Salvador me Achou
+versoes:
+  - chordpro: |-
+      Em pecados e temor o Salvador me achou,
+      Tão indigno pecador, sem ter do céu a luz,
+      No Calvário ao morrer minh’alma resgatou;
+      Meu perdão foi consumado lá na cruz.
+
+      {soc: Coro}
+      Vem ao Senhor, vem pecador:
+      Ele é terno e mui fie!, vem pecador!
+      Vem ao Senhor, Deus é amor;
+      Ouve Sua terna voz “Vem, pecador”!
+      {eoc}
+
+      Do sepulcro ressurgiu meu Redentor Jesus;
+      Ele a morte já venceu - também o nosso algoz;
+      Vida eterna o pecador goza por Sua cruz
+      Pois os mortos hão de ouvir Sua terna voz.
+
+      {soc: Coro}
+      Vem ao Senhor, vem pecador:
+      Ele é terno e mui fie!, vem pecador!
+      Vem ao Senhor, Deus é amor;
+      Ouve Sua terna voz “Vem, pecador”!
+      {eoc}
+
+      Para o céu subiu Jesus, ganha a vitória cá.
+      E na dextra do bom Deus, tem-No por Mediador,
+      Intercede em teu favor, não te detenhas lá.
+      Não desprezes esta voz de teu Senhor.
+
+      {soc: Coro}
+      Vem ao Senhor, vem pecador:
+      Ele é terno e mui fie!, vem pecador!
+      Vem ao Senhor, Deus é amor;
+      Ouve Sua terna voz “Vem, pecador”!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

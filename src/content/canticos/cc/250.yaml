@@ -1,0 +1,24 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 250
+titulo: Quase Induzido
+pessoas:
+  - Philip Paul Bliss (1838-1876)
+versoes:
+  - chordpro: |-
+      Quase induzido a crer em Jesus,
+      Quase induzido a andar na Luz;
+      Não queiras replicar quando tiver vagar;
+      Espero então chegar para Jesus!
+
+      Quase induzido ó coração,
+      Quase induzido faz decisão;
+      Hoje o bom Salvador, com voz de terno amor;
+      Convida o pecador, escuta e vem!
+
+      Quase induzido decide já,
+      Quase induzido tarde será;
+      Quase te enganará, quase não servirá;
+      Quase te lançará na perdição!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

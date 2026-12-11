@@ -1,0 +1,26 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 60
+titulo: Coroai
+pessoas:
+  - James Ellor (1819-1899)
+  - Esward Perronet (1726-1792)
+versoes:
+  - chordpro: |-
+      Saudai o nome de Jesus! arcanjos vos Prostai!
+      Arcanjos vos Prostai; o Filho do glorioso Deus
+
+      {c: Coro}
+      Com glória, glória, glória, glória!
+      Com glória coroai
+
+      Ó escolhida geração, do bom eterno Pai
+      Do bom eterno Pai, o grande autor da Salvação
+
+      Ó perdoadados por Jesus; alegres adorai!
+      Alegres adorai O Deus de paz o Deus de luz
+
+      Ó raças, tribos e nações; ao Rei dinino honrai
+      Ao Rei divino honrai a quem quebrou os vis grilhões
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

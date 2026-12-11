@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 339
+titulo: Jesus Ressuscitado
+versoes:
+  - chordpro: |-
+      Oh! Jesus ressuscitado,
+      Grande é o Teu poder!
+      Sê comigo, ó meu amado,
+      Dá-me a graça e o saber.
+
+      {soc: Coro}
+      P’ra fazer a Tua vontade,
+      Quero de Ti mais poder;
+      Dá-me a Tua santidade,
+      Quero só p’ra Ti viver.
+      {eoc}
+
+      Meu Senhor, Tu és meu guia,
+      Dá-me força, vida e luz;
+      Plena paz e alegria,
+      Me concede,ó meu Jesus!
+
+      {soc: Coro}
+      P’ra fazer a Tua vontade,
+      Quero de Ti mais poder;
+      Dá-me a Tua santidade,
+      Quero só p’ra Ti viver.
+      {eoc}
+
+      Es a luz tão radiosa,
+      Que me traz consolação;
+      Com Tua morte dolorosa,
+      Tu me deste a salvação.
+
+      {soc: Coro}
+      P’ra fazer a Tua vontade,
+      Quero de Ti mais poder;
+      Dá-me a Tua santidade,
+      Quero só p’ra Ti viver.
+      {eoc}
+
+      Quero, ó Deus, agradecer-Te
+      O Teu grande, imenso amor,
+      Porque já me concedeste
+      O real Consolador.
+
+      {soc: Coro}
+      P’ra fazer a Tua vontade,
+      Quero de Ti mais poder;
+      Dá-me a Tua santidade,
+      Quero só p’ra Ti viver.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

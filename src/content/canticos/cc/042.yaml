@@ -1,0 +1,26 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 42
+titulo: És Tu Jesus Meu Salvador
+pessoas:
+  - E.W.Bullinger
+  - James McGranahan (1840-1907)
+versoes:
+  - chordpro: |-
+      Jesus agora sim eu sei, quão grande é Teu amor,
+      Pois salvação em Ti achei, aceita o meu louvor.
+
+      {c: Coro}
+      És Tu Jesus meu Salvador, por Ti eu tenho paz,
+      Jesus a Ti louvor darei, pois tudo Tu me dás.
+
+      Jamais descanço conheci, inútil sempre sou,
+      Mas Cristo se lembrou de mim, de graça me salvou!
+
+      Comigo crentes exaltai, o grande Salvador
+      Pois tudo Cristo me supriu, embora pecador.
+
+      Louvor, louvor a Ti darei, Ó Cristo meu Senhor,
+      Profeta, sacerdote e Rei; do mundo Salvador
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

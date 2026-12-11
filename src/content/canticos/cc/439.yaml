@@ -1,0 +1,34 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 439
+titulo: Oração pela Pátria
+pessoas:
+  - Emily V.Lindsey (1870-1934)
+  - Salomão L.Ginsburg (1867-1927)
+versoes:
+  - chordpro: |-
+      Minha pátria para Cristo,
+      Eis a minha petição;
+      Minha pátria tão querida,
+      Eu te dei meu coração!
+      Lar prezado, lar formoso,
+      É por ti o meu amor!
+      Que o meu Deus de excelsa graça,
+      Te dispense Seu favor!
+
+      Salve Deus a minha pátria, Minha pátria varonil;
+      Salve Deus a minha terra, Esta terra do Brasil!
+
+      Quero pois com alegria,
+      Ver feliz a mãe gentil;
+      Por vencer seu evangelho,
+      Esta terra do Brasil!
+      Brava gente brasileira,
+      Longe vá temor servil,
+      Ou ficar a pátria salva,
+      Ou morrer pelo Brasil!
+
+      Salve Deus a minha pátria, Minha pátria varonil;
+      Salve Deus a minha terra, Esta terra do Brasil!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

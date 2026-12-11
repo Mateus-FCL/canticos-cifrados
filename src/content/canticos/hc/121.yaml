@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 121
+titulo: Maravilhoso é Jesus
+versoes:
+  - chordpro: |-
+      Maravilhoso é Jesus,
+      Da minha vida a luz,
+      Pois me salvando, me perdoando,
+      Para Sião me conduz.
+
+      {soc: Coro}
+      Maravilhoso, sim, maravilhoso!
+      É Cristo, pois salvou-me a mim!
+      Maravilhoso e mui glorioso,
+      É Cristo, que vive em mim.
+      {eoc}
+
+      Nunca podia saber,
+      Qual é o grande prazer,
+      Dum que perdido, arrependido,
+      A graça vem receber.
+
+      {soc: Coro}
+      Maravilhoso, sim, maravilhoso!
+      É Cristo, pois salvou-me a mim!
+      Maravilhoso e mui glorioso,
+      É Cristo, que vive em mim.
+      {eoc}
+
+      Ele nas trevas me achou,
+      Eternamente me amou;
+      Vida abundante, gozo bastante.
+      Tenho por quem me salvou.
+
+      {soc: Coro}
+      Maravilhoso, sim, maravilhoso!
+      É Cristo, pois salvou-me a mim!
+      Maravilhoso e mui glorioso,
+      É Cristo, que vive em mim.
+      {eoc}
+
+      Cristo é tudo pra mim,
+      Também será para ti;
+      Vou caminhando, sempre O louvando,
+      Pois Ele salvou-me a mim!
+
+      {soc: Coro}
+      Maravilhoso, sim, maravilhoso!
+      É Cristo, pois salvou-me a mim!
+      Maravilhoso e mui glorioso,
+      É Cristo, que vive em mim.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

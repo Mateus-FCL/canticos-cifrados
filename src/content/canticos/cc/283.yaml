@@ -1,0 +1,30 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 283
+titulo: Mais Perto
+pessoas:
+  - Lowell Mason (1792-1872)
+  - Sarah Flower Adams (1805-1848)
+versoes:
+  - chordpro: |-
+      Mais perto quero estar, meu Deus de Ti,
+      Inda que seja a dor, que me una a Ti.
+      Sempre hei de suplicar, mais perto quero estar,
+      Mais perto quero estar, meu Deus de Ti!
+
+      Andando triste aqui, na solidão,
+      Paz e descanso a mim, Teus braços são.
+      Sempre hei de suplicar, mais perto quero estar,
+      Mais perto quero estar, meu Deus de Ti!
+
+      Minha alma cantará, a Ti Senhor,
+      Cheia de gratidão, por Teu amor.
+      Sempre hei de suplicar, mais perto quero estar,
+      Mais perto quero estar, meu Deus de Ti!
+
+      E quando a morte enfim, me vier chamar,
+      Com serafins nos céus, irei morar.
+      Então me alegrarei, perto de Ti meu Rei,
+      Perto de Ti meu Rei, Meu Deus de Ti!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

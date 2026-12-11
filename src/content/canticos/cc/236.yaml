@@ -1,0 +1,27 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 236
+titulo: Atribulado Coração
+pessoas:
+  - William James Kirkpatrick (1838-1921)
+  - W.H.Belamy
+versoes:
+  - chordpro: |-
+      Atribulado coração, em Cristo alívio encontrarás,
+      Consolo paz e Seu perdão, sim dEle tu receberás.
+
+      {c: Coro}
+      Oh vem sem demora ao Salvador,
+      Porque vacilar e ter temor?
+      Oh vem vem já, descanço te dará!
+
+      Dilacerado pela dor, das tuas culpas do pecar,
+      Vem sem demora ao Salvador, e vida nova hás de gozar.
+
+      Se para vir ao Salvador, tu tens fraquezas a vencer,
+      Oh vem pois Ele em seu amor, e em graça te dará poder.
+
+      A Cristo sem demora vem, pois Ele almeja te valer,
+      E sempre quer buscar teu bem, confia nEle em teu viver.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

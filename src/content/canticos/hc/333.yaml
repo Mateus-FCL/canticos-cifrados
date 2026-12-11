@@ -1,0 +1,22 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 333
+titulo: O Céu, Meu Lar
+versoes:
+  - chordpro: |-
+      É o meu lar, o céu, o céu de luz:
+      Livre da carne, o véu, verei Jesus;
+      Oh! Que feliz serei ao fado do Senhor,
+      Louvando ao meu Rei, o Salvador!
+
+      É o meu lar, o céu, o céu de luz;
+      Por mim sofreu, qual réu, o meu Jesus:
+      Oh! Que feliz serei no reino de amor,
+      Pois sempre gozarei, com meu Senhor!
+
+      É o meu lar, o céu, o céu de luz;
+      E com os meus troféus vou a Jesus:
+      Oh! Que feliz serei quando, com mui fervor,
+      Aos pés estar do Rei, dando louvor!
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

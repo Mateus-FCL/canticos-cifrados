@@ -1,0 +1,20 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 10
+titulo: Auxílio Divino
+pessoas:
+  - Louis M.Gottschalk (1829-1869)
+  - Andrew Reed (1787-1862)
+versoes:
+  - chordpro: |-
+      Santo Deus vem inflamar;
+      Nossos débeis corações,
+      Vem as nuvens dissipar,
+      Livra-nos de imperfeições!
+
+      Sim ó Deus vem dirigir;
+      Este culto a celebrar,
+      Vem ó vem nos revestir,
+      De fervor prá Te louvar!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

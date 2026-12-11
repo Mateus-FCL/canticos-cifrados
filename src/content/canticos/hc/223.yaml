@@ -1,0 +1,46 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 223
+titulo: Na Minh’Alma Reina a Paz
+versoes:
+  - chordpro: |-
+      Em escuridão, sem Jesus, me vi,
+      Com mil penas e grande dor;
+      Mas Jesus chamou: "Vem, sim, vem a Mim,
+      Quero ser teu Salvador".
+
+      {soc: Coro}
+      Na minh ‘alma reina paz;
+      Desde que vim a Jesus;
+      Tenho sempre paz
+      E gozo mui veraz.
+      Pois avistei de Deus, a luz!
+      {eoc}
+
+      Pelas grandes ondas da perdição,
+      Fui cercado no alto mar,
+      Sem ter um piloto no furacão,
+      Que pudesse me guiar.
+
+      {soc: Coro}
+      Na minh ‘alma reina paz;
+      Desde que vim a Jesus;
+      Tenho sempre paz
+      E gozo mui veraz.
+      Pois avistei de Deus, a luz!
+      {eoc}
+
+      E se te encontrares a pelejar,
+      Sem auxilio ter eficaz,
+      Clama ao Salvador, clama sem tardar,
+      Sua graça é mui veraz.
+
+      {soc: Coro}
+      Na minh ‘alma reina paz;
+      Desde que vim a Jesus;
+      Tenho sempre paz
+      E gozo mui veraz.
+      Pois avistei de Deus, a luz!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

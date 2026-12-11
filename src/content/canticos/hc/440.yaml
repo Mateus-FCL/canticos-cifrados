@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 440
+titulo: Faze Já o seu Querer
+versoes:
+  - chordpro: |-
+      Em viver pra Cristo firme permanecerás
+      E a paz após, tu sempre seguirás?
+      E ao pé da cruz os teus cuidados deixarás?
+      Faze já o Seu querer!
+
+      {soc: Coro}
+      O Seu poder e Seus dons te dará;
+      De gozo, Cristo, sim, te inundará;
+      Do coração as manchas limpará
+      Fazendo tu, p’ra sempre, Seu querer!
+      {eoc}
+
+      Queres ir após de Cristo e carregar a cruz?
+      Queres conhecer a paz que dá Jesus?
+      Queres que te guie com a verdadeira luz?
+      Faze já o Seu querer!
+
+      {soc: Coro}
+      O Seu poder e Seus dons te dará;
+      De gozo, Cristo, sim, te inundará;
+      Do coração as manchas limpará
+      Fazendo tu, p’ra sempre, Seu querer!
+      {eoc}
+
+      Queres lá no céu os teus amigos encontrar?
+      Deves preparar tua vida sem tardar,
+      Queres pra Jesus a tua vida consagrar?
+      Faze já o Seu querer!
+
+      {soc: Coro}
+      O Seu poder e Seus dons te dará;
+      De gozo, Cristo, sim, te inundará;
+      Do coração as manchas limpará
+      Fazendo tu, p’ra sempre, Seu querer!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

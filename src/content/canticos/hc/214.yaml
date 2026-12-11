@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 214
+titulo: Desejamos ir Lá
+versoes:
+  - chordpro: |-
+      Nosso Redentor foi preparar
+      Um lugar de repouso e esplendor;
+      Brevemente chamará para a casa a descansar,
+      Nós, os salvos, do mundo enganador.
+
+      {soc: Coro}
+      Desejamos Ir lá,
+      Desejamos Ir lá;
+      Que alegria será,
+      Quando nós nos encontrarmos lá.
+      {eoc}
+
+      Nesta terra tesouros não há,
+      Que nos possam aqui segurar;
+      Desejamos ir ao céu onde Cristo já está,
+      Ao lugar onde iremos descansar.
+
+      {soc: Coro}
+      Desejamos Ir lá,
+      Desejamos Ir lá;
+      Que alegria será,
+      Quando nós nos encontrarmos lá.
+      {eoc}
+
+      Neste lar com Jesus, o Senhor,
+      Nós havemos de sempre reinar.
+      Vamos nós ali cantar, novos hinos de louvor
+      Ao Cordeiro que veio nos salvar.
+
+      {soc: Coro}
+      Desejamos Ir lá,
+      Desejamos Ir lá;
+      Que alegria será,
+      Quando nós nos encontrarmos lá.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

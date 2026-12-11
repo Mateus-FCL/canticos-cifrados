@@ -1,0 +1,22 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 3
+titulo: Louvor ao Senhor
+pessoas:
+  - Robert Lowry (1826-1899)
+  - William E.Entzminger (1859-1930)
+versoes:
+  - chordpro: |-
+      Ó gratos ao Senhor, ao vosso Rei louvai;
+
+      Com alegria e com fervor,
+
+      Com alegria e com fervor,
+
+      Seu culto celebrai, Seu culto celebrai!
+
+      A Ele pertencem benção e sabedoria, sim!
+
+      Glória e soberania, agora e prá sempre sem fim.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

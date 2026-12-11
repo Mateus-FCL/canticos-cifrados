@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 259
+titulo: Creio eu na Bíblia
+versoes:
+  - chordpro: |-
+      Creio eu na Bíblia, o Livro do Senhor,
+      Pois de Jesus Cristo mostra o doce amor;
+      todos meus pecados apagados estão,
+      Paz e gozo tenho em meu coração.
+
+      {soc: Coro}
+      Creio eu na Bíblia, livro de meu Deus;
+      Para mim a Bíblia é o maná dos céus!
+      Mostra-me o caminho para o lar celestial;
+      Acho eu na bíblia, graça divinal!
+      {eoc}
+
+      Creio eu na Bíblia, ensina-me a cantar
+      Cantos de vitória, e de amor sem par;
+      Lindas melodias, eu cantando vou,
+      Porque redimido pelo Sangue estou!
+
+      {soc: Coro}
+      Creio eu na Bíblia, livro de meu Deus;
+      Para mim a Bíblia é o maná dos céus!
+      Mostra-me o caminho para o lar celestial;
+      Acho eu na bíblia, graça divinal!
+      {eoc}
+
+      Só a santa Bíblia a santidade dá,
+      Este dom de Cristo, prometido já;
+      Todos os que buscam plena salvação,
+      Estas bênçãos, só em Cristo, acharão.
+
+      {soc: Coro}
+      Creio eu na Bíblia, livro de meu Deus;
+      Para mim a Bíblia é o maná dos céus!
+      Mostra-me o caminho para o lar celestial;
+      Acho eu na bíblia, graça divinal!
+      {eoc}
+
+      Lemos hoje a bíblia p'ra todo pecador,
+      Para que encontre Cristo, o Salvador;
+      Sendo sua vida, livre de pecar,
+      O divino Livro, ele vai honrar!
+
+      {soc: Coro}
+      Creio eu na Bíblia, livro de meu Deus;
+      Para mim a Bíblia é o maná dos céus!
+      Mostra-me o caminho para o lar celestial;
+      Acho eu na bíblia, graça divinal!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

@@ -1,0 +1,28 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 259
+titulo: A Última Hora
+pessoas:
+  - João Dieners (1889-1963)
+versoes:
+  - chordpro: |-
+      Ao findar o labor desta vida, quando a morte ao teu lado chegar!
+      Que destino há de ter tua alma, qual será no futuro teu lar?
+
+      {c: Coro}
+      Meu amigo hoje tu tens a escolha: vida ou morte qual vais aceitar?
+      Amanhã pode ser muito tarde, hoje Cristo te quer libertar.
+
+      Tu procuras a paz neste mundo, em prazeres que passam em vão?
+      Mas na última hora da vida, eles já não te satisfarão.
+
+      Por acaso tu riste ó amigo, quando ouviste falar em Jesus,
+      Mas é só Ele o único meio, de salvar pela morte na cruz.
+
+      Tens manchada tua alma e não podes, nunca ver o semblante de Deus?
+      Só os crentes com corações limpos, poderão ter o gozo no céu.
+
+      Se decides deixar teus pecados, e entregar tua vida a Jesus
+      Trilharás sim na última hora, um caminho brilhante de luz.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

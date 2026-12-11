@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 215
+titulo: Ver-nos-emos
+versoes:
+  - chordpro: |-
+      Neste mundo a vera Igreja,
+      Peregrina vai andar,
+      Anelando que esteja
+      No seu verdadeiro lar.
+
+      {soc: Coro}
+      Ver-nos-emos, ver-nos-emos,
+      Ver-nos-emos na terra divinal;
+      Ver-nos-emos, ver-nos-emos,
+      Ver-nos-emos junto ao rio sem igual.
+      {eoc}
+
+      Nada aqui é permanente,
+      Tudo tem que terminar,
+      Mas olhamos para a frente,
+      Para o nosso eterno lar.
+
+      {soc: Coro}
+      Ver-nos-emos, ver-nos-emos,
+      Ver-nos-emos na terra divinal;
+      Ver-nos-emos, ver-nos-emos,
+      Ver-nos-emos junto ao rio sem igual.
+      {eoc}
+
+      Os remidos cá enterram
+      Seus amados ao morrer,
+      Mas um dia, sim, esperam
+      Que no céu os hão de ver.
+
+      {soc: Coro}
+      Ver-nos-emos, ver-nos-emos,
+      Ver-nos-emos na terra divinal;
+      Ver-nos-emos, ver-nos-emos,
+      Ver-nos-emos junto ao rio sem igual.
+      {eoc}
+
+      Com Jesus, o Rei, nos ares,
+      Breve havemos nós de estar,
+      E com anjos, aos milhares,
+      Sua glória contemplar.
+
+      {soc: Coro}
+      Ver-nos-emos, ver-nos-emos,
+      Ver-nos-emos na terra divinal;
+      Ver-nos-emos, ver-nos-emos,
+      Ver-nos-emos junto ao rio sem igual.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

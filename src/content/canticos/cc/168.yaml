@@ -1,0 +1,29 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 168
+titulo: Chuvas de Bençãos
+pessoas:
+  - James McGranahan (1840-1907)
+  - Daniel Webster Whittle (1840-1901)
+versoes:
+  - chordpro: |-
+      Chuvas de bençãos teremos, é a promessa de Deus,
+      Tempos benditos veremos, chuvas de bençãos dos céus.
+
+      {c: Coro}
+      Chuvas de bençãos, chuvas de bençãos dos céus;
+      Gotas somente nós temos, chuvas rogamos a Deus!
+
+      Chuvas de bençãos teremos, vida de paz e perdão,
+      Os pecadores indignos, graça dos céus obterão.
+
+      Chuvas de bençãos teremos, manda nos já ó Senhor,
+      Dá nos agora o bom fruto, desta palavra de amor.
+
+      Chuvas de bençãos teremos, chuvas mandadas dos céus,
+      Bênçãos a todos os crentes, bênçãos do nosso bom Deus.
+
+      Chuvas de bençãos, chuvas de bençãos dos céus;
+      Gotas somente nós temos, chuvas rogamos a Deus!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

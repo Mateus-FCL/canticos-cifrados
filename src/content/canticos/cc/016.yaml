@@ -1,0 +1,20 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 16
+titulo: Vinde Adorar
+pessoas:
+  - Henry Maxwell Wright (1849-1931)
+  - William Kanapp (1698-1768)
+versoes:
+  - chordpro: |-
+      Oh! vinde adorar, o excelso e bom Deus,
+      Eterno Senhor da terra e dos céus,
+      Que reina supremo, envolto na luz,
+      E que se revela em Cristo Jesus.
+
+      Seu grande poder, deveis contemplar,
+      No brilho do céu, na terra e no mar,
+      As gôtas de orvalho, sim, tôda flor
+      Proclamam constantes Seu grande Autor.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

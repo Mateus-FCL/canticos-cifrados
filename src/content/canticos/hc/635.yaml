@@ -1,0 +1,22 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 635
+titulo: Eis o Brasil em Tuas Mãos
+versoes:
+  - chordpro: |-
+      Ó nosso Rei e Redentor,
+      Vem atender-nos a oração;
+      Sê o supremo Protetor,
+      Eis o Brasil em tua mão.
+
+      Dá compreensão e bênçãos mil
+      Aos que dirigem a nação;
+      Põe neles zelo mais febril
+      Por tua Lei e retidão.
+
+      Pai, quando, enfim, voltar Jesus,
+      Vier para dar-nos galardão,
+      Com os remidos lá na luz,
+      Dá ao Brasil a salvação.
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

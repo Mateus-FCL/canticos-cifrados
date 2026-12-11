@@ -65,7 +65,7 @@ Os de `base-config` valem para as Previews futuras; os outros, para a Preview at
 No `wrangler.jsonc`, a variável `RAMO_CONTEUDO`:
 
 - **produção**: `main` (o cântico aprovado aparece no endereço oficial);
-- **Previews**: a branch de teste (`funcao/sugestoes`), para os testes **nunca** mexerem na main.
+- **Previews**: a branch de teste (`funcao/hinarios`), para os testes **nunca** mexerem na main. Ao começar outra branch de teste que mexe nos hinos, troque aqui e no `wrangler.jsonc` (a branch precisa existir no GitHub).
 
 ## Trocar a senha
 

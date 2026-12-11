@@ -1,0 +1,22 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 378
+titulo: Já Certo Estou
+versoes:
+  - chordpro: |-
+      Já certo estou, sim, certo estou
+      Que Cristo tem amor por mim.
+      Já certo estou, sim, certo estou
+      Que Cristo salva a mim.
+
+      Já certo estou, sim, certo estou:
+      Jesus morreu, morreu por mim.
+      Já certo estou, sim, certo estou:
+      Jesus morreu por mim.
+
+      Já salvo estou por meu Jesus,
+      Pois padeceu na cruz por mim;
+      Já salvo estou por meu Jesus,
+      Pois padeceu por mim.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

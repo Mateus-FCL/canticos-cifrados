@@ -1,0 +1,33 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 289
+titulo: Ao Pé da Cruz
+versoes:
+  - chordpro: |-
+      Quero estar ao pé da cruz,
+      De onde rica fonte
+      Corre franca, salutar,
+      Do Calvário monte.
+
+      {c: Coro}
+      Sim, na cruz, sim, na cruz,
+      Sempre me glorio,
+      E no fim vou descansar,
+      Salvo, além do rio.
+
+      A tremer ao pé da cruz,
+      Graça eterna achou-me;
+      Matutina Estrela ali
+      Raios seus mandou-me.
+
+      Sempre a cruz, Jesus, meu Deus,
+      Queiras recordar-me;
+      Dela à sombra, Salvador,
+      Queiras abrigar-me.
+
+      Junto a cruz, ardendo em fé.
+      Sem temor vigio,
+      Pois à terra santa irei,
+      Salvo, além do rio.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

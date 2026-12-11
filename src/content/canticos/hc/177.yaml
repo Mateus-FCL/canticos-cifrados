@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 177
+titulo: Salvo Estou
+versoes:
+  - chordpro: |-
+      Salvo estou, Jesus comprou-me
+      Do pecado e perdição;
+      Com Seu 'spírito já selou-me
+      Deu-me paz no coração.
+
+      {soc: Coro}
+      Glória, glória, aleluia,
+      Já acheis salvação;
+      Glória, glória, aleluia,
+      Cristo deu-me redenção.
+      {eoc}
+
+      Cantarei com alegria,
+      Jubiloso som do céu.
+      Louvarei com harmonia
+      A Jesus. o amado meu.
+
+      {soc: Coro}
+      Glória, glória, aleluia,
+      Já acheis salvação;
+      Glória, glória, aleluia,
+      Cristo deu-me redenção.
+      {eoc}
+
+      A mensagem gloriosa
+      Duma eterna salvação,
+      Forte, sim, e poderosa,
+      Digna é de aceitação.
+
+      {soc: Coro}
+      Glória, glória, aleluia,
+      Já acheis salvação;
+      Glória, glória, aleluia,
+      Cristo deu-me redenção.
+      {eoc}
+
+      Ao chegar o fim da lida,
+      Me recebes, Salvador;
+      Me concede eterna vida,
+      No Teu reino de amor.
+
+      {soc: Coro}
+      Glória, glória, aleluia,
+      Já acheis salvação;
+      Glória, glória, aleluia,
+      Cristo deu-me redenção.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

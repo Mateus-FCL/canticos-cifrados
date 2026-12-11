@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 80
+titulo: Cristo Te Chama
+versoes:
+  - chordpro: |-
+      Cristo te chama, a ti. pecador,
+      Te chama a ti, com voz de amor;
+      Deixa os pecados, e vem ao Senhor.
+      Cristo te chama a til
+
+      {soc: Coro}
+      Cristo te chama, te chama a ti!
+      Cristo te chama, ó vem pecador!
+      Cristo te chama com voz de amor.
+      Cristo te chama a ti!
+      {eoc}
+
+      Deixa as sendas do mundo d’horror,
+      Vem a Jesus, vem com amor;
+      Cristo te salva, ó vem, pecador;
+      Cristo te chama a ti!
+
+      {soc: Coro}
+      Cristo te chama, te chama a ti!
+      Cristo te chama, ó vem pecador!
+      Cristo te chama com voz de amor.
+      Cristo te chama a ti!
+      {eoc}
+
+      Cristo glorioso virá com poder;
+      Pronto estás para ascender?
+      Só por Seu sangue tu podes vencer.
+      Cristo te chama a ti!
+
+      {soc: Coro}
+      Cristo te chama, te chama a ti!
+      Cristo te chama, ó vem pecador!
+      Cristo te chama com voz de amor.
+      Cristo te chama a ti!
+      {eoc}
+
+      A compassiva voz do Salvador,
+      Chama-te já com santo amor;
+      Vem para a fonte, á vem pecador,
+      Cristo te chama a ti!
+
+      {soc: Coro}
+      Cristo te chama, te chama a ti!
+      Cristo te chama, ó vem pecador!
+      Cristo te chama com voz de amor.
+      Cristo te chama a ti!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

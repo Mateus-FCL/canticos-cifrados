@@ -1,0 +1,29 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 11
+titulo: Ao Deus Trino
+pessoas:
+  - Luther O.Emerson (1820-1915) - William E.Entzminger (1859-1930)
+versoes:
+  - chordpro: |-
+      Ó Deus bom Pai e benfeitor;
+      A Ti rendemos com ardor
+      Louvor leal sem fim,
+      Senhor de todos nós Sustentador!
+
+      E Tu Deus Filho ó bom Jesus;
+      Por nós sofreste numa cruz,
+      De Ti nos vem a clara luz,
+      Que nossos pés aos céus conduz!
+
+      Tu Deus Espírito veraz;
+      Oh! nossas almas satisfaz,
+      Com gozo com divina paz,
+      E as nossas aflições desfaz!
+
+      Ó infinito e excelso Deus;
+      Amparamos embora réus,
+      Com bençãos lá dos céus,
+      A todos nós, os filhos Teus!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

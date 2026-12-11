@@ -1,0 +1,22 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 172
+titulo: Cada Dia
+versoes:
+  - chordpro: |-
+      Cada dia tinham pão,
+      Dado pela eterna mão
+      Do Sustentador fiel
+      Da família de Israel.
+
+      Tu, Jesus, também assim,
+      Paz e gozo dá-me a mim;
+      Cada dia em profusão
+      Enche Tu meu coração.
+
+      Sempre Tu meu guia sê,
+      Cada dia dá-me fé;
+      Cada dia, ó bom Senhor,
+      Tudo supre com amor.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

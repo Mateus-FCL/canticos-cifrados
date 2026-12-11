@@ -1,0 +1,34 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 12
+titulo: Louvamos
+pessoas:
+  - Richard Holden (1828/1866)
+  - John Francis Wade (1710-1786) - Adeste Fideles
+versoes:
+  - chordpro: |-
+      Louvamos, louvamos, Senhor e adoramos
+      A Ti, ó Deus Homem no céu assentado;
+      Que em tempo devido, na terra humilhado,
+      Por nossos pecados morreste na cruz,
+      Por nossos pecados morreste na cruz.
+
+      Louvamos, louvamos, Senhor e adoramos
+      A Ti, que justiça de Deus sustentaste;
+      A pena sofrendo por nós merecida,
+      A vida depondo pra assim nos remir,
+      A vida depondo pra assim nos remir
+
+      Louvamos, louvamos, Senhor e adoramos
+      A glória divina por Ti revelada;
+      Que para nós brilha na luz espendente,
+      Fazendo-nos ver a real perfeição,
+      Fazendo-nos ver a real perfeição
+
+      Em Ti concilia-se a santa justiça,
+      Que não pode a culpa deixar sem castigo,
+      Com a compaixão que por graça recebe
+      E exime de culpas o réu pecador,
+      E exime de culpas o réu pecador.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

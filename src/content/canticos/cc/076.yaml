@@ -1,0 +1,28 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 76
+titulo: Amigo Verdadeiro
+versoes:
+  - chordpro: |-
+      Há um amigo verdadeiro, Cristo, o Senhor,
+      que sofreu sobre o madeiro a nossa dor.
+      Este amigo, moribundo,
+      padecendo pelo mundo,
+      patenteia amor profundo.
+      Que grande amor!
+
+      Vida eterna é conhecê-lo, Cristo, o Senhor;
+      quem quiser, depressa venha ao Redentor.
+      Por nós outros derramava
+      o seu sangue, pois amava
+      os perdidos que chamava.
+      Que grande amor!
+
+      Ontem, hoje e para sempre Cristo, o Senhor,
+      é o mesmo bom amigo do pecador.
+      É maná para o deserto
+      guia no maior aperto;
+      seu socorro sempre é certo.
+      Que grande amor!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

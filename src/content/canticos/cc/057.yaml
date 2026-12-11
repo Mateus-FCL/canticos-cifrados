@@ -1,0 +1,28 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 57
+titulo: Bendito o Rei
+versoes:
+  - chordpro: |-
+      No mundo paz, louvor nos céus!
+      Cantava a multidão;
+      com o clamor dos fariseus,
+      erguiam mais o som.
+
+      {c: Coro}
+      Como em Jerusalém,
+      hei de clamar, hei de clamar:
+      Bendito o Rei, que do alto vem,
+      que vem do céu as trevas dissipar!
+
+      Do grande Rei, Jesus Senhor,
+      sim, tais palavras são:
+      Se algum dos crentes se calar,
+      as pedras clamarão.
+
+      Bendito Rei, nós, servos teus,
+      como em Jerusalém,
+      sem atender aos fariseus,
+      louvamos-Te também.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

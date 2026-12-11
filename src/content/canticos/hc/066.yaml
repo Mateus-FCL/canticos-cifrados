@@ -1,0 +1,31 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 66
+titulo: Pronto a Salvar
+versoes:
+  - chordpro: |-
+      Todo o que crê no Filho de Deus,
+      Que, p'ra nos remir, desceu dos céus;
+      Todo o que, contrito, a Deus se chegar,
+      Jesus está pronto, agora, a salvar.
+
+      {soc: Coro}
+      Sim, Jesus te chama, ó meu Irmão!
+      A ti Ele oferece pleno perdão;
+      Seu sangue verteu para te resgatar,
+      E Ele é quem quer e pode salvar.
+      {eoc}
+
+      Quem, arrependido, busca perdão,
+      Abrindo a Jesus o seu coração,
+      A paz hoje mesmo pode gozar,
+      Pois Ele está pronto, agora, a salvar.
+
+      {soc: Coro}
+      Sim, Jesus te chama, ó meu Irmão!
+      A ti Ele oferece pleno perdão;
+      Seu sangue verteu para te resgatar,
+      E Ele é quem quer e pode salvar.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

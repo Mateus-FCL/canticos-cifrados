@@ -1,0 +1,24 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 48
+titulo: Salvação
+pessoas:
+  - Tullius Clinton O'Kane (1830-1912)
+versoes:
+  - chordpro: |-
+      Cantai a Cristo Salvador, que tanto nos amou
+      E para nossa salvação Seu sangue derramou
+
+      {c: Coro}
+      Salvação! salvação!
+      Que dimana do Filho de Deus
+      Salvação! salvação!
+      Aleluia Jesus nosso Deus!
+
+      Mirai o amor que é perenal o amor do grande Deus
+      Tão vasto puro tão veraz perdoa os erros meus
+
+      Louvor a Cristo Redentor devemos entoar
+      E dar a todos conhecer que Cristo quer salvar
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

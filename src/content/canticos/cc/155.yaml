@@ -1,0 +1,25 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 155
+titulo: O Grande Amigo
+pessoas:
+  - Charles Crozat Converse (1832-1918)
+  - Joseph Scriven (1820-1886)
+versoes:
+  - chordpro: |-
+      Em Jesus amigo temos, mais chegado que um irmão,
+      E nos manda que levemos, tudo a Deus em oração.
+      Oh que paz perdemos sempre, ó que dor no coração,
+      Só porque nós não levamos tudo a Deus em oração!
+
+      Temos lidas e pesares, e na vida tentação,
+      Não ficamos sem confôrto, indo a Cristo em oração.
+      Haverá um outro amigo de tão grande compaixão,
+      Os contritos Jesus Cristo, sempre atende em oração!
+
+      E se nós desfalecemos, Cristo estende nos a mão,
+      Pois é sempre a nossa força e refúgio em oração.
+      Se este mundo nos despreza, Cristo é nosso em oração,
+      Em Seus braços nos acolhe, e nos dá consolação!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

@@ -1,0 +1,30 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 46
+titulo: Jesus Me Transformou
+pessoas:
+  - Howard E.Smith (1863-1918)
+  - James Rowe (1865-1933)
+versoes:
+  - chordpro: |-
+      Eu perdido pecador, longe do meu Jesus
+      Já me achava sem vigor a perecer sem luz
+      Meu estado Cristo viu, dando-me Sua mão
+      E salvar-me conseguiu da perdição
+
+      Cristo me amou, e me livrou
+      O Seu imenso amor me transformou
+      Foi o Seu poder, o Seu querer
+      Sim, Cristo o Salvador me transformou
+
+      Minha vida, todo o ser quero Lhe consagrar;
+      A Seu lado vou viver, o Seu amor cantar
+      A mensagem transmitir aos que perdidos são,
+      Venham todos já fruir A Salvação
+
+      Cristo me amou, e me livrou
+      O Seu imenso amor me transformou
+      Foi o Seu poder, o Seu querer
+      Sim, Cristo o Salvador me transformou
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

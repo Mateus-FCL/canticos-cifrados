@@ -1,0 +1,23 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 229
+titulo: Régio Hospede
+pessoas:
+  - CC Williams
+  - Daniel W.Whittle (1840-1901)
+versoes:
+  - chordpro: |-
+      Tendes vós lugar vazio, para Cristo o Salvador?
+      Êle bate e quer entrada, quer salvar-vos em amor..
+
+      {c: Coro}
+      Dai lugar a Jesus Cristo, ide já O convidar;
+      Para que ache em vós morada, e onde possa sempre estar!
+
+      Vós quereis divertimentos, amizades e prazer?
+      Menos esse amigo vero, que por nós ousou morrer.
+
+      Tendes tempo para Cristo? logo O buscareis em vão!
+      Hoje é tempo favorável de aceitar a Salvação.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

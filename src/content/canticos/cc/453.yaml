@@ -1,0 +1,27 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 453
+titulo: À Peleja
+versoes:
+  - chordpro: |-
+      Sois vós, irmãos, campeões da cruz?
+      Para a campanha vos alistai;
+      Ide, briosos, levar a luz;
+      Cheios de ardor, pelejai!
+
+      Oh, com valor, irmãos,
+      Como leais cristãos,
+      Pelo Mestre combatendo,
+      Na peleja entrai!
+
+      Quantos procuram vencer o bem
+      Com sementeiras de joio vil!
+      São inimigos que com desdém
+      Movém-nos guerra sutil!
+
+      Bem preparados, oh, resisti
+      Com a Palavra de Deus na mão;
+      Pra combater contra o mal, segui
+      Sempre o fiel Capitão!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

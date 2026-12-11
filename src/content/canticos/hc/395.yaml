@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 395
+titulo: Ide por Todo Mundo
+versoes:
+  - chordpro: |-
+      Ide por todo o mundo e dizei:
+      “E-Me dado todo o poder";
+      Ide. anunciai que já ressuscitei.
+      Pra dar vida a todo o que crer.
+
+      {soc: Coro}
+      Confiando, irei onde me mandar;
+      Pela terra, pelo mar também.
+      Eis que estou convosco para vos guardar,
+      Por todos os séculos. Amém.
+      {eoc}
+
+      Ide e ensinai todas as nações;
+      Publicai a salvação e paz;
+      Cristo já venceu a morte e seus grilhões,
+      Liberdade agora, a todos traz.
+
+      {soc: Coro}
+      Confiando, irei onde me mandar;
+      Pela terra, pelo mar também.
+      Eis que estou convosco para vos guardar,
+      Por todos os séculos. Amém.
+      {eoc}
+
+      Da salvação a porta aberta está;
+      Quem por ela hoje quer entrar?
+      E Jesus quem oferece e quem dá
+      Livre entrada no celeste lar.
+
+      {soc: Coro}
+      Confiando, irei onde me mandar;
+      Pela terra, pelo mar também.
+      Eis que estou convosco para vos guardar,
+      Por todos os séculos. Amém.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

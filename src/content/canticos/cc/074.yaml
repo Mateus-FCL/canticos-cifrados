@@ -1,0 +1,17 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 74
+titulo: Graça a Deus
+versoes:
+  - chordpro: |-
+      Graças ao bom Salvador,
+      que me livra do furor
+      do feroz destruidor!
+      Graças, graças a Jesus!
+
+      Graças ao fiel Pastor,
+      que morreu por grande amor
+      deste pobre pecador!
+      Graças, graças a Jesus!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

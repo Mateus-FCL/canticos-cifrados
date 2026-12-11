@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 57
+titulo: Vivifica-nos Senhor
+versoes:
+  - chordpro: |-
+      Deus presente está conosco.
+      Pronto todos a salvar;
+      Sobre as almas sequiosas,
+      Quer Sua bênção derramar.
+
+      {soc: Coro}
+      Manda, ó manda as ricas chuvas
+      Da Tua bênção, Salvador!
+      Imploramos! Esperamos!
+      Viviflca-nos, Senhor!
+      {eoc}
+
+      Eis a Ti, Senhor, erguemos
+      Nossos pobres corações;
+      Na Tua grande e rica graça,
+      Ouve as nossas petições!
+
+      {soc: Coro}
+      Manda, ó manda as ricas chuvas
+      Da Tua bênção, Salvador!
+      Imploramos! Esperamos!
+      Viviflca-nos, Senhor!
+      {eoc}
+
+      Torna a nossa fé mais viva,
+      Mais ardente o nosso amor;
+      Enche-nos de santo zelo,
+      De coragem e fervor.
+
+      {soc: Coro}
+      Manda, ó manda as ricas chuvas
+      Da Tua bênção, Salvador!
+      Imploramos! Esperamos!
+      Viviflca-nos, Senhor!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

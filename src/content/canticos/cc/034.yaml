@@ -1,0 +1,12 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 34
+titulo: Plena Graça
+versoes:
+  - chordpro: |-
+      Plena graça para me salvar,
+      sangue puro para me lavar,
+      e poder pra sempre me guardar,
+      tem meu Senhor.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

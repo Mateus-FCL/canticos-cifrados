@@ -1,0 +1,30 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 86
+titulo: Sangue Precioso
+pessoas:
+  - Henry Maxwell Wright (1849-1931)
+  - Ethelbert William Bullinger (1837-1913)
+versoes:
+  - chordpro: |-
+      Oh que tão precioso sangue,
+      meu Senhor verteu,
+      Quando para resgatar-nos, padeceu!
+
+      Oh que tão precioso sangue,
+      fala nos de paz,
+      Tudo quanto a lei exige, satisfaz!
+
+      Oh que tão precioso sangue,
+      traz nos salvação,
+      Deus por Ele dá aos crentes, o perdão!
+
+      Oh que tão precioso sangue,
+      do meu Salvador,
+      Pois que a todos manisfest, Seu amor!
+
+      Oh que tão precioso sangue,
+      que liberta os réus,
+      Podem ter por ele entrada, lá nos céus!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

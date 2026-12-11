@@ -1,0 +1,33 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 82
+titulo: O Gólgota
+versoes:
+  - chordpro: |-
+      Mui longe o monte verde está,
+      ao norte de Sião,
+      no qual o bom Jesus na cruz,
+      nos deu a salvação.
+
+      {c: Coro}
+      Oh! quanto, quanto nos amou!
+      Amemo-lo também;
+      e confiando em seu amor,
+      façamos todo o bem!
+
+      Quem sondará, quem contará
+      a dor que padeceu?
+      Mas crer podemos, foi por nós
+      o que na cruz sofreu.
+
+      Morreu pra dar-nos o perdão,
+      morreu pra sermos bons,
+      pra entrarmos na mansão de Deus,
+      com limpos corações.
+
+      Ninguém podia, aqui, pagar
+      a pena universal,
+      só Cristo pôde nos remir,
+      a preço divinal.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

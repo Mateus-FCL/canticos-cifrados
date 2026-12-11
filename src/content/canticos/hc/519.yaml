@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 519
+titulo: Achei Jesus, Meu Salvador
+versoes:
+  - chordpro: |-
+      Achei Jesus, o meu Salvador,
+      De amor fiel, veraz;
+      Não cessarei de Lhe dar louvor,
+      Pois tenho a salvação e paz.
+
+      {soc: Coro}
+      Salvo por Cristo sou,
+      Salvo por quem me amou!
+      Perfeita paz, Ele agora me traz,
+      Porque salvo estou!
+      {eoc}
+
+      Vem me guardar Sua forte mão,
+      De todo o vício e mal;
+      Vencendo vou cada tentação;
+      Sustém-me o braço divinal.
+
+      {soc: Coro}
+      Salvo por Cristo sou,
+      Salvo por quem me amou!
+      Perfeita paz, Ele agora me traz,
+      Porque salvo estou!
+      {eoc}
+
+      Jesus me achou, tão aflito e mal,
+      Sem ter consolação;
+      Chamou-me a Si, com amor real;
+      Cheguei-me e achei a salvação.
+
+      {soc: Coro}
+      Salvo por Cristo sou,
+      Salvo por quem me amou!
+      Perfeita paz, Ele agora me traz,
+      Porque salvo estou!
+      {eoc}
+
+      Da morte eterna me resgatou,
+      Da dura escravidão;
+      Na rocha eterna seguro estou;
+      Cantando vou, com gratidão.
+
+      {soc: Coro}
+      Salvo por Cristo sou,
+      Salvo por quem me amou!
+      Perfeita paz, Ele agora me traz,
+      Porque salvo estou!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

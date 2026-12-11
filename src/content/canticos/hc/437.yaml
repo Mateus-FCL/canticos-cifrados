@@ -1,0 +1,39 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 437
+titulo: O Dom Celeste
+versoes:
+  - chordpro: |-
+      Assim que Deus me batizou,
+      A minha alma viu mais luz,
+      Pois dom celeste o Pai mandou,
+      P’ra dar louvor ao meu Rei Jesus,
+      Sou testemunha do meu Senhor,
+      E sempre dEle vou falar;
+      Também do selo de amor,
+      Que o meu cálice faz transbordar.
+
+      {soc: Coro}
+      Louvado seja Jesus, o Cristo,
+      Que continua a batizar,
+      Com língua estranha, nós temos visto,
+      O dom celeste, o Pai mandar!
+      {eoc}
+
+      O bom caminho vou trilhar,
+      Se eu quiser obedecer
+      Ao Evangelho, à luz sem par,
+      Aonde vida vou receber,
+      De Jesus Cristo eu falarei,
+      que é dos homens Salvador;
+      Ó vinde hoje e recebei,
+      Divina graça do meu Senhor.
+
+      {soc: Coro}
+      Louvado seja Jesus, o Cristo,
+      Que continua a batizar,
+      Com língua estranha, nós temos visto,
+      O dom celeste, o Pai mandar!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

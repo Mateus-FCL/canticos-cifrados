@@ -1,0 +1,24 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+hinario: cc
+numero: 386
+titulo: Ah! Se Eu Tivesse Mil Vozes
+pessoas:
+  - William E.Entzminger (1859-1930)
+  - William F.Sherwin (1826-1883)
+versoes:
+  - chordpro: |-
+      Ah se eu tivesse mil vozes, para o Brasil encher
+      Com os louvores de Cristo, que singular prazer!
+      Sua bondade infinita, Seu divinal amor;
+      Deslumbram-me sobremaneira, e infundem-me vivo ardor
+      Sua presença constante, firma-me o coração
+      Tira-me toda incerteza, guarda na provação
+      Sua bondade infinita, Seu divinal amor;
+      Deslumbram-me sobremaneira, e infundem-me vivo ardor
+      Desta nação brasileira, seja Jesus Senhor
+      Que este país tão querido, renda-se ao Salvador
+      Sua bondade infinita, Seu divinal amor;
+      Deslumbram-me sobremaneira, e infundem-me vivo ardor
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

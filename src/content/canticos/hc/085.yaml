@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 85
+titulo: Deixai Entrar o Espírito de Deus
+versoes:
+  - chordpro: |-
+      Do Santo Espírito, está escrito,
+      Que sois o templo, sim, templo de Deus;
+      Já recebestes, depois que crestes,
+      O dom glorioso descido do céu?
+
+      {soc: Coro}
+      Deixai entrar, para morar,
+      O Espírito de Deus;
+      Dom prometido, já concedido,
+      Bendito dom dos altos céus.
+      {eoc}
+
+      O que vos salva, também vos lava,
+      P'ra vossa alma de manchas limpar;
+      Purificados de vis pecados,
+      O Santo Espírito já pode entrar.
+
+      {soc: Coro}
+      Deixai entrar, para morar,
+      O Espírito de Deus;
+      Dom prometido, já concedido,
+      Bendito dom dos altos céus.
+      {eoc}
+
+      Ó peregrinos, vede o destino,
+      Entrai na terra de leite e mel,
+      Santificados, por Deus chamados,
+      Sereis guiados, por guia fiel.
+
+      {soc: Coro}
+      Deixai entrar, para morar,
+      O Espírito de Deus;
+      Dom prometido, já concedido,
+      Bendito dom dos altos céus.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

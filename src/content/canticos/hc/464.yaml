@@ -1,0 +1,12 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 464
+titulo: Plena Graça
+versoes:
+  - chordpro: |-
+      Plena graça para me salvar
+      Sangue puro para me lavar,
+      E poder pra sempre me guardar,
+      Tem meu Senhor.
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

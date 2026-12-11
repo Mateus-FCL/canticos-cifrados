@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 475
+titulo: Em Belém
+versoes:
+  - chordpro: |-
+      Lá em Belém nasceu Jesus,
+      Príncipe excelso da paz;
+      Amor divino e santa luz,
+      Para o mundo perdido, Ele traz.
+
+      {soc: Coro}
+      Louvemos ao Rei bendito;
+      Louvemos ao Rei bendito;
+      Louvemos ao Rei bendito;
+      O Seu poder é infinito.
+      {eoc}
+
+      Honra e louvor em alta voz,
+      Demos ao Filho de Deus,
+      Pois a certeza temos nós,
+      De herdar os refulgentes céus.
+
+      {soc: Coro}
+      Louvemos ao Rei bendito;
+      Louvemos ao Rei bendito;
+      Louvemos ao Rei bendito;
+      O Seu poder é infinito.
+      {eoc}
+
+      A jubilar os anjos estão,
+      Por ter nascido o Senhor;
+      Os magos vêm pra adoração
+      De Jesus, o veraz Redentor.
+
+      {soc: Coro}
+      Louvemos ao Rei bendito;
+      Louvemos ao Rei bendito;
+      Louvemos ao Rei bendito;
+      O Seu poder é infinito.
+      {eoc}
+
+      Só mesmo o tão profundo amor
+      Do nosso bendito Deus,
+      Mandava ao mundo de horror,
+      O Seu Filho, pra salvar os Seus.
+
+      {soc: Coro}
+      Louvemos ao Rei bendito;
+      Louvemos ao Rei bendito;
+      Louvemos ao Rei bendito;
+      O Seu poder é infinito.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 244
+titulo: Louvai a Jesus
+versoes:
+  - chordpro: |-
+      Louvai a Jesus, amoroso;
+      Na cruz os pecados levou,
+      Que nos enche de Santo gozo;
+      Com sangue o céu nos ganhou.
+
+      {soc: Coro}
+      Ao meu Senhor,
+      Que tenho no meu coração,
+      Eu dou louvor,
+      Pois Ele me deu salvação.
+      {eoc}
+
+      Louvai a Jesus poderoso,
+      Que veio livrar da prisão
+      Um povo cativo, medroso,
+      Que não tinha consolação.
+
+      {soc: Coro}
+      Ao meu Senhor,
+      Que tenho no meu coração,
+      Eu dou louvor,
+      Pois Ele me deu salvação.
+      {eoc}
+
+      Louvai a Jesus, vosso guia
+      No mundo de tribulação;
+      E não tem temor, quem confia
+      Em Deus, mas real proteção.
+
+      {soc: Coro}
+      Ao meu Senhor,
+      Que tenho no meu coração,
+      Eu dou louvor,
+      Pois Ele me deu salvação.
+      {eoc}
+
+      Louvai a Jesus, dai-Lhe glória,
+      Pois Rei e Senhor Ele é;
+      Na cruz nos ganhou a vitória;
+      Vencei com Jesus pela fé.
+
+      {soc: Coro}
+      Ao meu Senhor,
+      Que tenho no meu coração,
+      Eu dou louvor,
+      Pois Ele me deu salvação.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

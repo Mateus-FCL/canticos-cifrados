@@ -1,5 +1,5 @@
 /**
- * POST /api/sugestoes: recebe a sugestão (novo cântico ou correção) e guarda como pendente,
+ * POST /api/sugestoes: recebe a sugestão (hino novo ou correção) e guarda como pendente,
  * para o admin aprovar. Tudo que fala com o mundo de fora (banco,
  * arquivos do site) chega por `Dependencias`, para os testes trocarem por versões de mentira.
  */
@@ -43,6 +43,19 @@ const opcional = (valor: unknown) => (typeof valor === 'string' && valor.trim() 
 /** Monta a sugestão só com os campos conhecidos; tipo errado conta como em branco. */
 function lerSugestao(corpo: Record<string, unknown>): Sugestao {
   const bpm = corpo['bpm'];
+  const numero = corpo['numero'];
+  const tipo = corpo['tipo'] === 'correcao' ? 'correcao' : 'novo';
+  // Hinário e número só valem no hino novo; na correção, o hino continua onde está.
+  const hinario = opcional(corpo['hinario']);
+  const doNovo =
+    tipo === 'novo'
+      ? {
+          ...(hinario === undefined ? {} : { hinario }),
+          ...(numero === null || numero === undefined || numero === ''
+            ? {}
+            : { numero: typeof numero === 'number' ? numero : NaN }),
+        }
+      : {};
   const extras = {
     canticoId: opcional(corpo['canticoId']),
     nome: opcional(corpo['nome']),
@@ -50,7 +63,8 @@ function lerSugestao(corpo: Record<string, unknown>): Sugestao {
     observacao: opcional(corpo['observacao']),
   };
   return {
-    tipo: corpo['tipo'] === 'correcao' ? 'correcao' : 'novo',
+    tipo,
+    ...doNovo,
     titulo: texto(corpo['titulo']).trim(),
     cifra: texto(corpo['cifra']),
     tom: texto(corpo['tom']),
@@ -97,7 +111,7 @@ export async function receberSugestao(pedido: Request, deps: Dependencias): Prom
   }
 
   if (sugestao.tipo === 'correcao' && !(await deps.canticoExiste(sugestao.canticoId ?? ''))) {
-    return json({ erros: { canticoId: 'Este cântico não existe mais no app.' } }, 422);
+    return json({ erros: { canticoId: 'Este hino não existe mais no app.' } }, 422);
   }
 
   await deps.banco.guardar({

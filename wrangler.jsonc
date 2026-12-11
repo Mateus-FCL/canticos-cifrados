@@ -35,7 +35,7 @@
     // Nos testes, as aprovações vão para a branch de teste, nunca para a main.
     "vars": {
       "REPOSITORIO_GITHUB": "Mateus-FCL/canticos-cifrados",
-      "RAMO_CONTEUDO": "funcao/sugestoes"
+      "RAMO_CONTEUDO": "funcao/hinarios"
     },
     "d1_databases": [
       {

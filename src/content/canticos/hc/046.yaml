@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 46
+titulo: Um Pendão Real
+versoes:
+  - chordpro: |-
+      Um pendão real vos entregou o Rei
+      A vós, soldados Seus;
+      Corajosos, pois, em tudo o defendei,
+      Marchando para os céus.
+
+      {soc: Coro}
+      Com valor! Sem temor!
+      Por Cristo prontos a sofrer!
+      Bem alto erguei o Seu pendão,
+      Firmes sempre, até morrer!
+      {eoc}
+
+      Eis formados já os densos batalhões
+      Do grande usurpador!
+      Declarei-vos, hoje, bravos campeões;
+      Avante sem temor.
+
+      {soc: Coro}
+      Com valor! Sem temor!
+      Por Cristo prontos a sofrer!
+      Bem alto erguei o Seu pendão,
+      Firmes sempre, até morrer!
+      {eoc}
+
+      Quem receio sente no seu coração,
+      E fraco se mostrar,
+      Não receberá o eterno galardão,
+      Que Cristo tem pra dar.
+
+      {soc: Coro}
+      Com valor! Sem temor!
+      Por Cristo prontos a sofrer!
+      Bem alto erguei o Seu pendão,
+      Firmes sempre, até morrer!
+      {eoc}
+
+      Pois sejamos, todos, a Jesus leais,
+      E a Seu real pendão;
+      Os que na batalha sempre são fiéis,
+      Com Ele reinarão.
+
+      {soc: Coro}
+      Com valor! Sem temor!
+      Por Cristo prontos a sofrer!
+      Bem alto erguei o Seu pendão,
+      Firmes sempre, até morrer!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

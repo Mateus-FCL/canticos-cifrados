@@ -43,11 +43,11 @@ export function idDaUrl(url: string): string | undefined {
   return /^\/canticos\/([^/]+)\//.exec(url)?.[1];
 }
 
-const encontrados = (n: number) => (n === 1 ? '1 cântico encontrado' : `${n} cânticos encontrados`);
+const encontrados = (n: number) => (n === 1 ? '1 hino encontrado' : `${n} hinos encontrados`);
 
 /** Aviso lido pelo leitor de tela: quantos pelo número ou título e quantos a mais pela letra. */
 export function avisoDaBusca(pelosTitulos: number, naLetra: number): string {
-  if (pelosTitulos === 0 && naLetra === 0) return 'Nenhum cântico encontrado.';
+  if (pelosTitulos === 0 && naLetra === 0) return 'Nenhum hino encontrado.';
   if (naLetra === 0) return `${encontrados(pelosTitulos)}.`;
   if (pelosTitulos === 0) return `${encontrados(naLetra)} na letra.`;
   return `${encontrados(pelosTitulos)} e mais ${naLetra} na letra.`;

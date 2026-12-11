@@ -1,0 +1,26 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 5
+titulo: Presença Divina
+pessoas:
+  - Anon.trad- Justus Henry Nelson (1849/1931)
+  - Felice de Giardini (1716-1796)
+versoes:
+  - chordpro: |-
+      Onipotente Rei, Aqui presente sê No Teu poder;
+      Em Teu excelso amor, Inspira-nos louvor;
+      Queremos Te, Senhor, engrandecer
+
+      Ó poderoso Deus, nos ouve lá dos céus A petição.
+      Vem nos abençoar, E vem fazer brotar
+      O que semear no coração
+
+      Vem Tu, Consolador, Sê testificador Da Redenção
+      No templo vem entrar, A obra completar
+      Das manchas vem limpar o coração
+
+      Ó grande trino Deus, sim, Te adoramos nós, E só a Ti
+      Santificar-nos-ás, ao céu nos levarás
+      A glória nos darás, Contigo aí
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

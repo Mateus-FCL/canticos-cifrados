@@ -1,0 +1,24 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+hinario: cc
+numero: 144
+titulo: Vera Páscoa
+pessoas:
+  - Anônimo
+versoes:
+  - chordpro: |-
+      Ó Jesus ó vera páscoa,
+      Suspirada dos antigos,
+      Ó Cordeiro eterno e meigo,
+      Digna-Te assistir aqui!
+      Bom Jesus, ó pão divino,
+      Pela fé Te apropriamos,
+      És nas almas o alimento
+      Que sustenta o nosso amor!
+      Bom Jesus ó vinho puro
+      Fonte de perene gôzo,
+      Faze que nossa alma viva
+      Para Ti de Ti em Ti.
+      Thomas Cairns
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

@@ -3,6 +3,7 @@ import { LIMITE_POR_HORA, TAMANHO_MAX, receberSugestao, type Dependencias, type 
 
 const valida = {
   tipo: 'novo',
+  hinario: 'hc',
   titulo: 'Grande é o Senhor',
   cifra: 'G        D\nGrande é o Senhor',
   tom: 'G',
@@ -118,15 +119,43 @@ describe('receber uma sugestão', () => {
     expect(guardadas).toHaveLength(0);
   });
 
-  it('correção de um cântico que não existe é recusada', async () => {
+  it('hino novo guarda o hinário e o número sugeridos', async () => {
+    const { deps, guardadas } = preparar();
+    await receberSugestao(pedido({ ...valida, numero: 15 }), deps);
+    expect(guardadas[0]?.dados).toMatchObject({ hinario: 'hc', numero: 15 });
+  });
+
+  it('hino novo sem hinário é recusado', async () => {
+    const { deps, guardadas } = preparar();
+    const resposta = await receberSugestao(pedido({ ...valida, hinario: '' }), deps);
+    expect(resposta.status).toBe(422);
+    expect(await resposta.json()).toMatchObject({ erros: { hinario: 'Escolha o hinário.' } });
+    expect(guardadas).toHaveLength(0);
+  });
+
+  it('número que não é número é recusado; em branco é aceito', async () => {
+    const { deps, guardadas } = preparar();
+    expect((await receberSugestao(pedido({ ...valida, numero: 'quinze' }), deps)).status).toBe(422);
+    expect((await receberSugestao(pedido({ ...valida, numero: '' }), deps)).status).toBe(201);
+    expect(guardadas[0]?.dados).not.toHaveProperty('numero');
+  });
+
+  it('correção ignora hinário e número (o hino continua onde está)', async () => {
+    const { deps, guardadas } = preparar();
+    await receberSugestao(pedido({ ...valida, tipo: 'correcao', canticoId: 'hc-015', numero: 99 }), deps);
+    expect(guardadas[0]?.dados).not.toHaveProperty('hinario');
+    expect(guardadas[0]?.dados).not.toHaveProperty('numero');
+  });
+
+  it('correção de um hino que não existe é recusada', async () => {
     const { deps } = preparar({ canticoExiste: false });
     const resposta = await receberSugestao(pedido({ ...valida, tipo: 'correcao', canticoId: 'nao-existe' }), deps);
     expect(resposta.status).toBe(422);
   });
 
-  it('correção guarda qual cântico está sendo corrigido', async () => {
+  it('correção guarda qual hino está sendo corrigido', async () => {
     const { deps, guardadas } = preparar();
-    await receberSugestao(pedido({ ...valida, tipo: 'correcao', canticoId: 'paz-no-caminho' }), deps);
-    expect(guardadas[0]).toMatchObject({ tipo: 'correcao', canticoId: 'paz-no-caminho' });
+    await receberSugestao(pedido({ ...valida, tipo: 'correcao', canticoId: 'hc-015' }), deps);
+    expect(guardadas[0]).toMatchObject({ tipo: 'correcao', canticoId: 'hc-015' });
   });
 });

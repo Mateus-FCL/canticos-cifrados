@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import { HINARIOS } from '../lib/hinarios';
 import { COMPASSOS, LIMITES, TONS } from '../lib/sugestao';
 ---
 
@@ -10,7 +11,7 @@ import { COMPASSOS, LIMITES, TONS } from '../lib/sugestao';
   <section class="tela-entrar" aria-labelledby="titulo-entrar" hidden>
     <a class="botao voltar-app" data-variante="secundario" href="/">← Voltar ao app</a>
     <h1 id="titulo-entrar">Painel do admin</h1>
-    <p class="explica">Aqui você aprova ou recusa as sugestões de cânticos e pode excluir cânticos do app.</p>
+    <p class="explica">Aqui você aprova ou recusa as sugestões de hinos e pode excluir hinos do app.</p>
     <form class="form-entrar" novalidate>
       <div class="campo">
         <label for="senha">Senha</label>
@@ -37,7 +38,7 @@ import { COMPASSOS, LIMITES, TONS } from '../lib/sugestao';
     </div>
     <p class="aviso-lista" role="status" aria-live="polite"></p>
     <section class="grupo" aria-labelledby="titulo-novos">
-      <h2 id="titulo-novos">Cânticos novos</h2>
+      <h2 id="titulo-novos">Hinos novos</h2>
       <ul class="lista lista-novos"></ul>
     </section>
     <section class="grupo" aria-labelledby="titulo-correcoes">
@@ -46,20 +47,20 @@ import { COMPASSOS, LIMITES, TONS } from '../lib/sugestao';
     </section>
     <button type="button" class="botao atualizar" data-variante="secundario">Atualizar a lista</button>
     <section class="grupo" aria-labelledby="titulo-do-app">
-      <h2 id="titulo-do-app">Cânticos do app</h2>
-      <p class="dica">Para tirar do app um cântico que não deve mais aparecer.</p>
-      <button type="button" class="botao abrir-canticos" data-variante="secundario">Ver cânticos do app</button>
+      <h2 id="titulo-do-app">Hinos do app</h2>
+      <p class="dica">Para tirar do app um hino que não deve mais aparecer.</p>
+      <button type="button" class="botao abrir-canticos" data-variante="secundario">Ver hinos do app</button>
     </section>
   </section>
 
-  <!-- 4. Cânticos que já estão no app (para excluir) -->
+  <!-- 4. Hinos que já estão no app (para excluir) -->
   <section class="tela-canticos" aria-labelledby="titulo-canticos" hidden>
     <button type="button" class="botao voltar-sugestoes" data-variante="secundario">← Sugestões</button>
-    <h1 id="titulo-canticos" tabindex="-1">Cânticos do app</h1>
-    <p class="dica">Toque na lixeira para excluir. O cântico some do app em uns 2 minutos.</p>
+    <h1 id="titulo-canticos" tabindex="-1">Hinos do app</h1>
+    <p class="dica">Toque na lixeira para excluir. O hino some do app em uns 2 minutos.</p>
     <div class="campo">
       <label for="filtro-canticos">Procurar</label>
-      <input id="filtro-canticos" class="campo-texto" type="search" autocomplete="off" placeholder="Nome ou número" />
+      <input id="filtro-canticos" class="campo-texto" type="search" autocomplete="off" placeholder="Ex.: HC 15 ou Conversão" />
     </div>
     <p class="aviso-canticos" role="status" aria-live="polite"></p>
     <ul class="lista lista-app"></ul>
@@ -102,11 +103,20 @@ import { COMPASSOS, LIMITES, TONS } from '../lib/sugestao';
       </div>
       <div class="lado-a-lado">
         <div class="campo">
+          <label for="a-hinario">Hinário</label>
+          <select id="a-hinario" class="campo-texto" aria-describedby="d-hinario e-hinario">
+            {HINARIOS.map((h) => <option value={h.id}>{h.sigla}</option>)}
+          </select>
+          <p id="d-hinario" class="dica dica-hinario">Na correção, o hino continua onde está.</p>
+          <p id="e-hinario" class="mensagem-erro"></p>
+        </div>
+        <div class="campo">
           <label for="a-numero">Número</label>
-          <input id="a-numero" class="campo-texto" type="number" inputmode="numeric" min="1" aria-describedby="d-numero e-numero" />
-          <p id="d-numero" class="dica">Em branco: sem número.</p>
+          <input id="a-numero" class="campo-texto" type="number" inputmode="numeric" min="1" aria-describedby="e-numero" />
           <p id="e-numero" class="mensagem-erro"></p>
         </div>
+      </div>
+      <div class="lado-a-lado">
         <div class="campo">
           <label for="a-bpm">BPM</label>
           <input id="a-bpm" class="campo-texto" type="number" inputmode="numeric" min="30" max="300" aria-describedby="e-bpm" />
@@ -117,6 +127,7 @@ import { COMPASSOS, LIMITES, TONS } from '../lib/sugestao';
         <div class="campo">
           <label for="a-tom">Tom</label>
           <select id="a-tom" class="campo-texto" aria-describedby="e-tom">
+            <option value="">Sem cifra</option>
             {TONS.map((t) => <option value={t}>{t}</option>)}
           </select>
           <p id="e-tom" class="mensagem-erro"></p>
@@ -124,6 +135,7 @@ import { COMPASSOS, LIMITES, TONS } from '../lib/sugestao';
         <div class="campo">
           <label for="a-compasso">Compasso</label>
           <select id="a-compasso" class="campo-texto" aria-describedby="e-compasso">
+            <option value="">Sem cifra</option>
             {COMPASSOS.map((c) => <option value={c}>{c}</option>)}
           </select>
           <p id="e-compasso" class="mensagem-erro"></p>
@@ -189,7 +201,10 @@ import { COMPASSOS, LIMITES, TONS } from '../lib/sugestao';
 <script>
   import { converterCifra } from '../lib/conversor';
   import { diferencaDeLinhas, houveMudanca } from '../lib/diferenca';
+  import { HINARIOS, IDS_HINARIOS as HINARIOS_IDS, idDoHino, rotuloDoHino, type IdHinario } from '../lib/hinarios';
   import { desenharCifra } from '../scripts/desenhar-cifra';
+
+  const HINARIOS_POR_ID = new Map<string, (typeof HINARIOS)[number]>(HINARIOS.map((h) => [h.id, h]));
 
   interface Resumo {
     id: string;
@@ -203,6 +218,8 @@ import { COMPASSOS, LIMITES, TONS } from '../lib/sugestao';
       tipo: 'novo' | 'correcao';
       criadaEm: string;
       dados: {
+        hinario?: string;
+        numero?: number;
         titulo: string;
         cifra: string;
         tom: string;
@@ -213,13 +230,14 @@ import { COMPASSOS, LIMITES, TONS } from '../lib/sugestao';
         observacao?: string;
       };
     };
-    numeroSugerido: number;
-    atual?: { sha: string; numero?: number; titulo: string; texto: string };
+    numerosLivres: Record<string, number>;
+    atual?: { sha: string; hinario: string; numero: number; titulo: string; texto: string };
     erro?: string;
   }
   interface CanticoDoApp {
     id: string;
-    numero?: number;
+    hinario: string;
+    numero: number;
     titulo: string;
   }
   interface Resposta {
@@ -301,7 +319,7 @@ import { COMPASSOS, LIMITES, TONS } from '../lib/sugestao';
         }),
       );
     };
-    preencher(q('.lista-novos'), sugestoes.filter((s) => s.tipo === 'novo'), 'Nenhum cântico novo esperando.');
+    preencher(q('.lista-novos'), sugestoes.filter((s) => s.tipo === 'novo'), 'Nenhum hino novo esperando.');
     preencher(q('.lista-correcoes'), sugestoes.filter((s) => s.tipo === 'correcao'), 'Nenhuma correção esperando.');
     const total = sugestoes.length;
     avisoLista.textContent = [
@@ -362,7 +380,11 @@ import { COMPASSOS, LIMITES, TONS } from '../lib/sugestao';
     aberta = detalhe;
     const { sugestao, atual } = detalhe;
     const d = sugestao.dados;
-    q('.tipo-detalhe').textContent = sugestao.tipo === 'novo' ? 'Cântico novo' : 'Correção';
+    const sigla = HINARIOS_POR_ID.get(d.hinario ?? '')?.sigla;
+    q('.tipo-detalhe').textContent =
+      sugestao.tipo === 'novo'
+        ? `Hino novo${sigla ? ` · ${sigla}${d.numero ? ` ${d.numero}` : ''}` : ''}`
+        : `Correção${atual ? ` · ${rotuloDoHino(idDoHino(atual.hinario as IdHinario, atual.numero)) ?? ''}` : ''}`;
     q('#titulo-detalhe').textContent = d.titulo;
 
     const quem = q<HTMLElement>('.quem');
@@ -384,7 +406,20 @@ import { COMPASSOS, LIMITES, TONS } from '../lib/sugestao';
     );
 
     campo('titulo').value = d.titulo;
-    campo('numero').value = String(sugestao.tipo === 'novo' ? detalhe.numeroSugerido : (atual?.numero ?? ''));
+    // Correção: hinário e número são os do hino corrigido e não mudam. Novo: o admin escolhe.
+    const hinario = q<HTMLSelectElement>('#a-hinario');
+    const corrigido = sugestao.tipo === 'correcao' && atual;
+    hinario.disabled = Boolean(corrigido);
+    campo('numero').disabled = Boolean(corrigido);
+    q<HTMLElement>('.dica-hinario').hidden = !corrigido;
+    if (corrigido) {
+      hinario.value = atual.hinario;
+      campo('numero').value = String(atual.numero);
+    } else {
+      hinario.value = d.hinario ?? HINARIOS_IDS[0];
+      // O número que a pessoa mandou; sem ele, o próximo livre do hinário (o servidor avisa se repetir).
+      campo('numero').value = String(d.numero ?? detalhe.numerosLivres[hinario.value] ?? '');
+    }
     campo('bpm').value = d.bpm ? String(d.bpm) : '';
     escolher(q('#a-tom'), d.tom);
     escolher(q('#a-compasso'), d.compasso);
@@ -407,6 +442,12 @@ import { COMPASSOS, LIMITES, TONS } from '../lib/sugestao';
 
   const numeroDoCampo = (id: string) => (campo(id).value.trim() === '' ? null : Number(campo(id).value));
 
+  // Hino novo: trocar de hinário sugere o próximo número livre daquele hinário.
+  q<HTMLSelectElement>('#a-hinario').addEventListener('change', (evento) => {
+    const escolhido = (evento.currentTarget as HTMLSelectElement).value;
+    if (aberta) campo('numero').value = String(aberta.numerosLivres[escolhido] ?? '');
+  });
+
   q('.form-aprovar').addEventListener('submit', async (evento) => {
     evento.preventDefault();
     if (!aberta) return;
@@ -416,6 +457,7 @@ import { COMPASSOS, LIMITES, TONS } from '../lib/sugestao';
     const { status, corpo } = await api(`/sugestoes/${encodeURIComponent(aberta.sugestao.id)}/aprovar`, {
       metodo: 'POST',
       corpo: {
+        hinario: q<HTMLSelectElement>('#a-hinario').value,
         titulo: campo('titulo').value,
         numero: numeroDoCampo('numero'),
         bpm: numeroDoCampo('bpm'),
@@ -426,11 +468,11 @@ import { COMPASSOS, LIMITES, TONS } from '../lib/sugestao';
       },
     });
     botao.disabled = false;
-    for (const nome of ['titulo', 'numero', 'bpm', 'tom', 'compasso', 'cifra']) {
+    for (const nome of ['hinario', 'titulo', 'numero', 'bpm', 'tom', 'compasso', 'cifra']) {
       q(`#e-${nome}`).textContent = corpo.erros?.[nome] ?? '';
     }
     if (status === 200) {
-      await abrirLista('Aprovado! O cântico aparece no app em uns 2 minutos.');
+      await abrirLista('Aprovado! O hino aparece no app em uns 2 minutos.');
       return;
     }
     avisoDetalhe.textContent = corpo.erros
@@ -445,7 +487,7 @@ import { COMPASSOS, LIMITES, TONS } from '../lib/sugestao';
     else avisoDetalhe.textContent = corpo.erro ?? 'Não foi possível recusar agora.';
   });
 
-  // ---- Cânticos do app (excluir)
+  // ---- Hinos do app (excluir)
   const listaApp = q<HTMLUListElement>('.lista-app');
   const filtro = q<HTMLInputElement>('#filtro-canticos');
   const avisoCanticos = q<HTMLElement>('.aviso-canticos');
@@ -460,19 +502,19 @@ import { COMPASSOS, LIMITES, TONS } from '../lib/sugestao';
   function desenharCanticos() {
     const busca = semAcento(filtro.value.trim());
     const visiveis = doApp.filter(
-      (c) => !excluidos.has(c.id) && (busca === '' || semAcento(`${c.numero ?? ''} ${c.titulo}`).includes(busca)),
+      (c) => !excluidos.has(c.id) && (busca === '' || semAcento(`${rotuloDoHino(c.id) ?? ''} ${c.numero} ${c.titulo}`).includes(busca)),
     );
     if (visiveis.length === 0) {
       const li = document.createElement('li');
       li.className = 'vazio';
-      li.textContent = busca ? 'Nenhum cântico com esse nome ou número.' : 'Nenhum cântico no app.';
+      li.textContent = busca ? 'Nenhum hino com esse nome ou número.' : 'Nenhum hino no app.';
       listaApp.replaceChildren(li);
       return;
     }
     listaApp.replaceChildren(
       ...visiveis.map((c) => {
         const li = q<HTMLTemplateElement>('.modelo-cantico').content.firstElementChild!.cloneNode(true) as HTMLLIElement;
-        li.querySelector('.numero-app')!.textContent = c.numero === undefined ? '' : `${c.numero} · `;
+        li.querySelector('.numero-app')!.textContent = `${rotuloDoHino(c.id) ?? c.numero} · `;
         li.querySelector('.titulo-app')!.textContent = c.titulo;
         li.querySelector('.rotulo-excluir')!.textContent = `Excluir ${c.titulo}`;
         li.querySelector('button')!.addEventListener('click', () => {
@@ -488,7 +530,7 @@ import { COMPASSOS, LIMITES, TONS } from '../lib/sugestao';
   async function abrirCanticos() {
     const { status, corpo } = await api('/canticos');
     if (status !== 200) {
-      avisoLista.textContent = corpo.erro ?? 'Não foi possível abrir os cânticos do app.';
+      avisoLista.textContent = corpo.erro ?? 'Não foi possível abrir os hinos do app.';
       return;
     }
     doApp = corpo.canticos ?? [];

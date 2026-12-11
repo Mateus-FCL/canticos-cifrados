@@ -1,0 +1,31 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 225
+titulo: Voz de Ternura
+pessoas:
+  - John Hart Stockton (1813-1877)
+  - William Hunter (1811-1877)
+versoes:
+  - chordpro: |-
+      A terna voz do Salvador,
+      a todos nos convida,
+      Chamando-nos por Seu amor,
+      querendo dar-nos vida.
+
+      {c: Coro}
+      Quer no presente ou no porvir,
+      nunca na terra ou céu de luz;
+      Mais doce nota se há de ouvir
+      que o nome de Jesus.
+
+      O cálix cheio de amargor,
+      Jesus tem esgotado,
+      Afim de dar ao pecador
+      perdão do seu pecado.
+
+      Por esta grande Salvação,
+      dê graças todo crente.
+      É digna de celebração
+      agora e eternamente.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

@@ -1,0 +1,67 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 232
+titulo: Os Bem Aventurados
+versoes:
+  - chordpro: |-
+      Bem-aventurados são
+      Os de limpo coração,
+      Que não buscam as riquezas para si;
+      A tranqüilidade e paz,
+      Que desfrutam, oh, jamais,
+      Poderão discriminadas ser por mim!
+
+      {soc: Coro}
+      Oh, Cantemos aleluia!
+      Jubilosos, com poder!
+      Bem Alegres, com fervor,
+      Demos a Jesus louvor,
+      E mais gozo vamos dEle receber!
+      {eoc}
+
+      Grande dita e mui, favor
+      Me concede meu Senhor,
+      Pelo sangue que por mim verteu na cruz;
+      Tornará também meu ser,
+      Cheio de veraz prazer,
+      Se viver e caminhar na Sua Luz!
+
+      {soc: Coro}
+      Oh, Cantemos aleluia!
+      Jubilosos, com poder!
+      Bem Alegres, com fervor,
+      Demos a Jesus louvor,
+      E mais gozo vamos dEle receber!
+      {eoc}
+
+      Ao Senhor obedecer,
+      DEle mesmo me encher,
+      Para mim isto é o verdadeiro céu;
+      E por Seu imenso amor,
+      Para o pobre pecador,
+      Quero aqui, louvá-Lo, e além do véu!
+
+      {soc: Coro}
+      Oh, Cantemos aleluia!
+      Jubilosos, com poder!
+      Bem Alegres, com fervor,
+      Demos a Jesus louvor,
+      E mais gozo vamos dEle receber!
+      {eoc}
+
+      Quão perfeita, é minha paz!
+      Não anelo nada mais,
+      Quero sempre aqui fazer o Seu querer;
+      Tenho o amado Salvador,
+      E possuo Seu amor;
+      Gozarei eternamente mui prazer!
+
+      {soc: Coro}
+      Oh, Cantemos aleluia!
+      Jubilosos, com poder!
+      Bem Alegres, com fervor,
+      Demos a Jesus louvor,
+      E mais gozo vamos dEle receber!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

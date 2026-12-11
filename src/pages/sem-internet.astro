@@ -1,14 +1,13 @@
 ---
-import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 
 // O service worker mostra esta tela no lugar de uma página que nunca foi aberta no aparelho.
-// O endereço continua o da página pedida; com ele, a tela descobre o nome do cântico.
-const titulos = (await getCollection('canticos')).map((c) => ({ id: c.id, titulo: c.data.titulo }));
+// O endereço continua o da página pedida; com ele, a tela descobre o nome do hino
+// em /indice-canticos.json (guardado no aparelho junto com o app).
 ---
 
 <Base titulo="Sem internet" avisoSemInternet={false}>
-  <p class="aviso">Sem internet. Os cânticos que você já abriu continuam disponíveis.</p>
+  <p class="aviso">Sem internet. Os hinos que você já abriu continuam disponíveis.</p>
 
   <h1>Sem internet</h1>
 
@@ -19,29 +18,39 @@ const titulos = (await getCollection('canticos')).map((c) => ({ id: c.id, titulo
 
   <div class="botoes">
     <button type="button" class="botao tentar" data-variante="primario" hidden>Tentar de novo</button>
-    <a class="botao" data-variante="secundario" href="/">Voltar à lista</a>
+    <a class="botao" data-variante="secundario" href="/">Voltar aos hinários</a>
   </div>
-
-  <template class="titulos">
-    {titulos.map((c) => <span data-id={c.id}>{c.titulo}</span>)}
-  </template>
 </Base>
 
 <script>
   import { idDaUrl } from '../lib/busca';
+  import { rotuloDoHino } from '../lib/hinarios';
+
+  interface ItemIndice {
+    id: string;
+    titulo: string;
+  }
+
+  /** Nome do hino desta página ("HC 15 · Título"), se for a página de um hino. */
+  const nomeDoHino = async (id: string): Promise<string | undefined> => {
+    try {
+      const resposta = await fetch('/indice-canticos.json');
+      if (!resposta.ok) return undefined;
+      const indice = (await resposta.json()) as ItemIndice[];
+      const titulo = indice.find((item) => item.id === id)?.titulo;
+      return titulo && `${rotuloDoHino(id) ?? ''} · ${titulo}`;
+    } catch {
+      return undefined; // sem a cópia do índice: fica o texto geral
+    }
+  };
 
   const id = idDaUrl(location.pathname);
-  const titulo = id
-    ? document
-        .querySelector<HTMLTemplateElement>('.titulos')
-        ?.content.querySelector(`[data-id="${CSS.escape(id)}"]`)?.textContent
-    : undefined;
-
-  if (titulo) {
-    document.querySelector('h1')!.textContent = titulo;
-    document.querySelector('.motivo')!.textContent = 'Este cântico ainda não foi aberto neste aparelho.';
+  const nome = id ? await nomeDoHino(id) : undefined;
+  if (nome) {
+    document.querySelector('h1')!.textContent = nome;
+    document.querySelector('.motivo')!.textContent = 'Este hino ainda não foi aberto neste aparelho.';
     document.querySelector('.dica')!.textContent = 'Conecte-se à internet para abri-lo.';
-    document.title = `${titulo} · Cânticos`;
+    document.title = `${nome} · Cânticos`;
   }
 
   const tentar = document.querySelector<HTMLButtonElement>('.tentar')!;

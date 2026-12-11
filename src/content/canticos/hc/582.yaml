@@ -1,0 +1,47 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 582
+titulo: A Barca da Vida
+versoes:
+  - chordpro: |-
+      Eu tenho de andar neste mundo
+      Qual barca vogando no mar,
+      Mas sei o segredo profundo
+      De nele jamais naufragar:
+
+      {soc: Coro}
+      Cristo é o Piloto para me guiar,
+      Da vida a barca, até no Céu chegar.
+      {eoc}
+
+      A luz que ao Céu me dirige,
+      A Santa Palavra de Deus,
+      Desvios e faltas corrige,
+      Mostrando o caminho dos céus.
+
+      {soc: Coro}
+      Cristo é o Piloto para me guiar,
+      Da vida a barca, até no Céu chegar.
+      {eoc}
+
+      O mar tormentoso da vida
+      Rugindo, me busca perder,
+      Mas sempre por Cristo mantida,
+      Minh’alma bonança há de ter.
+
+      {soc: Coro}
+      Cristo é o Piloto para me guiar,
+      Da vida a barca, até no Céu chegar.
+      {eoc}
+
+      Assim eu não temo perigo:
+      Não vou naufragar neste mar.
+      Se Cristo Jesus vai comigo,
+      No céu, sim, eu hei de entrar.
+
+      {soc: Coro}
+      Cristo é o Piloto para me guiar,
+      Da vida a barca, até no Céu chegar.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

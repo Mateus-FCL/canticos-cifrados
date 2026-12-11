@@ -1,0 +1,37 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+hinario: cc
+numero: 347
+titulo: O Coração em Paz
+pessoas:
+  - Ackley (1872-1958)
+versoes:
+  - chordpro: |-
+      Vindo sombras escuras no caminhos teus,
+      Oh não te desanimes cante um hino a Deus!
+      Cada nuvem escura um arco íris traz,
+      Quando em teu coração reinar perfeita paz,
+      Se teu coração estiver em paz
+      Bem contente e alegre sempre te acharás,
+      Se teu coração estiver em paz!
+      Verás que um arco íris, cada nuvem traz!
+      Se o viver é de lutas, cheio de amargor,
+      Mostra afeto aos aflitos, age em seu favor.
+      E de tudo o que sofres tu te esquecerás,
+      Fruirás gozo e calma se tiveres paz.
+      Se teu coração estiver em paz
+      Bem contente e alegre sempre te acharás,
+      Se teu coração estiver em paz!
+      Verás que um arco íris, cada nuvem traz!
+      Vem após negra noite aurora matinal,
+      Fica o céu mais brilhante após o temporal
+      A esperança não percas tudo vencerás,
+      Fugirão as tristezas se tiveres paz.
+      Se teu coração estiver em paz
+      Bem contente e alegre sempre te acharás,
+      Se teu coração estiver em paz!
+      Verás que um arco íris, cada nuvem traz!
+      Lizzie De Armond (estribilho)
+      Bentley DF.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

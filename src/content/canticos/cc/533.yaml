@@ -1,0 +1,22 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 533
+titulo: Pequenos Guerreiros
+versoes:
+  - chordpro: |-
+      Eia, guerreirinhos, por Jesus lutai;
+      Confiando nele, ide, batalha!
+      Cristo comandando, vos protegerá,
+      E vitória certa sempre vos dará.
+
+      Eia guerreirinhos, luz, pois, difundi;
+      Sim, a espada santa sem temor brandi;
+      Firmes nas fileiras, cheios de fervor,
+      Ide proclamando as novas do Senhor.
+
+      Eia, guerreirinhos, com intrepidez,
+      Avançando, firmes, todos de uma vez,
+      Pois tereis vitória como galardão;
+      Sede lutadores de alta distinção.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

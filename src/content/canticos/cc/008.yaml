@@ -1,0 +1,17 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 8
+titulo: A Deus Supremo
+pessoas:
+  - Louis M.Gottschalk (1829-1869)
+  - Thomas Ken (1637-1711)
+versoes:
+  - chordpro: |-
+      A Deus supremo Benfeitor;
+      Vós anjos e homens dai louvor,
+      A Deus o Filho a Deus o Pai,
+      A Deus Espírito, glória dai!
+
+      (2 vezes)
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

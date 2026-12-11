@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 209
+titulo: A Voz do Bom Pastor
+versoes:
+  - chordpro: |-
+      Escuta a voz do bom Pastor
+      Em esplendorosa solidão,
+      Chama ao cordeiro que em temor
+      Vaga na densa escuridão.
+
+      {soc: Coro}
+      Hoje vem a Jesus,
+      Ao bondoso Salvador,
+      Receber Sua luz.
+      Vem a Cristo, o bom Pastor.
+      {eoc}
+
+      Quem ajudar quer a Jesus,
+      Os pecadores procurar,
+      Vá espalhar a Sua luz,
+      O Evangelho proclamar.
+
+      {soc: Coro}
+      Hoje vem a Jesus,
+      Ao bondoso Salvador,
+      Receber Sua luz.
+      Vem a Cristo, o bom Pastor.
+      {eoc}
+
+      Triste deserto o mundo é,
+      Cercado de perigos mil;
+      Vem, chama Cristo, vem com fé,
+      Vem para dentro do redil.
+
+      {soc: Coro}
+      Hoje vem a Jesus,
+      Ao bondoso Salvador,
+      Receber Sua luz.
+      Vem a Cristo, o bom Pastor.
+      {eoc}
+
+      Escuta hoje, o bom Pastor,
+      Vem no aprisco te abrigar,
+      Foge do lobo enganador,
+      Pois ele quer te devorar.
+
+      {soc: Coro}
+      Hoje vem a Jesus,
+      Ao bondoso Salvador,
+      Receber Sua luz.
+      Vem a Cristo, o bom Pastor.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

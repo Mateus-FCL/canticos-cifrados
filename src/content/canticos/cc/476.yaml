@@ -1,0 +1,31 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 476
+titulo: Brilho Celeste
+pessoas:
+  - G.H.Cook
+  - H.T.Zelley (1859-1942)
+versoes:
+  - chordpro: |-
+      Peregrinando vou pelos montes,
+      E pelos vales sempre na Luz!
+      Cristo promete nunca deixar-me,
+      Eis me convosco, disse Jesus.
+
+      CORO:
+      Brilho celeste, brilho celeste,
+      Enche a minha alma, a glória dos céus!
+      Com aleluias sigo cantando,
+      Canto louvores, indo prá os céus!
+
+      Sombras à roda nuvens em cima,
+      O Salvador não hão de ocultar!
+      Ele é a Luz que nunca se apaga,
+      Junto a seu lado sempre hei de andar.
+
+      Vão me guiando raios benditos,
+      Que me conduzem para a mansão!
+      Mais e mais perto, o Mestre seguindo,
+      Canto os louvores da Salvação.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

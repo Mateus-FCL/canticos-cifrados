@@ -1,0 +1,30 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 381
+titulo: Amor Fraternal
+pessoas:
+  - Sarah P. Kalley (1825-1907)
+  - George J.Webb (1803-1887)
+versoes:
+  - chordpro: |-
+      Jesus pastor amado, contempla-nos aqui.
+      Concede que sejamos, um corpo só em Ti.
+      Contendas e malícias, que longe de nós vão
+      Nenhum desgosto impeça a nossa comunhão!
+
+      Pois sendo resgatados por um só Salvador,
+      Devemos ser unidos por um mais forte amor;
+      Olhar com simpatia os erros de um irmão
+      E todos ajudá-lo com branda compaixão.
+
+      Jesus suave e meigo ensina nos a amar
+      E como Tu sejamos, também no perdoar!
+      Ah quanto carecemos de auxílio do Senhor,
+      Unidos, supliquemos, a Deus por esse amor.
+
+      Se tua igreja toda andar em santa união;
+      Então será bendito o nome de cristão.
+      Assim o pediste, em nós se cumprirá,
+      E todo o mundo inteiro a Ti conhecerá.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

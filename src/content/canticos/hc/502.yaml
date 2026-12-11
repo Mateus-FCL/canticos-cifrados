@@ -1,0 +1,27 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 502
+titulo: Ó Pastor Bendito
+versoes:
+  - chordpro: |-
+      Ó Pastor bendito, escuta
+      De Teus filhos a oração,
+      Cordeirinhos que, na luta,
+      Dão a Ti seu coração.
+
+      Cristo Rei, meu soberano,
+      Faze que ao repousar
+      Te contemple em brando sono,
+      E Te busque ao despertar.
+
+      Graças mil, Pastor amado,
+      Hoje Teus cordeiros dão,
+      Pois Tuas mãos, oh! nos têm dado
+      Que vestir e nosso pão.
+
+      Pequeninos, Te buscamos,
+      Esta noite em oração,
+      Reverentes esperamos,
+      De manhã ua nova unção. Amém.
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

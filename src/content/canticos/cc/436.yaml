@@ -1,0 +1,35 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 436
+titulo: Dai-nos Luz
+pessoas:
+  - Charles H.Gabriel (1856-1932)
+versoes:
+  - chordpro: |-
+      Uma voz ressoa de geral clamor:
+      Dai-nos Luz, dai-nos Luz!
+      Os milhões em trevas cheios de pavor,
+      Pedem Luz, pedem Luz.
+
+      {c: Coro}
+      Dai-nos Luz a mui gloriosa Luz,
+      De perdão, de paz e amor;
+      Dai-nos Luz, a tão preciosa Luz,
+      De Jesus o Salvador.
+
+      Ansiamos vida, paz consolação,
+      Dai-nos Luz, dai-nos Luz!
+      Se é por Cristo só que Deus nos dá perdão,
+      Dai-nos Luz, dai-nos Luz.
+
+      Sim por toda a parte deve reluzir
+      Essa Luz de Jesus!
+      Que ilumina a estrada que hemos de seguir,
+      Dai-nos Luz, dai-nos Luz.
+
+      Eia pois ó crentes, todo o mundo enchei,
+      Dessa Luz de Jesus!
+      Aos milhões perdidos sem tardar valei,
+      Com a Luz, de Jesus.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

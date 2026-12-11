@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 569
+titulo: Morri na cruz por Ti
+versoes:
+  - chordpro: |-
+      “Morri na cruz por ti:
+      Morri pra te livrar!
+      Meu sangue, ali, verti,
+      E posso te salvar.”
+
+      {soc: Coro}
+      “Morri! morri na cruz por ti:
+      - Que fazes tu por mim?
+      Morri! morri na cruz por ti:
+      - Que fazes tu por mim?”
+      {eoc}
+
+      “Vivi assim por ti,
+      Em dor, em dissabor,
+      E tudo fiz aqui
+      Pra ser teu Salvador.”
+
+      {soc: Coro}
+      “Morri! morri na cruz por ti:
+      - Que fazes tu por mim?
+      Morri! morri na cruz por ti:
+      - Que fazes tu por mim?”
+      {eoc}
+
+      "Sofri na cruz por ti, -
+      A fim de te salvar.
+      A vida consegui,
+      Que tu irás gozar.”
+
+      {soc: Coro}
+      “Morri! morri na cruz por ti:
+      - Que fazes tu por mim?
+      Morri! morri na cruz por ti:
+      - Que fazes tu por mim?”
+      {eoc}
+
+      Eu trouxe a salvação,
+      Dos altos céus louvor.
+      É certo meu perdão,
+      É grande o meu amor!”
+
+      {soc: Coro}
+      “Morri! morri na cruz por ti:
+      - Que fazes tu por mim?
+      Morri! morri na cruz por ti:
+      - Que fazes tu por mim?”
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

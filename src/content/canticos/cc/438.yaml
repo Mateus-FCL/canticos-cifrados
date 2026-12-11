@@ -1,0 +1,31 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 438
+titulo: Disse Jesus
+pessoas:
+  - Horation R.Palmer (1834-1907)
+  - Manuel A.de Souza (1886-1962)
+versoes:
+  - chordpro: |-
+      Disse Jesus: "Ide por todo o mundo e pregai o Eterno Dom"
+      Da salvação que com amor profundo dá o Deus gracioso e bom.
+      Tendo na cruz a afirmação do amor, proclamai o dom do Redentor
+      Oh! conquistai almas perdidas buscai, o pecador enfermo quase moribundo
+
+      {c: Coro}
+      Vamos irmãos levar essa Luz ao mundo inteiro,
+      Vamos irmãos contar que esse Dom é verdadeiro!
+      Vamos irmãos pregar mui confiados no Cordeiro,
+      Que na cruz já fez a nossa redenção!
+
+      Todos unidos neste grande intento proclamemos salvação!
+      Sem recuar, sempre mostrando alento, sim cumpramos a missão.
+      Que o Salvador, Cristo Jesus nos deu, Ele está também no posto Seu.
+      Diz-nos o Rei: Sempre convosco estarei, vamos irmãos por Cristo neste pensamento
+
+      Firmes levemos a mensagem santa do evangelho de Jesus!
+      Esta mensagem divinal que encanta e que o pecador conduz.
+      Cheia de bençãos do glorioso Deus, que descobre os escolhidos Seus.
+      Cheios de amor, traz-nos do céu o fragor da compaixão de Deus e dá-nos graça tanta!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

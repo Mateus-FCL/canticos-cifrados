@@ -1,0 +1,28 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+hinario: cc
+numero: 191
+titulo: Eis a Nova
+pessoas:
+  - Manuel A.de Souza (1886-1962)
+versoes:
+  - chordpro: |-
+      Oh que mensagem cheia da compaixão de Deus,
+      A do evangelho santo, que nos conduz aos céus!
+      Eis a Nova: Quem em Jesus confia,
+      DEle há de ter verdadira luz, vida perdão e alegria!
+      Incomparável graça, cheia de santo amor,
+      Que ao pecador perdido, trouxe o bom Salvador!
+      Eis a Nova: Quem em Jesus confia,
+      DEle há de ter verdadira luz, vida perdão e alegria!
+      Pois o pecado avilta, enche de escuridão,
+      A alma rebelde e errada, sob sua maldição!
+      Eis a Nova: Quem em Jesus confia,
+      DEle há de ter verdadira luz, vida perdão e alegria!
+      Temos na cruz de Cristo, benção e salvação,
+      Porta da vida aberta, única redenção!
+      Eis a Nova: Quem em Jesus confia,
+      DEle há de ter verdadira luz, vida perdão e alegria!
+      J.S.Fearis
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

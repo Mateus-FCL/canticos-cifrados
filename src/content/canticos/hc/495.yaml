@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 495
+titulo: Cristo à Porta Está
+versoes:
+  - chordpro: |-
+      Jesus Cristo á porta está;
+      Bate sempre para entrar;
+      Se ouvires abre já;
+      Abre o coração.
+
+      {soc: Coro}
+      Abre o coração!
+      Abre o coração!
+      Jesus quer te libertar;
+      Abre o coração!
+      {eoc}
+
+      Jesus bate ainda lá
+      E, se não abrires já,
+      Ele triste voltará;
+      Abre o coração!
+
+      {soc: Coro}
+      Abre o coração!
+      Abre o coração!
+      Jesus quer te libertar;
+      Abre o coração!
+      {eoc}
+
+      Jesus bate, abre já,
+      Abre, sim, ó pecador!
+      O juízo à porta está;
+      Abre o coração!
+
+      {soc: Coro}
+      Abre o coração!
+      Abre o coração!
+      Jesus quer te libertar;
+      Abre o coração!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

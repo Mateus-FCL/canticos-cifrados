@@ -1,0 +1,28 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 27
+titulo: Natal
+pessoas:
+  - Charles Wesley (1707-1788)
+  - Felix Mendelssohn Bartholdy (1809-1847)
+versoes:
+  - chordpro: |-
+      Eis os anjos a harmonia, cantam glória ao novo Rei;
+      Paz aos homens e alegria, paz com Deus e suave lei!
+      Ouçam povos exultantes, ergam salmos triunfantes;
+      Aclamando o seu Senhor,
+      Nasce Cristo o Redentor!
+
+      Toda a terra e altos céus
+      Cantem glória ao Homem Deus!
+
+      Cante o povo resgatado: Glória ao Príncipe da paz,
+      Deus em Cristo revelado, vida e luz ao mundo traz.
+      Nasce prá que renasçamos, vive para que vivamos,
+      Rei, Profeta e Salvador,
+      Louvem todos ao Senhor!
+
+      Toda a terra e altos céus
+      Cantem glória ao Homem Deus!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

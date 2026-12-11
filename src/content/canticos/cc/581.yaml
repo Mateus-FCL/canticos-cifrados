@@ -1,0 +1,29 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 581
+titulo: A Única Esperança
+pessoas:
+  - Bill H.Ichter (1925- ?)
+  - Mario B.França (1909- ? )
+versoes:
+  - chordpro: |-
+      Do Amapá ao Rio Grande, do Recife a Cuiabá
+      Grita a angústia que se expande, a verdade onde estará?
+      Em São Paulo no Acre ou Minas, em Brasília ou Salvador,
+      Proclamemos as divinas Boas Novas do Senhor!
+
+      {c: Coro}
+      Cristo é a única esperança, neste mundo tão hostil,;
+      Para a santa liderança, do Evangelho no Brasil!
+
+      Nossa pátria amada e imensa, nosso povo humilde e bom
+      Tem por meta a recompensa do celeste e eterno Dom;
+      Do oriente ao ocidente e do norte ao sul feliz,
+      Cada qual se torne um crente, para bênçâo do país!
+
+      Na campanha brasileira para evangelização
+      Seja a fé nosa bandeira, nossa espada a Salvação;
+      E por lema da porfia que garante o céu além:
+      "Trabalhar enquanto é dia, pois a noite perto vem!"
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

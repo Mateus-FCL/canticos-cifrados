@@ -1,0 +1,36 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 403
+titulo: Eu Alegre Vou
+pessoas:
+  - Winfield S.Weeden (1847-1908)
+  - Judson W.V.Venter (1855-1939)
+versoes:
+  - chordpro: |-
+      Perdido andei na escuridão,
+      mas Cristo me encontrou,
+      E com a luz do Seu amor
+      as trevas dissipou.
+
+      {c: Coro}
+      Eu alegre vou na Sua luz,
+      pois Jesus agora me conduz;
+      Desde que me achou, da morte me livrou.
+      Ando sempre alegre Cristo me salvou!
+
+      No caso de se escurecer
+      de nuvens todo o céu,
+      Jesus bendito Salvador,
+      é luz que rasga o véu.
+
+      Andando estou na luz de Deus,
+      que doce comunhão,
+      Prossigo sempre com vigor,
+      deixando o mundo vão.
+
+      Lá face a face então
+      verei Jesus o Salvador,
+      O qual a Sua vida deu,
+      por mim vil pecador.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

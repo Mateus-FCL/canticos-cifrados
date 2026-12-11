@@ -1,0 +1,35 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 37
+titulo: Amor Glorioso
+pessoas:
+  - Adoniram Judson Gordon (1836-1895)
+  - W.Spencer Walton (1850-1906)
+versoes:
+  - chordpro: |-
+      Buscou-me com ternura Jesus o bom Pastor;
+      Achou-me na miséria Salvou-me com amor
+      No céu cantaram de alegria os anjos, sim em harmonia
+
+      {c: Coro}
+      Oh! que amor glorioso! Preço tão grandioso,
+      Que Jesus por mim na cruz pagou;
+      Inaudita graça me mostrou!
+
+      Ferido abandonado, Jesus me socorreu;
+      E segredou-me achei-te; De agora em diante és meu.
+      Tão meiga voz jamais ouvi; prazer maior jamais senti.
+
+      Jesus mostrou-me as chagas que em meu lugar sofreu,
+      Coroa mas de espinhos, a cruz que padeceu
+      Que poderia em mim achar, pra tais afrontas suportar?
+
+      Minha alma embevecida, Seu rosto a contemplar,
+      Recorda as muitas bênçãos do Seu amor sem par
+      Louvor e glória e adoração tributa-Lhe meu coração!
+
+      Enquanto as horas passam, eu tenho gôzo e paz
+      E aguardo o meu bom Mestre, que tão feliz me faz;
+      Jesus a mim virá buscar e então prá sempre irei gozar.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

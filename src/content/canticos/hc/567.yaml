@@ -1,0 +1,12 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 567
+titulo: Sou Feliz
+versoes:
+  - chordpro: |-
+      Sou feliz, feliz, feliz no meu viver!
+      Sou feliz, pois tenho um grande Salvador.
+      Desde quando me salvou com o seu poder,
+      Vivo alegre, mui feliz no seu amor.
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

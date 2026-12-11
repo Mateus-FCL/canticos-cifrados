@@ -1,0 +1,31 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 252
+titulo: A Porta Franca
+pessoas:
+  - Silas Jones Vail (1818-1884)
+  - Lydia Baxter (1809-1874)
+versoes:
+  - chordpro: |-
+      Franqueada a porta a nós está,
+      Da perenal morada;
+      E Cristo nos concederá a triunfal entrada;
+
+      Oh! quanto amor Jesus sentiu, pois Ele a porta já me abriu!
+      A mim, a mim, a porta já me abriu.
+
+      Se queres pecador entrar,
+      A porta está aberta;
+      Ali no céu terás lugar, que Cristo a ti oferta;
+
+      Oh! quanto amor Jesus sentiu, pois Ele a porta já me abriu!
+      A mim, a mim, a porta já me abriu.
+
+      Oh! vinde pecadores já,
+      Sim vinde sem demora;
+      O tempo próprio passará, oh vinde entrar agora;
+
+      Oh! quanto amor Jesus sentiu, pois Ele a porta já me abriu!
+      A mim, a mim, a porta já me abriu.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

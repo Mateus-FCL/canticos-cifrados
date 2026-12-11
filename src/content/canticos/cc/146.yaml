@@ -1,0 +1,17 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 146
+titulo: Alegria Verdadeira
+versoes:
+  - chordpro: |-
+      Sei agora o que me alegra,
+      Sei agora o que me alegra,
+      Sei agora o que me alegra,
+      Confiando no Senhor!
+
+      É Jesus o que me alegra,
+      É Jesus o que me alegra,
+      É Jesus o que me alegra,
+      Confiando no Senhor!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

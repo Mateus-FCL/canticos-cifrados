@@ -1,0 +1,27 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 143
+titulo: A Ceia do Senhor
+versoes:
+  - chordpro: |-
+      Será possível esquecer
+      O teu amor, Senhor?
+      A tua graça em conceder
+      Perdão ao pecador?
+
+      Será possível esquecer
+      O teu sofrer, Senhor?
+      A vida que vieste ter,
+      Vivida em tanta dor?
+
+      Será possível esquecer
+      A grande salvação
+      Que Tu vieste nos trazer,
+      Que muda o coração?
+
+      Nós vamos hoje celebrar,
+      Em santa comunhão,
+      O teu sofrer, o teu penar,
+      Sim, nossa redenção.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

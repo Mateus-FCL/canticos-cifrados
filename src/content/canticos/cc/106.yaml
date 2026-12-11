@@ -1,0 +1,33 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 106
+titulo: O Desejado
+versoes:
+  - chordpro: |-
+      Vem, ó Cristo desejado!
+      Vem depressa, Redentor!
+      Salve o dia esplendoroso
+      Do regresso teu, Senhor!
+
+      {c: Coro}
+      Vem, esperança deste mundo!
+      Vem o milênio inaugurar!
+      Vem teus remidos despertar do sono!
+      Oh, vem teu reino confirmar!
+
+      Vem, ó Cristo desejado!
+      Vem o mundo libertar
+      Dessas dores em que geme!
+      Teu poder vem demonstrar!
+
+      Vem ó Cristo desejado!
+      Vem o mundo dominar,
+      Dispensando amor, justiça!
+      Vem teu reino dilatar!
+
+      Vem, ó Cristo desejado,
+      Tua glória revelar!
+      Vem, Senhor Jesus, nos ares
+      Para nos arrebatar!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

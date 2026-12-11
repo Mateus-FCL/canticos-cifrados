@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 30
+titulo: Não Sou Meu
+versoes:
+  - chordpro: |-
+      Não sou meu! Por Cristo salvo,
+      Que por mim morreu na cruz,
+      Eu confesso alegremente,
+      Que pertenço ao bom Jesus.
+
+      {soc: Coro}
+      Não sou meu! Oh! Não sou meu!
+      Bom Jesus, sou todo Teu!
+      Hoje mesmo e para sempre,
+      Bom Jesus, sou todo Teu!
+      {eoc}
+
+      Não sou meu! Por Ele remido,
+      Quando o sangue derramou;
+      Na Sua graça confiando,
+      Que minh’alma resgatou.
+
+      {soc: Coro}
+      Não sou meu! Oh! Não sou meu!
+      Bom Jesus, sou todo Teu!
+      Hoje mesmo e para sempre,
+      Bom Jesus, sou todo Teu!
+      {eoc}
+
+      Jamais meu! A Ti confio
+      Tudo quanto chamo meu;
+      Tudo nas Tuas mãos entrego;
+      Meu Senhor, sou todo Teu!
+
+      {soc: Coro}
+      Não sou meu! Oh! Não sou meu!
+      Bom Jesus, sou todo Teu!
+      Hoje mesmo e para sempre,
+      Bom Jesus, sou todo Teu!
+      {eoc}
+
+      Jamais meu! Ó santifica
+      Tudo quanto sou, Senhor!
+      Da vaidade e da soberba,
+      Vem livrar-me, Salvador.
+
+      {soc: Coro}
+      Não sou meu! Oh! Não sou meu!
+      Bom Jesus, sou todo Teu!
+      Hoje mesmo e para sempre,
+      Bom Jesus, sou todo Teu!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

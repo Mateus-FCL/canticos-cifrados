@@ -1,0 +1,67 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 11
+titulo: Ó Cristão, Eia Avante
+versoes:
+  - chordpro: |-
+      Ó Cristãos, eia avante, eia avante!
+      Por Jesus e Sua Igreja a lutar;
+      Co'a Palavra, essa espada flamante,
+      Vamos, vamos, irmãos, pelejar.
+
+      {soc: Coro}
+      Ó Cristão, sempre avante na lida!
+      O Evangelho com fé a pregar;
+      Ao trabalho o Senhor nos convida,
+      Vamos, pois, com Jesus pelejar.
+      {eoc}
+
+      Ó cristãos, eia avante, eia avante!
+      Boa nova aos perdidos levar;
+      Por cidades e vilas adiante,
+      Salvação vamos nós proclamar.
+
+      {soc: Coro}
+      Ó Cristão, sempre avante na lida!
+      O Evangelho com fé a pregar;
+      Ao trabalho o Senhor nos convida,
+      Vamos, pois, com Jesus pelejar.
+      {eoc}
+
+      Ó Cristãos, eia avante, eia avante!
+      Pois a aurora já vemos raiar,
+      Desse dia em que Cristo, triunfante.
+      Neste mundo há de sempre reinar.
+
+      {soc: Coro}
+      Ó Cristão, sempre avante na lida!
+      O Evangelho com fé a pregar;
+      Ao trabalho o Senhor nos convida,
+      Vamos, pois, com Jesus pelejar.
+      {eoc}
+
+      Ó cristãos, eia avante, eia avante!
+      Vexilários da fé vamos ser;
+      E a vanguarda do exército brilhante
+      Que gloriosa vitória há de ter!
+
+      {soc: Coro}
+      Ó Cristão, sempre avante na lida!
+      O Evangelho com fé a pregar;
+      Ao trabalho o Senhor nos convida,
+      Vamos, pois, com Jesus pelejar.
+      {eoc}
+
+      Ó cristãos, eia avante, eia avante!
+      Com coragem, sem nada temer;
+      Com Jesus, divinal comandante,
+      Nós havemos, irmãos, de vencer.
+
+      {soc: Coro}
+      Ó Cristão, sempre avante na lida!
+      O Evangelho com fé a pregar;
+      Ao trabalho o Senhor nos convida,
+      Vamos, pois, com Jesus pelejar.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

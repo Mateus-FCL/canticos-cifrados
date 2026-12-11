@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 75
+titulo: Em Jesus Tens a Palma da Vitória
+versoes:
+  - chordpro: |-
+      Tentado, não cedas, ceder é pecar,
+      Melhor e mais nobre, será triunfar,
+      Coragem, ó crente, domina o teu mal.
+      Deus pode livrar-te de queda fatal.
+
+      {soc: Coro}
+      Em Jesus tens a palma
+      Da vitória, minh’alma;
+      E também doce calma
+      Pelo sangue da cruz!
+      {eoc}
+
+      Evita o pecado, procura agradar
+      A Deus, a quem deves no corpo exaltar;
+      Não manches teus lábios com impura voz;
+      Defende tua alma do vicio atroz.
+
+      {soc: Coro}
+      Em Jesus tens a palma
+      Da vitória, minh’alma;
+      E também doce calma
+      Pelo sangue da cruz!
+      {eoc}
+
+      Sê manso e benigno, qual morto até.
+      Na rocha eterna, firma tua fé;
+      Veraz é teu dito: de Deus é teu ser?
+      T'espera a coroa, tu podes vencer.
+
+      {soc: Coro}
+      Em Jesus tens a palma
+      Da vitória, minh’alma;
+      E também doce calma
+      Pelo sangue da cruz!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

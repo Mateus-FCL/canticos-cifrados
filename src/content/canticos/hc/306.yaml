@@ -1,0 +1,44 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 306
+titulo: A Palavra de Deus é um Tesouro
+versoes:
+  - chordpro: |-
+      A Palavra de Deus é para mim
+      Um tesouro sem igual em valor!
+      Fala do amor de Deus, do amor que não tem fim;
+      Mais precioso do que ouro é este amor!
+
+      {soc: Coro}
+      A Palavra de Deus é doce, mais que o mel,
+      O que a toma pela fé há de ser fiel,
+      Porque Deus nos concedeu o Emanuel,
+      Rocha viva donde mana leite e mel.
+      {eoc}
+
+      Luz que guia pela senda da paz,
+      E alumia os que em trevas estão;
+      Lâmpada que nos faz ver os ardis de Satanás,
+      E que brilha mesmo na escuridão.
+
+      {soc: Coro}
+      A Palavra de Deus é doce, mais que o mel,
+      O que a toma pela fé há de ser fiel,
+      Porque Deus nos concedeu o Emanuel,
+      Rocha viva donde mana leite e mel.
+      {eoc}
+
+      É um farol que sempre resplandeceu.
+      E que mostra o porto da salvação;
+      Quem na arca já entrou
+      e do mundo se esqueceu,
+      Chegará por certo à eternal mansão.
+
+      {soc: Coro}
+      A Palavra de Deus é doce, mais que o mel,
+      O que a toma pela fé há de ser fiel,
+      Porque Deus nos concedeu o Emanuel,
+      Rocha viva donde mana leite e mel.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

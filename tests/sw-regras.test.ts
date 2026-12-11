@@ -23,8 +23,14 @@ describe('como cada pedido é atendido', () => {
     expect(estrategia(url('/_astro/index.BbX1.css'), false, ORIGEM)).toBe('fixo');
   });
 
-  it('índice da busca, ícones e manifesto: entrega a cópia e atualiza por trás', () => {
-    for (const caminho of ['/pagefind/pagefind.js', '/icones/icone-192.png', '/favicon.svg', '/manifest.webmanifest']) {
+  it('índice da busca, ícones, manifesto e lista de hinos: entrega a cópia e atualiza por trás', () => {
+    for (const caminho of [
+      '/pagefind/pagefind.js',
+      '/icones/icone-192.png',
+      '/favicon.svg',
+      '/manifest.webmanifest',
+      '/indice-canticos.json',
+    ]) {
       expect(estrategia(url(caminho), false, ORIGEM), caminho).toBe('atualizar');
     }
   });

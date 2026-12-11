@@ -1,0 +1,21 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 63
+titulo: Jesus o Senhor
+versoes:
+  - chordpro: |-
+      Jesus, santo nome do Cristo de Deus,
+      por Deus posto acima de todos os céus!
+      Jesus, o bendito e divino Senhor,
+      Jesus o bondoso, fiel Redentor!
+      Fiel Redentor, fiel Redentor,
+      Jesus, o bondoso, fiel Redentor!
+
+      Jesus Nazareno, sem honras aqui,
+      Jesus, Deus excelso, com glórias ali,
+      Jesus, que saudamos, real Salvador,
+      Jesus, que aclamamos, do mundo o Senhor!
+      Do mundo o Senhor, do mundo o Senhor,
+      Jesus, que aclamamos, do mundo o Senhor!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

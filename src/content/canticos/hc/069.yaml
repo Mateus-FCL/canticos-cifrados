@@ -1,0 +1,47 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 69
+titulo: Jesus Quebrou os Meus Grilhões
+versoes:
+  - chordpro: |-
+      Jesus quebrou os meus grilhões,
+      Com sangue me comprou;
+      A minha alma, de prisões,
+      Eterna resgatou.
+
+      {soc: Coro}
+      Aleluia! Cristo salva o perdido pecador!
+      Aleluia! Cristo salva o perdido com amor!
+      {eoc}
+
+      É minha paz, e proteção,
+      Meu bom Consolador;
+      Auxílio certo na aflição,
+      Remédio para a dor,
+
+      {soc: Coro}
+      Aleluia! Cristo salva o perdido pecador!
+      Aleluia! Cristo salva o perdido com amor!
+      {eoc}
+
+      Nenhum perigo temerei,
+      Estando em Jesus;
+      As dores não mais sofrerei;
+      Jesus é minha luz.
+
+      {soc: Coro}
+      Aleluia! Cristo salva o perdido pecador!
+      Aleluia! Cristo salva o perdido com amor!
+      {eoc}
+
+      Jesus, Teu nome louvarei,
+      Com todo o coração;
+      Alegre ao mundo anunciarei
+      Tão grande salvação.
+
+      {soc: Coro}
+      Aleluia! Cristo salva o perdido pecador!
+      Aleluia! Cristo salva o perdido com amor!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

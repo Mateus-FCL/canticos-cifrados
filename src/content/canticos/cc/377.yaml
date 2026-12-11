@@ -1,0 +1,27 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 377
+titulo: Não Sei Porque
+pessoas:
+  - James McGranahan (1840-1907)
+  - Daniel Webster Whittle (1840-1901)
+versoes:
+  - chordpro: |-
+      Não sei porque de Deus o amor, A mim se revelou;
+      Porque razão o Salvador, prá Si me resgatou.
+
+      CORO:
+      Mas eu sei em quem tenho crido,
+      E estou bem certo que é poderoso;
+      Prá guardar o meu tesouro, até o dia final!
+
+      Ignoro como o Espírito, Convence-nos do mal;
+      Revela Cristo Verbo Seu, Consolador real.
+
+      Não sei o que de mal ou bem, É destinado a mim;
+      Se maus ou áureos dias vem, até da vida o fim.
+
+      E quando vem Jesus não sei, Se breve ou tarde vem;
+      Mas sei que meu Senhor virá, na glória que Ele tem.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

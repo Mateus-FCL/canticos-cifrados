@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 374
+titulo: Vida Abundante
+versoes:
+  - chordpro: |-
+      Nós queremos ter vida abundante.
+      De pureza e de santidade,
+      Para amarmos a Deus em verdade,
+      Pela graça que Ele nos deu.
+
+      {soc: Coro}
+      Vem nos dar Tua vida abundante,
+      Nosso amado e divino Senhor;
+      Tua vida de gozo exultante,
+      Abundante no Consolador.
+      {eoc}
+
+      Nós queremos ter vida abundante
+      De amor, que o Pai nos tem dado
+      Em Jesus, o Seu Filho amado,
+      Cuja vida por nós derramou.
+
+      {soc: Coro}
+      Vem nos dar Tua vida abundante,
+      Nosso amado e divino Senhor;
+      Tua vida de gozo exultante,
+      Abundante no Consolador.
+      {eoc}
+
+      Nós queremos ter vida abundante
+      De Jesus, a veraz fortaleza,
+      Que nos dá do perdão a certeza.
+      E nos encha de consolação.
+
+      {soc: Coro}
+      Vem nos dar Tua vida abundante,
+      Nosso amado e divino Senhor;
+      Tua vida de gozo exultante,
+      Abundante no Consolador.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

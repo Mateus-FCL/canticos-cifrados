@@ -1,0 +1,28 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 68
+titulo: Bem-aventurados
+versoes:
+  - chordpro: |-
+      Glória seja dada a Cristo,
+      Filho eterno do bom Deus!
+      Pois remiu-nos pela graça
+      e nos fez herdeiros seus.
+
+      {c: Coro}
+      Salvos pela fé em Cristo,
+      salvos, sim, no sangue seu;
+      tendo nele segurança,
+      caminhemos para o céu.
+
+      Já se foi o tempo triste
+      em que procuramos luz!
+      Eis que longe de nós fica;
+      Cristo agora nos conduz.
+
+      Sim, guardados nós por Ele,
+      viveremos em amor;
+      Bem-aventurados somos;
+      entoemos-lhe louvor.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

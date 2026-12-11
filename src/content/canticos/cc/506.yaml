@@ -1,0 +1,28 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+hinario: cc
+numero: 506
+titulo: Junto ao Trono
+pessoas:
+  - George C.Stebbins (1846-1945)
+  - Elizabeth Mills (1825-1 ?)
+versoes:
+  - chordpro: |-
+      Junto ao trono de Deus preparado, tens cristão um lugar dado a ti;
+      Há prazeres, há gozo exaltado, há delícias profusas ali;
+      Sim ali, sim ali, de Seus anjos fiéis rodeado,
+      E cercado de glória e de luz, junto a Deus já te espera Jesus.
+      Não nos podem da terra os encantos, dar idéia do gozo dali;
+      Se no mundo os prazeres são tantos, são prazeres que cessam aqui;
+      Mas ali, mas ali, as venturas eternas concorrem,
+      Na existência perpétua da luz, pra tornar-te feliz com Jesus.
+      Conservemos em nossa lembrança, as riquezas do lindo país;
+      E guardemos conosco a esperança, de uma vida melhor, mais feliz;
+      Pois dali, pois dali, uma voz verdadeira não cansa,
+      De chamar-nos ao Reino da Luz, é a voz divinal de Jesus.
+      Se quizermos gozar da ventura, que no belo país haverá;
+      E somente pedir de alma pura, que Jesus Sua graça nos dá;
+      Pois ali, pois ali, todo cheio de amor de ternura,
+      Desse a mor demonstrado na cruz, nos escuta e recebe Jesus.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

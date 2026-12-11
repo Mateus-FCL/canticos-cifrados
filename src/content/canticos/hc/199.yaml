@@ -1,0 +1,22 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 199
+titulo: A Ceia do Senhor
+versoes:
+  - chordpro: |-
+      Senhor, reunidos aqui
+      A fim da Tua morte lembrar;
+      Partindo este pão nos lembramos de Ti,
+      Até que nos venhas buscar.
+
+      O cálice que vamos beber,
+      É símbolo do sangue Teu,
+      Do qual nunca devemos nos esquecer;
+      Por ele nós temos o céu.
+
+      Faz-nos sempre dignos, Senhor,
+      Da Tua divinal comunhão;
+      Do Teu corpo e sangue purificador
+      Que nos dá veraz salvação.
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

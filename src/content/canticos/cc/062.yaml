@@ -1,0 +1,26 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 62
+titulo: Nome Precioso
+pessoas:
+  - William Howard Doane (1832-1915)
+  - Lydia Baxter (1809-1874)
+versoes:
+  - chordpro: |-
+      Leva tu contigo o nome de Jesus o Salvador
+      Este nome dá consôlo seja no lugar que for.
+
+      {c: Coro}
+      Nome bom doce a fé a esperança do porvir
+      Nome bom doce a fé a esperança do porvir
+
+      Este nome leva sempre para bem te defender
+      Ele é arma ao teu alcance quando o mal te aparecer.
+
+      Oh! que nome tão precioso gôzo traz ao coração
+      Sendo por Jesus aceito tu terás o seu perdão
+
+      Nome santo e venerável! É Jesus o amado teu
+      Rei dos reis Senhor eterno tu O aclamarás no céu.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

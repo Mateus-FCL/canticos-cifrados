@@ -1,0 +1,25 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 523
+titulo: Cordeirinhos
+versoes:
+  - chordpro: |-
+      Amigo dos meninos,
+      Benigno Salvador,
+      Conosco sê presente,
+      Ó meigo e bom Pastor!
+      Conduz os cordeirinhos
+      Com grande compaixão;
+      A graça excelsa dá-nos
+      De um reto coração.
+
+      Teus santos mandamentos
+      Ensina-nos a amar,
+      E tudo que te ofenda,
+      De pronto a desprezar;
+      Em todos os estudos,
+      Que temos hoje aqui,
+      Sejamos instruídos,
+      Ó grande Deus, por ti!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

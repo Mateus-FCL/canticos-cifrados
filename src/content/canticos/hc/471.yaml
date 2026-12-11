@@ -1,0 +1,64 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 471
+titulo: Avançai Fiéis
+versoes:
+  - chordpro: |-
+      Avançai, fiéis soldados,
+      Contra as hostes infernais;
+      Ouve-se de guerra, brados,
+      Homens de Gideão sejais;
+      Deste mundo, a ilusão,
+      O terror da própria morte
+      Não nos turba o coração;
+      Torna Deus, o fraco - forte.
+
+      {soc: Coro}
+      Pelo sangue do Cordeiro
+      Nós vamos, sim, triunfar,
+      O Senhor, ao vencedor vai coroar;
+      Hei de vencer
+      Com Jesus, o verdadeiro,
+      Hei de vencer,
+      Pelo Seu poder.
+      {eoc}
+
+      Avançai, fiéis soldados,
+      A seguir o pavilhão;
+      Ei-lo na frente arvorado
+      Por Jesus, nosso Capitão;
+      Escutemos o clamor
+      Dos que foram abatidos;
+      Vamos, logo sem temor,
+      Em socorro dos feridos.
+
+      {soc: Coro}
+      Pelo sangue do Cordeiro
+      Nós vamos, sim, triunfar,
+      O Senhor, ao vencedor vai coroar;
+      Hei de vencer
+      Com Jesus, o verdadeiro,
+      Hei de vencer,
+      Pelo Seu poder.
+      {eoc}
+
+      Avançai, fiéis soldados,
+      Sempre fortes, a lutar,
+      E os povos escravizados,
+      Ide avante, a libertar,
+      Manda Cristo avançar
+      A vanguarda dos remidos;
+      Galardão hão de alcançar
+      Os que forem destemidos!
+
+      {soc: Coro}
+      Pelo sangue do Cordeiro
+      Nós vamos, sim, triunfar,
+      O Senhor, ao vencedor vai coroar;
+      Hei de vencer
+      Com Jesus, o verdadeiro,
+      Hei de vencer,
+      Pelo Seu poder.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

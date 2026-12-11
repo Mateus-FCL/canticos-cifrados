@@ -3,6 +3,7 @@ import type { GetStaticPaths } from 'astro';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import { lerChordpro } from '../../lib/chordpro';
+import { rotuloDoHino } from '../../lib/hinarios';
 import { palavrasDaLinha, soAcordes } from '../../lib/palavras';
 import { batidasDaLinha, rotuloAndamento, temposPorCompasso } from '../../lib/rolagem';
 import { rotuloBotaoTom } from '../../lib/rotulos';
@@ -18,20 +19,22 @@ interface Props {
 }
 
 const { cantico } = Astro.props;
-const { numero, titulo, versoes } = cantico.data;
+const { hinario, numero, titulo, versoes } = cantico.data;
 // Por enquanto mostra a primeira versão; escolher entre versões fica para depois.
 const versao = versoes[0];
 const secoes = versao ? lerChordpro(versao.chordpro) : [];
 // Mapa de batidas da autorolagem: quanto tempo cada linha dura (ver lib/rolagem).
 const tempos = temposPorCompasso(versao?.compasso ?? '4/4');
-const tituloCompleto = numero === undefined ? titulo : `${numero} · ${titulo}`;
+const tituloCompleto = `${rotuloDoHino(cantico.id) ?? numero} · ${titulo}`;
+// Hino só com a letra (ainda sem cifra): sem troca de tom e sem "Letra e cifra / Só letra".
+const temAcordes = secoes.some((s) => s.linhas.some((l) => l.segmentos.some((seg) => seg.acorde && !seg.naoAcorde)));
 ---
 
 <Base titulo={titulo}>
-  <a class="botao voltar" data-variante="secundario" href="/">← Voltar</a>
+  <a class="botao voltar" data-variante="secundario" href={`/hinarios/${hinario}/`}>← Voltar</a>
 
   <h1>{tituloCompleto}</h1>
-  {versao && <p class="andamento">{rotuloAndamento(versao.compasso, versao.bpm)}</p>}
+  {versao?.compasso && <p class="andamento">{rotuloAndamento(versao.compasso, versao.bpm)}</p>}
 
   <!-- Tom e tamanho precisam de JavaScript; sem ele, os botões não aparecem. -->
   <div class="acoes">
@@ -57,18 +60,27 @@ const tituloCompleto = numero === undefined ? titulo : `${numero} · ${titulo}`;
     class="cifra desenho-cifra"
     data-modo="cifra"
     data-id={cantico.id}
-    data-tom={versao?.tom}
+    data-tom={temAcordes ? versao?.tom : undefined}
     data-bpm={versao?.bpm}
+    data-tem-acordes={temAcordes ? '' : undefined}
     data-pagefind-body
     data-titulo={titulo}
     data-numero={numero}
+    data-hinario={hinario}
+    data-pagefind-filter="hinario[data-hinario]"
     data-pagefind-meta="titulo[data-titulo], numero[data-numero]"
   >
     {
       secoes.map((secao) => (
         <section class:list={['secao', { refrao: secao.refrao }]}>
           {secao.titulo && <h2 class="titulo-secao" data-pagefind-ignore>{secao.titulo}</h2>}
-          {secao.linhas.map((linha) => (
+          {secao.linhas.map((linha) =>
+            !temAcordes ? (
+              // Só a letra: uma linha de texto simples (sem a fileira de acordes vazia em cada palavra).
+              <p class="linha" data-batidas={batidasDaLinha(linha, tempos)}>
+                {linha.segmentos.map((s) => s.texto).join('')}
+              </p>
+            ) : (
             <p
               class="linha"
               data-so-acordes={soAcordes(linha) ? '' : undefined}
@@ -93,7 +105,8 @@ const tituloCompleto = numero === undefined ? titulo : `${numero} · ${titulo}`;
                 </>
               ))}
             </p>
-          ))}
+            ),
+          )}
         </section>
       ))
     }
@@ -222,7 +235,7 @@ const tituloCompleto = numero === undefined ? titulo : `${numero} · ${titulo}`;
   </div>
 
   <!-- Só aparece quando o cântico foi aberto por uma setlist. -->
-  <nav slot="rodape" class="nav-setlist" aria-label="Cânticos da setlist" hidden>
+  <nav slot="rodape" class="nav-setlist" aria-label="Hinos da setlist" hidden>
     <p class="nav-posicao"></p>
     <a class="botao nav-anterior" data-variante="secundario" hidden>← Anterior</a>
     <a class="botao nav-proximo" data-variante="primario" hidden>Próximo →</a>
@@ -233,7 +246,7 @@ const tituloCompleto = numero === undefined ? titulo : `${numero} · ${titulo}`;
   <dialog class="aviso-bpm" aria-labelledby="titulo-aviso-bpm" aria-describedby="texto-aviso-bpm">
     <h2 id="titulo-aviso-bpm">Andamento não informado</h2>
     <p id="texto-aviso-bpm">
-      Este cântico ainda não tem o BPM. A rolagem vai usar 100 BPM, que pode não ser o ritmo da música. Use
+      Este hino ainda não tem o BPM. A rolagem vai usar 100 BPM, que pode não ser o ritmo da música. Use
       “Devagar” e “Rápido” para ajustar.
     </p>
     <button type="button" class="botao entendi-bpm" data-variante="primario">Entendi</button>
@@ -277,7 +290,7 @@ const tituloCompleto = numero === undefined ? titulo : `${numero} · ${titulo}`;
     for (const b of botoes) b.setAttribute('aria-pressed', String(b.dataset['modo'] === modo));
   };
 
-  if (grupo && cifra) {
+  if (grupo && cifra && cifra.dataset['temAcordes'] !== undefined) {
     grupo.hidden = false;
     let salvo: string | null = null;
     try {

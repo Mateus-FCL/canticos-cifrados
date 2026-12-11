@@ -1,0 +1,26 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 384
+titulo: A Voz de Jesus
+pessoas:
+  - C.Austin Miles (1868-1946)
+  - Manuel A.Souza (1886-1962)
+versoes:
+  - chordpro: |-
+      Que doce voz tem meu Senhor,
+      Voz de amor tão terna e graciosa
+      Que enche o coração, da consolação, Que só o crente goza.
+
+      {c: Coro}
+      Qual maior prazer que Lhe ouvir dizer:
+      Vem meu filho vem escutar;
+      O que Eu fiz por ti tudo o que sofri,
+      Na cruz prá te resgatar?
+
+      Chamou me não só uma vez, Tantas té que eu triste, humilhado;
+      Pude a voz ouvir, pude então sair, Das garras do pecado.
+
+      Jesus me não deixa sofrer, Sua voz me ensina o caminho;
+      De vencer o mal, com firmeza tal, Que nunca estou sozinho.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

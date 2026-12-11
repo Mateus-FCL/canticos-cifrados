@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 305
+titulo: Campeões da luz
+versoes:
+  - chordpro: |-
+      Soldados somos de Jesus
+      E campeões do bem, da luz;
+      Nos exércitos de Deus,
+      Batalhamos pelos céus,
+      Cantando, vamos combater.
+      O vil pecado e seu poder;
+      A batalha ganha está;
+      A vitória Deus nos dá.
+
+      {soc: Coro}
+      Breve vamos terminar a batalha aqui,
+      E p ‘ra sempre descansar com Jesus ali;
+      Todos os que são fiéis ao bom Capitão,
+      Hão de receber lauréis como galardão.
+      {eoc}
+
+      Levai o escudo, sim, da fé,
+      Pois a peleja dura é,
+      Mas promessa temos nós
+      De jamais lutarmos sós.
+      - As flechas do mal não temer,
+      Mas combater até vencer,
+      Olham os campeões p’ros céus,
+      A vitória vem de Deus.
+
+      {soc: Coro}
+      Breve vamos terminar a batalha aqui,
+      E p ‘ra sempre descansar com Jesus ali;
+      Todos os que são fiéis ao bom Capitão,
+      Hão de receber lauréis como galardão.
+      {eoc}
+
+      Se alguém cansado se encontrar,
+      Sem forças para pelejar,
+      O Senhor quer te ajudar
+      A vitória alcançar;
+      O mal vencendo avançai,
+      E hinos a Jesus cantai,
+      E da salvação falai;
+      Almas ao Senhor levai.
+
+      {soc: Coro}
+      Breve vamos terminar a batalha aqui,
+      E p ‘ra sempre descansar com Jesus ali;
+      Todos os que são fiéis ao bom Capitão,
+      Hão de receber lauréis como galardão.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

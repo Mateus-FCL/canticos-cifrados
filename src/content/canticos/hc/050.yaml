@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 50
+titulo: Sempre Fiéis
+versoes:
+  - chordpro: |-
+      Sempre fiéis, sim, a Ti, nós seremos,
+      Por Tua graça, ó Cristo, Senhor!
+      Sempre fiéis, sim, por Ti lutaremos.
+      Sob Teu pendão, ó Jesus, Salvador!
+
+      {soc: Coro}
+      Sempre fiéis, irmãos! Irmãos sejamos.
+      Sempre fiéis a Cristo Jesus.
+      Que até à morte, por nós prosseguiu,
+      E libertou-nos, morrendo na cruz!
+      {eoc}
+
+      Por Ti viver, ó bendito Cordeiro,
+      Quem não deseja - se Te conhecer?
+      Quem, que se diga cristão verdadeiro,
+      Pronto não 'steja, por Ti a sofrer?
+
+      {soc: Coro}
+      Sempre fiéis, irmãos! Irmãos sejamos.
+      Sempre fiéis a Cristo Jesus.
+      Que até à morte, por nós prosseguiu,
+      E libertou-nos, morrendo na cruz!
+      {eoc}
+
+      Mas, Salvador, quão fraquinhos nós somos,
+      Como podemos deixar de cair,
+      Se por Ti mesmo guardados não formos?
+      Quem, té à morte, Te pode seguir?
+
+      {soc: Coro}
+      Sempre fiéis, irmãos! Irmãos sejamos.
+      Sempre fiéis a Cristo Jesus.
+      Que até à morte, por nós prosseguiu,
+      E libertou-nos, morrendo na cruz!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

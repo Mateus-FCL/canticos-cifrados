@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 154
+titulo: Doce Nome de Jesus
+versoes:
+  - chordpro: |-
+      Oh! doce nome de Jesus!
+      Que belo é a Ti cantar,
+      Co'a alma cheia proclamar
+      O nome bom de Jesus!
+
+      {soc: Coro}
+      Jesus, ó meu doce Rei!
+      Jesus, verdadeiro Deus!
+      Jesus, sempre louvarei
+      De coração, Teu nome.
+      {eoc}
+
+      Adoro o nome de Jesus;
+      Jamais me falta Seu amor,
+      E põe, à parte, minha dor,
+      O nome bom de Jesus.
+
+      {soc: Coro}
+      Jesus, ó meu doce Rei!
+      Jesus, verdadeiro Deus!
+      Jesus, sempre louvarei
+      De coração, Teu nome.
+      {eoc}
+
+      Tão puro o nome de Jesus!
+      Que meu pesar pôde tirar.
+      A grata paz também me dá
+      O nome bom de Jesus.
+
+      {soc: Coro}
+      Jesus, ó meu doce Rei!
+      Jesus, verdadeiro Deus!
+      Jesus, sempre louvarei
+      De coração, Teu nome.
+      {eoc}
+
+      No doce nome de Jesus,
+      A minha alma salva está,
+      E nEle tu te salvarás;
+      No nome bom de Jesus.
+
+      {soc: Coro}
+      Jesus, ó meu doce Rei!
+      Jesus, verdadeiro Deus!
+      Jesus, sempre louvarei
+      De coração, Teu nome.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

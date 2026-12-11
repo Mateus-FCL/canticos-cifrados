@@ -1,0 +1,52 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 431
+titulo: Cristo Chama o Pecador
+versoes:
+  - chordpro: |-
+      Cristo chama, chama, chama com muito amor,
+      “Hoje vem a Mim, pecador!”
+      A Cristo dá teu coração,
+      Manchado já por mal atroz;
+      Vem, hoje, vem! Bela ocasião!
+      Não queres vir a esta voz?
+
+      {soc: Coro}
+      Aceitarás ao Salvador?
+      É teu Senhor, e benfeitor;
+      Te chama já, vem sem tardar,
+      Aceitarás o Salvador?
+      Aceitarás o Salvador?
+      {eoc}
+
+      Cristo chama, chama, chama com muito amor;
+      “Hoje vem a Mim, pecador!’
+      A t’esperar está Jesus,
+      Pois quer te dar amor sem par;
+      Não tardes mais, vem para luz,
+      Não ouves tu Jesus chamar?
+
+      {soc: Coro}
+      Aceitarás ao Salvador?
+      É teu Senhor, e benfeitor;
+      Te chama já, vem sem tardar,
+      Aceitarás o Salvador?
+      Aceitarás o Salvador?
+      {eoc}
+
+      Cristo chama, chama, chama com muito amor;
+      “Hoje vem a Mim, pecador!”
+      Oh! Amanhã? Não viverás...
+      E por lavar... teu coração?
+      Tempo feliz tu perderás
+      E não terás mais salvação.
+
+      {soc: Coro}
+      Aceitarás ao Salvador?
+      É teu Senhor, e benfeitor;
+      Te chama já, vem sem tardar,
+      Aceitarás o Salvador?
+      Aceitarás o Salvador?
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

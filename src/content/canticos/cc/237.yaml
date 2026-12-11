@@ -1,0 +1,34 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 237
+titulo: Tão Perto
+pessoas:
+  - Robert Lowry (1826-1899)
+  - Fanny J.Crosby (1820-1915)
+versoes:
+  - chordpro: |-
+      Tão perto do reino mas sem salvação,
+      Tão perto porém sem Jesus, sem perdão!
+      Deixai os pecados e o vosso temor
+      Chegai-vos agora a Jesus, Salvador!
+
+      Oh! vinde a Jesus, chegai-vos,
+      Chegai-vos ao bom Salvador
+
+      Tão perto que ouvis os remidos cantar,
+      Da graça de Cristo que os veio salvar!
+      E ainda quereis no pecado viver,
+      Enquanto o perdão Deus vos quer conceder?
+
+      Oh! vinde a Jesus, chegai-vos,
+      Chegai-vos ao bom Salvador
+
+      Morrer sem ser salvo, sem paz, sem Jesus,
+      Perdidos pra sempre em tormentos, sem Luz!
+      Oh! considerai ao convite atendei
+      E sem mais demora a Jesus vos rendei!
+
+      Oh! vinde a Jesus, chegai-vos,
+      Chegai-vos ao bom Salvador
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

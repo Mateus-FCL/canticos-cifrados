@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 362
+titulo: "O Espírito Diz: Vem!"
+versoes:
+  - chordpro: |-
+      O Espírito e a Noiva dizem:
+      "Vem beber da água da vida”;
+      Que voz de amor do Salvador,
+      A uma alma perdida!
+
+      {soc: Coro}
+      O Espírito diz: Vem! A Noiva diz: Vem!
+      E toma de graça da água dá vida.
+      O Espírito diz: Vem! A Noiva diz: Vem!
+      E toma de graça da água da vida.
+      {eoc}
+
+      E o que escuta diga: Vem!
+      E fale da paz obtida,
+      Pois recebeu e já bebeu
+      Da água que lhe deu vida.
+
+      {soc: Coro}
+      O Espírito diz: Vem! A Noiva diz: Vem!
+      E toma de graça da água dá vida.
+      O Espírito diz: Vem! A Noiva diz: Vem!
+      E toma de graça da água da vida.
+      {eoc}
+
+      Ó pecador sedento, vem!
+      A fonte das águas puras!
+      Vem te saciar, vem sem tardar,
+      Ó infeliz criatura!
+
+      {soc: Coro}
+      O Espírito diz: Vem! A Noiva diz: Vem!
+      E toma de graça da água dá vida.
+      O Espírito diz: Vem! A Noiva diz: Vem!
+      E toma de graça da água da vida.
+      {eoc}
+
+      Se tu quiseres, hoje: Vem!
+      A Cristo, alma sequiosa;
+      Tu beberás, te fartarás
+      Da água maravilhosa!
+
+      {soc: Coro}
+      O Espírito diz: Vem! A Noiva diz: Vem!
+      E toma de graça da água dá vida.
+      O Espírito diz: Vem! A Noiva diz: Vem!
+      E toma de graça da água da vida.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

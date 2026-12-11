@@ -1,0 +1,23 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+hinario: cc
+numero: 101
+titulo: Ressurgiu
+pessoas:
+  - Charles Wesley (1707-1788)
+versoes:
+  - chordpro: |-
+      Cristo já ressuscitou, aleluia;
+      Sobre a morte triunfou, aleluia,
+      Tudo consumado está, aleluia;
+      Salvação de graça dá, aleluia!
+      Uma vez na cruz sofreu, aleluia
+      Uma vez por nós morreu, aleluia
+      Mas agora vivo está, aleluia,
+      E prá sempre reinará, aleluia!
+      Gratos hinos entoai, aleluia.
+      A Jesus, o grande Rei, aleluia.
+      Pois a morte quis baixar, aleluia,
+      Pecadores prá salvar, aleluia!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

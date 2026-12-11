@@ -1,0 +1,24 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+hinario: cc
+numero: 322
+titulo: Cristo Valerá
+pessoas:
+  - Robert Harkness (1877- ?)
+  - Ada ruth Havershon (1867-1927)
+versoes:
+  - chordpro: |-
+      Oscilando minha fé Cristo valerá.
+      Perseguido sem mercê, Ele valerá
+      Ele valerá, Ele valerá
+      Seu amor por mim não muda, Sim me valerá!
+      Crente inútil eu serei se não me valer.
+      Nem serviço prestarei, sem o Seu poder.
+      Ele valerá, Ele valerá
+      Seu amor por mim não muda, Sim me valerá!
+      Com Seu sangue me comprou, não me deixará.
+      Vida Eterna me outorgou, sim me valerá.
+      Ele valerá, Ele valerá
+      Seu amor por mim não muda, Sim me valerá!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

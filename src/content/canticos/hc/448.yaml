@@ -1,0 +1,29 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 448
+titulo: Crentes, Avançai
+versoes:
+  - chordpro: |-
+      Crentes, avançai,
+      Firmes pelejai
+      Contra o vício, contra o mal!
+      Quem quer triunfar,
+      Cristo agradar,
+      Vem à luta divinal,
+      Nosso guia é Jesus,
+      Ele sempre nos conduz;
+      A vitória nos dará,
+      Cristo sempre vencerá.
+
+      O celeste lar
+      Vamos alcançar,
+      Se lutarmos com valor;
+      Para o céu marchai,
+      Sempre avante andai
+      Dando glória ao Redentor.
+      O Seu sangue que verteu.
+      Salvação a todos deu;
+      Quem crê nEle gozará,
+      Vida eterna fruirá!
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

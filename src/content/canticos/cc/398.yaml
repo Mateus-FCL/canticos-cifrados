@@ -1,0 +1,34 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 398
+titulo: Sou Feliz
+pessoas:
+  - Phillip Paul Bliss (1838-1876)
+  - Horation Gates Spafford (1828-1888)
+versoes:
+  - chordpro: |-
+      Se paz a mais doce me deres gozar,
+      se dor a mais forte sofrer;
+      Ó seja o que for Tu me fazes saber,
+      Que feliz com Jesus sempre sou!
+
+      {c: Coro}
+      Sou feliz, com Jesus,
+      sou feliz com Jesus meu Senhor!
+
+      Embora me assalte o cruel satanás,
+      e ataque com vis tentações;
+      Ó certo eu estou apesar de de aflições,
+      Que feliz eu serei com Jesus!
+
+      Meus triste pecado por meu Salvador,
+      foi pago de um modo cabal;
+      Valeu me o Senhor, oh mercê sem igual,
+      Sou feliz graças dou a Jesus!
+
+      A vinda eu anseio do meu Salvador,
+      em breve virá me levar;
+      Ao céu onde vou para sempre morar,
+      Com remidos na luz do Senhor!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

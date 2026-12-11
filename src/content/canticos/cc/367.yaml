@@ -1,0 +1,31 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+hinario: cc
+numero: 367
+titulo: Firme na Rocha
+pessoas:
+  - William James Kirkpatrick (1838-1921)
+  - Priscilla Jane Owens (1829-1899)
+versoes:
+  - chordpro: |-
+      Que alicerce tendes prá construir? uma casa firme prá resistir;
+      Grande tempestade que há de chegar.
+      E a instável casa há de derrubar?
+      Nossa morada na Rocha está, Firme e segura ela ficará;
+      Quando o temporal contra ela der,
+      Há de resistir todo o seu poder!
+      Como faz a areia na fundação, fazem nossas obras na salvação;
+      Pois alguém que só em si mesmo crê,
+      No Senhor Jesus ainda não tem fé.
+      Nossa morada na Rocha está, Firme e segura ela ficará;
+      Quando o temporal contra ela der,
+      Há de resistir todo o seu poder!
+      Os cristãos porém que deveram crêem,
+      Pelas obras mostram a fé que tem;
+      Sua fé firmada no Salvador.
+      Na maior procela, ei-los sem temor
+      Nossa morada na Rocha está, Firme e segura ela ficará;
+      Quando o temporal contra ela der,
+      Há de resistir todo o seu poder!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

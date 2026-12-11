@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 404
+titulo: Em Glória Virá
+versoes:
+  - chordpro: |-
+      Espera do céu, seu Senhor, o fiel
+      Aguarda orando, pois há de voltar
+      Na nuvem, em glória o Emanuel,
+      Com grande poder, a fim de o buscar.
+
+      {soc: Coro}
+      Em glória virá o Filho de Deus,
+      Sempre orando Jesus esperai;
+      Se virdes a “estrela da alva” no céu,
+      Alerta estai!
+      {eoc}
+
+      Ó Pai amoroso, envia Jesus.
+      O crente fiel O espera do céu;
+      Ó manda-lhe logo a celeste luz,
+      Em que há de vir o Filho de Deus.
+
+      {soc: Coro}
+      Em glória virá o Filho de Deus,
+      Sempre orando Jesus esperai;
+      Se virdes a “estrela da alva” no céu,
+      Alerta estai!
+      {eoc}
+
+      O santo Evangelho se há de cumprir
+      E breve nas nuvens veremos Jesus;
+      “Assim descerá como O vistes subir"
+      O que S’imolou por nós sobre a cruz!
+
+      {soc: Coro}
+      Em glória virá o Filho de Deus,
+      Sempre orando Jesus esperai;
+      Se virdes a “estrela da alva” no céu,
+      Alerta estai!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

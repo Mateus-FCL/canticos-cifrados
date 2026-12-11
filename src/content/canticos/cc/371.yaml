@@ -1,0 +1,22 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 371
+titulo: Rocha Eterna
+pessoas:
+  - Thomas Hastings (1784-1872)
+  - Augusto M>Toplady (1740-1778)
+versoes:
+  - chordpro: |-
+      Rocha Eterna foi na cruz, Que morreste Tu Jesus;
+      Vem de Ti um sangue tal, que me limpa todo o mal,
+      Traz as bençãos do perdão, gozo paz e salvação.
+
+      Nem trabalho, nem penar, pode o pecador salvar;
+      Só Tu podes bom Jesus dar-me Vida paz e Luz,
+      Peço Te perdão Senhor, pois confio em Teu amor.
+
+      Eis que vem a morte atrás desta vida tão fugaz;
+      Quando eu ao meu lar subir, e Teu rosto em glória vir,
+      Rocha Eterna que prazer, eu terei em Ti viver.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

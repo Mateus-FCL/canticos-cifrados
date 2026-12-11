@@ -1,0 +1,23 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 490
+titulo: Aleluia Sim É Céu
+pessoas:
+  - James Milton Black (1856-1938)
+  - Benjameim Rufino Duarte (1874-1942)
+versoes:
+  - chordpro: |-
+      Depois que Cristo me salvou, em céu o mundo se tornou;
+      Até no meio do sofrer, é céu a Cristo conhecer!
+
+      {c: Coro}
+      Oh Aleluia sim é céu, fruir perdão que concedeu;
+      Em terra ou mar seja onde for, é céu andar com o Senhor!
+
+      Prá mim mui longe, estava o céu, mas quando Cristo me valeu;
+      Feliz senti meu coração, entrar no céu da retidão!
+
+      Bem pouco importa eu ir morar, em alto monte, à beira mar;
+      Em casa ou gruta boa ou ruim, com Cristo aí é céu pra mim!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

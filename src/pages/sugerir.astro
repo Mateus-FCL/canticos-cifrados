@@ -1,24 +1,52 @@
 ---
 import Base from '../layouts/Base.astro';
+import { HINARIOS } from '../lib/hinarios';
 import { COMPASSOS, LIMITES, TONS } from '../lib/sugestao';
 ---
 
-<Base titulo="Sugerir cântico">
+<Base titulo="Sugerir hino">
   <a class="botao voltar" data-variante="secundario" href="/">← Voltar</a>
 
-  <h1>Sugerir cântico</h1>
+  <h1>Sugerir hino</h1>
   <p class="explica intro">
-    Mande um cântico novo para o app. Uma pessoa responsável confere antes de ele aparecer para todos.
+    Mande um hino que ainda não está no app. Uma pessoa responsável confere antes de ele aparecer para todos.
   </p>
 
   <p class="sem-js">Para sugerir, o navegador precisa estar com o JavaScript ligado.</p>
   <p class="erro-carregar" role="alert" hidden>
-    Não foi possível abrir o cântico para corrigir. Confira a internet e tente de novo.
+    Não foi possível abrir o hino para corrigir. Confira a internet e tente de novo.
   </p>
 
   <form id="form-sugestao" class="formulario-sugestao" novalidate hidden>
+    <div class="so-novo">
+      <div class="campo">
+        <label for="hinario">Hinário</label>
+        <select id="hinario" name="hinario" class="campo-texto" aria-describedby="erro-hinario">
+          <option value="">Escolha</option>
+          {HINARIOS.map((h) => <option value={h.id}>{h.sigla} · {h.nome}</option>)}
+        </select>
+        <p id="erro-hinario" class="mensagem-erro"></p>
+      </div>
+      <div class="campo">
+        <label for="numero">Número do hino</label>
+        <p id="dica-numero" class="dica">Se não souber, deixe em branco.</p>
+        <input
+          id="numero"
+          name="numero"
+          class="campo-texto"
+          type="number"
+          inputmode="numeric"
+          min="1"
+          max={LIMITES.numero}
+          placeholder="Ex.: 15"
+          aria-describedby="dica-numero erro-numero"
+        />
+        <p id="erro-numero" class="mensagem-erro"></p>
+      </div>
+    </div>
+
     <div class="campo">
-      <label for="titulo">Nome da música</label>
+      <label for="titulo">Nome do hino</label>
       <input
         id="titulo"
         name="titulo"
@@ -35,9 +63,9 @@ import { COMPASSOS, LIMITES, TONS } from '../lib/sugestao';
     </div>
 
     <div class="campo">
-      <label for="cifra">Cifra</label>
+      <label for="cifra">Letra</label>
       <p id="dica-cifra" class="dica">
-        No site, copie a cifra inteira (a letra com os acordes em cima) e cole aqui.
+        Cole a letra do hino. Se tiver a cifra, cole a letra com os acordes em cima, do jeito que está no site.
       </p>
       <textarea
         id="cifra"
@@ -63,6 +91,7 @@ import { COMPASSOS, LIMITES, TONS } from '../lib/sugestao';
       <div class="campo">
         <label for="tom">Tom</label>
         <select id="tom" name="tom" class="campo-texto" aria-describedby="erro-tom">
+          <option value="">Sem cifra</option>
           {TONS.map((tom) => <option value={tom}>{tom}</option>)}
         </select>
         <p id="erro-tom" class="mensagem-erro"></p>
@@ -70,6 +99,7 @@ import { COMPASSOS, LIMITES, TONS } from '../lib/sugestao';
       <div class="campo">
         <label for="compasso">Compasso</label>
         <select id="compasso" name="compasso" class="campo-texto" aria-describedby="erro-compasso">
+          <option value="">Sem cifra</option>
           {COMPASSOS.map((c) => <option value={c}>{c}</option>)}
         </select>
         <p id="erro-compasso" class="mensagem-erro"></p>
@@ -139,8 +169,8 @@ import { COMPASSOS, LIMITES, TONS } from '../lib/sugestao';
   <section class="enviada" aria-labelledby="titulo-enviada" hidden>
     <h2 id="titulo-enviada" tabindex="-1">Sugestão enviada!</h2>
     <p>Obrigado. Uma pessoa responsável vai conferir antes de ela aparecer no app.</p>
-    <a class="botao" data-variante="primario" href="/">Voltar para a lista</a>
-    <a class="botao" data-variante="secundario" href="/sugerir/">Sugerir outro cântico</a>
+    <a class="botao voltar-lista" data-variante="primario" href="/">Voltar para a lista</a>
+    <a class="botao sugerir-outro" data-variante="secundario" href="/sugerir/">Sugerir outro hino</a>
   </section>
 
   <button slot="rodape" type="submit" form="form-sugestao" class="botao enviar" data-variante="primario" hidden>
@@ -150,6 +180,7 @@ import { COMPASSOS, LIMITES, TONS } from '../lib/sugestao';
 
 <script>
   import { cifraParaTexto, converterCifra, linkDeBusca } from '../lib/conversor';
+  import { hinarioPorId, lerIdDoHino, rotuloDoHino } from '../lib/hinarios';
   import { errosDaSugestao, type Sugestao } from '../lib/sugestao';
   import { desenharCifra } from '../scripts/desenhar-cifra';
 
@@ -164,14 +195,27 @@ import { COMPASSOS, LIMITES, TONS } from '../lib/sugestao';
   const tom = q<HTMLSelectElement>('#tom');
   const compasso = q<HTMLSelectElement>('#compasso');
   const bpm = q<HTMLInputElement>('#bpm');
+  const hinario = q<HTMLSelectElement>('#hinario');
+  const numero = q<HTMLInputElement>('#numero');
   const aviso = q<HTMLElement>('.aviso-envio');
   const campo = (nome: string) => q<HTMLInputElement | HTMLTextAreaElement>(`#${nome}`);
 
   const parametros = new URLSearchParams(location.search);
   const corrigir = parametros.get('corrigir');
   let tomEscolhido = false; // a pessoa (ou a correção) já escolheu: o conversor não troca mais
+  let compassoEscolhido = false;
 
-  /** Garante que o valor exista na lista (ex.: cântico em C#, que a lista escreve Db). */
+  // O hinário vem da tela de onde a pessoa saiu (ou do hino corrigido): os links de voltar levam para ele.
+  const hinarioDaTela = hinarioPorId(corrigir ? (lerIdDoHino(corrigir)?.hinario ?? '') : (parametros.get('hinario') ?? ''));
+  if (hinarioDaTela) {
+    const lista = `/hinarios/${hinarioDaTela.id}/`;
+    q<HTMLAnchorElement>('.voltar').href = corrigir ? `/canticos/${encodeURIComponent(corrigir)}/` : lista;
+    q<HTMLAnchorElement>('.voltar-lista').href = lista;
+    q<HTMLAnchorElement>('.sugerir-outro').href = `/sugerir/?hinario=${hinarioDaTela.id}`;
+    if (!corrigir) hinario.value = hinarioDaTela.id;
+  }
+
+  /** Garante que o valor exista na lista (ex.: hino em C#, que a lista escreve Db). */
   const escolher = (select: HTMLSelectElement, valor: string | undefined) => {
     if (!valor) return;
     if (![...select.options].some((o) => o.value === valor)) select.add(new Option(valor, valor));
@@ -189,11 +233,17 @@ import { COMPASSOS, LIMITES, TONS } from '../lib/sugestao';
     const { chordpro, tom: tomSugerido } = converterCifra(cifra.value);
     previa.hidden = chordpro === '';
     desenharCifra(desenho, chordpro);
-    if (!tomEscolhido && tomSugerido) escolher(tom, tomSugerido);
+    // Com acordes, já sugere o tom e o compasso mais comum; só a letra volta para "Sem cifra".
+    const temAcordes = /\[[^\]]+\]/.test(chordpro);
+    if (!tomEscolhido) {
+      if (tomSugerido) escolher(tom, tomSugerido);
+      else if (!temAcordes) tom.value = '';
+    }
+    if (!compassoEscolhido) compasso.value = temAcordes ? (compasso.value || '4/4') : '';
   };
 
   const mostrarErros = (erros: Partial<Record<string, string>>) => {
-    for (const nome of ['titulo', 'cifra', 'tom', 'compasso', 'bpm', 'observacao']) {
+    for (const nome of ['hinario', 'numero', 'titulo', 'cifra', 'tom', 'compasso', 'bpm', 'observacao']) {
       const mensagem = erros[nome] ?? '';
       const saida = document.getElementById(`erro-${nome}`);
       if (saida) saida.textContent = mensagem;
@@ -208,7 +258,9 @@ import { COMPASSOS, LIMITES, TONS } from '../lib/sugestao';
     if (enviar.disabled) return;
     const sugestao: Sugestao = {
       tipo: corrigir ? 'correcao' : 'novo',
-      ...(corrigir ? { canticoId: corrigir } : {}),
+      ...(corrigir
+        ? { canticoId: corrigir }
+        : { hinario: hinario.value, ...(numero.value.trim() ? { numero: Number(numero.value) } : {}) }),
       titulo: titulo.value.trim(),
       cifra: cifra.value,
       tom: tom.value,
@@ -259,6 +311,7 @@ import { COMPASSOS, LIMITES, TONS } from '../lib/sugestao';
     espera = setTimeout(atualizarPrevia, 250);
   });
   tom.addEventListener('change', () => (tomEscolhido = true));
+  compasso.addEventListener('change', () => (compassoEscolhido = true));
 
   const mostrarFormulario = () => {
     document.querySelector('.sem-js')?.remove();
@@ -269,21 +322,25 @@ import { COMPASSOS, LIMITES, TONS } from '../lib/sugestao';
   };
 
   if (corrigir) {
-    // Correção: abre já preenchido com o cântico, no formato "acordes em cima da letra".
+    // Correção: abre já preenchido com o hino, no formato "acordes em cima da letra".
+    // Hinário e número não mudam numa correção.
     document.title = 'Sugerir correção · Cânticos';
-    q('h1').textContent = 'Sugerir correção';
+    q('h1').textContent = `Sugerir correção${rotuloDoHino(corrigir) ? ` · ${rotuloDoHino(corrigir)}` : ''}`;
     q('.intro').textContent =
-      'Arrume o que estiver errado e envie. Uma pessoa responsável confere antes de mudar no app.';
+      'Arrume o que estiver errado (ou coloque os acordes) e envie. Uma pessoa responsável confere antes de mudar no app.';
     q<HTMLElement>('.so-correcao').hidden = false;
+    q<HTMLElement>('.so-novo').hidden = true;
     fetch(`/canticos/${encodeURIComponent(corrigir)}.json`)
       .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
-      .then((dados: { titulo: string; tom: string; compasso: string; bpm?: number; chordpro: string }) => {
+      .then((dados: { titulo: string; tom?: string; compasso?: string; bpm?: number; chordpro: string }) => {
         titulo.value = dados.titulo;
         cifra.value = cifraParaTexto(dados.chordpro);
         escolher(tom, dados.tom);
         escolher(compasso, dados.compasso);
         bpm.value = dados.bpm ? String(dados.bpm) : '';
-        tomEscolhido = true;
+        // Hino que já tem cifra: o tom e o compasso dele valem. Só letra: o conversor sugere se a pessoa colocar acordes.
+        tomEscolhido = Boolean(dados.tom);
+        compassoEscolhido = Boolean(dados.compasso);
         mostrarFormulario();
       })
       .catch(() => {
@@ -388,6 +445,17 @@ import { COMPASSOS, LIMITES, TONS } from '../lib/sugestao';
 
   .previa-sugestao h2 {
     font-size: var(--texto-corpo);
+  }
+
+  /* Hinário e número: só no hino novo (na correção o hino continua onde está). */
+  .so-novo {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--espaco-5);
+  }
+
+  .so-novo[hidden] {
+    display: none;
   }
 
   .lado-a-lado {

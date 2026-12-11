@@ -1,0 +1,27 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 131
+titulo: Bendize
+versoes:
+  - chordpro: |-
+      Bendize, ó tu, meu coração,
+      Bendize ao Salvador,
+      E tudo quanto houver em mim,
+      Consagra-Lhe louvor. (bis)
+
+      Bendize, ó tu, meu coração,
+      Bendize ao Salvador;
+      Não fiques esquecido, pois,
+      Do seu divino amor. (bis)
+
+      Ele os delitos com amor
+      E graça perdoou,
+      E com divina compaixão
+      Jesus te aliviou. (bis)
+
+      O teu desejo satisfaz
+      Com verdadeiros bens;
+      A vida renovada, assim,
+      Tu, como as águas, tens. (bis)
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

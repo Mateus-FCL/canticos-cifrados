@@ -1,0 +1,42 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 550
+titulo: Juventude
+pessoas:
+  - James McGranahan (1840-1907)
+  - F.P.L.
+versoes:
+  - chordpro: |-
+      Levantai-vos moços crentes, para anunciar Jesus,
+      Como Salvador do mundo, verdadeiro Guia e Luz.
+
+      Despertai-vos levantai-vos, não há tempo que perder.
+      Se quereis servir a Cristo, tendes muito o que fazer.
+      Meditai no Seu amor, meditai no que Ele fez,
+      Pela morte no Calvário, resgatou-nos de uma vez!
+
+      Sim Ele é a Luz do mundo, ele poderá dizer,
+      Só Eu dou a Vida Eterna, a qualquer que queira crer.
+
+      Despertai-vos levantai-vos, não há tempo que perder.
+      Se quereis servir a Cristo, tendes muito o que fazer.
+      Meditai no Seu amor, meditai no que Ele fez,
+      Pela morte no Calvário, resgatou-nos de uma vez!
+
+      Pois se nós estamos certos, de que Cristo é salvador,
+      Vamos publicá-Lo a todos, com coragem e fervor.
+
+      Despertai-vos levantai-vos, não há tempo que perder.
+      Se quereis servir a Cristo, tendes muito o que fazer.
+      Meditai no Seu amor, meditai no que Ele fez,
+      Pela morte no Calvário, resgatou-nos de uma vez!
+
+      E se nós sinceramente, já servimos nosso Deus,
+      Exultemos na certeza, de encontrá-lo lá nos céus.
+
+      Despertai-vos levantai-vos, não há tempo que perder.
+      Se quereis servir a Cristo, tendes muito o que fazer.
+      Meditai no Seu amor, meditai no que Ele fez,
+      Pela morte no Calvário, resgatou-nos de uma vez!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

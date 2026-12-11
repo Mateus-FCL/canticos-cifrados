@@ -1,0 +1,31 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 29
+titulo: É Jesus que Nasce
+pessoas:
+  - William J.Kirkpatrick (1838-1921) - Manuel Avelino de Souza (1886-1962)
+versoes:
+  - chordpro: |-
+      O povo sim coberto, de densas trevas, perto;
+      Do abismo e não desperto,
+      Vê surpreso um grande e divinal clarão!
+
+      {c: Coro}
+      É Jesus que nasce, autor da salvação,
+      Cristo amado a todos traz a redenção,
+      O coro angelical, num hino triunfal,
+      Proclama o Cristo com adoração!
+
+      Cumprindo as profecias, nos nasce o Rei Messias;
+      Em horas tão sombrias,
+      Cada povo em trevas ve o Seu clarão!
+
+      Jesus o Rei da glória, humilde em Sua história;
+      A todos dá vitória,
+      Vinde ver o Cristo em Sua humilhação!
+
+      Oh! nova alegre e boa, no céu azul ressoa;
+      Que Cristo nos perdoa,
+      Aceitai-O ó povos, dai-Lhe o coração!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

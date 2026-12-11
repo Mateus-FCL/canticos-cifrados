@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 449
+titulo: À Beira da Estrada
+versoes:
+  - chordpro: |-
+      À beira da estrada estão
+      Muitos que esperam a salvação;
+      Podem tais almas sem Deus perecer,
+      Ou estás pronto para as socorrer?
+
+      {soc: Coro}
+      Quem hoje dirá: “Eis-me aqui, Senhor,
+      Eu quero aos perdidos falar do amor,
+      A quantos na senda da vida achar,
+      De Cristo eu irei falar"
+      {eoc}
+
+      À beira da estrada estão
+      Muitos que buscam do céu o pão;
+      Para os famintos, oh! quem falará
+      Do Evangelho que lhes saciará?
+
+      {soc: Coro}
+      Quem hoje dirá: “Eis-me aqui, Senhor,
+      Eu quero aos perdidos falar do amor,
+      A quantos na senda da vida achar,
+      De Cristo eu irei falar"
+      {eoc}
+
+      Pelo caminho em que vais,
+      Existem enfermos espirituais;
+      Qual o bom samaritano, farás,
+      Ou qual escriba, além passarás?
+
+      {soc: Coro}
+      Quem hoje dirá: “Eis-me aqui, Senhor,
+      Eu quero aos perdidos falar do amor,
+      A quantos na senda da vida achar,
+      De Cristo eu irei falar"
+      {eoc}
+
+      Quando a jornada terminar
+      E o fim da estrada se aproximar,
+      Conhecerás muitos na multidão,
+      Que receberam, de Deus, salvação.
+
+      {soc: Coro}
+      Quem hoje dirá: “Eis-me aqui, Senhor,
+      Eu quero aos perdidos falar do amor,
+      A quantos na senda da vida achar,
+      De Cristo eu irei falar"
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

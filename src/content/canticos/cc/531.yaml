@@ -1,0 +1,25 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 531
+titulo: Teu Cantinho
+pessoas:
+  - Edwin O.Excell (1851-1921)
+  - Emily H.Miller (1833-1913)
+versoes:
+  - chordpro: |-
+      Cristo é que nos manda como luz brilhar,
+      Para o pecador ao céu encaminhar;
+      É um previlégio que Jesus nos deu,
+      Tu no teu cantinho e eu no meu.
+
+      Cheio o mundo todo está de escuridão,
+      Mas as nossas luzes trevas desfarão;
+      Elas são benditas, Cristo no-las deu,
+      Tu no teu cantinho e eu no meu.
+
+      Cada pequenino tem o seu dever,
+      De Jesus amar e sempre obedecer;
+      Essa luz alcemos, que Jesus nos deu,
+      Tu no teu cantinho e eu no meu.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

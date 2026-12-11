@@ -1,0 +1,12 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 115
+titulo: Breve com Jesus
+versoes:
+  - chordpro: |-
+      Em breve, em breve havemos
+      De ver o Salvador;
+      E em casa cantaremos
+      Jesus e seu amor! (3 vezes)
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

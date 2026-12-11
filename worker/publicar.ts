@@ -1,59 +1,56 @@
 /**
- * Transforma a sugestão aprovada no arquivo do cântico (src/content/canticos/<id>.yaml).
+ * Transforma a sugestão aprovada no arquivo do hino (src/content/canticos/<hinario>/<número>.yaml).
  * Lógica pura: quem grava no GitHub é o servidor (worker/github.ts).
  */
 import { parse, parseDocument, stringify } from 'yaml';
 import { canticoSchema } from '../src/lib/cantico';
-import { normalizar } from '../src/lib/lista';
+import type { IdHinario } from '../src/lib/hinarios';
 
 export interface DadosAprovados {
+  hinario: IdHinario;
+  numero: number;
   titulo: string;
-  numero?: number;
-  tom: string;
-  compasso: string;
+  /** Sem tom e compasso: hino só com a letra, ainda sem cifra. */
+  tom?: string;
+  compasso?: string;
   bpm?: number;
   /** Já convertido para ChordPro. */
   chordpro: string;
 }
 
-/** Nome do arquivo a partir do título, sem repetir um que já existe. */
-export function slugDoTitulo(titulo: string, existentes: readonly string[]): string {
-  const base =
-    normalizar(titulo)
-      .replace(/[^a-z0-9]+/g, '-')
-      .replace(/^-+|-+$/g, '') || 'cantico';
-  let slug = base;
-  for (let n = 2; existentes.includes(slug); n++) slug = `${base}-${n}`;
-  return slug;
-}
-
+/** Próximo número depois do maior (do mesmo hinário). */
 export function numeroLivre(numeros: readonly number[]): number {
   return numeros.length === 0 ? 1 : Math.max(...numeros) + 1;
 }
 
 export function montarYamlNovo(d: DadosAprovados): string {
   const versao = {
-    tom: d.tom,
-    compasso: d.compasso,
+    ...(d.tom ? { tom: d.tom } : {}),
+    ...(d.compasso ? { compasso: d.compasso } : {}),
     ...(d.bpm === undefined ? {} : { bpm: d.bpm }),
     chordpro: d.chordpro,
   };
   const cantico = {
-    ...(d.numero === undefined ? {} : { numero: d.numero }),
+    hinario: d.hinario,
+    numero: d.numero,
     titulo: d.titulo,
     versoes: [versao],
   };
   return `# Sugerido pelo app e aprovado pelo admin.\n${stringify(cantico)}`;
 }
 
-/** Correção: troca só os campos aprovados e mantém o resto do arquivo (comentários, tags, direitos…). */
-export function atualizarYaml(textoAtual: string, d: DadosAprovados): string {
+/**
+ * Correção: troca só os campos aprovados e mantém o resto do arquivo (comentários, autores, direitos…).
+ * Hinário e número não mudam: são o endereço do hino (o nome do arquivo).
+ */
+export function atualizarYaml(textoAtual: string, d: Omit<DadosAprovados, 'hinario' | 'numero'>): string {
   const doc = parseDocument(textoAtual);
   doc.set('titulo', d.titulo);
-  if (d.numero === undefined) doc.delete('numero');
-  else doc.set('numero', d.numero);
-  doc.setIn(['versoes', 0, 'tom'], d.tom);
-  doc.setIn(['versoes', 0, 'compasso'], d.compasso);
+  for (const campo of ['tom', 'compasso'] as const) {
+    const valor = d[campo];
+    if (valor) doc.setIn(['versoes', 0, campo], valor);
+    else doc.deleteIn(['versoes', 0, campo]);
+  }
   if (d.bpm === undefined) doc.deleteIn(['versoes', 0, 'bpm']);
   else doc.setIn(['versoes', 0, 'bpm'], d.bpm);
   doc.setIn(['versoes', 0, 'chordpro'], d.chordpro);

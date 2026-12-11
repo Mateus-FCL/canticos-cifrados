@@ -1,0 +1,67 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 298
+titulo: Avante, Servos de Jesus
+versoes:
+  - chordpro: |-
+      Avante, servos de Jesus, por nosso Deus;
+      Nas trevas brilhe vossa luz, a luz lá dos céus.
+
+      {soc: Coro}
+      Glória a Deus, pois vencerei,
+      Glória a Deus, pois vencerei,
+      Triunfante sigo, levando a cruz!
+      Glória a Deus, pois vencerei,
+      Glória a Deus, pois vencerei,
+      Em nome de Jesus!
+      {eoc}
+
+      Levanta ,Josué pendão. com mui valor;
+      E o inimigo foge, então, com grande pavor.
+
+      {soc: Coro}
+      Glória a Deus, pois vencerei,
+      Glória a Deus, pois vencerei,
+      Triunfante sigo, levando a cruz!
+      Glória a Deus, pois vencerei,
+      Glória a Deus, pois vencerei,
+      Em nome de Jesus!
+      {eoc}
+
+      Sai com trezentos Gideão, a combater;
+      Os midianitas logo vão a guerra perder.
+
+      {soc: Coro}
+      Glória a Deus, pois vencerei,
+      Glória a Deus, pois vencerei,
+      Triunfante sigo, levando a cruz!
+      Glória a Deus, pois vencerei,
+      Glória a Deus, pois vencerei,
+      Em nome de Jesus!
+      {eoc}
+
+      Golias mui soberbo está, zomba de Deus.
+      Mas vem Davi, e nele dá, com ajuda do céu.
+
+      {soc: Coro}
+      Glória a Deus, pois vencerei,
+      Glória a Deus, pois vencerei,
+      Triunfante sigo, levando a cruz!
+      Glória a Deus, pois vencerei,
+      Glória a Deus, pois vencerei,
+      Em nome de Jesus!
+      {eoc}
+
+      Cerrai fileiras, ó fiéis, sempre avançai;
+      No céu coroas e lauréis, Jesus vai nos dar.
+
+      {soc: Coro}
+      Glória a Deus, pois vencerei,
+      Glória a Deus, pois vencerei,
+      Triunfante sigo, levando a cruz!
+      Glória a Deus, pois vencerei,
+      Glória a Deus, pois vencerei,
+      Em nome de Jesus!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

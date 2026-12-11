@@ -1,0 +1,36 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 81
+titulo: Amigo Incomparável
+pessoas:
+  - George C.Hugg (1848-1907 )
+  - Johson Oatman Jr (1856-1926)
+versoes:
+  - chordpro: |-
+      Nenhum amigo há igual a Cristo!
+      Não nenhum, não nenhum!
+      Outro não há que minha alma salve!
+      Não nenhum, não nenhum!
+
+      {c: Coro}
+      Cristo sabe das nossas lutas,
+      Guiará até o fim chegar
+      Nenhum amigo há igual a Cristo,
+      Não nenhum, não nenhum!
+
+      Nenhum momento Ele me abandona!
+      Não nenhum não nenhum
+      Não há desgosto que não suavize
+      Não nenhum não nenhum
+
+      Nenhum amigo há tão nobre e santo!
+      Não nenhum, não nenhum!
+      Também não há tão humilde e manso!
+      Não nenhum, não nenhum!
+
+      Crente nenhum é desamparado!
+      Não nenhum, não nenhum!
+      Nenhum ansioso há que é rejeitado!
+      Não nenhum, não nenhum!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

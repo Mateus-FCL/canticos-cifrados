@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 271
+titulo: Na Mansão do Salvador
+versoes:
+  - chordpro: |-
+      Lá na mansão do Salvador,
+      Não há, jamais, tribulação;
+      Nenhum pesar, nenhuma dor,
+      Que me quebrante o coração.
+
+      {soc: Coro}
+      Ali não há tristeza e dor,
+      Nenhum pesar, nem aflição;
+      Quando eu estiver morando lá
+      Direi: Não há tribulação.
+      {eoc}
+
+      Pra mim é triste estar aqui,
+      Mui longe, sim, do Salvador,
+      Pois moram já com Ele ali,
+      Os salvos pelo Seu amor.
+
+      {soc: Coro}
+      Ali não há tristeza e dor,
+      Nenhum pesar, nem aflição;
+      Quando eu estiver morando lá
+      Direi: Não há tribulação.
+      {eoc}
+
+      Perfeito amor encontrarei,
+      Lá na mansão do meu Senhor,
+      Completa paz, ai terei,
+      Pois me dará o Salvador.
+
+      {soc: Coro}
+      Ali não há tristeza e dor,
+      Nenhum pesar, nem aflição;
+      Quando eu estiver morando lá
+      Direi: Não há tribulação.
+      {eoc}
+
+      Estando lá. eu gozarei
+      De toda a bênção divinal;
+      Também, com Cristo reinarei,
+      Na Sua glória eternal.
+
+      {soc: Coro}
+      Ali não há tristeza e dor,
+      Nenhum pesar, nem aflição;
+      Quando eu estiver morando lá
+      Direi: Não há tribulação.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

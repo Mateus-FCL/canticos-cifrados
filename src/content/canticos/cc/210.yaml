@@ -1,0 +1,28 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+hinario: cc
+numero: 210
+titulo: Cristo Te Chama
+pessoas:
+  - George Coles Stebbins (1846-1945)
+  - Fanny Jane Crosby (1820-1915)
+versoes:
+  - chordpro: |-
+      Cristo te chama com mui terno amor, ó pecador vem atender!
+      DEle não fujas com fútil temor, vem a Jesus te render.
+      Ó pecador, eis O Senhor,
+      Vem, atende com fé a chamada de amor
+      Cristo te chama prá vir descansar, ó pecador vem atender!
+      Teu grande peso te quer minorar, vem a Jesus te render.
+      Ó pecador, eis O Senhor,
+      Vem, atende com fé a chamada de amor
+      Cristo deseja pois te perdoar, ó pecador vem atender!
+      Tudo Ele fez para te resgatar, vem a Jesus te render.
+      Ó pecador, eis O Senhor,
+      Vem, atende com fé a chamada de amor
+      Cristo de novo se põe a chamar, ó pecador vem atender!
+      Corre depressa sim vem te entregar, nada te deve deter.
+      Ó pecador, eis O Senhor,
+      Vem, atende com fé a chamada de amor
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

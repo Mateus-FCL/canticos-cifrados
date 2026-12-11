@@ -1,0 +1,25 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 256
+titulo: Inda Há Lugar
+versoes:
+  - chordpro: |-
+      Inda há lugar; o régio Salvador
+      Chama ao banquete o pobre pecador.
+
+      Vem, vem; oh, vem!
+      No céu inda há lugar!
+
+      Eis o convite, escuta a voz de Deus!
+      Oh, vinde a Cristo, vinde para os céus!
+
+      Ávido vem, e cheio de fervor
+      Ouve o bem-vindo de celeste amor.
+
+      Hoje há lugar; desperta, meu irmão,
+      Pois quem demora arrisca a salvação.
+
+      Bem cedo a porta tem de se fechar,
+      E se dirá então: 'Não há lugar.'
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
