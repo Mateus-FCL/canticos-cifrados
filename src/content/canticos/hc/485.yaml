@@ -1,0 +1,71 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 485
+titulo: Andando Para o Céu
+versoes:
+  - chordpro: |-
+      'Stou andando para o céu
+      Onde os santos já estão:
+      'Stou alegre e satisfeito!
+      Minha pátria é Sião,
+      Morte lá não entrará;
+      Que alegria ali será!
+
+      {soc: Coro}
+      Oh! Glória! Aleluia!
+      Meu desejo é estar no céu;
+      ‘Stou alegre é satisfeito;
+      Oh! Glória! Aleluia!
+      Meu desejo é estar no céu;
+      Que alegria ali será!
+      {eoc}
+
+      'Stou andando para o céu,
+      Onde as ruas de ouro são;
+      'Stou alegre e satisfeito!
+      Tenho ali feliz mansão,
+      Meu Jesus lá estará!
+      Que alegria ali será!
+
+      {soc: Coro}
+      Oh! Glória! Aleluia!
+      Meu desejo é estar no céu;
+      ‘Stou alegre é satisfeito;
+      Oh! Glória! Aleluia!
+      Meu desejo é estar no céu;
+      Que alegria ali será!
+      {eoc}
+
+      'Stou andando para o céu,
+      Onde reina gozo e paz,
+      ‘Stou alegre e satisfeito!
+      Gozo santo e veraz
+      Todo o crente ali terá,
+      Que alegria ali será!
+
+      {soc: Coro}
+      Oh! Glória! Aleluia!
+      Meu desejo é estar no céu;
+      ‘Stou alegre é satisfeito;
+      Oh! Glória! Aleluia!
+      Meu desejo é estar no céu;
+      Que alegria ali será!
+      {eoc}
+
+      ‘Stou andando para o céu,
+      Para ver meu Salvador;
+      ‘Stou alegre e satisfeito!
+      Cantarei o Seu louvor,
+      Pois minh’alma alegre está;
+      Que alegria ali será!
+
+      {soc: Coro}
+      Oh! Glória! Aleluia!
+      Meu desejo é estar no céu;
+      ‘Stou alegre é satisfeito;
+      Oh! Glória! Aleluia!
+      Meu desejo é estar no céu;
+      Que alegria ali será!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

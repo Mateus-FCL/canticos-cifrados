@@ -1,0 +1,26 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 354
+titulo: Cada Momento
+pessoas:
+  - Mary Whittle Moody (1870- ? )
+  - Daniel Webster Whittle (1840-1901)
+versoes:
+  - chordpro: |-
+      Sendo remido por Cristo na cruz, Vivo gozando no Reino da Luz!
+      Cheio da graça que vem de Jesus, Cada momento o Senhor me conduz.
+
+      {c: Coro}
+      Cada momento me guia o Senhor, Cada momento dispensa favor;
+      Sua presença me outorga vigor, Cada momento sou Teu ó Senhor!
+
+      Junto com Cristo na luta moral, O erro combato os pecados e o mal!
+      Ergo bem alto a bandeira real, Cada momento mais firme e leal.
+
+      Salvo por Cristo da vil perdição, Posso sentir que Ele dá salvação!
+      Nunca os contritos O buscam em vão, Cada momento concede perdão.
+
+      Nas minhas lutas me pode amparar, E do maligno também me livrar!
+      Cada momento por onde eu andar, Cristo meu Mestre me pode guardar.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

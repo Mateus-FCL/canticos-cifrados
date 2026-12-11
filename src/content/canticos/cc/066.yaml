@@ -1,0 +1,26 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 66
+titulo: Coroai-o Ó Remidos
+pessoas:
+  - Thomas Kelly (1769-1854)
+  - George Coles Stebbins (1846-1945)
+versoes:
+  - chordpro: |-
+      Eis que chefe tão glorioso, é Jesus o bom Senhor
+      Que lutou mui vitorioso para ser o Salvador
+
+      {c: Coro}
+      Coroai-O ó remidos, coroai o Rei dos reis.
+      Coroai-O ó remidos, coroai o Rei dos reis.
+
+      Vinde todos coroá-lo, Que troféus bons Ele traz!
+      No poder entronizá-LO, príncipe da nossa paz.
+
+      Os Judeus O rejeitaram, escolhendo um outro rei.
+      Anjos santos, potestades, obedecem Sua lei.
+
+      Escutai o grande aplauso, triunfou o bom Jesus!
+      Êle toma pois Seu reino coroado Rei dos reis.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

@@ -1,0 +1,30 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 208
+titulo: Justificação
+pessoas:
+  - Philip P.Bliss(1838-1876)
+versoes:
+  - chordpro: |-
+      Das águas da vida quem queira beber,
+      Bem arrependido no Salvador crer.
+      Da pena da morte liberto será;
+      Pois Cristo a Seu povo do mal salvará!
+
+      {c: Coro}
+      O Dom é de graça e Cristo é capaz,
+      De satisfazer com dulcíssima paz!
+      Ao homem que aceita Seu pleno perdão,
+      Sem outra esperança de obter salvação.
+
+      Por meio do sangue que Cristo verteu,
+      Ficou consumado o resgate do réu.
+      E o Pai lhe oferece por Seu terno amor;
+      Lugar em Seu lar, com o bom Salvador!
+
+      É Deus quem afirma que dá salvação,
+      De todo pecado concede perdão.
+      E então vos convida quem assim como estais;
+      Vós sem mais receios a Cristo venhais!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

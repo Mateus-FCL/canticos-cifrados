@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 245
+titulo: Paz de Deus em Jesus Encontrei
+versoes:
+  - chordpro: |-
+      A paz e gozo Jesus já me deu,
+      Ele pra isso ao mundo baixou;
+      Para salvar-me, Seu sangue verteu,
+      Quando por mim na cruz expirou.
+
+      {soc: Coro}
+      Paz de Deus em Jesus encontrei,
+      Pois tenho gozo no coração;
+      Honra e glória tributarei
+      Ao que me trouxe a salvação.
+      {eoc}
+
+      A paz e gozo desfruto enfim,
+      Por Jesus Cristo, o meu Redentor;
+      Um amor santo, oh, tenho em mim,
+      Que alcancei do Consolador!
+
+      {soc: Coro}
+      Paz de Deus em Jesus encontrei,
+      Pois tenho gozo no coração;
+      Honra e glória tributarei
+      Ao que me trouxe a salvação.
+      {eoc}
+
+      A paz e gozo tem meu coração,
+      Vida celeste, repleta de amor;
+      Cristo me deu a real salvação,
+      Também o dom do Consolador.
+
+      {soc: Coro}
+      Paz de Deus em Jesus encontrei,
+      Pois tenho gozo no coração;
+      Honra e glória tributarei
+      Ao que me trouxe a salvação.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

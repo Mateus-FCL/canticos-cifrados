@@ -1,0 +1,75 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 3
+titulo: Plena Paz
+versoes:
+  - chordpro: |-
+      Plena paz e santo gozo,
+      Tenho em ti, ó meu Jesus!
+      Pois eu cri em Tua morte sobre a cruz;
+      No Senhor só confiando
+      Neste mundo viverei,
+      Entoando aleluias ao meu Rei!
+
+      {soc: Coro}
+      Oh! glória ao meu Jesus!
+      Pois é digno de louvor;
+      É meu Rei, meu bom Pastor,
+      E meu Senhor.
+      Como os anjos, que O louvam,
+      Eu também O louvarei,
+      Entoando aleluias ao meu Rei!
+      {eoc}
+
+      O amor de Jesus Cristo
+      É mui grande para mim,
+      Pois Sua graça me encheu de amor sem fim.
+      Meu Jesus foi para a glória,
+      Mas um dia eu O verei,
+      Entoando aleluias ao meu Rei!
+
+      {soc: Coro}
+      Oh! glória ao meu Jesus!
+      Pois é digno de louvor;
+      É meu Rei, meu bom Pastor,
+      E meu Senhor.
+      Como os anjos, que O louvam,
+      Eu também O louvarei,
+      Entoando aleluias ao meu Rei!
+      {eoc}
+
+      Este mundo não deseja
+      Tão bondoso Salvador,
+      Não sabendo agradecer Seu grande amor.
+      Eu, porém, estou gozando
+      Do favor da Sua lei,
+      Entoando aleluias ao meu Rei!
+
+      {soc: Coro}
+      Oh! glória ao meu Jesus!
+      Pois é digno de louvor;
+      É meu Rei, meu bom Pastor,
+      E meu Senhor.
+      Como os anjos, que O louvam,
+      Eu também O louvarei,
+      Entoando aleluias ao meu Rei!
+      {eoc}
+
+      Quando o povo israelita
+      Com Jesus se concertar,
+      Dando glória ao Seu nome, sem cessar.
+      Nesse tempo, céu e terra
+      Hão de ser a mesma grei,
+      Entoando aleluias ao meu Rei!
+
+      {soc: Coro}
+      Oh! glória ao meu Jesus!
+      Pois é digno de louvor;
+      É meu Rei, meu bom Pastor,
+      E meu Senhor.
+      Como os anjos, que O louvam,
+      Eu também O louvarei,
+      Entoando aleluias ao meu Rei!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

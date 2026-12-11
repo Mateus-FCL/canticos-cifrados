@@ -1,0 +1,30 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 556
+titulo: Oração Para A Noite
+pessoas:
+  - F.W.Blunt (1839-1921)
+  - Petrus Herbert
+versoes:
+  - chordpro: |-
+      Finda-se esse dia, que meu pai me deu,
+      Sombras vespertinas, cobrem já o céu.
+      Ó Jesus bendito se comigo estás,
+      Eu não temo a noite, vou dormir em paz.
+
+      Com os meus pecados, eu Te entristeci,
+      Mas perdão Te peço, por amor de Ti.
+      Sou humano e fraco, livra-me do mal
+      E em sossego tenho, sono e paz real.
+
+      Guarda o marinheiro, no violento mar,
+      E ao que sofre dores, queiras confortar.
+      Ao tentado estende, Tua mão Senhor!
+      Manda ao triste e aflito, Teu Consolador!
+
+      Pelos pais e amigos, pel santa lei,
+      Pelo amor divino, graças Te darei.
+      Ó Jesus aceita, minha petição,
+      E seguro durmo, sem perturbação!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

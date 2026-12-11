@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 350
+titulo: A História da Cruz
+versoes:
+  - chordpro: |-
+      Tens tu lido a história da dura cruz,
+      Na qual Jesus morreu,
+      Desfazendo as trevas raiou a luz,
+      Manando o sangue Seu?
+
+      {soc: Coro}
+      Jesus padeceu na cruz por ti;
+      Jesus padeceu na cruz!
+      Oh! Grande amor do Salvador
+      Morrendo na cruz por mim!
+      {eoc}
+
+      Tens tu lido que Cristo não se queixou,
+      No lenho, em grande dor,
+      Mas ao Pai o perdão ‘inda suplicou
+      Pra o povo pecador?
+
+      {soc: Coro}
+      Jesus padeceu na cruz por ti;
+      Jesus padeceu na cruz!
+      Oh! Grande amor do Salvador
+      Morrendo na cruz por mim!
+      {eoc}
+
+      Tens tu lido que Cristo salvou, por fim,
+      Na cruz, um malfeitor?
+      Que sofrendo na cruz Lhe rogou:
+      “De mim, á lembra-Te, Senhor”?
+
+      {soc: Coro}
+      Jesus padeceu na cruz por ti;
+      Jesus padeceu na cruz!
+      Oh! Grande amor do Salvador
+      Morrendo na cruz por mim!
+      {eoc}
+
+      Tens tu lido que Cristo exclamou na cruz:
+      “Eis consumado está”.
+      Foi por mim, foi por ti, que morreu Jesus,
+      Aceita Cristo já.
+
+      {soc: Coro}
+      Jesus padeceu na cruz por ti;
+      Jesus padeceu na cruz!
+      Oh! Grande amor do Salvador
+      Morrendo na cruz por mim!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

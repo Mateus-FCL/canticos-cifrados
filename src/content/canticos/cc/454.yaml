@@ -1,0 +1,27 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 454
+titulo: Vitórias nas Lutas
+pessoas:
+  - Samuel W.Beazley
+  - Manuel Avelino de Souza (1886-1962)
+versoes:
+  - chordpro: |-
+      Temos por lutas passado, Umas temíveis cruéis;
+      Mas o Senhor tem livrado, Delas seu servos fiéis!
+      Força e poder nos dado, Ele nos tem sustentado!
+      Dando-nos Sua mão, vida de paz, Salvação
+
+      {c: Coro}
+      Sim Deus é por nós, Quem nos vencerá?
+      Dar nos á poder real, Deus nos guardará!
+      Defender-nos-á, livrará do mal
+      Vamos irmãos cantar, Nosso Senhor louvar exaltar!
+
+      Sim Deus nos tem prometido, Uma vitória cabal;
+      Não se tem Ele esquecido Que na palavra real!
+      Ele nos tem protegido, Tudo nos tem garantido!
+      Graça e favor sem par,
+      Sim todo o bem estar quer nos dar
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

@@ -1,0 +1,37 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 573
+titulo: Dormindo no Senhor
+versoes:
+  - chordpro: |-
+      Dormindo no Senhor,
+      Bendito é nosso irmão;
+      Perante o trono, vencedor,
+      Desfruta a salvação.
+
+      Dormindo no Senhor,
+      Liberto já do mal,
+      Deixando o mundo e seu labor,
+      Descansa em paz real.
+
+      Dormindo no Senhor -
+      Oh, santa e calma paz! -
+      O gozo do divino amor
+      Sua alma satisfaz.
+
+      Dormindo no Senhor -
+      É doce assim morrer!
+      Do crente a morte é sem terror,
+      É ir com Deus viver.
+
+      Os mortos no Senhor
+      Hão de ressuscitar;
+      Oh, vem, bendito Salvador!
+      Teus santos acordar!
+
+      Os mortos viverão;
+      E os vivos, com fulgor,
+      Ao teu encontro subirão.
+      Não tardes, ó Senhor!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

@@ -1,0 +1,57 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 23
+titulo: Glória a Jesus
+versoes:
+  - chordpro: |-
+      Cantam os santos com fervor,
+      A quem por mim foi imolado,
+      Na cruz, sofrendo o meu pecado.
+
+      {soc: Coro}
+      Glória a Jesus!
+      Glória a Jesus!
+      Glória a Jesus, o Salvador!
+      {eoc}
+
+      Deus é o Justificador
+      De quem crer no Seu Enviado
+      Sim, no Seu Filho mui amado.
+
+      {soc: Coro}
+      Glória a Jesus!
+      Glória a Jesus!
+      Glória a Jesus, o Salvador!
+      {eoc}
+
+      Do Seu Pai recebeu louvor,
+      E com poder foi exaltado,
+      Por isso é glorificado.
+
+      {soc: Coro}
+      Glória a Jesus!
+      Glória a Jesus!
+      Glória a Jesus, o Salvador!
+      {eoc}
+
+      Do "sangue purificador",
+      Eu quero sempre ter lembrança,
+      E nEle ter mais confiança.
+
+      {soc: Coro}
+      Glória a Jesus!
+      Glória a Jesus!
+      Glória a Jesus, o Salvador!
+      {eoc}
+
+      Por nós, na cruz, sofreu a dor,
+      Com sangue fomos nós comprados,
+      E do pecado resgatados.
+
+      {soc: Coro}
+      Glória a Jesus!
+      Glória a Jesus!
+      Glória a Jesus, o Salvador!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

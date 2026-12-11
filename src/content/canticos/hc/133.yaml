@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 133
+titulo: No Rol do livro
+versoes:
+  - chordpro: |-
+      Teu nome, por inteiro, escrito está nos céus
+      No livro do Cordeiro, no livro do bom Deus,
+      Teremos a vitória, olhando no Senhor;
+      Por isso, damos glórias e gran louvor.
+
+      {soc: Coro}
+      Teu nome escrito, irmão, está por Deus,
+      No livro da vida, no rol dos filhos Seus,
+      Teu nome escrito, irmão, está nos céus;
+      Oh! glória, aleluia! Amém.
+      {eoc}
+
+      Alegres nós andamos na graça do Senhor;
+      E nela nós achamos poder consolador!
+      De Cristo recebemos, ajuda e vigor;
+      Avante, pois marchemos, sem mais temor.
+
+      {soc: Coro}
+      Teu nome escrito, irmão, está por Deus,
+      No livro da vida, no rol dos filhos Seus,
+      Teu nome escrito, irmão, está nos céus;
+      Oh! glória, aleluia! Amém.
+      {eoc}
+
+      Nós criaturas, somos remidas por Jesus,
+      No qual eleitos fomos, pra desfrutar a luz,
+      Nós temos, por herança, Jesus nos altos céus,
+      Também a esperança de ver a Deus.
+
+      {soc: Coro}
+      Teu nome escrito, irmão, está por Deus,
+      No livro da vida, no rol dos filhos Seus,
+      Teu nome escrito, irmão, está nos céus;
+      Oh! glória, aleluia! Amém.
+      {eoc}
+
+      Contentes, levantemos os olhos para os céus,
+      Escritos nós já temos, os nomes, lá por Deus;
+      Sentindo grande gozo, servindo ao Senhor,
+      Ao Todo-poderoso, ao Redentor.
+
+      {soc: Coro}
+      Teu nome escrito, irmão, está por Deus,
+      No livro da vida, no rol dos filhos Seus,
+      Teu nome escrito, irmão, está nos céus;
+      Oh! glória, aleluia! Amém.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

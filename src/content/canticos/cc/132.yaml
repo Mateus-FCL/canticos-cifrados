@@ -1,0 +1,28 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 132
+titulo: Ebenezer
+pessoas:
+  - John Wyeth (1770-1858)
+  - Robert Robinson (1735-1790)
+versoes:
+  - chordpro: |-
+      Fonte Tu de toda benção, vem o canto me inspirar,
+      Dons de Deus que nunca cessam, quero em alto som louvar!
+
+      Oh! ensina o novo canto dos remidos lá na cruz
+      Ao Teu servo e ao povo santo prá louvarmos Te bom Deus!
+
+      Sim meu Deus a Ti adoro, pois Jesus me socorreu.
+      E por Sua graça espero, transportar-me para o céu!
+
+      Eu perdido procurou-me, longe do meu Deus, sem luz;
+      Maculado e vil lavou-me, com Seu sangue o bom Jesus!
+
+      Devedor à Tua Graça, cada dia e hora sou.
+      Teu desvelo sempre faça com que eu ame a Ti Senhor!
+
+      Eis minha alma vacilante, toma-a prende-a com amor;
+      Para que ela a todo instante, glorifique a Ti Senhor!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

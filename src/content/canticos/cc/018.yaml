@@ -1,0 +1,38 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 18
+titulo: Amor Sem Igual
+pessoas:
+  - Anônimo - Stuart E.McNair (1867-1959)
+versoes:
+  - chordpro: |-
+      Oh não tens ouvido do amor sem igual,
+      do amor que teu Deus tem por ti?
+      Do amor que O levou a Seu Filho entregar
+      pr'os salvos levar para Si!
+
+      {c: Coro}
+      Oh cre! oh cre, a graça de Deus te chama dos céus
+      Oh cre neste amor sem igual!
+
+      Não foram os grandes que Cristo chamou,
+      nem justos veio Ele salvar;
+      Mas pobres e fracos, culpados e maus,
+      mandou pelos servos chamar!
+
+      O homem, porém não podia chegar
+      à santa presença de Deus.
+      Porque seus pecados qual grande montão,
+      vendavam-lhe a entrada nos céus!
+
+      Mas pelo Seu sangue Jesus expiou
+      a culpa dos crentes na cruz,
+      Tirando o pecado caminho mostrou,
+      o qual para o céu nos conduz.
+
+      E tu pecador não desejas então,
+      o amor do teu Deus conhecer?
+      Por fé no Senhor, como teu Salvador,
+      irás alcançar tal prazer.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 308
+titulo: Só o Sangue de Jesus
+versoes:
+  - chordpro: |-
+      Só o Sangue de Jesus tem poder pra nos lavar,
+      E de toda mancha nos limpar;
+      Todo o que lavado for nesse sangue expiador.
+      Não mais teme a morte nem a dor!
+
+      {soc: Coro}
+      Só o sangue pode libertar,
+      E também nos lavar;
+      Pelo sangue vamos nós alcançar,
+      A morada de Jesus.
+      {eoc}
+
+      Só o sangue de Jesus, guarda-nos da corrupção.
+      E nos livra da vil tentação;
+      Esse sangue tem valor, pois é preço do amor
+      Com que resgatou-nos o Senhor.
+
+      {soc: Coro}
+      Só o sangue pode libertar,
+      E também nos lavar;
+      Pelo sangue vamos nós alcançar,
+      A morada de Jesus.
+      {eoc}
+
+      Só o sangue de Jesus tem poder de preservar
+      O fiel que a Deus quer agradar;
+      Todo o ouro é sem valor pra pagar o gran favor,
+      Do eterno e divino amor!
+
+      {soc: Coro}
+      Só o sangue pode libertar,
+      E também nos lavar;
+      Pelo sangue vamos nós alcançar,
+      A morada de Jesus.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

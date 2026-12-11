@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 176
+titulo: Sacerdotes do Senhor
+versoes:
+  - chordpro: |-
+      Ao Senhor que nos tem feito
+      Sacerdotes verdadeiros,
+      Demos-Lhe louvor e glória, sem cessar;
+      Pois Seu sangue é perfeito,
+      Regenera por inteiro,
+      Toda a alma, que quer se salvar.
+
+      {soc: Coro}
+      Todos, tendo a mesma mente,
+      Jubilosos e contentes,
+      Demos glória, suma honra ao Redentor:
+      Sobre a cruz foi traspassado;
+      Com Seu sangue derramado,
+      Resgatou-nos o bom Salvador.
+      {eoc}
+
+      Ele é o alfa e o Ômega.
+      O primeiro e o Ultimo,
+      E o Rei dos reis, de todos o Senhor;
+      Ele é quem nos achega
+      Sua graça, Seu arrimo,
+      Pelo divinal Consolador.
+
+      {soc: Coro}
+      Todos, tendo a mesma mente,
+      Jubilosos e contentes,
+      Demos glória, suma honra ao Redentor:
+      Sobre a cruz foi traspassado;
+      Com Seu sangue derramado,
+      Resgatou-nos o bom Salvador.
+      {eoc}
+
+      Com Jesus, o nosso Esposo.
+      Lá no céu, nós entraremos.
+      Todos juntos, sim, no Reino Seu, de amor;
+      Vê-Lo-emos glorioso,
+      E com Ele cantaremos
+      Novos hinos, cheios de fervor.
+
+      {soc: Coro}
+      Todos, tendo a mesma mente,
+      Jubilosos e contentes,
+      Demos glória, suma honra ao Redentor:
+      Sobre a cruz foi traspassado;
+      Com Seu sangue derramado,
+      Resgatou-nos o bom Salvador.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

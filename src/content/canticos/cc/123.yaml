@@ -1,0 +1,36 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 123
+titulo: Bendito Cordeiro
+pessoas:
+  - Henry Southwick Perkins (1833-1914)
+  - Eden Reeder Latta (1839- ?)
+versoes:
+  - chordpro: |-
+      Seja bendito o Cordeiro, que na cruz por nós padeceu,
+      Seja bendito o Seu sangue que por nós pecadores verteu.
+      Eis nesse sangue lavados, com roupas que tão alvas são,
+      Os pecadores remidos, que perante seu Deus hoje estão!
+
+      Alvo mais que a neve, alvo mais que a neve,
+      Sim nesse sangue lavado, mais alvo que a neve serei!
+
+      Quão espinhosa a coroa, que Jesus por nós suportou,
+      Oh quão profundas as chagas, Que nos provam o quanto Ele amou.
+      Eis nessas chagas pureza, para o mais torpe pecador,
+      Pois que mais alvos que a neve,
+      O Teu sangue nos torna Senhor!
+
+      Alvo mais que a neve, alvo mais que a neve,
+      Sim nesse sangue lavado, mais alvo que a neve serei!
+
+      Se nós a Ti confessarmos, e seguirmos a Tua luz,
+      Tu não somente perdoas, purificas também ó Jesus.
+      Sim e todo o pecado, que maravilha desse amor,
+      Pois que mais alvo que a neve
+      O Teu sangue nos torna Senhor!
+
+      Alvo mais que a neve, alvo mais que a neve,
+      Sim nesse sangue lavado, mais alvo que a neve serei!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

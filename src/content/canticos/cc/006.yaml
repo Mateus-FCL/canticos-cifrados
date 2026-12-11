@@ -1,0 +1,27 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 6
+titulo: Glória ao Senhor
+pessoas:
+  - Antonio José das Neves (1827/1874)
+  - Melodia Inglesa
+versoes:
+  - chordpro: |-
+      A nosso Pai do céu, tributa lábio meu, glória e louvor!
+      A quem Seu Filho deu, O qual por nós morreu!
+      A quem me prostro eu; Glória ao Senhor!
+
+      Louvemos ao Senhor, O santo Redentor, O Rei Jesus!
+      Sua morte me remiu, a mim tão pecador,
+      E assim o céu me abriu; Glória a Jesus!
+
+      Espírito de Deus; mandado por Jesus, louvor a Ti
+      De Cristo o grande amor, revela, Instruidor!
+      Sê meu renovador; louvor a Ti!
+
+      Louvemos com ardor, com gôzo e com fervor,
+      O trino Deus!
+      Eternamente ali, em canto abrasador,
+      Trindade santa, a Ti louvor nos céus!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 460
+titulo: Dize-o a Cristo
+versoes:
+  - chordpro: |-
+      Se estás cansado e abatido,
+      Dize-o a Cristo; Dize-o a Cristo;
+      Se te sentes débil, confundido,
+      Dize-o ao teu Salvador.
+
+      {soc: Coro}
+      Dize-o a Cristo; dize-o a Cristo;
+      Que é o amigo mais fiel;
+      Não há outro amigo como Cristo,
+      Dize-o ao Emanuel.
+      {eoc}
+
+      Quando estás de tentação cercado,
+      Olha pra Cristo; olha pra Cristo;
+      Quando rugem hostes do pecado,
+      Olha p'ra teu Salvador.
+
+      {soc: Coro}
+      Dize-o a Cristo; dize-o a Cristo;
+      Que é o amigo mais fiel;
+      Não há outro amigo como Cristo,
+      Dize-o ao Emanuel.
+      {eoc}
+
+      Se saíram outros já da senda,
+      Segue a Cristo; segue a Cristo;
+      Se aumenta em torno a contenda,
+      Segue a teu Salvador.
+
+      {soc: Coro}
+      Dize-o a Cristo; dize-o a Cristo;
+      Que é o amigo mais fiel;
+      Não há outro amigo como Cristo,
+      Dize-o ao Emanuel.
+      {eoc}
+
+      Ao chegares ao fim da jornada,
+      Confia em Cristo; confia em Cristo;
+      Dar-te-á no céu feliz entrada,
+      Confia em teu Salvador.
+
+      {soc: Coro}
+      Dize-o a Cristo; dize-o a Cristo;
+      Que é o amigo mais fiel;
+      Não há outro amigo como Cristo,
+      Dize-o ao Emanuel.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

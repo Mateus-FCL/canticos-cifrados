@@ -1,0 +1,31 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 85
+titulo: Cantai Louvores
+pessoas:
+  - Salvation Army Music
+  - Henry Maxwell Wright (1849-1931)
+versoes:
+  - chordpro: |-
+      Ó vinde crentes e entoai louvores a Jesus
+      Que para a nossa salvação, foi morto numa cruz
+      Seu sangue derramou, de tudo me lavou
+      Mais alvo do que a neve me tornou!
+
+      {c: Coro}
+      O sangue de Jesus me lavou, me lavou
+      O sangue de Jesus me lavou, me lavou
+      Alegre cantarei, louvores a meu Rei,
+      A meu Senhor Jesus que me salvou.
+
+      Conosco vinde vos unir na guerra contra o mal
+      E com o nosso Salvador em marcha triunfal
+      A todos proclamar a graça e Seu poder
+      Seu sangue derramou prá nos salvar!
+
+      O Capitão da salvação é Cristo o Salvador
+      O Rei dos reis o Redentor Jesus o bom Senhor
+      Pois tudo vencerá vitória nos dará
+      À glória salvos nos conduzirá
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

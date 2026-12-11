@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 577
+titulo: Em Fervente Oração
+versoes:
+  - chordpro: |-
+      Em fervente oração, vem o teu coração
+      Na presença de Deus derramar!
+      Mas só podes fruir o que estás a pedir,
+      Quando tudo deixares no Altar.
+
+      {soc: Coro}
+      Quando tudo perante o Senhor estiver,
+      E todo o teu ser Ele controlar,
+      Só, então, hás de ver que o Senhor tem poder,
+      Quando tudo deixares no Altar.
+      {eoc}
+
+      Maravilhas de amor te fará o Senhor.
+      Atendendo à oração que aceitar.
+      Seu imenso poder, te virá socorrer,
+      Quando tudo deixares no Altar.
+
+      {soc: Coro}
+      Quando tudo perante o Senhor estiver,
+      E todo o teu ser Ele controlar,
+      Só, então, hás de ver que o Senhor tem poder,
+      Quando tudo deixares no Altar.
+      {eoc}
+
+      Se orares, porém, sem o teu coração
+      Ter a paz que o Senhor pode dar,
+      Foi por Deus não Sentir que tua alma se abriu,
+      Tudo, tudo, deixando no Altar.
+
+      {soc: Coro}
+      Quando tudo perante o Senhor estiver,
+      E todo o teu ser Ele controlar,
+      Só, então, hás de ver que o Senhor tem poder,
+      Quando tudo deixares no Altar.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

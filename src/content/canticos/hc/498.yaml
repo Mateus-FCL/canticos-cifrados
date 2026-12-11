@@ -1,0 +1,39 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 498
+titulo: Guia-me ó Salvador
+versoes:
+  - chordpro: |-
+      Guia-me, ó Salvador, pela senda divina!,
+      Ao Teu lado, sem temor, tenho gozo perenal!
+
+      {soc: Coro}
+      Cristo! Cristo! Não me deixes, ó Senhor;
+      Guia-me por Teu amor, e serei um vencedor.
+      {eoc}
+
+      Não me deixes, ó Senhor, neste horrendo e
+      forte mar; Leva-me por Teu amor para o meu eterno lar.
+
+      {soc: Coro}
+      Cristo! Cristo! Não me deixes, ó Senhor;
+      Guia-me por Teu amor, e serei um vencedor.
+      {eoc}
+
+      És a minha salvação, meu querido Redentor;
+      Da terrível corrupção me salvaste com amor!
+
+      {soc: Coro}
+      Cristo! Cristo! Não me deixes, ó Senhor;
+      Guia-me por Teu amor, e serei um vencedor.
+      {eoc}
+
+      Quero Teu somente ser, Te amar e Te servir,
+      Cristo é, para mim, viver e morrer, o céu fruir.
+
+      {soc: Coro}
+      Cristo! Cristo! Não me deixes, ó Senhor;
+      Guia-me por Teu amor, e serei um vencedor.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

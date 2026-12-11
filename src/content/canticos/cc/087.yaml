@@ -1,0 +1,28 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 87
+titulo: Calvário
+versoes:
+  - chordpro: |-
+      Oh! como foi que meu Jesus
+      assim sofreu na triste cruz?
+      Não só na cruz, mas no jardim
+      agonizou, e foi por mim!
+
+      {c: Coro}
+      Ali na cruz, ali na cruz,
+      oh!, sim Jesus por mim sofreu!
+      Ali na cruz, ali na cruz,
+      oh!, sim Jesus por mim morreu!
+
+      O grande horror da escuridão
+      apavorou a multidão;
+      rasgado o véu lhes fêz saber
+      que terminou o seu sofrer.
+
+      Que dor cruel na cruz sofreu,
+      seu sangue ali Jesus verteu;
+      sim, foi por mim, pra me salvar,
+      para eu, enfim, no céu morar.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

@@ -1,0 +1,31 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+hinario: cc
+numero: 192
+titulo: Só por Jesus
+pessoas:
+  - Philip P.Bliss (1838-1876)
+versoes:
+  - chordpro: |-
+      Cristo veio dos santos céus, veio do mal salvar-nos,
+      Dado foi pelo amor de Deus, em nossa redenção.
+      Por Jesus somente, salvo está o crente.
+      Só por Jesus, só por Jesus, é que nós somos salvos,
+      Só por Jesus, só por Jesus, é que nós somos salvos.
+      Oh que graça nos revelou, quando Ele veio ao mundo,
+      Compaixão sem igual mostrou a todo pecador.
+      Sim por Sua morte temos vera sorte.
+      Só por Jesus, só por Jesus, é que nós somos salvos,
+      Só por Jesus, só por Jesus, é que nós somos salvos.
+      Nem as lágrimas nem a dor, podem a paz ganhar-nos,
+      Nossas obras são sem valor, para o perdão comprar.
+      Sem pagarmos nada, vida nos é dada.
+      Só por Jesus, só por Jesus, é que nós somos salvos,
+      Só por Jesus, só por Jesus, é que nós somos salvos.
+      Confiados em Cristo já, pleno perdão nós temos,
+      Fez-nos nosso Pai, Deus Jeová, filhos por adoção.
+      Salvos nEle estamos, glória a Deus rendamos.
+      Só por Jesus, só por Jesus, é que nós somos salvos,
+      Só por Jesus, só por Jesus, é que nós somos salvos.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

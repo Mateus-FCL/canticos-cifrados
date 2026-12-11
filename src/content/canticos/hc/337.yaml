@@ -1,0 +1,37 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 337
+titulo: O Bom Jesus
+versoes:
+  - chordpro: |-
+      Ó bom Jesus, tesouro de poder,
+      Quero sentir-Te. sempre no meu ser!
+      Faz-me andar, oh, sempre nesta luz,
+      Pois dentro de mim vives, ó meu bom Jesus!
+
+      {soc: Coro}
+      Oh! Em mim, Já enfim, ressuscitou Jesus;
+      Das trevas livre estou assim, por Sua luz!
+      {eoc}
+
+      O bom Jesus, ó fonte de amor,
+      Faz-me ouvir a Tua voz, Senhor;
+      Sempre viver deli eu quero sim,
+      Ó manifesta mais o Teu poder em mim!
+
+      {soc: Coro}
+      Oh! Em mim, Já enfim, ressuscitou Jesus;
+      Das trevas livre estou assim, por Sua luz!
+      {eoc}
+
+      O bom Jesus, real Consolador,
+      Longe de Ti está o pecador!
+      Vives em mim, és minha salvação;
+      Só é feliz, o que Te tem no Coração!
+
+      {soc: Coro}
+      Oh! Em mim, Já enfim, ressuscitou Jesus;
+      Das trevas livre estou assim, por Sua luz!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

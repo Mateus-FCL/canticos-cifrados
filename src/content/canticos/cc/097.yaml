@@ -1,0 +1,26 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 97
+titulo: Jesus Veio Aqui
+pessoas:
+  - Henry Barraclough (1891- ?)
+versoes:
+  - chordpro: |-
+      Oh como é tão singular Jesus, esbelto e mui gentil;
+      No rosto traz uma rara luz, fanal do mundo vil!
+
+      {c: Coro}
+      Da Sua glória celestial, Veio Jesus aqui;
+      A Sua graça divinal, fe-lo ao mundo vir.
+
+      A Sua vida gastou aqui, perdidos prá salvar;
+      Na cruz sangrenta se deu a Si, afim de os resgatar.
+
+      O povo com apatia viu, a prova desse amor;
+      E Sua graça jamais mediu, um mundo pecador.
+
+      No céu agora Jesus está, mas breve há de voltar;
+      E à glória os salvos transportará,
+      Onde hão de descansar
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

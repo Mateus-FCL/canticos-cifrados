@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 193
+titulo: A Alma Abatida
+versoes:
+  - chordpro: |-
+      Se tu, minh'alma, a Deus suplicas,
+      E não recebes, confiando fica
+      Em Suas promessas, que são mui ricas,
+      E infalíveis pra te valer.
+
+      {soc: Coro}
+      Por que te abates, ó minha alma?
+      E te comoves, perdendo a calma?
+      Não tenhas medo, em Deus espera,
+      Porque bem cedo, Jesus virá.
+      {eoc}
+
+      Ele intercede por ti, minh'alma;
+      Espera nEle, com fé e calma;
+      Jesus de todos teus males salva,
+      E te abençoa, dos altos céus.
+
+      {soc: Coro}
+      Por que te abates, ó minha alma?
+      E te comoves, perdendo a calma?
+      Não tenhas medo, em Deus espera,
+      Porque bem cedo, Jesus virá.
+      {eoc}
+
+      Terás em breve, as dores findas,
+      No dia alegre da Sua vinda;
+      Se Cristo tarda, espera ainda
+      Mais um pouquinho, e O verás.
+
+      {soc: Coro}
+      Por que te abates, ó minha alma?
+      E te comoves, perdendo a calma?
+      Não tenhas medo, em Deus espera,
+      Porque bem cedo, Jesus virá.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

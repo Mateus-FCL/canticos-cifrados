@@ -1,0 +1,29 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+hinario: cc
+numero: 342
+titulo: A Minha Cruz
+pessoas:
+  - Ballington Booth (1859-1940)
+versoes:
+  - chordpro: |-
+      A cruz que me deu Jesus Cristo, fortalece o meu amor,
+      As dores que sempre me ferem, não me apartam do Senhor.
+      A cruz que me deu para eu levar,
+      As dores que a mim vem assaltar.
+      Não escondem meu Jesus, pois eu ando em Sua luz
+      Vou vencendo para os céus!
+      O mundo a meu Mestre despreza, e persegue os de Jesus,
+      Mas por seu amor, pela graça, levarei a minha cruz.
+      A cruz que me deu para eu levar,
+      As dores que a mim vem assaltar.
+      Não escondem meu Jesus, pois eu ando em Sua luz
+      Vou vencendo para os céus!
+      Fazer a vontade de Cristo, eu desejo sempre sim,
+      Contando eu a tão bela história, tenho gozo e paz sem fim.
+      A cruz que me deu para eu levar,
+      As dores que a mim vem assaltar.
+      Não escondem meu Jesus, pois eu ando em Sua luz
+      Vou vencendo para os céus!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

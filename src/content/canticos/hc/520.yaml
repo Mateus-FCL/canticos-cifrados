@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 520
+titulo: A Doce e Preciosa Voz
+versoes:
+  - chordpro: |-
+      Eu me achei num estado de tristeza e dor,
+      Já prevendo da vida o fim;
+      Hoje, exulto ao lembrar-me da hora feliz,
+      Em que Cristo olhou para mim.
+
+      {soc: Coro}
+      Era só Sua doce e preciosa voz
+      Que eu sempre ouvia soar,
+      Então, recebia esperança,
+      Que Jesus me havia de curar.
+      {eoc}
+
+      Hoje, eu bem alegre testifico a vós,
+      Que Jesus, o meu bom Salvador,
+      É o meu defensor, o meu guia e luz,
+      Meu conforto, na luta, na dor.
+
+      {soc: Coro}
+      Era só Sua doce e preciosa voz
+      Que eu sempre ouvia soar,
+      Então, recebia esperança,
+      Que Jesus me havia de curar.
+      {eoc}
+
+      Oh!Que dia ditoso e belo pra mim,
+      Em que ouvi a voz de meu Senhor,
+      Exortanto-me a nEle eu bem confiar,
+      Pois curou-me, por Seu grande amor!
+
+      {soc: Coro}
+      Era só Sua doce e preciosa voz
+      Que eu sempre ouvia soar,
+      Então, recebia esperança,
+      Que Jesus me havia de curar.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 109
+titulo: Venha a Jesus
+versoes:
+  - chordpro: |-
+      Se alguém deseja, venha a Jesus,
+      Água e pão da vida, Ele te conduz.
+      A mão Lhe estende, pede-Lhe a luz,
+      Se alguém deseja, venha.
+
+      {soc: Coro}
+      Se alguém deseja, se alguém deseja,
+      Venha hoje mesmo receber perdão,
+      Pois Jesus te chama, ó, não chama em vão,
+      Se alguém deseja, venha!
+      {eoc}
+
+      Se alguém deseja, paz fruirá;
+      Cristo que te chama, te libertará;
+      Com Seus braços santos te abraçará
+      Se alguém deseja, venha!
+
+      {soc: Coro}
+      Se alguém deseja, se alguém deseja,
+      Venha hoje mesmo receber perdão,
+      Pois Jesus te chama, ó, não chama em vão,
+      Se alguém deseja, venha!
+      {eoc}
+
+      Se alguém deseja, não morrerá,
+      Pois a vida eterna sempre gozará;
+      Esta é a promessa que Jesus te dá.
+      Se alguém deseja, venha!
+
+      {soc: Coro}
+      Se alguém deseja, se alguém deseja,
+      Venha hoje mesmo receber perdão,
+      Pois Jesus te chama, ó, não chama em vão,
+      Se alguém deseja, venha!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

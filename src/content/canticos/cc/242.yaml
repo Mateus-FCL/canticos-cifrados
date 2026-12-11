@@ -1,0 +1,25 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 242
+titulo: Vinde Já
+pessoas:
+  - Elisha A.Hoffmann (1839-1929)
+  - Andre Boys Casseis
+versoes:
+  - chordpro: |-
+      Vinde já, vinde já, ao bendito Salvador;
+      Confiai, pois Ele vos salvará, e a todo pecador.
+
+      Oh não cres? oh não cres neste grande imenso bem?
+      O Senhor Jesus te dará perdão, aceita pois e vem.
+
+      Meu Jesus, meu Jesus quero em Ti só confiar;
+      Eu Te peço só Teu amor e luz, desejo me salvar.
+
+      Creio em Ti, creio em Ti; pois Tu és meu Redentor!
+      Eu a minha grande miséria vi oh vale-me Senhor!.
+
+      Meu Senhor, meu Senhor, já conheço o Teu amor;
+      Graça eu Teu dou ó meu Benfeitor, por todo o Teu favor!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

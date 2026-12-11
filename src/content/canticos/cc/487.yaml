@@ -1,0 +1,39 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 487
+titulo: Precioso É Jesus
+pessoas:
+  - "Letra: Charles Hutchison Gabriel (1856-1932)"
+  - "Trad.: Salomão Luiz Ginsburg (1867-1927)"
+  - "Música: Charles Hutchison Gabriel (1856-1932)"
+versoes:
+  - chordpro: |-
+      Anelo por Cristo, meu Rei Salvador;
+      As honras a ele darei com louvor,
+      Porque sempre achei nele graça e favor;
+      Precioso é Jesus para mim!
+
+      (Estribilho)
+      Precioso é Jesus para mim!
+      Precioso é Jesus para mim!
+      Celeste prazer é Jesus conhecer!
+      Precioso é Jesus para mim!
+
+      Afável, à porta do meu coração
+      Humilde e mui manso aguardou admissão
+      Do triste pecado outorgou-me perdão;
+      Precioso é Jesus para mim!
+
+      Firmado em Jesus eu alcanço afinal
+      Futuro de glória na vida eternal,
+      Sem uma desdita, nem nuvem de mal;
+      Precioso é Jesus para mim!
+
+      Na glória, minha alma deseja gozar,
+      E mais com o Amado se identificar;
+      Com todos os salvos servir e adorar;
+      Precioso é Jesus para mim!
+
+      ---
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

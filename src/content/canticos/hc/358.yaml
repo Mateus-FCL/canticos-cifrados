@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 358
+titulo: Senhor, Manda Teu Poder
+versoes:
+  - chordpro: |-
+      Os fiéis oravam unidos
+      Num cenáculo ao Senhor,
+      Quando foi do céu descido
+      O real Consolador!
+
+      {soc: Coro}
+      Senhor, manda já o Teu poder.
+      Senhor, manda já o Teu poder.
+      Senhor, manda já o Teu poder,
+      E batiza cada Um!
+      {eoc}
+
+      Qual um Vento veemente,
+      O poder a casa encheu;
+      Línguas vieram sobre os crentes,
+      Mas de fogo, lá do céu!
+
+      {soc: Coro}
+      Senhor, manda já o Teu poder.
+      Senhor, manda já o Teu poder.
+      Senhor, manda já o Teu poder,
+      E batiza cada Um!
+      {eoc}
+
+      Noutras línguas, sim, falaram.
+      Como Cristo concedeu;
+      Do Espírito transbordaram,
+      Exaltando o Rei do céu!
+
+      {soc: Coro}
+      Senhor, manda já o Teu poder.
+      Senhor, manda já o Teu poder.
+      Senhor, manda já o Teu poder,
+      E batiza cada Um!
+      {eoc}
+
+      O poder foi prometido
+      Para os servos do Senhor:
+      E p’ra todos concedido,
+      Se o pedirem com fervor!
+
+      {soc: Coro}
+      Senhor, manda já o Teu poder.
+      Senhor, manda já o Teu poder.
+      Senhor, manda já o Teu poder,
+      E batiza cada Um!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

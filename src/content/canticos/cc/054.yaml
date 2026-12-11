@@ -1,0 +1,13 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 54
+titulo: Glória e Honra
+versoes:
+  - chordpro: |-
+      Glória, honra e poderio,
+      sempre sejam ao Cordeiro,
+      Jesus Cristo nosso Mestre!
+      Aleluia! Aleluia!
+      Vinde todos O adorar!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

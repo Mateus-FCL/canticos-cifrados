@@ -1,0 +1,27 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 555
+titulo: O Redentor
+versoes:
+  - chordpro: |-
+      Sei que vive o Redentor,
+      Sei que há vida em seu favor.
+      Ele aqui na cruz morreu:
+      Reina em glória lá no Céu.
+
+      Vive para interceder
+      E nas lutas me valer,
+      Vive pra me sustentar,
+      E do mal me resguardar.
+
+      Deus me livra do temor,
+      Minorando a minha dor.
+      A tristeza me desfaz,
+      Dá-me gozo, vida e paz.
+
+      Vive! Hosanas eu lhe dou!
+      Vive! reina! e salvo eu sou!
+      Vivo nele, o Redentor,
+      Sempre firme em seu amor!
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

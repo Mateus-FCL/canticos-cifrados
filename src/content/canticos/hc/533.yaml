@@ -1,0 +1,27 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 533
+titulo: Honras Sejam ao Cordeiro
+versoes:
+  - chordpro: |-
+      Cristo, nosso Salvador,
+      Adoramos-te, Senhor!
+      Gratos, damos-te louvor,
+      Honras sejam ao Cordeiro!
+
+      Ele foi que padeceu,
+      Que por nós na cruz morreu!
+      E que assim por nós se deu,
+      Honras sejam ao Cordeiro!
+
+      Sofredor que ali penou,
+      Vencedor que triunfou!
+      Salvador que nos amou,
+      Honras sejam ao Cordeiro!
+
+      Digno és Tu, Senhor, que a ti
+      Demos nosso culto aqui!
+      Como os teus, nos céus, ali
+      Honras sejam ao Cordeiro!
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

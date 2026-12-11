@@ -1,0 +1,28 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+hinario: cc
+numero: 231
+titulo: Vem Filho Vem
+pessoas:
+  - Ira David Sankey (1840-1908)
+  - Horatius Bonar (1808-1889)
+versoes:
+  - chordpro: |-
+      Do país distante, onde tu não tens
+      Pai nem pão nem casa, vem filho vem!
+      Tu serás benvindo no celeste lar,
+      Deus o beijo de perdão, te espera dar!
+      Oh! se tal convite, tratas com desdém
+      Triste a tua sorte, vem filho vem!
+      Tu serás benvindo no celeste lar,
+      Deus o beijo de perdão, te espera dar!
+      Eis a porta aberta, sabes para quem?
+      Para os pecadores, vem filho vem!
+      Tu serás benvindo no celeste lar,
+      Deus o beijo de perdão, te espera dar!
+      Oh! contempla a mesa, que fartura tem
+      Tus estás faminto, vem filho vem!
+      Tu serás benvindo no celeste lar,
+      Deus o beijo de perdão, te espera dar!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

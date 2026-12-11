@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 248
+titulo: Hosana e Glória
+versoes:
+  - chordpro: |-
+      Já perto de Betfagé, o Mestre ordenou:
+      “Ó ide à aldeia, que avistando estou,
+      Trazei-Me um jumentinho, no qual ninguém montou
+      Dizei aos que perguntem: "Jesus requisitou".
+
+      {soc: Coro}
+      Hosana e glória davam ao Senhor Jesus,
+      O Rei que vem trazendo amor, poder e luz;
+      Também vem concedendo eficaz perdão;
+      Por isso O louvam de todo o coração.
+      {eoc}
+
+      Trouxeram o jumentinho, no qual Jesus montou,
+      Com ramos o caminho o povo enfeitou;
+      A que de Sião é filha, á logo lhe dizei:
+      Não temas mas exulta, aí vem o Rei.
+
+      {soc: Coro}
+      Hosana e glória davam ao Senhor Jesus,
+      O Rei que vem trazendo amor, poder e luz;
+      Também vem concedendo eficaz perdão;
+      Por isso O louvam de todo o coração.
+      {eoc}
+
+      No monte das Oliveiras, ouviu-se um clamor:
+      “Bendito o Rei que é vindo em nome do Senhor”;
+      Jesus diz aos que o mandam calar a multidão:
+      “Se estes se calarem, as pedras clamarão”.
+
+      {soc: Coro}
+      Hosana e glória davam ao Senhor Jesus,
+      O Rei que vem trazendo amor, poder e luz;
+      Também vem concedendo eficaz perdão;
+      Por isso O louvam de todo o coração.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

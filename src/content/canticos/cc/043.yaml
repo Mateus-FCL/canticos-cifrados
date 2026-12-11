@@ -1,0 +1,30 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 43
+titulo: Preciosas Palavras
+pessoas:
+  - Ira David Sankey (1840-1908)
+  - Fanny J.Crosby (1820-1915)
+versoes:
+  - chordpro: |-
+      Preciosas as palavras de Jesus, supremo Rei:
+      A mim aquele que vier, Eu não desprezarei.
+      Eu não desprezarei, eu não desprezarei;
+      À Mim aquele que vier, Eu não desprezarei.
+
+      Preciosas palavras de Jesus, supremo Rei:
+      A porta sou por Mim entrai, descanso vos darei.
+      Descanso vos darei, descanso vos darei;
+      A porta sou por Mim entrai, descanso vos darei.
+
+      Preciosas palavras de Jesus, supremo Rei:
+      Ó vinde vós cansados já, é suave a minha lei.
+      È suave a minha lei, é suave a minha lei;
+      Ó vinde vós cansados já, é suave a minha lei.
+
+      Preciosas palavras de Jesus, supremo Rei:
+      Por vós o mundo já venci, por vós a vida dei.
+      Por vós a vida dei, por vós a vida dei;
+      Por vós o mundo já venci, por vós a vida dei.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

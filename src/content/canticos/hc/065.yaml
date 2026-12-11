@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 65
+titulo: Quem Irá?
+versoes:
+  - chordpro: |-
+      Eis os milhões, que em trevas tão medonhas
+      Jazem perdidos, sem o Salvador!
+      Quem, quem irá as novas proclamando,
+      Que Deus, em Cristo, salva o pecador?
+
+      {soc: Coro}
+      “Todo o poder o Pai me deu,
+      Na terra, como lá no céu!
+      Ide, pois, anunciar o Evangelho,
+      E eis-me convosco Sempre!”
+      {eoc}
+
+      Portas abertas, eis por todo o mundo!
+      Cristãos, erguei-vos! Já avante anda!!
+      Crentes em Cristo! Uni as vossas forças.
+      Da escravidão os povos liberta!.
+
+      {soc: Coro}
+      “Todo o poder o Pai me deu,
+      Na terra, como lá no céu!
+      Ide, pois, anunciar o Evangelho,
+      E eis-me convosco Sempre!”
+      {eoc}
+
+      "Ó vinde a mim! A voz divina clama,
+      "Vinde!" Clama! em nome de Jesus:
+      Pra nos salvar da maldição eterna,
+      Seu sangue derramou por nós na cruz.
+
+      {soc: Coro}
+      “Todo o poder o Pai me deu,
+      Na terra, como lá no céu!
+      Ide, pois, anunciar o Evangelho,
+      E eis-me convosco Sempre!”
+      {eoc}
+
+      Ó Deus apressa o dia glorioso,
+      Em que os remidos todos se unirão,
+      E, em coro excelso, santo, jubiloso,
+      P'ra todo o sempre, glória a Ti darão.
+
+      {soc: Coro}
+      “Todo o poder o Pai me deu,
+      Na terra, como lá no céu!
+      Ide, pois, anunciar o Evangelho,
+      E eis-me convosco Sempre!”
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

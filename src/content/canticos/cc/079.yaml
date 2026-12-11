@@ -1,0 +1,28 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 79
+titulo: Um Bom Amigo
+pessoas:
+  - Jack P.Scholfield (1882- ? )
+versoes:
+  - chordpro: |-
+      Um bom amigo e fiel achei, Jesus meu Salvador
+      Contar aquilo que fez por mim,
+      Eu quero sim e com fervor
+
+      {c: Coro}
+      Graça real sem fim mostra Jesus por mim
+      Gozo me dá alegria sem par que prazer! prazer!
+
+      Do mal não deixa de defender, Seguro bem estou
+      Com forte braço com Seu poder,
+      Ampara-me contente vou.
+
+      E quando necessitado sou, Eu posso recorrer
+      Ao Seu tesouro celestial,
+      E bênçãos ricas recolher
+
+      Em Cristo todos encontrarão, Amigo sem igual
+      Amigo que lhes concederá, Felicidade perenal
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

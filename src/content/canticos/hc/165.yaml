@@ -1,0 +1,37 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 165
+titulo: A Armadura Cristã
+versoes:
+  - chordpro: |-
+      Ao bom Combate vamos, repletos de amor,
+      Vestidos de justiça, ferventes no Senhor;
+      Co’os lombos bem cingidos de verdadeira luz,
+      Calçados do Evangelho do Salvador Jesus.
+
+      {soc: Coro}
+      De Deus, a armadura - de Cristo, o valor,
+      irmão meu, segura - p’ra seres vencedor.
+      {eoc}
+
+      Da fé, o escudo, que pode vos salvar
+      Dos dardos inflamados, que vem vos atirar
+      O grande inimigo, o astuto tentador
+      Que sempre vos procura tragar, Com seu furor.
+
+      {soc: Coro}
+      De Deus, a armadura - de Cristo, o valor,
+      irmão meu, segura - p’ra seres vencedor.
+      {eoc}
+
+      Entrai no bom combate, em nome do Senhor
+      Com zelo, com coragem, unidos em amor;
+      O inimigo, breve, assim, se vencerá,
+      E sob os pés nossos .Jesus nô-lo porá.
+
+      {soc: Coro}
+      De Deus, a armadura - de Cristo, o valor,
+      irmão meu, segura - p’ra seres vencedor.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 556
+titulo: Lê a Bíblia
+versoes:
+  - chordpro: |-
+      Se desejas conhecer
+      A mensagem do Senhor,
+      Tua alma enriquecer
+      Na Verdade e no Amor,
+
+      {soc: Coro}
+      Lê a Bíblia! - Teu fervor
+      Nela vem alimentar!
+      Tua vida redimida
+      No Senhor vai exultar.
+      Lê a Bíblia - Teu fervor
+      Nela vem alimentar!
+      Tua vida redimida
+      No Senhor vai exultar.
+      {eoc}
+
+      Se almejas alcançar
+      As promessas de Jesus
+      E pretendes caminhar
+      Sob a proteção da Cruz,
+
+      {soc: Coro}
+      Lê a Bíblia! - Teu fervor
+      Nela vem alimentar!
+      Tua vida redimida
+      No Senhor vai exultar.
+      Lê a Bíblia - Teu fervor
+      Nela vem alimentar!
+      Tua vida redimida
+      No Senhor vai exultar.
+      {eoc}
+
+      Se em verdade queres ir
+      Habitar com o Senhor,
+      Junto dele usufruir
+      Do mais rico e pleno amor.
+
+      {soc: Coro}
+      Lê a Bíblia! - Teu fervor
+      Nela vem alimentar!
+      Tua vida redimida
+      No Senhor vai exultar.
+      Lê a Bíblia - Teu fervor
+      Nela vem alimentar!
+      Tua vida redimida
+      No Senhor vai exultar.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

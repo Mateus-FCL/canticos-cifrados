@@ -1,0 +1,40 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 622
+titulo: Tão Grato me é Lembrar
+versoes:
+  - chordpro: |-
+      Tão grato me é lembrar
+      Que cada dia estou
+      Mais perto do celeste lar,
+      Em que morar eu vou!
+
+      {soc: Coro}
+      Cada vez mais perto do lar,
+      Perto do meu eterno lar,
+      Em que morar eu vou.
+      {eoc}
+
+      Em breve vou partir
+      Pra onde não há dor.
+      Delícias no céu vou fruir
+      Naquele lar de amor.
+
+      {soc: Coro}
+      Cada vez mais perto do lar,
+      Perto do meu eterno lar,
+      Em que morar eu vou.
+      {eoc}
+
+      O Mestre, que leal
+      Eu seja sempre aqui!
+      Pois quero junto aos salvos mil
+      Contigo estar ai.
+
+      {soc: Coro}
+      Cada vez mais perto do lar,
+      Perto do meu eterno lar,
+      Em que morar eu vou.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

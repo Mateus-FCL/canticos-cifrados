@@ -1,0 +1,27 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 221
+titulo: Convite
+versoes:
+  - chordpro: |-
+      "Vinde todos sem demora"
+      Diz o amado Redentor;
+      Ele salva, e mesmo agora
+      Vos convida com amor
+
+      Seu convite é admirável,
+      Vinde a Cristo, o bom Senhor!
+      Seu convite é aceitável,
+      Vinde ao vosso Salvador!
+
+      Ele está vos convidando
+      Para o divinal festim;
+      Voz eterna vos chamando:
+      "Pecadores, vinde a mim!"
+
+      Aos contritos pecadores
+      Vestes brancas ele dá;
+      Aflições, tristezas, dores,
+      Lá no céu não haverá.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

@@ -1,0 +1,31 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 207
+titulo: Mensagem Real
+pessoas:
+  - Flora Hamilton Cassel (1852-1911)
+  - Elijah Taylor Cassel (1849-1930)
+versoes:
+  - chordpro: |-
+      Sou forasteiro aqui, em terra estranha estou,
+      Do reino lá do céu, embaixador eu sou.
+      Meu Rei e Salvador, vos manda em Seu amor:
+      As boas novas de perdão.
+
+      {c: Coro}
+      Eis a mensagem que me deu,
+      Aquele que por nós morreu,
+      Reconciliai-vos já, é ordem que Ele dá,
+      Reconciliavos já com Deus!
+
+      É ordem do meu Rei, que todo pecador,
+      Arrependido já, confesse ao Salvador.
+      Todo pecado seu, pois Ele prometeu,
+      Dar o perdão por Seu amor.
+
+      No meu eterno lar, não há perturbação,
+      Eterno gozo e paz os salvos fruirão.
+      E quem obedecer a Cristo vai viver,
+      No Reino Eterno do meu Rei.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

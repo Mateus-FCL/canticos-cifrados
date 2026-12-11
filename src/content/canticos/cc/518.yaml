@@ -1,0 +1,24 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+hinario: cc
+numero: 518
+titulo: Glória
+pessoas:
+  - Lowell Mason (1792-1872)
+  - John Law (1813-1869)
+versoes:
+  - chordpro: |-
+      Há um lugar de paz, no mundo além,
+      Dos salvos a feliz, Jerusalém.
+      Oh! como dão louvor a Cristo seu Senhor,
+      Cantando com amor, sempre sem fim!
+      Cristo vos quer salvar; vinde e vereis.
+      Oh! vinde sem tardar, não hesiteis.
+      Com Ele ireis morar, paz com Jesus gozar
+      E nunca mais pecar, sempre sem fim!
+      Os que no céu estão, brilham na luz,
+      Gozando a salvação do bom Jesus.
+      Ao lar dos santos vêm, só os que nEle creem,
+      E muita glória tem, sempre sem fim!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

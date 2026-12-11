@@ -1,0 +1,26 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 24
+titulo: Deus É Amor
+pessoas:
+  - George Coles Stebbins (1846-1945)
+  - John Bowring (1792-1872)
+versoes:
+  - chordpro: |-
+      Deus é amor, a Sua graça conquistou meu coração;
+      Concedeu me vida eterna, paz e luz e salvação.
+
+      {c: Coro}
+      Deus é amor sim, Deus é amor!
+      Deus é amor sim, Deus é amor
+
+      Deus é amor, eis tudo acaba neste mundo de amargor;
+      Só perdura inalterável, Seu infindo e eterno amor.
+
+      Deus é amor, pois cuida sempre do Seu filho bom fiel;
+      Ele inspira, guia e livra como ao povo de Israel.
+
+      Deus é amor, vem auxilia a este pobre pecador;
+      Perdoado agora almeja proclamar o Teu amor.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

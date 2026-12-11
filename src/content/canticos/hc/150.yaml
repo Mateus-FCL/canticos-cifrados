@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 150
+titulo: Para Casamentos
+versoes:
+  - chordpro: |-
+      Cheios de contentamento
+      Estamos, Senhor amado,
+      Porque é o casamento
+      Um Teu bom mandado.
+
+      {soc: Coro}
+      Aos noivos dá proteção,
+      Concedendo o Teu amor,
+      Para eles em união,
+      Viverem p’ra Teu louvor.
+      {eoc}
+
+      Faze viverem guardados
+      Na Tua santa doutrina
+      E só andarem guiados
+      Por Tua mão divina.
+
+      {soc: Coro}
+      Aos noivos dá proteção,
+      Concedendo o Teu amor,
+      Para eles em união,
+      Viverem p’ra Teu louvor.
+      {eoc}
+
+      Confirma esta aliança,
+      Nós Te pedimos ainda,
+      Enchendo-os da esperança
+      Da Tua santa vinda.
+
+      {soc: Coro}
+      Aos noivos dá proteção,
+      Concedendo o Teu amor,
+      Para eles em união,
+      Viverem p’ra Teu louvor.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

@@ -1,0 +1,31 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 14
+titulo: O Deus de Abraão
+pessoas:
+  - Daniel Ben Judah Dayyam (século XV)
+  - Thomas Oliveira (1725-1799)
+  - Melodia Hebraica
+versoes:
+  - chordpro: |-
+      Ao Deus de Abraão louvai, do vasto céu Senhor
+      Eterno e poderoso Pai, e Deus de amor.
+      Augusto Deus Jeová, que terra e céu criou,
+      Minha alma o nome abençoará do Grande Eu Sou.
+
+      Ao Deus de Abraão louvai, eis, por mandado Seu,
+      Minha alma deixa a terra e vai gozar no céu
+      O mundo desprezei, seu lucro e seu louvor,
+      E Deus por meu quinhão tomei e Protetor.
+
+      Meu guia Deus será, Seu infinito amor
+      Feliz em tudo me fará por onde eu fôr.
+      Tomou-me pela mão, em trevas deu-me luz,
+      E dá-me eterna salvação por meu Jesus
+
+      Meu Deus por Si jurou; e nEle confiei,
+      E para o céu que preparou eu subirei.
+      Seu rosto irei eu ver, fiado em Seu amor,
+      E eu hei de sempre engrandecer Meu Redentor.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 483
+titulo: Ora Vem Jesus
+versoes:
+  - chordpro: |-
+      Disse Jesus, eis que presto Eu venho,
+      Trago comigo, também galardão;
+      Venho do céu com a glória que tenho,
+      O vigiai firmes na oração!
+
+      {soc: Coro}
+      Ora vem Jesus, gloriosa luz,
+      Ainda nós Te esperamos; ora vem Jesus!
+      De ver-Te, sedentos bradamos: Oh! Senhor Jesus
+      Por Ti velando estamos; ora vem, Jesus!
+      {eoc}
+
+      Disse Jesus, eis que presto Eu venho,
+      E os remidos pro céu levarei,
+      E em lugar do opróbrio do lenho,
+      Uma coroa pra eles darei!
+
+      {soc: Coro}
+      Ora vem Jesus, gloriosa luz,
+      Ainda nós Te esperamos; ora vem Jesus!
+      De ver-Te, sedentos bradamos: Oh! Senhor Jesus
+      Por Ti velando estamos; ora vem, Jesus!
+      {eoc}
+
+      Disse Jesus, eis que presto Eu venho,
+      A minha Igreja vou arrebatar;
+      Hoje buscai-Me com todo o empenho,
+      Para que Eu possa vos preparar!
+
+      {soc: Coro}
+      Ora vem Jesus, gloriosa luz,
+      Ainda nós Te esperamos; ora vem Jesus!
+      De ver-Te, sedentos bradamos: Oh! Senhor Jesus
+      Por Ti velando estamos; ora vem, Jesus!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

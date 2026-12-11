@@ -1,0 +1,12 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 421
+titulo: Careço de Jesus
+versoes:
+  - chordpro: |-
+      Quando de Ti careço
+      Jesus, meu Salvador!
+      O Teu amor, O vem m'alegrar,
+      Quando de Ti careço.
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

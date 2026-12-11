@@ -1,0 +1,22 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 173
+titulo: Mais Amor
+versoes:
+  - chordpro: |-
+      Ó meu Deus, Te peço: Dá-me mais amor,
+      Pois no teu serviço quero ter fervor!
+      Em teu Filho creio, nEle esperarei;
+      Cumpre o que Te rogo, meu bendito Rei.
+
+      Em Jesus confio, pois que me salvou;
+      Derramou seu sangue, seu amor mostrou,
+      E das densas trevas para a sua luz
+      Me tirou, e agora sempre me conduz.
+
+      Sempre hei de segui-Lo, sim, de coração,
+      Pois que me protege sua forte mão;
+      Ele é poderoso para me guiar
+      Sempre no caminho em que convém andar.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

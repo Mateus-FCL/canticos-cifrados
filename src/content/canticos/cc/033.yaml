@@ -1,0 +1,36 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 33
+titulo: Nasceu Jesus
+pessoas:
+  - Robert Lowry (1826-1899)
+  - Robert Hawkey Moreton (1844-1917)
+versoes:
+  - chordpro: |-
+      Nasce Jesus Fonte de luz,
+      Descem os anjos cantando;
+      Nasce Jesus é nossa Luz,
+      Trevas vem pois dissipando.
+      Nasce Jesus Fonte de luz,
+      Rompe as cadeias do forte,
+      Raia o dia da salvação, triunfante vem!
+      Salve Jesus, oh! firma Teu justo império,
+      Grato louvor, os homens e os anjos deem!
+
+      Nasce Jesus, Fonte de luz Oh glória Deus nas alturas;
+      Paz na terra aos homens, A quem quer Ele bem!
+
+      Deus nos amou e nos mandou,
+      Cristo seu Filho querido.
+      Deus nos amou Deus encarnou,
+      Vede o menino nascido!
+      Deus nos amou Deus nos amou,
+      Digam-no todos os povos;
+      Gozam paz e salvação todos os que creem.
+      Reino bendito, Reino de amor divino!
+      Eis que as nações, resgate por Cristo tem!
+
+      Nasce Jesus, Fonte de luz Oh glória Deus nas alturas;
+      Paz na terra aos homens, A quem quer Ele bem!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

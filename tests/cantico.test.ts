@@ -9,6 +9,7 @@ const versao = {
 };
 
 const cantico = {
+  hinario: 'hc',
   numero: 12,
   titulo: 'Cântico de Exemplo',
   versoes: [versao],
@@ -21,9 +22,30 @@ describe('canticoSchema', () => {
     expect(r.versoes[0]?.direitos).toBeUndefined();
   });
 
-  it('número é opcional', () => {
+  it('número é obrigatório (é o número do hino no hinário)', () => {
     const { numero: _, ...semNumero } = cantico;
-    expect(canticoSchema.safeParse(semNumero).success).toBe(true);
+    expect(canticoSchema.safeParse(semNumero).success).toBe(false);
+  });
+
+  it('hinário precisa ser hcc, hc ou cc', () => {
+    for (const hinario of ['hcc', 'hc', 'cc']) {
+      expect(canticoSchema.safeParse({ ...cantico, hinario }).success, hinario).toBe(true);
+    }
+    for (const hinario of ['HC', 'harpa', '', undefined]) {
+      expect(canticoSchema.safeParse({ ...cantico, hinario }).success, String(hinario)).toBe(false);
+    }
+  });
+
+  it('hino só com a letra não precisa de tom nem compasso', () => {
+    const soLetra = { chordpro: 'Chuvas de graça\nChuvas pedimos, Senhor' };
+    expect(canticoSchema.safeParse({ ...cantico, versoes: [soLetra] }).success).toBe(true);
+  });
+
+  it('com acordes na letra, o tom é obrigatório', () => {
+    const semTom = { compasso: '4/4', chordpro: '[G]Chuvas de graça' };
+    const r = canticoSchema.safeParse({ ...cantico, versoes: [semTom] });
+    expect(r.success).toBe(false);
+    expect(r.error?.issues[0]?.message).toMatch(/tom/);
   });
 
   it('número precisa ser inteiro positivo', () => {

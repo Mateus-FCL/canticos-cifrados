@@ -1,0 +1,41 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 344
+titulo: Deus Cuidará de Ti
+pessoas:
+  - Walter Stilman Martin (1862-1935)
+  - Civilla Durfee Martin (1869-1948)
+versoes:
+  - chordpro: |-
+      Aflito e triste coração,
+      Deus cuidará de ti!
+      Por ti opera a Sua mão,
+      que cuidará de ti.
+
+      {c: Coro}
+      Deus cuidará de ti,
+      em cada dia proverá;
+      Sim cuidará de ti,
+      Deus cuidará de ti!
+
+      Na dor cruel na provação,
+      Deus cuidará de ti!
+      Socorro dá e salvação,
+      pois cuidará de ti.
+
+      A tua fé Deus quer provar,
+      mas cuidará de ti!
+      O teu amor quer aumentar,
+      e cuidará de ti.
+
+      Nos seus tesouros tudo tens,
+      Deus cuidará de ti!
+      Terrestres e celestes bens,
+      Deus cuidará de ti.
+
+      O que é mister te pode dar,
+      Quem cuidará de ti!
+      Nos braços Seus te sustentar,
+      pois cuidará de ti.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

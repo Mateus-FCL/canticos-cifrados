@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 132
+titulo: Obreiros do Senhor
+versoes:
+  - chordpro: |-
+      Somos obreiros do Senhor,
+      À messe vamos, com amor,
+      A proclamar a salvação
+      De Cristo e o Seu perdão;
+      Pois trabalhemos por amor
+      De Cristo, nosso Salvador,
+      Que por nós o sangue derramou,
+      E no Calvário expirou.
+
+      {soc: Coro}
+      À colheita vinde já, pois Jesus vos chama;
+      “Todos devem trabalhar”, o Senhor proclama,
+      Breve, tudo findará, não se poderá segar;
+      Vinde crentes, vinde trabalhar.
+      {eoc}
+
+      O Evangelho, á pregai,
+      A todo mundo, sim chamai,
+      E, sem temor, as novas dai
+      E a bandeira levantai
+      Em nossas mãos Deus confiou,
+      A graça que nos enviou.
+      As novas dai, não vacileis,
+      Que a vitória obtereis.
+
+      {soc: Coro}
+      À colheita vinde já, pois Jesus vos chama;
+      “Todos devem trabalhar”, o Senhor proclama,
+      Breve, tudo findará, não se poderá segar;
+      Vinde crentes, vinde trabalhar.
+      {eoc}
+
+      As horas, prestes, passarão,
+      E nunca mais a vós virão,
+      Se não falardes de Jesus,
+      Alguns jamais verão a luz.
+      Ainda hoje há perdão,
+      O mundo jaz na perdição,
+      Oh! não desprezeis o favor
+      Do amoroso Salvador.
+
+      {soc: Coro}
+      À colheita vinde já, pois Jesus vos chama;
+      “Todos devem trabalhar”, o Senhor proclama,
+      Breve, tudo findará, não se poderá segar;
+      Vinde crentes, vinde trabalhar.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

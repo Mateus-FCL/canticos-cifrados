@@ -1,0 +1,39 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 268
+titulo: Confiante em Deus
+versoes:
+  - chordpro: |-
+      Sê tu, em Deus confiante;
+      Ora muito a Jesus,
+      E alegre, triunfante,
+      Leva sempre tua cruz.
+      No Senhor tem esperança;
+      Pois te guia Sua mão;
+      Vem a Ele, sem tardança,
+      E terás consolação.
+
+      {soc: Coro}
+      Glória, glória. Aleluia, aleluia a Jesus!
+      Aleluia! Glória a Jesus!
+      Glória, glória. Aleluia, aleluia a Jesus!
+      Aleluia ao Redentor! Amém.
+      {eoc}
+
+      Se aqui és perseguido,
+      Tens a glória do porvir;
+      Se estás enfraquecido,
+      Novas forças hão de vir;
+      Mesmo que o sol se turve,
+      Haja forte furacão,
+      Sê fiel, não te perturbes,
+      Crê em Deus, de coração.
+
+      {soc: Coro}
+      Glória, glória. Aleluia, aleluia a Jesus!
+      Aleluia! Glória a Jesus!
+      Glória, glória. Aleluia, aleluia a Jesus!
+      Aleluia ao Redentor! Amém.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

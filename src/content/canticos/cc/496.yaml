@@ -1,0 +1,27 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 496
+titulo: Rio da Vida
+versoes:
+  - chordpro: |-
+      Há um rio cristalino
+      Onde os santos viverão,
+      Nasce no divino trono
+      Para gozo do cristão.
+
+      Esse gozo nós teremos,
+      Por Jesus, o bom Senhor;
+      Para sempre viveremos
+      Com o nosso Redentor.
+
+      Junto às margens desse rio
+      Os remidos andarão,
+      Sempre a Cristo ali servindo,
+      Com sincera devoção.
+
+      Nós veremos breve o rio,
+      Finda a peregrinação,
+      E louvores sempiternos
+      Nossos lábios cantarão.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

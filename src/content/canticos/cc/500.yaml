@@ -1,0 +1,35 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+hinario: cc
+numero: 500
+titulo: Glória prá Mim
+pessoas:
+  - Charles H.Gabriel(1856-1932)
+versoes:
+  - chordpro: |-
+      Quando meu tempo de lutas passar,
+      Quando meu Deus para Si me chamar
+      Grato perante Jesus hei de estar;
+      Glória perene será para mim!
+      Sim há de ser, glória prá mim;
+      Glória prá mim, glória prá mim!
+      Quando puder o Seu rosto mirar,
+      Oh! há de ser grande glória prá mim!
+      Quando por graça do Seu grande amor
+      Eu alcançar o infinito favor,
+      De ir para perto do meu Salvador;
+      Glória perene será para mim!
+      Sim há de ser, glória prá mim;
+      Glória prá mim, glória prá mim!
+      Quando puder o Seu rosto mirar,
+      Oh! há de ser grande glória prá mim!
+      Muitos amigos ali hei de achar,
+      Paz, alegria, eternal bem estar
+      Mas quando meu Salvador me saudar;
+      Glória perene será para mim!
+      Sim há de ser, glória prá mim;
+      Glória prá mim, glória prá mim!
+      Quando puder o Seu rosto mirar,
+      Oh! há de ser grande glória prá mim!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

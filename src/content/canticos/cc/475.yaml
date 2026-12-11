@@ -1,0 +1,27 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 475
+titulo: Lutar
+versoes:
+  - chordpro: |-
+      Vamos batalhar, juntos pelejar,
+      Todos guerrear, vamos já!
+      O inimigo que com as hostes vem
+      Tão feroz e mau, quem vencerá?
+
+      Vamos, crentes, vamos já avante,
+      Firmes sempre contra Satanás!
+      Jesus Cristo é nosso Comandante,
+      Vai conosco o General capaz.
+
+      Vamos avançar, sem temor alçar
+      E fazer brilhar nossa luz!
+      Trevas vão fugir, glórias hão de vir,
+      Venham todos proclamar Jesus!
+
+      Ó glorioso Pai, o fiel não cai,
+      Sempre avante vai, vencedor!
+      Quando o fim chegar desse batalhar,
+      Vem nos coroar, por teu amor!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

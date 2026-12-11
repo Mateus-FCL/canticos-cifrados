@@ -1,0 +1,31 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 484
+titulo: Da Linda Pátria Estou Mui Longe
+pessoas:
+  - Stephen C.Foster (1826-1864)
+  - Justus Henry Nelson (1849-1931)
+versoes:
+  - chordpro: |-
+      Da linda pátria estou mui longe, triste eu estou,
+      Eu tenho de Jesus saudade; quando será que vou?
+      Passarinhos, belas flores, querem me encantar;
+      Oh! vão terrestres esplendores,
+      Não quero aqui ficar.
+
+      Jesus me deu fiel promessa, vem me buscar
+      Meu coração está com pressa,
+      Eu quero ao céu voar.
+      Meus pecados são mui grandes, e culpado sou;
+      Mas o Seu sangue põe-me limpo
+      E para a pátria vou!
+
+      Qual filho de seu lar saudoso, eu quero ir
+      Qual passarinho para o ninho,
+      Eu quero ao céu subir.
+      Sua vinda ao mundo é certa;
+      Quando não o sei,
+      Mas Ele me achará alerta
+      E para o céu irei!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

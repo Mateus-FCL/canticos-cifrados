@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 250
+titulo: Noiva de Jesus, Apronta-te
+versoes:
+  - chordpro: |-
+      A Cristo unida está a minh'alma,
+      Pois nEle eu tenho meu vero sustento;
+      Me enche de gozo do céu, e de calma;
+      Também me ensina os seus mandamentos.
+
+      {soc: Coro}
+      Ó Noiva de Jesus, apronta-te para ir
+      Para o eterno e santo reinado;
+      Que divinal amor irás lá, então, fruir
+      Com Jesus Cristo, o teu amado!
+      {eoc}
+
+      Na santa Igreja, com sangue remida,
+      Já é manifesta em mim Sua glória,
+      Que por Sua graça me foi concedida,
+      Na qual abrigado, terei a vitória.
+
+      {soc: Coro}
+      Ó Noiva de Jesus, apronta-te para ir
+      Para o eterno e santo reinado;
+      Que divinal amor irás lá, então, fruir
+      Com Jesus Cristo, o teu amado!
+      {eoc}
+
+      Assim eu desejo a Cristo unido,
+      Seguir o caminho pra bela cidade,
+      Pois nEle, dos males, sou bem protegido,
+      Também rodeado de Vera bondade.
+
+      {soc: Coro}
+      Ó Noiva de Jesus, apronta-te para ir
+      Para o eterno e santo reinado;
+      Que divinal amor irás lá, então, fruir
+      Com Jesus Cristo, o teu amado!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

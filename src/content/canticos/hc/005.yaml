@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 5
+titulo: Ó Desce Fogo Santo
+versoes:
+  - chordpro: |-
+      Espírito, alma e corpo,
+      Oferto a Ti, Senhor,
+      Como hóstia verdadeira,
+      Em oblação de amor.
+
+      {soc: Coro}
+      Eu tudo a Deus consagro
+      Em Cristo, o vivo altar;
+      Ó desce, fogo santo,
+      Do céu vem tu selar!
+      {eoc}
+
+      Sou teu, ó Jesus Cristo!
+      Teu sangue me comprou;
+      Eu quero a Tua graça,
+      Pois de Ti sempre sou.
+
+      {soc: Coro}
+      Eu tudo a Deus consagro
+      Em Cristo, o vivo altar;
+      Ó desce, fogo santo,
+      Do céu vem tu selar!
+      {eoc}
+
+      Espírito divino,
+      Do Pai a promissão;
+      Sedenta a alma pede,
+      A Ti, a santa unção.
+
+      {soc: Coro}
+      Eu tudo a Deus consagro
+      Em Cristo, o vivo altar;
+      Ó desce, fogo santo,
+      Do céu vem tu selar!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

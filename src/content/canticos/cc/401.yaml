@@ -1,0 +1,29 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 401
+titulo: Eu Sou de Jesus
+pessoas:
+  - Bentley DeForrest Ackley (1872-1958)
+  - James Rowe (1865-1933)
+versoes:
+  - chordpro: |-
+      Mui triste eu andava sem gozo e sem paz,
+      Mas eu hoje tenho alegria eficaz
+      E constantemente bendigo a meu Deus,
+      E é claro o motivo, pois sou de Jesus!.
+
+      {c: Coro}
+      Eu sou de Jesus aleluia, De Cristo Jesus meu Senhor;
+      Não quero falhar mas quero falar, Andar e viver com Jesus
+
+      Seguro vivia nas garra do mal,
+      O mundo atirou-me no abismo fatal.
+      Agora qual ave voando nos céus,
+      Eu vivo contente, pois sou de Jesus!
+
+      Oh alma turbada, porque lamentar?
+      No Mestre tu achas tesouros sem par.
+      Infinda a alegria, poder Salvação;
+      Oh! vem a Cristo sem hesitação!.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

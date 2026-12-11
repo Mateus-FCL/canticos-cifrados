@@ -1,0 +1,32 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 25
+titulo: Que Grande Amor
+pessoas:
+  - James McGranahan (1840-1907)
+  - Robert Boswell (1746-1804)
+versoes:
+  - chordpro: |-
+      Que grande amor, excelso amor,
+      que Cristo nos mostrou!
+      Prá se tornar o Salvador
+      a vida não negou.
+
+      {c: Coro}
+      Louvemos tão grande amor!
+      Sim, tão grande amor
+      Que Cristo assim nos manifesta;
+      Que maravilha de amor,
+      que nos trouxe para Deus.
+
+      Ninguém pois deve duvidar
+      do Seu tão grande amor;
+      Mas todos devem aceitar
+      o amor do Salvador.
+
+      O que esse amor de nós fará
+      é nos vedado ver;
+      Mas Cristo em breve voltará,
+      e nos fará saber.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

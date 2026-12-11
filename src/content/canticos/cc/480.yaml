@@ -1,0 +1,28 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+hinario: cc
+numero: 480
+titulo: Favor
+pessoas:
+  - Lowel Mason (1792-1872)
+  - Jane Cross Simpson (1811-1886)
+versoes:
+  - chordpro: |-
+      Deus de paz aos peregrinos,
+      Ouve com benigno amor,
+      E protege os pequeninos, dando-lhes favor,
+      E protege os pequeninos, dando-lhes favor.
+      Jesus Cristo, Luz divina,
+      Bênçãos dá ao pecador,
+      Traze-o à fonte cristalina, dá lhe Teu favor,
+      Traze-o à fonte cristalina, dá lhe Teu favor.
+      Verbo Eterno Deus bondoso,
+      Ao cansado viajor,
+      Manifesta-Te amoroso, dando-lhe favor,
+      Manifesta-Te amoroso, dando-lhe favor.
+      Rei divino Rei amado,
+      Sê o nosso protetor,
+      Guarda-nos do vil pecado, dá-nos Teu favor,
+      Guarda-nos do vil pecado, dá-nos Teu favor.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

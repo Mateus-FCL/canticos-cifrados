@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 158
+titulo: Que Farás de Jesus Cristo?
+versoes:
+  - chordpro: |-
+      Diante de Pilatos 'stá Jesus,
+      Por todos deixado em aflição,
+      O qual pergunta à multidão...
+      -"Que farei de Jesus Cristo?"
+
+      {soc: Coro}
+      Que farás de Jesus Cristo?
+      Responde, hoje, sim;
+      Diria um dia ao vê-Lo:
+      “Que fará Ele de mim?
+      {eoc}
+
+      Em julgamento ainda está
+      O Nazareno em aflição,
+      E se repete a pergunta, então:
+      -"Que farei de Jesus Crlsto?"
+
+      {soc: Coro}
+      Que farás de Jesus Cristo?
+      Responde, hoje, sim;
+      Diria um dia ao vê-Lo:
+      “Que fará Ele de mim?
+      {eoc}
+
+      Será julgado Jesus por ti,
+      Ou recebido com gratidão?
+      E, mui alegre, dirás, então:
+      -"Aceito a Jesus Cristo!"
+
+      {soc: Coro}
+      Que farás de Jesus Cristo?
+      Responde, hoje, sim;
+      Diria um dia ao vê-Lo:
+      “Que fará Ele de mim?
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

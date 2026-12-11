@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 123
+titulo: Cristo Voltará
+versoes:
+  - chordpro: |-
+      Um dia, Cristo voltará;
+      Ao ascender, o prometeu;
+      Do modo que subiu virá;
+      Há de ver o Rei Jesus, o povo Seu.
+
+      {soc: Coro}
+      Mui breve sim, Jesus virá,
+      Alegre O verá Seu povo;
+      Velando, todos devem sempre estar,
+      A fim de vê-Lo voltar.
+      {eoc}
+
+      Os mensageiros do Senhor,
+      Afirmam que Jesus virá;
+      E o poder Consolador
+      As fiéis promessas nos revelará.
+
+      {soc: Coro}
+      Mui breve sim, Jesus virá,
+      Alegre O verá Seu povo;
+      Velando, todos devem sempre estar,
+      A fim de vê-Lo voltar.
+      {eoc}
+
+      Oh! gozo sem comparação
+      No dia do meu Salvador,
+      Com a mui grande multidão,
+      Subiremos ao encontro do Senhor.
+
+      {soc: Coro}
+      Mui breve sim, Jesus virá,
+      Alegre O verá Seu povo;
+      Velando, todos devem sempre estar,
+      A fim de vê-Lo voltar.
+      {eoc}
+
+      Bem-vindo sejas, meu Senhor,
+      Em Tua gloriosa luz;
+      E nossa fá terá valor;
+      Nós dizemos: “Ora, vem Senhor Jesus”.
+
+      {soc: Coro}
+      Mui breve sim, Jesus virá,
+      Alegre O verá Seu povo;
+      Velando, todos devem sempre estar,
+      A fim de vê-Lo voltar.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

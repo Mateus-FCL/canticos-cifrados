@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 370
+titulo: Grato a Ti
+versoes:
+  - chordpro: |-
+      Ó meu Senhor, dá-me mais gratidão,
+      Por tudo que Tu fizeste por mim
+      Por Tua graça no meu coração,
+      Que me encheu de ventura sem fim!
+
+      {soc: Coro}
+      Mais grato a Ti, mais grato a Ti.
+      Mais consagrado, ó faz-me, Senhor!
+      Mais humilhado e cheio de amor
+      Faz-me mais grato a ti, mais grato a Ti!
+      {eoc}
+
+      De graça deste ao meu coração
+      A santidade, a paz e a fé;
+      Gozo celeste e consolação,
+      E liberdade de estar aos Teus pés.
+
+      {soc: Coro}
+      Mais grato a Ti, mais grato a Ti.
+      Mais consagrado, ó faz-me, Senhor!
+      Mais humilhado e cheio de amor
+      Faz-me mais grato a ti, mais grato a Ti!
+      {eoc}
+
+      O meu Senhor, Tu fizeste por mim,
+      O que ninguém poderia fazer;
+      Na cruz pregado verteste, assim,
+      Sangue, no qual sempre posso vencer!
+
+      {soc: Coro}
+      Mais grato a Ti, mais grato a Ti.
+      Mais consagrado, ó faz-me, Senhor!
+      Mais humilhado e cheio de amor
+      Faz-me mais grato a ti, mais grato a Ti!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

@@ -1,0 +1,68 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 295
+titulo: Novo Canto de Louvor
+versoes:
+  - chordpro: |-
+      Novo canto de louvor,
+      Canta já meu coração;
+      Hino de paz a de amor,
+      Que me traz consolação.
+
+      {soc: Coro}
+      Ouve quão doce e o louvor,
+      Ao Cordeiro divinal!
+      Jesus, canto inspirador,
+      Harmonia angelical
+      {eoc}
+
+      Canto hinos de louvor,
+      Porque Cristo me salvou
+      Deste mundo enganador;
+      Sobre a rocha me firmou
+      .
+
+      {soc: Coro}
+      Ouve quão doce e o louvor,
+      Ao Cordeiro divinal!
+      Jesus, canto inspirador,
+      Harmonia angelical
+      {eoc}
+
+      Este canto novo é
+      Cada noite que passar;
+      Sombras dão lugar à fé,
+      Se a Deus louvor cantar.
+
+      {soc: Coro}
+      Ouve quão doce e o louvor,
+      Ao Cordeiro divinal!
+      Jesus, canto inspirador,
+      Harmonia angelical
+      {eoc}
+
+      Quando o coração vibrar,
+      Os acordes lá do céu,
+      E da rola a voz soar,
+      No jardim do nosso Deus.
+
+      {soc: Coro}
+      Ouve quão doce e o louvor,
+      Ao Cordeiro divinal!
+      Jesus, canto inspirador,
+      Harmonia angelical
+      {eoc}
+
+      Quando meu Jesus voltar,
+      E levar-me com os Seus,
+      Inda eu irei cantar,
+      Este hino lá nos céus.
+
+      {soc: Coro}
+      Ouve quão doce e o louvor,
+      Ao Cordeiro divinal!
+      Jesus, canto inspirador,
+      Harmonia angelical
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

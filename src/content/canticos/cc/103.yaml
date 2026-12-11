@@ -1,0 +1,32 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 103
+titulo: Jesus Vindo
+versoes:
+  - chordpro: |-
+      Jesus desceu, a Bíblia o diz,
+      do seu celeste lar,
+      a fim de o grande amor de Deus
+      aos homens declarar.
+
+      Jesus morreu, a Bíblia o diz,
+      e fez expiação
+      do nosso mal, e, assim, achou
+      um meio de perdão.
+
+      A Bíblia diz que ressurgiu,
+      da morte vencedor,
+      e desde agora pode ser
+      o nosso Salvador.
+
+      A Bíblia diz que voltará,
+      a fim de nos levar
+      do mundo e da tristeza, aqui,
+      ao seu bendito lar.
+
+      A Bíblia diz-nos que Jesus
+      no mundo reinará;
+      então, Senhor universal,
+      louvor sem fim terá.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

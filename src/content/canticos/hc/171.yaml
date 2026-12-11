@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 171
+titulo: Um Pecador Remido
+versoes:
+  - chordpro: |-
+      Era um pecador, andava sem Jesus,
+      Não tinha esperança, nem divina luz;
+      Hoje sou remido, Cristo me salvou,
+      Co’o Seu sangue me lavou!
+
+      {soc: Coro}
+      Que amor me concedeu Jesus,
+      Gozo santo e celeste luz;
+      Cristo, breve, do céu descerá,
+      E consigo, então, me levará.
+      {eoc}
+
+      O Consolador já veio em mim morar,
+      A Palavra santa veio iluminar;
+      Quero ser guiado por tão clara luz,
+      Que a Cristo me conduz.
+
+      {soc: Coro}
+      Que amor me concedeu Jesus,
+      Gozo santo e celeste luz;
+      Cristo, breve, do céu descerá,
+      E consigo, então, me levará.
+      {eoc}
+
+      Vem, Jesus amado, vem sem demorar,
+      Eu estou ansioso pra no céu entrar;
+      Vem sem mais tardança, faz raiar a luz,
+      "Ora vem, Senhor Jesus"
+
+      {soc: Coro}
+      Que amor me concedeu Jesus,
+      Gozo santo e celeste luz;
+      Cristo, breve, do céu descerá,
+      E consigo, então, me levará.
+      {eoc}
+
+      Queres, pecador, gozar a salvação?
+      Vem a Cristo, hoje, receber perdão,
+      Cristo te aceita, pobre pecador,
+      Nos Seus braços de amor!
+
+      {soc: Coro}
+      Que amor me concedeu Jesus,
+      Gozo santo e celeste luz;
+      Cristo, breve, do céu descerá,
+      E consigo, então, me levará.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

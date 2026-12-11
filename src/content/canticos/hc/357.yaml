@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 357
+titulo: O Fim das Lutas
+versoes:
+  - chordpro: |-
+      Quando esta vida de lutas cessar,
+      Vou para o céu meu descanso gozar
+      Com meu Jesus, lá na glória sem fim;
+      Oh! Que ventura será para mim!
+
+      {soc: Coro}
+      Oh! Que prazer! Glória a Jesus!
+      Eu hei de ver no céu de luz;
+      Nunca morrer, a Jesus sempre ver,
+      Oh! Será gozo eterno, p’ra mim!
+      {eoc}
+
+      Penso na paz e no grande amor,
+      Do lar celeste do meu Salvador;
+      Em ver Seu rosto, em sorrir também,
+      Na grande glória do dia que vem.
+
+      {soc: Coro}
+      Oh! Que prazer! Glória a Jesus!
+      Eu hei de ver no céu de luz;
+      Nunca morrer, a Jesus sempre ver,
+      Oh! Será gozo eterno, p’ra mim!
+      {eoc}
+
+      Pais e amigos, irmãos, hão de estar
+      No santo rio, de gozo a cantar,
+      Sempre alegres, louvando ao Senhor,
+      Gozando bênçãos do seu Criador.
+
+      {soc: Coro}
+      Oh! Que prazer! Glória a Jesus!
+      Eu hei de ver no céu de luz;
+      Nunca morrer, a Jesus sempre ver,
+      Oh! Será gozo eterno, p’ra mim!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

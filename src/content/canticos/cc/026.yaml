@@ -1,0 +1,26 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 26
+titulo: Rei Excelso
+pessoas:
+  - George Frederick Haendel (1685-1759)
+  - Isaac Watts (1674-1748)
+versoes:
+  - chordpro: |-
+      Cantai que o Salvador chegou; acolha a terra o Rei!
+      Leais nações, a Ele só, contentes vos rendei,
+      Contentes vos rendei; oh sim, contentes vos rendei!
+
+      Ao mundo o gozo proclamai, do reino de Jesus!
+      Ó terra e mar, e céus cantai, a resplendente luz,
+      A resplendente luz; a grande e resplendente luz!
+
+      Pecados, dores, morte já, vencidos dEle são,
+      A paz Jesus concederá; em régia profusão,
+      Em régia profusão; oh sim em régia profusão.
+
+      Verdade e amor são Sua lei, os povos acharão,
+      Que é justo e bom, o excelso Rei, e Lhe obedecerão,
+      E Lhe obedecerão; sim todos Lhe obedecerão!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

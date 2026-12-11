@@ -1,0 +1,36 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 52
+titulo: Jesus Glorioso
+versoes:
+  - chordpro: |-
+      Oh! sim, Jesus é tão maravilhoso
+      que Deus lhe deu o nome: o santo de Israel,
+      e lhe chamou de Todo-Poderoso
+      e Deus da paz, Senhor, Emanuel.
+      O Cristo Rei, que a santa lei
+      cumpriu com gozo, é sol divino e Salvador fiel.
+
+      {c: Coro}
+      Só Cristo Salvador, em tudo é vencedor;
+      pois padeceu, na cruz sofreu humilhação!
+      Ó vinde desfrutar o seu amor;
+      buscai com grande ardor,
+      com devocão o seu favor.
+      Amai, irmãos, a quem nos deu perdão!
+
+      Jesus Senhor assim glorificado,
+      do céu notando o povo entregue a todo mal,
+      quis vir aqui salvá-lo do pecado,
+      e o fez, porém, com grande dor moral.
+      Cumpriu a lei, salvou a grei do triste estado,
+      e encheu-a de favor celestial.
+
+      Notai, irmãos, e vede que bondade!
+      Jamais se ouviu de alguém que assim provasse amar.
+      Deveis ouvir Jesus com lealdade
+      dizer que Deus por Cristo pode dar Real perdão,
+      a Salvação e liberdade!
+      Ó vinde a Cristo a vida consagrar!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

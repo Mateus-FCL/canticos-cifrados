@@ -1,0 +1,27 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 90
+titulo: Contemplação
+versoes:
+  - chordpro: |-
+      Olhando o lenho crucial,
+      em que morreu da glória o Rei,
+      às honras, vida mundanal
+      desprezo eterno votarei.
+
+      E não permitas, meu Senhor,
+      que me glorie eu, senão
+      na morte do meu Redentor,
+      que me salvou da perdição.
+
+      Olhai! da ensangüentada cruz,
+      torrentes de tristeza e amor!
+      Que dor, que amor do meu Jesus!
+      Por mim, seu vil perseguidor.
+
+      Se o mundo inteiro fosse meu,
+      seria oferta sem valor;
+      tudo o que sou, Senhor, é teu,
+      minha alma e todo o meu amor.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

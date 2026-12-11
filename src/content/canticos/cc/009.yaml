@@ -1,0 +1,30 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 9
+titulo: Santo Santo
+pessoas:
+  - Reginald Heber (1783-1826)
+  - John Bacchus Dykes (1823-1876)
+versoes:
+  - chordpro: |-
+      Santo! Santo! Santo! Deus onipotente
+      Cedo de manhã, cantaremos Teu louvor.
+      Santo! Santo! Santo! Deus Jeová Triúno!
+      És um só Deus excelso Criador.
+
+      Santo! Santo! Santo! Todos os remidos,
+      Juntos com os anjos, proclamam Teu louvor.
+      Antes de formar-se o firmamento e a terra,
+      Eras e sempre és e hás de ser, Senhor.
+
+      Santo! Santo! Santo! Nós os pecadores
+      Não podemos ver Tua glória sem tremor.
+      Tu somente és santo; não há nenhum outro
+      Puro e perfeito, excelso Benfeitor.
+
+      Santo! Santo! Santo! Deus onipotente!
+      Tuas obras louvam Teu nome com fervor.
+      Santo! Santo! Santo! justo e compassivo!
+      És um só Deus, supremo Criador.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

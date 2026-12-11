@@ -1,0 +1,28 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 50
+titulo: A Velha História
+pessoas:
+  - William Howard Doane (1832-1915)
+  - Katherine Hankey (1834-1911)
+versoes:
+  - chordpro: |-
+      Contai-me a velha história, do Grande Salvador
+      De Cristo e Sua glória, de Cristo e seu amor
+      Com calma e com paciência; pois quero penetrar
+      À altura do mistério: que Deus nos pode amar.
+
+      {c: Coro}
+      Contai-me a velha história, contai-me a velha história
+      Contai-me a velha história; de Cristo e seu amor.
+
+      Falai-me com doçura, do amante Redentor
+      Falai com sentimento pois sou um pecador!
+      Querendo consolar-me, em tempos de aflição
+      Sempre essa velha história; dizei do coração.
+
+      Se o brilho deste mundo, toldar do céu a luz,
+      Narrai a mesma história; da graça de Jesus
+      E quando enfim a glória do mundo além raiar,
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

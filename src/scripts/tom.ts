@@ -37,7 +37,8 @@ export function iniciarTrocaDeTom() {
   const cifra = document.querySelector<HTMLElement>('.cifra');
   const botao = document.querySelector<HTMLButtonElement>('.abrir-tom');
   const tela = document.querySelector<HTMLDialogElement>('.tela-tom');
-  if (!cifra || !botao || !tela) return;
+  // Hino só com a letra (sem tom): o botão "Trocar tom" continua escondido.
+  if (!cifra || !botao || !tela || !cifra.dataset['tom']) return;
 
   const id = cifra.dataset['id'] ?? '';
   const original = cifra.dataset['tom'] ?? '';

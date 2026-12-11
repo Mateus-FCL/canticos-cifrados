@@ -1,0 +1,36 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 36
+titulo: O Amor de Jesus
+pessoas:
+  - Philip Paul Bliss (1838-1876)
+  - Manuel A.Santos (1886-1962)
+versoes:
+  - chordpro: |-
+      Oh! maravilha do amor de Jesus,
+      Desse admirável amor sem igual!
+      Cristo penou e morreu numa cruz,
+      Para salvar-me da morte eternal.
+
+      {c: Coro}
+      Cristo meu Mestre veio por mim,
+      Veio por mim veio por mim
+      Cristo meu Mestre veio por mim,
+      Veio prá me salvar
+
+      Oh! duvidar poderei eu jamais,
+      Desse insondável amor de Jesus.
+      Ele me veio trazer Sua paz,
+      Dando-me entrada no reino de luz
+
+      Cristo meu Mestre divino, meu Deus,
+      Quis me remir e me dar Seu favor,
+      Ele me abriu o caminho dos céus,
+      E me adotou como filho de amor
+
+      Vou me entregar a Jesus e fiel,
+      Quero fazer conhecido esse amor
+      Que me salvou de uma morte cruel,
+      Quero viver para meu Salvador.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

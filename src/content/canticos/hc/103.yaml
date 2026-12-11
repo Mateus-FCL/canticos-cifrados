@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 103
+titulo: Caminhemos na Luz
+versoes:
+  - chordpro: |-
+      Há uma luz, bendita luz,
+      Que vem a nós dos céus;
+      A face do Senhor Jesus
+      Reflete o amor de Deus.
+
+      {soc: Coro}
+      Caminhemos na luz
+      Caminhemos na luz de Deus.
+      Caminhemos na luz
+      Caminhemos na luz de Deus.
+      {eoc}
+
+      Há uma gloriosa luz
+      Guiando o nosso andar,
+      Nos santos passos de Jesus,
+      ‘Tó chegarmos ao lar.
+
+      {soc: Coro}
+      Caminhemos na luz
+      Caminhemos na luz de Deus.
+      Caminhemos na luz
+      Caminhemos na luz de Deus.
+      {eoc}
+
+      Há uma luz, a santa luz
+      Na qual podemos ver
+      No lindo céu, a glória à flux,
+      Que vamos receber.
+
+      {soc: Coro}
+      Caminhemos na luz
+      Caminhemos na luz de Deus.
+      Caminhemos na luz
+      Caminhemos na luz de Deus.
+      {eoc}
+
+      Em santa e bendita luz.
+      Cercado de esplendor,
+      Virá O que morreu na cruz,
+      Nosso amado Senhor.
+
+      {soc: Coro}
+      Caminhemos na luz
+      Caminhemos na luz de Deus.
+      Caminhemos na luz
+      Caminhemos na luz de Deus.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

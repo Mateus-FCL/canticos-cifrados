@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 127
+titulo: O Senhor da Ceifa Chama
+versoes:
+  - chordpro: |-
+      O Senhor da ceifa está chamando:
+      “Quem quer ir por Mim a procurar
+      Almas que no mundo, vão chorando;
+      Sem da salvação participar?”
+
+      {soc: Coro}
+      Fala Deus! Fala Deus!
+      Toca-me com brasa do altar;
+      Fala Deus! Fala Deus!
+      Sim, alegre, atendo ao Teu mandar.
+      {eoc}
+
+      O profeta a Deus se aproximando,
+      Considera-se um pecador,
+      Mas, o fogo santo o queimando,
+      Torna-o útil para seu Senhor.
+
+      {soc: Coro}
+      Fala Deus! Fala Deus!
+      Toca-me com brasa do altar;
+      Fala Deus! Fala Deus!
+      Sim, alegre, atendo ao Teu mandar.
+      {eoc}
+
+      Muitos são os que vão expirando
+      Sem ter esperança de ver Deus:
+      Vai depressa lhes anunciando,
+      Que Jesus os leva para os céus.
+
+      {soc: Coro}
+      Fala Deus! Fala Deus!
+      Toca-me com brasa do altar;
+      Fala Deus! Fala Deus!
+      Sim, alegre, atendo ao Teu mandar.
+      {eoc}
+
+      Breve, os trabalhos serão findos,
+      Bênçãos vão os servos desfrutar;
+      E Jesus os saudará: “Bem-vindos",
+      Esta glória espero alcançar.
+
+      {soc: Coro}
+      Fala Deus! Fala Deus!
+      Toca-me com brasa do altar;
+      Fala Deus! Fala Deus!
+      Sim, alegre, atendo ao Teu mandar.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

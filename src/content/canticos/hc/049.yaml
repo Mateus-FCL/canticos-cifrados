@@ -1,0 +1,39 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 49
+titulo: Aleluia! Já Creio
+versoes:
+  - chordpro: |-
+      Deus tem prometido a salvação dar.
+      A quem em Seu Filho Jesus confiar.
+
+      {soc: Coro}
+      Aleluia! Já creio em Cr!sto Jesus.
+      E salvo já estou, pelo sangue da cruz!
+      {eoc}
+
+      Foi tal Seu amor, que me substituiu,
+      E sobre o Calvário, minh’alma remiu!
+
+      {soc: Coro}
+      Aleluia! Já creio em Cr!sto Jesus.
+      E salvo já estou, pelo sangue da cruz!
+      {eoc}
+
+      Não posso jamais desse amor duvidar;
+      Não posso senão aos Seus pés me prostrar.
+
+      {soc: Coro}
+      Aleluia! Já creio em Cr!sto Jesus.
+      E salvo já estou, pelo sangue da cruz!
+      {eoc}
+
+      E, quando, na glória, eu vir meu bom Rei,
+      Com todos os santos ali cantarei.
+
+      {soc: Coro}
+      Aleluia! Já creio em Cr!sto Jesus.
+      E salvo já estou, pelo sangue da cruz!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

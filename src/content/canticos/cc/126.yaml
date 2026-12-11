@@ -1,0 +1,35 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 126
+titulo: Louvai
+pessoas:
+  - Chester G.Allen (1838-1878)
+  - Fanny Jane Crosby (1820-1915)
+versoes:
+  - chordpro: |-
+      Louvai, louvai, Cristo o bom Mestre divino,
+      Por nós na cruz, Ele sofreu, morreu.
+      Perdão, perdão hoje aos contritos outorga,
+      Pois precioso sangue na cruz verteu.
+      Sim louvai-O, ei-Lo tão exaltado,
+      Mediador que nunca nos faltará.
+
+      {c: Coro}
+      Louvai, louvai, falai da Sua grandeza,
+      Do perdão da graça que a todos dá!
+
+      Louvai, louvai, Cristo o bom Mestre divino,
+      Conselhos bons dá Ele ao pecador.
+      Anunciai as bênçãos maravilhosas,
+      Concedidas por esse Salvador.
+      Ide todos, servos de Jesus Cristo,
+      Ele nunca vos abandonará.
+
+      Louvai, louvai, Cristo o bom Mestre divino,
+      Cantai, cantai Seu grande amor cantai.
+      Fiéis cantai, de coração bem unidos,
+      Seu poder e glória louvai louvai.
+      Qual pastor que cuida do seu rebanho,
+      Cristo assim os crentes protegerá.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

@@ -1,0 +1,37 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 334
+titulo: O Fim Vem, Cuidado!
+versoes:
+  - chordpro: |-
+      O fim de todas coisas vem, não tarda, cuidado!
+      Não queiras hoje recusar a graça do Salvador:
+      Procura bem depressa, ficar abrigado,
+      No sangue do Cordeiro, no sangue remidor.
+
+      {soc: Coro}
+      Que sangue precioso, saiu de meu Jesus!
+      Que sangue glorioso, vertido foi, na cruz!
+      {eoc}
+
+      O fundamento do cristão é a rocha eleita,
+      Por isco pode resistir os ventos da tentação.
+      A todo o que sincero, a Cristo aceita,
+      O sangue do Cordeiro garante salvação.
+
+      {soc: Coro}
+      Que sangue precioso, saiu de meu Jesus!
+      Que sangue glorioso, vertido foi, na cruz!
+      {eoc}
+
+      Quem pois ouvir, há de viver com Cristo na glória,
+      Quem não ouvir há de morrer, tormentos padecerá,
+      Pois quem deseja sobre o mal a vitória,
+      No sangue do Cordeiro poder encontrará.
+
+      {soc: Coro}
+      Que sangue precioso, saiu de meu Jesus!
+      Que sangue glorioso, vertido foi, na cruz!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

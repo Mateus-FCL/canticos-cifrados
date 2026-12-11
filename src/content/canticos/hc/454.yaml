@@ -1,0 +1,31 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 454
+titulo: Alegrai-vos, ó Remidos
+versoes:
+  - chordpro: |-
+      Glorioso é o Cordeiro,
+      Ele é digno de louvor;
+      É o resgate verdadeiro
+      Do pecado e do horror,
+      Alegrai-vos, ó remidos;
+      Cantai glória ao Redentor!
+
+      {soc: Coro}
+      Aleluia! Aleluia! Cantai glória e dai louvor!
+      Aleluia! Aleluia! Cantai glória ao Redentor!
+      {eoc}
+
+      Honra, glória e domínio
+      A Jesus, o Rei dos reis!
+      Que no santo vaticínio
+      É a luz dos Seus fiéis.
+      Alegrai-vos, ó remidos:
+      Cantai glória, e vencereis!
+
+      {soc: Coro}
+      Aleluia! Aleluia! Cantai glória e dai louvor!
+      Aleluia! Aleluia! Cantai glória ao Redentor!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

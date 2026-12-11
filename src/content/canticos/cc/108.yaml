@@ -1,0 +1,30 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 108
+titulo: Chamada Final
+pessoas:
+  - James Milton Black (1856-1938)
+versoes:
+  - chordpro: |-
+      Quando Cristo sua trombeta lá no céu mandar tocar,
+      Quando o dia mui glorioso lá romper;
+      E aos remidos desta terra meu Jesus se incorporar,
+      E fizer-se então chamada lá estarei.
+
+      {c: Coro}
+      Quando se fizer chamada;
+      quando se fizer chamada,
+      Quando se fizer chamada,
+      Quando se fizer chamada lá estarei!
+
+      Neste tão glorioso dia quando o crente ressurgir,
+      E da glória de Jesus participar.
+      Quando os crentes ressurgidos o saudarem no porvir,
+      E fizer-se então chamada lá estarei.
+
+      Lidarei então prá Cristo té o dia terminar,
+      Falarei do Seu amor por nós aqui.
+      Quando pois findar a vida e o labor aqui cessar,
+      E fizer-se então chamada lá estarei.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

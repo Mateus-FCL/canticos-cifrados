@@ -1,0 +1,47 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 234
+titulo: O Gozo Dos Santos
+versoes:
+  - chordpro: |-
+      O gozo dos santos é o amor de Jesus.
+      Grande é este amor que paz nos produz!
+      A fonte da vida, que nos dá vigor,
+      É o sangue de Cristo vertido em dor!
+
+      {soc: Coro}
+      Oh! Vê ali na cruz a graça de Jesus,
+      Amor potente, que gozo produz!
+      {eoc}
+
+      Ó vê, "eis o Homem" que padece ali,
+      Coberto de sangue, ferido por ti.
+      Estampa na face tão enorme dor
+      De ‘spinhos coroa possui meu Senhor!
+
+      {soc: Coro}
+      Oh! Vê ali na cruz a graça de Jesus,
+      Amor potente, que gozo produz!
+      {eoc}
+
+      Com cravos, furados tem os pés e as mãos;
+      Pregado no lenho, em grande aflição;
+      Aberto Seu lado co'a lança Cruel
+      Sai água e sangue do Emanuel!
+
+      {soc: Coro}
+      Oh! Vê ali na cruz a graça de Jesus,
+      Amor potente, que gozo produz!
+      {eoc}
+
+      Por Cristo Cumprida foi a obra de amor,
+      Morreu qual Cordeiro, por ti pecador;
+      Confiando agora na obra da Cruz,
+      A vida nós temos por Cristo Jesus.
+
+      {soc: Coro}
+      Oh! Vê ali na cruz a graça de Jesus,
+      Amor potente, que gozo produz!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

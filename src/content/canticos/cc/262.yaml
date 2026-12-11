@@ -1,0 +1,12 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 262
+titulo: Contrição
+versoes:
+  - chordpro: |-
+      A teus pés prostrados
+      Eis-nos, Salvador!
+      Vem agora mesmo encher-nos
+      Do teu grande amor!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

@@ -1,0 +1,27 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 532
+titulo: Ó Meninos, Vinde
+versoes:
+  - chordpro: |-
+      Ó meninos, vinde agora
+      A Jesus, Salvador,
+      O qual vos espera;
+      Quer-vos dar seu amor.
+
+      Vinde todos sem demora,
+      Vinde já sem temer;
+      Jesus vos aceita
+      Com imenso prazer.
+
+      Ele chama com ternura:
+      "Vinde todos a mim,
+      Gozar no meu seio
+      Segurança sem fim."
+
+      Sim, Jesus nós, pequeninos,
+      Pressa temos de vir
+      A teus braços fortes,
+      Teu amor possuir.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

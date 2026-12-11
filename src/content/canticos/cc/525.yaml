@@ -1,0 +1,27 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+hinario: cc
+numero: 525
+titulo: Vinde Meninos
+pessoas:
+  - George F.Root (1820-1895)
+versoes:
+  - chordpro: |-
+      Vinde meninos vinde a Jesus, Ele ganhou-vos bençãos na cruz;
+      Os pequeninos Ele conduz, oh! vinde ao Salvador!
+      Que alegria, sem pecado ou mal, reunir-nos todos afinal;
+      Juntos na pátria celestial, perto do Salvador!
+      Já sem demora a todos convém, ir caminhando à glória de além;
+      Cristo vos chama, quer vosso bem, oh! vinde ao Salvador!
+      Que alegria, sem pecado ou mal, reunir-nos todos afinal;
+      Juntos na pátria celestial, perto do Salvador!
+      Que ama os meninos, Cristo voz diz, Ele quer dar-vos vida feliz.
+      Para habitar no lindo país, oh! vinde ao Salvador!
+      Que alegria, sem pecado ou mal, reunir-nos todos afinal;
+      Juntos na pátria celestial, perto do Salvador!
+      Eis a chamada: "vinde hoje a Mim" outro não há que vos ame assim;
+      Seu é amor que nunca tem fim, oh! vinde ao Salvador!
+      Que alegria, sem pecado ou mal, reunir-nos todos afinal;
+      Juntos na pátria celestial, perto do Salvador!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

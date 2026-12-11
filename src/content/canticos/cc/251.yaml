@@ -1,0 +1,24 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 251
+titulo: Quase Achegado
+pessoas:
+  - Philip Paul Bliss (1838-1876)
+versoes:
+  - chordpro: |-
+      Quase achegado ao bom Salvador,
+      Chega mais perto sim pecador;
+      Não penses em dizer: hoje não pode ser;
+      Vou amanhã fazer a decisão!
+
+      Se resolveste a Cristo seguir,
+      Hoje é o tempo de decidir;
+      Ouve essa voz de amor que diz ó pecador;
+      Tempo não há melhor pra salvação!
+
+      Quase não basta faz perigar,
+      Tua esperança de ao céu chegar;
+      Quase não valerá, nunca te salvará;
+      Mas sim, te levará à perdição!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

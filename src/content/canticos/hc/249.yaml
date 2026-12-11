@@ -1,0 +1,47 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 249
+titulo: Ó vem, Senhor, e Habita
+versoes:
+  - chordpro: |-
+      Ó vem, Senhor, e habita no meu coração;
+      Dá-me a graça bendita por Tua compaixão.
+
+      {soc: Coro}
+      Ó meu Deus vem dar-me
+      O dom do Consolador;
+      Vem hoje selar-me,
+      Enchendo-me do Teu amor!
+      {eoc}
+
+      Dia de paz e de gozo eu vou desfrutar,
+      Quando Jesus glorioso minh’alma batizar.
+
+      {soc: Coro}
+      Ó meu Deus vem dar-me
+      O dom do Consolador;
+      Vem hoje selar-me,
+      Enchendo-me do Teu amor!
+      {eoc}
+
+      Do Teu amor puro e santo sempre falarei;
+      Mesmo com dor e com pranto a Cristo louvarei.
+
+      {soc: Coro}
+      Ó meu Deus vem dar-me
+      O dom do Consolador;
+      Vem hoje selar-me,
+      Enchendo-me do Teu amor!
+      {eoc}
+
+      Ó Deus, Te peço agora, ouve-me Senhor
+      Batiza-me nesta hora, no Teu Consolador!
+
+      {soc: Coro}
+      Ó meu Deus vem dar-me
+      O dom do Consolador;
+      Vem hoje selar-me,
+      Enchendo-me do Teu amor!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

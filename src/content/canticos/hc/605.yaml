@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 605
+titulo: Quero te Servir
+versoes:
+  - chordpro: |-
+      Quero, Jesus, fazer o teu querer;
+      Quero servir-te, sim.
+      Tua palavra sempre obedecer,
+      Pois tens amado a mim.
+
+      {soc: Coro}
+      Quero Te servir
+      Oh! meu Salvador
+      Quero Te servir,
+      Pois és o meu Pastor.
+      {eoc}
+
+      Nesta jornada sempre confiarei
+      No teu grandioso amor.
+      Tua mensagem sempre levarei
+      Aos que padecem dor.
+
+      {soc: Coro}
+      Quero Te servir
+      Oh! meu Salvador
+      Quero Te servir,
+      Pois és o meu Pastor.
+      {eoc}
+
+      Um dia, aqui, as lutas findarão;
+      Contigo estarei.
+      Alegre irei, sim, à feliz Sião,
+      Com tua santa grei.
+
+      {soc: Coro}
+      Quero Te servir
+      Oh! meu Salvador
+      Quero Te servir,
+      Pois és o meu Pastor.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

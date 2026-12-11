@@ -40,6 +40,14 @@ describe('o que falta preencher na sugestão', () => {
     expect(erros.bpm).toBe('O BPM fica entre 30 e 300.');
   });
 
+  it('só a letra (sem acordes): tom e compasso podem ficar em branco', () => {
+    expect(errosDaSugestao({ ...valida, cifra: 'Grande é o Senhor\nE mui digno de louvor', tom: '', compasso: '' })).toEqual({});
+  });
+
+  it('com acordes, tom e compasso em branco são cobrados', () => {
+    expect(Object.keys(errosDaSugestao({ ...valida, tom: '', compasso: '' })).sort()).toEqual(['compasso', 'tom']);
+  });
+
   it('BPM em branco é aceito (a pessoa pode não saber)', () => {
     const { bpm: _semBpm, ...semBpm } = valida;
     expect(errosDaSugestao(semBpm)).toEqual({});

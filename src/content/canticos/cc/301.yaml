@@ -1,0 +1,44 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 301
+titulo: Crer e Observar
+pessoas:
+  - Daniel B.Towner (1850-1919)
+  - John H.Sammis (1846-1919)
+versoes:
+  - chordpro: |-
+      Em Jesus confiar,
+      Sua lei observar;
+      oh que gozo que benção que paz!
+      Satisfeitos guardar,
+      tudo quanto ordenar,
+      alegria perene nos traz.
+
+      {c: Coro}
+      Crer e observar,
+      tudo quanto ordenar
+      O fiel obedece,
+      tudo ao que Cristo mandar
+
+      O inimigo falaz,
+      e a calúnia mordaz;
+      Cristo pode desprestigiar!
+      Nem tristeza nem dor,
+      nem a intriga maior,
+      poderão ao fiel abalar.
+
+      Que delícia de amor,
+      comunhão com o Senhor;
+      tem o crente zeloso e leal!
+      O Seu rosto mirar,
+      Seus segredos privar;
+      seu consolo constante e real.
+
+      Resolutos Senhor,
+      e com fé zelo e ardor;
+      os Teus passos queremos seguir!
+      Teus preceitos guardar,
+      o Teu nome exaltar;
+      sempre a Tua vontade cumprir.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

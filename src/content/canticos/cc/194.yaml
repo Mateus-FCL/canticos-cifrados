@@ -1,0 +1,34 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 194
+titulo: A Mensagem Celeste
+versoes:
+  - chordpro: |-
+      A mensagem vem de Deus,
+      Que Jesus é Salvador!
+      Oh, clamai, vós, filhos seus;
+      É Jesus o Salvador!
+      Proclamai, com grande ardor,
+      Que Deus ama ao pecador,
+      Que seu Filho ao mundo deu
+      Para ser o Salvador!
+
+      Ó vós, povos, eis o dom:
+      É Jesus o Salvador!
+      Por seu sangue dá perdão!
+      É Jesus o Salvador!
+      Ilhas todas, exultai,
+      Seu amor considerai;
+      E vós, anjos, proclamai
+      Que Jesus é Salvador!
+
+      Ó vós, santos, já bradai:
+      É Jesus o Salvador!
+      Vós, nações, oh, jubilai!
+      É Jesus o Salvador!
+      Salvação de graça dá.
+      Hoje a todo pecador.
+      Glória! Glória a Deus Jeová,
+      Pois Jesus é Salvador!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

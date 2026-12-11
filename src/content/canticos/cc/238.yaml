@@ -1,0 +1,40 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 238
+titulo: A Água da Vida
+pessoas:
+  - Robert Lowry (1826-1899)
+  - Fanny J.Crosby (1820-1915)
+versoes:
+  - chordpro: |-
+      A água da vida Jesus nos dá, franca e livremente!
+      Quem beber dela não morrerá, nunca, nunca, nunca!
+      Ó pecadores sem exceção, vinde, vinde, vinde!
+      Cristo oferece vos salvação, grátis a todos que a buscam!
+
+      O Espírito e a Espôsa dizem: "Vem! Vem, bebe dessa água da vida!"
+      Responda pois quem sede tem: "À fonte de Cristo já vou."
+      Sim, a água da vida corre sempre, sempre, sempre,
+      Sim a água da vida corre, oh! sim corre ao nosso dispor!
+
+      Cristo prepara a mansão nos céus, franca e livremente!
+      Onde estaremos com nosso Deus, sempre, sempre, sempre!
+      Lá não há morte, pecado ou dor, nunca, nunca, nunca!
+      Só há riquezas de real valor; Cristo as promete aos que O amam!
+
+      O Espírito e a Espôsa dizem: "Vem! Vem, bebe dessa água da vida!"
+      Responda pois quem sede tem: "À fonte de Cristo já vou."
+      Sim, a água da vida corre sempre, sempre, sempre,
+      Sim a água da vida corre, oh! sim corre ao nosso dispor!
+
+      Cristo nos dá veste nupcial, franca e livremente!
+      Ele vos chama ao festim real, cedo, cedo, cedo!
+      E para aqueles que nEle creem, hoje, hoje, hoje!
+      Todas as glórias do mundo além Cristo as revela aos que O amam!
+
+      O Espírito e a Espôsa dizem: "Vem! Vem, bebe dessa água da vida!"
+      Responda pois quem sede tem: "À fonte de Cristo já vou."
+      Sim, a água da vida corre sempre, sempre, sempre,
+      Sim a água da vida corre, oh! sim corre ao nosso dispor!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

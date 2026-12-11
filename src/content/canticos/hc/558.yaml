@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 558
+titulo: Daí-me a Bíblia
+versoes:
+  - chordpro: |-
+      Dai-me a Bíblia, que eu tanto anelo:
+      Por seu caminho quero sempre andar.
+      Por suas palavras são a grata nova
+      Que Jesus Cristo veio anunciar.
+
+      {soc: Coro}
+      Dai-me a Bíblia, livro tão precioso!
+      Doutrina Santa: fonte é de luz.
+      E seus ensinos, qual farol glorioso,
+      A nós conduzem ao Senhor Jesus.
+      {eoc}
+
+      Dai-me a Bíblia: dela eu preciso,
+      Pois do pecado a mim vai livrar
+      E suas palavras são tão poderosas,
+      Que minha alma podem renovar.
+
+      {soc: Coro}
+      Dai-me a Bíblia, livro tão precioso!
+      Doutrina Santa: fonte é de luz.
+      E seus ensinos, qual farol glorioso,
+      A nós conduzem ao Senhor Jesus.
+      {eoc}
+
+      Dai-me a Bíblia! Que meu guia seja!
+      E nesta vida meu caminho e luz!
+      E seus ensinos - o roteiro certo -,
+      Que me conduzam para o bom Jesus.
+
+      {soc: Coro}
+      Dai-me a Bíblia, livro tão precioso!
+      Doutrina Santa: fonte é de luz.
+      E seus ensinos, qual farol glorioso,
+      A nós conduzem ao Senhor Jesus.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

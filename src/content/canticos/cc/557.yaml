@@ -1,0 +1,19 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 557
+titulo: O Anoitecer
+versoes:
+  - chordpro: |-
+      Vai fugindo o dia, breve a noite vem,
+      Vespertina estrela já se avista além.
+
+      Ao que mui cansado na tristeza jaz,
+      Dá, Jesus bendito, teu descanso e paz.
+
+      Noite de sossego vimos te pedir;
+      Que por ti guardados, vamos nós dormir.
+
+      Quando despertarmos, seja, bom Senhor,
+      Para te servirmos com maior vigor.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 412
+titulo: Jesus Cristo, Bem Amado
+versoes:
+  - chordpro: |-
+      Glória ao Salvador divino.
+      Nosso guia e Redentor,
+      Glória seja ao Deus trino;
+      Aleluia ao Deus de amor!
+
+      {soc: Coro}
+      Jesus Cristo, bem amado,
+      Poderoso Salvador,
+      Ele era ontem, é hoje,
+      Será sempre o Deus de amor!
+      {eoc}
+
+      Alegrar-se todos devem
+      Pela grande salvação;
+      Honra e glória a Deus elevem,
+      Pois nos dá Seu galardão.
+
+      {soc: Coro}
+      Jesus Cristo, bem amado,
+      Poderoso Salvador,
+      Ele era ontem, é hoje,
+      Será sempre o Deus de amor!
+      {eoc}
+
+      Adorei a Deus, com canto,
+      Ele é compassivo e bom,
+      Ó divino Espírito Santo,
+      Desça sobre nós Teu dom.
+
+      {soc: Coro}
+      Jesus Cristo, bem amado,
+      Poderoso Salvador,
+      Ele era ontem, é hoje,
+      Será sempre o Deus de amor!
+      {eoc}
+
+      Ao Teu nome seja glória,
+      O bendito e bom Senhor!
+      Tu nos guias pra vitória,
+      Aleluia ao Redentor!
+
+      {soc: Coro}
+      Jesus Cristo, bem amado,
+      Poderoso Salvador,
+      Ele era ontem, é hoje,
+      Será sempre o Deus de amor!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 414
+titulo: Tem Compaixão do Pecador
+versoes:
+  - chordpro: |-
+      Ó Salvador, ó Pai de amor?
+      Tem compaixão do pecador;
+      Sem ser em Ti não achará
+      A salvação, que Tu nos dás.
+
+      {soc: Coro}
+      Tem compaixão, ó Salvador,
+      Tem compaixão do pecador!
+      Ó vem lavar seu coração,
+      Ó vem lhe dar a salvação!
+      {eoc}
+
+      Sem ser em Ti não há perdão
+      Pra o pecador, nem salvação;
+      Só mesmo em Ti o pecador
+      Encontrará um Salvador.
+
+      {soc: Coro}
+      Tem compaixão, ó Salvador,
+      Tem compaixão do pecador!
+      Ó vem lavar seu coração,
+      Ó vem lhe dar a salvação!
+      {eoc}
+
+      Ó Rei doa reis, tem compaixão
+      Do pecador na perdição
+      Seu coração, ó vem lavar
+      No sangue Teu purificar.
+
+      {soc: Coro}
+      Tem compaixão, ó Salvador,
+      Tem compaixão do pecador!
+      Ó vem lavar seu coração,
+      Ó vem lhe dar a salvação!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

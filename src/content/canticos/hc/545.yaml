@@ -1,0 +1,31 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 545
+titulo: Porque Ele Vive
+versoes:
+  - chordpro: |-
+      Deus enviou seu Filho amado
+      Pra perdoar, pra me salvar.
+      Na cruz morreu por meu pecado,
+      Mas ressurgiu e vivo com o Pai está.
+
+      {soc: Coro}
+      Porque Ele vive, posso crer no amanhã.
+      Porque Ele vive, temor não há.
+      Mas eu bem sei, eu sei, que a minha vida
+      Está nas mãos de meu Jesus, que vivo está.
+      {eoc}
+
+      E quando, enfim, chegar a hora
+      Em que a morte enfrentarei,
+      Sem medo, então, terei vitória:
+      Irei à Glória, ao meu Jesus que vivo esta.
+
+      {soc: Coro}
+      Porque Ele vive, posso crer no amanhã.
+      Porque Ele vive, temor não há.
+      Mas eu bem sei, eu sei, que a minha vida
+      Está nas mãos de meu Jesus, que vivo está.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

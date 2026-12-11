@@ -1,0 +1,25 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 299
+titulo: Onde Quer que Seja
+versoes:
+  - chordpro: |-
+      Onde quer que seja, com Jesus irei;
+      Ele é meu bendito Salvador e Rei.
+      Seja para a guerra, para batalhar,
+      Seja pra a campina para semear.
+
+      Onde quer, onde quer que Deus me mandar.
+      Perto do meu Salvador eu quero andar.
+
+      Onde quer que seja, seguirei Jesus,
+      Diz o coração que vive em sua luz;
+      Perto dele sempre bem seguro vou,
+      Onde quer que seja, pois, contente estou.
+
+      Seja, pois, para onde quer que me levar,
+      Acharei com ele ali meu doce lar.
+      Onde quer que seja, sempre cantarei:
+      'Tu, Senhor, comigo estás, não temerei.'
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

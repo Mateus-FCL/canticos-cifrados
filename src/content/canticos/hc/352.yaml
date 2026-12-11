@@ -1,0 +1,25 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 352
+titulo: Jesus, Nossa Esperança
+versoes:
+  - chordpro: |-
+      Ó Jesus, nossa esperança,
+      Vide santa - nós os ramos;
+      Com fervor e confiança,
+      Vera graça Te rogamos,
+      Ó Salvador.
+
+      Nossos corações contritos
+      A Ti nós apresentamos.
+      Vem lavá-los, Jesus Cristo.
+      Com Teu sangue, suplicamos,
+      Ó Salvador.
+
+      Aos que Tu tens resgatado,
+      Mais e mais os purifica.
+      Já que os tens pra luz chamado
+      Suas almas santifica,
+      Ó Salvador.
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

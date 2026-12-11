@@ -1,0 +1,31 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 30
+titulo: Noite de Paz
+pessoas:
+  - Franz Xavier Gruber (1787-1863)
+  - Joseph Mohr (1792-1848)
+versoes:
+  - chordpro: |-
+      Tudo é paz tudo amor!
+      Dormem todos em redor,
+      Em Belém Jesus nasceu,
+      Rei da paz da terra e céu!
+      Nosso Salvador,
+      É Jesus Senhor!
+
+      Glória a Deus, glória a Deus!
+      Cantam anjos lá no céu!
+      Boas novas de perdão,
+      Graça excelsa, salvação;
+      Prova deste amor,
+      Dá o Redentor.
+
+      Rei da paz, Rei de amor,
+      Deste mundo Criador!
+      Vinde todos Lhe pedir,
+      Que nos venha conduzir,
+      Deste mundo a luz,
+      É o Senhor Jesus.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

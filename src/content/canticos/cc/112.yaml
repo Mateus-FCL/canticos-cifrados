@@ -1,0 +1,42 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 112
+titulo: Vencendo Vem Jesus
+pessoas:
+  - John William Steffe
+  - Julia Ward Howe (1819-1910)
+versoes:
+  - chordpro: |-
+      Já refulge a glória eterna de Jesus o Rei dos reis,
+      Breve os reinos deste mundo seguirão às Suas leis.
+      Os sinais da Sua vinda mais se mostram cada vez,
+      Vencendo vem Jesus!
+
+      Glória glória aleluia, glória glória aleluia,
+      Glória, glória aleluia, vencendo vem Jesus!
+
+      O clarim que chama os crentes à batalha já soou,
+      Cristo a frente do Seu povo multidões já conquistou.
+      O inimigo em retirada seu furor patenteou,
+      Vencendo vem Jesus!
+
+      Glória glória aleluia, glória glória aleluia,
+      Glória, glória aleluia, vencendo vem Jesus!
+
+      Eis que em glória refulgente, sobre as nuvens descerá,
+      E as nações e os reis da terra com poder governará.
+      Sim em paz e santidade toda a terra regerá,
+      Vencendo vem Jesus!
+
+      Glória glória aleluia, glória glória aleluia,
+      Glória, glória aleluia, vencendo vem Jesus!
+
+      E por fim entronizado as nações há de julgar,
+      Todos grandes e pequenos o juiz hão de encarar.
+      E os remidos triunfantes em fulgor hão de cantar:
+      Vencido tem Jesus
+
+      Glória glória aleluia, glória glória aleluia,
+      Glória, glória aleluia, vencido tem Jesus!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

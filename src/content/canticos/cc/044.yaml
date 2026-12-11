@@ -1,0 +1,32 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 44
+titulo: A Linda História
+versoes:
+  - chordpro: |-
+      Cantarei a linda história
+      de Jesus, o Salvador,
+      que deixou seu lar na glória
+      pra salvar o pecador.
+
+      Cantarei a linda história
+      de Jesus, meu Salvador;
+      cantarei na sua glória
+      com os santos, com fervor.
+
+      Eu perdi-me e Ele achou-me,
+      longe, longe do meu lar;
+      abraçou-me então, tomou-me
+      pra com Ele eu ir morar.
+
+      Jesus Cristo deparou-me
+      quando fraco, pra morrer;
+      as feridas Ele untou-me
+      e livrou-me com poder.
+
+      Dias negros inda tenho,
+      sofrimento e dissabor;
+      mas a Ele eu tudo exponho,
+      e me livra com amor.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

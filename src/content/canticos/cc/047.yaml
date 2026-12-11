@@ -1,0 +1,28 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 47
+titulo: Alegria Perene
+pessoas:
+  - Melodia americana
+  - Samuel Medley(1738-1799)
+versoes:
+  - chordpro: |-
+      Desperta e canta com fervor, sim ó minha alma a teu Senhor
+      Pois muitos e preciosos bens a ti tem dado com amor.
+
+      Oh! que grande amor! oh! que imenso amor;
+      De Cristo pelo pecador!
+
+      Perdido Cristo me encontrou, e dispensou me com paixão;
+      Por Seu tão grande amor de Pai tirou-me desta condição.
+
+      Oh! que grande amor! oh! que imenso amor;
+      De Cristo pelo pecador!
+
+      Eu sei que é mau meu coração, propende sempre para o mal!
+      Mas Ele em paz me guardará com Seu amor que é perenal.
+
+      Oh! que grande amor! oh! que imenso amor;
+      De Cristo pelo pecador!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

@@ -1,0 +1,16 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 4
+titulo: Ao Deus Santo
+pessoas:
+  - CHAUTAUQUA
+  - Mary Artemista Lathbury (1841-1913)
+versoes:
+  - chordpro: |-
+      Santo, Santo, Santo!
+      És Tu Senhor;
+      Louvem-Te nos altos céus
+      E na terra os filhos Teus
+      Ó Deus de amor!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

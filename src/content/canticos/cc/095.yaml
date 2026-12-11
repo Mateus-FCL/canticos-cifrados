@@ -1,0 +1,30 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 95
+titulo: Vitória do Rejeitado
+versoes:
+  - chordpro: |-
+      Jesus é rejeitado, o mundo não o quer,
+      recusa com orgulho seu Rei reconhecer;
+      mas, eis que vem glorioso do seu celeste lar,
+      para logo com poder aqui reinar!
+
+      {c: Coro}
+      Logo vem o dia eterno
+      da sua exaltação!
+      Vem, sim, para o livramento
+      de toda a criação.
+      Oh! que canto de vitória então há de soar,
+      quando Cristo triunfante aqui reinar!
+
+      O sol ao meio dia não tem o resplendor
+      qual há de ter a igreja na vinda do Senhor;
+      eis que, do Esposo as jóias, a noiva há de ostentar,
+      quando Cristo triunfante aqui reinar!
+
+      Já temos privilégio de pela fé prever
+      a divinal herança que vamos receber.
+      A dor e o sofrimento jamais terão lugar,
+      quando Cristo triunfante aqui reinar!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

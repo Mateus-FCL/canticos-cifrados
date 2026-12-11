@@ -1,0 +1,27 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 465
+titulo: Igual a Daniel
+versoes:
+  - chordpro: |-
+      Meu irmão, procura ser
+      Igual a Daniel!
+      Resoluto em combater
+      O usurpador cruel!
+
+      Faze com o Daniel!
+      Serve o eterno Deus;
+      Entre os infiéis, fiel,
+      Marcha para os céus!
+
+      Em coragem singular,
+      Leal sê tu ao Rei!
+      Sempre ousado em proclamar
+      Jesus a sua lei!
+
+      Fortalece o coração,
+      E deixa a timidez!
+      Muitos males cairão
+      Perante a intrepidez!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

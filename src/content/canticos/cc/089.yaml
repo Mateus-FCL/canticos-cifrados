@@ -1,0 +1,35 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 89
+titulo: O Poder do Sangue
+pessoas:
+  - Lewis Edgar Jones (1865-1936)
+versoes:
+  - chordpro: |-
+      Do teu pecado te queres livrar?
+      Seu sangue tem poder, sim tem poder
+      Almejas tu do maligno escapar?
+      Seu sangue tem este poder
+
+      {c: Coro}
+      Há poder sim força sem igual,
+      Só no sangue de Jesus
+      Há poder sim prova-o pecador,
+      Oh! aceita o dom de Jesus.
+
+      Queres com tua vaidade acabar?
+      Seu sangue tem poder, sim tem poder
+      Vícios paixões queres tu dominar?
+      Seu sangue tem este poder
+
+      Teu coração queres purificar?
+      Seu sangue tem poder, sim tem poder
+      Todas as manchas te pode tirar,
+      Seu sangue tem êste poder.
+
+      Queres entrar no serviço real?
+      Seu sangue tem poder, sim tem poder
+      Queres também ser um servo leal?
+      Terás no Seu sangue o poder.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

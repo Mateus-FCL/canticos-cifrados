@@ -1,0 +1,22 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 284
+titulo: Companhia Divina
+versoes:
+  - chordpro: |-
+      Ó meu querido Salvador,
+      Vem conceder-me teu favor;
+      Nuvem nenhuma terreal
+      Tire-me a luz celestial.
+
+      Quando eu no leito despertar
+      Tua presença quero achar;
+      Ao dar começo ao meu labor,
+      Sê tu meu Guia e Protetor.
+
+      Vem conceder-me teu poder;
+      Só poderei assim vencer
+      As seduções do tentador;
+      Fica comigo, Salvador.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

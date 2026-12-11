@@ -1,0 +1,31 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 426
+titulo: Gratidão na Luta
+pessoas:
+  - Ira David Sankey (1840-1908)
+  - Lyman G. Cutler
+versoes:
+  - chordpro: |-
+      Com gratidão e com fervor
+      cantemos, já, ao bom Senhor,
+      pois seu poder nos libertou
+      e seu amor nos revelou.
+
+      {c: Coro}
+      Aceita-nos, Senhor, querido Salvador!
+      Aqui presente sê, dirige a tua grei.
+      E faze prosperar o nosso trabalhar
+      fazer o mundo todo teu nome conhecer!
+
+      Vem conservar-nos em união;
+      e encher-nos vem o coração
+      do teu amor tão singular,
+      e em tua luz nos faze andar.
+
+      Pra bem lutar vem conceder
+      o teu favor, o teu poder;
+      ajuda-nos a prosseguir
+      no bom querer de Te servir.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

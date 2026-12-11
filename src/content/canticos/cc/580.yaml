@@ -1,0 +1,22 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 580
+titulo: Vem Visita a Tua Igreja
+pessoas:
+  - Melodia Galesa
+  - Henry M. Wright (1849-1931)
+versoes:
+  - chordpro: |-
+      Vem visita a Tua igreja
+      Ó bendito Salvador!
+
+      Sem Tua Graça, ela murcha
+      Ficará e sem vigor!
+
+      Vivifica, vivifica;
+      Nossas almas ó Senhor!
+
+      Vivifica, vivifica
+      Nossas almas, ó Senhor!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

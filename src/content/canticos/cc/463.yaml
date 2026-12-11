@@ -1,0 +1,9 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+hinario: cc
+numero: 463
+titulo: Triunfo
+versoes:
+  - chordpro: Eu triunfarei pelo sangue de Jesus; Sim, triunfarei pela sua cruz.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

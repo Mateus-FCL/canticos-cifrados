@@ -1,0 +1,31 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 339
+titulo: Não Consintas
+pessoas:
+  - I.Allan Sankey (1874- ? )
+  - Fanny Jane Crosby (1820-1915)
+versoes:
+  - chordpro: |-
+      Oh não consintas tristezas,
+      dentro do teu coração,
+      Tendo fé firme no Mestre,
+      segue-O sem hesitação
+
+      {c: Coro}
+      Não consentir, não consentir,
+      Que qualquer dor ou tristeza, venha apagar teu amor.
+      Oh não temer, nunca ceder,
+      Em teus apertos te lembra, que Cristo é teu Protetor!
+
+      Se por acaso desgostos,
+      vierem trazer-te temor,
+      Nunca te esqueças de Cristo,
+      que é teu maior Protetor.
+
+      Deixa pois tua tristeza,
+      toda incerteza e temor,
+      Paz e prazer tu em breve,
+      receberás do Senhor.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

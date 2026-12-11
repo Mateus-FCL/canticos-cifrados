@@ -1,42 +1,29 @@
 import { parse } from 'yaml';
 import { describe, expect, it } from 'vitest';
-import { atualizarYaml, montarYamlNovo, numeroLivre, slugDoTitulo, validarYaml } from '../worker/publicar';
+import { atualizarYaml, montarYamlNovo, numeroLivre, validarYaml } from '../worker/publicar';
 
 const dados = {
-  titulo: 'Rio de Paz',
+  hinario: 'hcc' as const,
   numero: 91,
+  titulo: 'Rio de Paz',
   tom: 'D',
   compasso: '4/4',
   bpm: 72,
   chordpro: '{c: Estrofe 1}\n[D]Como um rio de [G]paz',
 };
 
-describe('nome do arquivo do cântico novo', () => {
-  it('vem do título, sem acento e com traços', () => {
-    expect(slugDoTitulo('Canção da Esperança!', [])).toBe('cancao-da-esperanca');
-  });
-
-  it('não repete um nome que já existe', () => {
-    expect(slugDoTitulo('Paz no Caminho', ['paz-no-caminho'])).toBe('paz-no-caminho-2');
-    expect(slugDoTitulo('Paz no Caminho', ['paz-no-caminho', 'paz-no-caminho-2'])).toBe('paz-no-caminho-3');
-  });
-
-  it('título só com símbolos ainda gera um nome', () => {
-    expect(slugDoTitulo('!!!', [])).toBe('cantico');
-  });
-});
-
-describe('número sugerido para o cântico novo', () => {
+describe('número sugerido para o hino novo', () => {
   it('é o próximo depois do maior', () => {
     expect(numeroLivre([12, 90, 35])).toBe(91);
     expect(numeroLivre([])).toBe(1);
   });
 });
 
-describe('arquivo do cântico novo', () => {
+describe('arquivo do hino novo', () => {
   it('tem os campos no formato do app e passa na conferência', () => {
     const texto = montarYamlNovo(dados);
     expect(parse(texto)).toEqual({
+      hinario: 'hcc',
       numero: 91,
       titulo: 'Rio de Paz',
       versoes: [{ tom: 'D', compasso: '4/4', bpm: 72, chordpro: dados.chordpro }],
@@ -44,20 +31,21 @@ describe('arquivo do cântico novo', () => {
     expect(validarYaml(texto)).toBeUndefined();
   });
 
-  it('sem número e sem BPM, os campos ficam de fora', () => {
-    const { numero: _n, bpm: _b, ...semOpcionais } = dados;
-    const lido = parse(montarYamlNovo(semOpcionais));
-    expect(lido).not.toHaveProperty('numero');
-    expect(lido.versoes[0]).not.toHaveProperty('bpm');
+  it('só com a letra: sem tom, compasso nem BPM', () => {
+    const { tom: _t, compasso: _c, bpm: _b, ...soLetra } = dados;
+    const texto = montarYamlNovo({ ...soLetra, chordpro: 'Como um rio de paz' });
+    expect(parse(texto).versoes[0]).toEqual({ chordpro: 'Como um rio de paz' });
+    expect(validarYaml(texto)).toBeUndefined();
   });
 });
 
-describe('correção de um cântico que já existe', () => {
+describe('correção de um hino que já existe', () => {
   const atual = [
     '# Comentário que precisa ficar.',
+    'hinario: hc',
     'numero: 35',
     'titulo: Paz no Caminho',
-    'tags: [louvor]',
+    'pessoas: [Fulano (1850-1920)]',
     'versoes:',
     '  - tom: C',
     '    compasso: 3/4',
@@ -65,23 +53,24 @@ describe('correção de um cântico que já existe', () => {
     '    chordpro: |',
     '      [C]Pelo caminho [F]vou',
     '    direitos:',
-    '      origemCifra: própria',
+    '      origemLetra: base pública',
     '',
   ].join('\n');
 
-  it('troca só o que o admin aprovou e guarda o resto (comentários, tags, direitos)', () => {
-    const texto = atualizarYaml(atual, { ...dados, titulo: 'Paz no Caminho', numero: 35, bpm: 70 });
+  it('troca só o que o admin aprovou e guarda o resto (comentários, autores, direitos)', () => {
+    const texto = atualizarYaml(atual, { ...dados, titulo: 'Paz no Caminho', bpm: 70 });
     expect(texto).toContain('# Comentário que precisa ficar.');
     const lido = parse(texto);
-    expect(lido.tags).toEqual(['louvor']);
+    expect(lido).toMatchObject({ hinario: 'hc', numero: 35, pessoas: ['Fulano (1850-1920)'] });
     expect(lido.versoes[0]).toMatchObject({ tom: 'D', compasso: '4/4', bpm: 70, chordpro: dados.chordpro });
-    expect(lido.versoes[0].direitos).toEqual({ origemCifra: 'própria' });
+    expect(lido.versoes[0].direitos).toEqual({ origemLetra: 'base pública' });
   });
 
-  it('BPM ou número apagados saem do arquivo', () => {
-    const { numero: _n, bpm: _b, ...semOpcionais } = dados;
-    const lido = parse(atualizarYaml(atual, semOpcionais));
-    expect(lido).not.toHaveProperty('numero');
+  it('tom, compasso ou BPM apagados saem do arquivo (hino volta a ser só letra)', () => {
+    const { tom: _t, compasso: _c, bpm: _b, ...soLetra } = dados;
+    const lido = parse(atualizarYaml(atual, { ...soLetra, chordpro: 'Pelo caminho vou' }));
+    expect(lido.versoes[0]).not.toHaveProperty('tom');
+    expect(lido.versoes[0]).not.toHaveProperty('compasso');
     expect(lido.versoes[0]).not.toHaveProperty('bpm');
   });
 });
@@ -89,5 +78,10 @@ describe('correção de um cântico que já existe', () => {
 describe('conferência antes de publicar', () => {
   it('explica o problema quando o arquivo não seria aceito pelo app', () => {
     expect(validarYaml(montarYamlNovo({ ...dados, tom: 'H' }))).toMatch(/tom/);
+  });
+
+  it('cifra com acordes e sem tom é recusada', () => {
+    const { tom: _t, ...semTom } = dados;
+    expect(validarYaml(montarYamlNovo(semTom))).toMatch(/tom/);
   });
 });

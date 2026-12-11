@@ -1,0 +1,25 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 99
+titulo: Ressurreição
+pessoas:
+  - Robert Lowry (1826-1899)
+versoes:
+  - chordpro: |-
+      Eis morto o Salvador, na sepultura!
+      Mas com poder vigor, ressuscitou.
+
+      {c: Coro}
+      Da sepultura saiu,
+      Com triunfo e glória ressurgiu
+      Ressurgiu, vencendo a morte e seu poder!
+      Pode agora a todos vida conceder,
+      Ressurgiu, ressurgiu, Aleluia ressurgiu
+
+      Tomaram precaução, com Seu sepulcro;
+      Mas, tudo foi em vão, para o reter
+
+      A morte conquistou, com grande glória!
+      Oh graças, alcançou, vida eternal
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

@@ -1,0 +1,25 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 446
+titulo: Avançai
+versoes:
+  - chordpro: |-
+      Confiando no Senhor, avançai, avançai!
+      Esperando em seu amor, avançai!
+      A Jesus sempre exaltai,
+      Seu poder anunciai,
+      Sua graça proclamai, avançai!
+
+      Se vos chama a trabalhar, avançai, avançai!
+      Ide as novas proclamar, avançai!
+      Com sincera fé e amor,
+      Combatendo com fervor,
+      E, seguindo ao Salvador, avançai!
+
+      Cristo avisa que virá, avançai, avançai!
+      E o seu povo guiará; avançai!
+      Ele almeja vos levar
+      Para o céu, o eterno lar,
+      Onde havéis de descansar. Avançai!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

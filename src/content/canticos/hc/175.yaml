@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 175
+titulo: Irmãos Amados
+versoes:
+  - chordpro: |-
+      Irmãos amados - E resgatados,
+      Segui avante - E triunfantes,
+      Combateremos - E venceremos,
+      No nome santo de Jesus!
+
+      {soc: Coro}
+      No nome santo - alegre canto:
+      Eu fui lavado - Santificado;
+      Vivi perdido - Mas sou remido.
+      No nome santo de Jesus!
+      {eoc}
+
+      Irmãos amados - Santificados,
+      Vivei unidos - Pois sois remidos,
+      Não mais temendo - O bem fazendo,
+      No nome santo de Jesus!
+
+      {soc: Coro}
+      No nome santo - alegre canto:
+      Eu fui lavado - Santificado;
+      Vivi perdido - Mas sou remido.
+      No nome santo de Jesus!
+      {eoc}
+
+      Irmãos amados - Purificados,
+      Sede valentes - E mui prudentes,
+      Estais lavados - E libertados,
+      No nome santo de Jesus!
+
+      {soc: Coro}
+      No nome santo - alegre canto:
+      Eu fui lavado - Santificado;
+      Vivi perdido - Mas sou remido.
+      No nome santo de Jesus!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

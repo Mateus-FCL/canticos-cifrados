@@ -19,10 +19,10 @@ const novo: SugestaoGuardada = {
 const correcao: SugestaoGuardada = {
   id: 's2',
   tipo: 'correcao',
-  canticoId: 'paz-no-caminho',
+  canticoId: 'hc-035',
   dados: {
     tipo: 'correcao',
-    canticoId: 'paz-no-caminho',
+    canticoId: 'hc-035',
     titulo: 'Paz no Caminho',
     cifra: 'C           F\nPelo caminho sigo',
     tom: 'C',
@@ -33,7 +33,7 @@ const correcao: SugestaoGuardada = {
   criadaEm: '2026-11-24T11:00:00.000Z',
   resumoIp: 'y',
 };
-const ARQUIVO_ATUAL = 'numero: 35\ntitulo: Paz no Caminho\nversoes:\n  - tom: C\n    compasso: 3/4\n    bpm: 66\n    chordpro: "[C]Pelo caminho [F]vou"\n';
+const ARQUIVO_ATUAL = 'hinario: hc\nnumero: 35\ntitulo: Paz no Caminho\nversoes:\n  - tom: C\n    compasso: 3/4\n    bpm: 66\n    chordpro: "[C]Pelo caminho [F]vou"\n';
 
 function preparar(
   opcoes: { senha?: string | undefined; erros?: number; semGithub?: boolean; shaAtual?: string; soUmCantico?: boolean } = {},
@@ -48,11 +48,11 @@ function preparar(
     resumoDoIp: async (ip) => `r-${ip}`,
     indice: async () =>
       opcoes.soUmCantico
-        ? [{ id: 'paz-no-caminho', numero: 35, titulo: 'Paz no Caminho' }]
+        ? [{ id: 'hc-035', hinario: 'hc' as const, numero: 35, titulo: 'Paz no Caminho' }]
         : [
-            { id: 'paz-no-caminho', numero: 35, titulo: 'Paz no Caminho' },
-            { id: 'cantico-de-exemplo', numero: 12, titulo: 'Cântico de Exemplo' },
-            { id: 'sem-numero', titulo: 'Aleluia' },
+            { id: 'hc-035', hinario: 'hc' as const, numero: 35, titulo: 'Paz no Caminho' },
+            { id: 'cc-012', hinario: 'cc' as const, numero: 12, titulo: 'Cântico de Exemplo' },
+            { id: 'hc-012', hinario: 'hc' as const, numero: 12, titulo: 'Hino Doze' },
           ],
     banco: {
       listar: async (status) =>
@@ -74,7 +74,7 @@ function preparar(
       : {
           repositorio: {
             ler: async (caminho) =>
-              caminho.endsWith('paz-no-caminho.yaml') ? { texto: ARQUIVO_ATUAL, sha: opcoes.shaAtual ?? 'sha-1' } : null,
+              caminho.endsWith('hc/035.yaml') ? { texto: ARQUIVO_ATUAL, sha: opcoes.shaAtual ?? 'sha-1' } : null,
             gravar: async (caminho, texto, mensagem, sha) => {
               gravados.push({ caminho, texto, mensagem, ...(sha ? { sha } : {}) });
               return { url: 'https://github.com/commit/1' };
@@ -172,17 +172,17 @@ describe('lista e detalhe das sugestões', () => {
     expect(corpo.sugestoes.map((s) => s.id)).toEqual(['s1', 's2']);
   });
 
-  it('cântico novo: sugere o próximo número livre', async () => {
+  it('hino novo: sugere o próximo número livre de cada hinário', async () => {
     const { deps } = preparar();
     const resposta = await atenderAdmin(pedido('/sugestoes/s1', { cookie: await cookie() }), deps);
-    expect(await resposta.json()).toMatchObject({ sugestao: { id: 's1' }, numeroSugerido: 36 });
+    expect(await resposta.json()).toMatchObject({ sugestao: { id: 's1' }, numerosLivres: { hcc: 1, hc: 36, cc: 13 } });
   });
 
   it('correção: traz o cântico atual (para comparar) e a versão do arquivo', async () => {
     const { deps } = preparar();
     const resposta = await atenderAdmin(pedido('/sugestoes/s2', { cookie: await cookie() }), deps);
     expect(await resposta.json()).toMatchObject({
-      atual: { sha: 'sha-1', numero: 35, tom: 'C', texto: 'C            F\nPelo caminho vou' },
+      atual: { sha: 'sha-1', hinario: 'hc', numero: 35, tom: 'C', texto: 'C            F\nPelo caminho vou' },
     });
   });
 
@@ -193,7 +193,7 @@ describe('lista e detalhe das sugestões', () => {
 });
 
 describe('aprovar e recusar', () => {
-  const aprovarNovo = { titulo: 'Rio de Paz', numero: 36, tom: 'D', compasso: '4/4', bpm: null, cifra: 'D\nComo um rio' };
+  const aprovarNovo = { hinario: 'hcc', titulo: 'Rio de Paz', numero: 36, tom: 'D', compasso: '4/4', bpm: null, cifra: 'D\nComo um rio' };
 
   it('aprovar cântico novo: grava o arquivo no GitHub e marca como aprovada', async () => {
     const { deps, gravados, sugestoes } = preparar();
@@ -202,8 +202,9 @@ describe('aprovar e recusar', () => {
       deps,
     );
     expect(resposta.status).toBe(200);
-    expect(gravados[0]?.caminho).toBe('src/content/canticos/rio-de-paz.yaml');
+    expect(gravados[0]?.caminho).toBe('src/content/canticos/hcc/036.yaml');
     expect(parse(gravados[0]?.texto ?? '')).toMatchObject({
+      hinario: 'hcc',
       numero: 36,
       titulo: 'Rio de Paz',
       versoes: [{ tom: 'D', compasso: '4/4', chordpro: '[D]Como um rio' }],
@@ -215,12 +216,42 @@ describe('aprovar e recusar', () => {
   it('número já usado por outro cântico: explica e não grava', async () => {
     const { deps, gravados } = preparar();
     const resposta = await atenderAdmin(
-      pedido('/sugestoes/s1/aprovar', { metodo: 'POST', corpo: { ...aprovarNovo, numero: 12 }, cookie: await cookie() }),
+      pedido('/sugestoes/s1/aprovar', { metodo: 'POST', corpo: { ...aprovarNovo, hinario: 'cc', numero: 12 }, cookie: await cookie() }),
       deps,
     );
     expect(resposta.status).toBe(422);
     expect(await resposta.json()).toMatchObject({ erros: { numero: expect.stringMatching(/Cântico de Exemplo/) } });
     expect(gravados).toHaveLength(0);
+  });
+
+  it('o mesmo número em outro hinário pode', async () => {
+    const { deps, gravados } = preparar();
+    const resposta = await atenderAdmin(
+      pedido('/sugestoes/s1/aprovar', { metodo: 'POST', corpo: { ...aprovarNovo, hinario: 'hcc', numero: 12 }, cookie: await cookie() }),
+      deps,
+    );
+    expect(resposta.status).toBe(200);
+    expect(gravados[0]?.caminho).toBe('src/content/canticos/hcc/012.yaml');
+  });
+
+  it('hino novo sem hinário: pede para escolher', async () => {
+    const { deps, gravados } = preparar();
+    const { hinario: _h, ...semHinario } = aprovarNovo;
+    const resposta = await atenderAdmin(
+      pedido('/sugestoes/s1/aprovar', { metodo: 'POST', corpo: semHinario, cookie: await cookie() }),
+      deps,
+    );
+    expect(resposta.status).toBe(422);
+    expect(await resposta.json()).toMatchObject({ erros: { hinario: 'Escolha o hinário.' } });
+    expect(gravados).toHaveLength(0);
+  });
+
+  it('só a letra (sem acordes): aprova sem tom e sem compasso', async () => {
+    const { deps, gravados } = preparar();
+    const corpo = { ...aprovarNovo, tom: '', compasso: '', cifra: 'Como um rio de paz\nCorre em meu coração' };
+    const resposta = await atenderAdmin(pedido('/sugestoes/s1/aprovar', { metodo: 'POST', corpo, cookie: await cookie() }), deps);
+    expect(resposta.status).toBe(200);
+    expect(parse(gravados[0]?.texto ?? '').versoes[0]).toEqual({ chordpro: 'Como um rio de paz\nCorre em meu coração' });
   });
 
   it('aprovar correção: grava por cima do arquivo, usando a versão que o admin viu', async () => {
@@ -231,7 +262,7 @@ describe('aprovar e recusar', () => {
       deps,
     );
     expect(resposta.status).toBe(200);
-    expect(gravados[0]).toMatchObject({ caminho: 'src/content/canticos/paz-no-caminho.yaml', sha: 'sha-1' });
+    expect(gravados[0]).toMatchObject({ caminho: 'src/content/canticos/hc/035.yaml', sha: 'sha-1' });
     expect(parse(gravados[0]?.texto ?? '').versoes[0].chordpro).toBe('[C]Pelo caminho sigo');
   });
 
@@ -277,37 +308,37 @@ describe('aprovar e recusar', () => {
 });
 
 describe('excluir cânticos do app', () => {
-  it('lista os cânticos do app em ordem de número (sem número no fim)', async () => {
+  it('lista os hinos do app por hinário (HCC, HC, CC) e por número', async () => {
     const { deps } = preparar();
     const resposta = await atenderAdmin(pedido('/canticos', { cookie: await cookie() }), deps);
     expect(resposta.status).toBe(200);
     const { canticos } = (await resposta.json()) as { canticos: { id: string }[] };
-    expect(canticos.map((c) => c.id)).toEqual(['cantico-de-exemplo', 'paz-no-caminho', 'sem-numero']);
+    expect(canticos.map((c) => c.id)).toEqual(['hc-012', 'hc-035', 'cc-012']);
   });
 
   it('sem estar logado, não lista nem exclui', async () => {
     const { deps, apagados } = preparar();
     expect((await atenderAdmin(pedido('/canticos'), deps)).status).toBe(401);
-    expect((await atenderAdmin(pedido('/canticos/paz-no-caminho/excluir', { metodo: 'POST' }), deps)).status).toBe(401);
+    expect((await atenderAdmin(pedido('/canticos/hc-035/excluir', { metodo: 'POST' }), deps)).status).toBe(401);
     expect(apagados).toHaveLength(0);
   });
 
   it('excluir: apaga o arquivo no GitHub (um commit), usando a versão atual do arquivo', async () => {
     const { deps, apagados } = preparar();
     const resposta = await atenderAdmin(
-      pedido('/canticos/paz-no-caminho/excluir', { metodo: 'POST', cookie: await cookie() }),
+      pedido('/canticos/hc-035/excluir', { metodo: 'POST', cookie: await cookie() }),
       deps,
     );
     expect(resposta.status).toBe(200);
     expect(apagados).toEqual([
-      { caminho: 'src/content/canticos/paz-no-caminho.yaml', mensagem: expect.stringMatching(/Paz no Caminho/), sha: 'sha-1' },
+      { caminho: 'src/content/canticos/hc/035.yaml', mensagem: expect.stringMatching(/Paz no Caminho/), sha: 'sha-1' },
     ]);
   });
 
   it('pedido vindo de outro site é recusado', async () => {
     const { deps, apagados } = preparar();
     const resposta = await atenderAdmin(
-      pedido('/canticos/paz-no-caminho/excluir', { metodo: 'POST', cookie: await cookie(), origem: 'https://outro.site' }),
+      pedido('/canticos/hc-035/excluir', { metodo: 'POST', cookie: await cookie(), origem: 'https://outro.site' }),
       deps,
     );
     expect(resposta.status).toBe(403);
@@ -317,7 +348,7 @@ describe('excluir cânticos do app', () => {
   it('cântico que não existe (ou já foi excluído): avisa', async () => {
     const { deps, apagados } = preparar();
     const resposta = await atenderAdmin(
-      pedido('/canticos/cantico-de-exemplo/excluir', { metodo: 'POST', cookie: await cookie() }),
+      pedido('/canticos/hc-012/excluir', { metodo: 'POST', cookie: await cookie() }),
       deps,
     );
     expect(resposta.status).toBe(404);
@@ -337,7 +368,7 @@ describe('excluir cânticos do app', () => {
   it('não deixa excluir o último cântico (o app ficaria vazio)', async () => {
     const { deps, apagados } = preparar({ soUmCantico: true });
     const resposta = await atenderAdmin(
-      pedido('/canticos/paz-no-caminho/excluir', { metodo: 'POST', cookie: await cookie() }),
+      pedido('/canticos/hc-035/excluir', { metodo: 'POST', cookie: await cookie() }),
       deps,
     );
     expect(resposta.status).toBe(409);
@@ -348,7 +379,7 @@ describe('excluir cânticos do app', () => {
     const { deps, apagados } = preparar();
     deps.repositorio!.apagar = async () => ({ conflito: true });
     const resposta = await atenderAdmin(
-      pedido('/canticos/paz-no-caminho/excluir', { metodo: 'POST', cookie: await cookie() }),
+      pedido('/canticos/hc-035/excluir', { metodo: 'POST', cookie: await cookie() }),
       deps,
     );
     expect(resposta.status).toBe(409);
@@ -358,7 +389,7 @@ describe('excluir cânticos do app', () => {
   it('sem o token do GitHub configurado, avisa que não dá para excluir', async () => {
     const { deps } = preparar({ semGithub: true });
     const resposta = await atenderAdmin(
-      pedido('/canticos/paz-no-caminho/excluir', { metodo: 'POST', cookie: await cookie() }),
+      pedido('/canticos/hc-035/excluir', { metodo: 'POST', cookie: await cookie() }),
       deps,
     );
     expect(resposta.status).toBe(503);

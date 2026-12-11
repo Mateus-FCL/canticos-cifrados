@@ -1,0 +1,30 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 201
+titulo: Novo Nascimento
+pessoas:
+  - George C.Stebbins (1846-1945)
+  - William T.Sleeper (1819-1904)
+versoes:
+  - chordpro: |-
+      Um rico de noite chegou a Jesus,
+      Afim de saber o caminho da Luz;
+      O Mestre bem claro lhe fez entender, importa renascer.
+
+      {c: Coro}
+      Importa renascer, importa renascer,
+      Com voz infalível o disse Jesus: "Importa renascer"!
+
+      Vós filhos do mundo escutai ao Senhor,
+      Que sempre vos chama com mui terno amor;
+      Ouvi que o Senhor nunca cessa em dizer: importa renascer.
+
+      Ó vós que no santo descanso de Deus,
+      Quereis ter entrada e viver com os seus;
+      Deveis á Palavra de Cristo atender: importa renascer.
+
+      Se amados no céu desejais encontrar,
+      Deveis vossas culpas a Deus confessar;
+      E a ordem de Cristo com fé acolher: importa renascer.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

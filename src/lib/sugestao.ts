@@ -2,6 +2,9 @@
  * Sugestão de cântico (novo ou correção) enviada por qualquer pessoa, sem login.
  * Lógica pura, sem DOM: a mesma conferência roda na tela e, depois, no servidor.
  */
+import { converterCifra } from './conversor';
+
+const TEM_ACORDE = /\[[^\]]+\]/;
 
 export const TONS = [
   'C', 'Db', 'D', 'Eb', 'E', 'F', 'F#', 'G', 'Ab', 'A', 'Bb', 'B',
@@ -19,7 +22,9 @@ export interface Sugestao {
   titulo: string;
   /** Como a pessoa colou: acordes em cima da letra (o conversor transforma em ChordPro). */
   cifra: string;
+  /** Vazio quando a cifra não tem acordes (só a letra). */
   tom: string;
+  /** Vazio quando a cifra não tem acordes (só a letra). */
   compasso: string;
   /** Em branco quando a pessoa não sabe. */
   bpm?: number;
@@ -42,8 +47,12 @@ export function errosDaSugestao(s: Sugestao): Erros {
   if (s.cifra.trim() === '') erros.cifra = 'Cole a cifra (letra com os acordes).';
   else if (s.cifra.length > LIMITES.cifra) erros.cifra = `${grande} Mande uma música por vez.`;
 
-  if (!(TONS as readonly string[]).includes(s.tom)) erros.tom = 'Escolha o tom.';
-  if (!(COMPASSOS as readonly string[]).includes(s.compasso)) erros.compasso = 'Escolha o compasso.';
+  // Hino só com a letra (sem acordes) pode ficar sem tom e sem compasso.
+  const temAcordes = TEM_ACORDE.test(converterCifra(s.cifra).chordpro);
+  if (!(TONS as readonly string[]).includes(s.tom) && (temAcordes || s.tom !== '')) erros.tom = 'Escolha o tom.';
+  if (!(COMPASSOS as readonly string[]).includes(s.compasso) && (temAcordes || s.compasso !== '')) {
+    erros.compasso = 'Escolha o compasso.';
+  }
   if (s.bpm !== undefined && (!Number.isInteger(s.bpm) || s.bpm < 30 || s.bpm > 300)) {
     erros.bpm = 'O BPM fica entre 30 e 300.';
   }

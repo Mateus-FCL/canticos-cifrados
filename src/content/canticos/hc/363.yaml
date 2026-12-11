@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 363
+titulo: Consagração
+versoes:
+  - chordpro: |-
+      Amor e vida dou a Ti.
+      Jesus, pois lá na cruz, por mim,
+      Verteste sangue carmezim;
+      Meu Deus e Salvador!
+
+      {soc: Coro}
+      Amor e vida dou a Ti,
+      Que foste à cruz sofrer por mim,
+      Amor e vida dou a Ti,
+      Jesus, meu Salvador!
+      {eoc}
+
+      Tu me salvaste, isto sei;
+      A minha fé em Ti porei;
+      Feliz, agora viverei!
+      Contigo, meu Jesus!
+
+      {soc: Coro}
+      Amor e vida dou a Ti,
+      Que foste à cruz sofrer por mim,
+      Amor e vida dou a Ti,
+      Jesus, meu Salvador!
+      {eoc}
+
+      Tu que morreste sobre a cruz,
+      Concede-me, Senhor Jesus,
+      Que sempre ande na Tua luz,
+      Em santificação.
+
+      {soc: Coro}
+      Amor e vida dou a Ti,
+      Que foste à cruz sofrer por mim,
+      Amor e vida dou a Ti,
+      Jesus, meu Salvador!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

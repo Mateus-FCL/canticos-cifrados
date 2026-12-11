@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 330
+titulo: A Fé dos Santos
+versoes:
+  - chordpro: |-
+      Pela fé que uma vez foi entregue aos santos,
+      Que nos vem por Jesus, e nos seca o pranto,
+      Podem os crentes, sem ter nenhum espanto,
+      Prosseguir nas pisadas do Senhor.
+
+      {soc: Coro}
+      Nas tristezas, nas lutas, na dor,
+      Recorriam ao caro Jesus;
+      A vitória lhes dava o Senhor,
+      Pelo sangue vertido na cruz.
+      {eoc}
+
+      Os cristãos foram por tribunais vis julgados,
+      Nas prisões, inocentes, à força lançados,
+      E de seus bens terrestres despojados,
+      Mas alegres seguiram o Senhor.
+
+      {soc: Coro}
+      Nas tristezas, nas lutas, na dor,
+      Recorriam ao caro Jesus;
+      A vitória lhes dava o Senhor,
+      Pelo sangue vertido na cruz.
+      {eoc}
+
+      Peregrinos os santos no mundo andavam,
+      Nas cavernas da terra se refugiavam,
+      E ali reunidos, celebravam
+      A Jesus, seu amado Salvador.
+
+      {soc: Coro}
+      Nas tristezas, nas lutas, na dor,
+      Recorriam ao caro Jesus;
+      A vitória lhes dava o Senhor,
+      Pelo sangue vertido na cruz.
+      {eoc}
+
+      Pela fé é que nós, crentes, sempre devemos
+      Nos firmar em Jesus e assim venceremos,
+      E um dia, no céu encontraremos
+      Os fiéis, que amaram o Senhor.
+
+      {soc: Coro}
+      Nas tristezas, nas lutas, na dor,
+      Recorriam ao caro Jesus;
+      A vitória lhes dava o Senhor,
+      Pelo sangue vertido na cruz.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

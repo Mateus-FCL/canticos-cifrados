@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 71
+titulo: Santo és Tu, Senhor
+versoes:
+  - chordpro: |-
+      Santo! Santo! Grande eterno Deus,
+      Com alegria nós Te louvamos.
+      Rei dos reis e Criador dos céus.
+      Humilhados Te adoramos;
+      Honra e glória em Ti miramos,
+      Pois foi rasgado, na cruz, o véu.
+
+      {soc: Coro}
+      Santo para sempre és Tu, Senhor
+      Nas batalhas és vencedor!
+      {eoc}
+
+      Adorai-O terra, céu e mar;
+      Toda a Igreja, seus mensageiros,
+      Reunidos, vinde suplicar
+      Dons celestes, pois sois herdeiros
+      De Deus, e com Jesus coherdeiros
+      Da glória que jamais vai findar.
+
+      {soc: Coro}
+      Santo para sempre és Tu, Senhor
+      Nas batalhas és vencedor!
+      {eoc}
+
+      Rei doa séc'los, grande eterno Deus!
+      Tu és veraz e incompreensível,
+      Criador da terra e dos céus;
+      És o Ancião invisível,
+      Habitas na luz inacessível,
+      Lá morarão os remidos Teus.
+
+      {soc: Coro}
+      Santo para sempre és Tu, Senhor
+      Nas batalhas és vencedor!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

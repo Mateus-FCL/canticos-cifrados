@@ -1,0 +1,26 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 116
+titulo: Desejo da Alma
+pessoas:
+  - William H.Doane (1832-1915)
+  - Fanny Jane Crosby (1820-1915)
+versoes:
+  - chordpro: |-
+      Vem Espírito divino, grande Ensinador!
+      Vem, descobre as nossas almas, Cristo o Salvador
+
+      {c: Coro}
+      Cristo, Mestre, ouve com favor!
+      Em poder e graça insigne obre o Teu amor
+
+      Vem demole os alicerces, da enganosa paz;
+      Aos errados concedendo Salvação veraz.
+
+      Vem reveste a Tua igreja, de poder e luz;
+      Vem atrai os pecadores, ao Senhor Jesus.
+
+      Maravilhas sobernas, outros povos vem;
+      Oh! derrama a mesma benção, sobre nós também.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

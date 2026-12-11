@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 369
+titulo: Sob as Asas de Deus
+versoes:
+  - chordpro: |-
+      Sob as asas de Deus, descansado.
+      Inda que é noite confiando estou;
+      Sob Suas asas me acho abrigado.
+      Fui redimido, de Cristo eu sou.
+
+      {soc: Coro}
+      Descansarei, descansarei,
+      Sob Suas asas preciosas!
+      Descansarei, e não temerei.
+      Sob asas tão poderosas!
+      {eoc}
+
+      Sob Suas asas refúgio eu tenho,
+      Meu coração pode, então, descansar;
+      E se aflito, a Cristo eu venho,
+      Perfeito gozo vou nEle encontrar.
+
+      {soc: Coro}
+      Descansarei, descansarei,
+      Sob Suas asas preciosas!
+      Descansarei, e não temerei.
+      Sob asas tão poderosas!
+      {eoc}
+
+      Sob Suas asas, promessa preciosa!
+      Cristo me livra, me pode guardar;
+      Bem protegido, nas asas gloriosas.
+      Paz e alegria eu posso achar.
+
+      {soc: Coro}
+      Descansarei, descansarei,
+      Sob Suas asas preciosas!
+      Descansarei, e não temerei.
+      Sob asas tão poderosas!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

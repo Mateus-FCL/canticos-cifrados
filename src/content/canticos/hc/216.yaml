@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 216
+titulo: Louvai a Deus
+versoes:
+  - chordpro: |-
+      Louvai a Deus, com júbilo, cantando,
+      E Seu amor ao mundo anunciai!
+      De Cristo. as glórias, juntos celebrando;
+      Do Salvador, a fama publicai.
+
+      {soc: Coro}
+      Os prodígios cantaremos
+      De Jesus, o Redentor;
+      Força, vida, bens daremos
+      P’ra falar do Seu amor!
+      {eoc}
+
+      Louvei a Deus. Senhor onipotente,
+      A quem devemos nossa salvação,
+      Que habita os céus, porém, aqui presente.
+      Seguros, guia os Seus por Sua mão!
+
+      {soc: Coro}
+      Os prodígios cantaremos
+      De Jesus, o Redentor;
+      Força, vida, bens daremos
+      P’ra falar do Seu amor!
+      {eoc}
+
+      Louvai a Deus e alegres, adorai-O;
+      Mil graças demos por Seu grande amor;
+      Com a celeste multidão louvai-O,
+      Deus, sempiterno e nosso Redentor.
+
+      {soc: Coro}
+      Os prodígios cantaremos
+      De Jesus, o Redentor;
+      Força, vida, bens daremos
+      P’ra falar do Seu amor!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

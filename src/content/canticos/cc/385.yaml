@@ -1,0 +1,46 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 385
+titulo: Louvor
+pessoas:
+  - Manuel Avelino de Souza (1886-1962)
+  - Charles H.Gabriel (1856-1932)
+versoes:
+  - chordpro: |-
+      Vamos nós louvar a Deus, vamos, vamos
+      Ao Senhor de toda a Luz, santo, santo
+      Cantem louvem lá nos céus, nosso Deus e Rei Jesus
+      Exaltado seja Deus, Santo, santo.
+
+      Exaltado, seja nosso Deus e Pai, Exaltado, para sempre O exaltai,
+      Cantem louvem lá nos céus nosso Deus e Rei Jesus!
+      Exaltado seja Deus, santo santo!
+
+      Deus o nosso eterno Pai, Santo, santo
+      Deu-nos bençãos por Jesus, vêde, vêde!
+      Ao Senhor glorificai, vós os salvos pela cruz
+      Sim conosco glória dai, vinde, vinde.
+
+      Exaltado, seja nosso Deus e Pai, Exaltado, para sempre O exaltai,
+      Cantem louvem lá nos céus nosso Deus e Rei Jesus!
+      Exaltado seja Deus, santo santo!
+
+      Exaltemos nosso Deus, santo, santo;
+      Exaltemos com fervor, hoje, hoje.
+      Tributemos todos nós, hinos santos de louvor
+      Sim louvor em alta voz, hoje hoje.
+
+      Exaltado, seja nosso Deus e Pai, Exaltado, para sempre O exaltai,
+      Cantem louvem lá nos céus nosso Deus e Rei Jesus!
+      Exaltado seja Deus, santo santo!
+
+      Ao Senhor de todo amor, Deus de glória
+      Deus de Luz de Deus de paz, cantem glória
+      Hoje nós também louvor vimos dar-Te que Te apraz
+      Pois nos deste Salvador, muitas bençãos.
+
+      Exaltado, seja nosso Deus e Pai, Exaltado, para sempre O exaltai,
+      Cantem louvem lá nos céus nosso Deus e Rei Jesus!
+      Exalta?do seja Deus, santo santo!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

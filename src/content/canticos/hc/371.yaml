@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 371
+titulo: Breve Vem o Dia
+versoes:
+  - chordpro: |-
+      Breve vem o grande dia
+      Em que lutas findarão;
+      Todos males, agonias,
+      Deste mundo cessarão.
+
+      {soc: Coro}
+      Cessará no céu o pranto,
+      Pois não haverá mais dor,
+      E ouvir-se-á o canto,
+      Dos remidos do Senhor!
+      {eoc}
+
+      Oh! que gozo, estar com Cristo,
+      Escutando a Sua voz!
+      Eu almejo hoje isto,
+      E segui-Lo sempre após!
+
+      {soc: Coro}
+      Cessará no céu o pranto,
+      Pois não haverá mais dor,
+      E ouvir-se-á o canto,
+      Dos remidos do Senhor!
+      {eoc}
+
+      Se Jesus Cristo é meu guia,
+      O Caminho hei de trilhar;
+      Quem assim em Deus confia,
+      Lá no Céu há de chegar.
+
+      {soc: Coro}
+      Cessará no céu o pranto,
+      Pois não haverá mais dor,
+      E ouvir-se-á o canto,
+      Dos remidos do Senhor!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

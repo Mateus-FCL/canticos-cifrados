@@ -1,0 +1,27 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+hinario: cc
+numero: 148
+titulo: Hora Bendita
+pessoas:
+  - William Batchelder Bradbury (1816-1868)
+  - William W. Walford (1772-1850)
+versoes:
+  - chordpro: |-
+      Bendita hora de oração, Pois traz nos paz ao coração;
+      E sobrepuja toda a dor, Trazendo auxílio do Senhor.
+      Em tempos de perturbação, Na dor maior na tentação,
+      Procurarei com mais fervor, A comunhão com o Senhor
+      Procurarei com mais fervor, A comunhão com o Senhor!
+      Bendita hora de oração, Produto só da devoção;
+      Que eleva ao céu o seu odor, Em doce cheiro a meu Senhor.
+      E finda a hora de aflição, Os dias maus, a tentação,
+      Então darei melhor louvor, A meu Jesus a meu Senhor
+      Então darei melhor louvor, A meu Jesus a meu Senhor!
+      Bendita hora de oração, Pois liga-nos em comunhão;
+      E traz nos fé e mais amor, Enchendo o mundo de dulçor.
+      Desejo a vida aqui findar, Com fé amor constante orar,
+      Depois da morte do pavor, Então será sim só louvor
+      Depois da morte do pavor, Então será seim só louvor!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

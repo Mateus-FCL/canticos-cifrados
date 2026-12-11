@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 278
+titulo: Levar a Cruz
+versoes:
+  - chordpro: |-
+      Vais levando só, e mui cansado,
+      Tua cruz, tua cruz?
+      Não sabendo que tens ao teu lado
+      O auxilio do Senhor Jesus?
+
+      {soc: Coro}
+      Se tenho cargas, que só não posso levar
+      Eu peço auxílio ao meu bom Salvador!
+      Se de cansado não posso mais caminhar,
+      Eu clamo a meu Jesus, que vem me dar o Seu vigor.
+      {eoc}
+
+      Não te esqueças, que só, ao Calvário,
+      Foi Jesus, foi Jesus,
+      Onde derrotou o adversário,
+      Quando por ti sucumbiu na cruz.
+
+      {soc: Coro}
+      Se tenho cargas, que só não posso levar
+      Eu peço auxílio ao meu bom Salvador!
+      Se de cansado não posso mais caminhar,
+      Eu clamo a meu Jesus, que vem me dar o Seu vigor.
+      {eoc}
+
+      Só em Cristo, o fiel amigo,
+      Acharás, acharás,
+      Escondido, neste bom abrigo,
+      A paz de Deus, então fruirás.
+
+      {soc: Coro}
+      Se tenho cargas, que só não posso levar
+      Eu peço auxílio ao meu bom Salvador!
+      Se de cansado não posso mais caminhar,
+      Eu clamo a meu Jesus, que vem me dar o Seu vigor.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

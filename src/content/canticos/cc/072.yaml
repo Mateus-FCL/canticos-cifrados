@@ -1,0 +1,21 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 72
+titulo: Amigo Sem Igual
+versoes:
+  - chordpro: |-
+      Amigo sem igual! Amigo sem igual!
+      O meu Jesus em meu lugar
+      morreu pra me salvar!
+      Amigo sem igual! Amigo sem igual!
+      Seu grande amor não mudará
+      e nunca falhará!
+
+      Amigo sem igual! Amigo sem igual!
+      Perto ele está e quer salvar
+      quem nele confiar.
+      Amigo sem igual! Amigo sem igual!
+      Convida com imenso amor
+      a todo o pecador!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

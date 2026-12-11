@@ -1,4 +1,5 @@
 import { z } from 'astro/zod';
+import { IDS_HINARIOS } from './hinarios';
 
 /** Tom na cifra brasileira: nota de A a G, sustenido ou bemol opcional, `m` para menor. */
 const tom = z.string().regex(/^[A-G](#|b)?m?$/, 'tom inválido: use a cifra, como G, Em, F# ou Bb');
@@ -32,21 +33,31 @@ const direitosSchema = z.object({
   origemCifra: z.string().trim().min(1).optional(),
 });
 
+/** Algo entre colchetes na letra: no ChordPro, é um acorde. */
+const TEM_ACORDE = /\[[^\]]+\]/;
+
 const versaoSchema = z.object({
-  tom,
-  compasso,
+  /** Hino só com a letra (ainda sem cifra) não tem tom nem compasso. */
+  tom: tom.optional(),
+  compasso: compasso.optional(),
   /** Em branco quando ninguém informou; a autorolagem então usa BPM_PADRAO (lib/rolagem). */
   bpm: z.number().int().min(30).max(300).optional(),
   /** Letra com os acordes entre colchetes, no formato ChordPro. */
-  chordpro: z.string().trim().min(1, 'a versão precisa da letra com cifra'),
+  chordpro: z.string().trim().min(1, 'a versão precisa da letra'),
   audio: audio.optional(),
   pdf: pdf.optional(),
   direitos: direitosSchema.optional(),
+}).refine((v) => v.tom !== undefined || !TEM_ACORDE.test(v.chordpro), {
+  message: 'a letra tem acordes: informe o tom',
+  path: ['tom'],
 });
 
 export const canticoSchema = z.object({
-  numero: z.number().int().positive().optional(),
-  titulo: z.string().trim().min(1, 'o cântico precisa de título'),
+  /** De qual hinário é (hcc, hc ou cc); ver lib/hinarios. */
+  hinario: z.enum(IDS_HINARIOS, { error: 'hinário inválido: use hcc, hc ou cc' }),
+  /** Número do hino dentro do hinário. */
+  numero: z.number().int().positive(),
+  titulo: z.string().trim().min(1, 'o hino precisa de título'),
   historia: z.string().trim().min(1).optional(),
   pessoas: z.array(z.string().trim().min(1)).default([]),
   tags,

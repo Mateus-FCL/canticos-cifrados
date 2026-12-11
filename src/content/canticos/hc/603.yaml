@@ -1,0 +1,27 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 603
+titulo: Método de Deus
+versoes:
+  - chordpro: |-
+      É bom falar com alguém
+      De Cristo, de Cristo,
+      É bom falar com alguém
+      De Cristo.
+
+      Vai hoje e traze alguém
+      A Cristo, a Cristo,
+      Sim, vai e traze alguém
+      A Cristo.
+
+      Vai hoje orar por alguém
+      A Cristo. a Cristo.
+      Sim, vai orar por alguém
+      A Cristo.
+
+      Alguém assim salvarás
+      Por Cristo, por Cristo.
+      E grande gozo terás
+      Em Cristo.
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

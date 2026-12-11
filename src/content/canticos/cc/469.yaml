@@ -1,0 +1,28 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 469
+titulo: Corajosos
+versoes:
+  - chordpro: |-
+      Um pendão real vos entregou o Rei,
+      A vós, soldados seus;
+      Corajosos, pois, de tudo o defendei,
+      Marchando para os céus.
+
+      {c: Coro}
+      Com valor, sem temor,
+      Por Cristo prontos a sofrer,
+      Bem alto erguei o seu pendão,
+      Firmes sempre até morrer!
+
+      Eis formados já malignos batalhões,
+      Do grande usurpador!
+      Revelai-vos hoje bravos campeões;
+      Avante sem temor!
+
+      Oh, sejamos todos a Jesus leais,
+      E a seu real pendão!
+      Os que na batalha sempre são fiéis
+      Com Ele reinarão.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

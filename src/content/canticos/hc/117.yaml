@@ -1,0 +1,51 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 117
+titulo: O Senhor Salva a Todo o Pecador
+versoes:
+  - chordpro: |-
+      Aleluia! O Senhor Salva a todo pecador!
+      Salvação! Salvação!
+      Jesus Cristo tem poder para todo o mal vencer,
+      Salvação! Salvação!
+
+      {soc: Coro}
+      Salvação e redenção!
+      Aleluia! Cristo já me amou e me salvou.
+      Glória dou e aleluia, a Jesus que me salvou.
+      {eoc}
+
+      Eu confio em Jeová, Ele santidade dá;
+      Salvação! Salvação!
+      Tenho paz e vivo já, Sua graça em mim está.
+      Salvação! Salvação!
+
+      {soc: Coro}
+      Salvação e redenção!
+      Aleluia! Cristo já me amou e me salvou.
+      Glória dou e aleluia, a Jesus que me salvou.
+      {eoc}
+
+      Falarei sempre o que sei, exaltando o meu Rei,
+      Salvação! Salvação!
+      Pois Seu sangue já verteu, pra tornar-me filho Seu,
+      Salvação! Salvação!
+
+      {soc: Coro}
+      Salvação e redenção!
+      Aleluia! Cristo já me amou e me salvou.
+      Glória dou e aleluia, a Jesus que me salvou.
+      {eoc}
+
+      Cantaremos, sempre ali, ao sairmos nós daqui;
+      Salvação! Salvação!
+      Exaltando o Salvador, louvaremos com fervor
+      Salvação! Salvação!
+
+      {soc: Coro}
+      Salvação e redenção!
+      Aleluia! Cristo já me amou e me salvou.
+      Glória dou e aleluia, a Jesus que me salvou.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

@@ -1,0 +1,36 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 135
+titulo: Louvor
+pessoas:
+  - John Jenkins Husband (1760-1825)
+  - William Paton MacKay (1847-1929)
+versoes:
+  - chordpro: |-
+      Louvamos Te ó Deus,
+      pelo Dom de Jesus;
+      Que por nós pecadores
+      foi morto na cruz.
+
+      {c: Coro}
+      Aleluia toda a glória,
+      Te rendemos sem fim,
+      Aleluia Tua graça,
+      imploramos amém!
+
+      Louvamos Te ó Deus,
+      e ao Teu Filho de amor;
+      Que foi morto mas vive,
+      Supremo Senhor.
+
+      Louvamos Te ó Deus,
+      pelo Espírito luz;
+      Que nos tira das trevas
+      e a Cristo conduz.
+
+      Oh vem nos encher,
+      de celeste fervor;
+      E fazer nos fruir
+      Teu afável amor.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

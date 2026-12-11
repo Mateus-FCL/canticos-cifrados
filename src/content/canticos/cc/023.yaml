@@ -1,0 +1,31 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 23
+titulo: Deus Fonte da Vida
+pessoas:
+  - James D.Macey (1860- ? )
+  - Henry M.Wright (1849-1931)
+versoes:
+  - chordpro: |-
+      Ó Deus do céu da terra e mar, humildes vimos Te adorar;
+      O Teu amor sim celebrar, que tudo dás.
+
+      A Luz benigna a luz solar, a brisa branda e salutar;
+      Que vem a tudo renovar, sim tudo dás
+
+      A verde relva a linda flor, de ricos frutos o penhor;
+      Proclamam Teu constante amor, sim tudo dás.
+
+      Tu por um mundo pecador, Teu Filho deste o Salvador;
+      Com Ele tudo dás Senhor, sim tudo dás
+
+      Dás vida aos mortos e perdão, dás aos perdidos Salvação;
+      De paz enchendo coração, sim tudo dás.
+
+      Pureza dás e dás poder, a Graça que nos é mister;
+      Por Ti viver, por Ti morrer, sim tudo dás.
+
+      Ensina nos Senhor a amar, ensina nos Senhor a dar;
+      E a Ti a vida consagrar, pois tudo dás.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

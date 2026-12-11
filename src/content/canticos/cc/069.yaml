@@ -1,0 +1,32 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 69
+titulo: Aleluia
+versoes:
+  - chordpro: |-
+      Aleluia! Aleluia! Gratos hinos entoai!
+      Jubilosos e contentes
+      hinos a Jesus cantai!
+      Pra livrar-nos do pecado
+      triste morte padeceu,
+      e da morte triunfando,
+      Ele vida eterna deu.
+
+      Jesus Cristo, o Rei da glória,
+      o pecado aniqüilou!
+      E alcançou a mesma bênção
+      para os que Ele resgatou.
+      Eis milhares de milhares
+      a prestar-lhe adoração,
+      descobrindo, em sua obra,
+      vida, luz e salvação.
+
+      Aleluia! Aleluia! A Jesus todo o louvor!
+      Aleluia eternamente,
+      ao bendito Redentor!
+      Aleluia ao Espírito Santo,
+      que nos dá consolo e paz,
+      aleluia ao Pai eterno,
+      Deus da graça, Deus da paz!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

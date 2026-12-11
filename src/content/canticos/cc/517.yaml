@@ -1,0 +1,34 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 517
+titulo: Querido Lar
+pessoas:
+  - William A.Ogden (1841-1897)
+  - Mary Eliza Leslie (1834- ? )
+versoes:
+  - chordpro: |-
+      De todas as terras irão chegar um a um, um a um;
+      Na eterna mansão para ali morar, sim um a um!
+      Vestidos de trajes celestiais, bem longe do mundo e dos tristes ais,
+      Desfrutam com Cristo a perfeita paz, gozando uma vida que satisfaz.
+
+      No eterno lar querido lar, ei-los entrando um a um;
+      No eterno lar, no lindo lar, sim um a um!
+
+      Também nós havemos de ali chegar, um a um, um a um!
+      Da glória dos salvos compartilhar, sim um a um!
+      Irão uns entrar nesse lar de além, sem muito sofrer no viver de aquém,
+      Mas outros terão de lutar, sofrer, porém hão de entrar sem desfalecer.
+
+      No eterno lar querido lar, ei-los entrando um a um;
+      No eterno lar, no lindo lar, sim um a um!
+
+      Humildes, submissos a Ti Senhor, todos nós, todos nós;
+      Queremos viver sob o Teu favor, sim todos nós!
+      Contigo almejamos participar, da vida gloriosa do eterno lar,
+      Ó Tu, que dominas a terra e os céus, transporta-nos todos nos braços Teus!
+
+      No eterno lar querido lar, ei-los entrando um a um;
+      No eterno lar, no lindo lar, sim um a um!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

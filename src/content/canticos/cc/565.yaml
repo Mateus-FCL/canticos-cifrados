@@ -1,0 +1,36 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 565
+titulo: Separação
+pessoas:
+  - William G.Tomer (1832-1896)
+  - Jeremiah E.Rankin (1828-1904)
+versoes:
+  - chordpro: |-
+      Deus vos guarde pelo Seu poder,
+      Protegidos e velados,
+      Desfrutando os Seus cuidados,
+      Deus vos guarde pelo Seu poder.
+
+      {c: Coro}
+      Pelo Seu poder e no Seu amor,
+      Té nos encontrarmos com Jesus!
+      Pelo Seu poder e no Seu amor,
+      Oh que Deus vos guarde em Sua Luz!
+
+      Deus vos guarde bem no Seu amor,
+      Consolados e contentes,
+      Achegados sempre aos crentes,
+      Deus vos guarde bem no Seu amor.
+
+      Deus vos guarde do poder do mal,
+      Da ruína do pecado,
+      Do temor de todo lado,
+      Deus vos guarde do poder do mal.
+
+      Deus vos guarde para Seu louvor,
+      Para Seu divino gozo,
+      Seu serviço tão glorioso,
+      Deus vos guarde para Seu louvor.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

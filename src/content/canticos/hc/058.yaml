@@ -1,0 +1,49 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 58
+titulo: Não Temas
+versoes:
+  - chordpro: |-
+      “Não temas! Contigo, Eu sempre estarei!
+      Oh! rica promessa do bondoso Rei;
+      Qual estrela que brilha, lá na escuridão,
+      Esta linda promessa brilha no meu coração.
+
+      {soc: Coro}
+      Comigo estar! Comigo estar!
+      Sim, Jesus me promete,
+      Sempre comigo estar.
+      Comigo estar! Comigo estar!
+      Sim, Jesus me promete,
+      Sempre comigo estar.
+      {eoc}
+
+      Os lírios mais alvos, ei-los murchos estão!
+      Os dias mais belos, quão depressa vão!
+      Cristo, o lírio dos vales, nunca mudará:
+      Cristo, a luz celeste, sempre comigo estará!
+
+      {soc: Coro}
+      Comigo estar! Comigo estar!
+      Sim, Jesus me promete,
+      Sempre comigo estar.
+      Comigo estar! Comigo estar!
+      Sim, Jesus me promete,
+      Sempre comigo estar.
+      {eoc}
+
+      E, se pelas águas tiver de passar,
+      Seus braços eternos hão de me guardar;
+      Sim, mesmo no fogo. que vem me provar,
+      Meu Senhor me promete sempre comigo estar!
+
+      {soc: Coro}
+      Comigo estar! Comigo estar!
+      Sim, Jesus me promete,
+      Sempre comigo estar.
+      Comigo estar! Comigo estar!
+      Sim, Jesus me promete,
+      Sempre comigo estar.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

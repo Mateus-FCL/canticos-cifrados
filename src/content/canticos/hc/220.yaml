@@ -1,0 +1,52 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 220
+titulo: Ide Segar
+versoes:
+  - chordpro: |-
+      Para os campos a segar,
+      Eis o trigo a lourejar,
+      Ide ceifar, ide segar;
+      Todo dia trabalhai
+      E só de Jesus falai;
+      Ide ceifar, ide pregar!
+
+      {soc: Coro}
+      Ide segar, ide ceifar!
+      Sim, trabalhai, e proclamai!
+      Eis que o amor do Salvador
+      Vos impele ao Seu labor
+      Sem demorar, ide segar.
+      {eoc}
+
+      Para o vale, monte ou mar,
+      O Senhor vos quer mandar
+      A proclamar, anunciar;
+      Os perdidos procurar,
+      Pois Jesus os quer salvar;
+      Ide falar, e proclamar!
+
+      {soc: Coro}
+      Ide segar, ide ceifar!
+      Sim, trabalhai, e proclamai!
+      Eis que o amor do Salvador
+      Vos impele ao Seu labor
+      Sem demorar, ide segar.
+      {eoc}
+
+      Falaremos com fervor,
+      Do poder do Salvador,
+      Ao pecador, ao sofredor;
+      Pronto chegará o fim,
+      Soará do céu o clarim,
+      Tereis, então, o galardão.
+
+      {soc: Coro}
+      Ide segar, ide ceifar!
+      Sim, trabalhai, e proclamai!
+      Eis que o amor do Salvador
+      Vos impele ao Seu labor
+      Sem demorar, ide segar.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

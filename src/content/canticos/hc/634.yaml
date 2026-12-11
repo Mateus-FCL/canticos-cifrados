@@ -1,0 +1,39 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 634
+titulo: Oração pela Pátria
+versoes:
+  - chordpro: |-
+      Minha Pátria para Cristo!
+      - Eis a minha petição.
+      - Minha Pátria tão querida,
+      Eu te dei meu coração.
+      Lar prezado, lar formoso,
+      É por ti o meu amor.
+      Que o meu Deus de excelsa graça
+      Te dispense seu favor!
+
+      {soc: Coro}
+      Salve Deus a minha Pátria,
+      Minha Pátria varonil!
+      Salve Deus a minha terra,
+      Esta terra do Brasil!
+      {eoc}
+
+      Quero, pois, com alegria,
+      Ver feliz a mãe gentil,
+      Por vencer o Evangelho
+      Nesta terra do Brasil.
+      Brava gente brasileira.
+      Longe vá temor servil;
+      Ou ficar a Pátria salva,
+      Ou morrer pelo Brasil.
+
+      {soc: Coro}
+      Salve Deus a minha Pátria,
+      Minha Pátria varonil!
+      Salve Deus a minha terra,
+      Esta terra do Brasil!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

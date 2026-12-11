@@ -1,0 +1,22 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 341
+titulo: A Aspiração da Alma
+versoes:
+  - chordpro: |-
+      Minh’alma aspira habitar
+      Nos átrios do Senhor,
+      E para sempre ouvir soar
+      A voz do meu Redentor.
+
+      Descanso não se encontrará
+      No lar do pecador;
+      Só em Jesus se achará
+      Justiça, paz e amor.
+
+      Ó vinde, crentes, vamos já
+      A casa do Senhor,
+      Pois Ele nos ensinará
+      Servi-Lo com mui fervor!
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 125
+titulo: Quem Dera Hoje Vir!
+versoes:
+  - chordpro: |-
+      Vem, outra vez, nosso Salvador;
+      Quem dera hoje vir!
+      Para reinar com poder e amor!
+      Quem dera hoje vir!
+      Já por Sua Esposa, vem esta vez;
+      Que O espera em oração;
+      Fora do mundo de entremez;
+      Quem dera hoje vir!
+
+      {soc: Coro}
+      Glória, glória, gozo sem fim, trará;
+      Glória, glória, ao coroar o fiei;
+      Glória, glória, nos arrebatará;
+      Glória, glória! Cristo vem Outra vez!
+      {eoc}
+
+      Terminará o poder do mal;
+      Quem dera hoje ser!
+      Começará o prazer sem igual;
+      Quem dera hoje ser!
+      Todos os mortos em Cristo serão
+      Arrebatados por seu Senhor;
+      Quando estas glórias aqui virão?
+      Quem dera hoje ser!
+
+      {soc: Coro}
+      Glória, glória, gozo sem fim, trará;
+      Glória, glória, ao coroar o fiei;
+      Glória, glória, nos arrebatará;
+      Glória, glória! Cristo vem Outra vez!
+      {eoc}
+
+      Em santidade nos deve achar,
+      Eis quEle pode vir.
+      Todos, velando, com gozo e paz,
+      Eis quEle pode vir.
+      Multiplicados os sinais estão;
+      No oriente se vê o alvor;
+      Breve, os crentes subirão;
+      Quem dera hoje vir!
+
+      {soc: Coro}
+      Glória, glória, gozo sem fim, trará;
+      Glória, glória, ao coroar o fiei;
+      Glória, glória, nos arrebatará;
+      Glória, glória! Cristo vem Outra vez!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

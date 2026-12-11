@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 92
+titulo: O Bondoso Salvador
+versoes:
+  - chordpro: |-
+      Meu bondoso Salvador
+      Meus pecados carregou;
+      Foi Jesus, o Redentor,
+      Que da morte me livrou.
+
+      {soc: Coro}
+      Oh! Que Salvador eu tenho!
+      O Seu sangue me remiu,
+      Quando, sobre o rude lenho,
+      Meu castigo Ele cumpriu.
+      {eoc}
+
+      Oh! Que amor do meu Jesus,
+      Que em homem se encarnou,
+      Pra sofrer por mim, na cruz;
+      E meus crimes perdoou.
+
+      {soc: Coro}
+      Oh! Que Salvador eu tenho!
+      O Seu sangue me remiu,
+      Quando, sobre o rude lenho,
+      Meu castigo Ele cumpriu.
+      {eoc}
+
+      Não há outro nome igual
+      Ao bom nome de Jesus,
+      Porque livra-me do mal
+      E à glória me conduz.
+
+      {soc: Coro}
+      Oh! Que Salvador eu tenho!
+      O Seu sangue me remiu,
+      Quando, sobre o rude lenho,
+      Meu castigo Ele cumpriu.
+      {eoc}
+
+      Com Jesus, alegre, vou
+      Sua graça publicar,
+      Porque Ele me chamou
+      Na Sua vinha a trabalhar.
+
+      {soc: Coro}
+      Oh! Que Salvador eu tenho!
+      O Seu sangue me remiu,
+      Quando, sobre o rude lenho,
+      Meu castigo Ele cumpriu.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

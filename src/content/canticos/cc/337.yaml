@@ -1,0 +1,32 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 337
+titulo: Nada de Desanimo
+pessoas:
+  - Charles H.Gabriel (1856-1932)
+  - Civilla D.Martin (1869-1948)
+versoes:
+  - chordpro: |-
+      Queres desanimar-te, já não tens teu fervor?
+      De coração pesado, não crês em teu Senhor?.
+      Pois Cristo é Teu amigo, teu guia e Protetor,
+      De tudo o que careces, te supre Seu favor,
+      De tudo o que careces, te supre Seu favor.
+
+      {c: Coro}
+      Exulta ó crente exulta, ao Salvador bendiz!
+      Por Ele protegido És livre e és feliz!
+
+      Sendo porém tentado, prestes a sucumbir;
+      Turvo o teu horizonte, mui feio o teu porvir.
+      Procura já chegar-te, bem junto ao Salvador,
+      Pois tudo te garante, teu guia e Protetor
+      Pois tudo te garante, teu guia e Protetor.
+
+      Nunca se turbe ó crente, teu triste coração;
+      Eis com ternura exclama, Quem te deu a Salvação.
+      "Confia em mim somente, somente em Meu poder
+      E nas mansões eternas, comigo irás viver;
+      E nas mansões eternas, comigo irás viver".
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

@@ -1,0 +1,25 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 167
+titulo: Vem Inflama
+pessoas:
+  - Ira David Sankey (1840-1908)
+  - Guilherme Luiz S.Ferreira (1850-1943)
+versoes:
+  - chordpro: |-
+      Meu pecado resgatado foi na cruz por Teu amor,
+      E da morte, triste sorte Me livraste Tu Senhor.
+
+      {c: Coro}
+      Vem inflama viva chama,
+      Em meu peito bem sem fim;
+      Eu Te adoro sempre imploro:
+      Ó Jesus habita em mim!
+
+      Se hesitante vacilante, ouço a voz do tentador,
+      Tu me guias me auxilias, e me tornas vencedor.
+
+      Redimida só tem vida, a minha alma em Teu amor,
+      Com apreço, reconheço, quanto devo a Ti Senhor.
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

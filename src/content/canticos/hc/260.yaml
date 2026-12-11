@@ -1,0 +1,37 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 260
+titulo: Avante com o Nosso Capitão
+versoes:
+  - chordpro: |-
+      Irmãos avante, avante com nosso Capitão,
+      Seremos triunfantes, não lutareis em vão!
+      Vitória esperamos, vitória Deus dará,
+      Se firmes pelejarmos, sim, contra Goliá.
+
+      {soc: Coro}
+      Avante, avante, as trevas dissipai
+      com o supremo Capitão, avante! Vitória alcançai!
+      {eoc}
+
+      Lugares deleitosos, a sorte nos tocou;
+      De jugos tão penosos Jesus nos libertou;
+      Herança foi-nos dada, herança de valor;
+      No Céu é conservada por Deus, meu Salvador.
+
+      {soc: Coro}
+      Avante, avante, as trevas dissipai
+      com o supremo Capitão, avante! Vitória alcançai!
+      {eoc}
+
+      Com nosso Comandante, avante, pelejai;
+      Alegres, exultantes, por Cristo avançai,
+      Já temos a Espada, não temos que temer,
+      A Bíblia Sagrada p'ra todo mal vencer
+
+      {soc: Coro}
+      Avante, avante, as trevas dissipai
+      com o supremo Capitão, avante! Vitória alcançai!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

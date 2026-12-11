@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 560
+titulo: Tenho Paz em Meu Ser
+versoes:
+  - chordpro: |-
+      Tenho paz em meu ser, uma perfeita paz,
+      Que o mundo não me pode dar.
+      E na prova fatal ou na luta mortal
+      Tenho paz para me confortar.
+
+      {soc: Coro}
+      Em meu ser habita Cristo, o Senhor.
+      Em meu ser habita profundo amor!
+      Sim, não me desampara: Ele é fiei:
+      Estará comigo, meu Salvador.
+      {eoc}
+
+      Quando eu fui a Jesus, encontrei plena luz,
+      De paz a minh’alma inundou.
+      Toda noite passou: novo dia raiou,
+      Porque Cristo Jesus me salvou.
+
+      {soc: Coro}
+      Em meu ser habita Cristo, o Senhor.
+      Em meu ser habita profundo amor!
+      Sim, não me desampara: Ele é fiei:
+      Estará comigo, meu Salvador.
+      {eoc}
+
+      Esta paz sem igual, que me livra do mal,
+      Sublime, sem par, eternal,
+      Não a quero deixar: ela vai me ajudar,
+      Té chegar à mansão celestial.
+
+      {soc: Coro}
+      Em meu ser habita Cristo, o Senhor.
+      Em meu ser habita profundo amor!
+      Sim, não me desampara: Ele é fiei:
+      Estará comigo, meu Salvador.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

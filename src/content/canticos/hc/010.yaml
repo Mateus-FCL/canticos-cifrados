@@ -1,0 +1,55 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 10
+titulo: Eu Te Louvo
+versoes:
+  - chordpro: |-
+      Glória a Deus, o Pai Eterno,
+      Cujo trono é os céus;
+      O universo Lhe pertence.
+      Glória, sim, ao nosso Deus.
+
+      {soc: Coro}
+      Eu te louvo! Eu te louvo!
+      Oh! Jesus, meu Salvador!
+      Dai-Lhe glórias, ó remidos!
+      Pois Seu sangue limpa o pecador.
+      {eoc}
+
+      Glória ao Filho, mui amado,
+      Que merece o louvor.
+      Demos glória ao Seu nome,
+      Ao Cordeiro, ao Redentor.
+
+      {soc: Coro}
+      Eu te louvo! Eu te louvo!
+      Oh! Jesus, meu Salvador!
+      Dai-Lhe glórias, ó remidos!
+      Pois Seu sangue limpa o pecador.
+      {eoc}
+
+      Demos nós, ao Santo Espírito,
+      Mil louvores por Seu dom;
+      Por Sua graça tão imensa,
+      Glórias Ele, Ele é bom!
+
+      {soc: Coro}
+      Eu te louvo! Eu te louvo!
+      Oh! Jesus, meu Salvador!
+      Dai-Lhe glórias, ó remidos!
+      Pois Seu sangue limpa o pecador.
+      {eoc}
+
+      Glória, glória ao Pai bendito,
+      Glória, glória a Jesus;
+      Glória dai ao Santo Espírito.
+      Ao Deus trino, nossa luz.
+
+      {soc: Coro}
+      Eu te louvo! Eu te louvo!
+      Oh! Jesus, meu Salvador!
+      Dai-Lhe glórias, ó remidos!
+      Pois Seu sangue limpa o pecador.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

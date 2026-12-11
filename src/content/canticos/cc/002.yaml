@@ -1,0 +1,23 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 2
+titulo: Justo És Senhor
+pessoas:
+  - "Adaptado por: João Gomes da Rocha (1861/1917)"
+versoes:
+  - chordpro: |-
+      Justo és, Senhor, nos Teus santos caminhos;
+      És digno em tôdas as Tuas obras
+
+      Justo és, Senhor, nos Teus santos caminhos;
+      És digno em tôdas as Tuas obras
+
+      Eis, perto estás de todos que Te invocam
+      De todos que Te invocam em verdade
+
+      Eis, perto estás de todos que Te invocam
+      De todos que Te invocam em verdade
+
+      Aleluia! Aleluia!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 189
+titulo: Glória ao Salvador
+versoes:
+  - chordpro: |-
+      Chegado à cruz do meu bom Senhor,
+      Prostrado aos pés do Redentor,
+      Ele ouviu todo meu clamor
+      Glória ao Salvador.
+
+      {soc: Coro}
+      Glória ao Salvador!
+      Glória ao Salvador
+      Agora sei que Ele me salvou
+      Glória ao Salvador!
+      {eoc}
+
+      Que maravilha! Jesus me amou,
+      Tudo de graça me perdoou;
+      Quebrou meus laços e me livrou;
+      Glória ao Salvador!
+
+      {soc: Coro}
+      Glória ao Salvador!
+      Glória ao Salvador
+      Agora sei que Ele me salvou
+      Glória ao Salvador!
+      {eoc}
+
+      Junto à cruz, inda há lugar,
+      Vem, ó aflito, sem demorar,
+      Cristo está pronto pra te salvar,
+      Vinde ao Salvador!
+
+      {soc: Coro}
+      Glória ao Salvador!
+      Glória ao Salvador
+      Agora sei que Ele me salvou
+      Glória ao Salvador!
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

@@ -1,0 +1,41 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: cc
+numero: 375
+titulo: Segurança
+pessoas:
+  - Phoebe Palmer Knapp (1839-1908)
+  - Fanny Jane Crosby (1820-1915)
+versoes:
+  - chordpro: |-
+      Vivo feliz pois sou de Jesus,
+      E já desfruto o gozo da Luz;
+      Sou por Jesus herdeiro de Deus,
+      Ele me leva à glória dos céus.
+
+      {c: Coro}
+      Canta minha alma canta ao Senhor,
+      Rende-Lhe sempre ardente louvor;
+      Canta minha alma, canta ao Senhor,
+      Rende-Lhe sempre ardente louvor!
+
+      Ao Seu amor eu me submeti,
+      E extasiado então me senti;
+      Anjos descendo, trazem dos céus,
+      ecos da excelsa graçã de Deus.
+
+      Canta minha alma canta ao Senhor,
+      Rende-Lhe sempre ardente louvor;
+      Canta minha alma, canta ao Senhor,
+      Rende-Lhe sempre ardente louvor!
+
+      Sempre vivendo em seu grande amor,
+      Me regozijo em meu Salvador;
+      Esperançoso, vivo na Luz,
+      pela bondade do meu Jesus.
+
+      Canta minha alma canta ao Senhor,
+      Rende-Lhe sempre ardente louvor;
+      Canta minha alma, canta ao Senhor,
+      Rende-Lhe sempre ardente louvor!
+    direitos:
+      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf

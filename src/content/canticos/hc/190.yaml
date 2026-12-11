@@ -1,0 +1,39 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 190
+titulo: Cristo! Meu Cristo!
+versoes:
+  - chordpro: |-
+      Oh! quanto fez Jesus por mim!
+      Salvou-me do pecado!
+      Até à morte (triste fim),
+      Amou-me o bem amado.
+      Com Deus, o Pai, agora está
+      Jesus, meu Advogado;
+      Morada me concederá
+      Na glória, com o amado.
+
+      {soc: Coro}
+      Cristo! meu Cristo!
+      Teu nome é doce, amado!
+      Desejo ver-te, face a face
+      meu Cristo bem amado.
+      {eoc}
+
+      Defende como protetor,
+      Segura o pé cansado;
+      E sobre mim, com terno amor.
+      Vigia o bem amado.
+      A minha humilde petição
+      Escuta com agrado;
+      Tranqüilo e débil coração,
+      Repousa em Ti, Amado.
+
+      {soc: Coro}
+      Cristo! meu Cristo!
+      Teu nome é doce, amado!
+      Desejo ver-te, face a face
+      meu Cristo bem amado.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa

@@ -1,0 +1,43 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hc
+numero: 131
+titulo: De Valor Em Valor
+versoes:
+  - chordpro: |-
+      Só em Ti, meu Senhor eu desejo estar,
+      E também receber Tua luz;
+      De valor em valor só por Ti avançar,
+      Ó me traz junto a Ti, meu Jesus.
+
+      {soc: Coro}
+      Eu desejo, ó Deus, em Jesus habitar;
+      Pois minh’alma suspira por Ti;
+      De valor em valor, e na fé aumentar,
+      Para que vejam Cristo em mim.
+      {eoc}
+
+      O caminho, Senhor, faz-me mais conhecer,
+      Que me leva à santa Sião;
+      Por Teu grande favor, e com muito prazer
+      Entrarei na eternal mansão.
+
+      {soc: Coro}
+      Eu desejo, ó Deus, em Jesus habitar;
+      Pois minh’alma suspira por Ti;
+      De valor em valor, e na fé aumentar,
+      Para que vejam Cristo em mim.
+      {eoc}
+
+      Tua mão, ó Senhor! Queira me proteger,
+      E dos males daqui me livrar;
+      Na manhã d’esplendor, eu também quero ser
+      Dos fiéis, que vão ressuscitar.
+
+      {soc: Coro}
+      Eu desejo, ó Deus, em Jesus habitar;
+      Pois minh’alma suspira por Ti;
+      De valor em valor, e na fé aumentar,
+      Para que vejam Cristo em mim.
+      {eoc}
+    direitos:
+      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
