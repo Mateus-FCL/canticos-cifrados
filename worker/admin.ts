@@ -150,6 +150,8 @@ async function aprovar(pedido: Request, sugestao: SugestaoGuardada, deps: Depend
   const base = {
     tipo: sugestao.tipo,
     ...(sugestao.canticoId ? { canticoId: sugestao.canticoId } : {}),
+    // O número é conferido logo abaixo (no admin ele é obrigatório).
+    hinario: texto(corpo['hinario']),
     titulo: texto(corpo['titulo']).trim(),
     cifra: texto(corpo['cifra']),
     tom: texto(corpo['tom']),

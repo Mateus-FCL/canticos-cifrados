@@ -159,6 +159,13 @@ describe('o caminho de volta (para corrigir um cântico que já está no app)', 
     );
     expect(converterCifra(cifraParaTexto(original)).chordpro).toBe(original);
   });
+
+  it('hino só com a letra: na correção, o [Coro] volta como seção, não como acorde', () => {
+    const { chordpro, tom } = converterCifra(cifraParaTexto(texto('Oh! quão cego andei', '', '{soc: Coro}', 'Foi na cruz', '{eoc}')));
+    expect(chordpro).toMatch(/\{c: Coro\}/);
+    expect(chordpro).not.toMatch(/\[[^\]]+\]/);
+    expect(tom).toBeUndefined();
+  });
 });
 
 describe('link para procurar a cifra', () => {

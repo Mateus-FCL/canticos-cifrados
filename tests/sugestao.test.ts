@@ -3,6 +3,7 @@ import { COMPASSOS, TONS, errosDaSugestao, type Sugestao } from '../src/lib/suge
 
 const valida: Sugestao = {
   tipo: 'novo',
+  hinario: 'hc',
   titulo: 'Grande é o Senhor',
   cifra: 'G        D\nGrande é o Senhor',
   tom: 'G',
@@ -31,7 +32,7 @@ describe('o que falta preencher na sugestão', () => {
   it('pede título e cifra, em palavras simples', () => {
     const erros = errosDaSugestao({ ...valida, titulo: '  ', cifra: '' });
     expect(erros.titulo).toBe('Escreva o nome da música.');
-    expect(erros.cifra).toBe('Cole a cifra (letra com os acordes).');
+    expect(erros.cifra).toBe('Cole a letra do hino (com os acordes, se tiver).');
   });
 
   it('confere o tom, o compasso e o BPM', () => {
@@ -58,8 +59,26 @@ describe('o que falta preencher na sugestão', () => {
     expect(errosDaSugestao({ ...valida, titulo: 'a'.repeat(121) }).titulo).toMatch(/muito grande/);
   });
 
-  it('correção precisa dizer qual cântico', () => {
+  it('correção precisa dizer qual hino', () => {
     expect(errosDaSugestao({ ...valida, tipo: 'correcao' }).canticoId).toBeDefined();
-    expect(errosDaSugestao({ ...valida, tipo: 'correcao', canticoId: 'paz-no-caminho' })).toEqual({});
+    expect(errosDaSugestao({ ...valida, tipo: 'correcao', canticoId: 'hc-015' })).toEqual({});
+  });
+
+  it('hino novo precisa dizer o hinário', () => {
+    const { hinario: _semHinario, ...semHinario } = valida;
+    expect(errosDaSugestao(semHinario).hinario).toBe('Escolha o hinário.');
+    expect(errosDaSugestao({ ...valida, hinario: 'xyz' }).hinario).toBe('Escolha o hinário.');
+  });
+
+  it('correção não pede o hinário (o hino continua onde está)', () => {
+    const { hinario: _semHinario, ...semHinario } = valida;
+    expect(errosDaSugestao({ ...semHinario, tipo: 'correcao', canticoId: 'hc-015' })).toEqual({});
+  });
+
+  it('o número do hino é opcional, mas tem que ser um número de hino', () => {
+    expect(errosDaSugestao({ ...valida, numero: 15 })).toEqual({});
+    for (const numero of [0, -3, 2.5, 10_000, NaN]) {
+      expect(errosDaSugestao({ ...valida, numero }).numero, String(numero)).toMatch(/só o número/);
+    }
   });
 });

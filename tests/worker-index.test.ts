@@ -39,6 +39,7 @@ function ambiente(banco: D1, extra: Partial<Ambiente> = {}): Ambiente {
 
 const sugestao = {
   tipo: 'novo',
+  hinario: 'hc',
   titulo: 'Rio de Paz',
   cifra: 'D\nComo um rio',
   tom: 'D',
