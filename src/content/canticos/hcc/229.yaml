@@ -1,0 +1,50 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 229
+titulo: Louvem, Com Alegre Som
+pessoas:
+  - John Milton
+  - John Antes
+versoes:
+  - chordpro: |-
+      Louvem, com alegre som,
+      ao Senhor porque ele é bom.
+
+      {soc: Coro}
+      Sua graça Deus nos dá
+      e jamais nos deixará.
+      {eoc}
+
+      Com poder ele ordenou,
+      e no mundo a luz raiou.
+
+      {soc: Coro}
+      Sua graça Deus nos dá
+      e jamais nos deixará.
+      {eoc}
+
+      O seu povo abençoou;
+      no deserto ele o guiou.
+
+      {soc: Coro}
+      Sua graça Deus nos dá
+      e jamais nos deixará.
+      {eoc}
+
+      Com olhar de compaixão
+      deu-nos vida e salvação.
+
+      {soc: Coro}
+      Sua graça Deus nos dá
+      e jamais nos deixará.
+      {eoc}
+
+      Louvem, com alegre som
+      ao Senhor porque ele é bom.
+
+      {soc: Coro}
+      Sua graça Deus nos dá
+      e jamais nos deixará.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

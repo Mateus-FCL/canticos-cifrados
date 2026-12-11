@@ -1,0 +1,46 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 469
+titulo: Sempre Seguirei a Cristo
+pessoas:
+  - Robert Lowry
+  - William Cushing
+versoes:
+  - chordpro: |-
+      Ao vale calmo irei tranquilo com Jesus,
+      onde as flores brotam, a levar minha cruz.
+      Por qualquer lugar eu seguirei meu Salvador,
+      protegido pelo seu eterno amor.
+
+      {soc: Coro}
+      Sempre, sempre seguirei a Cristo,
+      seja por onde for, eu o seguirei.
+      Sempre, sempre seguirei a Cristo;
+      seja, pois, por onde for, o seguirei.
+      {eoc}
+
+      Ao vale escuro irei tranquilo com Jesus,
+      onde as tempestades sempre encobrem a luz.
+      Minha mão na sua, eu prossigo sem temor;
+      com Jesus ao lado eu ando com vigor.
+
+      {soc: Coro}
+      Sempre, sempre seguirei a Cristo,
+      seja por onde for, eu o seguirei.
+      Sempre, sempre seguirei a Cristo;
+      seja, pois, por onde for, o seguirei.
+      {eoc}
+
+      Por onde quer que for, Jesus, te seguirei;
+      entoando alegres melodias irei.
+      Teu caminho em segurança sempre vou trilhar,
+      e, por fim, irei entrar no céu, meu lar.
+
+      {soc: Coro}
+      Sempre, sempre seguirei a Cristo,
+      seja por onde for, eu o seguirei.
+      Sempre, sempre seguirei a Cristo;
+      seja, pois, por onde for, o seguirei.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

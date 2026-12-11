@@ -1,0 +1,25 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 247
+titulo: Vem Nos Ensinar, Senhor
+pessoas:
+  - Joseph Green
+  - Bob Burroughs
+versoes:
+  - chordpro: |-
+      Vem nos ensinar, Senhor,
+      tudo o que devemos ser;
+      pelas tuas leis de amor,
+      rege o nosso proceder.
+
+      Vem nos ensinar a orar
+      pelos povos e as nações
+      que não sabem te adorar,
+      tendo o mal nos corações.
+
+      Vem nos ensinar a dar
+      nossos bens e nosso amor
+      para em tudo proclamar
+      que és do mundo o Salvador.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

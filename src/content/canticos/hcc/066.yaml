@@ -1,0 +1,73 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 66
+titulo: Cantarei ao Meu Salvador
+pessoas:
+  - Alfred Ackley
+  - Oswald Smith
+versoes:
+  - chordpro: |-
+      Mais do que tesouros
+      é Cristo, meu bom Mestre;
+      ele é a luz do mundo,
+      a estrela da manhã.
+      Ele é o Rei da glória,
+      e no meu coração
+      contente vou cantando
+      com muita gratidão.
+
+      {soc: Coro}
+      Cantarei ao meu Salvador
+      esta linda melodia,
+      pois eu tenho em meu coração
+      plena paz e alegria.
+      Cantarei ao meu Salvador,
+      cantarei, sim, noite e dia.
+      Aleluia!
+      Aleluia!
+      Feliz sempre cantarei.
+      {eoc}
+
+      Cristo libertou-me
+      da pena do pecado,
+      e agora alegre eu canto,
+      pois para o céu irei.
+      Ele me dá forças,
+      ele é meu protetor;
+      dou sempre glória a ele,
+      meu Mestre e meu Senhor.
+
+      {soc: Coro}
+      Cantarei ao meu Salvador
+      esta linda melodia,
+      pois eu tenho em meu coração
+      plena paz e alegria.
+      Cantarei ao meu Salvador,
+      cantarei, sim, noite e dia.
+      Aleluia!
+      Aleluia!
+      Feliz sempre cantarei.
+      {eoc}
+
+      Anjos não conhecem
+      a linda melodia,
+      pois só mortais a entoam,
+      os salvos por Jesus.
+      Livre, perdoado
+      por Cristo e seu amor,
+      vitorioso eu vivo
+      cantando em seu louvor.
+
+      {soc: Coro}
+      Cantarei ao meu Salvador
+      esta linda melodia,
+      pois eu tenho em meu coração
+      plena paz e alegria.
+      Cantarei ao meu Salvador,
+      cantarei, sim, noite e dia.
+      Aleluia!
+      Aleluia!
+      Feliz sempre cantarei.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

@@ -1,0 +1,42 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 502
+titulo: Temos por Lutas Passado
+pessoas:
+  - Manuel Souza
+  - Samuel Beazley
+versoes:
+  - chordpro: |-
+      Temos por lutas passado,
+      lutas terríveis, cruéis,
+      mas o Senhor tem livrado
+      delas seus servos fiéis.
+      Força e poder nos tem dado,
+      ele nos tem sustentado,
+      dando-nos pleno perdão,
+      segurança e consolação.
+
+      {soc: Coro}
+      Sim, Deus é por nós. Quem nos vencerá?
+      Pelo seu amor leal Deus nos guardará.
+      Defender-nos-á do poder do mal.
+      Vamos, irmãos, exaltar ao Senhor e seu nome honrar.
+      {eoc}
+
+      Deus já nos tem prometido
+      uma vitória total.
+      Ele não tem esquecido
+      sua palavra real.
+      Ele nos tem protegido,
+      tudo nos tem garantido.
+      Por sua mão temos paz,
+      vida eterna que satisfaz.
+
+      {soc: Coro}
+      Sim, Deus é por nós. Quem nos vencerá?
+      Pelo seu amor leal Deus nos guardará.
+      Defender-nos-á do poder do mal.
+      Vamos, irmãos, exaltar ao Senhor e seu nome honrar.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

@@ -1,0 +1,47 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 246
+titulo: Santuários Nós Somos
+pessoas:
+  - Jilton Moraes
+  - Werner Kaschel
+  - Skinner Chávez-Melo
+versoes:
+  - chordpro: |-
+      Santuário nós somos,
+      santuários do bom Deus.
+      Do pecado libertos,
+      nos tornamos filhos seus.
+
+      {soc: Coro}
+      Ao Senhor eu pertenço;
+      não sou meu, bem certo estou.
+      Tudo entrego ao meu Mestre
+      que do mal me libertou.
+      {eoc}
+
+      Nosso corpo guardemos
+      da impureza e todo mal.
+      Somos luz neste mundo
+      e na terra somos sal.
+
+      {soc: Coro}
+      Ao Senhor eu pertenço;
+      não sou meu, bem certo estou.
+      Tudo entrego ao meu Mestre
+      que do mal me libertou.
+      {eoc}
+
+      O que sou e o que tenho
+      eu dedico ao meu Senhor.
+      Minha vida eu entrego
+      e os meus bens, com todo o amor.
+
+      {soc: Coro}
+      Ao Senhor eu pertenço;
+      não sou meu, bem certo estou.
+      Tudo entrego ao meu Mestre
+      que do mal me libertou.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

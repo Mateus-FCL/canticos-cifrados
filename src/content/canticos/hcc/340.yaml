@@ -1,0 +1,50 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 340
+titulo: Salvador Bendito
+pessoas:
+  - Henry Wright
+  - Arthur Sullivan
+versoes:
+  - chordpro: |-
+      Salvador bendito; terno e bom Senhor,
+      só em ti confio, grande Salvador.
+      Sobre a cruz morreste para me salvar,
+      tudo padeceste para me livrar.
+
+      {soc: Coro}
+      Ó Jesus bendito, terno e bom Senhor,
+      só em ti confio, grande Salvador.
+      {eoc}
+
+      Só em ti confio; grande é teu amor.
+      Nunca desprezaste um só pecador.
+      Todo o que contrito já te procurou
+      pela tua graça salvação achou.
+
+      {soc: Coro}
+      Ó Jesus bendito, terno e bom Senhor,
+      só em ti confio, grande Salvador.
+      {eoc}
+
+      Sim, em ti confio; Salvador fiel.
+      Nunca abandonaste o teu Israel.
+      Tua excelsa graça nunca faltará.
+      O que em ti confia não perecerá.
+
+      {soc: Coro}
+      Ó Jesus bendito, terno e bom Senhor,
+      só em ti confio, grande Salvador.
+      {eoc}
+
+      Sempre em ti confio; grande é teu poder.
+      Tu os inimigos podes bem vencer.
+      Salvo e bem seguro leva-me, Senhor,
+      sempre protegido pelo teu amor.
+
+      {soc: Coro}
+      Ó Jesus bendito, terno e bom Senhor,
+      só em ti confio, grande Salvador.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

@@ -1,0 +1,33 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 256
+titulo: Jesus Quer Entrar Hoje Em Teu Coração
+pessoas:
+  - Ralph Carmichael
+versoes:
+  - chordpro: |-
+      Jesus quer entrar hoje em teu coração
+      e para sempre ficar,
+      pois nada o impede de dar-te perdão
+      quando o deixares entrar.
+
+      {soc: Coro}
+      Já muitas vezes à porta esperou,
+      e agora ele volta a bater,
+      querendo te dar salvação, paz e amor.
+      Queres a Cristo atender?
+      {eoc}
+
+      Se abrires a porta do teu coração
+      e o convidares a entrar,
+      Jesus te dará seu divino perdão
+      para contigo habitar.
+
+      {soc: Coro}
+      Já muitas vezes à porta esperou,
+      e agora ele volta a bater,
+      querendo te dar salvação, paz e amor.
+      Queres a Cristo atender?
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

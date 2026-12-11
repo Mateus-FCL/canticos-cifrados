@@ -1,0 +1,52 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 319
+titulo: Agora Estou Contente
+pessoas:
+  - William Ogden
+  - J. Maxfield
+versoes:
+  - chordpro: |-
+      Riquezas não preciso ter,
+      mas sim celeste bem;
+      nem falsa paz, ou vão prazer,
+      porquanto o salvo tem
+      eterna paz no Salvador,
+      por desfrutar o seu amor.
+
+      {soc: Coro}
+      Vivo feliz com Cristo,
+      ele me satisfaz.
+      Com esse amor do Redentor
+      agora estou contente.
+      {eoc}
+
+      Do mundo as honras para mim
+      perderam seu valor.
+      Já tenho a paz divina, enfim,
+      servindo ao meu Senhor.
+      E mais feliz, então, serei
+      ao ver a glória do meu Rei.
+
+      {soc: Coro}
+      Vivo feliz com Cristo,
+      ele me satisfaz.
+      Com esse amor do Redentor
+      agora estou contente.
+      {eoc}
+
+      Até que esteja lá no céu,
+      aonde Cristo entrou,
+      e veja a face já sem véu
+      de quem me resgatou,
+      desejo só aqui viver
+      de um modo que lhe dê prazer.
+
+      {soc: Coro}
+      Vivo feliz com Cristo,
+      ele me satisfaz.
+      Com esse amor do Redentor
+      agora estou contente.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

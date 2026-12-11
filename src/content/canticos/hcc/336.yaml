@@ -1,0 +1,58 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 336
+titulo: Meu Coração Descansa em Deus
+pessoas:
+  - Eliza Hewitt
+  - Melodia norueguesa
+versoes:
+  - chordpro: |-
+      Meu coração descansa em Deus,
+      que não me deixará.
+      Só em seu nome posso crer,
+      pois nunca falhará.
+
+      {soc: Coro}
+      Não se alicerça minha fé
+      em credo ou tradição.
+      Creio em Jesus, o Redentor,
+      pra minha salvação.
+      {eoc}
+
+      Ciência não me valerá,
+      nem falso e vão saber.
+      Me basta enquanto vivo aqui
+      Jesus e seu poder.
+
+      {soc: Coro}
+      Não se alicerça minha fé
+      em credo ou tradição.
+      Creio em Jesus, o Redentor,
+      pra minha salvação.
+      {eoc}
+
+      Das minhas dúvidas cruéis
+      Jesus me libertou.
+      A ele fui eu, pecador;
+      da morte me salvou.
+
+      {soc: Coro}
+      Não se alicerça minha fé
+      em credo ou tradição.
+      Creio em Jesus, o Redentor,
+      pra minha salvação.
+      {eoc}
+
+      Jesus pregou, curou, salvou,
+      morrendo numa cruz.
+      Ressuscitado agora está;
+      do mundo é vida e luz.
+
+      {soc: Coro}
+      Não se alicerça minha fé
+      em credo ou tradição.
+      Creio em Jesus, o Redentor,
+      pra minha salvação.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

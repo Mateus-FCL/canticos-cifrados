@@ -1,0 +1,57 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 52
+titulo: Grandioso És Tu!
+pessoas:
+  - Carl Boberg
+versoes:
+  - chordpro: |-
+      Senhor, meu Deus, quando eu, maravilhado,
+      contemplo a tua imensa criação,
+      o céu e a terra, os vastos oceanos
+      fico a pensar em tua perfeição.
+
+      {soc: Coro}
+      Então minha alma canta a ti, Senhor:
+      "Grandioso és tu! Grandioso és tu!"
+      Então minha alma canta a ti, Senhor:
+      "Grandioso és tu! Grandioso és tu!"
+      {eoc}
+
+      Ao caminhar nas matas e florestas,
+      escuto as aves todas a cantar;
+      olhando os montes, vales e campinas,
+      em tudo vejo o teu poder sem par.
+
+      {soc: Coro}
+      Então minha alma canta a ti, Senhor:
+      "Grandioso és tu! Grandioso és tu!"
+      Então minha alma canta a ti, Senhor:
+      "Grandioso és tu! Grandioso és tu!"
+      {eoc}
+
+      Quando eu medito em teu amor tão grande,
+      que ofereceu teu filho sobre o altar,
+      maravilhado e agradecido venho
+      também a minha vida te ofertar.
+
+      {soc: Coro}
+      Então minha alma canta a ti, Senhor:
+      "Grandioso és tu! Grandioso és tu!"
+      Então minha alma canta a ti, Senhor:
+      "Grandioso és tu! Grandioso és tu!"
+      {eoc}
+
+      E quando, enfim, Jesus vier em glória
+      e ao lar celeste então me transportar,
+      adorarei, prostrado e para sempre:
+      "Grandioso és tu, meu Deus!", hei de cantar.
+
+      {soc: Coro}
+      Então minha alma canta a ti, Senhor:
+      "Grandioso és tu! Grandioso és tu!"
+      Então minha alma canta a ti, Senhor:
+      "Grandioso és tu! Grandioso és tu!"
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

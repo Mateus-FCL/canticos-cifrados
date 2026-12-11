@@ -1,0 +1,36 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 299
+titulo: As Novas do Evangelho
+pessoas:
+  - Samuel Martin
+versoes:
+  - chordpro: |-
+      As novas do evangelho
+      vêm as trevas já banir;
+      boas novas de alegria
+      para quem com fé ouvir.
+      Assim Deus tanto amou
+      ao perdido pecador
+      que enviou seu filho amado
+      para ser o Salvador.
+
+      As novas do evangelho
+      anunciam vida e paz;
+      só Jesus aos pecadores
+      salvação perene traz.
+      É tempo de aceitar,
+      confiemos no Senhor
+      tão bondoso e poderoso,
+      que perdoa o pecador.
+
+      As novas do evangelho
+      levam todos a saber
+      que há fartura para aquele
+      que na boa nova crer.
+      Jesus é o pão do céu,
+      alimenta o pecador
+      e sustenta a sua vida
+      na presença do Senhor.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

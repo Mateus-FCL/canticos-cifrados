@@ -1,0 +1,19 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 239
+titulo: Santo És Tu, Senhor
+pessoas:
+  - Franz Schubert
+  - Comissão HCC
+versoes:
+  - chordpro: |-
+      Santo, santo, santo,
+      santo és tu, Senhor.
+      Santo, santo, santo,
+      santo és tu, Senhor.
+      Terra e céus criaste
+      para o teu louvor.
+      Santo, santo, santo,
+      santo és tu, Senhor.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

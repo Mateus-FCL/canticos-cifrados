@@ -1,0 +1,46 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 536
+titulo: Levanta a Tua Voz e Anuncia
+pessoas:
+  - Myrtes Mathias
+  - Marcos Gatz
+versoes:
+  - chordpro: |-
+      O clamor de um mundo novo
+      cresce em nossa direção;
+      é a voz do nosso povo
+      sem a paz no coração.
+
+      {soc: Coro}
+      Levanta a tua voz e anuncia
+      a mensagem do perdão;
+      compartilha com alegria:
+      Cristo salva e dá paz ao coração.
+      {eoc}
+
+      Para o mundo triste e aflito
+      levantemos nossa voz
+      por Jesus Senhor bendito,
+      que na cruz sofreu por nós.
+
+      {soc: Coro}
+      Levanta a tua voz e anuncia
+      a mensagem do perdão;
+      compartilha com alegria:
+      Cristo salva e dá paz ao coração.
+      {eoc}
+
+      Bens e vidas colocados
+      no altar do Salvador,
+      por Jesus multiplicados,
+      serão bênçãos do amor.
+
+      {soc: Coro}
+      Levanta a tua voz e anuncia
+      a mensagem do perdão;
+      compartilha com alegria:
+      Cristo salva e dá paz ao coração.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

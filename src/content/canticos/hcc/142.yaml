@@ -1,0 +1,45 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 142
+titulo: Findou-se a Luta de Jesus!
+pessoas:
+  - James Minchin
+versoes:
+  - chordpro: |-
+      Findou-se a luta de Jesus.
+      O Salvador venceu na cruz,
+      e neste mundo raia a luz,
+      e neste mundo raia a luz.
+
+      {soc: Coro}
+      Aleluia, aleluia,
+      Aleluia, aleluia,
+      Aleluia, aleluia,
+      Aleluia, glória a Deus.
+      {eoc}
+
+      Vencida a morte e seu horror,
+      subiu à glória o Redentor.
+      Cantai louvores ao Senhor.
+      Cantai louvores ao Senhor.
+
+      {soc: Coro}
+      Aleluia, aleluia,
+      Aleluia, aleluia,
+      Aleluia, aleluia,
+      Aleluia, glória a Deus.
+      {eoc}
+
+      Com majestade sem igual,
+      firmou o reino divinal.
+      Cantai um hino triunfal.
+      Cantai um hino triunfal.
+
+      {soc: Coro}
+      Aleluia, aleluia,
+      Aleluia, aleluia,
+      Aleluia, aleluia,
+      Aleluia, glória a Deus.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

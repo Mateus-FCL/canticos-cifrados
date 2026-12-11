@@ -1,0 +1,52 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 443
+titulo: O Que Fez por Mim
+pessoas:
+  - Ralph Manuel
+  - Jilton Moraes
+versoes:
+  - chordpro: |-
+      Perdido, eu andava nas trevas,
+      té que a luz de Jesus encontrei.
+      Estendeu sua mão, deu-me ajuda,
+      direção nele então eu achei.
+
+      {soc: Coro}
+      O que fez por mim,
+      também quer fazer por ti.
+      É só nele crer e aceitá-lo pela fé
+      e vida nova tu hás de receber,
+      seguindo os passos
+      do Mestre em teu viver.
+      {eoc}
+
+      Aflito, sem rumo, eu vivia,
+      té que a voz de Jesus eu ouvi,
+      me dizendo palavras de vida.
+      Nele cri, sua paz recebi.
+
+      {soc: Coro}
+      O que fez por mim,
+      também quer fazer por ti.
+      É só nele crer e aceitá-lo pela fé
+      e vida nova tu hás de receber,
+      seguindo os passos
+      do Mestre em teu viver.
+      {eoc}
+
+      Tão triste e oprimido me achava,
+      tendo o fardo da vida a levar,
+      mas Jesus me falou com ternura
+      e me deu alegria sem par!
+
+      {soc: Coro}
+      O que fez por mim,
+      também quer fazer por ti.
+      É só nele crer e aceitá-lo pela fé
+      e vida nova tu hás de receber,
+      seguindo os passos
+      do Mestre em teu viver.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

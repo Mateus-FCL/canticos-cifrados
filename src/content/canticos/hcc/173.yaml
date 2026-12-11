@@ -1,0 +1,40 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 173
+titulo: Cristo Tem Amor Por Mim
+pessoas:
+  - William Bradbury
+  - Anna Warner
+versoes:
+  - chordpro: |-
+      Cristo tem amor por mim;
+      sei que a Bíblia diz assim.
+      Por crianças como eu
+      numa cruz Jesus morreu.
+
+      {soc: Coro}
+      Cristo me ama! Cristo me ama!
+      Cristo me ama! A Bíblia diz assim.
+      {eoc}
+
+      Sim, Jesus me tem amor;
+      é meu Mestre e Salvador.
+      Ele sempre tem prazer
+      de crianças receber.
+
+      {soc: Coro}
+      Cristo me ama! Cristo me ama!
+      Cristo me ama! A Bíblia diz assim.
+      {eoc}
+
+      Salvação me deu Jesus;
+      quero andar na sua luz.
+      Quando a vida terminar
+      viverei no eterno lar.
+
+      {soc: Coro}
+      Cristo me ama! Cristo me ama!
+      Cristo me ama! A Bíblia diz assim.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

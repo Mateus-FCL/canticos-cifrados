@@ -1,12 +1,12 @@
 /**
  * Grava os hinos das bases públicas como arquivos do app (src/content/canticos/<hinario>/<número>.yaml).
  *
- *   node scripts/importar-hinos.ts --harpa <harpa_crista_640_hinos.json> --cantor <hinos.json>
+ *   node scripts/importar-hinos.ts --harpa <harpa_crista_640_hinos.json> --cantor <hinos.json> --hcc <pasta hcc_xml>
  *
  * Não apaga nem troca hinos que já existem (alguém pode ter colocado a cifra neles);
  * para trocar mesmo assim, use --sobrescrever. Passo a passo em docs/hinarios.md.
  */
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { parseArgs } from 'node:util';
 import { stringify } from 'yaml';
@@ -14,6 +14,7 @@ import { caminhoDoHino, hinarioPorId, idDoHino } from '../src/lib/hinarios.ts';
 import {
   hinoDaHarpa,
   hinoDoCantor,
+  hinoDoHcc,
   type HinoDaHarpa,
   type HinoDoCantor,
   type HinoImportado,
@@ -22,12 +23,14 @@ import {
 const ORIGENS = {
   hc: 'https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa',
   cc: 'https://github.com/samuel-cardoso/hinario-ibbf',
+  hcc: 'https://altamiro.comunidades.net/hinarios',
 } as const;
 
 const { values } = parseArgs({
   options: {
     harpa: { type: 'string' },
     cantor: { type: 'string' },
+    hcc: { type: 'string' },
     sobrescrever: { type: 'boolean', default: false },
   },
 });
@@ -45,8 +48,15 @@ if (values.harpa) {
 if (values.cantor) {
   for (const item of lerJson(values.cantor) as HinoDoCantor[]) hinos.push(hinoDoCantor(item));
 }
+if (values.hcc) {
+  // Pasta com os arquivos OpenLyrics do OpenLP ("HCC 001 ….xml"); as leituras bíblicas ficam de fora.
+  for (const arquivo of readdirSync(values.hcc).filter((nome) => nome.toLowerCase().endsWith('.xml'))) {
+    const hino = hinoDoHcc(readFileSync(join(values.hcc, arquivo), 'utf8'));
+    if (hino) hinos.push(hino);
+  }
+}
 if (hinos.length === 0) {
-  console.error('Informe --harpa e/ou --cantor com o caminho do arquivo JSON (veja docs/hinarios.md).');
+  console.error('Informe --harpa, --cantor e/ou --hcc com o caminho dos arquivos (veja docs/hinarios.md).');
   process.exit(1);
 }
 

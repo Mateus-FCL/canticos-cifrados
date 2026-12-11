@@ -1,0 +1,33 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 352
+titulo: Cristo Te Estende Sua Forte Mão
+pessoas:
+  - Ralph Carmichael
+versoes:
+  - chordpro: |-
+      Tens na tua vida mil problemas a enfrentar?
+      Tens desconfiança, já perdeste a esperança,
+      sem nenhum amigo que te ajude a caminhar?
+      Cristo te estende sua forte mão.
+
+      {soc: Coro}
+      Sempre perto está, sempre te ouvirá Cristo, o Senhor
+      não te deixará, nunca falhará seu grande amor.
+      Lembra que nas horas de tristeza e aflição
+      Cristo te estende sua forte mão.
+      {eoc}
+
+      Tens só desespero, amarguras e temor?
+      Andas inseguro, temeroso do futuro?
+      Sentes o cansaço de lutar em meio à dor?
+      Cristo te estende sua forte mão.
+
+      {soc: Coro}
+      Sempre perto está, sempre te ouvirá Cristo, o Senhor
+      não te deixará, nunca falhará seu grande amor.
+      Lembra que nas horas de tristeza e aflição
+      Cristo te estende sua forte mão.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

@@ -1,0 +1,58 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 174
+titulo: Nome Bom, Doce a Fé
+pessoas:
+  - William Doane
+  - Lydia Baxter
+versoes:
+  - chordpro: |-
+      Nome santo e venerável
+      é Jesus, o amado teu.
+      Rei dos reis, Senhor eterno,
+      tu o aclamarás no céu.
+
+      {soc: Coro}
+      Nome bom, doce à fé,
+      a esperança do porvir.
+      Nome bom, doce à fé,
+      a esperança do porvir.
+      {eoc}
+
+      Oh, que nome tão precioso,
+      pois alegra o coração!
+      Sendo por Jesus aceito,
+      tu terás o seu perdão.
+
+      {soc: Coro}
+      Nome bom, doce à fé,
+      a esperança do porvir.
+      Nome bom, doce à fé,
+      a esperança do porvir.
+      {eoc}
+
+      Este nome leva sempre
+      para bem te defender.
+      Ele é arma ao teu alcance
+      quando o mal te aparecer.
+
+      {soc: Coro}
+      Nome bom, doce à fé,
+      a esperança do porvir.
+      Nome bom, doce à fé,
+      a esperança do porvir.
+      {eoc}
+
+      Leva tu contigo o nome
+      de Jesus, o Salvador.
+      Este nome dá consolo,
+      seja no lugar que for.
+
+      {soc: Coro}
+      Nome bom, doce à fé,
+      a esperança do porvir.
+      Nome bom, doce à fé,
+      a esperança do porvir.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

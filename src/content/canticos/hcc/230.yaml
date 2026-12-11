@@ -1,0 +1,40 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 230
+titulo: Louvai com Todo o Ardor
+pessoas:
+  - Edward Plumptre
+  - Arthur Messiter
+versoes:
+  - chordpro: |-
+      Louvai com todo o ardor
+      a quem na triste cruz
+      vos deu eterna salvação,
+      o Redentor Jesus.
+
+      {soc: Coro}
+      Louvai, louvai,
+      louvai ao vosso Deus.
+      {eoc}
+
+      Nas lutas, no sofrer,
+      em toda condição,
+      mostrai a Cristo vosso amor:
+      louvai com devoção.
+
+      {soc: Coro}
+      Louvai, louvai,
+      louvai ao vosso Deus.
+      {eoc}
+
+      Avante! Sem temor,
+      anunciai Jesus,
+      lutando contra a escuridão
+      até que brilhe a luz.
+
+      {soc: Coro}
+      Louvai, louvai,
+      louvai ao vosso Deus.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

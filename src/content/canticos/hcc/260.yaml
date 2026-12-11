@@ -1,0 +1,18 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 260
+titulo: Anda Com Jesus!
+pessoas:
+  - Ivo Seitz
+versoes:
+  - chordpro: |-
+      Quando perguntares, sem saberes responder:
+      "Para que existo? Donde vim? Que vou fazer?"
+      Cristo é o caminho, a Bíblia o diz.
+      Anda com Jesus e serás bem feliz.
+      Se estás sofrendo, se estás perplexo,
+      Cristo é o caminho, descobrirás.
+      Se tu tens receios, se a vida não tem nexo,
+      anda com Jesus! Nunca mais te perderás.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

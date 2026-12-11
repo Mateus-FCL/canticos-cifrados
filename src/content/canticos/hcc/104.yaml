@@ -1,0 +1,39 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 104
+titulo: Surgem Anjos Proclamando
+pessoas:
+  - Melodia francesa
+versoes:
+  - chordpro: |-
+      Surgem anjos proclamando
+      paz à terra e a Deus louvor.
+      Vão seus hinos ecoando
+      nas montanhas ao redor.
+
+      {soc: Coro}
+      Glória, glória a Deus nas alturas!
+      Glória, glória a Deus nas alturas!
+      {eoc}
+
+      Vão-se alegres os pastores
+      ver o infante celestial
+      e acrescentam seus louvores
+      ao louvor angelical.
+
+      {soc: Coro}
+      Glória, glória a Deus nas alturas!
+      Glória, glória a Deus nas alturas!
+      {eoc}
+
+      Berço rude lhe foi dado,
+      mas do céu lhe vem louvor.
+      Ele é o Salvador amado,
+      bem merece o nosso amor.
+
+      {soc: Coro}
+      Glória, glória a Deus nas alturas!
+      Glória, glória a Deus nas alturas!
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

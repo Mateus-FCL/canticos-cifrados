@@ -1,0 +1,46 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 581
+titulo: Há Um Rio Cristalino
+pessoas:
+  - Robert Lowry
+  - George Day
+versoes:
+  - chordpro: |-
+      Há um rio cristalino
+      na cidade do Senhor;
+      nasce do divino trono,
+      puro e cheio de esplendor.
+
+      {soc: Coro}
+      Breve iremos ver o rio,
+      finda a peregrinação,
+      e louvor ao Deus Eterno
+      nossos lábios cantarão.
+      {eoc}
+
+      Pelas margens desse rio
+      os remidos viverão
+      sempre a Cristo ali servindo
+      com inteira devoção.
+
+      {soc: Coro}
+      Breve iremos ver o rio,
+      finda a peregrinação,
+      e louvor ao Deus Eterno
+      nossos lábios cantarão.
+      {eoc}
+
+      Junto àquele lindo rio,
+      qual cristal, sempre a brilhar,
+      bem unidos estaremos
+      para o nosso Deus louvar.
+
+      {soc: Coro}
+      Breve iremos ver o rio,
+      finda a peregrinação,
+      e louvor ao Deus Eterno
+      nossos lábios cantarão.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

@@ -1,0 +1,37 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 109
+titulo: Repousa Tranquilo
+pessoas:
+  - Isaac Salum
+  - Melodia nordestina
+versoes:
+  - chordpro: |-
+      Repousa tranquilo,
+      ó meigo Jesus;
+      a noite vai alta
+      e a estrela reluz.
+      A mãe carinhosa
+      nem pode embalar
+      teu berço tão rude,
+      mas ei-la a cantar.
+
+      Também seu esposo,
+      com terna afeição,
+      ao lado murmura
+      suave oração.
+      Ouviram pastores
+      dos anjos louvor:
+      "A paz venha à terra,
+      e glória ao Senhor."
+
+      E os magos de longe,
+      seguindo uma luz,
+      te trazem presentes,
+      ó meigo Jesus.
+      Repousa tranquilo,
+      querido bebê;
+      se a estrela se apaga
+      a aurora te vê.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

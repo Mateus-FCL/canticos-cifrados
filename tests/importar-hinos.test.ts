@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { lerChordpro } from '../src/lib/chordpro';
-import { hinoDaHarpa, hinoDoCantor, separarLetraGrudada, tituloBonito } from '../src/lib/importar-hinos';
+import { hinoDaHarpa, hinoDoCantor, hinoDoHcc, separarLetraGrudada, tituloBonito } from '../src/lib/importar-hinos';
 
 describe('títulos', () => {
   it('título todo em maiúsculas vira normal, com as palavras pequenas em minúsculas', () => {
@@ -147,5 +147,47 @@ describe('Cantor Cristão', () => {
     );
     expect(linhas).toEqual(['Pecadores prá salvar, aleluia!']);
     expect(pessoas).toEqual(['Charles Wesley (1707-1788)', 'William W. Walford (1772-1850)']);
+  });
+});
+
+describe('Hinário para o Culto Cristão (OpenLyrics do OpenLP)', () => {
+  const xml = (corpo: string, autores = '<author>William Mackay</author><author>John Husband</author>') => `<?xml version='1.0' encoding='UTF-8'?>
+<song xmlns="http://openlyrics.info/namespace/2009/song" version="0.8">
+  <properties>
+    <titles><title>HCC 009 Louvamos-te, ó Deus</title><title>Revive Us Again</title></titles>
+    <verseOrder>v1 c1 v2 c1</verseOrder>
+    <authors>${autores}</authors>
+    <songbooks><songbook name="Hinário Para o Culto Cristão" entry="009"/></songbooks>
+  </properties>
+  <lyrics>${corpo}</lyrics>
+</song>`;
+  const corpo = `
+    <verse name="v1"><lines break="optional">Louvamos-te, ó Deus,<br/>pelo dom de Jesus,</lines><lines>que por nós &amp; por todos<br/>foi morto na cruz.</lines></verse>
+    <verse name="c1"><lines>Aleluia! Toda a glória<br/>te rendemos, sem fim.</lines></verse>
+    <verse name="v2"><lines>Louvamos-te, ó Deus,<br/>e ao teu Filho de amor,</lines></verse>`;
+
+  it('segue a ordem de canto do arquivo, com o coro marcado e repetido', () => {
+    expect(hinoDoHcc(xml(corpo))).toEqual({
+      hinario: 'hcc',
+      numero: 9,
+      titulo: 'Louvamos-te, ó Deus',
+      chordpro: [
+        'Louvamos-te, ó Deus,\npelo dom de Jesus,\nque por nós & por todos\nfoi morto na cruz.',
+        '{soc: Coro}\nAleluia! Toda a glória\nte rendemos, sem fim.\n{eoc}',
+        'Louvamos-te, ó Deus,\ne ao teu Filho de amor,',
+        '{soc: Coro}\nAleluia! Toda a glória\nte rendemos, sem fim.\n{eoc}',
+      ].join('\n\n'),
+      pessoas: ['William Mackay', 'John Husband'],
+    });
+  });
+
+  it('o app lê o resultado: 4 seções, sem acordes', () => {
+    const secoes = lerChordpro(hinoDoHcc(xml(corpo))?.chordpro ?? '');
+    expect(secoes).toHaveLength(4);
+    expect(secoes.flatMap((s) => s.linhas.flatMap((l) => l.segmentos)).some((seg) => seg.acorde)).toBe(false);
+  });
+
+  it('leitura bíblica não é hino', () => {
+    expect(hinoDoHcc(xml(corpo, '<author>Leitura bíblica</author>'))).toBeUndefined();
   });
 });

@@ -1,0 +1,58 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 532
+titulo: Testemunhas Somos Todos
+pessoas:
+  - Werner Kaschel
+  - Marcílio Oliveira Filho
+versoes:
+  - chordpro: |-
+      Nos últimos dias vivemos,
+      em que os velhos vão sonhar.
+      Os moços visões deslumbrantes
+      para os outros vão contar.
+      Os moços visões deslumbrantes
+      para os outros vão contar.
+
+      {soc: Coro}
+      Testemunhas somos todos,
+      somos sal e somos luz;
+      bons ministros nós seremos
+      quando unidos com Jesus.
+      Bons ministros nós seremos
+      quando unidos com Jesus.
+      {eoc}
+
+      Fiéis nós devemos ser sempre
+      na doutrina e no amor,
+      mantendo bem pura a verdade
+      da Palavra do Senhor.
+      Mantendo bem pura a verdade
+      da Palavra do Senhor.
+
+      {soc: Coro}
+      Testemunhas somos todos,
+      somos sal e somos luz;
+      bons ministros nós seremos
+      quando unidos com Jesus.
+      Bons ministros nós seremos
+      quando unidos com Jesus.
+      {eoc}
+
+      Irmãos, pela graça que é nossa,
+      recebemos força e poder.
+      Sirvamos alegres a Cristo
+      no sorrir e no sofrer.
+      Sirvamos alegres a Cristo
+      no sorrir e no sofrer.
+
+      {soc: Coro}
+      Testemunhas somos todos,
+      somos sal e somos luz;
+      bons ministros nós seremos
+      quando unidos com Jesus.
+      Bons ministros nós seremos
+      quando unidos com Jesus.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

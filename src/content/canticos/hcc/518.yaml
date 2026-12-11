@@ -1,0 +1,30 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 518
+titulo: Com Prazer Nos Congregamos
+pessoas:
+  - James Montgomery
+  - John Stainer
+versoes:
+  - chordpro: |-
+      Com prazer nos congregamos
+      para a ceia do Senhor.
+      Reverentes, recordamos
+      a paixão do Salvador.
+
+      O sentido de seu gesto
+      de renúncia e compaixão
+      seja a todos manifesto
+      pelo vinho e pelo pão.
+
+      Recordando o sofrimento
+      que por nós quis enfrentar,
+      temos duplo sentimento:
+      de alegria e de pesar.
+
+      Celebremos a presença
+      do divino Salvador.
+      Seja firme a nossa crença,
+      vivo e puro o nosso amor.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

@@ -1,0 +1,35 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 254
+titulo: Cristo, Só Cristo
+pessoas:
+  - Mylon LeFevre
+versoes:
+  - chordpro: |-
+      Sem Cristo eu nada seria,
+      sem Cristo não sei andar;
+      sem Cristo eu vagaria
+      qual barquinho no imenso mar.
+
+      {soc: Coro}
+      Cristo, só Cristo!
+      Queres hoje aceitar
+      este amigo sem par?
+      Só Cristo, só Cristo!
+      Sem ele não há salvação.
+      {eoc}
+
+      Sem Cristo eu morreria,
+      sem Cristo preso eu estou;
+      sem Cristo eu desistiria,
+      mas, com ele, salvo e livre sou.
+
+      {soc: Coro}
+      Cristo, só Cristo!
+      Queres hoje aceitar
+      este amigo sem par?
+      Só Cristo, só Cristo!
+      Sem ele não há salvação.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

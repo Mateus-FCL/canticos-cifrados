@@ -1,0 +1,65 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 90
+titulo: Oh, Vinde, Fiéis!
+pessoas:
+  - John Wade
+versoes:
+  - chordpro: |-
+      Oh, vinde, fiéis,
+      triunfantes, alegres,
+      sim, vinde a Belém,
+      já movidos de amor.
+      Nasceu vosso Rei,
+      lá dos céus prometido.
+
+      {soc: Coro}
+      Oh, vinde, adoremos!
+      Oh, vinde, adoremos!
+      Oh, vinde, adoremos
+      a nosso Senhor!
+      {eoc}
+
+      Olhai, admirados,
+      a sua humildade.
+      Os anjos o louvam
+      com grande fervor,
+      pois veio conosco
+      habitar, encarnado.
+
+      {soc: Coro}
+      Oh, vinde, adoremos!
+      Oh, vinde, adoremos!
+      Oh, vinde, adoremos
+      a nosso Senhor!
+      {eoc}
+
+      Por nós, das alturas
+      celestes baixando,
+      em forma de servo
+      se fez, por amor,
+      e em glórias a vida
+      nos dá para sempre.
+
+      {soc: Coro}
+      Oh, vinde, adoremos!
+      Oh, vinde, adoremos!
+      Oh, vinde, adoremos
+      a nosso Senhor!
+      {eoc}
+
+      Nos céus adorai-o,
+      vós, anjos em coro,
+      e todos na terra
+      tributem louvor.
+      A Deus honra e glória,
+      contentes, rendamos.
+
+      {soc: Coro}
+      Oh, vinde, adoremos!
+      Oh, vinde, adoremos!
+      Oh, vinde, adoremos
+      a nosso Senhor!
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

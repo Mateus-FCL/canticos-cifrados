@@ -1,0 +1,46 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 137
+titulo: Porque Vivo Está
+pessoas:
+  - Gloria Gaither
+  - William Gaither
+versoes:
+  - chordpro: |-
+      Deus enviou Jesus, seu Filho,
+      e seu amor perdão nos dá.
+      Na cruz morreu por meus pecados,
+      mas ressurgiu e vivo com o Pai está.
+
+      {soc: Coro}
+      Porque vivo está, o amanhã enfrento.
+      Sim, vivo está, não temerei.
+      Pois eu bem sei que é dele o meu futuro,
+      e a vida vale a pena. Cristo vivo está.
+      {eoc}
+
+      Que belo é um nenezinho,
+      e que prazer um filho dá!
+      Maior prazer é ter certeza
+      de um feliz futuro: Cristo vivo está.
+
+      {soc: Coro}
+      Porque vivo está, o amanhã enfrento.
+      Sim, vivo está, não temerei.
+      Pois eu bem sei que é dele o meu futuro,
+      e a vida vale a pena. Cristo vivo está.
+      {eoc}
+
+      Um dia irei passar o rio,
+      vencer a morte sem temor.
+      Morrer pra mim será vitória:
+      verei a glória de Jesus, meu Salvador.
+
+      {soc: Coro}
+      Porque vivo está, o amanhã enfrento.
+      Sim, vivo está, não temerei.
+      Pois eu bem sei que é dele o meu futuro,
+      e a vida vale a pena. Cristo vivo está.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

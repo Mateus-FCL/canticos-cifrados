@@ -1,0 +1,58 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 181
+titulo: Jesus Me Guia
+pessoas:
+  - William Bradbury
+  - Joseph Gilmore
+versoes:
+  - chordpro: |-
+      Jesus me guia. Que prazer!
+      Palavras de consolação!
+      Por onde for, no meu viver,
+      me guia sempre a sua mão.
+
+      {soc: Coro}
+      Jesus me guia. Que prazer!
+      É sua mão que me conduz.
+      Em cada passo do viver
+      quem me dirige é meu Jesus.
+      {eoc}
+
+      Nas horas tristes de aflição
+      que a vida sempre a todos dá,
+      ou quando alegre o coração,
+      o meu Jesus me guiará.
+
+      {soc: Coro}
+      Jesus me guia. Que prazer!
+      É sua mão que me conduz.
+      Em cada passo do viver
+      quem me dirige é meu Jesus.
+      {eoc}
+
+      Ajuda-me a não murmurar,
+      qualquer que seja a condição.
+      Contente vou, me guiarás
+      por tua mui bondosa mão.
+
+      {soc: Coro}
+      Jesus me guia. Que prazer!
+      É sua mão que me conduz.
+      Em cada passo do viver
+      quem me dirige é meu Jesus.
+      {eoc}
+
+      E, quando a morte a mim vier
+      e a minha vida aqui ceifar,
+      por ti guardado, meu Senhor,
+      contigo irei então morar.
+
+      {soc: Coro}
+      Jesus me guia. Que prazer!
+      É sua mão que me conduz.
+      Em cada passo do viver
+      quem me dirige é meu Jesus.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

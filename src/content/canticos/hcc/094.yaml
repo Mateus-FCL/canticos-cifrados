@@ -1,0 +1,52 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 94
+titulo: Falai Pelas Montanhas
+pessoas:
+  - John Wesley
+versoes:
+  - chordpro: |-
+      {soc: Coro}
+      Falai pelas montanhas,
+      nos montes e por todo o lugar;
+      falai pelas montanhas
+      que Cristo já nasceu.
+      {eoc}
+
+      Nasceu na estrebaria
+      o grande Rei dos céus,
+      o eterno prometido,
+      Jesus, menino Deus.
+
+      {soc: Coro}
+      Falai pelas montanhas,
+      nos montes e por todo o lugar;
+      falai pelas montanhas
+      que Cristo já nasceu.
+      {eoc}
+
+      Nos campos os pastores
+      ouviram com temor
+      os anjos que cantavam
+      em glória e resplendor.
+
+      {soc: Coro}
+      Falai pelas montanhas,
+      nos montes e por todo o lugar;
+      falai pelas montanhas
+      que Cristo já nasceu.
+      {eoc}
+
+      E nós, que O conhecemos,
+      devemos proclamar
+      que Cristo veio ao mundo
+      e a todos quer salvar.
+
+      {soc: Coro}
+      Falai pelas montanhas,
+      nos montes e por todo o lugar;
+      falai pelas montanhas
+      que Cristo já nasceu.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

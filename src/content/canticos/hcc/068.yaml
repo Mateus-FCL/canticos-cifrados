@@ -1,0 +1,25 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 68
+titulo: Tudo És Tu, Jesus
+pessoas:
+  - Cornelius Krummacher
+  - Minna Koch
+versoes:
+  - chordpro: |-
+      Astro deslumbrante, rocha sem igual,
+      líder triunfante, arma contra o mal,
+      pão que me alimenta, fonte certa de luz,
+      sol que me orienta, tudo és tu, Jesus.
+
+      Sem o teu alento, forças não terei
+      e ao meu sofrimento não resistirei.
+      Tua mão fraterna minha vida conduz.
+      Esperança eterna; tudo és tu, Jesus.
+
+      Qual um peregrino, firme seguirei
+      e ao dobrar do sino, doce lar terei.
+      Com ternura e calma, junto aos salvos na luz,
+      cantará minha alma: "Tudo és tu, Jesus."
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

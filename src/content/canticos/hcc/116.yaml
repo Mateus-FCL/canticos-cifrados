@@ -1,0 +1,58 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 116
+titulo: Um Dia
+pessoas:
+  - J. Chapman
+  - Charles Marsh
+versoes:
+  - chordpro: |-
+      Um dia encheram-se os céus de louvores,
+      quando no mundo reinava o mal.
+      Cristo desceu e nasceu de uma virgem,
+      para trazer-nos o amor divinal.
+
+      {soc: Coro}
+      Vivo, ele amou-me; na cruz, salvou-me;
+      e o meu pecado na tumba deixou.
+      E, ressurreto, justificou-me;
+      um dia, em glória, Jesus voltará.
+      {eoc}
+
+      Um dia Cristo subiu ao Calvário,
+      onde o pregaram na cruz de amargor;
+      em grande angústia, por nós rejeitado,
+      para remir-nos morreu o Senhor.
+
+      {soc: Coro}
+      Vivo, ele amou-me; na cruz, salvou-me;
+      e o meu pecado na tumba deixou.
+      E, ressurreto, justificou-me;
+      um dia, em glória, Jesus voltará.
+      {eoc}
+
+      Um dia a tumba não mais o reteve,
+      glória a Jesus, Santo Filho de Deus!
+      Ressuscitou, conquistou a vitória
+      e, junto ao Pai, intercede nos céus.
+
+      {soc: Coro}
+      Vivo, ele amou-me; na cruz, salvou-me;
+      e o meu pecado na tumba deixou.
+      E, ressurreto, justificou-me;
+      um dia, em glória, Jesus voltará.
+      {eoc}
+
+      Um dia, ao som da gloriosa trombeta,
+      Cristo Jesus em poder voltará.
+      Entre os remidos de todos os tempos,
+      em grande glória o Senhor reinará.
+
+      {soc: Coro}
+      Vivo, ele amou-me; na cruz, salvou-me;
+      e o meu pecado na tumba deixou.
+      E, ressurreto, justificou-me;
+      um dia, em glória, Jesus voltará.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

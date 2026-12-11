@@ -1,0 +1,25 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 99
+titulo: Num Berço de Palhas
+pessoas:
+  - John McFarland
+  - James Murray
+versoes:
+  - chordpro: |-
+      Num berço de palhas, humilde nasceu
+      Jesus pequenino, sem ter nada seu.
+      Estrelas brilharam no pobre lugar
+      que para o menino servia de lar.
+
+      O gado, mugindo, acorda Jesus,
+      que na manjedoura sorri, vendo a luz.
+      Eu te amo, menino nascido em Belém,
+      e quero seguir teu exemplo também.
+
+      Jesus, ao meu lado vem sempre ficar,
+      guiando meus passos por onde eu andar!
+      Tu foste criança; vem abençoar
+      a toda criança em todo lugar!
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

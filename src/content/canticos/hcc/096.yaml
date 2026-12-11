@@ -1,0 +1,52 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 96
+titulo: Cantam Anjos Harmonias
+pessoas:
+  - Charles Wesley
+  - Felix Mendelssohn
+versoes:
+  - chordpro: |-
+      Cantam anjos harmonias
+      ao nascer o Salvador.
+      Traz do céu o Rei-Messias
+      paz com Deus e santo amor.
+      Cantem povos, exultantes,
+      cantem salmos triunfantes,
+      aclamando o seu Senhor,
+      nasce Cristo, o Redentor.
+
+      {soc: Coro}
+      Toda a terra e altos céus
+      cantem sempre glória a Deus.
+      {eoc}
+
+      Cristo, o Filho entronizado,
+      sua glória abandonou.
+      Entre os homens, humilhado,
+      cruz e morte suportou.
+      É bondosa a Divindade.
+      É feliz a humanidade.
+      Esperança de Israel
+      é Jesus, Emanuel.
+
+      {soc: Coro}
+      Toda a terra e altos céus
+      cantem sempre glória a Deus.
+      {eoc}
+
+      Cante o povo resgatado
+      glória a Deus, Senhor da paz,
+      pois, em Cristo revelado,
+      vida e luz ao mundo traz.
+      Nasce a fim de renascermos,
+      vive para revivermos
+      Rei, Profeta e Salvador.
+      Louvem todos ao Senhor.
+
+      {soc: Coro}
+      Toda a terra e altos céus
+      cantem sempre glória a Deus.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

@@ -1,0 +1,45 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 514
+titulo: Venham à Mesa
+pessoas:
+  - David Hodges
+versoes:
+  - chordpro: |-
+      "Venham à mesa", convida o Senhor.
+      "Venham lembrar-se de mim.
+      Foi por vocês que morri em amor.
+      Venham lembrar-se de mim."
+
+      {soc: Coro}
+      Eis-nos aqui, tua ceia a celebrar,
+      para lembrar-nos de ti;
+      nossa aliança contigo renovar,
+      tudo fazendo em memória de ti.
+      {eoc}
+
+      "Este é o meu corpo. Comamos do pão.
+      Venham lembrar-se de mim.
+      Ele é o símbolo da salvação.
+      Venham lembrar-se de mim."
+
+      {soc: Coro}
+      Eis-nos aqui, tua ceia a celebrar,
+      para lembrar-nos de ti;
+      nossa aliança contigo renovar,
+      tudo fazendo em memória de ti.
+      {eoc}
+
+      "Venham do cálice o vinho beber.
+      Venham lembrar-se de mim.
+      Este é meu sangue; oh, venham viver!
+      Venham lembrar-se de mim."
+
+      {soc: Coro}
+      Eis-nos aqui, tua ceia a celebrar,
+      para lembrar-nos de ti;
+      nossa aliança contigo renovar,
+      tudo fazendo em memória de ti.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

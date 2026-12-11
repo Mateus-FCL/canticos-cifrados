@@ -1,0 +1,58 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 395
+titulo: Quero Estar ao Pé da Cruz
+pessoas:
+  - William Doane
+  - Fanny Crosby
+versoes:
+  - chordpro: |-
+      Quero estar ao pé da cruz,
+      de onde rica fonte
+      corre franca, salutar,
+      do Calvário monte.
+
+      {soc: Coro}
+      Sim, na cruz, sim, na cruz
+      sempre me glorio
+      e descanso encontrarei
+      salvo, além do rio.
+      {eoc}
+
+      A tremer ao pé da cruz,
+      graça eterna achou-me;
+      matutina estrela ali
+      raios seus mandou-me.
+
+      {soc: Coro}
+      Sim, na cruz, sim, na cruz
+      sempre me glorio
+      e descanso encontrarei
+      salvo, além do rio.
+      {eoc}
+
+      Sempre a cruz, Jesus, meu Deus,
+      queiras recordar-me;
+      dela à sombra, Salvador,
+      queiras abrigar-me.
+
+      {soc: Coro}
+      Sim, na cruz, sim, na cruz
+      sempre me glorio
+      e descanso encontrarei
+      salvo, além do rio.
+      {eoc}
+
+      Confiante, junto à cruz,
+      sem temor vigio,
+      pois à praia santa irei,
+      salvo, além do rio.
+
+      {soc: Coro}
+      Sim, na cruz, sim, na cruz
+      sempre me glorio
+      e descanso encontrarei
+      salvo, além do rio.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

@@ -1,0 +1,31 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 226
+titulo: Este É o Dia do Senhor
+pessoas:
+  - John Newton
+  - Buryl Red
+versoes:
+  - chordpro: |-
+      Este é o dia do Senhor,
+      de descanso e de louvor.
+      A semana já passou,
+      o Senhor guiou-nos bem;
+      o seu povo se lembrou que, reunido, bênçãos tem,
+      que, reunido, bênçãos tem.
+
+      Dá-nos hoje a tua paz,
+      bênção que nos satisfaz!
+      Vimos te pedir perdão,
+      ó amado Redentor.
+      Mostra tua compaixão ao contrito pecador,
+      ao contrito pecador.
+
+      Paz e glória lá dos céus
+      manifesta já, ó Deus.
+      Desejamos te louvar,
+      tua graça aqui sentir;
+      neste culto reforçar esperanças do porvir,
+      esperanças do porvir.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

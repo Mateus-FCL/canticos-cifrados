@@ -1,0 +1,45 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 353
+titulo: Aos Pés de Deus
+pessoas:
+  - João Feitosa
+versoes:
+  - chordpro: |-
+      Aos pés de Deus eu deixo a minha dor;
+      a minha vida ponho em suas mãos.
+      O bom Senhor me dá consolo e amor;
+      a sua paz me envolve o coração.
+
+      {soc: Coro}
+      O choro pode durar uma noite,
+      mas alegria chega de manhã.
+      O choro pode durar uma noite,
+      mas alegria chega de manhã.
+      {eoc}
+
+      Libertação eu tenho no Senhor;
+      libertação da angústia, do sofrer.
+      Em Deus descanso: ele é consolador.
+      Só Deus me ampara em todo o meu viver.
+
+      {soc: Coro}
+      O choro pode durar uma noite,
+      mas alegria chega de manhã.
+      O choro pode durar uma noite,
+      mas alegria chega de manhã.
+      {eoc}
+
+      Se cruz pesada eu tenho de levar,
+      cruz mais pesada já levou Jesus.
+      Morreu ali a fim de me salvar
+      e dar-me vida eterna e sua luz.
+
+      {soc: Coro}
+      O choro pode durar uma noite,
+      mas alegria chega de manhã.
+      O choro pode durar uma noite,
+      mas alegria chega de manhã.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

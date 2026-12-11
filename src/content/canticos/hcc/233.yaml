@@ -1,0 +1,30 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 233
+titulo: Adorem o Rei
+pessoas:
+  - Robert Grant
+  - Johann Haydn
+versoes:
+  - chordpro: |-
+      Adorem o Rei, glorioso Senhor,
+      e louvem a Deus, pois ele é amor.
+      É nossa defesa, real proteção,
+      louvado na glória e com gratidão.
+
+      Seu grande poder e graça eternal,
+      verdade, perdão e glória real,
+      aos povos proclamem, com todo o fervor.
+      De tudo o que existe é Deus Criador.
+
+      Amor sem igual, quem pode explicar?
+      É visto no sol, na lua a brilhar;
+      é visto nos montes, nas árvores mil;
+      se mostra no orvalho, no céu cor de anil.
+
+      Nós, filhos do pó, sem força ou valor,
+      achamos em Deus poder e vigor.
+      A sua bondade, constante, eficaz,
+      nos traz ricas bênçãos e dá-nos a paz.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

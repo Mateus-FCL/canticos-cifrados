@@ -1,0 +1,31 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 300
+titulo: Tal Qual Estou
+pessoas:
+  - William Bradbury
+  - Werner Kaschel
+  - Charlotte Elliott
+versoes:
+  - chordpro: |-
+      Tal qual estou, ó meu Senhor,
+      aceito agora o teu favor,
+      pois sou indigno pecador.
+      Ó Salvador, eu venho a ti.
+
+      Tal qual estou, me aceitarás
+      e tu me purificarás
+      e o meu pecado esquecerás.
+      Ó Salvador, eu venho a ti.
+
+      Tal qual estou, sem esperar
+      que possa a vida melhorar,
+      no teu poder vou confiar.
+      Ó Salvador, eu venho a ti.
+
+      Tal qual estou e sem temor,
+      eu peço que ouças meu clamor.
+      Vem me envolver com teu amor.
+      Ó Salvador, eu venho a ti.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

@@ -1,0 +1,38 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 106
+titulo: Cantai Que o Salvador Chegou!
+pessoas:
+  - Isaac Watts
+  - Georg Friedrich Händel
+versoes:
+  - chordpro: |-
+      Cantai que o Salvador chegou.
+      Acolha a terra o Rei.
+      Ó vós, nações, a ele só
+      contentes vos rendei,
+      contentes vos rendei,
+      oh, sim, contentes vos rendei!
+
+      Ao mundo as novas proclamai
+      que já raiou a luz.
+      Ó terra, mar e céus, cantai:
+      Nasceu o Rei Jesus.
+      Nasceu o Rei Jesus.
+      Nasceu, nasceu o Rei Jesus.
+
+      Ele venceu a morte e a dor,
+      baniu a maldição.
+      As bênçãos vêm do Redentor
+      em régia profusão,
+      em régia profusão.
+      Oh, sim, em régia profusão!
+
+      Cristo governa com amor.
+      Os povos provarão
+      que é justo e bom o Salvador
+      e lhe obedecerão,
+      e lhe obedecerão.
+      Sim, todos lhe obedecerão.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

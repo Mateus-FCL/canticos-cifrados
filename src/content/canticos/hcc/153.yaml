@@ -1,0 +1,58 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 153
+titulo: Já Refulge a Glória Eterna de Jesus
+pessoas:
+  - Melodia americana
+  - Julia Howe
+versoes:
+  - chordpro: |-
+      Já refulge a glória eterna de Jesus, o Rei dos reis;
+      breve os reinos deste mundo seguirão as suas leis.
+      Os sinais da sua vinda mais se mostram cada vez.
+      Vencendo vem Jesus.
+
+      {soc: Coro}
+      Glória, glória! Aleluia!
+      Glória, glória! Aleluia!
+      Glória, glória! Aleluia!
+      Vencendo vem Jesus.
+      {eoc}
+
+      O clarim que chama os salvos à batalha já soou;
+      Cristo, à frente do seu povo, multidões já conquistou.
+      O inimigo, em retirada, seu furor já demonstrou.
+      Vencendo vem Jesus.
+
+      {soc: Coro}
+      Glória, glória! Aleluia!
+      Glória, glória! Aleluia!
+      Glória, glória! Aleluia!
+      Vencendo vem Jesus.
+      {eoc}
+
+      Eis que em glória refulgente sobre as nuvens descerá,
+      e as nações e os reis da terra com poder governará.
+      Sim, em paz e santidade, toda a terra regerá.
+      Vencendo vem Jesus.
+
+      {soc: Coro}
+      Glória, glória! Aleluia!
+      Glória, glória! Aleluia!
+      Glória, glória! Aleluia!
+      Vencendo vem Jesus.
+      {eoc}
+
+      E por fim, entronizado, as nações irá julgar.
+      Todos, grandes e pequenos, o Juiz hão de encarar.
+      E os remidos, triunfantes, lá no céu irão cantar:
+      Venceu o Rei Jesus.
+
+      {soc: Coro}
+      Glória, glória! Aleluia!
+      Glória, glória! Aleluia!
+      Glória, glória! Aleluia!
+      Venceu o Rei Jesus.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

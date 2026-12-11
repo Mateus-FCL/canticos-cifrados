@@ -1,0 +1,57 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 262
+titulo: Deixa o Salvador Te Ajudar
+pessoas:
+  - William Reynolds
+versoes:
+  - chordpro: |-
+      Já andaste só, em tristezas?
+      Já choraste nas trevas da solidão,
+      com o som do silêncio a cercar-te,
+      sem saber o caminho a seguir?
+
+      {soc: Coro}
+      Deixa o Salvador, com seu amor,
+      te ajudar, te guiar;
+      Deixa o Salvador, com seu amor,
+      te ajudar, te guiar;
+      oh, abre teu coração,
+      aceita o seu perdão;
+      deixa o salvador, com seu amor,
+      te salvar!
+      {eoc}
+
+      Por viveres dias vazios,
+      não sabendo o futuro que enfrentarás,
+      tu precisas da segurança,
+      do conforto que só Cristo dá.
+
+      {soc: Coro}
+      Deixa o Salvador, com seu amor,
+      te ajudar, te guiar;
+      Deixa o Salvador, com seu amor,
+      te ajudar, te guiar;
+      oh, abre teu coração,
+      aceita o seu perdão;
+      deixa o salvador, com seu amor,
+      te salvar!
+      {eoc}
+
+      Pelo Santo Espírito viverás,
+      sua plena paz desfrutarás;
+      entrega a ele teus amanhãs;
+      ao teu lado pra sempre ele irá.
+
+      {soc: Coro}
+      Deixa o Salvador, com seu amor,
+      te ajudar, te guiar;
+      Deixa o Salvador, com seu amor,
+      te ajudar, te guiar;
+      oh, abre teu coração,
+      aceita o seu perdão;
+      deixa o salvador, com seu amor,
+      te salvar!
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

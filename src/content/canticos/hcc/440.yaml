@@ -1,0 +1,33 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 440
+titulo: Venho A Ti, Senhor
+pessoas:
+  - Aubrey Butler
+versoes:
+  - chordpro: |-
+      Neste momento eu reflito:
+      Falta paz dentro de mim.
+      Peço-te agora, contrito:
+      Dá tua graça sem fim.
+
+      {soc: Coro}
+      Venho a ti, Senhor, meu ser dedicar.
+      Venho a ti, Senhor, minha vontade te entregar.
+      Procurando o amor, a paz e o teu favor,
+      agora venho a ti, meu Cristo.
+      {eoc}
+
+      Tenho por Cristo a vitória;
+      tenho a razão pra viver.
+      Vivo na graça e na glória,
+      sua vontade a fazer.
+
+      {soc: Coro}
+      Venho a ti, Senhor, meu ser dedicar.
+      Venho a ti, Senhor, minha vontade te entregar.
+      Procurando o amor, a paz e o teu favor,
+      agora venho a ti, meu Cristo.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

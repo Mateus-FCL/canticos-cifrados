@@ -1,0 +1,46 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 497
+titulo: Cristo Amado
+pessoas:
+  - Jack Scholfield
+  - Manuel Souza
+versoes:
+  - chordpro: |-
+      Cristo amado, sei que na força do mal
+      tu, meu Mestre, sempre serás protetor.
+      Tu me guardas, dando-me paz divinal.
+      Eu contigo sempre serei vencedor.
+
+      {soc: Coro}
+      Cristo, Mestre,
+      sei que contigo sou vencedor.
+      Dá-me graça,
+      dá-me do teu poder, Redentor!
+      {eoc}
+
+      Que alegria tenho no meu Salvador!
+      Tenho graça, vida e amor paternal.
+      Tudo posso, tudo, por ti, meu Senhor;
+      deste mundo sou vencedor afinal.
+
+      {soc: Coro}
+      Cristo, Mestre,
+      sei que contigo sou vencedor.
+      Dá-me graça,
+      dá-me do teu poder, Redentor!
+      {eoc}
+
+      Oh, que bênção ter a certeza do bem,
+      ter na vida paz e perdão do Senhor!
+      Vivo alegre, busco essa pátria de além,
+      onde reina Cristo Jesus, Rei de amor.
+
+      {soc: Coro}
+      Cristo, Mestre,
+      sei que contigo sou vencedor.
+      Dá-me graça,
+      dá-me do teu poder, Redentor!
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

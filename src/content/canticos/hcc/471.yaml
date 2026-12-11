@@ -1,0 +1,30 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 471
+titulo: Cristo Chama
+pessoas:
+  - Ralph Manuel
+  - Cecil Alexander
+versoes:
+  - chordpro: |-
+      Cristo chama nos tumultos
+      e aflições que nos detêm;
+      dia a dia, em voz suave:
+      "Vem seguir-me, ó crente, vem!"
+
+      Cristo chama dos cuidados,
+      dos pecados, do amargor,
+      dos enganos, dos desgostos:
+      "Vem seguir-me com fervor!"
+
+      Cristo chama na alegria,
+      na tristeza, no labor,
+      no descanso e nos prazeres:
+      "Vem mostrar-me mais amor!"
+
+      Cristo chama, eis-nos prontos
+      a seguir-te, ó Salvador;
+      nossas vidas entregamos
+      ao serviço teu, Senhor.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

@@ -1,0 +1,46 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 411
+titulo: Minha Esperança, Jesus, Asseguras
+pessoas:
+  - Ira Sankey
+  - William Cushing
+versoes:
+  - chordpro: |-
+      Minha esperança, Jesus, asseguras,
+      dando-me forças na luta feroz.
+      Firme em teu braço, eu alcanço as alturas,
+      onde consigo escutar tua voz.
+
+      {soc: Coro}
+      Com tua paz, com teu poder,
+      dá-me conforto e graça.
+      Todos os dias, em meu viver,
+      tua vontade se faça.
+      {eoc}
+
+      Triste, procuro refúgio ao teu lado;
+      volta-me a paz, o sossego me vem.
+      Quando na terra me achar desprezado,
+      eu pensarei nessa pátria de além.
+
+      {soc: Coro}
+      Com tua paz, com teu poder,
+      dá-me conforto e graça.
+      Todos os dias, em meu viver,
+      tua vontade se faça.
+      {eoc}
+
+      Quando cercar-me da morte a tristeza,
+      finda a jornada do mundo cruel,
+      receberei lá no céu, com certeza,
+      prêmio que dás ao teu servo fiel.
+
+      {soc: Coro}
+      Com tua paz, com teu poder,
+      dá-me conforto e graça.
+      Todos os dias, em meu viver,
+      tua vontade se faça.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

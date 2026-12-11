@@ -1,0 +1,31 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 271
+titulo: Findo o Culto
+pessoas:
+  - Werner Kaschel
+  - John Barnard
+versoes:
+  - chordpro: |-
+      Findo o culto, vou pra casa;
+      vens comigo, meu Senhor.
+      Foi tão bom cantar os hinos
+      com teu povo em teu louvor!
+      Ao ouvir os teus ensinos,
+      renovou-se o meu vigor.
+
+      Meu Senhor, tu vens comigo,
+      dando alento e direção.
+      Pois lá fora o mundo é selva
+      de perigo e tentação;
+      e eu preciso, amado Mestre,
+      de poder e proteção.
+
+      Pois, Senhor, se vens comigo,
+      tenho forças pra vencer
+      e palavras de esperança
+      aos aflitos pra dizer.
+      E que ao meu redor eu faça
+      tua luz resplandecer. Amém.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

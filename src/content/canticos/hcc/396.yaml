@@ -1,0 +1,45 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 396
+titulo: Busco o Senhor
+pessoas:
+  - Joan Sutton
+versoes:
+  - chordpro: |-
+      O Senhor atende meus rogos.
+      Ele é meu Pai, sabe quem sou.
+      Firmando nele meus planos,
+      seguro estou por onde vou.
+
+      {soc: Coro}
+      Busco o Senhor ao começar o meu dia.
+      Busco o Senhor, e ele me dá direção.
+      Busco o Senhor com gratidão e alegria.
+      E à noite, ao findar o labor, eu busco o Senhor.
+      {eoc}
+
+      O Senhor dirige meus passos.
+      Ele me ajuda com seu poder.
+      Em compaixão me repreende
+      e aperfeiçoa então meu ser.
+
+      {soc: Coro}
+      Busco o Senhor ao começar o meu dia.
+      Busco o Senhor, e ele me dá direção.
+      Busco o Senhor com gratidão e alegria.
+      E à noite, ao findar o labor, eu busco o Senhor.
+      {eoc}
+
+      O Senhor restaura minha alma
+      com sua paz, com seu amor.
+      Confiante busco o seu rosto
+      e espero nele, sem temor.
+
+      {soc: Coro}
+      Busco o Senhor ao começar o meu dia.
+      Busco o Senhor, e ele me dá direção.
+      Busco o Senhor com gratidão e alegria.
+      E à noite, ao findar o labor, eu busco o Senhor.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

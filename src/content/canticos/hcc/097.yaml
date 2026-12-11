@@ -1,0 +1,50 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 97
+titulo: Anjos das Mansões de Glória
+pessoas:
+  - Henry Smart
+  - James Montgomery
+versoes:
+  - chordpro: |-
+      Anjos das mansões de glória,
+      vinde à terra e novas dai;
+      conheceis do mundo a história,
+      o Natal anunciai.
+
+      {soc: Coro}
+      Adoremos, adoremos
+      a Jesus, o Infante Rei!
+      {eoc}
+
+      O rebanho aqui dormita;
+      vós, pastores, acordai.
+      Entre os homens Deus habita,
+      sua estrela contemplai.
+
+      {soc: Coro}
+      Adoremos, adoremos
+      a Jesus, o Infante Rei!
+      {eoc}
+
+      As visões deixai de lado.
+      Vinde, ó magos, e achareis
+      das nações o Desejado;
+      sua estrela conheceis.
+
+      {soc: Coro}
+      Adoremos, adoremos
+      a Jesus, o Infante Rei!
+      {eoc}
+
+      Vós, seus filhos, que, prostrados,
+      esperáveis sem cansar,
+      recebei o Cristo amado,
+      que ao seu templo vai chegar.
+
+      {soc: Coro}
+      Adoremos, adoremos
+      a Jesus, o Infante Rei!
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

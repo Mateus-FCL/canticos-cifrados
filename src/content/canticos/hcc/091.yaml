@@ -1,0 +1,34 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 91
+titulo: Noite de Paz! Noite de Amor!
+pessoas:
+  - Joseph Mohr
+  - Franz Gruber
+versoes:
+  - chordpro: |-
+      Noite de paz!
+      Noite de amor!
+      Dormem todos em redor.
+      Em Belém Jesus nasceu,
+      Rei da paz, da terra e céu.
+      Nosso Salvador
+      é Jesus, Senhor.
+
+      "Glória a Deus!
+      Glória a Deus!"
+      Cantam anjos lá dos céus;
+      trazem novas de perdão,
+      graça eterna, salvação.
+      Prova deste amor
+      dá o Redentor.
+
+      Rei da paz,
+      Rei de amor
+      é Jesus, o Salvador.
+      Vinde todos lhe rogar
+      que nos venha abençoar.
+      Deste mundo a luz
+      é o Senhor Jesus.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

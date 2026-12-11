@@ -1,0 +1,46 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 357
+titulo: O Segredo do Viver
+pessoas:
+  - Henry Wright
+  - John Richardson
+versoes:
+  - chordpro: |-
+      Quando me cercar o mal,
+      ao rugir o temporal,
+      em Jesus vou confiar,
+      pois jamais irá falhar.
+
+      {soc: Coro}
+      O segredo do viver,
+      o segredo do vencer,
+      é em Cristo confiar,
+      pois jamais irá falhar.
+      {eoc}
+
+      Quando a dor ou aflição
+      perturbar meu coração,
+      é preciso confiar
+      e a Jesus tudo entregar.
+
+      {soc: Coro}
+      O segredo do viver,
+      o segredo do vencer,
+      é em Cristo confiar,
+      pois jamais irá falhar.
+      {eoc}
+
+      Quando fraco me sentir,
+      quando o mundo me oprimir,
+      e pesar a minha cruz,
+      "Crê somente!", diz Jesus.
+
+      {soc: Coro}
+      O segredo do viver,
+      o segredo do vencer,
+      é em Cristo confiar,
+      pois jamais irá falhar.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

@@ -1,0 +1,52 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 297
+titulo: Feliz o Dia
+pessoas:
+  - Philip Doddridge
+  - Edward Rimbault
+versoes:
+  - chordpro: |-
+      Feliz o dia em que aceitei
+      do meu Senhor a salvação.
+      A paz completa eu alcancei
+      e alegre está meu coração.
+
+      {soc: Coro}
+      Que prazer eu senti
+      no dia em que me converti!
+      Agora sinto o seu amor
+      e segurança, paz, fervor.
+      Sou feliz, tão feliz,
+      pois em Jesus me satisfiz.
+      {eoc}
+
+      A decisão assim tomei
+      de ser fiel ao Salvador
+      e em cada dia renderei
+      somente a ele o meu louvor.
+
+      {soc: Coro}
+      Que prazer eu senti
+      no dia em que me converti!
+      Agora sinto o seu amor
+      e segurança, paz, fervor.
+      Sou feliz, tão feliz,
+      pois em Jesus me satisfiz.
+      {eoc}
+
+      Exulta, pois, meu coração
+      no Filho do supremo Deus,
+      porque te deu a redenção
+      e concedeu perdão dos céus.
+
+      {soc: Coro}
+      Que prazer eu senti
+      no dia em que me converti!
+      Agora sinto o seu amor
+      e segurança, paz, fervor.
+      Sou feliz, tão feliz,
+      pois em Jesus me satisfiz.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

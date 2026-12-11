@@ -1,0 +1,16 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 238
+titulo: A Deus, o Pai e Benfeitor
+pessoas:
+  - Thomas Ken
+  - Louis Bourgeois
+versoes:
+  - chordpro: |-
+      A Deus, o Pai e Benfeitor,
+      vós, homens e anjos, dai louvor.
+      A Deus, o Filho, exaltai.
+      A Deus, o Espírito, glória dai.
+      Amém.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

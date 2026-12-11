@@ -1,0 +1,58 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 611
+titulo: Que Alegria Neste Dia!
+pessoas:
+  - Melodia alemã
+  - Henrique Penno
+versoes:
+  - chordpro: |-
+      Que alegria neste dia
+      nós podemos desfrutar!
+      Neste ensejo, bom desejo
+      temos: só a Deus louvar.
+
+      {soc: Coro}
+      Oh, cantemos, pois, com alegria,
+      neste grande e mui festivo dia!
+      Vê, vê o que nos fez
+      o Rei dos reis.
+      {eoc}
+
+      Que alegria neste dia
+      enche nosso coração!
+      Inimigos e perigos
+      afastados ficarão.
+
+      {soc: Coro}
+      Oh, cantemos, pois, com alegria,
+      neste grande e mui festivo dia!
+      Vê, vê o que nos fez
+      o Rei dos reis.
+      {eoc}
+
+      Que alegria neste dia
+      temos todos por Jesus!
+      Reunidos, os remidos
+      fazem tudo em sua luz.
+
+      {soc: Coro}
+      Oh, cantemos, pois, com alegria,
+      neste grande e mui festivo dia!
+      Vê, vê o que nos fez
+      o Rei dos reis.
+      {eoc}
+
+      Deus glorioso, Deus bondoso,
+      abençoa-nos aqui.
+      Que esta igreja sempre seja
+      consagrada só a ti.
+
+      {soc: Coro}
+      Oh, cantemos, pois, com alegria,
+      neste grande e mui festivo dia!
+      Vê, vê o que nos fez
+      o Rei dos reis.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

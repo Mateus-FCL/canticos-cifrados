@@ -1,0 +1,26 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 118
+titulo: São de Jesus as Histórias
+pessoas:
+  - William Parker
+  - Hugh Martin
+  - Frederic Challinor
+versoes:
+  - chordpro: |-
+      São de Jesus as histórias que eu quero ouvir.
+      Elas me mostram o modo certo de agir.
+      Quando nos montes, à beira-mar,
+      tudo o que fez, oh, vem me contar!
+
+      Simples crianças queriam dele aprender.
+      Hoje, ao ouví-lo, desejo tudo reter.
+      Que grande bênção, que grande paz!
+      Cristo, meu Mestre, me satisfaz.
+
+      Essas histórias me falam do seu poder
+      de transformar minha vida num novo ser.
+      Sempre com ele quero ficar;
+      suas verdades vou proclamar.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

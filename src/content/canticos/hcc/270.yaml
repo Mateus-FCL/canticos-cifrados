@@ -1,0 +1,19 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 270
+titulo: Finda-se Este Culto
+pessoas:
+  - Joan Sutton
+  - Melodia anônima
+versoes:
+  - chordpro: |-
+      Finda-se este culto.
+      Vem, ó Deus de amor,
+      despedir teus servos
+      com o teu favor.
+      Dá-nos tua graça,
+      tua proteção;
+      dá-nos teu auxílio,
+      tua direção. Amém.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

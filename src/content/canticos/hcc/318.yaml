@@ -1,0 +1,46 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 318
+titulo: Que Alegria É Crer em Cristo
+pessoas:
+  - William Kirkpatrick
+  - Louisa Stead
+versoes:
+  - chordpro: |-
+      Que alegria é crer em Cristo,
+      em seu nome confiar,
+      observar os seus ensinos,
+      nas promessas descansar!
+
+      {soc: Coro}
+      Cristo! Cristo! Eu confio
+      em teu nome em teu poder.
+      Cristo, meu Senhor amado,
+      faze minha fé crescer!
+      {eoc}
+
+      Que alegria é crer em Cristo,
+      ter certeza de perdão!
+      Receber de Cristo mesmo
+      vida, paz e salvação!
+
+      {soc: Coro}
+      Cristo! Cristo! Eu confio
+      em teu nome em teu poder.
+      Cristo, meu Senhor amado,
+      faze minha fé crescer!
+      {eoc}
+
+      Que alegria é crer em Cristo,
+      meu amigo e Salvador!
+      Andarei seguro sempre,
+      bem feliz em seu amor.
+
+      {soc: Coro}
+      Cristo! Cristo! Eu confio
+      em teu nome em teu poder.
+      Cristo, meu Senhor amado,
+      faze minha fé crescer!
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

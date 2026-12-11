@@ -1,0 +1,25 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 290
+titulo: Alegra o Triste Coração
+pessoas:
+  - Melodia americana
+  - John Newton
+versoes:
+  - chordpro: |-
+      Alegra o triste coração
+      do pobre pecador
+      o nome que lhe dá perdão:
+      Jesus, o Salvador.
+
+      Bondoso e terno Redentor,
+      tu és Senhor e Rei.
+      Com alegria e com fervor
+      teu nome louvarei.
+
+      Bendito sejas, meu Senhor;
+      em ti esperarei.
+      Porque morreste sobre a cruz,
+      em ti confiarei.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

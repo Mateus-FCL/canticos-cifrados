@@ -1,0 +1,58 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 251
+titulo: Salvação Jesus Me Dá
+pessoas:
+  - Manuel Souza
+  - Albert Fisher
+versoes:
+  - chordpro: |-
+      Salvação Jesus me dá,
+      com amor me guiará,
+      para o céu me levará.
+      Tu não queres a Cristo seguir?
+
+      {soc: Coro}
+      Cristo Jesus, meu Salvador,
+      cuida de mim, cuida de ti.
+      Cristo Jesus, meu Salvador,
+      tudo o que é bom fará por ti.
+      {eoc}
+
+      Seu poder me dá Jesus
+      para andar em sua luz
+      e levar a minha cruz.
+      Tu não queres a Cristo seguir?
+
+      {soc: Coro}
+      Cristo Jesus, meu Salvador,
+      cuida de mim, cuida de ti.
+      Cristo Jesus, meu Salvador,
+      tudo o que é bom fará por ti.
+      {eoc}
+
+      Cristo já por mim morreu,
+      todo o mal na cruz venceu,
+      seu perdão me ofereceu.
+      Tu não queres a Cristo seguir?
+
+      {soc: Coro}
+      Cristo Jesus, meu Salvador,
+      cuida de mim, cuida de ti.
+      Cristo Jesus, meu Salvador,
+      tudo o que é bom fará por ti.
+      {eoc}
+
+      Eu no céu irei morar,
+      com os anjos vou cantar,
+      a Jesus irei louvar.
+      Tu não queres a Cristo seguir?
+
+      {soc: Coro}
+      Cristo Jesus, meu Salvador,
+      cuida de mim, cuida de ti.
+      Cristo Jesus, meu Salvador,
+      tudo o que é bom fará por ti.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

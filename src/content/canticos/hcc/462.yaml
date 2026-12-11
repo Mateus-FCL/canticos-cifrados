@@ -1,0 +1,49 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 462
+titulo: Cristo Me Amou e Me Livrou
+pessoas:
+  - James Rowe
+versoes:
+  - chordpro: |-
+      Eu, perdido pecador,
+      longe do meu Jesus,
+      já me achava sem vigor,
+      a perecer sem luz;
+      meu estado Cristo viu,
+      e me estendeu a mão
+      e salvar-me conseguiu
+      da perdição.
+
+      {soc: Coro}
+      Cristo me amou
+      e me livrou.
+      O seu imenso amor
+      me transformou.
+      Por seu poder
+      e seu querer,
+      Cristo, meu Salvador,
+      me libertou.
+      {eoc}
+
+      Minha vida, todo o ser
+      quero lhe consagrar.
+      A seu lado vou viver,
+      o seu amor cantar
+      e a mensagem transmitir
+      aos que perdidos são.
+      Vou ao meu Senhor servir
+      com gratidão.
+
+      {soc: Coro}
+      Cristo me amou
+      e me livrou.
+      O seu imenso amor
+      me transformou.
+      Por seu poder
+      e seu querer,
+      Cristo, meu Salvador,
+      me libertou.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

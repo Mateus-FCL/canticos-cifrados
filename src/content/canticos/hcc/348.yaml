@@ -1,0 +1,46 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 348
+titulo: A Minha Fé e o Meu Amor
+pessoas:
+  - William Bradbury
+  - Edward Mote
+versoes:
+  - chordpro: |-
+      Minha esperança, até o fim,
+      é Cristo, que morreu por mim.
+      Eu creio só no meu Senhor,
+      no nome do bom Redentor.
+
+      {soc: Coro}
+      A minha fé
+      e o meu amor
+      estão firmados no Senhor,
+      estão firmados no Senhor.
+      {eoc}
+
+      Se lhe não posso a face ver,
+      na sua graça vou viver.
+      Em cada crise, sem falhar,
+      sempre hei de nele confiar.
+
+      {soc: Coro}
+      A minha fé
+      e o meu amor
+      estão firmados no Senhor,
+      estão firmados no Senhor.
+      {eoc}
+
+      Jamais falhou ao prometer;
+      nas lutas vem me socorrer.
+      Ao sobrevir a tentação,
+      é Cristo a minha salvação.
+
+      {soc: Coro}
+      A minha fé
+      e o meu amor
+      estão firmados no Senhor,
+      estão firmados no Senhor.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

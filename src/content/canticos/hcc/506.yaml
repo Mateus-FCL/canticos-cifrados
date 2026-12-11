@@ -1,0 +1,41 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 506
+titulo: Senhor, a Tua Igreja
+pessoas:
+  - Joan Sutton
+versoes:
+  - chordpro: |-
+      Senhor, a tua igreja
+      se une com fervor
+      querendo expressar-te
+      profundo e grato amor.
+      Em vão é nosso esforço
+      sem tua aprovação;
+      viemos implorar-te
+      a tua direção.
+
+      {soc: Coro}
+      Dá-nos visão e coragem,
+      pois queremos te obedecer,
+      e, em tudo o que nós fizermos,
+      te honrar e engrandecer.
+      {eoc}
+
+      Em ti nós confiamos
+      pois tudo vem de ti.
+      E a ti nos consagramos
+      por toda a vida aqui.
+      Das bênçãos que nos deste
+      trazemos o melhor:
+      talentos, bens e tempo
+      são teus, ó Salvador.
+
+      {soc: Coro}
+      Dá-nos visão e coragem,
+      pois queremos te obedecer,
+      e, em tudo o que nós fizermos,
+      te honrar e engrandecer.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

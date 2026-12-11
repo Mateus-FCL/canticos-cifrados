@@ -1,0 +1,25 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 168
+titulo: Quanto Nos Ama Jesus!
+pessoas:
+  - Kurt Kaiser
+versoes:
+  - chordpro: |-
+      Quanto nos ama Jesus!
+      Quanto nos ama Jesus!
+      Por nós sofreu,
+      na cruz morreu.
+      Cristo te ama.
+      Cristo me ama.
+      Quanto nos ama Jesus!
+
+      Foi ao Calvário por mim.
+      Quem pode amar tanto assim?
+      O que ele fez,
+      ao mal desfez.
+      Cristo te ama.
+      Cristo me ama.
+      Quanto nos ama Jesus!
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

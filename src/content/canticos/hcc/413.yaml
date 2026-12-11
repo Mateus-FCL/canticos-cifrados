@@ -1,0 +1,37 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 413
+titulo: Ouvi o Salvador Dizer
+pessoas:
+  - John Dykes
+  - Horatius Bonar
+versoes:
+  - chordpro: |-
+      Ouvi o Salvador dizer:
+      "Vem descansar em mim
+      e nos meus braços hás de ter
+      consolação sem fim."
+      Então eu fui e lhe entreguei
+      meu triste coração.
+      Abrigo, paz e graça achei,
+      achei consolação.
+
+      Ouvi o Salvador dizer:
+      "Da vida a fonte sou.
+      Das águas vivas vem beber,
+      de graça eu sempre dou."
+      Fui a Jesus e me prostrei,
+      das águas eu bebi.
+      Sedento nunca ficarei
+      enquanto estou aqui.
+
+      Ouvi o Salvador dizer:
+      "A luz da vida sou;
+      a quem com fé me receber
+      a vida eterna dou."
+      Fui a Jesus e nele achei
+      o sol que brilha em mim;
+      e nessa luz eu andarei
+      até da vida o fim.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

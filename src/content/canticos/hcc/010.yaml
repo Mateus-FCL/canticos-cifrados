@@ -1,0 +1,37 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 10
+titulo: Louvemos ao Senhor
+pessoas:
+  - Martin Rinkart
+  - Johann Crüger
+versoes:
+  - chordpro: |-
+      Louvemos ao Senhor
+      de coração e lábios,
+      pois grandes coisas faz
+      aos simples e aos sábios.
+      Mesmo antes de nascer,
+      Deus cuida do bebê
+      e tudo o que é melhor
+      com graça já provê.
+
+      Louvemos ao Senhor,
+      pois com amor deseja
+      que sua eterna paz
+      conosco sempre seja.
+      Sustém-nos seu favor
+      nos dias a correr.
+      Nas crises, na aflição,
+      virá nos socorrer.
+
+      Louvemos ao Senhor,
+      com toda a reverência,
+      ao trino e santo Deus,
+      em sua onipotência.
+      Em terra, céu e mar,
+      nós, servos do Senhor,
+      unindo os corações,
+      cantemos seu louvor.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

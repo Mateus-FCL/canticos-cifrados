@@ -1,0 +1,52 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 595
+titulo: Que Feliz É o Lar
+pessoas:
+  - Werner Kaschel
+  - Marcílio Oliveira Filho
+versoes:
+  - chordpro: |-
+      Nossa casa parece colmeia,
+      com abelha a sair e a chegar.
+      São unidos, pequenos e grandes,
+      no ideal de lutar, trabalhar.
+
+      {soc: Coro}
+      Que feliz é o lar
+      em que Deus pode entrar,
+      e onde todos estão a crescer,
+      tendo um corpo que é são,
+      que convém ao cristão,
+      para a glória de Deus promover!
+      {eoc}
+
+      Temos chefe, o pai, lá em casa,
+      mas quem manda de fato é Jesus.
+      Com respeito tratamos os outros,
+      procurando ser sal e ser luz.
+
+      {soc: Coro}
+      Que feliz é o lar
+      em que Deus pode entrar,
+      e onde todos estão a crescer,
+      tendo um corpo que é são,
+      que convém ao cristão,
+      para a glória de Deus promover!
+      {eoc}
+
+      E o amor embeleza e perfuma
+      nossa casa tão linda assim,
+      como as flores que Deus fez singelas,
+      pra alegrar da existência o jardim.
+
+      {soc: Coro}
+      Que feliz é o lar
+      em que Deus pode entrar,
+      e onde todos estão a crescer,
+      tendo um corpo que é são,
+      que convém ao cristão,
+      para a glória de Deus promover!
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

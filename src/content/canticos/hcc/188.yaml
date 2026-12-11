@@ -1,0 +1,46 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 188
+titulo: Glória ao Redentor
+pessoas:
+  - John Stockton
+  - Elisha Hoffmann
+versoes:
+  - chordpro: |-
+      Junto da cruz do meu Salvador,
+      vi demonstrado o mais puro amor.
+      Eu me rendi ao meu bom Senhor.
+      Glória ao Redentor!
+
+      {soc: Coro}
+      Glória ao Redentor!
+      Glória ao Redentor!
+      Só Jesus Cristo é meu Salvador.
+      Glória ao Redentor!
+      {eoc}
+
+      Pelo milagre da salvação,
+      posso com Cristo ter comunhão.
+      É grande a paz do meu coração.
+      Glória ao Redentor!
+
+      {soc: Coro}
+      Glória ao Redentor!
+      Glória ao Redentor!
+      Só Jesus Cristo é meu Salvador.
+      Glória ao Redentor!
+      {eoc}
+
+      Cristo deseja te perdoar.
+      Vem, hoje mesmo, sem demorar
+      e bem feliz poderás cantar:
+      "Glória ao Redentor!"
+
+      {soc: Coro}
+      Glória ao Redentor!
+      Glória ao Redentor!
+      Só Jesus Cristo é meu Salvador.
+      Glória ao Redentor!
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

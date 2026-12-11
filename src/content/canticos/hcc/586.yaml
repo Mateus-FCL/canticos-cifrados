@@ -1,0 +1,31 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 586
+titulo: Por Tanto Amor Que o Pai Mostrou
+pessoas:
+  - Arthur Sullivan
+  - Werner Kaschel
+  - Albert Hutchinson
+versoes:
+  - chordpro: |-
+      Por tanto amor que o Pai mostrou
+      durante o ano que passou
+      e minha vida abençoou,
+      louvor a Deus.
+
+      Por todo bem que o Pai me deu,
+      por todo caro amigo meu
+      e pela paz que me envolveu,
+      louvor a Deus.
+
+      Por duras crises que enfrentei
+      e por derrotas que amarguei
+      e ingratidão que suportei,
+      louvor a Deus.
+
+      E por saúde boa eu ter
+      e em lar feliz eu conviver
+      e ter sucesso em meu viver,
+      louvor a Deus.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

@@ -1,0 +1,66 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 323
+titulo: Eu Alegre Vou na Sua Luz
+pessoas:
+  - Judson DeVenter
+  - Winfield Weeden
+versoes:
+  - chordpro: |-
+      Perdido, andei, na escuridão,
+      mas Cristo me encontrou
+      e com a luz do seu amor
+      as trevas dissipou.
+
+      {soc: Coro}
+      Eu alegre vou na sua luz,
+      pois Jesus agora me conduz.
+      Desde que me achou
+      da morte me livrou.
+      Ando sempre alegre,
+      Cristo me salvou.
+      {eoc}
+
+      No caso de escurecer
+      de nuvens todo o céu,
+      Jesus, bendito Salvador,
+      é luz que rasga o véu.
+
+      {soc: Coro}
+      Eu alegre vou na sua luz,
+      pois Jesus agora me conduz.
+      Desde que me achou
+      da morte me livrou.
+      Ando sempre alegre,
+      Cristo me salvou.
+      {eoc}
+
+      Andando estou na luz de Deus,
+      que doce comunhão!
+      Prossigo sempre com vigor,
+      deixando o mundo vão.
+
+      {soc: Coro}
+      Eu alegre vou na sua luz,
+      pois Jesus agora me conduz.
+      Desde que me achou
+      da morte me livrou.
+      Ando sempre alegre,
+      Cristo me salvou.
+      {eoc}
+
+      E face a face então verei
+      Jesus, o Salvador,
+      o qual a sua vida deu
+      por mim, um pecador.
+
+      {soc: Coro}
+      Eu alegre vou na sua luz,
+      pois Jesus agora me conduz.
+      Desde que me achou
+      da morte me livrou.
+      Ando sempre alegre,
+      Cristo me salvou.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

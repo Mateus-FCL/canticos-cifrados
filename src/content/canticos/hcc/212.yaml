@@ -1,0 +1,46 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 212
+titulo: Ó Senhor, Vem Me Dirigir!
+pessoas:
+  - Ralph Manuel
+  - Jilton Moraes
+versoes:
+  - chordpro: |-
+      Quero buscar e pedir ao Senhor
+      do seu Espírito e seu amor;
+      e na Palavra vou refletir,
+      pois suas ordens eu quero cumprir.
+
+      {soc: Coro}
+      Ó Senhor, vem me dirigir!
+      Com fervor quero te seguir.
+      Para hoje e sempre te honrar
+      e teu amor ao mundo mostrar.
+      {eoc}
+
+      Quero louvar e ouvir o Senhor,
+      o seu Espírito libertador,
+      todo pecado já confessar,
+      tudo que tenho lhe dedicar.
+
+      {soc: Coro}
+      Ó Senhor, vem me dirigir!
+      Com fervor quero te seguir.
+      Para hoje e sempre te honrar
+      e teu amor ao mundo mostrar.
+      {eoc}
+
+      Quero falar e seguir ao Senhor,
+      ao seu Espírito consolador;
+      no seu trabalho vou investir
+      e só a ele amar e servir.
+
+      {soc: Coro}
+      Ó Senhor, vem me dirigir!
+      Com fervor quero te seguir.
+      Para hoje e sempre te honrar
+      e teu amor ao mundo mostrar.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

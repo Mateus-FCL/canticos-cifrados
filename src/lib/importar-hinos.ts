@@ -170,3 +170,45 @@ export function separarLetraGrudada(texto: string): { linhas: string[]; pessoas:
   }
   return { linhas, pessoas };
 }
+
+// ---- Hinário para o Culto Cristão: arquivos OpenLyrics (XML) do OpenLP, um por número.
+// <songbook entry="009"/>, <verseOrder>v1 c1 v2 c1</verseOrder>, <verse name="v1"><lines>a<br/>b</lines></verse>
+
+/**
+ * Um arquivo do HCC vira um hino, na ordem de canto do arquivo (o coro se repete onde o hinário manda).
+ * Leitura bíblica (o HCC tem 172 entre os hinos) não é hino: devolve undefined.
+ */
+export function hinoDoHcc(xml: string): HinoImportado | undefined {
+  const autores = [...xml.matchAll(/<author>([^<]*)<\/author>/g)].map((m) => limparLinha(m[1] ?? ''));
+  if (autores.some((a) => /leitura b[íi]blica/i.test(a))) return undefined;
+  const numero = Number(/<songbook\b[^>]*\bentry="(\d+)"/.exec(xml)?.[1]);
+  const tituloBruto = limparLinha(/<title>([^<]*)<\/title>/.exec(xml)?.[1] ?? '');
+  if (!Number.isInteger(numero) || numero < 1 || !tituloBruto) return undefined;
+
+  const partes = new Map<string, string[]>();
+  for (const [, nome = '', corpo = ''] of xml.matchAll(/<verse name="([^"]+)"[^>]*>([\s\S]*?)<\/verse>/g)) {
+    const linhas = [...corpo.matchAll(/<lines\b[^>]*>([\s\S]*?)<\/lines>/g)]
+      .flatMap((m) => (m[1] ?? '').split(/<br\s*\/?>/))
+      .map(limparLinha)
+      .filter(Boolean);
+    if (linhas.length > 0) partes.set(nome, linhas);
+  }
+  const ordem = (/<verseOrder>([^<]*)<\/verseOrder>/.exec(xml)?.[1] ?? '').split(/\s+/).filter((n) => partes.has(n));
+  const blocos = (ordem.length > 0 ? ordem : [...partes.keys()]).map((nome) => {
+    const linhas = partes.get(nome) ?? [];
+    if (nome.startsWith('c')) return ['{soc: Coro}', ...linhas, '{eoc}'].join('\n');
+    if (nome.startsWith('e')) return ['{c: Final}', ...linhas].join('\n');
+    return linhas.join('\n');
+  });
+
+  const hino: HinoImportado = {
+    hinario: 'hcc',
+    numero,
+    // "HCC 009 Louvamos-te, ó Deus" → "Louvamos-te, ó Deus"
+    titulo: tituloBonito(tituloBruto.replace(/^HCC\s*\d+\s*/i, '')),
+    chordpro: blocos.join('\n\n'),
+    pessoas: autores.filter(Boolean),
+  };
+  if (blocos.length === 0) hino.revisar = 'Sem letra na base.';
+  return hino;
+}

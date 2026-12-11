@@ -1,0 +1,52 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 205
+titulo: Ele É o Meu Senhor
+pessoas:
+  - Autor desconhecido
+versoes:
+  - chordpro: |-
+      {soc: Coro}
+      Ele é o meu Senhor.
+      Ele é Rei dos reis.
+      Cristo amado, sem igual;
+      Cristo, o Salvador.
+      {eoc}
+
+      Eu sei que vive o Redentor,
+      Cristo, o Salvador.
+      E bênçãos dá por seu amor,
+      Cristo, o Salvador.
+
+      {soc: Coro}
+      Ele é o meu Senhor.
+      Ele é Rei dos reis.
+      Cristo amado, sem igual;
+      Cristo, o Salvador.
+      {eoc}
+
+      Minha alma sempre o louvará,
+      Cristo, o Salvador.
+      Meu cálice transbordará,
+      Cristo, o Salvador.
+
+      {soc: Coro}
+      Ele é o meu Senhor.
+      Ele é Rei dos reis.
+      Cristo amado, sem igual;
+      Cristo, o Salvador.
+      {eoc}
+
+      E quem no santo Filho crer,
+      Cristo, o Salvador,
+      a graça eterna há de obter,
+      Cristo, o Salvador.
+
+      {soc: Coro}
+      Ele é o meu Senhor.
+      Ele é Rei dos reis.
+      Cristo amado, sem igual;
+      Cristo, o Salvador.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

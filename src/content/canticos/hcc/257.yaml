@@ -1,0 +1,25 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 257
+titulo: Venha, ó Sofredor, Venha Agora
+pessoas:
+  - Thomas Moore
+  - Benjamin Ramsey
+versoes:
+  - chordpro: |-
+      Venha, ó sofredor, venha agora
+      ante Jesus, Senhor, já se curvar.
+      Sua existência aqui ele melhora,
+      seu sofrimento só quer minorar.
+
+      Ao desolado traz luz e alegrias,
+      graça e esperança tem ele pra dar.
+      Pois com ternura diz todos os dias:
+      "Venho os meus filhos aqui confortar."
+
+      Água é Jesus, Senhor. Sendo bebida,
+      traz bem-estar a nós, íntimos seus.
+      Ele é divina luz, é pão da vida.
+      Venham agora à ceia de Deus.
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

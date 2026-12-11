@@ -1,0 +1,42 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 476
+titulo: Seguireis? Pergunta O Mestre
+pessoas:
+  - Earl Marlatt
+  - Harry Mason
+versoes:
+  - chordpro: |-
+      "Seguireis", pergunta o Mestre,
+      "o caminho desta cruz?"
+      Respondemos com firmeza;
+      "Seguiremos, sim, Jesus."
+
+      {soc: Coro}
+      Sim, seguiremos
+      teus passos, Senhor,
+      na vida ou morte,
+      por onde for.
+      O compromisso
+      contigo, ó Jesus,
+      é sermos fiéis,
+      andando em tua luz.
+      {eoc}
+
+      "Seguireis?", ainda o Mestre
+      nos pergunta com dulçor.
+      Novamente asseguramos:
+      "Seguiremos, ó Senhor!"
+
+      {soc: Coro}
+      Sim, seguiremos
+      teus passos, Senhor,
+      na vida ou morte,
+      por onde for.
+      O compromisso
+      contigo, ó Jesus,
+      é sermos fiéis,
+      andando em tua luz.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios

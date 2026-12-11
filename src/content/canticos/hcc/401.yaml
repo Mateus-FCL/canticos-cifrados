@@ -1,0 +1,41 @@
+# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+hinario: hcc
+numero: 401
+titulo: Logo de Manhã
+pessoas:
+  - Aristeu Pires Júnior
+versoes:
+  - chordpro: |-
+      Logo de manhã,
+      quero te buscar,
+      tua voz ouvir,
+      teu amor sentir
+      e estender as mãos
+      para te louvar,
+      derramar meu coração
+      sobre teu altar.
+
+      {soc: Coro}
+      Pois Tu sabes bem
+      tudo quanto há em mim;
+      Que vou te seguir
+      e te amar até o fim.
+      {eoc}
+
+      E no fim do dia,
+      quando o sol se for,
+      te adorarei,
+      te darei louvor;
+      mesmo escura a noite,
+      brilha a tua a luz
+      e em teus braços eu descanso,
+      meu Senhor Jesus.
+
+      {soc: Coro}
+      Pois Tu sabes bem
+      tudo quanto há em mim;
+      Que vou te seguir
+      e te amar até o fim.
+      {eoc}
+    direitos:
+      origemLetra: https://altamiro.comunidades.net/hinarios
