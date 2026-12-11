@@ -1,63 +1,65 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 364
 titulo: Oh, que Paz!
 versoes:
-  - chordpro: |-
-      Oh! Que paz eu sinto no Senhor Jesus
-      Paz eterna, que me faz andar na luz,
+  - tom: Eb
+    chordpro: |-
+      Oh! Que [Eb]paz eu sinto no Senhor Jesus
+      Paz e[Bb]terna, que me faz an[Eb]dar na luz,
       E está em mim na prova e na dor;
       Minha paz é o Senhor!
 
       {soc: Coro}
-      Oh! Que paz recebo pela cruz
-      Paz eterna no Senhor.
-      Se viver sempre em Jesus
-      E vencer por Seu amor!
-      Oh! Que paz que luz tem o pecador
-      Quando vem a TI, Jesus!
+      Oh! Que [Bb]paz recebo [Eb]pela cruz
+      Paz e[F]terna no Se[Bb]nhor.
+      Se vi[Eb]ver sempre em Je[Fm]sus
+      E ven[Bb]cer por Seu a[Eb]mor!
+      Oh! Que [Eb]paz que luz tem o [Ab]pecador
+      Quando [Bb]vem a TI, Je[Eb]sus!
       {eoc}
 
-      Oh! Que paz eu tenho no meu coração,
-      Paz eterna, que me dá consolação!
-      E a paz que goza todo o fiel;
-      De Jesus: o Emanuel!
+      Oh! Que [Eb]paz eu tenho no meu coração,
+      Paz e[Bb]terna, que me dá con[Eb]solação!
+      E a [Ab]paz que goza to[Fm]do o fiel;
+      De Je[Bb]sus: o Ema[Eb]nuel!
 
       {soc: Coro}
-      Oh! Que paz recebo pela cruz
-      Paz eterna no Senhor.
-      Se viver sempre em Jesus
-      E vencer por Seu amor!
-      Oh! Que paz que luz tem o pecador
-      Quando vem a TI, Jesus!
+      Oh! Que [Bb]paz recebo [Eb]pela cruz
+      Paz e[F]terna no Se[Bb]nhor.
+      Se vi[Eb]ver sempre em Je[Fm]sus
+      E ven[Bb]cer por Seu a[Eb]mor!
+      Oh! Que [Eb]paz que luz tem o [Ab]pecador
+      Quando [Bb]vem a TI, Je[Eb]sus!
       {eoc}
 
-      Oh! Que paz celeste me dá o Senhor!
-      Paz eterna, que me enche de amor;
-      Essa é Cristo, a vitória d’israel.
-      Que possui quem for fiel!
+      Oh! Que [Eb]paz celeste me dá o Senhor!
+      Paz e[Bb]terna, que me enche [Eb]de amor;
+      Essa é [Ab]Cristo, a vitória [Fm]d’israel.
+      Que pos[Bb]sui quem for [Eb]fiel!
 
       {soc: Coro}
-      Oh! Que paz recebo pela cruz
-      Paz eterna no Senhor.
-      Se viver sempre em Jesus
-      E vencer por Seu amor!
-      Oh! Que paz que luz tem o pecador
-      Quando vem a TI, Jesus!
+      Oh! Que [Bb]paz recebo [Eb]pela cruz
+      Paz e[F]terna no Se[Bb]nhor.
+      Se vi[Eb]ver sempre em Je[Fm]sus
+      E ven[Bb]cer por Seu a[Eb]mor!
+      Oh! Que [Eb]paz que luz tem o [Ab]pecador
+      Quando [Bb]vem a TI, Je[Eb]sus!
       {eoc}
 
-      Oh! Amados, caminhemos com Jesus!
-      Só pensando nEle e na Sua cruz;
-      Ele é a paz que alegra o coração
-      Pois nos dá o Seu perdão!
+      Oh! A[Eb]mados, caminhemos com Jesus!
+      Só pen[Bb]sando nEle e na [Eb]Sua cruz;
+      E[Ab]le é a paz que alegra [Fm]o coração
+      Pois nos [Bb]dá o Seu per[Eb]dão!
 
       {soc: Coro}
-      Oh! Que paz recebo pela cruz
-      Paz eterna no Senhor.
-      Se viver sempre em Jesus
-      E vencer por Seu amor!
-      Oh! Que paz que luz tem o pecador
-      Quando vem a TI, Jesus!
+      Oh! Que [Bb]paz recebo [Eb]pela cruz
+      Paz e[F]terna no Se[Bb]nhor.
+      Se vi[Eb]ver sempre em Je[Fm]sus
+      E ven[Bb]cer por Seu a[Eb]mor!
+      Oh! Que [Eb]paz que luz tem o [Ab]pecador
+      Quando [Bb]vem a TI, Je[Eb]sus!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

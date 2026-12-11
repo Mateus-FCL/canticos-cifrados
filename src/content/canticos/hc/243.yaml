@@ -1,34 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 243
 titulo: Ao Abrir o Culto
 versoes:
-  - chordpro: |-
-      Nós abrimos este culto
-      Em Teu nome, ó Jesus Cristo!
-      Ao pequeno e ao adulto,
-      Luz divina vem dar por isso;
-      Gozaremos em Tua face,
-      Ó Cordeiro ressuscitadol
-      Com doçura, sim, nos enlaces,
-      Pra ouvir o que nos for dado.
+  - tom: Bb
+    chordpro: |-
+      Nós a[Bb]brimos este culto
+      Em Teu [F]nome, ó Jesus [Bb]Cristo!
+      Ao pe[Bb]queno e ao adulto,
+      Luz di[Eb]vina vem [F]dar por [Bb]isso;
+      Goza[Gm]remos em Tua [D]face,
+      Ó Cor[Gm]deiro ressusci[D]tadol
+      Com do[Bb]çura, sim, nos enlaces,
+      Pra ou[Eb]vir o que [F]nos for [Bb]dado.
 
-      Ó nos manda Tua Palavra
-      Pelo Teu Espírito Santo,
-      Que no peito um fogo lavra,
-      Que enxuga também o pranto;
-      Nosso Pai, nós Te suplicamos
-      Nova vida pra Tua Igreja;
-      Ó não tardes, pois desejamos
-      Que pureza em nós Tu vejas.
+      Ó nos [Bb]manda Tua Palavra
+      Pelo [F]Teu Espírito [Bb]Santo,
+      Que no [Bb]peito um fogo lavra,
+      Que en[Eb]xuga tam[F]bém o [Bb]pranto;
+      Nosso [Gm]Pai, nós Te supli[D]camos
+      No[Gm]va vida pra Tua I[D]greja;
+      Ó não [Bb]tardes, pois desejamos
+      Que pu[Eb]reza em [F]nós Tu [Bb]vejas.
 
-      Abençoa, ó Deus Santo,
-      Os Teus servos em todo o mundo;
-      Abençoa o nosso canto
-      E dá vida aos moribundos;
-      Abençoa aos cordeirinhos,
-      A família dos Teus amados,
-      Como ave, que no seu ninho.
-      Tem seus filhos bem abrigados.
+      Aben[Bb]çoa, ó Deus Santo,
+      Os Teus [F]servos em todo o [Bb]mundo;
+      Aben[Bb]çoa o nosso canto
+      E dá [Eb]vida aos [F]mori[Bb]bundos;
+      Aben[Gm]çoa aos cordei[D]rinhos,
+      A fa[Gm]mília dos Teus a[D]mados,
+      Co[Bb]mo ave, que no seu ninho.
+      Tem [Eb]seus filhos bem [F]abri[Bb]gados.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

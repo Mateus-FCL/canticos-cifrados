@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
-# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 312
 titulo: Amparo
 pessoas:
   - Philip Bliss (1838-1876)
 versoes:
-  - chordpro: |-
-      Nas agruras desta vida, no descanço e no labor!
-      Dá-me força na fadiga, e protege-me Senhor.
-      Ó Jesus, vem proteger-me, guarda-me por compaixão
-      Ó Jesus vem defender-me, se Tu minha proteção.
-      Os malvados me detestam, e me querem destruir,
-      Mas os anjos me ro deiam, não me deixam sucumbir.
-      Ó Jesus, vem proteger-me, guarda-me por compaixão
-      Ó Jesus vem defender-me, se Tu minha proteção.
-      Inda que satã me assalte, vacilar não poderei,
-      Inda que o poder me falte, por Jesus eu vencerei.
-      Ó Jesus, vem proteger-me, guarda-me por compaixão
-      Ó Jesus vem defender-me, se Tu minha proteção.
-      Quando o mal vier na vida, forte e rijo me assaltar,
-      Meu Jesus, na minha lida, certo me há de sustentar.
-      Ó Jesus, vem proteger-me, guarda-me por compaixão
-      Ó Jesus vem defender-me, se Tu minha proteção.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Nas agruras [Bb/D]desta [Eb]vida, [Bb/D]No des[C7]canso e no la[F7]bor,
+      Dá-me [Bb]força [Bb/D]na fa[Eb]diga, [E°]E pro[Bb/F]tege-me, [F7]Se[Bb]nhor!
+
+      {soc: Coro}
+      [Bb7]Ó Je[Eb]sus, vem prote[Bb]ger-me,
+      [Gm]Guarda-[C7]me, por compai[F7]xão!
+      Ó Je[Bb]sus, vem de[Bb/D]fen[Eb]der-me, [E°]Sê tu [Bb/F]minha [F7]salva[Bb]ção!
+      {eoc}
+
+      [Bb]Os malvados [Bb/D]me de[Eb]testam, [Bb/D]E me [C7]querem destru[F7]ir;
+      Mas os [Bb]anjos [Bb/D]me ro[Eb]deiam, [E°]Não me [Bb/F]deixam [F7]sucum[Bb]bir.
+
+      [Bb]Inda que Sa[Bb/D]tã me as[Eb]salte, [Bb/D]Vaci[C7]lar não pode[F7]rei;
+      Inda [Bb]que o po[Bb/D]der me [Eb]falte, [E°]Por Je[Bb/F]sus eu [F7]vence[Bb]rei.
+
+      [Bb]Quando o mal vi[Bb/D]er na [Eb]vida, [Bb/D]Forte e [C7]rijo me assal[F7]tar,
+      Meu Je[Bb]sus, na [Bb/D]minha [Eb]lida, [E°]Certo me [Bb/F]há de [F7]susten[Bb]tar.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

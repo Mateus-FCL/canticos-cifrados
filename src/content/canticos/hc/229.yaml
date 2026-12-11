@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 229
 titulo: Jesus, ó Meigo Salvador
 versoes:
-  - chordpro: |-
-      Jesus, á meigo Salvador,
-      Do céu, à terra és vindo,
-      E nos Teus braços com dulçor,
-      Oh! vai-me conduzindo;
-      Assim eu vou seguindo
-      Na Tua luz perfeita,
-      Que sempre me deleita;
-      Tua Palavra, oh, Senhor!
+  - tom: E
+    chordpro: |-
+      Je[E]sus, á meigo Salvador,
+      Do [B]céu, à terra és [E]vindo,
+      E [E]nos Teus braços com dulçor,
+      Oh! [B]vai-me condu[E]zindo;
+      As[E]sim eu vou seguindo
+      Na [B]Tua luz per[E]feita,
+      Que [E]sempre me deleita;
+      [B]Tua Palavra, oh, Se[E]nhor!
 
-      Que grande gozo foi pra mim,
-      Oh, quando me encontraste!
-      Do coração, abriu enfim
-      A porta e logo entraste;
-      Então Tu me levaste,
-      Por Tua luz perfeita,
-      Que sempre me deleita;
-      Tua Palavra, que amor, sim!
+      Que [E]grande gozo foi pra mim,
+      Oh, [B]quando me encon[E]traste!
+      Do [E]coração, abriu enfim
+      A [B]porta e logo en[E]traste;
+      En[E]tão Tu me levaste,
+      Por [B]Tua luz per[E]feita,
+      Que [E]sempre me deleita;
+      [B]Tua Palavra, que amor, [E]sim!
 
-      Tu me livraste, Salvador,
-      De miserável sorte,
-      Me guardarás por Teu amor,
-      Fiel até à morte;
-      Desejo que me exortes
-      Por Tua luz perfeita,
-      Que sempre me deleita;
-      Tua Palavra, meu Senhor!
+      Tu [E]me livraste, Salvador,
+      De mi[B]serável [E]sorte,
+      Me [E]guardarás por Teu amor,
+      [B]Fiel até à [E]morte;
+      De[E]sejo que me exortes
+      Por [B]Tua luz per[E]feita,
+      Que [E]sempre me deleita;
+      [B]Tua Palavra, meu Se[E]nhor!
 
-      Ó Salvador, e bom Jesus,
-      Meus pés na rocha fundas;
-      Pois Tua mão, a mim conduz,
-      As águas mui profundas,
-      Do trono oriundas,
-      A Tua luz perfeita,
-      Que sempre me deleita;
-      Tua Palavra, ó Jesus!
+      Ó [E]Salvador, e bom Jesus,
+      Meus [B]pés na rocha [E]fundas;
+      Pois [E]Tua mão, a mim conduz,
+      As [B]águas mui pro[E]fundas,
+      Do [E]trono oriundas,
+      A [B]Tua luz per[E]feita,
+      Que [E]sempre me deleita;
+      [B]Tua Palavra, ó Je[E]sus!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

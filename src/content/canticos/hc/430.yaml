@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 430
 titulo: Evangelho da Salvação
 versoes:
-  - chordpro: |-
+  - tom: Eb
+    chordpro: |-
       Ouves, como o Evangelho
       Nos dá vera salvação.
-      E transforma o homem velho
-      Numa nova criação?
-      Bem algum em mim não via,
-      Mas somente corrupção,
-      E cansado da porfia
-      Em Jesus achei perdão.
+      [Eb]E transforma o homem velho
+      [Bb]Numa nova cria[Eb]ção?
+      Bem al[Ab]gum em mim não [Eb]via,
+      Mas so[Bb]mente corrup[Eb]ção,
+      E can[Ab]sado da por[Eb]fia
+      Em Je[Eb]sus a[Bb]chei per[Eb]dão.
 
-      Como a pomba que cansada
-      Foi na arca repousar,
-      A minh’alma fatigada
-      Em Jesus vai descansar;
-      Mas o corvo foi s’embora,
-      Sobre os mortos foi pousar,
-      Isto fazes tu agora?
-      Quererás ao mal voltar?
+      [Eb]Como a pomba que cansada
+      [Bb]Foi na arca repou[Eb]sar,
+      [Eb]A minh’alma fatigada
+      [Bb]Em Jesus vai descan[Eb]sar;
+      Mas o [Ab]corvo foi s’em[Eb]bora,
+      Sobre os [Bb]mortos foi pou[Eb]sar,
+      Isto [Ab]fazes tu a[Eb]gora?
+      Quere[Eb]rás ao [Bb]mal vol[Eb]tar?
 
       É Jesus a minha arca
       Onde posso repousar,
-      E dali, do mal as marcas,
-      Nem eu posso avistar!
-      Oh! Quão doce a chamada
-      Que a mim me fez Jesus!
-      “Vem, ó alma tão cansada,
-      Vem das trevas para luz’.
+      [Eb]E dali, do mal as marcas,
+      [Bb]Nem eu posso avis[Eb]tar!
+      Oh! Quão [Ab]doce a cha[Eb]mada
+      Que a [Bb]mim me fez Je[Eb]sus!
+      “Vem, [Ab]ó alma tão can[Eb]sada,
+      Vem das [Eb]trevas [Bb]para [Eb]luz’.
 
-      Pecador que estás ouvindo
-      A mensagem do Senhor,
-      Tu na arca és bem-vindo,
-      No refúgio de amor,
-      Pois as águas do pecado
-      Breve te alcançarão,
-      Pela morte despertado,
-      Baterás na porta em vão!
+      [Eb]Pecador que estás ouvindo
+      [Bb]A mensagem do Se[Eb]nhor,
+      [Eb]Tu na arca és bem-vindo,
+      [Bb]No refúgio de a[Eb]mor,
+      Pois [Ab]as águas do pe[Eb]cado
+      Bre[Bb]ve te alcança[Eb]rão,
+      Pela [Ab]morte desper[Eb]tado,
+      Bate[Eb]rás na [Bb]porta em [Eb]vão!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

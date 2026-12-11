@@ -1,22 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 334
 titulo: Alívio
 versoes:
-  - chordpro: |-
-      Vem, alma cansada, tomada de dor,
-      Entrega os cuidados na mão do Senhor;
-      A Cristo confia teu grande pesar,
-      Pois nele descanso tu podes achar.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Vem, [Bb/D]alma can[Eb]sa - [Bb]da, [F7]tomada de [Bb]dor,
+      [Bb]En - [Bb/D]trega os cui[Eb]da - [Bb]dos [C7]na mão do Se[F]nhor;
+      [F]A Cristo con[F/Eb]fia [Bb/D]teu [F7/C]grande pe[Bb]sar,
+      [D7]Pois nele des[Gm]can - [Eb]so [Bb]tu [F7]podes a[Bb]char.
 
-      As mágoas, desgostos, revela ao Senhor,
-      Não, oh, não receies vir tudo lhe expor;
-      Do mal que te oprime te pode curar;
-      Jesus tem desejo de te confortar.
+      [Bb]As [Bb/D]mágoas, des[Eb]go - [Bb]tos, [F7]revela ao Se[Bb]nhor;
+      [Bb]Não, [Bb/D]oh! não re[Eb]cei - [Bb]es [C7]vir tudo lhe ex[F]por;
+      [F]Do mal que te o[F/Eb]prime [Bb/D]te [F7/C]pode cu[Bb]rar;
+      [D7]Jesus tem de[Gm]se - [Eb]jo [Bb]de [F7]te confor[Bb]tar.
 
-      Se tu provaste tal consolação,
-      Vai, leva a mensagem de paz e perdão
-      Às almas aflitas, opressas de dor;
-      Vai, traze os contritos aos pés do Senhor.
+      [Bb]Se [Bb/D]tu já pro[Eb]vas - [Bb]te [F7]tal consola[Bb]ção,
+      [Bb]Vai, [Bb/D]leva a men[Eb]sa - [Bb]gem [C7]de paz e per[F]dão
+      [F]Às almas a[F/Eb]flitas, [Bb/D]o - [F7/C]pressas de [Bb]dor;
+      [D7]Vai, traze os con[Gm]tri - [Eb]tos [Bb]aos [F7]pés do Se[Bb]nhor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

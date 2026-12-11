@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 531
 titulo: Nome Precioso
 versoes:
-  - chordpro: |-
-      Leva tu contigo o nome
-      De Jesus, o Salvador!
-      Este nome dá conforto
-      Hoje, sempre e onde for.
+  - tom: Ab
+    chordpro: |-
+      [Ab]Leva tu contigo o nome
+      [Db]De Jesus, o Salva[Ab]dor!
+      [Eb]Este nome dá con[Ab]forto
+      [Eb]Hoje, sempre e onde [Ab]for.
 
       {soc: Coro}
-      Nome bom! - doce à fé
-      - A esperança do porvir!
-      Nome bom! - doce à fé
-      - A esperança do porvir!
+      Nome [Db]bom! - doce à [Ab]fé
+      - A espe[Ab]rança do por[Eb]vir!
+      Nome [Ab]bom! - doce à [Db]fé
+      - A espe[Ab/Eb]rança [Eb]do por[Ab]vir!
       {eoc}
 
-      Este nome leva sempre
-      Para bem te defender:
-      Ele é a arma ao teu alcance,
-      Quando o mal te aparecer.
+      [Ab]Este nome leva sempre
+      [Db]Para bem te defen[Ab]der:
+      [Eb]Ele é a arma ao teu al[Ab]cance,
+      [Eb]Quando o mal te apare[Ab]cer.
 
       {soc: Coro}
-      Nome bom! - doce à fé
-      - A esperança do porvir!
-      Nome bom! - doce à fé
-      - A esperança do porvir!
+      Nome [Db]bom! - doce à [Ab]fé
+      - A espe[Ab]rança do por[Eb]vir!
+      Nome [Ab]bom! - doce à [Db]fé
+      - A espe[Ab/Eb]rança [Eb]do por[Ab]vir!
       {eoc}
 
-      Oh! que nome precioso!
-      Gozo traz ao coração!
-      Sendo por Jesus aceito,
-      Tu terás o seu perdão.
+      [Ab]Oh! que nome precioso!
+      [Db]Gozo traz ao cora[Ab]ção!
+      [Eb]Sendo por Jesus a[Ab]ceito,
+      [Eb]Tu terás o seu per[Ab]dão.
 
       {soc: Coro}
-      Nome bom! - doce à fé
-      - A esperança do porvir!
-      Nome bom! - doce à fé
-      - A esperança do porvir!
+      Nome [Db]bom! - doce à [Ab]fé
+      - A espe[Ab]rança do por[Eb]vir!
+      Nome [Ab]bom! - doce à [Db]fé
+      - A espe[Ab/Eb]rança [Eb]do por[Ab]vir!
       {eoc}
 
-      Santo nome! adorável!
-      Tem Jesus, o amado teu:
-      - "Rei dos reis”, "Senhor eterno”
-      Tu o aclamarás no Céu.
+      [Ab]Santo nome! adorável!
+      [Db]Tem Jesus, o amado [Ab]teu:
+      - "[Eb]Rei dos reis”, "Senhor e[Ab]terno”
+      [Eb]Tu o aclamarás no [Ab]Céu.
 
       {soc: Coro}
-      Nome bom! - doce à fé
-      - A esperança do porvir!
-      Nome bom! - doce à fé
-      - A esperança do porvir!
+      Nome [Db]bom! - doce à [Ab]fé
+      - A espe[Ab]rança do por[Eb]vir!
+      Nome [Ab]bom! - doce à [Db]fé
+      - A espe[Ab/Eb]rança [Eb]do por[Ab]vir!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

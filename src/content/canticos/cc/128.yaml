@@ -1,28 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 128
 titulo: A Redenção
 versoes:
-  - chordpro: |-
-      Eterno Deus, queremos nós
-      Louvores a Jesus cantar;
-      O seu amor, a sua cruz,
-      Ajuda-nos a celebrar.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Eterno Deus, queremos [F7]nós
+      Louvores a Jesus can[Bb]tar;
+      O seu amor, a sua [F7]cruz,
+      Ajuda-[C7]nos a cele[F7]brar.
 
-      {c: Coro}
-      A graça vinda do alto céu,
-      Que o Salvador nos concedeu,
-      Descanso traz ao coração,
-      Vigor e paz e salvação.
+      {soc: Coro}
+      A graça [Bb]vinda do [Eb]alto [Bb]céu
+      Que o [Bb/D]Salva[Eb]dor nos [C7]conce[F7]deu,
+      [F/Eb]Descan[Bb/D]so traz [G7]ao cora[Cm]ção,
+      [Eb°]Vi[Bb/D]gor e [F7/C]paz e [Bb]salvação.
+      {eoc}
 
-      Da vida és o Criador,
-      De Ti provém inspiração;
-      Abrasa-nos com mais ardor
-      Pra divulgar a redenção.
+      [Bb]Da vida és o Cria[F7]dor,
+      De ti provém inspira[Bb]ção;
+      Abrasa-nos com mais ar[F7]dor
+      Pra divul[C7]gar a reden[F7]ção.
 
-      De Cristo a causa defender,
-      O reino seu anunciar,
-      A fama dEle promover-
-      Eis nossa glória singular!
+      [Bb]De Cristo a causa defen[F7]der,
+      O reino seu anunci[Bb]ar,
+      A fama dele promo[F7]ver
+      Eis nossa [C7]glória singu[F7]lar!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

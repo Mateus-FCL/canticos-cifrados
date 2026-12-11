@@ -1,33 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 110
 titulo: Quando Cristo Vier
 versoes:
-  - chordpro: |-
-      Quando Cristo os crentes vier buscar,
-      Todo vale escuro há de se aclarar,
-      Quando Cristo os crentes vier buscar,
-      Pra gozar no eterno lar.
+  - tom: F
+    chordpro: |-
+      [F]Quando Cristo os crentes vi[Bb]er bus[F]car,
+      Todo [F]vale es[Bb]curo há de se [F]a - [G7]cla - [C7]rar,
+      Quando [F]Cristo os crentes vi[Bb]er bus[F]car,
+      [C7]Pra go[F]zar no e[C7]terno [F]lar.
 
-      {c: Coro}
-      Quando nos vier buscar,
-      Quando Cristo regressar,
-      Todo vale escuro há de se aclarar;
-      Pra gozar nos vem buscar.
+      {soc: Coro}
+      Quando [F]nos [Bb]vier [C7] [F]bus[C7]car, [F]
+      Quando [F]Cris[C]to [G7]regres[C]sar, [Bb/D] [C/E]
+      Todo [F]vale es[F/A]curo há de se a[Bb]cla[F]rar,
+      [C7]Pra go[F]zar nos [C7]vem bus[C]car.
+      {eoc}
 
-      Quando Cristo os crentes vier buscar,
-      Todas as tristezas hão de acabar,
-      Quando Cristo os crentes vier buscar,
-      Pra gozar no eterno lar.
+      [F]Quando Cristo os crentes vi[Bb]er bus[F]car,
+      Todas [F]as tris[Bb]tezas hão de [F]a - [G7]ca - [C7]bar,
+      Quando [F]Cristo os crentes vi[Bb]er bus[F]car,
+      [C7]Pra go[F]zar no e[C7]terno [F]lar.
 
-      Quando Cristo os crentes vier buscar,
-      Todo o seu receio se extinguirá,
-      Pois a morte não mais existirá,
-      Quando nos vier buscar.
+      [F]Quando Cristo os crentes vi[Bb]er bus[F]car,
+      Todo o [F]seu re[Bb]ceio se ex[F]tingui[G7] - [C7]rá;
+      Pois a [F]morte não mais e[Bb]xisti[F]rá,
+      [C7]Quando [F]nos vi[C7]er bus[F]car.
 
-      Quando Cristo os crentes vier buscar,
-      Um bem-vindo alegre há de ressoar;
-      Ele nunca mais nos irá deixar,
-      Quando nos vier buscar.
+      [F]Quando Cristo os crentes vi[Bb]er bus[F]car,
+      Um bem-[F]vindo a[Bb]legre há de [F]res - [G7]so - [C7]ar;
+      Ele [F]nunca mais nos i[Bb]rá dei[F]xar
+      [C7]Quando [F]nos vi[C7]er bus[F]car.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

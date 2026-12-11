@@ -1,32 +1,37 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 307
 titulo: Reconhecimento
 versoes:
-  - chordpro: |-
-      Não sou meu! Por Cristo salvo,
-      Que por mim morreu na cruz,
-      Eu confesso alegremente
-      Que pertenço ao bom Jesus.
+  - tom: G
+    chordpro: |-
+      [G]Não sou meu! Por [E7]Cristo [Am]salvo,
+      [Cm6]Que por [D7/4]mim mor[D7]reu na [G]cruz,
+      Eu con[Bm]fesso a[E7/9-]legre[Am7]mente
+      Que per[C/D]tenço ao [D7]bom Je[G]sus.
 
-      Não sou meu! Por Cristo salvo,
-      Pois seu sangue derramou
-      E da pena do pecado
-      A minha alma resgatou.
+      {soc: Coro}
+      Não sou [D/C]meu,
+      Oh! não sou [G/B]meu!
+      Bom Je[A7]sus, sou todo [D]teu! [C/E] [D/F#]
+      Hoje [G]mesmo e [F/G]pa - [G7]ra [C]sempre,
+      [C/D]Bom Je[G]sus, sou [D]todo [G]teu!
+      {eoc}
 
-      Não sou meu! A ti confio
-      Tudo quanto chamo meu;
-      Tudo em tuas mãos entrego,
-      Pois, Senhor, sou todo teu.
+      [G]Não sou meu, por [E7]Cristo [Am]salvo!
+      [Cm6]Pois, seu [D7/4]sangue [D7]derra[G]mou
+      E da [Bm]pena [E7/9-]do pe[Am7]cado
+      A mi[C/D]nha alma [D7]resga[G]tou.
 
-      Não sou meu! Oh, santifica
-      Tudo quanto sou, Senhor;
-      Da vaidade e da soberba
-      Livra-me, meu Salvador
+      [G]Não sou meu! A [E7]Ti con[Am]fio
+      [Cm6]Tudo [D7/4]quanto [D7]chamo [G]meu;
+      Tudo em [Bm]tuas [E7/9-]mãos en[Am7]trego,
+      Pois, Se[C/D]nhor, sou [D7]todo [G]teu
 
-      Não sou meu, oh, não sou meu!
-      Bom Jesus, sou todo teu!
-      Hoje mesmo e para sempre,
-      Bom Jesus, sou todo teu!
+      [G]Não sou meu! Oh! [E7]santi[Am]fica
+      [Cm6]Tudo [D7/4]quanto [D7]sou, Se[G]nhor;
+      Da vai[Bm]dade e [E7/9-]da so[Am7]berba
+      Livra-[C/D]me, meu [D7]Salva[G]dor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

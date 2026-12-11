@@ -1,31 +1,33 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 601
 titulo: A Seara está Madura
 versoes:
-  - chordpro: |-
-      A seara está madura;
-      Há trabalho pra fazer.
-      Ouve a voz de Deus chamando
-      Para à ceifa te trazer!
+  - tom: Eb
+    chordpro: |-
+      A [Eb]seara está madura;
+      Há tra[Eb]balho pra fa[Bb]zer.
+      Ouve a [Eb]voz de Deus chamando
+      Para à [Bb]ceifa te tra[Eb]zer!
 
       {soc: Coro}
-      Do teu labor o fruto aumenta,
-      Quando vives sempre a orar.
-      Terás Justa recompensa,
-      Se tu fores trabalhar.
+      Do teu la[Eb]bor o fruto aumenta,
+      Quando [Eb]vives sempre a o[Bb]rar.
+      Terás [Eb]Justa recompensa,
+      Se tu [Bb]fores traba[Eb]lhar.
       {eoc}
 
-      Bem-aventurado o servo
-      Que viveu a trabalhar.
-      Ao fiel o Pai declara:
-      "No meu gozo vais entrar."
+      Bem-a[Eb]venturado o servo
+      Que vi[Eb]veu a traba[Bb]lhar.
+      Ao [Eb]fiel o Pai declara:
+      "No meu [Bb]gozo vais en[Eb]trar."
 
       {soc: Coro}
-      Do teu labor o fruto aumenta,
-      Quando vives sempre a orar.
-      Terás Justa recompensa,
-      Se tu fores trabalhar.
+      Do teu la[Eb]bor o fruto aumenta,
+      Quando [Eb]vives sempre a o[Bb]rar.
+      Terás [Eb]Justa recompensa,
+      Se tu [Bb]fores traba[Eb]lhar.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

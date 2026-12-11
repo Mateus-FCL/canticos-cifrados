@@ -1,26 +1,26 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 411
 titulo: Que Alegria Neste Dia
 versoes:
-  - chordpro: |-
-      Que alegria neste dia nós estamos a gozar;
-      Neste ensejo bom desejo, temos: só a Deus louvar!
+  - tom: B
+    chordpro: |-
+      1. Quea [B][F7][B]le gri a nes te di a Nós es ta mos
+      [B/F][F][B]a go zar! Nes teen se jo bom de se jo
+      te mos: só a Deus lou [Cm][B/F][F7][B][B]var. Oh, can te mos, pois, com a le gri a
+      Nes [F][F7][B][E][F7][B][E][B/F][F7][B]te gran dee mui fes ti vo di a! Vê, Vê o que nos fez o Rei dos reis!
 
-      {c: Coro}
-      Oh cantemos pois com alegria! Neste grande e mui festivo dia!
-      Vê, vê o que nos fez o Rei dos reis!
+      2. Quea [B][F7][B]le gri a nes te di a En che nos o
+      [B/F][F][B]co ra ção! I ni mi gos e pe ri gos
+      Já ven [Cm][B/F][F7][B][B]ceu o Ca pi tão.
 
-      Que alegria neste dia enche nos o coração;
-      Inimigos e perigos, já venceu o Capitão!
+      3. Quea [B][F7][B]le gri a nes te di a Têm os cren tes
+      [B/F][F][B]em Je sus; Re u ni dos os re mi dos,
+      Fa zem tu [Cm][B/F][F7][B][B]doem su a luz!
 
-      Que alegria neste dia tem os crentes em Jesus;
-      Reunidos os remidos, fazem tudo em sua Luz!
-
-      Deus glorioso Deus bondoso, abençoa nos aqui;
-      Que esta igreja sempre seja, consagrada só a Ti!
-
-      Melodia Anônima
-      Henrique Rodolfo Penno
+      4. Deus glo [B][F7][B]rio so, Deus bon do so, A ben ço a
+      [B/F][F][B]nos a qui; Quees tai gre ja sem pre se ja
+      Con sa gra [Cm][B/F][F7][B][B]da só a ti!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

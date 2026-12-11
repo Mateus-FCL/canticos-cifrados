@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 159
 titulo: Minha Oração
@@ -6,25 +6,27 @@ pessoas:
   - William H.Doane (1832-1915)
   - James Theodore Houston (1847-1929)
 versoes:
-  - chordpro: |-
-      Dirijo a Ti Jesus, minha oração!
-      A Ti que tudo vês, no coração.
-      Eu venho Te adorar, Tua graça suplicar
-      Ó vem me abençoar, vem já meu Deus
+  - tom: A
+    chordpro: |-
+      [A]Di[E]rijo [D]a [A]ti, Jesus, [F#m]minha [E7]o - [B7]ra - [E7]ção,
+      [A]A [E]ti que [D]tudo [A]vês [D]no [Bm]co - [E7]ra - [A]ção.
+      [A]Eu [D]venho te a[E7]dorar, [F#m]tua graça su[C#7]plicar;
+      [D]Ó [E7]vem me a[D]ben[A]çoar, [E7]vem já, meu [A]Deus!
 
-      Dirijo a Ti Jesus, minha oração!
-      Do mal que pratiquei, a confissão.
-      Sê Tu ó meu Senhor, propício ao pecador
-      Concede em Teu amor, pleno perdão
+      [A]Di[E]rijo [D]a [A]ti, Jesus, [F#m]minha [E7]o - [B7]ra - [E7]ção,
+      [A]Do [E]mal [D]que [A]pratiquei, [D]a [Bm]con - [E7]fis - [A]são.
+      [A]Sê [D]tu, ó [E7]meu Senhor, [F#m]propício ao peca[C#7]dor,
+      [D]Con-[E7]cede em [D]teu a[A]mor [E7]pleno per[A]dão!
 
-      Dirijo a Ti Jesus, minha oração!
-      A Ti que amparo és, em aflição.
-      Ó vem me consolar, minha alma confortar
-      Prá nunca me afastar, de Ti Senhor
+      [A]Di[E]rijo [D]a [A]ti, Jesus, [F#m]minha [E7]o - [B7]ra - [E7]ção,
+      [A]A [E]ti que [D]amparo [A]és [D]em [Bm]a - [E7]fli - [A]ção.
+      [A]Ó [D]vem me con[E7]solar, [F#m]minha alma con[C#7]fortar,
+      [D]Pra [E7]nunca me a[D]fastar [A]de ti, [E7]Se[A]nhor!
 
-      Escuta meu Jesus, esta oração!
-      Que humilde faço a Ti, com gratidão.
-      Tu és meu Mediador, meu Rei e Salvador
-      Possa eu em Teu amor, sempre viver!
+      [A]Es-[E]cu-[D]ta, [A]meu Jesus, [F#m]esta [E7]o - [B7]ra - [E7]ção,
+      [A]Que [E]humilde [D]faço a [A]ti [D]com [Bm]gra - [E7]ti - [A]dão.
+      [A]Tu [D]és meu [E7]Mediador, [F#m]meu Rei e Sal[C#7]vador;
+      [D]Pos-[E7]sa eu em [D]teu a[A]mor [E7]sempre vi[A]ver!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

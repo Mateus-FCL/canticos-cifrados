@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 250
 titulo: Noiva de Jesus, Apronta-te
 versoes:
-  - chordpro: |-
-      A Cristo unida está a minh'alma,
-      Pois nEle eu tenho meu vero sustento;
-      Me enche de gozo do céu, e de calma;
-      Também me ensina os seus mandamentos.
+  - tom: G
+    chordpro: |-
+      A Cristo u[G]nida está a mi[D]nh'alma,
+      Pois nEle eu [D]tenho meu vero sus[G]tento;
+      Me enche de [E]gozo do céu, e de [Am]cal[C]ma;
+      Também me en[D]sina os seus mandamen[G]tos.
 
       {soc: Coro}
-      Ó Noiva de Jesus, apronta-te para ir
-      Para o eterno e santo reinado;
-      Que divinal amor irás lá, então, fruir
-      Com Jesus Cristo, o teu amado!
+      Ó [C]Noiva de Jesus, a[G]pronta-te para ir
+      Para o e[D]terno e santo rei[G]nado;
+      Que di[C]vinal amor i[G]rás lá, então, fruir
+      Com Jesus [D]Cristo, o teu ama[G]do!
       {eoc}
 
-      Na santa Igreja, com sangue remida,
-      Já é manifesta em mim Sua glória,
-      Que por Sua graça me foi concedida,
-      Na qual abrigado, terei a vitória.
+      Na santa I[G]greja, com sangue re[D]mida,
+      Já é mani[D]festa em mim Sua [G]glória,
+      Que por Sua [E]graça me foi concedi[Am][C]da,
+      Na qual abriga[D]do, terei a vitó[G]ria.
 
       {soc: Coro}
-      Ó Noiva de Jesus, apronta-te para ir
-      Para o eterno e santo reinado;
-      Que divinal amor irás lá, então, fruir
-      Com Jesus Cristo, o teu amado!
+      Ó [C]Noiva de Jesus, a[G]pronta-te para ir
+      Para o e[D]terno e santo rei[G]nado;
+      Que di[C]vinal amor i[G]rás lá, então, fruir
+      Com Jesus [D]Cristo, o teu ama[G]do!
       {eoc}
 
-      Assim eu desejo a Cristo unido,
-      Seguir o caminho pra bela cidade,
-      Pois nEle, dos males, sou bem protegido,
-      Também rodeado de Vera bondade.
+      Assim eu de[G]sejo a Cristo u[D]nido,
+      Seguir o ca[D]minho pra bela ci[G]dade,
+      Pois nEle, dos [E]males, sou bem protegi[Am][C]do,
+      Também ro[D]deado de Vera bonda[G]de.
 
       {soc: Coro}
-      Ó Noiva de Jesus, apronta-te para ir
-      Para o eterno e santo reinado;
-      Que divinal amor irás lá, então, fruir
-      Com Jesus Cristo, o teu amado!
+      Ó [C]Noiva de Jesus, a[G]pronta-te para ir
+      Para o e[D]terno e santo rei[G]nado;
+      Que di[C]vinal amor i[G]rás lá, então, fruir
+      Com Jesus [D]Cristo, o teu ama[G]do!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

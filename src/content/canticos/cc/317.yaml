@@ -1,27 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 317
 titulo: Abrigo
 versoes:
-  - chordpro: |-
-      Refúgio Cristo sempre dá,
-      Refúgio, sim, de todo mal;
-      Quem nele crer escapará
-      De tudo quanto é infernal.
+  - tom: F
+    chordpro: |-
+      [F]Refúgio Cris[C7]to [F]sempre [C7]d[F]á,
+      [F/A]Refúgio, sim, de [C7/G]todo [F]o [C7]mal;
+      Quem [F]ne - [C7]le [F]crer es[C7]capa - [F]rá,
+      De [F/A]tudo quanto é in[C7/G]fer[F]nal.
 
-      Sim, Cristo é nosso abrigo no temporal,
-      No temporal, no temporal,
-      Sim, Cristo é nosso abrigo no temporal,
-      E guarda-nos de todo o mal.
+      {soc: Coro}
+      [F/A]Sim, [Bb]Cristo é nosso a[Bb/C]bri - [C/Bb]go no [F/A]tem - [C7/G]po - [F]ral,
+      No [C7]temporal, no tempo[F]ral!
+      [F/A]Sim, [Bb]Cristo é nosso a[Bb/C]bri - [C/Bb]go no [F/A]tem - [C7/G]po - [F]ral,
+      E [G7/9]guarda-nos de [C7]todo o [F]mal!
+      {eoc}
 
-      Embora ruja o temporal,
-      Eu sei que não me alcançará!
-      Seguro estou no vendaval;
-      Abrigo meu Jesus será.
+      Em[F]bora ruja [C7]o [F]tempo - [C7]r[F]al,
+      [F/A]Eu sei que não me al[C7/G]can-[F]ça - [C7]rá
+      Se[F]guro estou [C7]no [F]ven-[C7]da-[F]val;
+      A[F/A]brigo meu Je[C7/G]sus se[F]rá.
 
-      Enfim o mundo gozará
-      Bonança após a inquietação;
-      Pois só Jesus concederá
-      Sossego e paz ao coração.
+      En[F]fim o mundo [C7]go - [F]za - [C7]r[F]á,
+      Bo[F/A]nança após a in[C7/G]quie - [F]ta - [C7]ção;
+      Pois [F]só Jesus [C7]con - [F]ce - [C7]de - [F]rá,
+      Sos[F/A]sego e paz ao [C7/G]cora[F]ção.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 347
 titulo: Vem a Cristo
 versoes:
-  - chordpro: |-
-      Vem a Cristo, vem agora,
-      Vem assim como estás;
-      De Deus, sem demora,
-      O perdão obterás.
+  - tom: F
+    chordpro: |-
+      Vem a [F]Cristo, vem agora,
+      Vem as[F]sim como es[C]tás;
+      De [C]Deus, sem demo[F]ra,
+      O per[Bb]dão [C]obte[F]rás.
 
-      Crê e firma tua confiança
-      Na Sua morte por ti;
-      Pois gozo alcança,
-      Todo que faz assim.
+      Crê e [F]firma tua confiança
+      Na Sua [F]morte por [C]ti;
+      Pois [C]gozo al[F]cança,
+      Todo [Bb]que [C]faz as[F]sim.
 
-      Vem a Cristo, não temendo
-      Pensa no Seu amor;
-      Vem logo, mas crendo,
-      Pois te chama o Senhor.
+      Vem a [F]Cristo, não temendo
+      Pensa [F]no Seu a[C]mor;
+      Vem [C]logo, mas [F]crendo,
+      Pois te [Bb]cha[C]ma o Se[F]nhor.
 
-      Ele anela redimir-te,
-      Quer livrar-te do mal;
-      As portas abrir-te,
-      Do prazer divinal.
+      Ele a[F]nela redimir-te,
+      Quer li[F]vrar-te do [C]mal;
+      As [C]portas a[F]brir-te,
+      Do pra[Bb]zer [C]divi[F]nal.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

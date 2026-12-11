@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 141
 titulo: Guia-me Sempre, Meu Senhor
 versoes:
-  - chordpro: |-
-      Aonde guiar-me meu Senhor,
-      Eu seguirei, por Seu amor;
+  - tom: Eb
+    chordpro: |-
+      Aonde [Eb]guiar-me meu Senhor,
+      [Ab]Eu segui[Eb]rei, por [Bb]Seu amor;
       É Sua mão que me conduz,
-      Por mim ferida sobre a cruz.
+      Por mim fe[Eb]rida [Bb]sobre a [Eb]cruz.
 
       {soc: Coro}
-      Guia-me sempre, meu Senhor,
-      Guia meus passos, Salvador;
-      Tu me compraste sobre a cruz;
-      Rege-me em tudo, meu Jesus.
+      Guia-me [Ab]sempre, meu Se[Eb]nhor,
+      Guia meus [Ab]passos, [F]Salva[Bb]dor;
+      Tu me com[Eb]praste sobre a [Ab]cruz;
+      Rege-me em [Bb]tudo, meu Je[Eb]sus.
       {eoc}
 
-      Acho prazer em Te seguir;
-      Descanso e paz me faz sentir;
-      Doce é a mim o Teu querer,
-      Gozo me traz Te obedecer.
+      Acho pra[Eb]zer em Te seguir;
+      [Ab]Descanso e [Eb]paz me [Bb]faz sentir;
+      [Eb]Doce é a mim o Teu querer,
+      Gozo me [Eb]traz Te o[Bb]bede[Eb]cer.
 
       {soc: Coro}
-      Guia-me sempre, meu Senhor,
-      Guia meus passos, Salvador;
-      Tu me compraste sobre a cruz;
-      Rege-me em tudo, meu Jesus.
+      Guia-me [Ab]sempre, meu Se[Eb]nhor,
+      Guia meus [Ab]passos, [F]Salva[Bb]dor;
+      Tu me com[Eb]praste sobre a [Ab]cruz;
+      Rege-me em [Bb]tudo, meu Je[Eb]sus.
       {eoc}
 
-      Sigo sem medo o meu Senhor
-      Que me encheu do Seu amor;
-      Sentindo perto a Sua mão,
-      Posso cantar na escuridão.
+      Sigo sem [Eb]medo o meu Senhor
+      [Ab]Que me en[Eb]cheu do [Bb]Seu amor;
+      [Eb]Sentindo perto a Sua mão,
+      Posso can[Eb]tar na es[Bb]curi[Eb]dão.
 
       {soc: Coro}
-      Guia-me sempre, meu Senhor,
-      Guia meus passos, Salvador;
-      Tu me compraste sobre a cruz;
-      Rege-me em tudo, meu Jesus.
+      Guia-me [Ab]sempre, meu Se[Eb]nhor,
+      Guia meus [Ab]passos, [F]Salva[Bb]dor;
+      Tu me com[Eb]praste sobre a [Ab]cruz;
+      Rege-me em [Bb]tudo, meu Je[Eb]sus.
       {eoc}
 
-      Para Seu reino me conduz,
-      Pelo jardim e pela cruz;
-      Lá ficou morto o velho "eu",
-      Lá meu espírito reviveu.
+      Para Seu [Eb]reino me conduz,
+      [Ab]Pelo jar[Eb]dim e pela [Bb]cruz;
+      [Eb]Lá ficou morto o velho "eu",
+      Lá meu es[Eb]pírito [Bb]revi[Eb]veu.
 
       {soc: Coro}
-      Guia-me sempre, meu Senhor,
-      Guia meus passos, Salvador;
-      Tu me compraste sobre a cruz;
-      Rege-me em tudo, meu Jesus.
+      Guia-me [Ab]sempre, meu Se[Eb]nhor,
+      Guia meus [Ab]passos, [F]Salva[Bb]dor;
+      Tu me com[Eb]praste sobre a [Ab]cruz;
+      Rege-me em [Bb]tudo, meu Je[Eb]sus.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

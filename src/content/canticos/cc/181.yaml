@@ -1,12 +1,14 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 181
 titulo: Bênção
 versoes:
-  - chordpro: |-
-      A graça de nosso Senhor,
-      E o amor de Deus,
-      E a comunhão do Espírito Santo,
-      Conosco sejam. Amém! Amém!
+  - tom: D
+    chordpro: |-
+      [D]A graça de [Em]Cris - [A7]to Je[D]sus,
+      [A]E [E4]o a[E]mor [A]de [A/G]Deus,
+      E a comu[D/F#]nhão do Es[G]píri[Em]to San - [G]to
+      [A7]Com [D]to - [A7]dos [D]seja. [A]A-[D]mém! [A]A-[D]mém!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

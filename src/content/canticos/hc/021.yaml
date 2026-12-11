@@ -1,47 +1,49 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 21
 titulo: Gloriosa Aurora
 versoes:
-  - chordpro: |-
-      A gloriosa aurora vem,
-      Do dia em que lá em Belém
-      Nasceu de Deus, o Filho;
-      Que belo dia e de luz,
-      No qual p'ra nós desceu Jesus,
-      Do céu mostrando o trilho.
-      Quantos santos hoje lembram,
-      E relembram a história
-      De Jesus, o Rei da Glória!
+  - tom: D
+    chordpro: |-
+      A [D]glo[Bm]riosa au[G]rora [D]vem,
+      Do [G]dia em [D]que [E]lá em Be[A]lém
+      Nas[G]ceu de [Em]Deus, o [G]Fi[A][D]lho;
+      Que be[D]lo [Bm]dia [G]e de [D]luz,
+      No [G]qual p'ra [D]nós des[E]ceu Je[A]sus,
+      Do [G]céu mos[Em]trando o [G]tri[A][D]lho.
+      [A]Quan[D]tos [F#m]san[D]tos hoje [G]lem[A]bram,
+      [D]E re[G]lem[A]bram [D]a his[A]tó[D]ria
+      [Bm]De Je[G]sus, o [Em]Rei da [A]Gló[D]ria!
 
-      Nasceu Jesus lá em Belém,
-      Trazendo-nos o sumo bem
-      Do céu - a liberdade;
-      Nos concedeu perfeita paz,
-      Consolação que satisfaz
-      Por toda a eternidade!
-      Como fomos desgarrados,
-      Desviados e perdidos!
-      Hoje somos redimidos!
+      Nas[D]ceu Je[Bm]sus [G]lá em Be[D]lém,
+      Tra[G]zendo-[D]nos o [E]sumo [A]bem
+      Do [G]céu - [Em]a li[G]ber[A]da[D]de;
+      Nos [D]conce[Bm]deu per[G]feita [D]paz,
+      Con[G]sola[D]ção que [E]satis[A]faz
+      Por [G]toda a e[Em]ter[G]ni[A]da[D]de!
+      [A]Co[D]mo [F#m]fo[D]mos desgar[G]ra[A]dos,
+      [D]Des[G]via[A]dos [D]e per[A]di[D]dos!
+      [Bm]Hoje [G]somos [Em]redi[A]mi[D]dos!
 
-      Conosco Cristo habitará
-      Com Seu poder nos velará,
-      Nos dando livramento;
-      E sempre há de nos guiar
-      Pois Sua graça vai nos dar
-      Em todo o sofrimento,
-      Scuta: Luta sempre forte.
-      Té a morte, pois ajuda
-      Tens em Cristo, que não muda!
+      Co[D]nosco [Bm]Cristo ha[G]bita[D]rá
+      Com [G]Seu po[D]der nos [E]vela[A]rá,
+      Nos [G]dando [Em]livra[G][A]men[D]to;
+      E [D]sempre [Bm]há de [G]nos [D]guiar
+      Pois [G]Sua [D]graça [E]vai nos [A]dar
+      Em [G]todo o [Em]sofri[G][A]men[D]to,
+      S[A]cu[D]ta: Lu[D]ta sempre [G]for[A]te.
+      [D]Té a [G]mor[A]te, [D]pois a[A]ju[D]da
+      [Bm]Tens em [G]Cris[Em]to, que não [A]mu[D]da!
 
-      Jesus desceu p'ra nos salvar,
-      O sol da graça vem brilhar,
-      Alegres jubilemos;
-      Jesus, ó nosso bom Pastor,
-      Vem nos guiar com Teu amor;
-      Ali nós pertencemos;
-      Almas salvas, perdoadas,
-      Libertadas hoje oram,
-      Reverentes Te adoram!
+      Je[D]sus des[Bm]ceu p'ra [G]nos sal[D]var,
+      O [G]sol da [D]graça [E]vem bri[A]lhar,
+      A[G]le[Em]gres ju[G]bi[A]le[D]mos;
+      Je[D]sus, [Bm]ó nosso [G]bom Pas[D]tor,
+      Vem [G]nos [D]guiar com [E]Teu a[A]mor;
+      A[G]li nós [Em]per[G]ten[A]ce[D]mos;
+      [A]Al[D]mas [F#m]sal[D]vas, per[G]doa[A]das,
+      [D]Liber[G]ta[A]das [D]hoje [A]o[D]ram,
+      [Bm]Reve[G]ren[Em]tes Te a[A]do[D]ram!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 241
 titulo: Palavra Abençoada
@@ -6,45 +6,41 @@ pessoas:
   - James McGranahan (1840-1907)
   - Sra. James G.Johnson
 versoes:
-  - chordpro: |-
-      Palavra abençoada, convite que contém
-      Promessa e cumprimento, com infinito bem.
-      Eis cheio de ternura, Jesus vos chama a Si
-      Escravos do pecado, e diz-vos:"vinde a Mim".
+  - tom: D
+    chordpro: |-
+      [D]Palavra a[D/F#]bençoa[G]da, convite [A7]que con[D]tém
+      Pro[D/F#]messa e [G]cumpri[A7]mento com in[D]finito bem.
+      Eis, [F#]cheio [Bm]de ter[F#]nura, Je[Bm]sus vos [E7]chama a [A]Si,
+      Es[D]cra[D/F#]vos do [G]pecado,
+      E [A7]diz-vos: “Vinde a [D]Mim.”
 
-      Vinde, vinde a Mim! Vinde, vinde a Mim!
-      Tristes, carregados, vinde, vinde a Mim!"
-      Vinde, vinde a Mim! Vinde, vinde a Mim!
-      Fracos e cansados, vinde, vinde a Mim!
+      {soc: Coro}
+      [D]Vinde, vinde a Mim!
+      [E7]Vinde, vinde a Mim! [E/G#]
+      [A/G]Tristes, carre[D/F#]ga - [G]dos, [A7]vinde, vinde a [D]Mim!
+      [D]Vinde, vinde a Mim!
+      [E7]Vinde, vinde a Mim! [E/G#]
+      [A/G]Fracos e can[D/F#]sa - [G]dos, [A7]vinde, vinde a [D]Mim!
+      {eoc}
 
-      Porque viver tão longe dos braços de Jesus?
-      Porque vagar nas trevas, podendo andar na Luz?.
-      Da vida sem proveito da culpa e da aflição,
-      Corramos para a senda, daa eterna Salvação.
+      Por [D]que vi[D/F#]ver tão [G]longe dos [A7]braços de Je[D]sus?
+      Por que va[D/F#]gar nas [G]trevas,
+      Po[A7]dendo andar na [D]luz?
+      Da [F#]vida [Bm]sem pro[F#]veito, da [Bm]culpa e [E7]da afli[A]ção,
+      Cor[D]ramos [D/F#]pa - ra a
+      [G]Senda da e[A7]terna salva[D]ção.
 
-      Vinde, vinde a Mim! Vinde, vinde a Mim!
-      Tristes, carregados, vinde, vinde a Mim!"
-      Vinde, vinde a Mim! Vinde, vinde a Mim!
-      Fracos e cansados, vinde, vinde a Mim!
+      [D]Em tempo de a[D/F#]margura, [G]de desa[A7]lento e [D]dor,
+      Ou quando [D/F#]nos per[G]segue do[A7]loso tenta[D]dor,
+      Je[F#]sus, com [Bm]voz ma[F#]viosa, nos [Bm]dá a[E7]brigo em [A]Si,
+      E dissi[D]pan - [D/F#]do o [G]medo,
+      Se[A7]greda: “Vinde a [D]Mim!”
 
-      Em tempo de amargura, de desalento e dor,
-      Ou quando nos persegue doloso tentador.
-      Jesus com voz maviosa, nos dá abrigo em Si
-      E dissipando o medo, segreda:"vinde a Mim".
-
-      Vinde, vinde a Mim! Vinde, vinde a Mim!
-      Tristes, carregados, vinde, vinde a Mim!"
-      Vinde, vinde a Mim! Vinde, vinde a Mim!
-      Fracos e cansados, vinde, vinde a Mim!
-
-      Em tudo e para sempre, ouçamos ao Senhor,
-      Achando doce alívio no Seu profundo amor.
-      Assim conheceremos o gôzo que produz
-      No coração submisso, o "vinde" de Jesus.
-
-      Vinde, vinde a Mim! Vinde, vinde a Mim!
-      Tristes, carregados, vinde, vinde a Mim!"
-      Vinde, vinde a Mim! Vinde, vinde a Mim!
-      Fracos e cansados, vinde, vinde a Mim!
+      Em [D]tudo e [D/F#]para [G]sempre ou[A7]çamos ao Se[D]nhor,
+      A[D/F#]chando [G]doce a[A7]lívio no seu pro[D]fundo amor.
+      As[F#]sim co[Bm]nhece[F#]remos o [Bm]gozo [E7]que pro[A]duz
+      No cora[D]ção [D/F#] sub[G]misso,
+      O “[A7]vinde” de Je[D]sus.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

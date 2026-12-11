@@ -1,36 +1,40 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 195
 titulo: Vida por um Olhar
 versoes:
-  - chordpro: |-
-      Terás vida em olhar pra Jesus, Salvador;
-      Ele diz: Vida eterna eu te dou;
-      Pois, então, pecador, considera esse amor;
-      Vê Jesus que na cruz expirou.
+  - tom: G
+    chordpro: |-
+      [G]Terás vida em ol[G/B]har [C]pra Je[Bm7]sus, [C/D]Salva[G]dor;
+      [G]Ele [D/F#]diz: [Em]Vida e[A7]terna [Am7]eu te [D7]dou;
+      [G]Pois en[G/B]tão, peca[C]dor, [Bm7]consi[C/D]dera esse a[G]mor,
+      [G/B]Vê Je[Em]sus que na [Am7]cruz [D7]expi[G]rou.
 
-      Vê, vê, viverás!
-      Terás, vida em olhar pra Jesus, Salvador;
-      Ele diz: Vida em mim acharás!
+      {soc: Coro}
+      [D]Vê, [D/C]vê, [G/B]vi - [Em]ve - [A7]rás! [A/G] [D/F#] [C/E] [D]
+      Te[G]rás vida em ol[G/B]har [C]pra Je[Bm7]sus, [C/D]Salva[G]dor;
+      [G/B]Ele [Em]diz: Vida em [Am7]mim [D7]acha[C/G]rás! [G]
+      {eoc}
 
-      Terás vida em olhar pra Jesus, Salvador;
-      Sangue seu derramado ele tem;
-      Paga está nossa falta; não haja temor;
-      Por olhar, pecador, vida vem.
+      [G]Terás vida em ol[G/B]har [C]pra Je[Bm7]sus, [C/D]Salva[G]dor;
+      San[G]gue [D/F#]seu der[Em]ra-[A7]mado [Am7]ele [D7]tem;
+      [G]Paga es[G/B]tá nossa [C]fal - [Bm7]ta; não [C/D]ha - ja te[G]mor;
+      [G/B]Por o[Em]lhar, [Am7]peca[D7]dor, vida [G]vem.
 
-      Terás vida em olhar pra Jesus, Salvador;
-      Não há choro, remorso, nem dor
-      Que consiga remir a qualquer pecador;
-      Só o sangue do bom Redentor.
+      [G]Terás vida em ol[G/B]har [C]pra Je[Bm7]sus, [C/D]Salva[G]dor;
+      [G]Não há [D/F#]cho - [Em]ro, re[A7]mor - [Am7]so, nem [D7]dor
+      [G]Que con[G/B]siga re[C]mir a qual[Bm7]quer [C/D]peca[G]dor;
+      [G/B]Só o [Em]san - gue do [Am7]bom [D7]Reden[G]tor.
 
-      Terás vida em olhar pra Jesus, Salvador;
-      Ele tudo por ti já sofreu.
-      Deus estende o convite ao maior transgressor;
-      Vê Jesus, que por ti padeceu!
+      [G]Terás vida em ol[G/B]har [C]pra Je[Bm7]sus, [C/D]Salva[G]dor;
+      [G]Ele [D/F#]tu - [Em]do por [A7]ti [Am7]já so[D7]freu.
+      [G]Deus es[G/B]tende o con[C]vite ao mai[Bm7]or [C/D]transgres[G]sor;
+      [G/B]Vê Je[Em]sus que por [Am7]ti [D7]pade[G]ceu!
 
-      Terás vida em olhar pra Jesus, Salvador;
-      Ele diz: Vida eterna eu te dou.
-      Nunca perecerás, crendo em Cristo, o Senhor;
-      Segurança em Jesus gozarás.
+      [G]Terás vida em ol[G/B]har [C]pra Je[Bm7]sus, [C/D]Salva[G]dor;
+      [G]Ele [D/F#]diz: [Em]Vida e[A7]terna [Am7]eu te [D7]dou;
+      [G]Nunca [G/B]perece[C]rás, crendo em [Bm7]Cristo, [C/D]o Se[G]nhor;
+      [G/B]Segu[Em]rança em Je[Am7]sus [D7]goza[G]rás.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

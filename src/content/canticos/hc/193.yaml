@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 193
 titulo: A Alma Abatida
 versoes:
-  - chordpro: |-
-      Se tu, minh'alma, a Deus suplicas,
-      E não recebes, confiando fica
-      Em Suas promessas, que são mui ricas,
-      E infalíveis pra te valer.
+  - tom: F
+    chordpro: |-
+      Se tu, minh'[F]alma, a Deus suplicas,
+      E não re[C]cebes, confiando [F]fica
+      Em Suas promes[F]sas, que são mui ricas,
+      E infa[C]líveis pra te va[F]ler.
 
       {soc: Coro}
-      Por que te abates, ó minha alma?
-      E te comoves, perdendo a calma?
-      Não tenhas medo, em Deus espera,
-      Porque bem cedo, Jesus virá.
+      Por que te a[C]bates, ó minha [F]alma?
+      E te co[C]moves, perdendo a [F]calma?
+      Não tenhas [Bb]medo, em Deus es[F]pera,
+      Porque bem ce[C]do, Jesus vi[F]rá.
       {eoc}
 
-      Ele intercede por ti, minh'alma;
-      Espera nEle, com fé e calma;
-      Jesus de todos teus males salva,
-      E te abençoa, dos altos céus.
+      Ele inter[F]cede por ti, minh'alma;
+      Espera [C]nEle, com fé e [F]calma;
+      Jesus de [F]todos teus males salva,
+      E te aben[C]çoa, dos altos [F]céus.
 
       {soc: Coro}
-      Por que te abates, ó minha alma?
-      E te comoves, perdendo a calma?
-      Não tenhas medo, em Deus espera,
-      Porque bem cedo, Jesus virá.
+      Por que te a[C]bates, ó minha [F]alma?
+      E te co[C]moves, perdendo a [F]calma?
+      Não tenhas [Bb]medo, em Deus es[F]pera,
+      Porque bem ce[C]do, Jesus vi[F]rá.
       {eoc}
 
-      Terás em breve, as dores findas,
-      No dia alegre da Sua vinda;
-      Se Cristo tarda, espera ainda
-      Mais um pouquinho, e O verás.
+      Terás em bre[F]ve, as dores findas,
+      No dia a[C]legre da Sua [F]vinda;
+      Se Cristo [F]tarda, espera ainda
+      Mais um pou[C]quinho, e O ve[F]rás.
 
       {soc: Coro}
-      Por que te abates, ó minha alma?
-      E te comoves, perdendo a calma?
-      Não tenhas medo, em Deus espera,
-      Porque bem cedo, Jesus virá.
+      Por que te a[C]bates, ó minha [F]alma?
+      E te co[C]moves, perdendo a [F]calma?
+      Não tenhas [Bb]medo, em Deus es[F]pera,
+      Porque bem ce[C]do, Jesus vi[F]rá.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

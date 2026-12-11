@@ -1,43 +1,41 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 326
 titulo: Refúgio
 versoes:
-  - chordpro: |-
-      Meu divino Protetor.
-      Quero em ti me refugiar;
-      Pois a ondas de terror
-      Ameaçam me tragar!
-      Quase estou a perecer!
-      Dá-me a tua proteção;
-      Pois guardado em teu poder
-      Não receio o furacão.
+  - tom: F
+    chordpro: |-
+      [F]Meu divino [C]Protetor,
+      [F]Quero em [F/A]Ti [Bb]me [F/C]re-[C]fu-[F]giar;
+      [F]Pois as ondas [C]de terror,
+      [F]A[F/A]mea - [Bb]çam [F/C]me [C]tra[F]gar!
+      [F]Quase es[F/A]tou a pe[Bb]re[F]cer! [F/A]Dá-me a [Bb]tua prote[F]ção;
+      [F]Pois guardado em [C]teu poder,
+      [F]Não re[F/A]ceio [Bb]o [F/C]fu-[C]ra-[F]cão.
 
-      Outro amparo não achei;
-      Sem alento venho a ti;
-      Se me negas morrerei;
-      Voz da morte eu já ouvi.
-      Eu confio em teu amor
-      E na tua compaixão;
-      És meu forte defensor;
-      Não me largue a tua mão.
+      [F]Outro amparo [C]não achei;
+      [F]Sem a[F/A]len - [Bb]to [F/C]venho [C]a [F]ti,
+      [F]Se me negas [C]morrerei,
+      [F]Voz da [F/A]morte [Bb]eu [F/C]já [C]ou-[F]vi.
+      [F]Eu con[F/A]fio em [Bb]teu a[F]mor, [F]E na [F/A]tua [Bb]compai[F]xão;
+      [F]És meu forte de[C]fensor,
+      [F]Não me [F/A]largue [Bb]a [F/C]tu - [C]a [F]mão.
 
-      Tudo o que eu desejo dás,
-      Cristo meu, e ainda mais;
-      Dás-me força e tua paz,
-      Sempre tu comigo vais.
-      O teu nome santo é
-      E eu injusto e fraco sou;
-      Ponho em ti a minha fé,
-      Sei que em ti seguro estou.
+      [F]Tudo o que eu de[C]sejo dás,
+      [F]Cristo [F/A]meu, e [Bb]a - [F/C]in - [C]da [F]mais;
+      [F]Dá-me força e [C]tua paz,
+      [F]Sempre [F/A]tu [Bb]co - [F/C]mi - [C]go [F]vais.
+      [F]O teu [F/A]nome [Bb]santo é, [F]E eu in[F/A]justo e [Bb]fraco [F]sou;
+      [F]Ponho em ti a [C]minha fé,
+      [F]Sei que em [F/A]ti [Bb]se-[F/C]guro [C]es-[F]tou.
 
-      Graça imensa em ti se achou
-      Para tudo perdoar;
-      Sangue teu se derramou,
-      Nele quero me salvar,
-      Fonte tu de todo bem,
-      Dá-me sempre de beber!
-      Conforta minha alma vem;
-      Queiras sempre me valer.
+      [F]Graça imensa em [C]ti se achou,
+      [F]Para [F/A]tu-[Bb]do [F/C]per-[C]do-[F]ar;
+      [F]Sangue teu se [C]derramou,
+      [F]Nele [F/A]que - [Bb]ro [F/C]me [C]la - [F]var.
+      [F]Fonte [F/A]Tu de [Bb]todo [F]bem, [F]Dá-me [F/A]sempre [Bb]de be[F]ber!
+      [F]Confortar minha [C]alma vem;
+      [F]Queiras [F/A]sem-[Bb]pre [F/C]me [C]va-[F]ler.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

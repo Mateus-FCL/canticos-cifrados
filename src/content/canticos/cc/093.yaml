@@ -1,38 +1,39 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 93
 titulo: Só no Sangue
 versoes:
-  - chordpro: |-
-      Quem me poderá salvar?
-      Cristo, que verteu seu sangue.
-      Onde as manchas vou limpar?
-      Só no seu precioso sangue.
+  - tom: G
+    chordpro: |-
+      [G]Quem me pode[D7]rá [G]sal[D7]var? [G]
+      [Em]Cristo, [Em/D]que ver[Em/C#]teu seu [C/D]san[G]gue.
+      [G]Onde as man[D7]chas [G]vou [D7]lim[G]par?
+      [Em]Só [Em/D]no seu [Em/C#]precioso [C/D]san[G]gue.
 
-      {c: Coro}
-      Oh! que preciosa paz,
-      que vem da sua cruz,
-      a qual me dá Jesus
-      pelo seu precioso sangue!
+      {soc: Coro}
+      [G]Oh, que pre[D7]ci[G]o - [D7]sa [G]paz, [D7]Que vem [Em]da [D/F#]sua [G]cruz!
+      [G]A qual [D7]me [G]dá [D7]Je - [G]sus, [Em]Pelo [Em/D]seu pre[Em/C#]cioso [C/D]san[G]gue!
+      {eoc}
 
-      Vejo a minha salvação
-      só no seu precioso sangue;
-      Deus concede-me perdão
-      só no seu precioso sangue.
+      [G]Vejo a mi[D7]nha [G]sal-[D7]va [G]ção,
+      [Em]Só [Em/D]no seu [Em/C#]precioso [C/D]san[G]gue.
+      [G]Deus conce[D7]de-[G]me [D7]per-[G]dão,
+      [Em]Só [Em/D]no Seu [Em/C#]precioso [C/D]san[G]gue.
 
-      Dele vem perfeita paz
-      pelo seu precioso sangue;
-      infalível e eficaz
-      esse tão precioso sangue.
+      [G]Dele vem a [D7]per-[G]fei - [D7]ta [G]paz,
+      [Em]Pelo [Em/D]seu pre[Em/C#]cioso [C/D]san[G]gue;
+      [G]Infalível [D7]e [G]e - [D7]fi - [G]caz,
+      [Em]Esse [Em/D]tão pre[Em/C#]cioso [C/D]san[G]gue.
 
-      Minha justificação
-      tenho no precioso sangue.
-      Gozo traz ao coração
-      esse tão precioso sangue.
+      [G]Minha jus[D7]ti - [G]fi - [D7]ca - [G]ção,
+      [Em]Tenho [Em/D]no pre[Em/C#]cioso [C/D]san[G]gue;
+      [G]Gozo traz [D7]ao [G]co - [D7]ra - [G]ção,
+      [Em]Esse [Em/D]tão pre[Em/C#]cioso [C/D]san[G]gue.
 
-      Entrarei no céu enfim
-      pelo seu precioso sangue;
-      louvarei então sem fim
-      esse tão precioso sangue.
+      [G]Entrarei [D7]no [G]céu, [D7]en-[G]fim,
+      [Em]Pelo [Em/D]seu pre[Em/C#]cioso [C/D]san[G]gue;
+      [G]Louvarei, [D7]en-[G]tão, [D7]sem [G]fim,
+      [Em]Esse [Em/D]tão pre[Em/C#]cioso [C/D]san[G]gue.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

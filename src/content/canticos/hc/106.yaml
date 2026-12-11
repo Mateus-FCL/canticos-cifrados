@@ -1,32 +1,34 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 106
 titulo: Viva Cristo
 versoes:
-  - chordpro: |-
-      Viva Cristo, eternal riqueza,
-      Meu escudo, vida e firmeza,
-      Sua graça - Oh! me faça
-      Reluzir no Seu amor.
+  - tom: G
+    chordpro: |-
+      Viva [G]Cristo, eternal ri[D]queza,
+      Meu es[D]cudo, vida e fir[G]meza,
+      Sua [C]graça - Oh! me [G]faça
+      Relu[D]zir no Seu a[G]mor.
 
-      Viva Cristo, rocha já eleita,
-      A verdade pura e perfeita;
-      Meu sustento - gran contento,
-      Que me faz andar na luz.
+      Viva [G]Cristo, rocha já e[D]leita,
+      A ver[D]dade pura e per[G]feita;
+      Meu sus[C]tento - gran con[G]tento,
+      Que me [D]faz andar na [G]luz.
 
-      Viva Cristo, minha eterna sorte;
-      Meu tesouro é depois da morte;
-      Me conforta, me exorta
-      A viver em perfeição.
+      Viva [G]Cristo, minha eterna [D]sorte;
+      Meu te[D]souro é depois da [G]morte;
+      Me con[C]forta, me e[G]xorta
+      A vi[D]ver em perfei[G]ção.
 
-      Viva Cristo, o Senhor da glória,
-      Que aos crentes sempre dá vitória,
-      E a vida prometida,
-      Que, p'ra nós ganhou na cruz.
+      Viva [G]Cristo, o Senhor da [D]glória,
+      Que aos [D]crentes sempre dá vi[G]tória,
+      E a [C]vida prome[G]tida,
+      Que, p'ra [D]nós ganhou na [G]cruz.
 
-      Viva Cristo, Condutor dos santos!
-      Viva Cristo, fortemente canto!
-      Pois me ama e derrama
-      No meu ser, celeste paz.
+      Viva [G]Cristo, Condutor dos [D]santos!
+      Viva [D]Cristo, fortemente [G]canto!
+      Pois me [C]ama e der[G]rama
+      No meu [D]ser, celeste [G]paz.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

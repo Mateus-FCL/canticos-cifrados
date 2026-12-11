@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 134
 titulo: Jesus à Porta do Coração
 versoes:
-  - chordpro: |-
+  - tom: E
+    chordpro: |-
       Quem está batendo assim,
       Que enche-me de comoção?
-      Quem procurará por mim?
-      Sinto bater no coração.
+      [E]Quem procura[A]rá por [E]mim?
+      [A]Sinto ba[B]ter no cora[E]ção.
 
       {soc: Coro}
-      Quem bate, diz com mansidão:
-      Eu sou Jesus, te vim salvar;
+      [B]Quem bate, diz com [E]mansidão:
+      [A]Eu sou Jesus, te [E]vim sal[B]var;
       Abre, duro coração,
-      Dentro de ti quero cear.
+      [A]Dentro de [B]ti quero [E]cear.
       {eoc}
 
-      Quem será? Quem pode ser?
-      Sinto bater no coração!
-      Que farei? Que vou fazer?
-      No vale estou da decisão.
+      [E]Quem será? Quem pode ser?
+      [E]Sinto ba[B]ter no cora[E]ção!
+      [E]Que farei? Que [A]vou fa[E]zer?
+      [A]No vale es[B]tou da deci[E]são.
 
       {soc: Coro}
-      Quem bate, diz com mansidão:
-      Eu sou Jesus, te vim salvar;
+      [B]Quem bate, diz com [E]mansidão:
+      [A]Eu sou Jesus, te [E]vim sal[B]var;
       Abre, duro coração,
-      Dentro de ti quero cear.
+      [A]Dentro de [B]ti quero [E]cear.
       {eoc}
 
-      Quem escuto eu bater?
-      - Eu sou Jesus, o bom Jesus:
-      Abre logo, sem temer
-      Quero te dar a minha luz.
+      [E]Quem escuto eu bater?
+      - [E]Eu sou Je[B]sus, o bom Je[E]sus:
+      [E]Abre logo, [A]sem te[E]mer
+      [A]Quero te [B]dar a minha [E]luz.
 
       {soc: Coro}
-      Quem bate, diz com mansidão:
-      Eu sou Jesus, te vim salvar;
+      [B]Quem bate, diz com [E]mansidão:
+      [A]Eu sou Jesus, te [E]vim sal[B]var;
       Abre, duro coração,
-      Dentro de ti quero cear.
+      [A]Dentro de [B]ti quero [E]cear.
       {eoc}
 
-      Entra, entra, Salvador,
-      Meu coração te quero dar,
-      Só em Ti achei amor,
-      Mesmo em mim queiras morar.
+      En[E]tra, entra, Salvador,
+      [E]Meu cora[B]ção te quero [E]dar,
+      [E]Só em Ti a[A]chei a[E]mor,
+      [A]Mesmo em [B]mim queiras mo[E]rar.
 
       {soc: Coro}
-      Quem bate, diz com mansidão:
-      Eu sou Jesus, te vim salvar;
+      [B]Quem bate, diz com [E]mansidão:
+      [A]Eu sou Jesus, te [E]vim sal[B]var;
       Abre, duro coração,
-      Dentro de ti quero cear.
+      [A]Dentro de [B]ti quero [E]cear.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

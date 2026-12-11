@@ -1,19 +1,21 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
+# Revisar: só 2 de 3 partes têm cifra
 hinario: hc
 numero: 9
 titulo: Marchai Soldados De Cristo
 versoes:
-  - chordpro: |-
-      Marchai, soldados de Cristo Jesus,
-      Marchai, marchai e enfrentai
-      O inimigo do bem e da luz;
-      Soldados, avançai!
+  - tom: G
+    chordpro: |-
+      [G]Marchai, sol[C]dados de [G]Cristo Je[D]sus,
+      [G]Marchai, mar[C]chai e enfren[G]tai
+      [G]O inimigo do [C]bem e da [G]luz;
+      Sol[D]dados, avan[G]çai!
 
       {soc: Coro}
-      Sim, avançar, não recuar;
-      Sem temor, com valor,
-      Marchai, lutai, pois Cristo vai
-      Na vanguarda - Avançai!
+      [G]Sim, avan[C]çar, não recu[G]ar;
+      Sem te[D]mor, com va[G]lor,
+      [G]Marchai, lu[C]tai, pois Cristo [G]vai
+      Na van[D]guarda – Avan[G]çai!
       {eoc}
 
       Marchai, soldados, bem alto erguei
@@ -22,34 +24,11 @@ versoes:
       Vencei a corrupção.
 
       {soc: Coro}
-      Sim, avançar, não recuar;
-      Sem temor, com valor,
-      Marchai, lutai, pois Cristo vai
-      Na vanguarda - Avançai!
-      {eoc}
-
-      Vossa armadura de guerra tomai,
-      O elmo, sim, da salvação:
-      E a espada: a Bíblia levai,
-      E vencereis, então.
-
-      {soc: Coro}
-      Sim, avançar, não recuar;
-      Sem temor, com valor,
-      Marchai, lutai, pois Cristo vai
-      Na vanguarda - Avançai!
-      {eoc}
-
-      Avante, avante, confiando em Jesus,
-      Fortes sereis por Seu amor,
-      Marchai invictos, soldados da luz,
-      Jesus é o vencedor.
-
-      {soc: Coro}
-      Sim, avançar, não recuar;
-      Sem temor, com valor,
-      Marchai, lutai, pois Cristo vai
-      Na vanguarda - Avançai!
+      [G]Sim, avan[C]çar, não recu[G]ar;
+      Sem te[D]mor, com va[G]lor,
+      [G]Marchai, lu[C]tai, pois Cristo [G]vai
+      Na van[D]guarda – Avan[G]çai!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

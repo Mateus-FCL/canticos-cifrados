@@ -1,37 +1,39 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 614
 titulo: Terra Feliz
 versoes:
-  - chordpro: |-
-      Eu avisto uma terra feliz,
-      Onde irei para sempre morar:
-      Há mansões nesse lindo país,
-      Que Jesus foi pra mim preparar.
+  - tom: G
+    chordpro: |-
+      Eu a[G]visto uma [C]terra fe[G]liz,
+      Onde i[G]rei para sempre mo[D]rar:
+      Há man[G]sões nesse [C]lindo [G]país,
+      Que Je[G]sus foi pra [C]mim [D]prepa[G]rar.
 
-      Vou morar! - vou morar
-      Nessa terra celeste porvir!
-      Vou morar! - vou morar!
-      Nessa terra celeste porvir!
+      Vou mo[G]rar! - vou mo[D]rar
+      Nessa [D]terra celeste por[G]vir!
+      Vou mo[G]rar! - vou mo[C]rar!
+      Nessa [G/D]terra ce[D]leste por[G]vir!
 
-      Cantarei nesse lindo país
-      Belos hinos ao meu Salvador.
-      Pois ali viverei bem feliz,
-      Sem angústias, tristezas, nem dor.
+      Canta[G]rei nesse [C]lindo [G]país
+      Belos [G]hinos ao meu Salva[D]dor.
+      Pois a[G]li vive[C]rei bem fe[G]liz,
+      Sem an[G]gústias, [C]tris[D]tezas, nem [G]dor.
 
-      Vou cantar! - vou cantar
-      Nessa terra celeste porvir!
-      Vou cantar! vou cantar
-      Nessa terra celeste porvir!
+      Vou can[G]tar! - vou can[D]tar
+      Nessa [D]terra celeste por[G]vir!
+      Vou can[G]tar! vou can[C]tar
+      Nessa terra ce[D]leste por[G]vir!
 
-      Deixarei este mundo, afinal,
-      Para ir a Jesus adorar.
-      Nessa linda cidade real,
-      Em venturas sem fim vou estar.
+      Deixa[G]rei este [C]mundo, afi[G]nal,
+      Pa[G]ra ir a Jesus ado[D]rar.
+      Nessa [G]linda ci[C]dade [G]real,
+      Em ventu[G]ras sem [C]fim [D]vou es[G]tar.
 
-      Vou estar! - vou estar
-      Nessa terra celeste porvir!
-      Vou estar! - vou estar
-      Nessa terra celeste porvir!
+      Vou es[G]tar! - vou es[D]tar
+      Nessa [D]terra celeste por[G]vir!
+      Vou es[G]tar! - vou es[C]tar
+      Nessa terra ce[D]leste por[G]vir!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

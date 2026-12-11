@@ -1,27 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 358
 titulo: Não Há Perigo
 versoes:
-  - chordpro: |-
-      Muitos falam dos perigos
-      Do caminho em que eu estou;
-      Mas não vêem a luz que brilha
-      Ao redor, por onde vou.
+  - tom: D
+    chordpro: |-
+      [D]Muitos [D/F#]falam [G]dos pe[D]rigos,
+      [Em]Do ca[A7/4]minho em que [A7]eu es[D]tou;
+      [D]Mas não [D/F#]vêem a [G]luz que [D/A]brilha,
+      [G/B]Ao re[D/A]dor, por [A7]onde [D]vou.
 
-      Meu Jesus me guia os passos,
-      E já veio em mim morar;
-      Neste mundo perigoso
-      Só por mim não posso andar.
+      {soc: Coro}
+      [D]Meu Je[G]sus, me [D]guia os passos,
+      [Bm]E já veio em [E7]mim mo[A7]rar;
+      [D]Neste [D/C]mundo [G/B]peri[D/A]goso,
+      [G]Só por [D/A]mim não [A7]posso an[D]dar.
+      {eoc}
 
-      Falam mais de desenganos
-      E de dura provação;
-      Mas Jesus me ampara sempre
-      E me dá consolação.
+      [D]Falam [D/F#]mais de [G]desen[D]ganos,
+      [Em]E de [A7/4]dura [A7]prova[D]ção;
+      [D]Mas Je[D/F#]sus me am[G]para [D/A]sempre,
+      [G/B]E me [D/A]dá con[A7]sola[D]ção.
 
-      Sei que meu amor é fraco
-      E propendo pra pecar;
-      Mas, com seu divino auxílio,
-      Hei de sempre triunfar.
+      [D]Sei que [D/F#]meu a[G]mor é [D]fraco,
+      [Em]E pro[A7/4]pendo [A7]pra pe[D]car;
+      [D]Mas, com [D/F#]seu di[G]vino au[D/A]xílio,
+      [G/B]Hei de [D/A]sempre [A7]triun[D]far.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

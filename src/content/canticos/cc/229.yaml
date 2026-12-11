@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 229
 titulo: Régio Hospede
@@ -6,18 +6,23 @@ pessoas:
   - CC Williams
   - Daniel W.Whittle (1840-1901)
 versoes:
-  - chordpro: |-
-      Tendes vós lugar vazio, para Cristo o Salvador?
-      Êle bate e quer entrada, quer salvar-vos em amor..
+  - tom: C
+    chordpro: |-
+      [C]Tendes vós lugar va[F/C]zi - [C]o, [G/C]Para Cristo o Salva[C]dor?
+      [C]Ele bate, e quer en[F/C]tra - [C]da, [G7]Quer salvar-vos em a[C]mor.
 
-      {c: Coro}
-      Dai lugar a Jesus Cristo, ide já O convidar;
-      Para que ache em vós morada, e onde possa sempre estar!
+      {soc: Coro}
+      [G7]Dai lugar a Jesus [C]Cristo!
+      [Am]Ide [Am/G]já o [Am/F#]convi-[F°]dar!
+      [C/E]Para que [F]ache em vós [C/G]mo[Am7]ra - da
+      E [Dm7]onde [G]sempre possa es[F/C]tar! [C]
+      {eoc}
 
-      Vós quereis divertimentos, amizades e prazer?
-      Menos esse amigo vero, que por nós ousou morrer.
+      [C]Vós quereis diverti[F/C]men-[C]tos, [G/C]Amizades e pra[C]zer,
+      [C]Menos esse amigo [F/C]ve - [C]ro, [G7]Que por nós ousou mor[C]rer!
 
-      Tendes tempo para Cristo? logo O buscareis em vão!
-      Hoje é tempo favorável de aceitar a Salvação.
+      [C]Tendes tempo para [F/C]Cris-[C]to? [G/C]Logo o buscareis em [C]vão!
+      [C]Hoje é tempo favo[F/C]rá-[C]vel, [G7]De aceitar a salva[C]ção!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,25 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 460
 titulo: Vitória
 versoes:
-  - chordpro: |-
-      Eia, avante, crentes, já na guerra entrai;
-      Lombos bem cingidos, fortes pelejai!
-      A Jesus seguindo, pela cruz lutai,
-      E seu estandarte hoje desfraldai!
+  - tom: G
+    chordpro: |-
+      [G]Eia, a[B7]vante, [Em]crentes, [Em/D] [Am/C]já na guerra [A/C#]en - [D]trai,
+      [D7]Lombos [G]bem [D7]cin-[G]gidos, [D]fortes [A7]pele-[D]jai!
+      [D]A [C/E]Je[D/F#]sus [G4]se - [G]guin-do [C]pe - [G/B]la [Am]cruz [D/F#]lu - [G]tai,
+      [G]E seu [D]es-[D/C]tan - [G/B]darte [C]hoje [D]desfral[G]dai!
 
-      Eia, avante, crentes, caminhai na luz;
-      A vitória é certa, ganha por Jesus.
+      {soc: Coro}
+      [G]Eia, a[B7]vante, [Em]crentes, [Em/D] [Am/C]caminhai [A/C#]na [D]luz;
+      [G]A vi[D]tória [D/C]é [G/B]certa, [C]ganha [D]por Je[G]sus.
+      {eoc}
 
-      Grande e forte sempre vos será Jesus;
-      Nunca foi vencida sua santa cruz.
-      E, seguindo a Ele, tudo vencereis,
-      Mais que vencedores todos vós sereis!
+      [G]Grande e [B7]forte [Em]sempre [Em/D] [Am/C]vos será [A/C#]Je - [D]sus;
+      [D7]Nunca [G]foi [D7]ven-[G]cida [D]sua [A7]santa [D]cruz.
+      [D]E, [C/E]se[D/F#]guindo [G4]a [G]E - [C]le, [G/B]tu - [Am]do [D/F#]ven - ce - [G]reis,
+      [G]Mais que [D]ven - [D/C]ce - [G/B]dores [C]todos [D]vós se[G]reis!
 
-      Reis e potestades desfalecerão;
-      Reinos deste mundo cedo passarão;
-      Sempre triunfante Cristo marchará;
-      Seu bendito reino nunca findará!
+      [G]Reis e [B7]potes[Em]tades [Em/D] [Am/C]desfale - [A/C#]ce - [D]rão;
+      [D7]Reinos [G]des-[D7]te [G]mundo [D]cedo [A7]passa-[D]rão;
+      [D]Sempre [C/E]tri - [D/F#]un - [G4]fan - [G]te [C]Cris - [G/B]to [Am]mar - [D/F#]cha - [G]rá;
+      [G]Seu ben[D]di - [D/C]to [G/B]reino [C]nunca [D]finda[G]rá!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 578
 titulo: Sonda-me, Ó Deus
 versoes:
-  - chordpro: |-
-      Sonda-me, ó Deus, pois vês meu coração;
-      Prova-me, ó Pai, te peço em oração.
-      De todo mal liberta-me, Senhor,
-      Também da transgressão que oculta for.
+  - tom: F
+    chordpro: |-
+      [F]Son-[Bb]da-me, [Bbm]ó [F]Deus, [Dm]pois [Bb7M]vês meu [Bb/C]co - [C7]ra - [F]ção;[F/A]
+      [Bb]Pro - [Bbm6]va-me, [B°]ó [F/C]Pai, [Dm]te [G7]peço em o[G/B]ra[C]ção.[C5+]
+      [F]De [Bb]todo [Bbm]o [F]mal [Dm]li[Bb7M]berta - me, [Bb/C]Se-[C7]nhor,[F] [Eb/G] [F/A]
+      [Bb]Tam-[Bbm6]bém [B°]da [F/C]transgres-[F7]são [D5+]que o - [D7]cul - [G7]ta [C7]for.[F]
 
-      Vem me limpar dos vis pecados meus,
-      Conforme prometeste, meu bom Deus.
-      Faze-me arder e consumir de amor,
-      Pois quero te magnificar, Senhor.
+      [F]Vem [Bb]me [Bbm]lim-[F]par [Dm]dos [Bb7M]vis peca - [Bb/C]dos [C7]meus,[F] [F/A]
+      [Bb]Con - [Bbm6]for - [B°]me [F/C]pro - [Dm]me - [G7]teste, [G/B]meu [C]bom [C5+]Deus.
+      [F]Fa[Bb]ze-me [Bbm]ar - [F]der [Dm]e con[Bb7M]sumir de [Bb/C]a - [C7]mor,[F] [Eb/G] [F/A]
+      [Bb]Pois [Bbm6]que-[B°]ro [F/C]te [F7]mag-[D5+]ni - [D7]fi - [G7]car, [C7]Se-[F]nhor.
 
-      Todo o meu ser, que já não chamo meu,
-      Quero gastá-lo no serviço teu.
-      Minhas paixões tu podes dominar:
-      Ó santo Deus, vem sempre em mim estar!
+      [F]Todo [Bb]o [Bbm]meu [F]ser, [Dm]que [Bb7M]já não [Bb/C]cha - [C7]mo [F]meu,[F/A]
+      [Bb]Que - [Bbm6]ro [B°]gas - [F/C]tá - [Dm]lo [G7]no ser[G/B]viço [C]teu.[C5+]
+      [F]Mi-[Bb]nhas [Bbm]pai - [F]xões [Dm]tu po[Bb7M]des [Bb/C]do - [C7]mi-[F]nar:[Eb/G] [F/A]
+      [Bb]Ó [Bbm6]San - [B°]to [F/C]Deus, [F7]vem [D5+]sempre [D7]em [G7]mim [C7]es-[F]tar!
 
-      Lá do alto céu o avivamento vem,
-      A começar em mim e indo além.
-      O teu poder, as bênçãos, teu favor,
-      Concede aos que são teus, ó Pai de amor.
+      [F]Lá do [Bb]al - [Bbm]to [F]céu [Dm]o a[Bb7M]viva - [Bb/C]men - [C7]to [F]vem,[F/A]
+      [Bb]A [Bbm6]co - [B°]me - [F/C]çar [Dm]em [G7]mim [G/B]e [C]indo a[C5+]lém.
+      [F]O [Bb]teu [Bbm]po - [F]der, [Dm]as [Bb7M]bênçãos, [Bb/C]teu [C7]fa - [F]vor,[Eb/G] [F/A]
+      [Bb]Con - [Bbm6]ce - [B°]de [F/C]aos [F7]que [D5+]são [D7]teus, [G7]ó Pai [C7]de a - [F]mor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

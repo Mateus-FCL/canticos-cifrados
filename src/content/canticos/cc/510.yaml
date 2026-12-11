@@ -1,34 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 510
 titulo: Fonte de Amor
 versoes:
-  - chordpro: |-
-      Fonte de amor perene,
-      É manancial de luz;
-      Água da vida corre
-      Do trono de Jesus.
-      Calmo rio, belo rio,
-      Quero estar também
-      Onde as águas sempre correm,
-      Desse rio além!
+  - tom: Bb
+    chordpro: |-
+      [Bb]Fonte de a[Eb/F]mor pe[Bb]rene, é manan[Bb/D]cial [Gm] [F4]de [F]luz;
+      [Bb]Água da [Eb/F]vida [Bb]corre [F/C]do trono [C7]de Je[F7]sus.
+      [F7]Calmo [Bb]rio, [Bb/D]belo [Eb]rio, [Dm7]quero [Cm7]es - [F4]tar tam[F]bém
+      [Bb]Onde as [Bb/Ab]águas [Eb/G]sempre [Bb/F]correm [Cm7]desse [F4]rio [F]a-[Bb]lém!
 
-      Muitos cantar já foram
-      Celestes melodias
-      Ao som de santas harpas,
-      Em lindas harmonias!
-      Santo rio! Junto ao rio
-      Vou cantar também,
-      Onde as vozes nunca cessam,
-      Na Jerusalém!
+      [Bb]Muitos can[Eb/F]tar já [Bb]foram celestes [Bb/D]me - [Gm] [F4]lo - di - [F]as
+      [Bb]Ao [Eb/F]som de [Bb]santas [F/C]harpas, em lindas [C7]harmo[F7]nias!
+      [F7]Santo [Bb]rio! [Bb/D]Junto ao [Eb]rio [Dm7]vou [Cm7]can - [F4]tar tam[F]bém,
+      [Bb]Onde as [Bb/Ab]vozes [Eb/G]nunca [Bb/F]cessam, [Cm7]na Je[F4]ru - [F]sa - [Bb]lém!
 
-      Límpida fonte jorra,
-      Brilhante como a luz,
-      Água que dessedenta
-      Quem crer em meu Jesus.
-      Corre rio, calmo corre -
-      Corra assim a paz
-      Em minha alma para sempre -
-      Corra mais e mais!
+      [Bb]Límpida [Eb/F]fonte [Bb]jorra, bri[Bb/D]lhante [Gm] [F4]como a [F]luz,
+      [Bb]Água que [Eb/F]desse[Bb]denta [F/C]quem crer em [C7]meu Je[F7]sus.
+      [F7]Corre [Bb]rio, [Bb/D]calmo [Eb]corre - [Dm7]corra [Cm7]as - [F4]sim a [F]paz
+      [Bb]Em [Bb/Ab]minha [Eb/G]alma para [Bb/F]sempre - [Cm7]corra [F4]mais [F]e [Bb]mais!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

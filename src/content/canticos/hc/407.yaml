@@ -1,44 +1,46 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 407
 titulo: Ó Criador Bendito
 versoes:
-  - chordpro: |-
-      Ó Criador bendito, ó fonte de esperança,
-      A Ti, ó Pai contritos buscamos com confiança;
-      Nos deste em herança a glória sempiterna;
-      O pão da vida eterna, ó manda-nos dos céus!
+  - tom: F
+    chordpro: |-
+      Ó [F]Criador bendito, ó [C]fonte de espe[F]rança,
+      A [Bb]Ti, ó Pai contritos [C]buscamos com con[F]fiança;
+      Nos [F]deste em herança a [C]glória sempi[F]terna;
+      O [Bb]pão da vida eterna, ó [C]manda-nos dos [F]céus!
 
       {soc: Coro}
-      Excelso Criador, supremo benfeitor,
-      O Teu amor derrama em nós, qual viva chama
-      Excelso Criador, supremo benfeitor,
-      O Teu amor derrama, por Teu Consolador.
+      Ex[C]celso Criador, supremo benfei[F]tor,
+      O [Bb]Teu amor derrama em [C]nós, qual viva [F]chama
+      Ex[C]celso Criador, supremo benfei[F]tor,
+      O [Bb]Teu amor derrama, por [C]Teu Consola[F]dor.
       {eoc}
 
-      Unidos esperamos o Teu celeste ensino;
-      Ó manda, suplicamos por Teu poder divino;
-      Aceita este hino, que nós a Ti cantamos,
-      Pois gratos Te louvamos, por Tua salvação.
+      U[F]nidos esperamos o [C]Teu celeste en[F]sino;
+      Ó [Bb]manda, suplicamos por [C]Teu poder di[F]vino;
+      A[F]ceita este hino, que [C]nós a Ti can[F]tamos,
+      Pois [Bb]gratos Te louvamos, por [C]Tua salva[F]ção.
 
       {soc: Coro}
-      Excelso Criador, supremo benfeitor,
-      O Teu amor derrama em nós, qual viva chama
-      Excelso Criador, supremo benfeitor,
-      O Teu amor derrama, por Teu Consolador.
+      Ex[C]celso Criador, supremo benfei[F]tor,
+      O [Bb]Teu amor derrama em [C]nós, qual viva [F]chama
+      Ex[C]celso Criador, supremo benfei[F]tor,
+      O [Bb]Teu amor derrama, por [C]Teu Consola[F]dor.
       {eoc}
 
-      O coração se alegra e a alma está contente
-      No dia em que se entrega
-      ao Deus onipotente;
-      Que paz profunda sente a alma do perdido
-      Que hoje é um remido por Cristo, o Salvador!
+      O [F]coração se alegra e [C]a alma está con[F]tente
+      No [Bb]dia em que se entrega
+      ao [C]Deus onipo[F]tente;
+      Que [F]paz profunda sente a [C]alma do per[F]dido
+      Que [Bb]hoje é um remido por [C]Cristo, o Salva[F]dor!
 
       {soc: Coro}
-      Excelso Criador, supremo benfeitor,
-      O Teu amor derrama em nós, qual viva chama
-      Excelso Criador, supremo benfeitor,
-      O Teu amor derrama, por Teu Consolador.
+      Ex[C]celso Criador, supremo benfei[F]tor,
+      O [Bb]Teu amor derrama em [C]nós, qual viva [F]chama
+      Ex[C]celso Criador, supremo benfei[F]tor,
+      O [Bb]Teu amor derrama, por [C]Teu Consola[F]dor.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

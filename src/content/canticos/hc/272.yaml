@@ -1,34 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 272
 titulo: Quando Jesus Aparecer
 versoes:
-  - chordpro: |-
-      Quando Jesus aparecer,
-      Que festa para nós há de ser,
-      Ao céu de luz iremos ter,
-      P’ra desfrutar eterno prazer,
-      Quando ao Seu Pai nos apresentar,
-      Que alegria no céu haverá;
-      No trono Seu teremos lugar,
-      Em nossa fronte coroa porá.
+  - tom: Bb
+    chordpro: |-
+      Quando Je[Bb]sus apare[F]cer,
+      Que festa [F]para nós há de [Bb]ser,
+      Ao céu de [Bb]luz iremos [F]ter,
+      P’ra desfru[F]tar eterno pra[Bb]zer,
+      [F]Quando ao Seu Pai nos apresen[Bb]tar,
+      [Bb]Que ale[F]gria no céu have[Bb]rá;
+      [G]No trono Seu teremos lu[Cm]gar,
+      Em nossa [Bb]fronte co[C]roa [F]po[Bb]rá.
 
-      Marchai com Deus, sem vos deter,
-      Em santidade e sem temer;
-      Se nada mais podeis fazer -
-      Por crer em Cristo - tendes poder,
-      Se hoje crerdes... Deus vos dará;
-      Se fé tiverdes, vós recebereis,
-      Vida de paz no céu gozará
-      Todo que crer em Jesus, nosso Rei.
+      Marchai com [Bb]Deus, sem vos de[F]ter,
+      Em santi[F]dade e sem te[Bb]mer;
+      Se nada [Bb]mais podeis fa[F]zer -
+      Por crer em [F]Cristo - tendes po[Bb]der,
+      [F]Se hoje crerdes... Deus vos da[Bb]rá;
+      [Bb]Se fé ti[F]verdes, vós recebe[Bb]reis,
+      [G]Vida de paz no céu go[Cm]za[E°]rá
+      Todo que [Bb]crer em Je[C]sus, nos[F]so [Bb]Rei.
 
-      Iremos nós, no céu cear
-      E Jesus Cristo nos servirá;
-      A Sua grei que quis salvar,
-      No céu, então, se reunirá.
-      Qual forte sol, dará resplendor
-      Ante Jesus, o Senhor eternal!
-      Oh, que prazer, que sublime amor,
-      Existirá no lar celestial!
+      Iremos [Bb]nós, no céu [F]cear
+      E Jesus [F]Cristo nos servi[Bb]rá;
+      A Sua [Bb]grei que quis sal[F]var,
+      No céu, en[F]tão, se reuni[Bb]rá.
+      [F]Qual forte sol, dará resplen[Bb]dor
+      [Bb]Ante Je[F]sus, o Senhor eter[Bb]nal!
+      [G]Oh, que prazer, que sublime a[Cm][E°]mor,
+      Existi[Bb]rá no lar [C]celes[F][Bb]tial!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

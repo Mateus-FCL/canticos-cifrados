@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 168
 titulo: Chuvas de Bençãos
@@ -6,24 +6,34 @@ pessoas:
   - James McGranahan (1840-1907)
   - Daniel Webster Whittle (1840-1901)
 versoes:
-  - chordpro: |-
-      Chuvas de bençãos teremos, é a promessa de Deus,
-      Tempos benditos veremos, chuvas de bençãos dos céus.
+  - tom: A
+    chordpro: |-
+      [A]Chuvas de [E]bênçãos te[A]remos;
+      [E7]É a promessa de [A]Deus [A7]
+      [D]Tempos benditos ve[A]remos,
+      [F#m]Chuvas de [B7]bênçãos dos [E]céus.
 
-      {c: Coro}
-      Chuvas de bençãos, chuvas de bençãos dos céus;
-      Gotas somente nós temos, chuvas rogamos a Deus!
+      {soc: Coro}
+      [A]Chu - [E]vas de [A]bênçãos,
+      [F#m]Chuvas de [B7]bênçãos dos [E7]céus
+      [A]Gotas so[D]mente nós [A]te - [F#m]mos;
+      [E7]Chuvas rogamos a [A]Deus.
+      {eoc}
 
-      Chuvas de bençãos teremos, vida de paz e perdão,
-      Os pecadores indignos, graça dos céus obterão.
+      [A]Chuvas de [E]bênçãos te[A]remos,
+      [E7]Vida de paz e per[A]dão. [A7]
+      [D]Os pecadores in[A]dignos,
+      [F#m]Graça dos [B7]céus obte[E]rão.
 
-      Chuvas de bençãos teremos, manda nos já ó Senhor,
-      Dá nos agora o bom fruto, desta palavra de amor.
+      [A]Chuvas de [E]bênçãos te[A]remos,
+      [E7]Manda-nos já, ó Se[A]nhor! [A7]
+      [D]Dá-nos agora o bom [A]fruto,
+      [F#m]Desta pa[B7]lavra de a[E]mor.
 
-      Chuvas de bençãos teremos, chuvas mandadas dos céus,
-      Bênçãos a todos os crentes, bênçãos do nosso bom Deus.
-
-      Chuvas de bençãos, chuvas de bençãos dos céus;
-      Gotas somente nós temos, chuvas rogamos a Deus!
+      [A]Chuvas de [E]bênçãos te[A]remos,
+      [E7]Chuvas mandadas dos [A]céus! [A7]
+      [D]Bênçãos a todos os [A]crentes,
+      [F#m]Bênçãos do [B7]nosso bom [E]Deus.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

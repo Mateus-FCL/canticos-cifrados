@@ -1,39 +1,43 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 492
 titulo: Meu Canto Celestial
 versoes:
-  - chordpro: |-
-      Já muitas vezes eu pensei
-      Qual há de ser o canto meu,
-      Indo eu saudar Jesus, meu Rei,
-      Quando eu chegar ali no céu.
-      Oh, que alegria irei gozar
-      Assim que o seu "bem-vindo" ouvir!
-      Que canto alegre há de emanar
-      Do impulso que eu então sentir!
+  - tom: C
+    chordpro: |-
+      [C]Já muitas vezes [G]eu pen[C]sei
+      Qual há de [E/G#]ser o canto [Am]meu
+      Indo eu sau[Am/G]dar Jesus, meu [D/F#]Rei,
+      Quando [G]eu che[D7]gar ali no [G7]céu.
+      Oh! que ale[C]gria i[G]rei go[C]zar
+      As[G]sim que o [Am]seu “ben[F]vindo” ou[E4]vir![E]
+      Que [Am]canto a[Dm]legre há de e[G7]ma[C]nar
+      Do im[Eb°]pulso que [Dm7]eu então [G]sen[C]tir!
 
-      Ali, eu cantarei do amor
-      Do meu Jesus, o qual sofreu
-      Por mim, tão grande pecador,
-      A quem a vida concedeu.
+      {soc: Coro}
+      A[C]li, eu [Am7]cantarei do a[Dm7]mor
+      De meu Je[G7]sus, o qual so[C]freu
+      Por mim, tão [C]grande peca[Em]dor,
+      A [Dm]quem a [C/G]vida [G7]conce[C]deu.
+      {eoc}
 
-      E quando, enfim, eu penetrar
-      No céu de eterno gozo e luz,
-      Os anjos vão preludiar
-      O meu cantar ao bom Jesus.
-      Quando eu, feliz, me apresentar,
-      Seu rosto eu hei de ver então,
-      E ecoará o meu cantar
-      De um salvo e puro coração.
+      E quando, en[C]fim, eu [G]pene[C]trar
+      No céu de e[E/G#]terno gozo e [Am]luz,
+      Os anjos [Am/G]vão prelu[D/F#]diar
+      O [G]meu can[D7]tar ao bom Je[G7]sus.
+      Quando eu, fe[C]liz, me a[G]presen[C]tar,
+      Seu [G]rosto eu [Am]hei de [F]ver en[E4]tão,[E]
+      E e[Am]coa-rá o [Dm]meu can[G7]tar[C]
+      De um [Eb°]salvo e [Dm7]puro cora[G]ção.[C]
 
-      Oh, quão mavioso ali será
-      Meu canto! Sim, meu coração
-      Transbordará, exultará
-      Por ter completa salvação!
-      Encontrarei palavras que
-      Exprimam minha dita ali?
-      Ser dos remidos! Oh, eu sei
-      Que nunca tal eu mereci!
+      Oh! quão mavi[C]oso a[G]li se[C]rá
+      Meu canto! [E/G#]Sim, meu cora[Am]ção
+      Transbor[Am/G]dará, exul[D/F#]tará
+      Por [G]ter com[D7]pleta salva[G7]ção!
+      Encontra[C]rei pa[G]lavras [C]que
+      Ex[G]plimam [Am]minha [F]dita a[E4]li?[E]
+      Ser [Am]dos re[Dm]midos! Oh! eu [G7]sei[C]
+      Que [Eb°]nunca [Dm7]tal eu me[G]re[C]ci!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 201
 titulo: Novo Nascimento
@@ -6,25 +6,33 @@ pessoas:
   - George C.Stebbins (1846-1945)
   - William T.Sleeper (1819-1904)
 versoes:
-  - chordpro: |-
-      Um rico de noite chegou a Jesus,
-      Afim de saber o caminho da Luz;
-      O Mestre bem claro lhe fez entender, importa renascer.
+  - tom: D
+    chordpro: |-
+      [D]Um rico, de noite, che[G]gou a Je[D]sus
+      A fim de sa[A]ber o caminho da [D]luz;
+      O [D]Mestre bem claro lhe [G]fêz enten[D]der:
+      Im[A]por[E7]ta renas[A]cer!
 
-      {c: Coro}
-      Importa renascer, importa renascer,
-      Com voz infalível o disse Jesus: "Importa renascer"!
+      {soc: Coro}
+      Im[D]porta [D/F#]renas[G]cer! Im[A7/E]porta [A7]renas[D]cer!
+      Com [D]voz infa[A7/E]lível o [D/F#]disse Je[G]sus:
+      [D/A]Impor[A]ta [D]renas[G]cer! [D]
+      {eoc}
 
-      Vós filhos do mundo escutai ao Senhor,
-      Que sempre vos chama com mui terno amor;
-      Ouvi que o Senhor nunca cessa em dizer: importa renascer.
+      [D]Vós, filhos do mundo, escu[G]tai ao Se[D]nhor
+      Que sempre vos [A]chama com mui terno a[D]mor;
+      [D]Ouvi que o Senhor nunca [G]cessa em di[D]zer:
+      Im[A]por[E7]ta renas[A]cer!
 
-      Ó vós que no santo descanso de Deus,
-      Quereis ter entrada e viver com os seus;
-      Deveis á Palavra de Cristo atender: importa renascer.
+      [D]Ó vós, que no santo des[G]canso de [D]Deus
+      Quereis ter en[A]trada, e viver com os [D]seus,
+      [D]Deveis à palavra de [G]Cristo aten[D]der:
+      Im[A]por[E7]ta renas[A]cer!
 
-      Se amados no céu desejais encontrar,
-      Deveis vossas culpas a Deus confessar;
-      E a ordem de Cristo com fé acolher: importa renascer.
+      Se a[D]mados no céu dese[G]jais encon[D]trar,
+      Deveis vossas [A]culpas a Deus confes[D]sar
+      E a [D]ordem de Cristo com [G]fé aco[D]lher:
+      Im[A]por[E7]ta renas[A]cer!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

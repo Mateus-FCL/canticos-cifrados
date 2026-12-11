@@ -1,26 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 373
 titulo: Certeza
 versoes:
-  - chordpro: |-
-      Por mim sofreu o Salvador;
-      Glória, glória a meu Jesus!
-      Louvai comigo ao Redentor.
-      Glória, glória a meu Jesus!
+  - tom: D
+    chordpro: |-
+      [D]Por mim so[D/F#]freu o [G]Salva[D]dor;
+      [Bm]Glória, [Em]glória a [A7]meu Je[D]sus!
+      Lou[D]vai co[D/F#]migo ao [G]Reden[D]tor.
+      [Bm]Glória, [Em]glória a [A7]meu Je[D]sus!
 
-      Jesus, Jesus, o Salvador!
-      É doce o nome do Senhor.
-      Abrasa-me com santo amor;
-      Glória, glória a meu Jesus!
+      {soc: Coro}
+      Je[D]sus, Je[Em]sus, o [G]Sal-[A7]va-[D]dor!
+      [F#m]É [G]doce [D]o nome [A7]do Se[D]nhor;
+      A[D]brasa-[D/F#]me com [G]santo a[D]mor;
+      [Bm]Glória, [Em]glória a [A7]meu Se[D]nhor!
+      {eoc}
 
-      Os meus pecados carregou,
-      E sobre a cruz me resgatou.
+      Os [D]meus pe[D/F#]cados [G]carre[D]gou,
+      [Bm]Glória, [Em]glória a [A7]meu Je[D]sus!
+      E [D]sobre a [D/F#]cruz me [G]resga[D]tou.
+      [Bm]Glória, [Em]glória a [A7]meu Je[D]sus!
 
-      Eu sei que perdoado estou;
-      E com certeza ao céu eu vou.
+      Eu [D]sei que [D/F#]perdo[G]ado es[D]tou;
+      [Bm]Glória, [Em]glória a [A7]meu Je[D]sus!
+      E [D]com cer[D/F#]teza ao [G]céu eu [D]vou.
+      [Bm]Glória, [Em]glória a [A7]meu Je[D]sus!
 
-      E, quando a luta aqui findar,
-      No céu de luz eu vou cantar.
+      E, [D]quando a [D/F#]luta a[G]qui fin[D]dar,
+      [Bm]Glória, [Em]glória a [A7]meu Je[D]sus!
+      No [D]céu de [D/F#]luz eu [G]vou can[D]tar.
+      [Bm]Glória, [Em]glória a [A7]meu Je[D]sus!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 501
 titulo: O Nosso Lar
@@ -6,29 +6,29 @@ pessoas:
   - John R.Sweney (1837-1899)
   - Fanny Jane Crosby (1820-1915)
 versoes:
-  - chordpro: |-
-      Querido lar tenho eu no céu
-      Além do mundo, alem do véu!
-      Viver ali será prazer, por isso tanto almejo ver!
+  - tom: D
+    chordpro: |-
+      [D]Querido lar tenho [G/A]eu no [D]céu,
+      A[Bm7]lém do [Em]mundo, a[A7]lém do [D]véu;
+      [G/A]Vi[D]ver a[D7]li se[G]rá prazer,
+      [G#°]Por [D/A]isso tanto o al[A7]mejo [D]ver!
 
-      Querido lar, oh! doce lar, onde eu prá sempre irei morar
-      Eis que todos, anjos e santos sem véu,
-      Hemos de O ver coroado Rei e do céu Senhor.
+      {soc: Coro}
+      Que[Bm7]rido [Em]lar, [A7] oh! doce [D]lar,
+      [G/A]Onde eu [D]pra [D/F#]sempre [G6] irei [A4]mo[A]rar!
+      Um pouco [D]mais e eu [D7]parti[G]rei,
+      [G#°]E com [D/A]Jesus des[A7]cansa[D]rei.
+      {eoc}
 
-      Querido lar alegre lar
-      Ali ninguem vai mais chorar!
-      Tristeza de dor e tentação, naquele lar não entrarão!
+      Querido [D]lar, a[G/A]legre [D]lar!
+      [Bm7]Ali nin[Em]guém vai [A7]mais cho[D]rar;
+      [G/A]Tris[D]teza e [D7]dor e [G]tentação
+      [G#°]Naquele [D/A]lar não [A7]entra[D]rão.
 
-      Querido lar, oh! doce lar, onde eu prá sempre irei morar
-      Eis que todos, anjos e santos sem véu,
-      Hemos de O ver coroado Rei e do céu Senhor.
-
-      Irão gozar no lar de luz
-      Só Teus remidos ó Jesus!
-      E eu sei que Cristo meu Senhor me espera ali no lar de amor!
-
-      Querido lar, oh! doce lar, onde eu prá sempre irei morar
-      Eis que todos, anjos e santos sem véu,
-      Hemos de O ver coroado Rei e do céu Senhor.
+      Irão go[D]zar no [G/A]lar de [D]luz
+      Só [Bm7]teus re[Em]midos, [A7]ó Je[D]sus.
+      [G/A]E eu [D]sei que [D7]Cristo, meu Se[G]nhor,
+      [G#°]Me es[D/A]pera ali no [A7]lar de a[D]mor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

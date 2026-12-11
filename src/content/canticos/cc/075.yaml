@@ -1,34 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 75
 titulo: Que Grande Amigo
 versoes:
-  - chordpro: |-
-      Que grande amigo é meu Jesus,
-      tão santo, bom e terno!
-      Sem outro igual, o seu poder,
-      e o seu amor, superno.
-      Para esta ovelha sem vigor
-      olhou com simpatia;
-      e sua tão bondosa mão
-      serviu-me então de guia.
+  - tom: A
+    chordpro: |-
+      [A]Que grande amigo é [E4]meu Je[E]sus,
+      Tão [E/D]santo, bom e [A/C#]terno!
+      Sem [A]outro i[A7]gual, o [D]seu poder,
+      [D#°]E [A]o seu amor, su[E7]per[A]no.
+      Para [E/D]esta ovelha [A/C#]sem vigor,
+      [D]Olhou com [B/D#]simpa[E4]ti - [E]a,
+      [E7]E [A]sua tão [A7]bon-[D]dosa mão,
+      [D#°]Ser - [A]viu-me, então, de [E7]gu - [A]ia.
 
-      Que grande amigo é meu Jesus,
-      de longe quis buscar-me!
-      Desceu, chegou, sofreu, penou,
-      morreu pra resgatar-me!
-      As glórias do seu santo lar
-      renovam meu alento;
-      pois breve espero receber
-      o seu acolhimento.
+      [A]Que grande amigo [E4]é meu Je[E]sus,
+      De [E/D]longe quis bus[A/C#]car-me!
+      Des[A]ceu, che[A7]gou, so[D]freu, penou,
+      [D#°]Mor - [A]reu pra resga[E7]tar-[A]me!
+      As [E/D]glórias do seu [A/C#]santo lar,
+      Re[D]novam [B/D#]meu a[E4]len - [E]to;
+      [E7]Pois [A]breve es[A7]pero [D]receber,
+      [D#°]O [A]seu acolhi[E7]men-[A]to.
 
-      Que grande amigo é meu Jesus,
-      meu guia tão prudente,
-      meu protetor tão ideal,
-      e capitão valente!
-      Sou de Jesus, Jesus é meu
-      por tempos sempiternos,
-      e gozarei de Deus no céu
-      favores seus paternos.
+      [A]Que grande amigo [E4]é meu Je[E]sus,
+      Meu [E/D]guia tão pru[A/C#]dente,
+      Meu [A]protetor [A7]tão [D]ideal,
+      [D#°]E [A]capitão va[E7]len-[A]te!
+      Sou [E/D]de Jesus, Je[A/C#]sus é meu,
+      Por [D]tempos [B/D#]sempi[E4]ter-[E]nos,
+      [E7]E [A]goza[A7]rei de [D]Deus no céu,
+      [D#°]Fa - [A]vores seus pa[E7]ter-[A]nos.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,27 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 453
 titulo: À Peleja
 versoes:
-  - chordpro: |-
-      Sois vós, irmãos, campeões da cruz?
-      Para a campanha vos alistai;
-      Ide, briosos, levar a luz;
-      Cheios de ardor, pelejai!
+  - tom: Bb
+    chordpro: |-
+      [Bb]Sois vós, irmãos, campe[Bb°]ões [Bb]da cruz?
+      [F4]Para a cam[F]panha vos [Eb]alis[Bb]tai;
+      [Bb]Ide briosos le[Bb°]var [Bb]a luz;
+      [C7/4]Cheios de ar[C7]dor pele[F4]jai! [F]
 
-      Oh, com valor, irmãos,
-      Como leais cristãos,
-      Pelo Mestre combatendo,
-      Na peleja entrai!
+      {soc: Coro}
+      [Bb]Oh! [G7]com va[C7]lor, irmãos, [F]como le[Eb/Bb]ais cris[Bb]tãos,
+      [Eb]Pelo [E°]Mestre [Bb/F]comba[Gm]tendo, na [C7]peleja en[F7]trai!
+      [Bb]Oh! [G7]com va[C7]lor, irmãos, [F]como le[Eb/Bb]ais cris[Bb]tãos,
+      [Eb]Pelo [F/Eb]Mestre [Bb/D]combaten[Eb]do, [Bb/F]na pe[F7]leja en[Bb]trai!
+      {eoc}
 
-      Quantos procuram vencer o bem
-      Com sementeiras de joio vil!
-      São inimigos que com desdém
-      Movém-nos guerra sutil!
+      [Bb]Quantos procuram ven[Bb°]cer [Bb]o bem
+      [F4]Com semen[F]teiras de [Eb]joio [Bb]vil!
+      [Bb]São inimigos que [Bb°]com [Bb]des - dém
+      [C7/4]Movem-nos [C7]guerra su[F4]til! [F]
 
-      Bem preparados, oh, resisti
-      Com a Palavra de Deus na mão;
-      Pra combater contra o mal, segui
-      Sempre o fiel Capitão!
+      [Bb]Bem preparados, oh! [Bb°]re[Bb]sis - ti
+      [F4]Com a Pa[F]lavra de [Eb]Deus na [Bb]mão;
+      [Bb]Pra combater contra o [Bb°]mal [Bb]se - gui
+      [C7/4]Sempre o fi[C7]el Capi[F4]tão! [F]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

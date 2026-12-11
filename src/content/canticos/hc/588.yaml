@@ -1,22 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 588
 titulo: Sou Mui Feliz
 versoes:
-  - chordpro: |-
-      Fui pecador, perverso e mau,
-      Longe de Ti vaguei!
-      Mas, mui feliz eu hoje sou,
-      Jesus, meu Deus e Rei.
+  - tom: Ab
+    chordpro: |-
+      [Ab]Fui pecador, per[Db]verso e [Ab]mau,
+      [Fm]Longe de [Bb]Ti va[Eb]guei!
+      [Eb]Mas, mui fe[Ab]liz eu [C]hoje [Fm]sou,
+      [Ab/Eb]Jesus, meu [Eb]Deus e [Ab]Rei.
 
-      Eu percebi a tua voz
-      A me chamar: "Oh, vem!
-      Vem, filho meu! Eu dar-te-ei
-      O meu perdão! Sim, vem!”
+      [Ab]Eu percebi a [Db]tua [Ab]voz
+      [Fm]A me cha[Bb]mar: "Oh, [Eb]vem!
+      [Eb]Vem, filho [Ab]meu! Eu [C]dar-te-[Fm]ei
+      [Ab/Eb]O meu per[Eb]dão! Sim, [Ab]vem!”
 
-      Logo a teus pés, humilde, vim,
-      E me prostrei, Senhor!
-      Oh! sou feliz, porque senti
-      O teu benigno amor!
+      [Ab]Logo a teus pés, hu[Db]milde, [Ab][Fm]vim,
+      E me pros[Bb]trei, Se[Eb]nhor!
+      [Eb]Oh! sou fe[Ab]liz, por[C]que sen[Fm]ti
+      [Ab]O teu be[Eb]nigno a[Ab]mor!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

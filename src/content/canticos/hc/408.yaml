@@ -1,39 +1,41 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 408
 titulo: Abre os Meus Olhos
 versoes:
-  - chordpro: |-
-      Abre os meus olhos em Tua luz,
-      Teu rosto quero ver, Jesus,
-      Põe em meu coração Teu amor.
-      E dá-me a paz e Teu fervor;
-      Humildemente acudo a Ti.
-      Porque Tua terna voz ouvi
-      Meu guia sê, Espírito Consolador.
+  - tom: Ab
+    chordpro: |-
+      [Ab]Abre os meus o[Bbm]lhos em Tua luz,
+      [Eb]Teu rosto quero [Ab]ver, Jesus,
+      [C7]Põe em meu [Fm]cora[C7]ção Teu a[Fm]mor.
+      [Bb]E dá-me a paz e Teu fer[Eb]vor;
+      [Ab]Humildemente a[Bbm]cudo a Ti.
+      [Eb]Porque Tua terna [Ab]voz ouvi
+      [Ab]Meu guia sê, Es[Db]pírito [Eb]Consola[Ab]dor.
 
-      Abro os ouvidos para ouvir
-      Tua Palavra a me ungir.
-      Belas palavras de doce amor,
-      Ó! Meu bendito Salvador,
-      Consagro a Ti meu frágil ser!
-      Para cumprir o Teu querer,
-      Enche meu ser, Espírito Consolador.
+      [Ab]Abro os ouvi[Bbm]dos para ouvir
+      [Eb]Tua Palavra a [Ab]me ungir.
+      [C7]Belas pa[Fm]lavras [C7]de doce a[Fm]mor,
+      Ó! Meu bendito Salva[Eb]dor,
+      [Ab]Consagro a Ti [Bbm]meu frágil ser!
+      [Eb]Para cumprir o [Ab]Teu querer,
+      [Ab]Enche meu ser, Es[Db]pírito [Eb]Consola[Ab]dor.
 
-      Abre-me a mente para ver
-      O Teu amor em gran poder;
-      Dá-me Tua graça, dá-me vigor;
-      Faz-me na luta, vencedor;
-      Sê Tu o meu refugio aqui,
-      Aumenta minha fé em Ti,
-      Sustenta-me, Espírito Consolador.
+      [Ab]Abre-me a men[Bbm]te para ver
+      [Eb]O Teu amor em [Ab]gran poder;
+      [C7]Dá-me Tua [Fm]graça, [C7]dá-me vi[Fm]gor;
+      [Bb]Faz-me na luta, vence[Eb]dor;
+      [Ab]Sê Tu o meu [Bbm]refugio aqui,
+      [Eb]Aumenta mi[Ab]nha fé em Ti,
+      [Ab]Sustenta-me, Es[Db]pírito [Eb]Consola[Ab]dor.
 
-      Abre-me a porta divinal
-      Do Teu palácio de cristal.
-      Pois o Teu lindo rosto Senhor,
-      Quero no céu ver, d’esplendor;
+      [Ab]Abre-me a por[Bbm]ta divinal
+      [Eb]Do Teu palácio [Ab]de cristal.
+      [C7]Pois o Teu [Fm]lindo [C7]rosto Se[Fm]nhor,
+      [Bb]Quero no céu ver, d’esplen[Eb]dor;
       E quando lá enfim entrar,
       Teu santo nome vou louvar
-      Pelo teu bom Espírito Consolador.
+      [Ab]Pelo teu bom Es[Db]pírito [Eb]Consola[Ab]dor.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

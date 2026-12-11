@@ -1,34 +1,43 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 28
 titulo: Nasceu o Redentor
 pessoas:
   - William J.Kirkpatrick (1838-1921) - Francis Bottome (1832-1894)
 versoes:
-  - chordpro: |-
-      Alerta ó terra entoa, o canto que ressoa;
-      O mundo pecador, tem grande sorte e boa!
-      A nova se vos dá, e quão alegre soa: Nasceu o Redentor!
+  - tom: C
+    chordpro: |-
+      A[C]lerta, ó terra, en[C7]toa o [F]canto que res[F#°]soa:
+      O [C/G]mundo peca[Am7]dor tem [D7/9]grande sorte e [Dm7]bo[G7]a.
+      A [C]nova se vos [C7]dá, e [F]quão alegre [F#°]soa:
+      Nas[C/G]ceu o [G4]Re[G7]den[C]tor! [F/G]
 
-      {c: Coro}
-      Nasceu o Redentor, nasceu o Redentor,
-      O eterno Pai do céu seu Filho ao mundo deu,
-      Alerta ó terra entoa, a nova alegre e boa: Nasceu o Redentor!
+      {soc: Coro}
+      Nas[C]ceu o Reden[C5+]tor! Nas[F]ceu o Reden[F#°]tor!
+      O e[C/G]terno Pai do [Am7]céu seu [D7/9]Filho ao mundo [Dm7]deu. [G7]
+      A[C]lerta, ó terra, en[C7]toa a [F]nova alegre e [F#°]boa:
+      Nas[C/G]ceu o [G4]Re[G7]den[C]tor! [F/G]
+      {eoc}
 
-      A noite já passou, a aurora já raiou;
-      O negro e denso véu de todo se rasgou.
-      Dos montes através, o brado ressoou: Nasceu o Redentor!
+      A [C]noite já pas[C7]sou, a au[F]rora já ra[F#°]iou;
+      O [C/G]negro e denso [Am7]véu de [D7/9]todo se ras[Dm7]gou. [G7]
+      Dos [C]montes atra[C7]vés o [F]brado resso[F#°]ou:
+      Nas[C/G]ceu o [G4]Re[G7]den[C]tor! [F/G]
 
-      Nasceu o Rei da paz, num berço humilde jaz;
-      Nas asas desse amor conforto a todos traz;
-      Dizei em alta voz, que Cristo satisfaz: Nasceu o Redentor!
+      Nas[C]ceu o Rei da [C7]paz, num [F]berço humilde [F#°]jaz;
+      Nas [C/G]asas desse a[Am7]mor con[D7/9]forto a todos [Dm7]traz. [G7]
+      Di[C]zei em alta [C7]voz que [F]Cristo satis[F#°]faz:
+      Nas[C/G]ceu o [G4]Re[G7]den[C]tor! [F/G]
 
-      Oh! gozo divinal, amor celestial;
-      Quem pode te sondar ou ter um outro igual?
-      Posso eu da morte réu, gozar ventura tal? Nasceu o Redentor!
+      Oh! [C]gozo divi[C7]nal, a[F]mor celesti[F#°]al,
+      Quem [C/G]pode te son[Am7]dar ou [D7/9]ter um outro i[Dm7]gual? [G7]
+      Posso [C]eu, da morte [C7]réu, go[F]zar ventura [F#°]tal?
+      Nas[C/G]ceu o [G4]Re[G7]den[C]tor! [F/G]
 
-      Ó povos, exultai, nações ó jubilai;
-      Eis finda toda a dor jamais se dá um ai!
-      A virgem deu a luz, a Deus glorificai! Nasceu o Redentor!
+      Ó [C]povos, exul[C7]tai! na[F]ções, oh, jubi[F#°]lai!
+      Eis [C/G]finda toda a [Am7]dor, ja[D7/9]mais se dá um [Dm7]ai; [G7]
+      A [C]virgem deu à [C7]luz; a [F]Deus glorifi[F#°]cai!
+      Nas[C/G]ceu o [G4]Re[G7]den[C]tor! [F/G]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

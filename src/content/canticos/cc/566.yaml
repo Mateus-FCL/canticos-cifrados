@@ -1,33 +1,37 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 566
 titulo: Saudação
 versoes:
-  - chordpro: |-
-      Saudamo-vos, irmãos em Cristo,
-      Lembrando do que temos visto;
-      Nesses anos pelas lutas, tentações,
-      Foram atendidas nossas petições.
-      Toda glória seja ao nome do Senhor;
-      Vinde a ele todos entoar louvor!
+  - tom: Bb
+    chordpro: |-
+      [Bb]Saudamo-vos, ir[Eb]mãos em [Bb]Cris - [Gm]to,
+      [Cm]Lem[F7]brando do que [Bb]temos visto;
+      [Bb/D]Nes[Eb]ses anos pelas [Cm]lutas, tenta[D7]ções,
+      [Gm]Foram aten[C7]didas nossas pe[F7]tições.
+      Toda [Bb]glória seja ao [Eb]nome do Se[Bb]nhor; [Gm]
+      [Cm]Vinde a e[F7]le todos entoar lou[Bb]vor!
 
-      Bem alto agora vamos nós cantar,
-      Que terra e céus virão nos ajudar.
-      Até aqui Deus mesmo nos guiou,
-      E com a sua mão nos ajudou. ( bis )
+      {soc: Coro}
+      Bem [F7]alto agora [Bb]vamos nós cantar,
+      Que a [F/A]terra e os céus vi[C7/G]rão nos [C7]aju[F]dar.
+      [F7]A - [Bb]té aqui Deus [Eb]mesmo nos gui[Bb]ou,
+      [Bb/D]E [Eb]com [Eb/G]a [Bb/F]sua mão nos [F]aju[Bb]dou.
+      {eoc}
 
-      Um dia tão glorioso temos,
-      E ao nosso Pai agradecemos;
-      Pois é ele quem nos dá real prazer
-      E é fiel em nos guardar e proteger.
-      Vinde vós, irmãos, conosco a Deus cantar;
-      Deste gozo vinde, pois, participar!
+      [Bb]Um dia tão glori[Eb]oso [Bb]te-[Gm]mos,
+      [Cm]E ao [F7]nosso Pai agrade[Bb]cemos;
+      [Bb/D]Pois é [Eb]ele que nos [Cm]dá real pra[D7]zer,
+      [Gm]E é fi[C7]el em nos guar[F7]dar e proteger.
+      Vinde [Bb]vós, irmãos, co[Eb]nosco a Deus can[Bb]tar; [Gm]
+      [Cm]Deste [F7]gozo vinde, pois, partici[Bb]par!
 
-      Alegres hoje jubilemos,
-      Ao nosso Salvador cantemos;
-      Ele como filhos seus nos escolheu,
-      Ricas bênçãos ele já nos concedeu.
-      Seja 'Avante!' O nosso lema triunfal,
-      Pois seguimos para o lar celestial!
+      [Bb]Alegres hoje [Eb]ju-[Bb]bile-[Gm]mos,
+      [Cm]Ao [F7]nosso Salva[Bb]dor cantemos;
+      [Bb/D]Ele [Eb]como filhos [Cm]seus nos esco[D7]lheu,
+      [Gm]Ricas [C7]bênçãos ele já nos con[F7]cedeu.
+      Seja “a[Bb]vante!” o nosso [Eb]lema triun[Bb]fal, [Gm]
+      [Cm]Pois se[F7]guimos para o [Bb]lar celestial!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

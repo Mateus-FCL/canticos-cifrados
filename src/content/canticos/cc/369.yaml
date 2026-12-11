@@ -1,42 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 369
 titulo: Só Jesus
 versoes:
-  - chordpro: |-
-      Quem tenho eu no céu, Senhor?
-      Só Jesus, só Jesus.
-      É só Jesus meu Salvador,
-      Só Jesus, só Jesus.
-      Ele o lagar por mim pisou,
-      De sofrimento me livrou,
-      Ele a minha alma fascinou,
-      Meu Jesus, meu Jesus.
+  - tom: D
+    chordpro: |-
+      [D]Quem tenho eu no [G/B]céu, [A/C#]Se-[D]nhor?
+      [D/F#]Só [G]Jesus; [A7]só Je[D]sus.
+      [D]É só Jesus meu [G/B]Sal - [A/C#]va - [D]dor;
+      [D/F#]Só [G]Jesus; [A7]só Je[D]sus.
+      [D]Ele o [D/F#]lagar por [G]mim pi[D]sou;
+      [A4]De sofri[A]mentos [G/D]me li[D]vrou;
+      [D]Ele a mi[D/F#]nha alma [G]fasci[D]nou,
+      [D/F#]Meu [G]Jesus; [A7]meu Je[D]sus.
 
-      Eu não almejo mais prazer;
-      Só Jesus, só Jesus.
-      Gozo só nele posso ter,
-      Em Jesus, em Jesus.
-      Pois a Jesus eu vou seguir,
-      Toda a minha alma vou abrir
-      A Jesus, Jesus.
+      [D]Eu não almejo [G/B]mais [A/C#]pra - [D]zer:
+      [D/F#]Só [G]Jesus; [A7]só Je[D]sus.
+      [D]Gozo só Nele [G/B]pos - [A/C#]so [D]ter,
+      [D/F#]Em [G]Jesus; [A7]em Je[D]sus.
+      [D]Pois a Je[D/F#]sus eu [G]vou se[D]guir;
+      [A4]De seus en[A]sinos [G/D]me nu[D]trir;
+      [D]Toda a mi[D/F#]nha alma [G]vou a[D]brir,
+      [D/F#]A [G]Jesus; [A7]a Je[D]sus.
 
-      E, se vier perseguição?
-      Com Jesus, com Jesus.
-      Ele será o meu quinhão,
-      Só Jesus, só Jesus.
-      Nada me poderá faltar;
-      Quem é que o pode contestar?
-      Pois prometeu bem me guardar,
-      Meu Jesus, meu Jesus.
+      [D]E se vier [G/B]perse - [A/C#]gui - [D]ção?
+      [D/F#]Com [G]Jesus; [A7]com Je[D]sus.
+      [D]Ele será o [G/B]meu [A/C#]qui - [D]nhão,
+      [D/F#]Só [G]Jesus; [A7]só Je[D]sus.
+      [D]Nada me [D/F#]poderá [G]fal[D]tar;
+      [A4]Quem é [A]que o [G/D]pode con[D]testar?
+      [D]Pois prome[D/F#]teu bem [G]me guar[D]dar,
+      [D/F#]Meu [G]Jesus; [A7]meu Je[D]sus.
 
-      Quando esta vida terminar,
-      Só Jesus, só Jesus.
-      Vou em seus braços descançar,
-      De Jesus, de Jesus.
-      Dores me podem retalhar,
-      Ou meus amigos me deixar,
-      Eu, não obstante, vou cantar:
-      Só Jesus, só Jesus.
+      [D]Quando esta vida [G/B]ter - [A/C#]mi - [D]nar,
+      [D/F#]Só [G]Jesus, [A7]só Je[D]sus.
+      [D]Vou em seus braços [G/B]des - [A/C#]can - [D]sar,
+      [D/F#]De [G]Jesus, [A7]de Je[D]sus.
+      [D]Dores me [D/F#]podem re[G]ta[D]lhar;
+      [A4]Ou meus a[A]migos [G/D]me dei[D]xar;
+      [D]Eu, não obs[D/F#]tante, [G]vou can[D]tar:
+      [D/F#]Só [G]Jesus; [A7]só Je[D]sus.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

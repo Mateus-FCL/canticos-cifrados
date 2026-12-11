@@ -1,73 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 578
 titulo: Sossegai!
 versoes:
-  - chordpro: |-
-      — Ó Mestre! O mar se revolta:
-      As ondas nos dão pavor:
-      O céu se reveste de trevas:
-      Não temos um Salvador!
-      Não se te dá que morramos?
-      Podes assim dormir.
-      Se a cada momento nos vemos,
-      Sim, prestes a submergir?
+  - tom: C
+    chordpro: |-
+      [C]Ó, Mestre! O mar se [F]revolta! / [G]As ondas nos dão pa[C]vor!
+      [C]O céu se reveste de [F]trevas, / [G]não temos um Salva[C]dor!
+      [Em]Não se te dá que mor[Am]ramos? / [Am]Podes as[D]sim dor[G]mir,
+      [C]Se a cada mo[Dm]mento nos [G]vemos, sim, [C]prestes a submergir?
 
       {soc: Coro}
-      — “As ondas atendem ao meu mandar:
-      Sossegai!
-      Seja o encapelado mar
-      A ira dos homens, o gênio do mal:
-      Tais águas não podem a nau tragar,
-      Que leva o Senhor, Rei do Céu e mar,
-      Pois todos ouvem o meu mandar:
-      Sossegai! — sossegai!
-      Convosco estou para vos salvar:
-      Sim, sossegai!”
+      [C]“As ondas aten[G]dem ao meu mandar: Sossegai!
+      [C]Seja o encape[G]lado mar,
+      [C/E]A ira dos [F]homens, o gênio do mal:
+      [G]Tais águas não [E]podem a nau tra[Am]gar,
+      [G]Que leva o Se[C]nhor, Rei do Céu e mar,
+      [C]Pois todos [F]ouvem o [C]meu man[Am]dar: Sossegai! Sossegai!
+      [C]Convosco es[F]tou para [C]vos sal[Am]var:
+      [G]Sim, sosse[C]gai!”
       {eoc}
 
-      — Mestre, na minha tristeza
-      Estou quase a sucumbir:
-      A dor que perturba minha alma,
-      Oh! Peço-te, vem banir!
-      De ondas do mal que me encobrem,
-      Quem me fará sair?
-      Pereço, sem ti, oh! meu Mestre!
-      Vem logo, vem me acudir!
+      [C]Mestre, na minha tris[F]teza / [G]Estou quase a sucum[C]bir;
+      [C]A dor que perturba minha [F]alma, / [G]Oh! Peço-te, vem ba[C]nir!
+      [Em]De ondas do mal que me en[Am]cobrem, / [Am]Quem me fa[D]rá sa[G]ir?
+      [C]Pereço, sem ti, oh! meu [Dm]Mestre! / [G]Vem logo, vem me acu[C]dir!
 
       {soc: Coro}
-      — “As ondas atendem ao meu mandar:
-      Sossegai!
-      Seja o encapelado mar
-      A ira dos homens, o gênio do mal:
-      Tais águas não podem a nau tragar,
-      Que leva o Senhor, Rei do Céu e mar,
-      Pois todos ouvem o meu mandar:
-      Sossegai! — sossegai!
-      Convosco estou para vos salvar:
-      Sim, sossegai!”
+      [C]“As ondas aten[G]dem ao meu mandar: Sossegai!
+      [C]Seja o encape[G]lado mar,
+      [C/E]A ira dos [F]homens, o gênio do mal:
+      [G]Tais águas não [E]podem a nau tra[Am]gar,
+      [G]Que leva o Se[C]nhor, Rei do Céu e mar,
+      [C]Pois todos [F]ouvem o [C]meu man[Am]dar: Sossegai! Sossegai!
+      [C]Convosco es[F]tou para [C]vos sal[Am]var:
+      [G]Sim, sosse[C]gai!”
       {eoc}
 
-      — Mestre, chegou a bonança,
-      Em paz eis o céu e o mar!
-      O meu coração goza calma
-      Que não poderá findar.
-      Fica comigo, oh! meu Mestre,
-      Dono da Terra e Céu,
-      E assim chegarei bem seguro
-      Ao porto, destino meu.
+      [C]Mestre, chegou a bo[F]nança, / [G]Em paz eis o céu e o [C]mar!
+      [C]O meu coração goza [F]calma / [G]Que não poderá fin[C]dar.
+      [C]Fica co[E]migo, oh! meu [Am]Mestre, / [G]Dono da [Am]Terra e [D]Céu,[G]
+      [C]E assim chega[F]rei bem se[G]guro / [C]Ao porto, destino meu.
 
       {soc: Coro}
-      — “As ondas atendem ao meu mandar:
-      Sossegai!
-      Seja o encapelado mar
-      A ira dos homens, o gênio do mal:
-      Tais águas não podem a nau tragar,
-      Que leva o Senhor, Rei do Céu e mar,
-      Pois todos ouvem o meu mandar:
-      Sossegai! — sossegai!
-      Convosco estou para vos salvar:
-      Sim, sossegai!”
+      [C]“As ondas aten[G]dem ao meu mandar: Sossegai!
+      [C]Seja o encape[G]lado mar,
+      [C/E]A ira dos [F]homens, o gênio do mal:
+      [G]Tais águas não [E]podem a nau tra[Am]gar,
+      [G]Que leva o Se[C]nhor, Rei do Céu e mar,
+      [C]Pois todos [F]ouvem o [C]meu man[Am]dar: Sossegai! Sossegai!
+      [C]Convosco es[F]tou para [C]vos sal[Am]var:
+      [G]Sim, sosse[C]gai!”
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

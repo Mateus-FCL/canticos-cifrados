@@ -1,39 +1,41 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 190
 titulo: Cristo! Meu Cristo!
 versoes:
-  - chordpro: |-
-      Oh! quanto fez Jesus por mim!
-      Salvou-me do pecado!
-      Até à morte (triste fim),
-      Amou-me o bem amado.
-      Com Deus, o Pai, agora está
-      Jesus, meu Advogado;
-      Morada me concederá
-      Na glória, com o amado.
+  - tom: G
+    chordpro: |-
+      Oh! [G]quanto [D]fez Je[G]sus por mim!
+      Sal[G]vou-me [D]do pe[G]cado!
+      A[G]té à [D]morte ([G]triste fim),
+      A[G]mou-me o [D]bem a[G]mado.
+      Com [G]Deus, o Pai, a[D]gora está
+      Je[G]sus, meu Advo[D]gado;
+      Mo[G]rada [D]me con[G]cederá
+      Na [G]glória, [D]com o a[G]mado.
 
       {soc: Coro}
-      Cristo! meu Cristo!
-      Teu nome é doce, amado!
+      [G]Cristo! meu [D]Cristo!
+      Teu [G]nome é doce, a[D]mado!
       Desejo ver-te, face a face
-      meu Cristo bem amado.
+      meu [G]Cristo [D]bem a[G]mado.
       {eoc}
 
-      Defende como protetor,
-      Segura o pé cansado;
-      E sobre mim, com terno amor.
-      Vigia o bem amado.
-      A minha humilde petição
-      Escuta com agrado;
-      Tranqüilo e débil coração,
-      Repousa em Ti, Amado.
+      De[G]fende [D]como [G]protetor,
+      Se[G]gura o [D]pé can[G]sado;
+      E [G]sobre [D]mim, com [G]terno amor.
+      Vi[G]gia o [D]bem a[G]mado.
+      A mi[G]nha humilde pe[D]tição
+      Es[G]cuta com a[D]grado;
+      Tran[G]qüilo e [D]débil [G]coração,
+      Re[G]pousa em [D]Ti, A[G]mado.
 
       {soc: Coro}
-      Cristo! meu Cristo!
-      Teu nome é doce, amado!
+      [G]Cristo! meu [D]Cristo!
+      Teu [G]nome é doce, a[D]mado!
       Desejo ver-te, face a face
-      meu Cristo bem amado.
+      meu [G]Cristo [D]bem a[G]mado.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

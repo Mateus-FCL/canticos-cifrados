@@ -1,37 +1,39 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 337
 titulo: O Bom Jesus
 versoes:
-  - chordpro: |-
-      Ó bom Jesus, tesouro de poder,
-      Quero sentir-Te. sempre no meu ser!
-      Faz-me andar, oh, sempre nesta luz,
-      Pois dentro de mim vives, ó meu bom Jesus!
+  - tom: D
+    chordpro: |-
+      Ó bom Jesus, te[G]souro de po[D]der,
+      [D]Quero sentir-Te. sempre no meu [A]ser!
+      [D]Faz-me andar, oh, [G]sempre nesta [D]luz,
+      Pois [A]dentro de mim [D]vives, ó meu [A]bom Je[D]sus!
 
       {soc: Coro}
-      Oh! Em mim, Já enfim, ressuscitou Jesus;
-      Das trevas livre estou assim, por Sua luz!
+      Oh! [D]Em mim, Já enfim, res[G]suscitou Je[D]sus;
+      Das [A]trevas livre es[D]tou assim, por [A]Sua [D]luz!
       {eoc}
 
-      O bom Jesus, ó fonte de amor,
-      Faz-me ouvir a Tua voz, Senhor;
-      Sempre viver deli eu quero sim,
-      Ó manifesta mais o Teu poder em mim!
+      O bom Jesus, ó [G]fonte de a[D]mor,
+      [D]Faz-me ouvir a Tua voz, Se[A]nhor;
+      [D]Sempre viver de[G]li eu quero [D]sim,
+      [A]Ó manifesta [D]mais o Teu po[A]der em [D]mim!
 
       {soc: Coro}
-      Oh! Em mim, Já enfim, ressuscitou Jesus;
-      Das trevas livre estou assim, por Sua luz!
+      Oh! [D]Em mim, Já enfim, res[G]suscitou Je[D]sus;
+      Das [A]trevas livre es[D]tou assim, por [A]Sua [D]luz!
       {eoc}
 
       O bom Jesus, real Consolador,
       Longe de Ti está o pecador!
-      Vives em mim, és minha salvação;
-      Só é feliz, o que Te tem no Coração!
+      [D]Vives em mim, és [G]minha salva[D]ção;
+      Só [A]é feliz, o [D]que Te tem no [A]Cora[D]ção!
 
       {soc: Coro}
-      Oh! Em mim, Já enfim, ressuscitou Jesus;
-      Das trevas livre estou assim, por Sua luz!
+      Oh! [D]Em mim, Já enfim, res[G]suscitou Je[D]sus;
+      Das [A]trevas livre es[D]tou assim, por [A]Sua [D]luz!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

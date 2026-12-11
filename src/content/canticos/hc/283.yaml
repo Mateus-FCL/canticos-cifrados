@@ -1,71 +1,73 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 283
 titulo: O Pastor e as Ovelhas
 versoes:
-  - chordpro: |-
-      Ama o Pastor as ovelhas,
-      Com um amor paternal,
-      Ama o Pastor seu rebanho,
-      Com um amor sem igual;
-      Ama o Pastor inda outras,
-      Que desgarradas estão,
-      E comovido as procura,
-      Por onde quer qu’elas vão.
+  - tom: Ab
+    chordpro: |-
+      [Ab]Ama o Pastor as ovelhas,
+      [Db]Com um amor pater[Ab]nal,
+      [Ab]Ama o Pastor seu rebanho,
+      [Bb]Com um amor sem i[Eb]gual;
+      [Eb]Ama o Pastor inda ou[Ab]tras,
+      [Ab]Que desgarradas es[Eb]tão,
+      [Ab]E comovido as pro[Db]cura,
+      [Eb]Por onde quer qu’elas [Ab]vão.
 
       {soc: Coro}
-      Pelos desertos errantes,
-      Vêem-se a sofrer penas mil,
-      Ele ao achá-las, nos ombros
-      Leva-as ditoso, ao redil.
+      [Fm]Pelos desertos er[C]rantes,
+      [Fm]Vêem-se a so[Db]frer penas [C]mil,
+      [Ab]Ele ao achá-las, nos [Db]ombros
+      [Eb]Leva-as ditoso, ao re[Ab]dil.
       {eoc}
 
       Ama o Pastor seus cordeiros,
       Com inefável amor,
-      Aos que, às vezes, perdidos,
-      Gemendo se ouvem de dor.
-      Vede o Pastor comovido
-      Pelas colinas vagar,
-      E os cordeiros nos ombros,
-      Vede-O, levando ao lugar.
+      [Ab]Aos que, às vezes, perdidos,
+      [Bb]Gemendo se ouvem de [Eb]dor.
+      [Eb]Vede o Pastor como[Ab]vido
+      [Ab]Pelas colinas va[Eb]gar,
+      [Ab]E os cordeiros nos [Db]ombros,
+      [Eb]Vede-O, levando ao lu[Ab]gar.
 
       {soc: Coro}
-      Pelos desertos errantes,
-      Vêem-se a sofrer penas mil,
-      Ele ao achá-las, nos ombros
-      Leva-as ditoso, ao redil.
+      [Fm]Pelos desertos er[C]rantes,
+      [Fm]Vêem-se a so[Db]frer penas [C]mil,
+      [Ab]Ele ao achá-las, nos [Db]ombros
+      [Eb]Leva-as ditoso, ao re[Ab]dil.
       {eoc}
 
-      Ama as noventa e nove,
-      Que no redil abrigou;
-      Ama a que, desgarrada.
-      No campo se desviou;
-      "Ó minha ovelha perdida!"
-      Clama o dolente Pastor;
-      Quem irá em sua ajuda,
-      Para salvá-la, Senhor?
+      [Ab]Ama as noventa e nove,
+      [Db]Que no redil abri[Ab]gou;
+      [Ab]Ama a que, desgarrada.
+      [Bb]No campo se des[Eb]viou;
+      "Ó minha ovelha perdi[Ab]da!"
+      [Ab]Clama o dolente Pas[Eb]tor;
+      [Ab]Quem irá em sua a[Db]juda,
+      [Eb]Para salvá-la, Se[Ab]nhor?
 
       {soc: Coro}
-      Pelos desertos errantes,
-      Vêem-se a sofrer penas mil,
-      Ele ao achá-las, nos ombros
-      Leva-as ditoso, ao redil.
+      [Fm]Pelos desertos er[C]rantes,
+      [Fm]Vêem-se a so[Db]frer penas [C]mil,
+      [Ab]Ele ao achá-las, nos [Db]ombros
+      [Eb]Leva-as ditoso, ao re[Ab]dil.
       {eoc}
 
-      São delicados teus pastos,
-      Mui quietas tuas águas são;
-      Eis-nos aqui. ó bom Mestre,
-      Dá-nos veraz direção,
-      Faz-nos obreiros zelosos,
-      Enche-nos de santo amor,
-      Pelas ovelhas perdidas
-      Do Teu redil, bom Senhor.
+      [Ab]São delicados teus pastos,
+      [Db]Mui quietas tuas águas [Ab]são;
+      [Ab]Eis-nos aqui. ó bom Mestre,
+      [Bb]Dá-nos veraz dire[Eb]ção,
+      [Eb]Faz-nos obreiros zelo[Ab]sos,
+      [Ab]Enche-nos de santo a[Eb]mor,
+      [Ab]Pelas ovelhas per[Db]didas
+      [Eb]Do Teu redil, bom Se[Ab]nhor.
 
       {soc: Coro}
-      Pelos desertos errantes,
-      Vêem-se a sofrer penas mil,
-      Ele ao achá-las, nos ombros
-      Leva-as ditoso, ao redil.
+      [Fm]Pelos desertos er[C]rantes,
+      [Fm]Vêem-se a so[Db]frer penas [C]mil,
+      [Ab]Ele ao achá-las, nos [Db]ombros
+      [Eb]Leva-as ditoso, ao re[Ab]dil.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

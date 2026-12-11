@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 73
 titulo: Vem, Vem a Mim
 versoes:
-  - chordpro: |-
-      Pecador escuta a voz do Senhor:
-      "Se estás cansado, ó vem descansar;
-      Vem, não te detenhas; sem nenhum temor,
-      Deixa o teu fardo e vem repousar”.
+  - tom: C
+    chordpro: |-
+      [C]Pecador escuta a voz do Senhor:
+      "[G]Se estás cansado, ó vem descan[C]sar;
+      [C]Vem, não te detenhas; [F]sem nenhum te[C]mor,
+      [C]Deixa o teu [F]far[G]do e vem repou[C]sar”.
 
       {soc: Coro}
       Vem, vem a Mim e descansarás;
-      Toma o Meu Jugo e Te guiarei;
-      Sou humilde, manso, dou-Te minha paz;
-      Ó vem, hoJe mesmo, e Te salvarei.
+      [F]Toma o Meu [C]Jugo [D]e Te guia[G]rei;
+      [C]Sou humilde, manso, [F]dou-Te minha [C]paz;
+      Ó vem, hoJe [F]mesmo, [G]e Te salva[C]rei.
       {eoc}
 
-      Vem a Deus, faminto, pobre mesmo assim;
-      Há maná celeste, preparado já;
-      Grátis é a festa, p'ra ti e p'ra mim,
-      Cristo te convida, vem e cearás.
+      [C]Vem a Deus, faminto, pobre mesmo assim;
+      [G]Há maná celeste, preparado [C]já;
+      [C]Grátis é a festa, [F]p'ra ti e p'ra [C]mim,
+      [C]Cristo te con[F]vida, [G]vem e cea[C]rás.
 
       {soc: Coro}
       Vem, vem a Mim e descansarás;
-      Toma o Meu Jugo e Te guiarei;
-      Sou humilde, manso, dou-Te minha paz;
-      Ó vem, hoJe mesmo, e Te salvarei.
+      [F]Toma o Meu [C]Jugo [D]e Te guia[G]rei;
+      [C]Sou humilde, manso, [F]dou-Te minha [C]paz;
+      Ó vem, hoJe [F]mesmo, [G]e Te salva[C]rei.
       {eoc}
 
-      Andas desviado, longe do redil?
-      Deixa de vagar e vem ao bom Pastor;
-      Pelos montes, vales, há perigos mil?
-      Volta ao rebanho do teu Salvador.
+      [C]Andas desviado, longe do redil?
+      [G]Deixa de vagar e vem ao bom Pas[C]tor;
+      [C]Pelos montes, vales, [F]há perigos [C]mil?
+      [C]Volta ao re[F]banho [G]do teu Salva[C]dor.
 
       {soc: Coro}
       Vem, vem a Mim e descansarás;
-      Toma o Meu Jugo e Te guiarei;
-      Sou humilde, manso, dou-Te minha paz;
-      Ó vem, hoJe mesmo, e Te salvarei.
+      [F]Toma o Meu [C]Jugo [D]e Te guia[G]rei;
+      [C]Sou humilde, manso, [F]dou-Te minha [C]paz;
+      Ó vem, hoJe [F]mesmo, [G]e Te salva[C]rei.
       {eoc}
 
-      Crendo tu, em Cristo, salvação terás;
-      Gozo, paz perfeita, tudo que é mister;
-      Cristo não despreza, nem rejeitará
-      Todo o que contrito a Ele vier.
+      [C]Crendo tu, em Cristo, salvação terás;
+      [G]Gozo, paz perfeita, tudo que é mis[C]ter;
+      [C]Cristo não despreza, [F]nem rejeita[C]rá
+      To[C]do o que contri[F]to [G]a Ele [C]vier.
 
       {soc: Coro}
       Vem, vem a Mim e descansarás;
-      Toma o Meu Jugo e Te guiarei;
-      Sou humilde, manso, dou-Te minha paz;
-      Ó vem, hoJe mesmo, e Te salvarei.
+      [F]Toma o Meu [C]Jugo [D]e Te guia[G]rei;
+      [C]Sou humilde, manso, [F]dou-Te minha [C]paz;
+      Ó vem, hoJe [F]mesmo, [G]e Te salva[C]rei.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

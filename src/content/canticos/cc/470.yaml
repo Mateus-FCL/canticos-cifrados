@@ -1,27 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 470
 titulo: O Combate
 versoes:
-  - chordpro: |-
-      Cristo vos chama, crentes fiéis,
-      Pra obedecerdes às suas leis;
-      Firmes na causa, sim, combater,
-      Sempre cumprindo vosso dever.
+  - tom: G
+    chordpro: |-
+      [G]Cris - [C/D]to vos [G]chama, [C]cren-[D]tes [G]fiéis,
+      [D7]Pra obede[G]cerdes [A7]às suas [D]leis;
+      [G]Fir - [C/D]mes na [G]causa, [C]sim, [D]comba[G]ter,
+      [C]Sem-[D/C]pre [G/B]cum[Em]prindo [Am]vos-[D]so de[G]ver.
 
-      Eia, avante, dando combate ao pecado,
-      Atendendo ao mando do bom Salvador!
-      Firmes, crentes, sempre fiéis, bem unidos;
-      A vitória é do bom Redentor!
+      {soc: Coro}
+      [G]Eia [G#°]a - [D7/A]vante, [D7]dando combate ao pe[G]cado,
+      [G]A - [G#°]ten - [D7/A]dendo ao [A7]mando do bom Salva[D]dor!
+      [G]Fir - [G#°]mes, [D7/A]crentes, [D7]sempre fiéis, bem u[G]nidos,
+      [G]A [G5+]vi - [C]tória [G/D]é do bom [D]Reden[G]tor!
+      {eoc}
 
-      Cristo vos chama; dai-lhe atenção!
-      Vinde dispostos, em união;
-      Vossa armadura logo tomai;
-      Por sua causa sempre lutai!
+      [G]Cris - [C/D]to vos [G]chama; [C]dai-lhe a[D]ten[G]ção!
+      [D7]Vinde dis[G]postos, [A7]em uni[D]ão,
+      [G]Vos - [C/D]sa arma[G]dura [C]lo-[D]go to[G]mai;
+      [C]Por [D/C]sua [G/B]causa [Em]sem-[Am]pre lu[D]tai![G]
 
-      Logo o conflito terminará;
-      Cristo, com glória, cedo virá;
-      Crentes, lutai, pois, com santo ardor
-      Por Cristo, o Mestre, Rei vencedor!
+      [G]Logo [C/D]o con[G]flito [C]ter-[D]mi-na[G]rá;
+      [D7]Cristo com [G]glória [A7]cedo vi[D]rá;
+      [G]Cren-[C/D]tes, lu[G]tai, pois, [C]com santo [D]ar[G]dor
+      [C]Por [D/C]Cristo, o [G/B]Mestre, [Em]Rei [Am]ven[D]ce[G]dor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

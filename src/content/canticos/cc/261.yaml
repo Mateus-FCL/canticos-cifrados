@@ -1,32 +1,34 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 261
 titulo: Alma Ansiosa
 versoes:
-  - chordpro: |-
-      Só vejo trevas e furor,
-      Da tempestade o furação;
-      Só vejo, cheio de pavor,
-      Perigo, morte, assolação.
+  - tom: F
+    chordpro: |-
+      [F]Só vejo trevas [C7]e fu[F]ror,
+      Da tem[F]pes[F/A]tade o [C7/G]fu - [F]ra-[C]ção;
+      [Gm]Só vejo, [C7]cheio [F]de pa - [C7]vor, [F]
+      [Bb]Perigo, [F/C]morte, as[C4]so - [C]la[F]ção.
 
-      Aflito, estou a procurar,
-      Para minha alma um Salvador;
-      Corrido tenho terra e mar,
-      Nenhum achei eu de valor.
+      [F]Aflito estou a [C7]procu[F]rar,
+      Para [F]minha [F/A]alma um [C7/G]sal - [F]va-[C]dor;
+      [Gm]Corrido [C7]tenho [F]terra e [C7]mar, [F]
+      [Bb]Nenhum a[F/C]chei eu [C4]de [C]va-[F]lor.
 
-      Meus olhos elevei ao céu,
-      Clamei aos anjos com ardor;
-      Da lei eu, um maldito réu,
-      Pedi perdão pra o pecador.
+      [F]Meus olhos ele[C7]vei ao [F]céu,
+      Clamei aos [F]anjos [F/A]com [C7/G] ar-[F]dor, [C]
+      [Gm]Da lei eu [C7]um mal[F]di - to [C7]réu, [F]
+      [Bb]Pedi per[F/C]dão pra o [C4]pe - [C]ca[F]dor.
 
-      Resposta em coro pude ouvir:
-      'Perdão pra ti aqui não há;
-      Só Cristo pode te remir,
-      E salvação só ele dá.'
+      [F]Resposta em coro [C7]pude ou[F]vir:
+      Perdão pra [F]ti a[F/A]qui [C7/G] não [F]há; [C]
+      [Gm]Só Cristo [C7]pode [F]te re - [C7]mir, [F]
+      [Bb]E salva[F/C]ção só [C4]e - [C]le [F]dá.
 
-      Ao pé da cruz estou, Senhor!
-      Contrito, rogo a ti perdão;
-      E, por teu sangue remidor,
-      Eu peço minha salvação.
+      [F]Ao pé da cruz, es[C7]tou, Se[F]nhor!
+      Con[F]trito [F/A]rogo a [C7/G]ti [F] per-[C]dão;
+      [Gm]Só por teu [C7]sangue [F]re-mi-[C7]dor, [F]
+      [Bb]Eu peço [F/C]minha [C4]sal-[C]va-[F]ção.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

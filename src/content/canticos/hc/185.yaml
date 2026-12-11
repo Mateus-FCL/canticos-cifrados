@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 185
 titulo: Invocação e Louvor
 versoes:
-  - chordpro: |-
-      Vem Tu, ó Rei dos reis.
-      Guiar os teus fiéis p’ra Te louvar.
-      Grande e glorioso Ser, Pai de todo o poder,
-      Vem sobre nós reger, oh! Deus sem par!
+  - tom: F
+    chordpro: |-
+      [F]Vem [Dm][Bb]Tu, ó [C]Rei dos reis.
+      [F]Guiar os [C]teus [Dm]fiéis [Bb]p’ra [C]Te lou[F]var.
+      [F]Grande e glorioso Ser, [C]Pai de todo o poder,
+      [F]Vem sobre nós reger, [Bb]oh! [C]Deus sem [F]par!
 
-      Vem Tu, Verbo de Deus,
-      Fazer chegar aos céus nossa oração.
-      Vem, sim, abençoar teu povo e prosperar
-      Mensagem que falar da salvação.
+      [F]Vem [Dm]Tu, [Bb]Ver[C]bo de Deus,
+      [F]Fazer che[C]gar aos [Dm]céus [Bb]nos[C]sa ora[F]ção.
+      [F]Vem, sim, abençoar [C]teu povo e prosperar
+      [F]Mensagem que fa[Bb]lar da [C]salva[F]ção.
 
-      Vem. Tu. Consolador,
-      Inspira e dá fervor às orações;
-      Espírito de paz, afasta Satanás,
-      E plena graça traz aos corações.
+      [F][Dm]Vem. Tu. [Bb]Con[C]solador,
+      [F]Inspira e [C]dá fer[Dm]vor [Bb]às [C]ora[F]ções;
+      [F]Espírito de paz, [C]afasta Satanás,
+      [F]E plena graça traz [Bb]aos [C]cora[F]ções.
 
-      Ao grande trino Deus
-      Louvem os anjos Seus e nós também,
-      A Deus nosso Senhor: Pai, Filho e Condutor
-      Louvemos com fervor, pra sempre. Amém.
+      [F]Ao [Dm]gran[Bb]de [C]trino Deus
+      [F]Louvem os [C]anjos [Dm][Bb]Seus e [C]nós tam[F]bém,
+      [F]A Deus nosso Senhor: [C]Pai, Filho e Condutor
+      [F]Louvemos com fervor, [Bb]pra [C]sempre. A[F]mém.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

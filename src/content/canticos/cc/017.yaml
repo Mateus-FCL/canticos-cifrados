@@ -1,4 +1,5 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
+# Revisar: acordes não entendidos e tirados: (F7)
 hinario: cc
 numero: 17
 titulo: O Amor de Deus
@@ -6,25 +7,24 @@ pessoas:
   - Phillip P.Bliss (1838-1876)
   - Stuart E.McNair (1867-1959)
 versoes:
-  - chordpro: |-
-      Decorridos eras são, desde que aos judeus;
-      Cristo fez proclamação do grande amor de Deus.
-      Que profundo amor se via, quando aqui andou
-      Terna, santa simpatia Ele nos mostrou!
+  - tom: Bb
+    chordpro: |-
+      [Bb]Decorridas eras [Gm]são, [F7]Desde que aos ju[Bb]deus
+      [Eb]Cristo fez pro[Bb]cla[Gm]mação, Do [C7]grande amor de [F7]Deus.
 
-      Veio aos cegos vista dar, Luz nas trevas ser;
-      Pecadores quis salvar, perdidos recolher.
-      Que profundo amor se via, quando aqui andou
-      Terna, santa simpatia Ele nos mostrou!
+      {soc: Coro}
+      [Bb]Que profundo amor se [Gm]via, [F7]Quando aqui an[Bb]dou!
+      [Eb]Terna, santa simpa[Cm]tia, [F7]Ele nos mos[Bb]trou! 
+      {eoc}
 
-      Nunca os pobres desprezou, sempre os recebeu;
-      Paga sempre recusou, de graça tudo deu.
-      Que profundo amor se via, quando aqui andou
-      Terna, santa simpatia Ele nos mostrou!
+      [Bb]Veio aos cegos vista [Gm]dar, [F7]Luz nas trevas [Bb]ser;
+      [Eb]Pecadores [Bb]quis sal[Gm]var, Per[C7]didos reco[F7]lher.
 
-      Tempos já passados são, Cristo o mesmo é;
-      Vida, vista Salvação, obtem se pela fé.
-      Que profundo amor se via, quando aqui andou
-      Terna, santa simpatia Ele nos mostrou!
+      [Bb]Nunca os pobres despre[Gm]zou, [F7]Sempre os rece[Bb]beu;
+      [Eb]Paga sempre [Bb]recu[Gm]sou; De [C7]graça tudo [F7]deu.
+
+      [Bb]Tempos já passados [Gm]são, [F7]Cristo o mesmo [Bb]é;
+      [Eb]Vida, vista, [Bb]sal[Gm]vação, Ob[C7]têm-se pela [F7]fé.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

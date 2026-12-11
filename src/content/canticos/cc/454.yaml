@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 454
 titulo: Vitórias nas Lutas
@@ -6,22 +6,26 @@ pessoas:
   - Samuel W.Beazley
   - Manuel Avelino de Souza (1886-1962)
 versoes:
-  - chordpro: |-
-      Temos por lutas passado, Umas temíveis cruéis;
-      Mas o Senhor tem livrado, Delas seu servos fiéis!
-      Força e poder nos dado, Ele nos tem sustentado!
-      Dando-nos Sua mão, vida de paz, Salvação
+  - tom: F
+    chordpro: |-
+      [F]Temos por [Bb/C]lutas pas[F]sado, umas te[F/A]míveis, cru[C7/4/G]éis; [C7]
+      [C7]Mas o Senhor tem li[Gm]vrado [C7]delas seus servos fi[F]éis. [Bb/C]
+      [F]Força e po[Bb/C]der nos [F]tem dado; [D7]ele nos tem susten[Gm]tado,
+      [C/Bb]Dando-nos [F/A]sua mão, [Dm]vida de [Bb]paz, perdão, [G7]Sal-[C7]va-[F]ção!
 
-      {c: Coro}
-      Sim Deus é por nós, Quem nos vencerá?
-      Dar nos á poder real, Deus nos guardará!
-      Defender-nos-á, livrará do mal
-      Vamos irmãos cantar, Nosso Senhor louvar exaltar!
+      {soc: Coro}
+      [F]Sim, [C]Deus [F]é [C]por [F]nós! Quem [Dm]nos [A/C#]ven - [Dm]ce - [A/C#]rá? [Dm]
+      [Gm]Dar-nos-á poder re[C7]al; [G7]Deus nos guarda[C]rá. [C7]
+      [F]De-[C]fen-[F]der-[C]nos-[F]á, [Bb]li - [D7]vra - [Gm]rá [D7]do [Gm]mal;
+      [C/Bb]Vamos, ir[F/A]mãos, cantar, [Dm]nosso
+      Se[Bb]nhor louvar, [G7]e - [C7]xal-[F]tar!
+      {eoc}
 
-      Sim Deus nos tem prometido, Uma vitória cabal;
-      Não se tem Ele esquecido Que na palavra real!
-      Ele nos tem protegido, Tudo nos tem garantido!
-      Graça e favor sem par,
-      Sim todo o bem estar quer nos dar
+      [F]Sim, Deus nos [Bb/C]tem prome[F]tido uma vi[F/A]tória ca[C7/4/G]bal; [C7]
+      [C7]Não se tem ele esque[Gm]cido [C7]que na palavra re[F]al [Bb/C]
+      [F]Ele nos [Bb/C]tem prote[F]gido, [D7]tudo nos tem garan[Gm]tido
+      [C/Bb]Graça e fa[F/A]vor sem par,
+      [Dm]Sim, todo o [Bb]bem estar [G7]quer [C7]nos [F]dar!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

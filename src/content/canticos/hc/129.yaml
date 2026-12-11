@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 129
 titulo: A Fonte Salvadora
 versoes:
-  - chordpro: |-
+  - tom: F
+    chordpro: |-
       Ó pecador, vem à fonte,
       Com o teu fardo de dor,
-      Vem Sepultá-lo nas águas;
-      Paz acharás no Senhor.
+      [F]Vem Sepultá-lo nas águas;
+      [F]Paz acha[C]rás no Se[F]nhor.
 
       {soc: Coro}
-      Depressa vem, depressa vem!
-      Um só instante não queiras perder;
-      Jesus espera salvar-te;
-      Mercê p’ra ti, Ele tem.
+      [Bb]Depressa vem, [F]depressa vem!
+      [Bb]Um só ins[F]tante não [C]queiras perder;
+      Je[F]sus espera salvar-te;
+      [F]Mercê p’ra [C]ti, Ele [F]tem.
       {eoc}
 
-      Como estás, vem à fonte,
-      Jesus esperando está;
-      E tua alma manchada
-      Alva e pura será.
+      [F]Como estás, vem à fonte,
+      [F]Jesus es[C]perando está;
+      [F]E tua alma manchada
+      [F]Alva e [C]pura se[F]rá.
 
       {soc: Coro}
-      Depressa vem, depressa vem!
-      Um só instante não queiras perder;
-      Jesus espera salvar-te;
-      Mercê p’ra ti, Ele tem.
+      [Bb]Depressa vem, [F]depressa vem!
+      [Bb]Um só ins[F]tante não [C]queiras perder;
+      Je[F]sus espera salvar-te;
+      [F]Mercê p’ra [C]ti, Ele [F]tem.
       {eoc}
 
-      O Salvador não despreza
-      Quem, arrependido, crer.
-      A vida eterna esperando
-      De Suas mãos receber.
+      [F]O Salvador não despreza
+      [F]Quem, arre[C]pendido, crer.
+      [F]A vida eterna esperando
+      [F]De Suas [C]mãos rece[F]ber.
 
       {soc: Coro}
-      Depressa vem, depressa vem!
-      Um só instante não queiras perder;
-      Jesus espera salvar-te;
-      Mercê p’ra ti, Ele tem.
+      [Bb]Depressa vem, [F]depressa vem!
+      [Bb]Um só ins[F]tante não [C]queiras perder;
+      Je[F]sus espera salvar-te;
+      [F]Mercê p’ra [C]ti, Ele [F]tem.
       {eoc}
 
-      Vem ser curado na fonte;
-      Jesus a paz te quer dar;
-      Vem, humilhado e Contrito,
-      Tua alma purificar.
+      [F]Vem ser curado na fonte;
+      [F]Jesus a [C]paz te quer dar;
+      [F]Vem, humilhado e Contrito,
+      [F]Tua alma pu[C]rifi[F]car.
 
       {soc: Coro}
-      Depressa vem, depressa vem!
-      Um só instante não queiras perder;
-      Jesus espera salvar-te;
-      Mercê p’ra ti, Ele tem.
+      [Bb]Depressa vem, [F]depressa vem!
+      [Bb]Um só ins[F]tante não [C]queiras perder;
+      Je[F]sus espera salvar-te;
+      [F]Mercê p’ra [C]ti, Ele [F]tem.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

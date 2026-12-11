@@ -1,32 +1,27 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 263
 titulo: Luz Divina
 versoes:
-  - chordpro: |-
-      Oh, vem, divina luz,
-      As trevas dissipar!
-      Oh, vem-me alumiar!
-      Oh, vem, divina luz!
+  - tom: F
+    chordpro: |-
+      [F]Oh! vem, divina Luz, As [F]trevas [C]dissi[F]par;
+      Oh! [C]vem me alumi[F]ar! Oh! [C]vem, di[G]vina [C]Luz!
 
-      Oh, vem, divina luz,
-      Converte o coração,
-      E dá-me a salvação!
-      Oh, vem, divina luz!
+      {soc: Coro}
+      Sem [F]luz nas [D7]trevas [Gm]vivo;
+      Na [C7]alma que se [F4]humi-[F]lha
+      Ó [A7]Luz divina, [Dm]brilha; [D/F#]Bri - [Gm]lhar a[C7]gora [F]vem!
+      {eoc}
 
-      Amor celeste, vem,
-      Vem inundar meu ser,
-      E o ódio desfazer.
-      Amor celeste, vem!
+      Oh! [F]vem, divina Luz, Con[F]verte o [C]cora[F]ção;
+      E [C]dá-me a salva[F]ção! Oh! [C]vem, di[G]vina [C]Luz!
 
-      Oh, vem tu, meu Senhor,
-      Habita no meu lar!
-      Erige o teu altar
-      Em mim, ó Salvador!
+      A[F]mor celeste, vem, Vem i[F]nundar [C]meu [F]ser,
+      E o [C]ódio desfa[F]zer. A[C]mor ce[G]leste, [C]vem!
 
-      Sem luz, nas trevas vivo;
-      Na alma que se humilha,
-      Ó luz divina, brilha;
-      Brilhar agora vem!
+      Oh! [F]vem Tu, meu Senhor, Ha[F]bita [C]no meu [F]lar;
+      E[C]rige o teu al[F]tar, Em [C]mim, ó [G]Salva[C]dor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 133
 titulo: No Rol do livro
 versoes:
-  - chordpro: |-
+  - tom: Bb
+    chordpro: |-
       Teu nome, por inteiro, escrito está nos céus
-      No livro do Cordeiro, no livro do bom Deus,
-      Teremos a vitória, olhando no Senhor;
-      Por isso, damos glórias e gran louvor.
+      No [Bb]livro do Cordeiro, no [C]livro do bom [F]Deus,
+      Te[Bb]remos a vitória, o[Eb]lhando no Se[Bb]nhor;
+      [Bb]Por isso, damos glórias e [F]gran lou[Bb]vor.
 
       {soc: Coro}
-      Teu nome escrito, irmão, está por Deus,
-      No livro da vida, no rol dos filhos Seus,
-      Teu nome escrito, irmão, está nos céus;
-      Oh! glória, aleluia! Amém.
+      Teu [Bb]nome escrito, ir[Eb]mão, está por [Bb]Deus,
+      No [Bb]livro da vida, no [F]rol dos filhos Seus,
+      Teu [Bb]nome escrito, ir[Eb]mão, está nos [Bb]céus;
+      Oh! [Bb]glória, aleluia! A[F][Bb]mém.
       {eoc}
 
-      Alegres nós andamos na graça do Senhor;
-      E nela nós achamos poder consolador!
-      De Cristo recebemos, ajuda e vigor;
-      Avante, pois marchemos, sem mais temor.
+      A[Bb]legres nós andamos na [Eb]graça do Se[Bb]nhor;
+      E [Bb]nela nós achamos po[C]der consola[F]dor!
+      De [Bb]Cristo recebemos, a[Eb]juda e vi[Bb]gor;
+      A[Bb]vante, pois marchemos, sem [F]mais te[Bb]mor.
 
       {soc: Coro}
-      Teu nome escrito, irmão, está por Deus,
-      No livro da vida, no rol dos filhos Seus,
-      Teu nome escrito, irmão, está nos céus;
-      Oh! glória, aleluia! Amém.
+      Teu [Bb]nome escrito, ir[Eb]mão, está por [Bb]Deus,
+      No [Bb]livro da vida, no [F]rol dos filhos Seus,
+      Teu [Bb]nome escrito, ir[Eb]mão, está nos [Bb]céus;
+      Oh! [Bb]glória, aleluia! A[F][Bb]mém.
       {eoc}
 
-      Nós criaturas, somos remidas por Jesus,
-      No qual eleitos fomos, pra desfrutar a luz,
-      Nós temos, por herança, Jesus nos altos céus,
-      Também a esperança de ver a Deus.
+      Nós [Bb]criaturas, somos re[Eb]midas por Je[Bb]sus,
+      No [Bb]qual eleitos fomos, pra [C]desfrutar a [F]luz,
+      Nós [Bb]temos, por herança, Je[Eb]sus nos altos [Bb]céus,
+      Tam[Bb]bém a esperança de [F]ver a [Bb]Deus.
 
       {soc: Coro}
-      Teu nome escrito, irmão, está por Deus,
-      No livro da vida, no rol dos filhos Seus,
-      Teu nome escrito, irmão, está nos céus;
-      Oh! glória, aleluia! Amém.
+      Teu [Bb]nome escrito, ir[Eb]mão, está por [Bb]Deus,
+      No [Bb]livro da vida, no [F]rol dos filhos Seus,
+      Teu [Bb]nome escrito, ir[Eb]mão, está nos [Bb]céus;
+      Oh! [Bb]glória, aleluia! A[F][Bb]mém.
       {eoc}
 
-      Contentes, levantemos os olhos para os céus,
-      Escritos nós já temos, os nomes, lá por Deus;
-      Sentindo grande gozo, servindo ao Senhor,
-      Ao Todo-poderoso, ao Redentor.
+      Con[Bb]tentes, levantemos [Eb]os olhos para os [Bb]céus,
+      Es[Bb]critos nós já temos, os [C]nomes, lá por [F]Deus;
+      Sen[Bb]tindo grande gozo, ser[Eb]vindo ao Se[Bb]nhor,
+      Ao [Bb]Todo-poderoso, ao [F]Reden[Bb]tor.
 
       {soc: Coro}
-      Teu nome escrito, irmão, está por Deus,
-      No livro da vida, no rol dos filhos Seus,
-      Teu nome escrito, irmão, está nos céus;
-      Oh! glória, aleluia! Amém.
+      Teu [Bb]nome escrito, ir[Eb]mão, está por [Bb]Deus,
+      No [Bb]livro da vida, no [F]rol dos filhos Seus,
+      Teu [Bb]nome escrito, ir[Eb]mão, está nos [Bb]céus;
+      Oh! [Bb]glória, aleluia! A[F][Bb]mém.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

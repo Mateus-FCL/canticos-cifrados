@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 338
 titulo: Quero Jesus, Tua Luz
 versoes:
-  - chordpro: |-
-      Quero sempre, Jesus, receber Tua luz,
-      Revestir-me do Consolador;
-      E um dia nos céus, junto ao trono de Deus,
-      Fruirei abundante amor!
+  - tom: F
+    chordpro: |-
+      Quero [F]sempre, Jesus, rece[Bb]ber Tua luz,
+      Reves[C]tir-me do Consola[F]dor;
+      E um [F]dia nos céus, junto ao [Bb]trono de [C]Deus,
+      Frui[F]rei abun[C]dante a[F]mor!
 
       {soc: Coro}
-      Ó Jesus, guarda o meu coração,
-      Nele faz Tua eterna habitação,
-      Quero sempre Teu nome louvar!
-      Pois quiseste minh’alma resgatar!
+      Ó Je[Bb]sus, guarda o meu cora[F]ção,
+      Nele [C]faz Tua e[G]terna habita[C]ção,
+      Quero [F]sempre Teu nome lou[Gm]var!
+      Pois qui[C]seste minh’alma resga[F]tar!
       {eoc}
 
-      Sob o sangue estarei abrigado da lei,
-      Do pecado e da vil tentação;
-      Neste sangue há paz, gozo que satisfaz
-      E certeza de vem perdão!
+      Sob o [F]sangue estarei abri[Bb]gado da lei,
+      Do pe[C]cado e da vil tenta[F]ção;
+      Neste [F]sangue há paz, gozo [Bb]que satis[C]faz
+      E cer[F]teza de [C]vem per[F]dão!
 
       {soc: Coro}
-      Ó Jesus, guarda o meu coração,
-      Nele faz Tua eterna habitação,
-      Quero sempre Teu nome louvar!
-      Pois quiseste minh’alma resgatar!
+      Ó Je[Bb]sus, guarda o meu cora[F]ção,
+      Nele [C]faz Tua e[G]terna habita[C]ção,
+      Quero [F]sempre Teu nome lou[Gm]var!
+      Pois qui[C]seste minh’alma resga[F]tar!
       {eoc}
 
-      Oh! Que consolação eu terei em Sião,
-      Vendo a face do meigo Jesus;
-      Um eterno louvor eu darei ao Senhor,
-      Ao entrar na cidade da luz!
+      Oh! Que [F]consolação eu te[Bb]rei em Sião,
+      Vendo a [C]face do meigo Je[F]sus;
+      Um e[F]terno louvor eu da[Bb]rei ao Se[C]nhor,
+      Ao en[F]trar na ci[C]dade da [F]luz!
 
       {soc: Coro}
-      Ó Jesus, guarda o meu coração,
-      Nele faz Tua eterna habitação,
-      Quero sempre Teu nome louvar!
-      Pois quiseste minh’alma resgatar!
+      Ó Je[Bb]sus, guarda o meu cora[F]ção,
+      Nele [C]faz Tua e[G]terna habita[C]ção,
+      Quero [F]sempre Teu nome lou[Gm]var!
+      Pois qui[C]seste minh’alma resga[F]tar!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

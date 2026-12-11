@@ -1,35 +1,37 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 319
 titulo: Ainda Há Lugar
 versoes:
-  - chordpro: |-
-      Inda há lugar, p’ra ti, ó pecador!
-      Ouve o convite do teu Salvador.
-      Entra, entra, ‘inda há pra ti lugar.
+  - tom: E
+    chordpro: |-
+      [E]Inda há lugar, p’ra ti, ó [B]pecador!
+      [B]Ouve o con[E]vite [F#]do teu Salva[B]dor.
+      [E]Entra, [B]en[C#m]tra, ‘in[B]da há pra ti lu[E]gar.
 
-      A tua vida breve vai findar,
-      As sombras crescem, onde vais morar?
-      Entra, entra, ‘inda há pra ti lugar.
+      [E]A tua vida breve [B]vai findar,
+      [B]As sombras [E]crescem, [F#]onde vais mo[B]rar?
+      [E]Entra, [B]en[C#m]tra, ‘in[B]da há pra ti lu[E]gar.
 
-      Eis lá no céu, Jesus nos preparou
-      Bodas festivas, e nos convidou,
-      Entra, entra, ‘inda há pra ti lugar.
+      [E]Eis lá no céu, Jesus nos [B]preparou
+      [B]Bodas fes[E]tivas, [F#]e nos convi[B]dou,
+      [E]Entra, [B]en[C#m]tra, ‘in[B]da há pra ti lu[E]gar.
 
-      A multidão que salva lá já está,
-      Vem, pois t’espera a ela te ajuntar.
-      Entra, entra, ‘inda há pra ti lugar.
+      [E]A multidão que salva lá [B]já está,
+      [B]Vem, pois t’espe[E]ra a e[F#]la te ajun[B]tar.
+      [E]Entra, [B]en[C#m]tra, ‘in[B]da há pra ti lu[E]gar.
 
-      Vês tu a porta aberta por Jesus?
-      Ele te chama, vem pra Sua luz;
-      Entra, entra, ‘inda há pra ti lugar.
+      [E]Vês tu a porta aberta [B]por Jesus?
+      [B]Ele te [E]chama, [F#]vem pra Sua [B]luz;
+      [E]Entra, [B]en[C#m]tra, ‘in[B]da há pra ti lu[E]gar.
 
-      Enche-se a sala, vem sem demorar;
-      Quem se descuida, perde o seu lugar;
-      Entra, entra, ‘inda há pra ti lugar.
+      [E]Enche-se a sala, vem sem [B]demorar;
+      [B]Quem se des[E]cuida, [F#]perde o seu lu[B]gar;
+      [E]Entra, [B]entra, ‘in[B]da há pra ti lu[E]gar.
 
-      Ali se encontra gozo, paz sem fim,
-      Glória te espera; a luta terá fim.
-      Entra, entra, ‘inda há pra ti lugar.
+      [E]Ali se encontra gozo, [B]paz sem fim,
+      [B]Glória te es[E]pera; a [F#]luta terá [B]fim.
+      [E]Entra, [B]en[C#m]tra, ‘in[B]da há pra ti lu[E]gar.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

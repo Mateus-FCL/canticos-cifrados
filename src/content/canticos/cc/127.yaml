@@ -1,34 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 127
 titulo: Jesus Bondoso
 versoes:
-  - chordpro: |-
-      Jesus, teu Nome é santo,
-      Amável teu querer;
-      Louvor real, com puro amor,
-      Queremos-Te render.
-      Poder e honra e glória a Ti
-      Nós vimos tributar;
-      Com gratidão e devoção
-      Teu culto celebrar.
+  - tom: D
+    chordpro: |-
+      [D]Jesus, teu [D°]nome é [D]santo,
+      [Bm]A - [Em]mável [A7]teu que[D]rer;
+      [D]Louvor re[D°]al, com [D]puro amor,
+      [Bm]Que - [Em]remos-[A7]te ren[D]der.
+      Po[A4]der e [A]honra e [D]glória a [D9]ti,
+      Nós [A]vimos [E7]tribu[A]tar; [A7]
+      Com [D]grati[A/C#]dão e [Bm]devo[G]ção,
+      Teu [D/A]culto [A7]cele[D]brar.
 
-      Jesus, teu Nome é santo,
-      Merece o nosso amor;
-      Nos altos céus és nosso Deus,
-      O nosso Protetor;
-      Incomparável sempre és Tu
-      Em tua compaixão,
-      Pois Tu vieste ao mundo vil
-      Fazer-Te nosso irmão!
+      Je[D]sus, teu [D°]nome é [D]santo,
+      [Bm]Me - [Em]rece o [A7]nosso a[D]mor;
+      [D]Nos altos [D°]céus és [D]nosso Deus,
+      [Bm]O [Em]nosso [A7]Prote[D]tor;
+      In[A4]compa[A]rável [D]sempre és [D9]tu,
+      Em [A]tua [E7]compai[A]xão, [A7]
+      Pois [D]tu vi[A/C#]este ao [Bm]mundo [G]vil,
+      Fa[D/A]zer-te [A7]nosso ir[D]mão!
 
-      Jesus, teu Nome é santo,
-      Amarga foi a cruz:
-      O teu sofrer, o teu penar
-      A vida nos produz;
-      Na glória já sentado estás,
-      Atento à adoração
-      Que teus fiéis Te vêm prestar
-      Com grato coração.
+      Je[D]sus, teu [D°]nome é [D]santo,
+      [Bm]A - [Em]marga [A7]foi a [D]cruz;
+      [D]O teu so[D°]frer, o [D]teu penar,
+      [Bm]A [Em]vida [A7]nos pro[D]duz;
+      Na [A4]glória [A]já sen[D]tado es[D9]tás,
+      A[A]tento à [E7]adora[A]ção [A7]
+      Que [D]teus fi[A/C#]éis te [Bm]vêm pres[G]tar,
+      Com [D/A]grato [A7]cora[D]ção.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

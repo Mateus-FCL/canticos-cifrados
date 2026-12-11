@@ -1,67 +1,69 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 112
 titulo: O Nome Soberano
 versoes:
-  - chordpro: |-
-      Não há na terra e céu também,
-      Um nome com doçura,
-      Como este a quem louvor convém,
-      De toda a criatura.
+  - tom: G
+    chordpro: |-
+      Não [G]há na terra e [C]céu também,
+      Um [G]nome com do[D]çura,
+      Como [G]este a quem lou[C]vor convém,
+      De [G]toda a cria[D]tu[G]ra.
 
       {soc: Coro}
-      Jesus, a luz és Tu do céu!
-      Jesus, o nosso amado)
-      Jesus, o verdadeiro Deus,
-      Por todos exaltado!
+      Je[C]sus, a luz és [G]Tu do céu!
+      Je[C]sus, o nosso a[D]mado)
+      Je[G]sus, o verda[C]deiro Deus,
+      Por [G]todos exal[D]ta[G]do!
       {eoc}
 
-      Descendo ao mundo, a luz do céu
-      Vestiu-se em corpo humano;
-      Ao santo Filho, então, se deu
-      O nome soberano.
+      Des[G]cendo ao mundo, a [C]luz do céu
+      Ves[G]tiu-se em corpo hu[D]mano;
+      Ao [G]santo Filho, en[C]tão, se deu
+      O [G]nome sobe[D]ra[G]no.
 
       {soc: Coro}
-      Jesus, a luz és Tu do céu!
-      Jesus, o nosso amado)
-      Jesus, o verdadeiro Deus,
-      Por todos exaltado!
+      Je[C]sus, a luz és [G]Tu do céu!
+      Je[C]sus, o nosso a[D]mado)
+      Je[G]sus, o verda[C]deiro Deus,
+      Por [G]todos exal[D]ta[G]do!
       {eoc}
 
-      Entregue à morte sobre a cruz,
-      Por cima foi escrito
-      O nome amável de Jesus,
-      Por nós, ali maldito.
+      En[G]tregue à morte [C]sobre a cruz,
+      Por [G]cima foi es[D]crito
+      O [G]nome amável [C]de Jesus,
+      Por [G]nós, ali mal[D]di[G]to.
 
       {soc: Coro}
-      Jesus, a luz és Tu do céu!
-      Jesus, o nosso amado)
-      Jesus, o verdadeiro Deus,
-      Por todos exaltado!
+      Je[C]sus, a luz és [G]Tu do céu!
+      Je[C]sus, o nosso a[D]mado)
+      Je[G]sus, o verda[C]deiro Deus,
+      Por [G]todos exal[D]ta[G]do!
       {eoc}
 
-      Da morte o grande vencedor
-      A mão do Pai sentado,
-      Por nós Ele é intercessor,
-      E único Advogado.
+      Da [G]morte o grande [C]vencedor
+      A [G]mão do Pai sen[D]tado,
+      Por [G]nós Ele é in[C]tercessor,
+      E [G]único Advo[D]ga[G]do.
 
       {soc: Coro}
-      Jesus, a luz és Tu do céu!
-      Jesus, o nosso amado)
-      Jesus, o verdadeiro Deus,
-      Por todos exaltado!
+      Je[C]sus, a luz és [G]Tu do céu!
+      Je[C]sus, o nosso a[D]mado)
+      Je[G]sus, o verda[C]deiro Deus,
+      Por [G]todos exal[D]ta[G]do!
       {eoc}
 
-      Jesus, meu terno Salvador,
-      Es Tu minha esperança,
-      Confio só no Teu amor;
-      E pões-me em segurança.
+      Je[G]sus, meu terno [C]Salvador,
+      Es [G]Tu minha espe[D]rança,
+      Con[G]fio só no [C]Teu amor;
+      E [G]pões-me em segu[D]ran[G]ça.
 
       {soc: Coro}
-      Jesus, a luz és Tu do céu!
-      Jesus, o nosso amado)
-      Jesus, o verdadeiro Deus,
-      Por todos exaltado!
+      Je[C]sus, a luz és [G]Tu do céu!
+      Je[C]sus, o nosso a[D]mado)
+      Je[G]sus, o verda[C]deiro Deus,
+      Por [G]todos exal[D]ta[G]do!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

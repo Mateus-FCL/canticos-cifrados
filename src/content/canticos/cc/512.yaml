@@ -1,30 +1,34 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 512
 titulo: O Doce Lar
 versoes:
-  - chordpro: |-
-      Na pátria celeste, de Deus doce lar,
-      Prepara Jesus para os seus um lugar,
-      Pois longe do mal, do pecado e da dor,
-      Consigo pra sempre os quer ter seu Senhor.
+  - tom: D
+    chordpro: |-
+      [D]Na [A7]pátria ce[D]les - [F#m]te, [Bm7]de [Em]Deus o [A7]doce [D]lar,
+      [D]Pre[A7]pa - ra Je[D]sus [F#m]para [Bm7]os [Em]seus [A7]um lu[D]gar,
+      Pois [D/F#]lon - [G]ge do [D]mal, [F#m]do [Bm7]pe - [Em]cado [A7]e da [D]dor,
+      Con[D/F#]si - [G]go pra [D]sem - [F#m]pre [Bm7]os [Em]quer ter [A7]seu Se[D]nhor.
 
-      Ó doce , doce lar!
-      Aí com Jesus vou pra sempre morar.
+      {soc: Coro}
+      [D]Oh! [A7]doce, [Bm]do - [A/C#]ce [D]lar!
+      [D/F#]Alí [G]com Je[D]sus [F#m]vou [Bm7]pra [Em]sem-pre [A7]mo[D]rar.
+      {eoc}
 
-      No lar sacrossanto de paz e de amor
-      Verei sobre o trono eternal meu Senhor,
-      O meigo Cordeiro, reinando na luz,
-      Por todos louvado, bendito Jesus.
+      [D]No [A7]lar sacros[D]san - [F#m]to [Bm7]de [Em]paz e [A7]de a[D]mor,
+      [D]Ve[A7]rei sobre o [D]trono [F#m]e - [Bm7]ter - [Em]nal meu [A7]Se[D]nhor,
+      O [D/F#]mei - [G]go Cor[D]dei - [F#m]ro, [Bm7]rei - [Em]nan-do [A7]na [D]luz,
+      Por [D/F#]to - [G]dos lou[D]va - [F#m]do, [Bm7]ben - [Em]di - to [A7]Je[D]sus.
 
-      Que puras delícias se encontram em ti,
-      Que gozos eternos me esperam ali;
-      Àqueles que Deus junto a si quis trazer,
-      Agora e pra sempre vai satisfazer.
+      Que [D]pu - [A7]ras de[D]lí - [F#m]cias se [Bm7]en - [Em]con-[A7]tram em [D]ti,
+      Que [D]go - [A7]zos e[D]ter - [F#m]nos me [Bm7]es - [Em]pe - [A7]ram a[D]li;
+      À[D/F#]que - [G]les que [D]Deus [F#m]junto [Bm7]a [Em]Si [A7]quis tra[D]zer,
+      A[D/F#]gora [G]e pra [D]sem-[F#m]pre [Bm7]vai [Em]sa - [A7]tisfa-[D]zer.
 
-      Mas desses prazeres que anseio gozar,
-      O que eu mais espero é com Cristo ficar,
-      Sem mais contristá-lo, sem mais ofender
-      A quem, pra salvar-me, por mim quis morrer.
+      Mas [D]des-[A7]ses pra[D]ze - [F#m]res [Bm7]que an[Em]sei - [A7]o go[D]zar,
+      O [D]que eu [A7]mais es[D]pero [F#m]é [Bm7]com [Em]Cris - [A7]to fi[D]car,
+      Sem [D/F#]mais [G]contris[D]tá - lo, [F#m]sem [Bm7]mais o[Em]fen[A7] [D]der
+      A [D/F#]quem [G]pra sal[D]var-me, [F#m]por [Bm7]mim [Em]quis [A7]mor[D]rer.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

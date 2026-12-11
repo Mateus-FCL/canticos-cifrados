@@ -1,31 +1,33 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 575
 titulo: Espero em Ti
 versoes:
-  - chordpro: |-
-      Eu só espero em ti,
-      Cordeiro, que por mim,
-      Foste à cruz.
-      Ouve minha oração.
-      Dá-me a tua mão,
-      Enche meu coração
-      Com santa luz!
+  - tom: Eb
+    chordpro: |-
+      [Eb]Eu só espero em ti,
+      [Bb]Cordeiro, que por mim,
+      [Eb]Fos[F]te à [Bb]cruz.
+      [Eb]Ouve minha oração.
+      [Eb]Dá-me a tua mão,
+      [Eb]Enche meu coração
+      Com [Ab]san[Bb]ta [Eb]luz!
 
-      Dá-me consolação,
-      Guarda meu coração!
-      Teu grande amor,
-      Teu sangue carmesim,
-      Deste na cruz por mim.
-      Que eu viva para ti,
-      Com muito ardor!
+      [Eb]Dá-me consolação,
+      [Bb]Guarda meu coração!
+      [Eb]Teu [F]grande a[Bb]mor,
+      [Eb]Teu sangue carmesim,
+      [Eb]Deste na cruz por mim.
+      [Eb]Que eu viva para ti,
+      Com [Ab]mui[Bb]to ar[Eb]dor!
 
-      A trilha seguirei,
-      E provas eu terei.
-      Meu guia sê.
-      Do mal vem me livrar:
-      Puro me conservar!
-      Pra sempre vou cantar
-      O teu louvor.
+      [Eb]A trilha seguirei,
+      [Bb]E provas eu terei.
+      [Eb]Meu [F]guia [Bb]sê.
+      [Eb]Do mal vem me livrar:
+      [Eb]Puro me conservar!
+      [Eb]Pra sempre vou cantar
+      O [Ab]teu [Bb]lou[Eb]vor.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

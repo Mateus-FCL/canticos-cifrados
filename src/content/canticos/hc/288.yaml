@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 288
 titulo: A Palavra da Cruz
 versoes:
-  - chordpro: |-
-      Da cruz, a palavra é fiel,
-      Aleluia! Aleluia!
-      Chamando aquele que é infiel,
-      Aleluia! Aleluia!
-      Qualquer temporal pode vir,
-      A mensagem mui firme ‘stá:
-      Que Jesus veio nos remir,
-      Pela morte sobre a cruz.
+  - tom: Bb
+    chordpro: |-
+      Da [Bb]cruz, a palavra é fiel,
+      Ale[F]luia! Ale[Bb]luia!
+      Cha[Cm]mando aquele que é infiel,
+      Ale[F]luia! Aleluia!
+      Qualquer [F]temporal pode vir,
+      A mensa[F]gem mui firme ‘stá:
+      Que Je[F]sus veio nos re[Bb]mir,
+      [Eb]Pela [F]morte sobre a [Bb]cruz.
 
       {soc: Coro}
-      Aleluia! Aleluia! A palavra da cruz é poder.
-      Aleluia! Aleluia! Para quem em Cristo crer.
-      Aleluia! Aleluia! A palavra da cruz é poder.
-      Aleluia! Aleluia! Para quem em Cristo crer.
+      Ale[Bb]luia! Ale[F]luia! A palavra da cruz é po[Bb]der.
+      Ale[Bb]luia! Ale[Eb]luia! Para [F]quem em Cristo [Bb]crer.
+      Ale[Bb]luia! Ale[F]luia! A palavra da cruz é po[Bb]der.
+      Ale[Bb]luia! Ale[Eb]luia! Para [F]quem em Cristo [Bb]crer.
       {eoc}
 
-      Morrendo por nós lá na cruz,
-      Aleluia! Aleluia!
-      Vitória nos ganhou Jesus,
-      Aleluia! Aleluia!
-      Ali o Cordeiro de Deus
-      Veio a graça do céu raiar!
-      Nos salvou quem veio dos céus,
-      Pela morte, sobre a cruz.
+      Mor[Bb]rendo por nós lá na cruz,
+      Ale[F]luia! Ale[Bb]luia!
+      Vi[Cm]tória nos ganhou Jesus,
+      Ale[F]luia! Aleluia!
+      Ali [F]o Cordeiro de Deus
+      Veio a [F]graça do céu raiar!
+      Nos sal[F]vou quem veio dos [Bb]céus,
+      [Eb]Pela [F]morte, sobre a [Bb]cruz.
 
       {soc: Coro}
-      Aleluia! Aleluia! A palavra da cruz é poder.
-      Aleluia! Aleluia! Para quem em Cristo crer.
-      Aleluia! Aleluia! A palavra da cruz é poder.
-      Aleluia! Aleluia! Para quem em Cristo crer.
+      Ale[Bb]luia! Ale[F]luia! A palavra da cruz é po[Bb]der.
+      Ale[Bb]luia! Ale[Eb]luia! Para [F]quem em Cristo [Bb]crer.
+      Ale[Bb]luia! Ale[F]luia! A palavra da cruz é po[Bb]der.
+      Ale[Bb]luia! Ale[Eb]luia! Para [F]quem em Cristo [Bb]crer.
       {eoc}
 
-      Não me envergonho da cruz,
-      Aleluia! Aleluia!
-      Pois deu-me vida, deu-me luz,
-      Aleluia! Aleluia!
-      O caminho pra o céu se abriu,
-      Para todo o vil pecador,
-      Quando Cristo nos redimiu,
-      Pela morte sobre a cruz.
+      Não [Bb]me envergonho da cruz,
+      Ale[F]luia! Ale[Bb]luia!
+      Pois [Cm]deu-me vida, deu-me luz,
+      Ale[F]luia! Aleluia!
+      O ca[F]minho pra o céu se abriu,
+      Para [F]todo o vil pecador,
+      Quando [F]Cristo nos redi[Bb]miu,
+      [Eb]Pela [F]morte sobre a [Bb]cruz.
 
       {soc: Coro}
-      Aleluia! Aleluia! A palavra da cruz é poder.
-      Aleluia! Aleluia! Para quem em Cristo crer.
-      Aleluia! Aleluia! A palavra da cruz é poder.
-      Aleluia! Aleluia! Para quem em Cristo crer.
+      Ale[Bb]luia! Ale[F]luia! A palavra da cruz é po[Bb]der.
+      Ale[Bb]luia! Ale[Eb]luia! Para [F]quem em Cristo [Bb]crer.
+      Ale[Bb]luia! Ale[F]luia! A palavra da cruz é po[Bb]der.
+      Ale[Bb]luia! Ale[Eb]luia! Para [F]quem em Cristo [Bb]crer.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

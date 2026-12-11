@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 77
 titulo: Guarda o Contacto
 versoes:
-  - chordpro: |-
-      Queres, neste mundo, ser um vencedor?
-      Queres tu cantar nas lutas e na dor?
-      Queres ser alegre, qual bom lutador?
-      Guarda o contacto com teu Salvador!
+  - tom: C
+    chordpro: |-
+      [C]Queres, neste mundo, ser um vence[Dm]dor?
+      Que[G]res tu cantar nas lutas e na [C]dor?
+      [C]Queres ser alegre, qual bom luta[F]dor?
+      [F]Guarda o con[C/G]tacto [G]com teu Salva[C]dor!
 
       {soc: Coro}
-      Guarda o contacto com teu Salvador,
-      E a nuvem do mal não te cobrirá;
+      [C]Guarda o con[G]tacto com teu Salva[C]dor,
+      [F]E a nuvem [C]do mal não te [D]cobri[G]rá;
       Pela senda alegre, tu caminharás
-      Indo em contacto com teu Salvador.
+      [F]Indo em con[C/G]tacto [G]com teu Salva[C]dor.
       {eoc}
 
-      Neste mundo, vivem muitos a penar,
-      Cujos corações transbordam de pesar;
-      Dá-lhes a mensagem de amor sem par;
-      Com Deus o contacto deves tu guardar!
+      [C]Neste mundo, vivem muitos a pe[Dm]nar,
+      [G]Cujos corações transbordam de pe[C]sar;
+      [C]Dá-lhes a mensagem de amor sem [F]par;
+      [F]Com Deus o con[C/G]tacto de[G]ves tu guar[C]dar!
 
       {soc: Coro}
-      Guarda o contacto com teu Salvador,
-      E a nuvem do mal não te cobrirá;
+      [C]Guarda o con[G]tacto com teu Salva[C]dor,
+      [F]E a nuvem [C]do mal não te [D]cobri[G]rá;
       Pela senda alegre, tu caminharás
-      Indo em contacto com teu Salvador.
+      [F]Indo em con[C/G]tacto [G]com teu Salva[C]dor.
       {eoc}
 
-      Queres tu, com Deus, a comunhão obter?
-      Sua glória em ti sempre permanecer?
-      Que o mundo possa Cristo em ti ver!
-      Guarda o contacto co'o supremo Ser.
+      [C]Queres tu, com Deus, a comunhão ob[Dm]ter?
+      [G]Sua glória em ti sempre permane[C]cer?
+      [C]Que o mundo possa Cristo em ti [F]ver!
+      [F]Guarda o con[C/G]tacto [G]co'o supremo [C]Ser.
 
       {soc: Coro}
-      Guarda o contacto com teu Salvador,
-      E a nuvem do mal não te cobrirá;
+      [C]Guarda o con[G]tacto com teu Salva[C]dor,
+      [F]E a nuvem [C]do mal não te [D]cobri[G]rá;
       Pela senda alegre, tu caminharás
-      Indo em contacto com teu Salvador.
+      [F]Indo em con[C/G]tacto [G]com teu Salva[C]dor.
       {eoc}
 
-      Deixa que o Espírito implante em teu ser,
-      O amor de Cristo, divinal prazer;
-      Queres, neste mundo, todo mal vencer?
-      Guarda o contacto e terás poder!
+      [C]Deixa que o Espírito implante em teu [Dm]ser,
+      [G]O amor de Cristo, divinal pra[C]zer;
+      [C]Queres, neste mundo, todo mal ven[F]cer?
+      [F]Guarda o con[C/G]tacto [G]e terás po[C]der!
 
       {soc: Coro}
-      Guarda o contacto com teu Salvador,
-      E a nuvem do mal não te cobrirá;
+      [C]Guarda o con[G]tacto com teu Salva[C]dor,
+      [F]E a nuvem [C]do mal não te [D]cobri[G]rá;
       Pela senda alegre, tu caminharás
-      Indo em contacto com teu Salvador.
+      [F]Indo em con[C/G]tacto [G]com teu Salva[C]dor.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

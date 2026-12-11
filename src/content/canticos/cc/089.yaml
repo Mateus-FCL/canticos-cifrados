@@ -1,35 +1,38 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 89
 titulo: O Poder do Sangue
 pessoas:
   - Lewis Edgar Jones (1865-1936)
 versoes:
-  - chordpro: |-
-      Do teu pecado te queres livrar?
-      Seu sangue tem poder, sim tem poder
-      Almejas tu do maligno escapar?
-      Seu sangue tem este poder
+  - tom: A
+    chordpro: |-
+      [A]Do teu pe[A/C#]cado te [D]queres li[A]vrar? [F#m]
+      Seu [E]sangue tem po[D/E]der, [A]sim, tem po[D/E]der,
+      [A]Almejas [A/C#]tu do ma[D]ligno esca[A]par? [F#m]
+      Seu [E]sangue tem [D/E]este po[A]der. [E]
 
-      {c: Coro}
-      Há poder sim força sem igual,
-      Só no sangue de Jesus
-      Há poder sim prova-o pecador,
-      Oh! aceita o dom de Jesus.
+      {soc: Coro}
+      [A]Há po[A5+]der, [D]sim, força sem i[A]gual,
+      [C#m7]Só [Bm7]no sangue [D/E] de Je[C#m7]sus; [Cm7] [Bm7]
+      [Bb7M]Há po[A]der, [A5+]sim, [D]prova-o, peca[A]dor,
+      [C°]Oh, a[Bm7]ceita o [E7/9-]dom de Je[A]sus! [D/E]
+      {eoc}
 
-      Queres com tua vaidade acabar?
-      Seu sangue tem poder, sim tem poder
-      Vícios paixões queres tu dominar?
-      Seu sangue tem este poder
+      [A]Queres com [A/C#]tua vai[D]dade aca[A]bar? [F#m]
+      Seu [E]sangue tem po[D/E]der, [A]sim, tem po[D/E]der.
+      [A]Vícios, pai[A/C#]xões, queres [D]tu domi[A]nar? [F#m]
+      Seu [E]sangue tem [D/E]este po[A]der. [E]
 
-      Teu coração queres purificar?
-      Seu sangue tem poder, sim tem poder
-      Todas as manchas te pode tirar,
-      Seu sangue tem êste poder.
+      [A]Teu cora[A/C#]ção queres [D]purifi[A]car? [F#m]
+      Seu [E]sangue tem po[D/E]der, [A]sim, tem po[D/E]der.
+      [A]Todas as [A/C#]manchas te [D]pode ti[A]rar; [F#m]
+      Seu [E]sangue tem [D/E]este po[A]der. [E]
 
-      Queres entrar no serviço real?
-      Seu sangue tem poder, sim tem poder
-      Queres também ser um servo leal?
-      Terás no Seu sangue o poder.
+      [A]Queres en[A/C#]trar no ser[D]viço re[A]al? [F#m]
+      Seu [E]sangue tem po[D/E]der, [A]sim, tem po[D/E]der.
+      [A]Queres tam[A/C#]bém ser um [D]servo le[A]al? [F#m]
+      Te[E]rás no seu [D/E]sangue o po[A]der. [E]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

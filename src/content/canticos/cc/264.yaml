@@ -1,27 +1,27 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 264
 titulo: Das Trevas
 versoes:
-  - chordpro: |-
-      Envolvido em densas trevas,
-      Almejava a luz do céu,
-      Bem sentindo meus pecados,
-      Minha condição de réu.
+  - tom: G
+    chordpro: |-
+      [G]Envolvido em [E7]densas [Am]trevas,
+      [Am/G]Alme - [D/F#]java a luz do [G]céu,
+      [G/B]Bem sen[C]tido meus pe[G]cados, Minha con[D7]dição de [G]réu.
 
-      Ó meu Mestre poderoso,
-      Forte e terno Salvador,
-      Rompe os laços que arruínam
-      Minha vida, ó meu Senhor!
+      {soc: Coro}
+      Ó meu [G]Mestre pode[E7]roso, [Am]Forte e [Cm]terno Salva[D7]dor, [G]
+      Rompe os [G/F]laços que ar[C/E]ruínam
+      [Cm/Eb]Minha [G/D]vida, ó [D7]meu Se[G]nhor!
+      {eoc}
 
-      Meus talentos tenho gasto,
-      Tuas leis eu desprezei;
-      Mas se tu comigo fores,
-      Teu prazer eu cumprirei.
+      Meus [G]talentos [E7]tenho [Am]gasto,
+      [Am/G]Tuas [D/F#]leis eu despre[G]zei;
+      [G/B]Mas se [C]tu comigo [G]fores, Teu pra[D7]zer eu cumpri[G]rei.
 
-      Nos teus braços, bem seguro,
-      Guarda-me, meu bom Jesus,
-      Na verdade justa e santa
-      Que me leva ao céu de luz.
+      Nos teus [G]braços, [E7]bem se[Am]guro,
+      [Am/G]Guarda-[D/F#]me, meu bom Je[G]sus,
+      [G/B]Na ve[C]reda justa e [G]santa, Que me [D7]leva ao céu de [G]luz.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

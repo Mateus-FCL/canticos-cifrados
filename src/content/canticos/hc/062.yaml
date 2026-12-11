@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 62
 titulo: Achei Jesus
 versoes:
-  - chordpro: |-
-      Achei Jesus, achei Jesus,
-      Oh! gozo incomparável!
-      Pois salvo estou, já tenho luz
-      E paz inexplicável!
-      Os meus pecados expiou
-      O sangue do Cordeiro;
-      As minhas trevas dissipou;
-      De Deus eu sou herdeiro!
+  - tom: A
+    chordpro: |-
+      A[A]chei Jesus, a[E]chei Jesus,
+      Oh! [E]gozo incompa[A]rável!
+      Pois [A]salvo estou, já [D]tenho luz
+      E [E]paz inexplicá[A]vel!
+      Os [E]meus pecados [A]expiou
+      O [D]sangue do Cor[E]deiro;
+      As mi[A]nhas trevas [D]dissipou;
+      De [E]Deus eu sou herdei[A]ro!
 
-      Jesus mui longe me buscou,
-      Perdido me encontrava!
-      E do pecado me salvou,
-      O qual me atormentava,
-      Pertenço ao meu bom Redentor,
-      Ao meu melhor amigo,
-      Que me livrou de toda a dor,
-      E sempre está comigo.
+      Je[A]sus mui longe [E]me buscou,
+      Per[E]dido me encon[A]trava!
+      E [A]do pecado [D]me salvou,
+      O [E]qual me atormenta[A]va,
+      Per[E]tenço ao meu bom Re[A]dentor,
+      Ao [D]meu melhor a[E]migo,
+      Que [A]me livrou de [D]toda a dor,
+      E [E]sempre está comi[A]go.
 
-      Oh! Que prazer, oh! Que prazer!
-      Jesus é meu amado!
-      Do Salvador eu quero ser
-      Um servo consagrado;
-      Pois já me deu a salvação,
-      Que nos foi prometida,
-      Ao meu cansado coração
-      Encheu de nova vida.
+      Oh! [A]Que prazer, oh! [E]Que prazer!
+      Je[E]sus é meu a[A]mado!
+      Do [A]Salvador eu [D]quero ser
+      Um [E]servo consagra[A]do;
+      Pois [E]já me deu a [A]salvação,
+      Que [D]nos foi prome[E]tida,
+      Ao [A]meu cansado [D]coração
+      En[E]cheu de nova vi[A]da.
 
-      Desejo a meu Jesus louvar,
-      Em doce harmonia;
-      Em Cristo, tudo fui achar,
-      Pois tudo carecia;
-      E sem cessar, o Salvador,
-      Me ama ternamente;
-      O que direi a tal amor?
-      "Te amo eternamente!"
+      De[A]sejo a meu Je[E]sus louvar,
+      Em [E]doce harmo[A]nia;
+      Em [A]Cristo, tudo [D]fui achar,
+      Pois [E]tudo care[A]cia;
+      E [E]sem cessar, o [A]Salvador,
+      Me [D]ama terna[E]mente;
+      O [A]que direi a [D]tal amor?
+      "Te [E]amo eterna[A]mente!"
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,31 +1,35 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 560
 titulo: Ano Novo
 versoes:
-  - chordpro: |-
-      Rompe a aurora, vai-se embora
-      Mais um ano de labor;
-      Não temamos, prossigamos
-      A lutar com mais ardor.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Rompe a au[Bb°]rora, [Bb]vai-se em[Eb/Bb]bo - [Bb]ra,
+      [F7/C]Mais um [Bb/D]ano [Eb7M]de la[F4]bor; [F]
+      [Bb]Não te[Eb/Bb]mamos, [Bb]prossi[Eb/Bb]gamos,
+      [Bb]A [Bb/D]lu - [Eb]tar com mais [F4]ar-[F]dor. [Bb]
 
-      Cada dia Cristo, o Guia,
-      Nos renove o coração;
-      Temos gozo, bom repouso,
-      Confiando em sua mão.
+      {soc: Coro}
+      O [Bb]ano findo nunca [Eb]mais ve[Bb]remos;
+      O [F7]ano novo hoje rece[Bb]bemos!
+      [Eb]Vê, [F/Eb]vê, o [Bb/D]belo dom [Eb]que [Bb/F]Deus [F7]nos [Bb]dá!
+      {eoc}
 
-      Do pecado resgatados,
-      Pertencemos a Jesus;
-      Nova vida, santa lida,
-      Temos nós por sua cruz.
+      [Bb]Cada [Bb°]dia, [Bb]Cristo, [Eb/Bb]Guia,
+      [Bb]Nos re[F7/C]nove [Bb/D]o [Eb7M]cora - [F4]ção; [F]
+      [Bb]Temos [Eb/Bb]gôzo, [Bb]bom re[Eb/Bb]pouso,
+      [Bb]Con - [Bb/D]fi - [Eb]ando em [F4]su-[F]a [Bb]mão.
 
-      Hinos santos entoemos
-      E louvemos ao Senhor!
-      Vem do arcano mais um ano
-      Que anuncia seu favor!
+      [Bb]Do pe[Bb°]cado [Bb]resga - [Eb/Bb]tados,
+      [Bb]Per[F7/C]tence - [Bb/D]mos [Eb7M]a Je[F4]sus; [F]
+      [Bb]Nova [Eb/Bb]vida, [Bb]santa [Eb/Bb]lida,
+      [Bb]Te - [Bb/D]mos [Eb]nós por [F4]su-[F]a [Bb]cruz.
 
-      O ano findo nunca mais veremos;
-      O ano novo hoje recebemos!
-      Vê, vê, o belo dom que Deus nos dá!
+      [Bb]Hinos [Bb°]santos [Bb]ento - [Eb/Bb]emos,
+      [Bb]E [F7/C]louve - [Bb/D]mos [Eb7M]ao Se[F4]nhor! [F]
+      [Bb]Vem do ar[Eb/Bb]cano [Bb]mais um [Eb/Bb]ano,
+      Que [Bb]a - [Bb/D]nun-[Eb]cia [F4]seu [F]fa-[Bb]vor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

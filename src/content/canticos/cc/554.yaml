@@ -1,34 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 554
 titulo: Agora
 versoes:
-  - chordpro: |-
-      Ó moços, que ventura
-      Vos é servir a Deus!
-      Com vida santa e pura
-      Correr caminho aos céus;
-      Chegai-vos sem demora
-      A Cristo, o Salvador;
-      Aproveitai agora,
-      Fugi da eterna dor.
+  - tom: D
+    chordpro: |-
+      [D]Ó moços, [D/F#]que ven[G]tura, Vos [D/A]é ser[E7/B]vir a [A4]Deus![A]
+      [A7] [D]Com [D/F#]vida [G]santa e pura, Cor[D/A]rer ca[A7]minho aos [D]céus;
+      Che[D]gai-vos [G]sem de[D]mora, A [D/F#]Cristo, o [G]Salva[A4]dor; [A]
+      [A7]A-[D]pro[D/F#]veitai [G]agora, [D/A]Fugi da e[A7]terna [D]dor.
 
-      Por que só na velhice
-      Servir a Deus quereis?
-      Também, quem foi que disse
-      Que lá vós chegareis?
-      Não dura a mocidade
-      Mais que mimosa flor;
-      Correi com brevidade
-      A dar-vos ao Senhor.
+      [D]Porque só [D/F#]na ve[G]lhice, Ser[D/A]vir a [E7/B]Deus que[A4]reis?[A]
+      [A7]Tam-[D]bém, quem [D/F#]foi que [G]disse, Que [D/A]lá vós [A7]chega[D]reis?
+      Não [D]dura [G]a moci[D]dade, Mais [D/F#]que mi[G]mosa [A4]flor; [A]
+      [A7]Cor-[D]rei com bre[D/F#]vidade, [G]A dar-vos [D/A]ao Se[A7]nhor.[D]
 
-      Que pobre sacrifício
-      A Deus oferecer:
-      Deixar pecado e vício
-      Só ao envelhecer!
-      Se endureceis vossa alma
-      À santa vocação,
-      Lembrai que Deus condena
-      A vossa dilação.
+      [D]Que [D/F#]pobre sa[G]cri-fício, A [D/A]Deus o[E7/B]fere-[A4]cer:[A]
+      [A7]Dei-[D]xar pe[D/F#]cado e [G]vício, Só [D/A]ao enve[A7]lhe[D]cer!
+      Se en[D]dure[G]ceis vossa al[D]ma, À [D/F#]santa [G]voca[A4]ção, [A]
+      [A7]Lem-[D]brai que [D/F#]Deus con[G]dena, A [D/A]vossa dila[A7]ção.[D]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,43 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 553
 titulo: Lealdade a Cristo
 versoes:
-  - chordpro: |-
-      Mocidade, estais amando
-      A Jesus e seu pendão?
-      Já marchais sob seu comando,
-      De abrasado coração?
-      Dedicai-vos, sem reserva,
-      Ao serviço de Jesus.
-      Pois o inferno se conserva
-      Em combate contra a luz!
+  - tom: Bb
+    chordpro: |-
+      [Bb]Mocidade, es[F7]tais a[Bb]mando, [F7]A Jesus e seu pen[Bb]dão?
+      [Bb]Já marchais [F7]sob seu [Bb]comando, [F7]De abrasado cora[Bb]ção?
+      [F7]Dedicai-vos, sem re[Bb]serva, [F]Ao ser[C7]viço de Je[F]sus,
+      [Bb]Pois o inferno [F7]se con[Bb]serva, [F7]Em combate contra a [Bb]luz!
 
-      Defendei a sã doutrina;
-      Proclamai com grande ardor
-      Tudo quanto nos ensina
-      A palavra do Senhor.
-      Combatei a vil mentira,
-      Avançai em união,
-      Tenho sempre em vossa mira
-      Jesus Cristo e seu pendão!
+      [Bb]Defendei a [F7]sã dou[Bb]trina; [F7]Proclamai com grande ar[Bb]dor
+      [Bb]Tudo quanto [F7]nos en[Bb]sina, [F7]A Palavra do Se[Bb]nhor.
+      [F7]Combatei a vil men[Bb]tira, [F]Avançai em u[C7]ni[F]ão,
+      [Bb]Tendo sempre em [F7]vossa [Bb]mira, [F7]Jesus Cristo e seu pen[Bb]dão!
 
-      Despertai-vos já e vede
-      Quantas almas há sem luz,
-      Tão cansadas e com sede
-      Do descanso de Jesus;
-      Apontai-lhes a água viva
-      Que dimana do Senhor;
-      Ela torna rediviva
-      A alma opressa, sem vigor.
+      [Bb]Despertai-vos [F7]já, e [Bb]vêde, [F7]Quantas almas há sem [Bb]luz,
+      [Bb]Tão cansados [F7]e com [Bb]sede, [F7]Do descanso de Je[Bb]sus;
+      [F7]Apontai-lhes a água [Bb]viva, [F]Que di[C7]mana do Se[F]nhor;
+      [Bb]Ela torna [F7]redi[Bb]viva, [F7]A alma opressa, sem vi[Bb]gor.
 
-      Transmiti o dom eterno
-      Que lograstes alcançar;
-      Deus, em seu amor paterno,
-      Os perdidos quer salvar.
-      Sim, de vós é que se espera
-      Que ao Brasil a luz leveis,
-      Onde o erro tanto impera
-      Contra Cristo e suas leis.
+      [Bb]Transmiti o [F7]dom e[Bb]terno, [F7]Que lograstes alcan[Bb]çar;
+      [Bb]Deus em seu [F7]amor pa[Bb]terno, [F7]Os perdidos quer sal[Bb]var.
+      [F7]Sim, de vós é que se es[Bb]pera, Que [F]ao Brasil a [C7]luz le[F]veis,
+      [Bb]Onde o erro [F7]tanto im[Bb]pera [F7]Contra, Cristo e suas [Bb]leis.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,32 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 340
 titulo: Importará
 versoes:
-  - chordpro: |-
-      Importará ao Senhor Jesus
-      Que eu viva no mundo a ter
-      O meu coração cheio de aflição?
-      Sentirá meu triste viver?
+  - tom: C
+    chordpro: |-
+      [C]Importará ao Se[G]nhor Je[C]sus
+      Que eu [Dm7]viva no [G7]mundo a [C]ter [F/G]
+      O meu [C]cora[C/E]ção cheio de a[F6]fli[Dm7]ção?
+      Senti[C/G]rá meu [G7]triste vi[C]ver?
 
-      Oh, sim, eu sei, Jesus bem vê
-      O que eu estou a sofrer;
-      Em cruel peleja, pavor, inveja
-      Jesus me quer valer.
+      {soc: Coro}
+      Oh! [G7]sim, eu [G/F]sei, Je[C/E]sus bem [C]vê
+      [G/D]O que eu es[D7]tou a so[G]frer. [G7]
+      Em cru[C]el pe[C/E]leja, pa[F6]vor, in[F#°]veja
+      Je[C/G]sus me [G7]quer va[C]ler.
+      {eoc}
 
-      Importará ao Senhor Jesus
-      Que eu viva com dissabor,
-      Por andar sem luz, que me vem da cruz?
-      Sentirá, pois, meu Salvador?
+      [C]Importará ao Se[G]nhor Je[C]sus
+      Que eu [Dm7]viva com [G7]dissa[C]bor, [F/G]
+      Por an[C]dar sem [C/E]luz, que me [F6]vem da [Dm7]cruz?
+      Senti[C/G]rá, pois, [G7]meu Salva[C]dor?
 
-      Importará ao Senhor Jesus
-      Que eu caia na tentação?
-      Se Satã puder minha fé vencer,
-      Me dará de novo o perdão?
+      [C]Importará ao Se[G]nhor Je[C]sus
+      Que eu [Dm7]caia na [G7]tenta[C]ção? [F/G]
+      Se Sa[C]tã pu[C/E]der minha [F6]fé ven[Dm7]cer,
+      Me da[C/G]rá de [G7]novo o per[C]dão?
 
-      Importará ao Senhor Jesus
-      Se a morte ferir meu lar?
-      E que diga aDeus aos queridos meus
-      Sentirá Jesus? Pessará?
+      [C]Importará ao Se[G]nhor Je[C]sus
+      Se a [Dm7]morte fe[G7]rir meu [C]lar? [F/G]
+      E que [C]diga a[C/E]deus aos que[F6]ridos [Dm7]meus
+      Senti[C/G]rá Je[G7]sus? Pesa[C]rá?
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

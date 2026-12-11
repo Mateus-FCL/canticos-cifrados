@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 509
 titulo: Verei Meu Redentor
@@ -6,37 +6,34 @@ pessoas:
   - Anônimo
   - Benjamim Rufino Duarte (1874-1942)
 versoes:
-  - chordpro: |-
-      Finda a lida terreal quando já do rio além,
-      Nessa vida tão gloriosa me encontrar,
-      Sei que lá meu Redentor, finalmente eu hei de ver.
-      E com hinos de louvor hei de O saudar.
+  - tom: C
+    chordpro: |-
+      [C]Finda a lida [G]terre[C]al, quando já do [F]rio a[C]lém,
+      [C/E]Nes[F]sa [C/E]vida tão [Dm]glori[C]osa me encon[G4]trar,[G]
+      Sei que [C]lá meu [G]Reden[C]tor finalmente eu [F]hei de [C]ver,
+      [C/E]E com [F]hinos de lou[C/G]vor hei [G]de O sau[C]dar.
 
-      Hei de ver meu Redentor, redimido junto dEle eu hei de estar;
-      Hei de ver meu Salvador, os sinais dos cravos hei de contemplar.
+      {soc: Coro}
+      Hei de [C]ver [F/G] meu Reden[C]tor;
+      [C/E]Redi[F]mido [C/E]junto [Dm]dele eu [C]hei de es[G4]tar; [G]
+      Hei de [C]ver [F/G] meu Salva[C]dor;
+      [C/E]Os [F]sinais dos [C/G]cravos [G]hei de [C]contem[F]plar. [C]
+      {eoc}
 
-      Oh que enlêvo divinal: o Seu rosto a contemplar,
-      Desde a aurora desse dia perenal,
-      Como então meu coração haverá de O exaltar
-      Pela graça e compaixão celestial!
+      Oh! que en[C]levo di[G]vi[C]nal: o seu rosto a [F]contem[C]plar,
+      [C/E]Desde a au[F]rora [C/E]desse [Dm]dia pe[C]re[G4]nal;[G]
+      Como en[C]tão o meu [G]cora[C]ção haverá de O e[F]xal[C]tar,
+      [C/E]Pela [F]graça e compai[C/G]xão ce[G]les[C]tial!
 
-      Hei de ver meu Redentor, redimido junto dEle eu hei de estar;
-      Hei de ver meu Salvador, os sinais dos cravos hei de contemplar.
+      Nessa [C]pátria de es[G]plen[C]dor, Hei de amigos en[F]con[C]trar,
+      [C/E]Meus ir[F]mãos em [C/E]Cristo [Dm]lá hei [C]de re[G4]ver;[G]
+      Mas pri[C]meiro que os [G]ir[C]mãos, Quando ali no [F]céu che[C]gar,
+      [C/E]Meu Je[F]sus é quem eu [C/G]mais an[G]seio [C]ver.
 
-      Nessa pátria de esplendor, hei de amigos encontrar,
-      Meus irmãos em Cristo lá hei de rever,
-      Mas primeiro que os irmãos, quando ali no céu chegar
-      Meu Jesus é quem eu mais anseio ver.
-
-      Hei de ver meu Redentor, redimido junto dEle eu hei de estar;
-      Hei de ver meu Salvador, os sinais dos cravos hei de contemplar.
-
-      Pelas portas de Sião, com as vestes a brilhar,
-      Onde a noite e o pranto nunca chegarão,
-      Lá no lindo céu de luz, há de Cristo me guiar
-      E mui perto sim eu hei de ve-Lo então!
-
-      Hei de ver meu Redentor, redimido junto dEle eu hei de estar;
-      Hei de ver meu Salvador, os sinais dos cravos hei de contemplar.
+      Pelas [C]portas [G]de Si[C]ão, com as vestes a [F]bri[C]lhar,
+      [C/E]Onde a [F]noite e o [C/E]pranto [Dm]nunca [C]chega[G4]rão,[G]
+      Lá no [C]lindo [G]céu de [C]luz, há de Cristo [F]me gui[C]ar,
+      [C/E]E mui [F]perto, sim, eu [C/G]hei de [G]vê-lo en[C]tão.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

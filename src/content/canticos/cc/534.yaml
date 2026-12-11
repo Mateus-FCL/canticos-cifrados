@@ -1,35 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 534
 titulo: Cantam Glória
 versoes:
-  - chordpro: |-
-      Perante o trono do Senhor,
-      Na glória de Jesus,
-      Crianças aos milhares há,
-      Brilhando em santa luz.
+  - tom: G
+    chordpro: |-
+      [G]Perante o trono [D]do Senhor, Na [G]glória de Je[G/B]sus,
+      Cri[C]anças aos mi[Am]lhares há, Bri[D]lhando em [A7]santa [D]luz.
 
-      Cantam: 'Glória, glória,
-      Glória ao Salvador Jesus!'
+      {soc: Coro}
+      [D/C]Cantam: “[G/B]Glória, [D/C]glória,
+      [G/B]Glória ao [C]Salva[G/D]dor [D]Je-[G]sus!”
+      {eoc}
 
-      Dos seus pecados o perdão
-      Jesus lhes concedeu,
-      E agora, em sempiterna paz,
-      Com ele estão no céu.
+      Dos [G]seus pecados [D]o perdão, Je[G]sus lhes conce[G/B]deu,
+      E a[C]gora em sempi[Am]terna paz, Com [D]ele es[A7]tão no [D]céu.
 
-      Na eterna habitação feliz,
-      De glória, brilho e amor,
-      Infantes, salvos por Jesus,
-      Entoam seu louvor.
+      Na e[G]terna habita[D]ção feliz, De [G]glória, brilho e a[G/B]mor,
+      In[C]fantes, salvos [Am]por Jesus, En[D]toam [A7]seu lou[D]vor.
 
-      Quem, na cruenta, amarga cruz,
-      Seu sangue derramou,
-      As criancinhas já remiu,
-      E o céu lhes outorgou.
+      Quem [G]na cruenta, a[D]marga cruz, Seu [G]sangue derra[G/B]mou,
+      As [C]criancinhas [Am]já remiu, E o [D]céu lhes [A7]outor[D]gou.
 
-      Na vida amavam a Jesus,
-      Buscavam seu amor;
-      Agora face a face estão
-      Com ele em seu fulgor.
+      Na [G]vida amavam [D]a Jesus, Bus[G]cavam seu a[G/B]mor;
+      A[C]gora face a [Am]face estão, Com [D]ele em [A7]seu ful[D]gor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

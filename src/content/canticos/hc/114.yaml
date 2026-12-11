@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 114
 titulo: Aceita o Perdão de Jesus
 versoes:
-  - chordpro: |-
-      Se tu cansado já estás de pecar,
-      Aceita o perdão de Jesus.
-      Se vida nova quiseres achar,
-      Aceita o perdão de Jesus,
+  - tom: Ab
+    chordpro: |-
+      [Ab]Se tu cansado já estás de pecar,
+      A[Eb]ceita o perdão de Je[Ab]sus.
+      [Ab]Se vida nova quiseres achar,
+      A[Bb]ceita o perdão de Je[Eb]sus,
 
       {soc: Coro}
-      Vem a Jesus, pecador.
-      Por ti morreu lá na cruz.
+      [Ab]Vem a Jesus, pecador.
+      [Ab]Por ti mor[Bb]reu lá na [Eb]cruz.
       É tempo, vem sem temor;
-      Aceite o perdão de Jesus.
+      A[Eb]ceite o perdão de Je[Ab]sus.
       {eoc}
 
       Se vida pura desejas obter,
       Aceita o perdão de Jesus.
-      Ele é a fonte que limpa teu ser;
-      Aceita o perdão de Jesus.
+      [Ab]Ele é a fonte que limpa teu ser;
+      A[Bb]ceita o perdão de Je[Eb]sus.
 
       {soc: Coro}
-      Vem a Jesus, pecador.
-      Por ti morreu lá na cruz.
+      [Ab]Vem a Jesus, pecador.
+      [Ab]Por ti mor[Bb]reu lá na [Eb]cruz.
       É tempo, vem sem temor;
-      Aceite o perdão de Jesus.
+      A[Eb]ceite o perdão de Je[Ab]sus.
       {eoc}
 
-      Se tu não podes tuas lutas calmar,
-      Aceita o perdão de Jesus,
-      Se teus desejos não podes domar,
-      Aceita o perdão de Jesus.
+      [Ab]Se tu não podes tuas lutas calmar,
+      A[Eb]ceita o perdão de Je[Ab]sus,
+      [Ab]Se teus desejos não podes domar,
+      A[Bb]ceita o perdão de Je[Eb]sus.
 
       {soc: Coro}
-      Vem a Jesus, pecador.
-      Por ti morreu lá na cruz.
+      [Ab]Vem a Jesus, pecador.
+      [Ab]Por ti mor[Bb]reu lá na [Eb]cruz.
       É tempo, vem sem temor;
-      Aceite o perdão de Jesus.
+      A[Eb]ceite o perdão de Je[Ab]sus.
       {eoc}
 
       Se com os santos te queres unir,
       Aceita o perdão de Jesus.
-      Se para os céus tu desejas partir,
-      Aceita o perdão de Jesus.
+      [Ab]Se para os céus tu desejas partir,
+      A[Bb]ceita o perdão de Je[Eb]sus.
 
       {soc: Coro}
-      Vem a Jesus, pecador.
-      Por ti morreu lá na cruz.
+      [Ab]Vem a Jesus, pecador.
+      [Ab]Por ti mor[Bb]reu lá na [Eb]cruz.
       É tempo, vem sem temor;
-      Aceite o perdão de Jesus.
+      A[Eb]ceite o perdão de Je[Ab]sus.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

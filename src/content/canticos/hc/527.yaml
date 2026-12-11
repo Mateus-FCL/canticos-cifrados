@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 527
 titulo: Dominador É Deus
 versoes:
-  - chordpro: |-
-      Dominador é Deus sem par,
-      Pois, com potente mão,
-      A tempestade faz cessar,
-      E reina paz, então.
+  - tom: G
+    chordpro: |-
+      Domi[G]nador é Deus sem [D]par,
+      Pois, [D]com potente [G]mão,
+      A [G]tempestade faz ces[C]sar,
+      E [G]reina [D]paz, en[G]tão.
 
-      Os céus e terra Ele criou;
-      Seres e mananciais.
-      Sua vontade Ele ditou,
-      E vida a todos traz.
+      Os [G]céus e terra Ele [D]criou;
+      Se[D]res e manan[G]ciais.
+      [G]Sua vontade Ele di[C]tou,
+      E [G]vida a [D]todos [G]traz.
 
-      Oh! santos! nele esperai!
-      Até em aflição;
-      Pois as promessas do bom Pai
-      Jamais nos falharão.
+      Oh! [G]santos! nele espe[D]rai!
+      A[D]té em afli[G]ção;
+      Pois [G]as promessas do bom [C]Pai
+      Ja[G]mais nos [D]falha[G]rão.
 
-      Oh! Jamais duvideis de Deus!
-      Devemos confiar.
+      Oh! [G]Jamais duvideis de [D]Deus!
+      De[D]vemos con[G]fiar.
       Ele abençoa os filhos seus,
       Por muito os amar.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

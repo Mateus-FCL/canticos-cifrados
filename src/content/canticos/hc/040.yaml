@@ -1,49 +1,51 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 40
 titulo: A Cidade Do Bom Jesus
 versoes:
-  - chordpro: |-
-      Que se diz dos teus encantos,
-      Ó cidade do bom Deus!
-      Que soberba te levantas
-      Entre as glórias desses céus,
-      Desde o mundo preparada
-      Para Cristo e para os Seus.
+  - tom: F
+    chordpro: |-
+      [F]Que se diz dos [C]teus encan[F]tos,
+      Ó ci[F]dade do [Bb]bom [C]Deus!
+      [C]Que soberba te levantas
+      [F/A]Entre as [Dm]glórias [G]desses [C]céus,
+      [F]Desde o mundo [Bb]pre[C/E]para[F]da
+      [C]Para [F/A]Cris[Bb]to [F/C]e pa[C]ra os [F]Seus.
 
-      São de jaspe adamantino
-      Os teus muros, ó Sião!
-      São douradas essas ruas,
-      Que os remidos pisarão!
-      De celeste luz banhadas,
-      Refulgentes sempre estão!
+      [F]São de jaspe a[C]damanti[F]no
+      [Bb]Os teus mu[F][Bb]ros, ó [C]Sião!
+      [C]São douradas essas ruas,
+      Que os re[Dm]midos [G]pisa[C]rão!
+      [F]De celeste [Bb]luz ba[C/E]nha[F]das,
+      [C]Reful[F/A]gen[Bb]tes sem[F/C]pre [C]es[F]tão!
 
-      Pelo próprio Deus fundada
-      Sobre a rocha secular
-      Quão seguras tuas portas!
-      Quem as pode ameaçar?
-      Igualmente, quão seguro
-      Quem por ela lá entrar!
+      [F]Pelo próprio [C]Deus funda[F]da
+      [Bb]Sobre a [F]rocha [Bb]secu[C]lar
+      [C]Quão seguras tuas portas!
+      [F/A]Quem [Dm]as pode a[G]mea[C]çar?
+      [F]Igualmente, [Bb]quão [C/E]segu[F]ro
+      [C]Quem [F/A]por e[Bb]la [F/C]lá en[C][F]trar!
 
-      Quão felizes são teus filhos,
-      Vendo a face do Senhor!
-      Nunca mais a fome sentem,
-      Nunca sentem mais a dor,
-      Com os anjos desfrutando
-      Pleno gozo, paz e amor!
+      [F]Quão felizes [C]são teus fi[F]lhos,
+      [Bb]Vendo a [F]fa[Bb]ce do Se[C]nhor!
+      [C]Nunca mais a fome sentem,
+      [F/A]Nunca [Dm]sentem [G]mais a [C]dor,
+      [F]Com os anjos [Bb]desfru[C/E]tan[F]do
+      [C]Ple[F/A]no go[Bb]zo, [F/C]paz [C]e a[F]mor!
 
-      O trono do Cordeiro,
-      Noite e dia, sem cessar
-      Corre o rio de água viva,
-      Para todos saciar!
-      Lá com Cristo, vão teus filhos,
-      Satisfeitos descansar!
+      O trono [C]do Cordei[F]ro,
+      [Bb]Noite e [F]dia, [Bb]sem ces[C]sar
+      [C]Corre o rio de água viva,
+      [F/A]Pa[Dm]ra todos [G]sa[C]ciar!
+      [F]Lá com Cristo, [Bb]vão [C/E]teus fi[F]lhos,
+      [C]Satis[F/A]fei[Bb]tos [F/C]des[C]can[F]sar!
 
-      Se, por Teu amor infindo,
-      De Sião eu filho for,
-      Zombe o mundo e escarneça,
-      Nada importa, Salvador,
-      Pois que do Teu gozo eterno
-      Mesmo aqui tenho o penhor!
+      [F]Se, por Teu a[C]mor infin[F]do,
+      [Bb]De [F]Sião eu [Bb]filho [C]for,
+      [C]Zombe o mundo e escarneça,
+      [F/A]Nada im[Dm]porta, [G]Salva[C]dor,
+      [F]Pois que do Teu [Bb]gozo e[C/E]ter[F]no
+      [C]Mesmo a[F/A]qui [Bb]te[F/C]nho o [C]pe[F]nhor!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

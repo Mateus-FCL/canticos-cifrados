@@ -1,42 +1,44 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 387
 titulo: Derrama Teu Espírito
 versoes:
-  - chordpro: |-
-      Derrama sobre nós o Teu Espírito,
-      Como fizeste em Jerusalém;
-      À Tua grei, Ó manda o mesmo fogo.
-      Indispensável para nós também!
-      A Tua grei, ó manda o mesmo fogo,
-      Indispensável para nós também!
+  - tom: D
+    chordpro: |-
+      Der[D]rama sobre nós o Teu Es[Em]pírito,
+      Co[A]mo fizeste em Jerusa[D]lém;
+      À [D]Tua grei, Ó manda o [G]mesmo fo[D]go.
+      In[D]dispen[A]sável para nós tam[D]bém!
+      A [D]Tua grei, ó manda o mes[G]mo fo[D]go,
+      In[D]dispen[A]sável para nós tam[D]bém!
 
-      Derrama sobre nós o Teu Espírito
-      Como em casa do centurião,
-      E dá-nos o poder da Tua Palavra
-      Fazendo a luz brilhar na escuridão.
-      E dá-nos o poder da Tua Palavra
-      Fazendo a luz brilhar na escuridão.
+      Der[D]rama sobre nós o Teu Es[Em]pírito
+      Co[A]mo em casa do centu[D]rião,
+      E [D]dá-nos o poder da [G]Tua Pala[D]vra
+      Fa[D]zendo a [A]luz brilhar na escuri[D]dão.
+      E [D]dá-nos o poder da [G]Tua Pala[D]vra
+      Fa[D]zendo a [A]luz brilhar na escuri[D]dão.
 
-      Derrama sobre nós o Teu Espírito,
-      E dá-nos, hoje, muitas conversões;
-      Ó deixa-nos sentir poder celeste,
-      E vivifica os nossos corações;
-      Ó deixa-nos sentir poder celeste,
-      E vívifica os nossos corações.
+      Der[D]rama sobre nós o Teu Es[Em]pírito,
+      E [A]dá-nos, hoje, muitas conver[D]sões;
+      Ó [D]deixa-nos sentir po[G]der celes[D]te,
+      E [D]vi[A]vifica os nossos cora[D]ções;
+      [D]Ó deixa-nos sentir po[G]der celes[D]te,
+      E [D]ví[A]vifica os nossos cora[D]ções.
 
-      Derrama sobre nós o Teu Espírito,
-      E aos que sofrem dá Tua proteção;
-      A orar ficamos em amor unidos,
-      Para obter a prometida unção,
-      A orar ficamos em amor unidos
-      Para obter a prometida unção.
+      Der[D]rama sobre nós o Teu Es[Em]pírito,
+      E [A]aos que sofrem dá Tua prote[D]ção;
+      A o[D]rar ficamos em a[G]mor uni[D]dos,
+      Pa[D]ra ob[A]ter a prometida un[D]ção,
+      A o[D]rar ficamos em a[G]mor uni[D]dos
+      Pa[D]ra ob[A]ter a prometida un[D]ção.
 
-      Desperta, Jesus Cristo, os que dormem
-      O mui profundo sono do "jardim”;
-      Como operaste nos antigos tempos,
-      Com Teu poder nos guia até o fim.
-      Como operaste nos antigos tempos,
-      Com Teu poder nos guia até o fim.
+      Des[D]perta, Jesus Cristo, os que [Em]dormem
+      O [A]mui profundo sono do "jar[D]dim”;
+      Co[D]mo operaste nos an[G]tigos tem[D]pos,
+      Com [D]Teu po[A]der nos guia até o [D]fim.
+      Co[D]mo operaste nos an[G]tigos tem[D]pos,
+      Com [D]Teu po[A]der nos guia até o [D]fim.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

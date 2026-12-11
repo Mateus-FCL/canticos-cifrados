@@ -1,43 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 147
 titulo: Obediência no Batismo
 versoes:
-  - chordpro: |-
-      Cercando teu sepulcro,
-      Estamos nós, Jesus,
-      Teu Nome aqui louvando,
-      Alçando tua cruz.
-      Alegres Te seguimos,
-      Neste ato, em santo amor;
-      Mister é obedecer-Te
-      Em tudo, ó bom Senhor!
+  - tom: F
+    chordpro: |-
+      [F]Cercando teu se[C]pul-[F]cro, Es[F/A]tamos [Bb]nós Je[C4]sus, [C]
+      Teu [F]nome a[Bb]qui [C7]lou - [F]vando, [Dm7]Alcan[G4]çan[G]do [C4]tu - a [C]cruz.
+      [C/Bb]A - [F/A]legres te se[Bb]gui - [C]mos, [C/Bb]Neste [F/A]ato em [Bb]santo a[C4]mor; [C]
+      Mis[F]ter é [Bb]obe[C7]de - [Dm7]cer - te, [Gm]Em tudo ó [C4]bom [C]Se-[F]nhor!
 
-      As águas nos encobrem;
-      Assim, também, Senhor,
-      As águas Te cobriam
-      De morte e de furor;
-      E, como ressurgiste
-      Pra a vida perenal,
-      Assim, Jesus, levanta,
-      Levanta-nos do mal.
+      [F]As águas nos en[C]co-[F]brem; As[F/A]sim, tam[Bb]bém Se[C4]nhor, [C]
+      As [F]águas te [Bb]co-[C7]bri-[F]ram, De [Dm7]morte e [G4]de [G]fu - [C4]ror; [C]
+      [C/Bb]E, [F/A]como ressur[Bb]gis - [C]te, [C/Bb]Pra a [F/A]vida pe[Bb]re[C4]nal, [C]
+      As[F]sim Jesus, [Bb]le - [C7]van - [Dm7]ta, Le[Gm]vanta-[C4]nos [C]do [F]mal.
 
-      Sim, Tu ressuscitaste;
-      Jamais Tu sofrerás;
-      Morreste pelo mundo,
-      Mas sempre viverás;
-      A morte já venceste,
-      Ó grande Deus, Jesus!
-      A vida nova outorgas
-      A quem seguir a luz.
+      [F]Sim tu ressus[C]ci[F]tas-te; Ja[F/A]mais tu [Bb]sofre[C4]rás; [C]
+      Mor[F]reste [Bb]pelo [C7]mun-[F]do, Mas [Dm7]sempre [G4]vi - [G]ve - [C4]rás; [C]
+      [C/Bb]A [F/A]morte já ven[Bb]ces - [C]te, [C/Bb]Ó [F/A]grande [Bb]Deus, Je[C4]sus! [C]
+      E [F]vida nova [Bb]ou - [C7]tor - [Dm7]gas, A [Gm]quem se[C4]guir [C]a [F]luz.
 
-      Contigo sepultados,
-      Queremos nós aqui
-      Renunciar o mundo,
-      E só viver por Ti;
-      Ressuscitados vamos,
-      Jesus, Contigo andar;
-      Oh, vem, vem ajudar-nos
-      A sempre a Ti honrar!
+      Con[F]tigo sepul[C]ta - [F]dos, Que[F/A]remos [Bb]nós a[C4]qui [C]
+      Re[F]nunciar [Bb]o [C7]mun - [F]do, E [Dm7]só vi[G4]ver [G]por [C4]ti; [C]
+      [C/Bb]Res - [F/A]suscitados [Bb]va - [C]mos, [C/Bb]Je - [F/A]sus con[Bb]tigo an[C4]dar; [C]
+      Oh, [F]vem, vem a[Bb]ju - [C7]dar - [Dm7]nos, A [Gm]sempre [C4]te [C]hon-[F]rar!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

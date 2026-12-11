@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 500
 titulo: Quero ver a Jesus Cristo
 versoes:
-  - chordpro: |-
-      Quero ver a Jesus Cristo, meu precioso Salvador,
-      Ver a face do meu Mestre, que por mim sofreu na cruz;
-      Quero ir ao céu sublime, ver o trono do Senhor,
-      Viverei, sim, nessa pátria de eterno gozo e luz.
+  - tom: Db
+    chordpro: |-
+      Quero [Db]ver a Jesus Cristo, meu pre[Db]cio[Gb/Db]so Salva[Db]dor,
+      Ver [Db]a face do meu Mestre, que por [Bbm]mim so[Eb]freu na [Ab]cruz;
+      Que[Db]ro ir ao céu sublime, ver o [Db]tro[Gb/Db]no do Se[Db]nhor,
+      Vive[Db]rei, sim, nessa pátria [Db/Ab]de eterno [Ab]gozo e [Db]luz.
 
       {soc: Coro}
-      Quero ver a desejada
-      Pátria onde reina eterno amor;
-      Quero ter feliz morada,
-      Com Jesus, meu Salvador.
+      Quero [Db][Gb]ver a dese[Db]jada
+      Pátria [Ab]onde reina eterno a[Db]mor;
+      Quero [Db]ter feliz mo[Bbm]rada,
+      Com Je[Db/Ab]sus, meu [Ab]Salva[Db]dor.
       {eoc}
 
-      Quero dar a Jesus Cristo, sem reserva, meu amor.
-      E também viver pra sempre entre o coro angelical;
-      Quero ser um mensageiro conduzindo o pecador
-      Para a cruz de Jesus Cristo, para a pátria celestial.
+      Quero [Db]dar a Jesus Cristo, sem [Db]reser[Gb/Db]va, meu a[Db]mor.
+      E tam[Db]bém viver pra sempre entre o [Bbm]coro an[Eb]geli[Ab]cal;
+      Quero [Db]ser um mensageiro condu[Db]zindo [Gb/Db]o peca[Db]dor
+      Para a [Db]cruz de Jesus Cristo, para [Db/Ab]a pátria [Ab]celes[Db]tial.
 
       {soc: Coro}
-      Quero ver a desejada
-      Pátria onde reina eterno amor;
-      Quero ter feliz morada,
-      Com Jesus, meu Salvador.
+      Quero [Db][Gb]ver a dese[Db]jada
+      Pátria [Ab]onde reina eterno a[Db]mor;
+      Quero [Db]ter feliz mo[Bbm]rada,
+      Com Je[Db/Ab]sus, meu [Ab]Salva[Db]dor.
       {eoc}
 
-      Pela obra redentora de Jesus que me salvou.
-      Viverei eternamente p’ra gozar o Seu amor;
-      Pelo sangue do Cordeiro, redimido já estou
-      Com as hastes redimidas louvarei ao meu Senhor
+      Pe[Db]la obra redentora de Je[Db]sus [Gb/Db]que me sal[Db]vou.
+      Vive[Db]rei eternamente p’ra [Bbm]gozar o [Eb]Seu a[Ab]mor;
+      Pelo [Db]sangue do Cordeiro, redi[Db]mi[Gb/Db]do já es[Db]tou
+      Com as [Db]hastes redimidas lou[Db/Ab]varei ao [Ab]meu Se[Db]nhor
 
       {soc: Coro}
-      Quero ver a desejada
-      Pátria onde reina eterno amor;
-      Quero ter feliz morada,
-      Com Jesus, meu Salvador.
+      Quero [Db][Gb]ver a dese[Db]jada
+      Pátria [Ab]onde reina eterno a[Db]mor;
+      Quero [Db]ter feliz mo[Bbm]rada,
+      Com Je[Db/Ab]sus, meu [Ab]Salva[Db]dor.
       {eoc}
 
-      Vou morar na minha pátria que Jesus foi preparar,
-      Habitar entre os remidos pelo sangue do Senhor;
-      Entre os anjos e os arcanjos lá no reino eu vou
-      E dar glórias para sempre ao bondoso Salvador.
+      Vou mo[Db]rar na minha pátria que Je[Db]sus [Gb/Db]foi prepa[Db]rar,
+      Habi[Db]tar entre os remidos pe[Bbm]lo sangue [Eb]do Se[Ab]nhor;
+      Entre os [Db]anjos e os arcanjos lá [Db]no reino [Gb/Db]eu vou
+      E dar [Db]glórias para sempre ao [Db/Ab]bondoso [Ab]Salva[Db]dor.
 
       {soc: Coro}
-      Quero ver a desejada
-      Pátria onde reina eterno amor;
-      Quero ter feliz morada,
-      Com Jesus, meu Salvador.
+      Quero [Db][Gb]ver a dese[Db]jada
+      Pátria [Ab]onde reina eterno a[Db]mor;
+      Quero [Db]ter feliz mo[Bbm]rada,
+      Com Je[Db/Ab]sus, meu [Ab]Salva[Db]dor.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

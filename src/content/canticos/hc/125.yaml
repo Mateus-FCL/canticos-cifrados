@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 125
 titulo: Quem Dera Hoje Vir!
 versoes:
-  - chordpro: |-
-      Vem, outra vez, nosso Salvador;
-      Quem dera hoje vir!
+  - tom: C
+    chordpro: |-
+      [C]Vem, outra vez, nosso Salva[C]dor;
+      [C]Quem dera hoje [Dm]vir!
       Para reinar com poder e amor!
       Quem dera hoje vir!
-      Já por Sua Esposa, vem esta vez;
-      Que O espera em oração;
-      Fora do mundo de entremez;
-      Quem dera hoje vir!
+      [C]Já por Sua Esposa, vem esta vez;
+      [C]Que O espera em [F]oração;
+      [Dm]Fora do [C]mundo de [F]entremez;
+      [G]Quem dera hoje [C]vir!
 
       {soc: Coro}
-      Glória, glória, gozo sem fim, trará;
-      Glória, glória, ao coroar o fiei;
-      Glória, glória, nos arrebatará;
-      Glória, glória! Cristo vem Outra vez!
+      [C]Glória, glória, gozo sem fim, tra[Dm]rá;
+      [G]Glória, glória, ao coroar o [C]fiei;
+      [C]Gló[G]ria, [Am]gló[E]ria, [F]nos arrebata[C]rá;
+      [Dm]Gló[C/E]ria, [F]glória! [C/G]Cristo vem [G]Outra [C]vez!
       {eoc}
 
-      Terminará o poder do mal;
-      Quem dera hoje ser!
+      [C]Terminará o poder do [C]mal;
+      [C]Quem dera hoje [Dm]ser!
       Começará o prazer sem igual;
       Quem dera hoje ser!
-      Todos os mortos em Cristo serão
-      Arrebatados por seu Senhor;
-      Quando estas glórias aqui virão?
-      Quem dera hoje ser!
+      [C]Todos os mortos em Cristo serão
+      [C]Arrebatados por [F]seu Senhor;
+      [Dm]Quando estas [C]glórias a[F]qui virão?
+      [G]Quem dera hoje [C]ser!
 
       {soc: Coro}
-      Glória, glória, gozo sem fim, trará;
-      Glória, glória, ao coroar o fiei;
-      Glória, glória, nos arrebatará;
-      Glória, glória! Cristo vem Outra vez!
+      [C]Glória, glória, gozo sem fim, tra[Dm]rá;
+      [G]Glória, glória, ao coroar o [C]fiei;
+      [C]Gló[G]ria, [Am]gló[E]ria, [F]nos arrebata[C]rá;
+      [Dm]Gló[C/E]ria, [F]glória! [C/G]Cristo vem [G]Outra [C]vez!
       {eoc}
 
-      Em santidade nos deve achar,
-      Eis quEle pode vir.
-      Todos, velando, com gozo e paz,
-      Eis quEle pode vir.
-      Multiplicados os sinais estão;
-      No oriente se vê o alvor;
-      Breve, os crentes subirão;
-      Quem dera hoje vir!
+      [C]Em santidade [C°]nos deve a[C]char,
+      [C]Eis quEle pode [Dm]vir.
+      [G]Todos, velando, com gozo e paz,
+      [G]Eis quEle pode [C]vir.
+      [C]Multiplicados os sinais estão;
+      [C]No oriente se [F]vê o alvor;
+      [Dm]Breve, os [C]crentes [F]subirão;
+      [G]Quem dera hoje [C]vir!
 
       {soc: Coro}
-      Glória, glória, gozo sem fim, trará;
-      Glória, glória, ao coroar o fiei;
-      Glória, glória, nos arrebatará;
-      Glória, glória! Cristo vem Outra vez!
+      [C]Glória, glória, gozo sem fim, tra[Dm]rá;
+      [G]Glória, glória, ao coroar o [C]fiei;
+      [C]Gló[G]ria, [Am]gló[E]ria, [F]nos arrebata[C]rá;
+      [Dm]Gló[C/E]ria, [F]glória! [C/G]Cristo vem [G]Outra [C]vez!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

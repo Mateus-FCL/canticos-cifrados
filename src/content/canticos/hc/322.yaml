@@ -1,67 +1,69 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 322
 titulo: As Santas Escrituras
 versoes:
-  - chordpro: |-
-      São as santas Escrituras
-      Que nos contam de Jesus,
-      O qual vindo das alturas
-      Fez brilhar nas trevas luz!
-      Pra nos dar eterna vida,
-      Té a morte se humilhou;
-      Tendo já vencido a lida,
-      Deus, o Pai, O exaltou.
+  - tom: D
+    chordpro: |-
+      São as [D]santas [A]Escri[D]turas
+      Que nos [G]contam de Je[D]sus,
+      O qual [A]vindo das al[D]turas
+      Fez bri[E]lhar nas trevas [A]luz!
+      Pra nos [D]dar e[A]terna [D]vida,
+      Té a [G]morte se humi[A]lhou;
+      Tendo [D]já vencido a lida,
+      Deus, o [A]Pai, O exal[D]tou.
 
       {soc: Coro}
-      Nunca mais vai ser ouvido
+      Nunca [A]mais vai ser ouvido
       Outro conto de amor,
-      Que converta um perdido,
+      Que con[A]verta um perdido,
       E rebelde pecador,
       Como o santo Evangelho,
-      Que nos fala de perdão,
-      E transforma o homem velho
-      Numa nova criação.
+      Que nos [G]fala de per[A]dão,
+      E trans[D]forma o homem [G]velho
+      Numa [D]nova [A]cria[D]ção.
       {eoc}
 
-      Sobre a cruz foi derramado
-      O Seu sangue remidor;
-      Duma lança traspassado
-      Foi o lado do Senhor;
-      Suas mãos e pés pregaram
-      Com uns cravos, sobre a cruz;
-      Tudo isto me contaram
-      Da bondade de Jesus.
+      Sobre a [D]cruz foi [A]derra[D]mado
+      O Seu [G]sangue remi[D]dor;
+      Duma [A]lança traspas[D]sado
+      Foi o [E]lado do Se[A]nhor;
+      Suas [D]mãos e [A]pés pre[D]garam
+      Com uns [G]cravos, sobre a [A]cruz;
+      Tudo [D]isto me contaram
+      Da bon[A]dade de Je[D]sus.
 
       {soc: Coro}
-      Nunca mais vai ser ouvido
+      Nunca [A]mais vai ser ouvido
       Outro conto de amor,
-      Que converta um perdido,
+      Que con[A]verta um perdido,
       E rebelde pecador,
       Como o santo Evangelho,
-      Que nos fala de perdão,
-      E transforma o homem velho
-      Numa nova criação.
+      Que nos [G]fala de per[A]dão,
+      E trans[D]forma o homem [G]velho
+      Numa [D]nova [A]cria[D]ção.
       {eoc}
 
-      Quero continuar ouvindo
-      A história do Senhor;
-      Salvação estou fruindo
-      Deste conto de amor!
-      Do juízo fui liberto,
-      Da condenação, da dor.
-      Pela Bíblia estou bem certo,
-      Que Jesus é o Salvador.
+      Quero [D]conti[A]nuar ou[D]vindo
+      A his[G]tória do Se[D]nhor;
+      Salva[A]ção estou [D]fruindo
+      Deste [E]conto de a[A]mor!
+      Do juí[D]zo [A]fui li[D]berto,
+      Da con[G]denação, da [A]dor.
+      Pela [D]Bíblia estou bem certo,
+      Que Je[A]sus é o Salva[D]dor.
 
       {soc: Coro}
-      Nunca mais vai ser ouvido
+      Nunca [A]mais vai ser ouvido
       Outro conto de amor,
-      Que converta um perdido,
+      Que con[A]verta um perdido,
       E rebelde pecador,
       Como o santo Evangelho,
-      Que nos fala de perdão,
-      E transforma o homem velho
-      Numa nova criação.
+      Que nos [G]fala de per[A]dão,
+      E trans[D]forma o homem [G]velho
+      Numa [D]nova [A]cria[D]ção.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

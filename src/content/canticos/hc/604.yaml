@@ -1,22 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 604
 titulo: Senhor, os Mensageiros Teus
 versoes:
-  - chordpro: |-
-      Senhor, os mensageiros teus
-      Irão levar por onde for
-      A luz da graça ao mundo mau,
-      E a fé no Salvador.
+  - tom: Eb
+    chordpro: |-
+      Se[Eb]nhor, os mensa[Bb]geiros [Eb]teus
+      I[Ab]rão levar [Cm]por onde [Bb]for
+      A [Eb]luz da graça ao [D]mundo [Gm]mau,
+      E [Fm]a fé no [Bb]Salva[Eb]dor.
 
-      Senhor, envia obreiros bons,
-      De fé, coragem, zelo e amor;
-      Fiéis a Ti e ao seu dever,
-      Leais ao Redentor.
+      Se[Eb]nhor, envia o[Bb]breiros [Eb]bons,
+      [Ab]De fé, cora[Cm]gem, zelo e a[Bb]mor;
+      [Eb]Fiéis a Ti e ao [D]seu de[Gm]ver,
+      [Fm]Leais ao [Bb]Reden[Eb]tor.
 
-      Senhor, possamos todos nós
-      Aqui do teu perdão falar;
-      A quem do mal cativo está,
-      Até Jesus voltar.
+      Se[Eb]nhor, possamos [Bb]todos [Eb]nós
+      A[Ab]qui do teu per[Cm]dão fa[Bb]lar;
+      A [Eb]quem do mal ca[D]tivo es[Gm]tá,
+      A[Fm]té Je[Bb]sus vol[Eb]tar.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

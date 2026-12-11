@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 33
 titulo: Nasceu Jesus
@@ -6,31 +6,31 @@ pessoas:
   - Robert Lowry (1826-1899)
   - Robert Hawkey Moreton (1844-1917)
 versoes:
-  - chordpro: |-
-      Nasce Jesus Fonte de luz,
-      Descem os anjos cantando;
-      Nasce Jesus é nossa Luz,
-      Trevas vem pois dissipando.
-      Nasce Jesus Fonte de luz,
-      Rompe as cadeias do forte,
-      Raia o dia da salvação, triunfante vem!
-      Salve Jesus, oh! firma Teu justo império,
-      Grato louvor, os homens e os anjos deem!
+  - tom: C
+    chordpro: |-
+      [C]Nasce Jesus, [G7/D]fonte de [C/E]luz! [C]Descem os [C#°]anjos can[G7/D]tando;
+      [G7]Nasce Jesus; [Dm7]é nossa luz;
+      [G7]Trevas vem, pois, dissi[C]pando.
+      [C]Nasce Jesus, [G7/D]fonte de [C/E]luz! [C]Rompe as ca[C/E]deias do [F6]forte,
+      [F]Raia o [G7]dia da [C]salva[Am]ção, [G/D]triun[D7]fante [G]vem!
+      [G]Salve Jesus! Oh! [D7]firma teu justo im[G]pério!
+      [G]Grato louvor os [D7]homens e os anjos [G]dêem! [G7]
 
-      Nasce Jesus, Fonte de luz Oh glória Deus nas alturas;
-      Paz na terra aos homens, A quem quer Ele bem!
+      {soc: Coro}
+      [C]Nasce Jesus, [G7/D]fonte de [C/E]luz!
+      [C]Oh! glória a [C/E]Deus nas al[F6]turas!
+      [Dm7]Paz na [G7]terra aos [C]ho[C/Bb]mens, A [F/A]quem quer [G7]Ele [C]bem!
+      {eoc}
 
-      Deus nos amou e nos mandou,
-      Cristo seu Filho querido.
-      Deus nos amou Deus encarnou,
-      Vede o menino nascido!
-      Deus nos amou Deus nos amou,
-      Digam-no todos os povos;
-      Gozam paz e salvação todos os que creem.
-      Reino bendito, Reino de amor divino!
-      Eis que as nações, resgate por Cristo tem!
-
-      Nasce Jesus, Fonte de luz Oh glória Deus nas alturas;
-      Paz na terra aos homens, A quem quer Ele bem!
+      [C]Deus nos amou, [G7/D]e nos man[C/E]dou
+      [C]Cristo, seu [C#°]Filho que[G7/D]rido.
+      [G7]Deus nos amou, [Dm7]Deus encarnou!
+      [G7]Vede o menino nas[C]cido!
+      [C]Deus nos amou! [G7/D]Deus nos a[C/E]mou!
+      [C]Digam-no [C/E]todos os [F6]povos;
+      [F]Gozam [G7]paz e [C]salva[Am]ção [G/D]todos [D7]os que [G]crêem.
+      [G]Reino bendito! [D7]Reino de amor di[G]vino!
+      [G]Eis que as nações [D7]resgate por Cristo [G]têm! [G7]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

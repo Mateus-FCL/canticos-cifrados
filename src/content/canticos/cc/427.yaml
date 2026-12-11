@@ -1,39 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 427
 titulo: Conquistar o Mundo
 versoes:
-  - chordpro: |-
-      'O mundo vasto imenso,
-      Pra Cristo conquistar'-
-      Este é o grande lema
-      Do nosso labutar.
-      Humilde, desprezado,
-      Por nós na cruz morreu;
-      Glorificado reina
-      Na terra e lá no céu.
+  - tom: G
+    chordpro: |-
+      [G]“O mundo [G/B]vasto, i[D7/A]menso, pra [D7]Cristo conquis[G]tar.”
+      Este [G]é o [G/B]grande [D7/A]lema do [D]nosso [A7]labu[D]tar.
+      Hu[D7]milde, [D7/A]despre[G/B]zado, por [D]nós na [D/C]cruz mor[G/B]reu,
+      [E7]Glorificado [Am]reina, na [A7]terra e lá no [D4]céu. [D]
 
-      Sim, conquistar
-      O mundo pra Cristo!
-      O mundo, sim,
-      Pra Cristo, o Salvador!
+      {soc: Coro}
+      Sim, con[G]quis-[C]tar o [G]mun-do [D4]pra [D]Cris-to! [G4] [G]
+      O [G]mun-[C]do, sim, [G]pra Cristo o [D4]Salva[D]dor! [G]
+      {eoc}
 
-      O mundo vasto, imenso:
-      O povo do Brasil,
-      Nações além dos mares,
-      Famílias, tribos mil,
-      Os povos da Europa,
-      Da China, do Japão,
-      A todos proclamemos
-      De Cristo a salvação!
+      [G]O mundo [G/B]vasto, i[D7/A]menso: O [D7]povo do Bra[G]sil,
+      Na[G]ções a[G/B]lém dos [D7/A]mares, fa[D]mílias, [A7]tribos [D]mil,
+      Os [D7]povos [D7/A]da Eu[G/B]ropa, da [D]China, [D/C]do Ja[G/B]pão;
+      A [E7]todos procla[Am]memos de [A7]Cristo a salva[D4]ção! [D]
 
-      O mundo vasto, imenso:
-      Seus lares, corações,
-      Impérios, tronos, reinos,
-      As grandes multidões
-      Ao Salvador bendito
-      Terão de se entregar,
-      Pois no universo inteiro
-      Jesus há de imperar!
+      [G]O mundo [G/B]vasto, i[D7/A]menso: Seus [D7]lares, cora[G]ções,
+      Im[G]périos, [G/B]tronos, [D7/A]reinos, as [D]grandes [A7]multi[D]dões
+      Ao [D7]Salva[D7/A]dor ben[G/B]dito te[D]rão de [D/C]se entre[G/B]gar;
+      Pois [E7]no universo in[Am]teiro Je[A7]sus há de impe[D4]rar! [D]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

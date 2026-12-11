@@ -1,42 +1,44 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 320
 titulo: Seguir a Cristo
 versoes:
-  - chordpro: |-
-      Queres tu seguir a Cristo,
-      E andar na Sua luz?
-      Pelo mundo sempre visto,
-      Por levar a sua cruz?
+  - tom: F
+    chordpro: |-
+      [F]Queres tu seguir a [C]Cristo,
+      [C]E andar na Sua [F]luz?
+      [F]Pelo mundo sempre [Bb]visto,
+      [C]Por levar a sua [F]cruz?
 
-      Queres hoje dar o passo,
-      Para seres um cristão?
-      Vem, quebranta triste laço
-      Do pecado e sedução.
+      Que[F]res hoje dar o [C]passo,
+      [C]Para seres um cris[F]tão?
+      [F]Vem, quebranta triste [Bb]laço
+      [C]Do pecado e sedu[F]ção.
 
-      A cidade na montanha,
-      Não se pode esconder,
-      E também, até tamanha
-      Que à vida deu poder.
+      [F]A cidade na mon[C]tanha,
+      [C]Não se pode escon[F]der,
+      [F]E também, até ta[Bb]manha
+      [C]Que à vida deu po[F]der.
 
-      Amas tu a Jesus Cristo,
-      Que por ti Sua vida deu?
-      Vem, então, declara isto -
-      Júbilo terás no céu.
+      [F]Amas tu a Jesus [C]Cristo,
+      [C]Que por ti Sua vida [F]deu?
+      [F]Vem, então, declara [Bb]isto -
+      [C]Júbilo terás no [F]céu.
 
-      Ó vê bem o teu intento,
-      Custa tua vida, sim!
-      Não resistas! Com alento,
-      Vem a Cristo, a luz sem fim.
+      Ó vê bem o teu in[C]tento,
+      [C]Custa tua vida, [F]sim!
+      [F]Não resistas! Com a[Bb]lento,
+      [C]Vem a Cristo, a luz sem [F]fim.
 
-      Vem, confessa teus pecados
-      Junto à cruz do Salvador;
-      Pede graça de segui-Lo,
-      Com coragem e amor.
+      [F]Vem, confessa teus pe[C]cados
+      [C]Junto à cruz do Salva[F]dor;
+      [F]Pede graça de se[Bb]gui-Lo,
+      [C]Com coragem e a[F]mor.
 
-      Considera o grande gozo
-      Que no céu espera, sim;
+      [F]Considera o grande [C]gozo
+      [C]Que no céu espera, [F]sim;
       Aqui lutas, lá repouso,
       Galardão terás enfim.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

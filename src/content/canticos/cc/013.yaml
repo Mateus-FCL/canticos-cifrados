@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 13
 titulo: Bendigam a Deus
@@ -6,14 +6,12 @@ pessoas:
   - Henry J.Gauntlett (1805-1876)
   - Henry F.Lyte (1798-1847)
 versoes:
-  - chordpro: |-
-      Bendigam a Deus;
-      Glorioso Senhor,
-      E com gratidão
-      Lhe rendam louvor
-      Amigo dos homens
-      Fiel defensor
-      Que os guarda seguros
-      No Seu amplo amor.
+  - tom: G
+    chordpro: |-
+      [G]Bendigam [C]a [G]Deus, glorioso [C]Se[G]nhor,
+      [Em]E [C]com [D]grati[G]dão lhe [D]rendam [A]lou[D]vor;
+      A[D]mi[G]go dos [D4]ho[D]mens, [G]fi[C]el Defen[G]sor,
+      [E7]Que os [Am]guarda [Cm]se[G]guros [Em]no [Am]seu [D4]amplo [D]a[G]mor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

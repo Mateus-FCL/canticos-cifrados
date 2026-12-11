@@ -1,31 +1,33 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 27
 titulo: Amor Que Vence
 versoes:
-  - chordpro: |-
-      Amor, que por amor desceste!
-      Amor, que por amor morreste!
-      Ah! quanta dor não padeceste,
-      Meu coração p'ra conquistar,
-      E meu amor ganhar!
+  - tom: Ab
+    chordpro: |-
+      A[Ab]mor, que por amor des[Eb]ceste!
+      A[Eb]mor, que por amor morreste!
+      Ah! [Ab]quanta [C]dor não pade[Fm]ceste,
+      Meu [Bb]coração p'ra con[Ab/Eb]quistar,
+      E [Ab/Eb]meu a[Eb]mor ga[Ab]nhar!
 
-      Amor, que com amor seguias!
-      A mim, que sem amor Tu vias!
-      Oh! quanto amor por mim sentias,
-      Meu Salvador, meu bom Jesus,
-      Sofrendo sobre a cruz!
+      A[Ab]mor, que com amor se[Eb]guias!
+      A [Eb]mim, que sem amor Tu vias!
+      Oh! [Ab]quanto a[C]mor por mim sen[Fm]tias,
+      Meu [Bb]Salvador, meu bom [Ab]Jesus,
+      Sofren[Ab/Eb]do so[Eb]bre a [Ab]cruz!
 
-      Amor, que tudo me perdoas!
-      Amor, que até mesmo abençoas!
-      Um réu de quem Te afeiçoas!
-      Por Ti vencido, ó Salvador,
-      Eis-me aos Teus pés, Senhor!
+      A[Ab]mor, que tudo me per[Eb]doas!
+      A[Eb]mor, que até mesmo abençoas!
+      Um [Ab]réu de [C]quem Te afei[Fm]çoas!
+      Por [Bb]Ti vencido, ó Salva[Ab/Eb]dor,
+      Eis-me aos [Ab/Eb]Teus [Eb]pés, Se[Ab]nhor!
 
-      Amor, que nunca, nunca mudas,
-      Que nos Teus braços me seguras,
-      Cercando-me de mil venturas!
-      Aceita agora, Salvador.
-      O meu humilde amor!
+      A[Ab]mor, que nunca, nunca [Eb]mudas,
+      Que [Eb]nos Teus braços me seguras,
+      Cer[Ab]cando-[C]me de mil ven[Fm]turas!
+      A[Bb]ceita agora, Sal[Ab/Eb]vador.
+      O meu hu[Ab/Eb]mil[Eb]de a[Ab]mor!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

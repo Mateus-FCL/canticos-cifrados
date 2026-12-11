@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 381
 titulo: Amor Fraternal
@@ -6,25 +6,27 @@ pessoas:
   - Sarah P. Kalley (1825-1907)
   - George J.Webb (1803-1887)
 versoes:
-  - chordpro: |-
-      Jesus pastor amado, contempla-nos aqui.
-      Concede que sejamos, um corpo só em Ti.
-      Contendas e malícias, que longe de nós vão
-      Nenhum desgosto impeça a nossa comunhão!
+  - tom: Bb
+    chordpro: |-
+      [Bb]Jesus, Pas[Bb/D]tor a[Eb]mado, [E°]con - [Bb/F]templa-[Gm]nos a[F4]qui; [F]
+      Con[Bb]cede [Bb/D]que se[Eb]jamos [E°]um [Bb/F]corpo [F4]só em [F]Ti. [Bb]
+      Con[F]tendas [Eb/G]e [F/A]ma-[Bb]lícias [Bb/D]que [Eb]longe [Cm7]de nós [Eb/F]vão; [F]
+      [F/Eb]Ne - [Bb/D]nhum des[Bb/Ab]gosto im[Eb/G]peça [E°]a [Bb/F]nossa [F4]co-mu-[F]nhão. [Bb]
 
-      Pois sendo resgatados por um só Salvador,
-      Devemos ser unidos por um mais forte amor;
-      Olhar com simpatia os erros de um irmão
-      E todos ajudá-lo com branda compaixão.
+      Pois [Bb]sendo [Bb/D]resga[Eb]tados [E°]por [Bb/F]um só [Gm]Salva[F4]dor, [F]
+      De[Bb]vemos [Bb/D]ser u[Eb]nidos [E°]por [Bb/F]um mais [F4]forte [F]a-[Bb]mor;
+      O[F]lhar com [Eb/G]sim - [F/A]pa - [Bb]tia [Bb/D]os [Eb]erros [Cm7]de um ir[Eb/F]mão, [F]
+      [F/Eb]E [Bb/D]todos [Bb/Ab]aju - [Eb/G]dá-lo [E°]com [Bb/F]branda [F4]com-pai-[F]xão. [Bb]
 
-      Jesus suave e meigo ensina nos a amar
-      E como Tu sejamos, também no perdoar!
-      Ah quanto carecemos de auxílio do Senhor,
-      Unidos, supliquemos, a Deus por esse amor.
+      [Bb]Jesus, su[Bb/D]ave e [Eb]meigo, [E°]en - [Bb/F]sina-[Gm]nos a a[F4]mar, [F]
+      [Bb]E, [Bb/D]como [Eb]tu, se[E°]jamos [Bb/F]tam-bém [F4]no per-[F]do-[Bb]ar!
+      Ah! [F]quanto [Eb/G]ca - [F/A]re - [Bb]cemos de [Bb/D]au - [Eb]xílio [Cm7]do Se[Eb/F]nhor! [F]
+      [F/Eb]U - [Bb/D]nidos, [Bb/Ab]supli - [Eb/G]quemos [E°]a [Bb/F]Deus por [F4]esse [F]a-[Bb]mor!
 
-      Se tua igreja toda andar em santa união;
-      Então será bendito o nome de cristão.
-      Assim o pediste, em nós se cumprirá,
-      E todo o mundo inteiro a Ti conhecerá.
+      [Bb]Se tua i[Bb/D]greja [Eb]toda an - [E°]dar em [Bb/F]santa u[Gm]nião [F4] [F]
+      [Bb]Então se[Bb/D]rá ben[Eb]dito [E°]o [Bb/F]nome de “[F4]cris-[F]tão”. [Bb]
+      As[F]sim o [Eb/G]que [F/A]pe - [Bb]diste [Bb/D]em [Eb]nós se [Cm7]cumpri[Eb/F]rá, [F]
+      [F/Eb]E [Bb/D]todo o [Bb/Ab]mundo in[Eb/G]teiro [E°]a [Bb/F]ti co[F4]nhe - [F]ce - [Bb]rá!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

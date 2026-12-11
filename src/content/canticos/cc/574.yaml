@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 574
 titulo: Pátria Brasileira
 versoes:
-  - chordpro: |-
-      Do meu país Brasil, ó terra varonil,
-      É meu cantar.
-      Que matas virginais, que rios sem rivais
-      E lindos litorais tu tens sem par!
+  - tom: F
+    chordpro: |-
+      [F]Do meu [Bb]pa - [C]ís Brasil, Ó [F]ter-[Bb]ra [F]va[Dm]ronil,
+      [Bb]È meu [C7]can-[F]tar.
+      [F]Que [C7]matas [F]virginais, que [Gm]rios sem ri[C7]vais
+      [F]E [Bb]lin - [C]dos [F]lito[Am]rais [Bb]tu [F/C]tens [C]sem [F]par!
 
-      Tu, minha Pátria, tens maravilhosos bens
-      No seio teu;
-      Tão belos laranjais e ricos cafezais,
-      Riquezas naturais, orgulho meu!
+      [F]Tu, [Bb]minha [C]Pátria, tens Ma[F]ra-[Bb]vi - [F]lho[Dm]sos bens
+      [Bb]No [C7]seio [F]teu;
+      [F]Tão [C7]belos [F]laranjais e [Gm]ricos cafe[C7]zais,
+      [F]Ri-[Bb]que-[C]zas [F]natu[Am]rais, [Bb]or - [F/C]gu - [C]lho [F]meu!
 
-      Sê livre, meu país, sê forte, sê feliz
-      Sob justas leis;
-      Aos filhos da nação concede proteção
-      Do crime e da traição, ó Rei dos reis!
+      [F]Sê [Bb]livre, [C]meu país; Sê [F]for - [Bb]te, [F]sê fe[Dm]liz
+      [Bb]Sob [C7]justas [F]leis;
+      [F]Aos [C7]filhos [F]da nação con[Gm]cede prote[C7]ção
+      [F]Do [Bb]crime e [C]da [F]trai-[Am]ção, [Bb]ó [F/C]Rei [C]dos [F]reis!
 
-      E faze-a prosperar, e sempre caminhar
-      Na tua luz;
-      Que sempre com favor e com excelso amor
-      Te cerque o bom Senhor e Rei, Jesus.
+      [F]E [Bb]faze-a [C]prosperar, E [F]sem-[Bb]pre [F]cami[Dm]nhar
+      [Bb]Na [C7]tua [F]luz;
+      [F]Que [C7]sempre [F]com favor e [Gm]com excelso a[C7]mor
+      [F]Te [Bb]cer-[C]que o bom Se[F]nhor [Am]e [Bb] [F/C]Rei, [C]Je-[F]sus!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

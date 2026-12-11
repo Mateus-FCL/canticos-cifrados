@@ -1,24 +1,27 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 48
 titulo: Salvação
 pessoas:
   - Tullius Clinton O'Kane (1830-1912)
 versoes:
-  - chordpro: |-
-      Cantai a Cristo Salvador, que tanto nos amou
-      E para nossa salvação Seu sangue derramou
+  - tom: G
+    chordpro: |-
+      Can[G]tai a [G/B]Cristo, [C]Salva[C#°]dor, Que [G/D]tanto [D]nos [A7]a[D7]mou;
+      E, [G]para [G/B]nossa [C]salva[C#°]ção, Seu [G/D]sangue der[D7]ra[G]mou.
 
-      {c: Coro}
-      Salvação! salvação!
-      Que dimana do Filho de Deus
-      Salvação! salvação!
-      Aleluia Jesus nosso Deus!
+      {soc: Coro}
+      Salva[G]ção! [G/B] Salva[D/C]ção! [D/F#]
+      Que di[Em]mana do [D/F#]Filho de [G]Deus! [D]
+      Salva[G]ção! [G/B] Salva[C]ção!
+      [C#°]A - [G/D]leluia a Je[D7]sus, nosso [G]Deus!
+      {eoc}
 
-      Mirai o amor que é perenal o amor do grande Deus
-      Tão vasto puro tão veraz perdoa os erros meus
+      Mi[G]rai o [G/B]amor que é [C]pere[C#°]nal o a[G/D]mor do [D]gran-[A7]de [D7]Deus;
+      Tão [G]vasto, [G/B]puro, [C]tão ve[C#°]raz, Per[G/D]doa os [D7]erros [G]meus.
 
-      Louvor a Cristo Redentor devemos entoar
-      E dar a todos conhecer que Cristo quer salvar
+      Lou[G]vor a [G/B]Cristo, [C]Reden[C#°]tor, De[G/D]vemos [D]en - [A7]to - [D7]ar,
+      E [G]dar a [G/B]todos [C]conhe[C#°]cer Que [G/D]Cristo os [D7]quer sal[G]var.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

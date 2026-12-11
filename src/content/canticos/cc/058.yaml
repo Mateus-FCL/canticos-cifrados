@@ -1,28 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 58
 titulo: O Nome de Jesus
 versoes:
-  - chordpro: |-
-      Do Salvador o nome traz
-      recordação que a mim me apraz;
-      dos vis grilhões me libertou,
-      e deu-me a fé que me salvou.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Do Salvador o nome [F7]traz
+      Recordação que a mim me a[Bb]praz;
+      Dos vis gri[Bb7]lhões me liber[Eb]tou,
+      E deu-me [Bb]fé [F7] que me sal[Bb]vou.
 
-      {c: Coro}
-      Do Salvador o nome traz
-      recordação que a mim me apraz;
-      a ti, Senhor, a ti, louvor
-      sem fim eu ergo com fervor.
+      {soc: Coro}
+      [Eb/F]Do Salva[Bb]dor [Eb/F]o nome [Bb]traz
+      [F7]Recordação que [Bb]a mim me apraz;
+      [Eb/F]A ti, Se[Bb]nhor, [Eb/F]a ti, lou[Bb]vor
+      [Gm]Sem [Cm]fim eu [F7]ergo com fer[Bb]vor.
+      {eoc}
 
-      Em ti, Senhor, eu gozo paz
-      e tudo mais que satisfaz;
-      de bênçãos mil sou alvo, sim,
-      que tu, Jesus, dás sempre a mim.
+      [Bb]Em ti, Senhor, eu gozo [F7]paz
+      E tudo mais que satis[Bb]faz;
+      De bênçãos [Bb7]mil sou alvo, [Eb]sim,
+      Que tu, Je[Bb]sus, [F7] dás sempre a [Bb]mim.
 
-      Desprezo, pois, o que é falaz,
-      e ponho a fé no Deus veraz;
-      foi ele quem, por grande amor,
-      nos deu Jesus, o Redentor!
+      [Bb]Desprezo, pois, o que é fa[F7]laz,
+      E ponho a fé no Deus ve[Bb]raz;
+      Foi Ele [Bb7]quem, por grande a[Eb]mor,
+      Nos deu Je[Bb]sus, [F7] o Reden[Bb]tor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

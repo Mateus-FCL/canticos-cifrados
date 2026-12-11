@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 461
 titulo: Jesus Chorou Sobre Jerusalém
 versoes:
-  - chordpro: |-
-      Jerusalém por Cristo é contemplada.
-      Com os seus altos que rebrilham lá,
-      Mas entre as belas torres levantadas;
-      Vê as do templo onde esteve já;
+  - tom: Eb
+    chordpro: |-
+      Jerusa[Eb]lém por Cristo é contem[Bb]plada.
+      Com os [Bb]seus altos que rebri[Eb]lham lá,
+      Mas entre as [Cm]belas [G]torres levanta[Ab]das;
+      Vê as do [Bb]templo onde esteve [Eb]já;
       Jesus com Seu olhar mui penetrante,
       Não vê somente o lindo exterior,
-      Mas sim as almas tristes, vacilantes.
-      Que rejeitaram Seu divino amor.
+      Mas sim [Eb]as almas [G]tristes, vacilan[Ab]tes.
+      Que re[Bb]jeitaram Seu divino a[Eb]mor.
 
-      Jesus chorou: Seu coração rasgado
-      Lamenta e sente uma dor sem par,
-      Por ver Seu povo indo descuidado,
-      Pra perdição eterna caminhar!
-      Um som alegre sobe da cidade,
-      O povo está em festa a jubilar,
-      Mas quando o sol, se escondeu à tarde,
-      Jesus ao Cedrom foi pra lamentar.
+      Jesus cho[Eb]rou: Seu coração ras[Bb]gado
+      Lamenta e [Bb]sente uma dor sem [Eb]par,
+      Por ver [Cm]Seu povo [G]indo descuida[Ab]do,
+      Pra perdi[Bb]ção eterna cami[Eb]nhar!
+      Um som a[Cm]legre sobe da ci[Ab]dade,
+      O povo es[Bb]tá em festa a jubilar,
+      Mas quando o [Eb]sol, [G]se escondeu à tar[Ab]de,
+      Jesus [Bb]ao Cedrom foi pra lamen[Eb]tar.
 
-      Jerusalém, que segues o mau trilho,
-      E apedrejas os fiéis de Deus;
-      Ó quantas vezes quis juntar teus filhos,
-      Como a galinha ajunta os pintos seus;
-      Mas para Mim, as portas tu fechaste,
-      No dia que Eu vim te dar a paz;
-      Por teu pecado cega te tornaste,
-      Não aceitando o meu amor veraz!
+      Jerusa[Eb]lém, que segues o mau [Bb]trilho,
+      E ape[Bb]drejas os fiéis de [Eb]Deus;
+      Ó quantas [Cm]vezes [G]quis juntar teus fi[Ab]lhos,
+      Como a gali[Bb]nha ajunta os pintos [Eb]seus;
+      Mas para [Cm]Mim, as portas tu fe[Ab]chaste,
+      No dia [Bb]que Eu vim te dar a paz;
+      Por teu pe[Eb]cado [G]cega te tornas[Ab]te,
+      Não acei[Bb]tando o meu amor ve[Eb]raz!
 
-      Ainda se repete a mesma história,
-      Jesus do céu está a contemplar
-      Cidades que têm aparente glória,
-      E continua sempre a chorar;
-      Pois Ele é quem pode dar a vida
-      Às multidões que na condenação
-      Rejeitam, sim, a graça oferecida,
-      A eternal e grande salvação!
+      Ainda [Eb]se repete a mesma his[Bb]tória,
+      Jesus do [Bb]céu está a contem[Eb]plar
+      Cidades [Cm]que têm [G]aparente gló[Ab]ria,
+      E conti[Bb]nua sempre a cho[Eb]rar;
+      Pois E[Cm]le é quem pode dar a [Ab]vida
+      Às multi[Bb]dões que na condenação
+      Rejeitam, [Eb]sim, a [G]graça ofereci[Ab]da,
+      A eter[Bb]nal e grande salva[Eb]ção!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

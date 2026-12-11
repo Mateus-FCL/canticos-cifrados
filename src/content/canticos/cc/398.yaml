@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 398
 titulo: Sou Feliz
@@ -6,29 +6,32 @@ pessoas:
   - Phillip Paul Bliss (1838-1876)
   - Horation Gates Spafford (1828-1888)
 versoes:
-  - chordpro: |-
-      Se paz a mais doce me deres gozar,
-      se dor a mais forte sofrer;
-      Ó seja o que for Tu me fazes saber,
-      Que feliz com Jesus sempre sou!
+  - tom: C
+    chordpro: |-
+      [C]Se paz [G7/D]a [C]mais [C/E]do - [F6]ce [C/E]me [Dm]de - [G]res go[C]zar,
+      [G/B]Se [Am]dor [C°]a [Am/C]mais [G/D]forte [D]so - [G4]fre[G]r, [G/B]
+      Oh, [C]seja o [C/E]que [F]for, tu [C/E]me fa[Dm]zes [D7]sa - [G]ber
+      [G/F]Que fe[C/E]liz com [F]Je - [C/G]sus [G]sempre [C4]sou! [C]
 
-      {c: Coro}
-      Sou feliz, com Jesus,
-      sou feliz com Jesus meu Senhor!
+      {soc: Coro}
+      Sou [C]fe[C]liz [C/E] [G] com [G]Je[G/B]sus! [C]
+      [C]Sou [C/E]fe - [F]liz [Dm7]com Je[F/G]sus, [G]meu Se[C4]nhor! [C]
+      {eoc}
 
-      Embora me assalte o cruel satanás,
-      e ataque com vis tentações;
-      Ó certo eu estou apesar de de aflições,
-      Que feliz eu serei com Jesus!
+      Em[C]bo - [G7/D]ra me [C]as - [C/E]sal[F6]te o [C/E]cru - [Dm]el [G]Sata[C]nás,
+      [G/B]E [Am]a - [C°]ta - que [Am/C]com [G/D]vis [D]ten - [G4]ta - [G]ções, [G/B]
+      Oh, [C]certo eu [C/E]es - [F]tou, a[C/E]pe - [Dm]sar de a[D7]fli-[G]ções,
+      [G/F]Que fe[C/E]liz eu [F]se - [C/G]rei [G]com Je[C4]sus! [C]
 
-      Meus triste pecado por meu Salvador,
-      foi pago de um modo cabal;
-      Valeu me o Senhor, oh mercê sem igual,
-      Sou feliz graças dou a Jesus!
+      [C]Meu triste [G7/D]pe - [C]ca - [C/E]do, [F6]por [C/E]meu [Dm]Salva[G]dor, [C]
+      [G/B]Foi [Am]pa - [C°]go de [Am/C]um [G/D]modo [D]ca - [G4]bal; [G] [G/B]
+      Va[C]leu-me o [C/E]Se - [F]nhor, oh, [C/E]mer - [Dm]cê sem [D7]i-[G]gual!
+      [G/F]Sou fe[C/E]liz! [F]Graças [C/G]dou [G]a Je[C4]sus! [C]
 
-      A vinda eu anseio do meu Salvador,
-      em breve virá me levar;
-      Ao céu onde vou para sempre morar,
-      Com remidos na luz do Senhor!
+      A [C]vinda [G7/D]eu [C]an - [C/E]se - [F6]io [C/E]do [Dm]meu Salva[G]dor; [C]
+      [G/B]Em-[Am]bre - [C°]ve vi[Am/C]rá [G/D]me [D]le - [G4]var [G] [G/B]
+      Ao [C]céu, on[C/E]de [F]vou para [C/E]sempre [Dm]mo-[D7]rar [G]
+      [G/F]Com re[C/E]midos [F]na [C/G]luz [G]do Se[C4]nhor! [C]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

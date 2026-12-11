@@ -1,43 +1,37 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 332
 titulo: Meu Deus É Sabedor
 versoes:
-  - chordpro: |-
-      Meu Senhor de tudo sabe,
-      Certamente, sim;
-      Com cuidados incansáveis
-      Me protege a mim.
-      Tudo quanto Deus permite,
-      Pra meu bem será,
-      E, no dia mais penoso,
-      Forças Deus dará.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Meu Senhor de [D7]tudo [Gm]sabe, [Eb]certamente [Bb]sim; [Eb/F]
+      [Bb]Com cuidados [D7]incan[Gm]sáveis [Eb]me pro[C7]tege a [F]mim. [Eb/F]
+      [Bb]Tudo quanto [F7]Deus per[Bb]mi - [F7]te,
+      [D/F#]Pra [Gm]meu [C7]bem [F7]se-[F/Eb]rá,
+      [Bb/D]E [Eb]no [F]di - [Gm]a mais [Bb7]penoso
+      [Eb]Forças [Bb]Deus [F]da-[Bb]rá.
 
-      Sei que Deus o meu futuro
-      Tem na sua mão;
-      Seus desvelos compassivos
-      Incessantes são.
-      Inda que eu mais tarde encontre
-      Provações e dor,
-      Por detrás das negras nuvens
-      Brilha seu amor.
+      [Bb]Sei que Deus o [D7]meu fu[Gm]turo [Eb]tem na sua [Bb]mão; [Eb/F]
+      [Bb]Seus desvelos [D7]compas[Gm]sivos [Eb]inces[C7]santes [F]são. [Eb/F]
+      [Bb]Inda que eu mais [F7]tarde en[Bb]con-[F7]tre
+      [D/F#]Pro[Gm]va[C7]ções [F7]e [F/Eb]dor,
+      [Bb/D]Por [Eb]de[F]trás das [Gm]negras [Bb7]nuvens
+      [Eb]Brilha o [Bb]seu [F]a-[Bb]mor.
 
-      Gosto de contar-lhe quanto
-      Me sucede aqui;
-      Sou seu filho e quer que esteja
-      Sempre junto a si,
-      Para que seus bons cuidados
-      Possa aqui gozar,
-      Dando graças por aquilo
-      Que me queira dar.
+      [Bb]Gosto de con[D7]tar-Lhe [Gm]quanto [Eb]me sucede a[Bb]qui, [Eb/F]
+      [Bb]Sou seu filho e [D7]quer que es[Gm]teja [Eb]sempre [C7]junto a [F]si, [Eb/F]
+      [Bb]Para que seus [F7]bons cui[Bb]da - [F7]dos,
+      [D/F#]Possa a[Gm]qui [C7]go - [F7]za[F/Eb]r,
+      [Bb/D]Dando [Eb]gra-[F]ças [Gm]por a[Bb7]quilo
+      [Eb]Que me [Bb]quei - [F]ra [Bb]dar.
 
-      Oh, sim, confiadamente
-      Quero prosseguir,
-      Sem receios, nem cuidados
-      Quanto ao meu porvir;
-      Pois que Deus, meu Pai, me assiste
-      Com divino amor,
-      Sendo aquele que me guia
-      Cristo, o Salvador.
+      [Bb]Oh! sim, confia[D7]damente [Gm]quero [Eb]prosse[Bb]guir, [Eb/F]
+      [Bb]Sem receios, [D7]nem cui[Gm]dados [Eb]quanto ao [C7]meu por[F]vir; [Eb/F]
+      [Bb]Pois que Deus, meu [F7]Pai, me as[Bb]sis - [F7]te,
+      [D/F#]Com [Gm]divino [C7]a - [F7]mo[F/Eb]r,
+      [Bb/D]Sendo a[Eb]que - [F]le [Gm]que me [Bb7]guia,
+      [Eb]Cristo o [Bb]Sal-[F]va-[Bb]dor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

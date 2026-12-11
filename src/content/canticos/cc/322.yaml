@@ -1,5 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
-# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 322
 titulo: Cristo Valerá
@@ -7,18 +6,22 @@ pessoas:
   - Robert Harkness (1877- ?)
   - Ada ruth Havershon (1867-1927)
 versoes:
-  - chordpro: |-
-      Oscilando minha fé Cristo valerá.
-      Perseguido sem mercê, Ele valerá
-      Ele valerá, Ele valerá
-      Seu amor por mim não muda, Sim me valerá!
-      Crente inútil eu serei se não me valer.
-      Nem serviço prestarei, sem o Seu poder.
-      Ele valerá, Ele valerá
-      Seu amor por mim não muda, Sim me valerá!
-      Com Seu sangue me comprou, não me deixará.
-      Vida Eterna me outorgou, sim me valerá.
-      Ele valerá, Ele valerá
-      Seu amor por mim não muda, Sim me valerá!
+  - tom: F
+    chordpro: |-
+      [F]Oscilando [C/E]minha fé, [Dm]Cristo [C]vale - [Bb]rá; [Am7]
+      [Gm]Perseguido, [Gm/F]sem mercê, [C/E]Ele [G/D]vale-[C]rá. [C7]
+
+      {soc: Coro}
+      [F]Ele [C/E]vale[Dm]rá! [F7/C]Ele [F7]vale[Bb]rá!
+      [F]Seu amor por [Am7]mim não [Dm]muda,
+      [Bb]Sim, me [C]vale[F]rá.
+      {eoc}
+
+      [F]Crente inútil [C/E]eu serei, [Dm]Se me não [C]va - [Bb]ler; [Am7]
+      [Gm]Nem serviço [Gm/F]prestarei, [C/E]Sem o [G/D]seu po[C]der. [C7]
+
+      [F]Com seu sangue [C/E]me comprou, [Dm]Não me dei[C]xa - [Bb]rá; [Am7]
+      [Gm]Vida eterna [Gm/F]me outor[C/E]gou; [G/D]Sim, me [C]vale[C7]rá.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

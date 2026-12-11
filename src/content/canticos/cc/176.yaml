@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 176
 titulo: Tempo de Ser Santo
 versoes:
-  - chordpro: |-
-      Tempo de ser santo tu deves tomar,
-      Viver com teu Mestre, seu livro estudar,
-      Andar com seu povo, e aos fracos valer,
-      As bênçãos celestes de Deus sempre obter.
+  - tom: F
+    chordpro: |-
+      [F]Tempo de ser [Bb]san - [F]to [C7]tu deves to[F]mar,
+      [F/A]Viver com teu [Bb]Mes - [F]tre, [C]seu [G7]livro estu[C7]dar,
+      [Gm]An - [C7]dar com seu [F]po - [D7]vo, e [Gm]aos [C7]fracos va[F]ler,
+      [F]As [F/A]bênçãos ce[Bb]lestes [F/C]de [C7]Deus sempre ob[F]ter.
 
-      Tempo de ser puro tu deves achar,
-      A sós, sempre orando, com Cristo ficar,
-      Teus olhos bem fitos em Deus sempre ter,
-      Na tua conduta provar seu poder
+      [F]Tempo de ser [Bb]pu - [F]ro [C7]tu deves a[F]char,
+      [F/A]A sós, sempre o[Bb]ran - [F]do, [C]com [G7]Cristo fi[C7]car,
+      [Gm]Teus [C7]olhos bem [F]fi - [D7]tos [Gm]em [C7]Deus sempre [F]ter,
+      [F]Na [F/A]tua con[Bb]duta [F/C]pro - [C7]var seu po[F]der.
 
-      Tempo de ser forte tu deves buscar,
-      O Mestre seguindo por onde guiar;
-      No gozo ou tristeza sempre obedecer,
-      Da fonte divina jamais te esquecer.
+      [F]Tempo de ser [Bb]for - [F]te [C7]tu deves bus[F]car,
+      [F/A]O Mestre se[Bb]guin-[F]do [C]por [G7]onde gui[C7]ar;
+      [Gm]No [C7]gozo ou tris[F]te - [D7]za [Gm]sempre [C7]obede[F]cer,
+      [F]Da [F/A]fonte di[Bb]vina [F/C]ja - [C7]mais te esque[F]cer.
 
-      Tempo de ser útil tu deves guardar,
-      Mui calmo nas lutas, em Deus confiar;
-      Socorre os aflitos, repleto de amor,
-      Os passos seguindo do teu Salvador.
+      [F]Tempo de ser [Bb]ú - [F]til [C7]tu deves guar[F]dar,
+      [F/A]Mui calmo nas [Bb]lu - [F]tas, [C]em [G7]Deus confi[C7]ar;
+      [Gm]So - [C7]corre os a[F]fli - [D7]tos, [Gm]re - [C7]pleto de a[F]mor,
+      [F]Os [F/A]passos se[Bb]guindo [F/C]do [C7]teu Salva[F]dor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

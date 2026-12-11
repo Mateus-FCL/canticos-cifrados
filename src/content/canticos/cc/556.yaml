@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 556
 titulo: Oração Para A Noite
@@ -6,25 +6,27 @@ pessoas:
   - F.W.Blunt (1839-1921)
   - Petrus Herbert
 versoes:
-  - chordpro: |-
-      Finda-se esse dia, que meu pai me deu,
-      Sombras vespertinas, cobrem já o céu.
-      Ó Jesus bendito se comigo estás,
-      Eu não temo a noite, vou dormir em paz.
+  - tom: G
+    chordpro: |-
+      [G]Finda-se [G/B]este [Am7]di - [D7]a [D]que meu [D/C]Pai me [G/B]deu;[D4] [D#°]
+      [Em]Sombras [Em/D]vesper-[Em/C#]tinas [A7]cobrem já o [D4]céu.[D]
+      [G]Ó Je[G/B]sus [Bb°]ben - [Am7]di - [D]to, [D/C]se co[D]migo es[G]tás[D/F#]
+      [F6]Eu não [E7]temo [E/D]a [A/C#]noite, [D]vou [C/E]dor - [D/F#]mir em [Am/G]paz.[G]
 
-      Com os meus pecados, eu Te entristeci,
-      Mas perdão Te peço, por amor de Ti.
-      Sou humano e fraco, livra-me do mal
-      E em sossego tenho, sono e paz real.
+      [G]Com os [G/B]meus [Am7]peca - [D7]dos [D]eu te en[D/C]tris[G/B]teci,[D4] [D#°]
+      [Em]Mas [Em/D]perdão te [Em/C#]peço [A7]por amor de [D4]ti.[D]
+      [G]Sou hu[G/B]mano [Bb°]e [Am7]fra - [D]co, livra-[D/C]me do [D]mal,[G] [D/F#]
+      [F6]E [E7]em sosse - [E/D]go [A/C#]tenho [D]sono e [C/E]paz [D/F#]re[Am/G]al.[G]
 
-      Guarda o marinheiro, no violento mar,
-      E ao que sofre dores, queiras confortar.
-      Ao tentado estende, Tua mão Senhor!
-      Manda ao triste e aflito, Teu Consolador!
+      [G]Guarda o [G/B]mari[Am7]nhei - [D7]ro [D]no vio[D/C]lento [G/B]mar,[D4] [D#°]
+      [Em]E [Em/D]ao que [Em/C#]sofre [A7]dores queiras confor[D4]tar;[D]
+      [G]Ao [G/B]tentado [Bb°]es - [Am7]ten - [D]de [D/C]tua [D]mão, Se[G]nhor;[D/F#]
+      [F6]Manda ao [E7]triste [E/D]a - [A/C#]flito [D]teu [C/E]Con - [D/F#]sola - [Am/G]dor.[G]
 
-      Pelos pais e amigos, pel santa lei,
-      Pelo amor divino, graças Te darei.
-      Ó Jesus aceita, minha petição,
-      E seguro durmo, sem perturbação!
+      [G]Pelos [G/B]pais e a[Am7]mi - [D7]gos, [D]pela [D/C]santa [G/B]lei,[D4] [D#°]
+      [Em]Pelo a[Em/D]mor di[Em/C#]vino [A7]graças te da[D4]rei.[D]
+      [G]Ó Je[G/B]sus, [Bb°]a - [Am7]cei - [D]ta [D/C]minha [D]peti[G]ção![D/F#]
+      [F6]E [E7]segu - [E/D]ro [A/C#]durmo [D]sem [C/E]per - [D/F#]turba - [Am/G]ção.[G]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,5 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
-# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 518
 titulo: Glória
@@ -7,18 +6,22 @@ pessoas:
   - Lowell Mason (1792-1872)
   - John Law (1813-1869)
 versoes:
-  - chordpro: |-
-      Há um lugar de paz, no mundo além,
-      Dos salvos a feliz, Jerusalém.
-      Oh! como dão louvor a Cristo seu Senhor,
-      Cantando com amor, sempre sem fim!
-      Cristo vos quer salvar; vinde e vereis.
-      Oh! vinde sem tardar, não hesiteis.
-      Com Ele ireis morar, paz com Jesus gozar
-      E nunca mais pecar, sempre sem fim!
-      Os que no céu estão, brilham na luz,
-      Gozando a salvação do bom Jesus.
-      Ao lar dos santos vêm, só os que nEle creem,
-      E muita glória tem, sempre sem fim!
+  - tom: G
+    chordpro: |-
+      [G]Há [G/B]um lu[C]gar de [C#°]paz [G/D]no [Em]mundo a[F]lém: [D] [C/E] [D/F#]
+      [G]Dos [G/B]salvos [C]a fe[C#°]liz [G/D]Je - [D]rusa - [G]lém. [D] [C/E] [D/F#]
+      [G]Oh! [C]como [G]dão louvor [G/B]a [C]Cristo, o [Em]seu Se[D]nhor,
+      [G]Can-[B7]tando [C]com a[C#°]mor, [G/D]sem-[D]pre, sem [C]fim! [G/B] [Am] [G]
+
+      [G]Cris - [G/B]to vos [C]quer sal[C#°]var; [G/D]vinde [Em]e ve[F]reis! [D] [C/E] [D/F#]
+      [G]Oh! [G/B]vinde [C]sem tar[C#°]dar, [G/D]não [D]hesi[G]teis. [D] [C/E] [D/F#]
+      [G]Com [C]ele i[G]reis morar, [G/B]paz [C]com Je[Em]sus go[D]zar,
+      [G]E [B7]nunca [C]mais pe[C#°]car, [G/D]sem-[D]pre, sem [C]fim! [G/B] [Am] [G]
+
+      [G]Go-[G/B]zando a [C]salva[C#°]ção [G/D]do [Em]bom Je[F]sus [D] [C/E] [D/F#]
+      [G]Os [G/B]que no [C]céu es[C#°]tão [G/D]bri-[D]lham na [G]luz, [D] [C/E] [D/F#]
+      [G]Ao [C]lar dos [G]santos vêm [G/B]só [C]os que [Em]nele cre[D]êem,
+      [G]E [B7]muita [C]glória [C#°]têm, [G/D]sem-[D]pre, sem [C]fim! [G/B] [Am] [G]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

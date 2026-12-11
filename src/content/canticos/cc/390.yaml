@@ -1,27 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 390
 titulo: Nada Falta
 versoes:
-  - chordpro: |-
-      De Jesus a doce voz
-      Ouvi eu, pecador;
-      Aceitei, de coração,
-      Jesus, meu Salvador.
+  - tom: D
+    chordpro: |-
+      [D]De Jesus a [A7]doce [D]voz, Ou[A7]vi eu, peca[D]dor;
+      A[D]cei[A7]tei, de [Bm]cora[E7/9]ção, [D/A]Je - sus, [A7]meu Salva[D]dor.
 
-      Meu pecado, sim,
-      Expiou na cruz
-      E por graças sem igual
-      Salvou-me meu Jesus.
+      {soc: Coro}
+      [D]Meu pe[A7]cado, [D]sim, Ex[Bm]piou na [A7]cruz,
+      [D]E por graça, [D/F#]sem i[G]gual,
+      [G#°]Sal-[D/A]vou-me [A7]meu Je[D]sus.
+      {eoc}
 
-      Retidão em mim não há;
-      Por graça salvo sou.
-      Devo tudo a meu Senhor,
-      Pois já me resgatou.
+      Reti[D]dão em [A7]mim não [D]há; Por [A7]graça salvo [D]sou.
+      [D]Devo [A7]tudo a [Bm]meu Se[E7/9]nhor, [D/A]Pois já [A7]me resga[D]tou.
 
-      Por Jesus eu tenho paz,
-      E gozo o seu favor;
-      Nada aqui me faltará,
-      Com Cristo, meu Senhor.
+      Por Je[D]sus eu [A7]tenho [D]paz, E [A7]gozo o seu fa[D]vor;
+      Nada a[D]qui me [A7]falta[Bm]rá, [E7/9]Com [D/A]Cristo, [A7]meu Se[D]nhor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

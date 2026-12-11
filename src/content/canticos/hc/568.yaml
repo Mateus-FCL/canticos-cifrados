@@ -1,51 +1,53 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 568
 titulo: Manso e Suave
 versoes:
-  - chordpro: |-
-      Manso e suave, é Cristo chamando:
-      Chama por ti e por mim.
-      Eis que Ele às portas espera velando:
-      Vela por ti e por mim,
+  - tom: Ab
+    chordpro: |-
+      [Ab]Manso e suave, é [Db]Cristo cha[Ab]mando:
+      [Ab]Chama por [Fm]ti e por [Eb]mim.
+      [Ab]Eis que Ele às portas es[Db]pera ve[Ab]lando:
+      [Ab]Vela por [Eb]ti e por [Ab]mim,
 
       {soc: Coro}
-      Vem já! vem já! alma cansada, vem já!
-      Manso e suave, Jesus convidando,
-      Chama: - “Vem, pecador, vem!”
+      Vem [Eb]já! vem [Ab]já! [Eb]alma can[Bb]sada, vem [Eb]já!
+      [Ab]Manso e suave, Je[Db]sus convi[Ab]dando,
+      [Ab]Chama: - “Vem, [Eb]pecador, [Ab]vem!”
       {eoc}
 
-      Com paciência, Ele está esperando,
-      Hoje, por ti e por mim.
-      Oh! não desprezes a quem, convidando,
-      Chama por ti e por mim.
+      [Ab]Com paciência, Ele es[Db]tá espe[Ab]rando,
+      [Ab]Hoje, [Fm]por ti e por [Eb]mim.
+      [Ab]Oh! não desprezes a [Db]quem, convi[Ab]dando,
+      [Ab]Chama [Eb]por ti e por [Ab]mim.
 
       {soc: Coro}
-      Vem já! vem já! alma cansada, vem já!
-      Manso e suave, Jesus convidando,
-      Chama: - “Vem, pecador, vem!”
+      Vem [Eb]já! vem [Ab]já! [Eb]alma can[Bb]sada, vem [Eb]já!
+      [Ab]Manso e suave, Je[Db]sus convi[Ab]dando,
+      [Ab]Chama: - “Vem, [Eb]pecador, [Ab]vem!”
       {eoc}
 
-      Correm os dias, as horas se passam,
-      Passam por ti e por mim.
-      Transes de morte, por fim, vão chegando,
-      Tanto por ti e por mim.
+      [Ab]Correm os dias, as [Db]horas se [Ab]passam,
+      [Ab]Passam por [Fm]ti e por [Eb]mim.
+      [Ab]Transes de morte, por [Db]fim, vão che[Ab]gando,
+      [Ab]Tanto por [Eb]ti e por [Ab]mim.
 
       {soc: Coro}
-      Vem já! vem já! alma cansada, vem já!
-      Manso e suave, Jesus convidando,
-      Chama: - “Vem, pecador, vem!”
+      Vem [Eb]já! vem [Ab]já! [Eb]alma can[Bb]sada, vem [Eb]já!
+      [Ab]Manso e suave, Je[Db]sus convi[Ab]dando,
+      [Ab]Chama: - “Vem, [Eb]pecador, [Ab]vem!”
       {eoc}
 
-      Oh! quanto amor que Jesus nos tem dado!
-      Tudo por ti e por mim!
-      Seu sangue foi sobre a Cruz derramado,
-      Sim, foi por ti e por mim.
+      [Ab]Oh! quanto amor que Je[Db]sus nos tem [Ab]dado!
+      [Ab]Tudo [Fm]por ti e por [Eb]mim!
+      [Ab]Seu sangue foi sobre a [Db]Cruz [Ab]derramado,
+      [Ab]Sim, foi [Eb]por ti e por [Ab]mim.
 
       {soc: Coro}
-      Vem já! vem já! alma cansada, vem já!
-      Manso e suave, Jesus convidando,
-      Chama: - “Vem, pecador, vem!”
+      Vem [Eb]já! vem [Ab]já! [Eb]alma can[Bb]sada, vem [Eb]já!
+      [Ab]Manso e suave, Je[Db]sus convi[Ab]dando,
+      [Ab]Chama: - “Vem, [Eb]pecador, [Ab]vem!”
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,23 +1,38 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
-# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 101
 titulo: Ressurgiu
 pessoas:
   - Charles Wesley (1707-1788)
 versoes:
-  - chordpro: |-
-      Cristo já ressuscitou, aleluia;
-      Sobre a morte triunfou, aleluia,
-      Tudo consumado está, aleluia;
-      Salvação de graça dá, aleluia!
-      Uma vez na cruz sofreu, aleluia
-      Uma vez por nós morreu, aleluia
-      Mas agora vivo está, aleluia,
-      E prá sempre reinará, aleluia!
-      Gratos hinos entoai, aleluia.
-      A Jesus, o grande Rei, aleluia.
-      Pois a morte quis baixar, aleluia,
-      Pecadores prá salvar, aleluia!
+  - tom: D
+    chordpro: |-
+      [D]Cristo [D/F#]já res[G]susci[D]tou;
+      [D]A - [D/F#]a [Em]le[A4]lu - [A]u - [D]ia!
+      [G]Sobre [D/F#]a [G]mor - [D/F#]te [Em]tri - [D]un - [A4]fou; [A]
+      [D]A - [D/F#]a [Em]le[A4]lu - [A]u - [D]ia!
+      [A7]Tu - [E7]do [A]con-[A/G]su - [D/F#]mado [A/E]es - [D]tá;
+      [A]A - [D]a le[A]lu - [E7]u - [A]ia!
+      [A]Sal - [A/G]va - [D/F#]ção de [G]graça dá;
+      [D]A [D/F#] - [G]le - [A4]lu - [A]u - [D]ia!
+
+      [D]Uma [D/F#]vez na [G]cruz so[D]freu;
+      [D]A - [D/F#]a [Em]le[A4]lu - [A]u - [D]ia!
+      [G]U - [D/F#]ma [G]vez [D/F#]por [Em]nós [D]mor-[A4]reu; [A]
+      [D]A - [D/F#]a [Em]le[A4]lu - [A]u - [D]ia!
+      [A7]Mas [E7]a - [A]go - [A/G]ra [D/F#]vivo [A/E]es - [D]tá;
+      [A]A - [D]a le[A]lu - [E7]u - [A]ia!
+      [A]E [A/G]pra [D/F#]sempre [G]reinará;
+      [D]A [D/F#] - [G]le - [A4]lu - [A]u - [D]ia!
+
+      [D]Gratos [D/F#]hinos [G]ento[D]ai;
+      [D]A - [D/F#]a [Em]le[A4]lu - [A]u - [D]ia!
+      [G]A [D/F#]Je - [G]sus, [D/F#]o [Em]gran - [D]de [A4]Rei; [A]
+      [D]A - [D/F#]a [Em]le[A4]lu - [A]u - [D]ia!
+      [A7]Pois [E7]à [A]mor - [A/G]te [D/F#]quis [A/E]bai-[D]xar;
+      [A]A - [D]a le[A]lu - [E7]u - [A]ia!
+      [A]Pe - [A/G]ca - [D/F#]dores [G]pra salvar;
+      [D]A [D/F#] - [G]le - [A4]lu - [A]u - [D]ia!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

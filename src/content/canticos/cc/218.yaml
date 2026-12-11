@@ -1,30 +1,35 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 218
 titulo: Vinde a Mim
 versoes:
-  - chordpro: |-
-      Oh, vinde a mim, o vosso Salvador,
-      Vosso Advogado, vosso Redentor,
-      O bom Pastor, e vosso eterno Rei!
-      Oh, vinde a mim! Descanso vos darei!
+  - tom: F
+    chordpro: |-
+      [F]Oh! vinde a Mim, o [Bb]vosso Salva[F]dor,
+      [F]Vosso [Bb]advo[F]ga - [Dm]do, [G7]vosso Reden[C7]tor,
+      [F]O bom Pastor, e [Bb]vosso eterno [F]Rei!
+      [F/A]Oh! vinde a [Bb]mim! Descanso [F/C]vos [C7]da-[F]rei!
 
-      Gozo eternal eu vos farei fruir.
-      Vinde! Por que razão deixais de vir?
-      Vinde, fugi do enganador sagaz!
-      Oh, vinde a mim! Eu vos darei a paz!
+      {soc: Coro}
+      [F]Oh! vinde a Mim! [C7]Oh! vinde a [F]Mim! [F/A]
+      [Bb]Oh! vinde a [F]Mim! Des[C7]canso vos da[Bb/F]rei! [F]
+      Des[F]canso [Bb/F]vos da - [F]rei! Descanso [C7]vos da - [F]rei!
+      {eoc}
 
-      Oh, vinde a mim, gentios e juDeus!
-      Não há limite à salvação de Deus.
-      Oh, vinde a mim! Eu vos darei perdão,
-      Pois só por mim tereis a salvação!
+      [F]Gozo eternal eu [Bb]vos farei fru[F]ir.
+      [F]Vin-[Bb]de! Por[F]que [Dm]ra - [G7]zão deixais de [C7]vir?
+      [F]Vinde, fugi do [Bb]enganador sa[F]gaz!
+      [F/A]Oh! vinde a [Bb]Mim! Eu vos da[F/C]rei [C7]a [F]paz!
 
-      Vida de paz, descanso e gozo, além,
-      Concederei a todos os que crêem.
-      Sois convidados ao festim real!
-      Oh, vinde ao lar, à casa paternal!
+      [F]Oh! vinde a Mim, gen[Bb]tios e ju[F]deus!
+      [F]Não [Bb]há li[F]mite [Dm]à [G7]salvação de [C7]Deus.
+      [F]Oh! vinde a Mim! Eu [Bb]vos darei per[F]dão,
+      [F/A]Pois só por [Bb]Mim tereis a [F/C]sal - [C7]va - [F]ção!
 
-      Oh, vinde a mim! (3x)
-      Descanso vos darei! (3x)
+      [F]Vida de paz, des[Bb]canso e gozo, a[F]lém,
+      [F]Con-[Bb]cede[F]rei [Dm]a [G7]todos os que [C7]crêem.
+      [F]Sois convidados [Bb]ao festim re[F]al!
+      [F/A]Oh! vinde ao [Bb]lar, à casa [F/C]pa - [C7]ter - [F]nal!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,12 +1,14 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 537
 titulo: Sempre Comigo
 versoes:
-  - chordpro: |-
-      Sempre comigo está Jesus.
-      Seja nas trevas, seja na luz;
-      Ele protege-me, cuida de mim;
-      Eu quero amar a quem me guarda assim.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Sempre comigo [Eb]está Je[Bb]sus.
+      [Bb]Seja nas trevas, [C]seja na [F]luz;
+      [Bb]Ele protege-me, [Eb]cuida de [Bb]mim;
+      [Eb]Eu quero a[Bb]mar a quem [C]me guarda [F]as[Bb]sim.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

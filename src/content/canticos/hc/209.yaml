@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 209
 titulo: A Voz do Bom Pastor
 versoes:
-  - chordpro: |-
-      Escuta a voz do bom Pastor
-      Em esplendorosa solidão,
-      Chama ao cordeiro que em temor
-      Vaga na densa escuridão.
+  - tom: Ab
+    chordpro: |-
+      [Ab]Escuta a voz do [Eb]bom Pastor
+      [Eb]Em esplendorosa [Ab]solidão,
+      [Ab]Chama ao cordeiro [Db]que em te[Bbm]mor
+      [Bbm]Vaga na [Eb]densa escuri[Ab]dão.
 
       {soc: Coro}
-      Hoje vem a Jesus,
-      Ao bondoso Salvador,
-      Receber Sua luz.
-      Vem a Cristo, o bom Pastor.
+      [Ab]Hoje vem [Db]a Jesus,
+      [Ab]Ao bondoso [Eb]Salvador,
+      [Ab]Receber [Db]Sua luz.
+      [Ab]Vem a Cristo, o bom [Eb]Pas[Ab]tor.
       {eoc}
 
       Quem ajudar quer a Jesus,
       Os pecadores procurar,
-      Vá espalhar a Sua luz,
-      O Evangelho proclamar.
+      [Ab]Vá espalhar a [Db]Sua [Bbm][Bbm]luz,
+      O Evan[Eb]gelho procla[Ab]mar.
 
       {soc: Coro}
-      Hoje vem a Jesus,
-      Ao bondoso Salvador,
-      Receber Sua luz.
-      Vem a Cristo, o bom Pastor.
+      [Ab]Hoje vem [Db]a Jesus,
+      [Ab]Ao bondoso [Eb]Salvador,
+      [Ab]Receber [Db]Sua luz.
+      [Ab]Vem a Cristo, o bom [Eb]Pas[Ab]tor.
       {eoc}
 
-      Triste deserto o mundo é,
-      Cercado de perigos mil;
-      Vem, chama Cristo, vem com fé,
-      Vem para dentro do redil.
+      [Ab]Triste deserto o [Eb]mundo é,
+      [Eb]Cercado de pe[Ab]rigos mil;
+      [Ab]Vem, chama Cristo, [Db]vem com [Bbm]fé,
+      [Bbm]Vem para [Eb]dentro do re[Ab]dil.
 
       {soc: Coro}
-      Hoje vem a Jesus,
-      Ao bondoso Salvador,
-      Receber Sua luz.
-      Vem a Cristo, o bom Pastor.
+      [Ab]Hoje vem [Db]a Jesus,
+      [Ab]Ao bondoso [Eb]Salvador,
+      [Ab]Receber [Db]Sua luz.
+      [Ab]Vem a Cristo, o bom [Eb]Pas[Ab]tor.
       {eoc}
 
-      Escuta hoje, o bom Pastor,
-      Vem no aprisco te abrigar,
-      Foge do lobo enganador,
-      Pois ele quer te devorar.
+      [Ab]Escuta hoje, o [Eb]bom Pastor,
+      [Eb]Vem no aprisco [Ab]te abrigar,
+      [Ab]Foge do lobo en[Db]gana[Bbm]dor,
+      [Bbm]Pois ele [Eb]quer te devo[Ab]rar.
 
       {soc: Coro}
-      Hoje vem a Jesus,
-      Ao bondoso Salvador,
-      Receber Sua luz.
-      Vem a Cristo, o bom Pastor.
+      [Ab]Hoje vem [Db]a Jesus,
+      [Ab]Ao bondoso [Eb]Salvador,
+      [Ab]Receber [Db]Sua luz.
+      [Ab]Vem a Cristo, o bom [Eb]Pas[Ab]tor.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

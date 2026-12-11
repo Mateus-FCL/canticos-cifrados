@@ -1,32 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 447
 titulo: Nunca Ouvir de Cristo
 versoes:
-  - chordpro: |-
-      Não te importa se algum dos amigos morrer
-      Sem ter conhecimento de Cristo?
-      Deixas que no Juízo ele venha a dizer:
-      "A mim nunca falaram de Cristo?"
+  - tom: G
+    chordpro: |-
+      [G]Não te importa se al[G/B]gum dos a[Am/C]migos morrer
+      [A/C#]Sem ter [D7]conhecimento de [G]Cristo?
+      Deixas [G]que no [G/B]juízo ele [C]venha a dizer:
+      “A mim [G]nun-[C]ca fa[G]laram de [D7]Cris-[G]to”?
 
-      "Não me falaram de Cristo! (bis)
-      Tantos vi que salvou,
-      Mas ninguém se importou
-      De falar-me da graça de Cristo!"
+      {soc: Coro}
+      [G]Não me fa[G/B]laram de [Am/C]Cristo!
+      [D7]Não me falaram de [C/G]Cris - [G]to!
+      Tantos [G]vi [D7]que sal[G]vou, [E7]Mas nin[Am]guém se im[G7]por[C]tou
+      [A/C#]De fa[D7]lar-me da graça de [Am/G]Cris - [G]to!
+      {eoc}
 
-      Não te importa que as almas preciosas a Deus,
-      Oh, não sejam levadas a Cristo?!
-      Pois dirão quando Cristo vier outra vez:
-      "A nós nunca falaram de Cristo!"
+      [G]Não te importa que as [G/B]almas, preci[Am/C]osas a Deus,
+      [A/C#]Oh! não [D7]sejam levadas a [G]Cristo?!
+      Pois di[G]rão quando [G/B]Cristo vi[C]er outra vez:
+      “A nós [G]nun-[C]ca fa[G]laram de [D7]Cris-[G]to!”
 
-      Não te importa se entrares sem jóias no céu
-      Por não teres trazido alma a Cristo?
-      Oh, não venhas tu ser acusado de réu
-      Por não teres falado de Cristo!
+      [G]Não te importa se en[G/B]trares sem [Am/C]jóais no céu
+      [A/C#]Por não [D7]teres trazido alma a [G]Cristo?
+      Oh! não [G]venhas tu [G/B]ser acu[C]sado de réu
+      Por não [G]te - [C]res fa[G]lado de [D7]Cris-[G]to!
 
-      Não te cales jamais; pede a Deus graça, irmão,
-      Para dar testemunho de Cristo;
-      Pra ninguém no juízo exclamar com razão:
-      "A mim nunca falaram de Cristo!"
+      [G]Não te cales ja[G/B]mais, pede a [Am/C]Deus graça, irmão,
+      [A/C#]Para [D7]dar testemunho de [G]Cristo;
+      Pra nin[G]guém no ju[G/B]ízo excla[C]mar com razão:
+      “A mim [G]nun-[C]ca fa[G]laram de [D7]Cris-[G]to!”
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

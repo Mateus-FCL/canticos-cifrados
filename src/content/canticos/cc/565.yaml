@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 565
 titulo: Separação
@@ -6,31 +6,34 @@ pessoas:
   - William G.Tomer (1832-1896)
   - Jeremiah E.Rankin (1828-1904)
 versoes:
-  - chordpro: |-
-      Deus vos guarde pelo Seu poder,
-      Protegidos e velados,
-      Desfrutando os Seus cuidados,
-      Deus vos guarde pelo Seu poder.
+  - tom: D
+    chordpro: |-
+      [D]Deus vos guarde pelo [A]seu po[D]der,
+      [G]Protegidos e ve[D]lados,
+      [A]Desfrutando os [A7]seus cui[D]dados,
+      Deus vos [G]guarde [D]pelo [A4]seu [A]po-[D]der!
 
-      {c: Coro}
-      Pelo Seu poder e no Seu amor,
-      Té nos encontrarmos com Jesus!
-      Pelo Seu poder e no Seu amor,
-      Oh que Deus vos guarde em Sua Luz!
+      {soc: Coro}
+      [A]Pelo [D]seu po[D7]der e no [G]seu amor,
+      Té nos [D]encon[Bm]trarmos [Em]com Je[A]sus!
+      Pelo [D]seu po[D7]der e no [G]seu amor,
+      Oh! que [D]Deus vos [E7/9]guarde em [A4]su-[A]a [D]luz!
+      {eoc}
 
-      Deus vos guarde bem no Seu amor,
-      Consolados e contentes,
-      Achegados sempre aos crentes,
-      Deus vos guarde bem no Seu amor.
+      [D]Deus vos guarde bem no [A]seu a[D]mor,
+      [G]Consolados e con[D]tentes,
+      [A]Achegados [A7]sempre aos [D]crentes,
+      Deus vos [G]guarde [D]bem no [A4]seu [A]a-[D]mor!
 
-      Deus vos guarde do poder do mal,
-      Da ruína do pecado,
-      Do temor de todo lado,
-      Deus vos guarde do poder do mal.
+      [D]Deus vos guarde do po[A]der do [D]mal,
+      [G]Da ruína, do pe[D]cado,
+      [A]Do temor de [A7]todo [D]lado,
+      Deus vos [G]guarde [D]do po[A4]der [A]do [D]mal!
 
-      Deus vos guarde para Seu louvor,
-      Para Seu divino gozo,
-      Seu serviço tão glorioso,
-      Deus vos guarde para Seu louvor.
+      [D]Deus vos guarde para [A]seu lou[D]vor,
+      [G]Para seu divino [D]gozo,
+      [A]Seu serviço [A7]tão glori[D]oso,
+      Deus vos [G]guarde [D]para [A4]seu [A]lou-[D]vor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

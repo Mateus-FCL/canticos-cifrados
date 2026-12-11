@@ -1,39 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 485
 titulo: Livro da Vida
 versoes:
-  - chordpro: |-
-      As riquezas do mundo
-      Pouco valem pra mim,
-      Pois Jesus, no teu reino,
-      Dás-me vida sem fim;
-      E no livro da vida,
-      Que conservas aí,
-      Certo estou que meu nome
-      Foi escrito por ti.
+  - tom: G
+    chordpro: |-
+      [G]As riquezas do [G/B]mundo pouco [C]valem pra [G]mim;
+      [D/F#]Pois, Je[Em]sus, no teu [Em/D]reino, dás-me [A/C#]vida sem [D4]fim; [D]
+      E no [G]livro da [G/B]vida, que con[C]servas a[G]í,
+      Certo es[G/F]tou que meu [C/E]nome [Cm/Eb]foi es[G/D]crito [D]por [G]Ti.
 
-      Foi escrito por ti
-      O meu nome no céu;
-      Sim, no livro da vida
-      Foi escrito por ti.
+      {soc: Coro}
+      Foi es[G]cri[D]to por [G]Ti o meu [G/B]nome [C]no [D]céu;
+      [D/C]Sim, no [G/B]livro da [C]vida [Cm/Eb]foi es[G/D]crito [D]por [G]ti.
+      {eoc}
 
-      Meus pecados são muitos,
-      Como areia no mar;
-      Mas Jesus mem revela
-      Sua graça sem-par;
-      Veio para salvar-me,
-      O seu sangue verteu,
-      E as delícias eternas
-      Ele me prometeu.
+      Meus pe[G]cados são [G/B]muitos, como a[C]reia no [G]mar;
+      [D/F#]Mas Je[Em]sus me re[Em/D]vela sua [A/C#]graça sem [D4]par; [D]
+      [G]Veio para sal[G/B]var-me, o seu [C]sangue ver[G]teu,
+      E as de[G/F]lícias e[C/E]ternas [Cm/Eb]ele [G/D]me pro[D]me-[G]teu.
 
-      Ó cidade festiva,
-      Refulgante de luz,
-      És morada dos santos
-      E fiéis de Jesus!
-      Só verá tua glória
-      O que crer no Senhor,
-      Cuja vida foi salva
-      Pelo seu Redentor.
+      Ó ci[G]dade fes[G/B]tiva, re[C]fulgente de [G]luz,
+      [D/F#]És mo[Em]rada dos [Em/D]santos e fi[A/C#]éis de Je[D4]sus! [D]
+      Só ve[G]rá tua [G/B]glória o que [C]crer no Se[G]nhor,
+      Cuja [G/F]vida foi [C/E]salva [Cm/Eb]pelo [G/D]seu Re[D]den-[G]tor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,12 +1,13 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 78
 titulo: Tudo de Graça
 versoes:
-  - chordpro: |-
-      Sim, de graça, Cristo
-      dá-me paz e perdão,
-      inefável alegria,
-      plena salvação.
+  - tom: D
+    chordpro: |-
+      [D]Sim, de [D°]gra-[D]ça, [D/F#]Cristo
+      [G5-/7/9]Dá-[G]me [A7]paz [A7/9]e per[D]dão,
+      [D]Ine[D°]fá - [D]vel [D/F#]ale - [G5-/7/9]gri - [G]a, [A7]plena [A7/9]salva[D]ção.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

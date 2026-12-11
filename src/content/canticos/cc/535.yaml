@@ -1,39 +1,33 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 535
 titulo: Hosana Infantil
 versoes:
-  - chordpro: |-
-      Num sonho vi em resplendor
-      O céu de glória e luz;
-      Vi multidões, lá junto a Deus,
-      De salvos por Jesus.
-      Por entre a multidão feliz
-      Surgir crianças vi.
-      Cantando um coro angelical
-      Que ecoava até aqui:
+  - tom: G
+    chordpro: |-
+      [G]Num sonho vi em [G5+]resplendor [B7]o [C]céu de glória [C#°]e [G]luz;
+      Vi [G]multi[G/B]dões, lá [D/A]junto a Deus, de [A7]salvos por Je[D7]sus.
+      Por [G]entre a multi[G5+]dão feliz [B7]sur-[C]gir crianças [Cm]vi, [G]
+      Can[E7]tando um coro an[A7]gelical que e[D7]coava até a[G]qui:
 
-      Hosana! Hosana!
-      Ao nosso Salvador!
-      Hosana! Hosana!
-      Rendemos-te louvor!
+      {soc: Coro}
+      Ho[G]sana! [C/D]Ho-[G]sana!
+      Ao [Bm7]nos - [Em]so [C]Sal - [E7]va - [Am]dor! [E7/B] [Am]
+      Ho[Am]sana! Ho[Am/G]sana! Ren[D7]demos-[C/E]Te [D/F#]lou - [G]vor!
+      Ho[G]sana! Hosana! [B7]Ao [E7]nosso Salva[Am]dor! [E7/B] [Am/C]
+      [D/G]Ho - [G/B]sana! Ho[C]sana! [F7/9] [G/D]Ren[D]demos-Te lou[G]vor!
+      {eoc}
 
-      Depois, a doce voz ouvi
-      De Cristo, o Salvador,
-      Que assim dizia aos servos seus,
-      Com puro e santo amor:
-      'Não impeçais de vir a mim
-      Os seres infantis,
-      Porque dos tais é o santo céu,
-      Morada tão feliz.'
+      [G]Depois, a doce [G5+]voz ouvi [B7]de [C]Cristo, o [C#°]Salva[G]dor,
+      Que as[G]sim di[G/B]zia aos [D/A]servos seus,
+      Com [A7]puro e santo a[D7]mor:
+      “Não im[G]peçais de [G5+]vir a Mim [B7]os [C]seres in[Cm]fan - [G]tis,
+      Por[E7]que dos tais é o [A7]santo céu, mo[D7]rada tão fe[G]liz.”
 
-      E, despertando, compreendi
-      Que infantes devem ser
-      Levados a Jesus, o Rei,
-      O que lhe dá prazer;
-      E sempre o sirvam com fervor,
-      Na terra aqui também,
-      E o louvem, como fazem lá,
-      Naquele coro além.
+      [G]E, despertando, [G5+]compreendi, [B7]Que in[C]fantes [C#°]devem [G]ser
+      Le[G]vados [G/B]a Je[D/A]sus, o Rei, o [A7]que lhe dá pra[D7]zer;
+      E [G]sempre o sirvam [G5+]com fervor, [B7]Na [C]terra aqui [Cm]tam-[G]bém,
+      E o [E7]louvem, como [A7]fazem lá, na[D7]quele coro a[G]lém:
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

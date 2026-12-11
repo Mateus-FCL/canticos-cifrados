@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 37
 titulo: Amor Glorioso
@@ -6,30 +6,39 @@ pessoas:
   - Adoniram Judson Gordon (1836-1895)
   - W.Spencer Walton (1850-1906)
 versoes:
-  - chordpro: |-
-      Buscou-me com ternura Jesus o bom Pastor;
-      Achou-me na miséria Salvou-me com amor
-      No céu cantaram de alegria os anjos, sim em harmonia
+  - tom: G
+    chordpro: |-
+      [G]Buscou-me com ter[C/G]nu - [D/G]ra Je[C/D]sus, o bom Pas[G]tor;
+      Achou-me na mi[D4]sé - [D]ria, Sal[A7/4]vou-me [A7]com a[D4]mor; [D]
+      No [D/C]céu can[G/B]taram [D7/A]de ale - [G]gria
+      Os [C]anjos, [A7/C#]sim, em [D7]har - [A7]mo - [D7/4]nia. [D7]
 
-      {c: Coro}
-      Oh! que amor glorioso! Preço tão grandioso,
-      Que Jesus por mim na cruz pagou;
-      Inaudita graça me mostrou!
+      {soc: Coro}
+      [G]Oh, que a[G/B]mor glori[D4]o - [D]so! [C/D]Preço tão gran[Am/G]di - o - [G]so
+      [G]Que Je[G/B]sus por [C]mim na [G/D]cruz pa[C/D]gou; [D]
+      [G/F]Inau-[C/E]dita [Cm/Eb]graça [D7]me mos[C/G]trou! [G]
+      {eoc}
 
-      Ferido abandonado, Jesus me socorreu;
-      E segredou-me achei-te; De agora em diante és meu.
-      Tão meiga voz jamais ouvi; prazer maior jamais senti.
+      Fe[G]rido, aban[C/G]dona - [D/G]do, Je[C/D]sus me socor[G]reu;
+      E segredou-me: “A[D4]chei-[D]te;
+      De a[A7/4]gora em [A7]diante és [D4]meu”. [D]
+      Tão [D/C]meiga [G/B]voz ja[D7/A]mais ou[G]vi;
+      Pra[C]zer mai[A7/C#]or [D7]ja[A7]mais [D7/4]sen - [D7]ti.
 
-      Jesus mostrou-me as chagas que em meu lugar sofreu,
-      Coroa mas de espinhos, a cruz que padeceu
-      Que poderia em mim achar, pra tais afrontas suportar?
+      Je[G]sus mostrou-me as [C/G]cha[D/G]gas, Que em [C/D]meu lugar so[G]freu,
+      Coroa, mas de es[D4]pi[D]nhos, A [A7/4]cruz que [A7]pade[D4]ceu; [D]
+      [D/C]Que po[G/B]deria em [D7/A]mim a[G]char,
+      Pra [C]tais a[A7/C#]frontas [D7]su - [A7]por - [D7/4]tar? [D7]
 
-      Minha alma embevecida, Seu rosto a contemplar,
-      Recorda as muitas bênçãos do Seu amor sem par
-      Louvor e glória e adoração tributa-Lhe meu coração!
+      Mi[G]nha alma embeve[C/G]ci - [D/G]da, Seu [C/D]rosto a contem[G]plar,
+      Recorda as muitas [D4]bên[D]çãos Do [A7/4]seu a[A7]mor sem [D4]par; [D]
+      Lou[D/C]vor e [G/B]glória e a[D7/A]dora[G]ção,
+      Tri[C]butai-[A7/C#]lhe meu [D7]co - [A7]ra - [D7/4]ção! [D7]
 
-      Enquanto as horas passam, eu tenho gôzo e paz
-      E aguardo o meu bom Mestre, que tão feliz me faz;
-      Jesus a mim virá buscar e então prá sempre irei gozar.
+      En[G]quanto as horas [C/G]pas[D/G]sam, Eu [C/D]tenho gozo e [G]paz,
+      E aguardo o meu bom [D4]Mes[D]tre, Que [A7/4]tão fe[A7]liz me [D4]faz; [D]
+      Je[D/C]sus, a [G/B]mim vi[D7/A]rá bus[G]car,
+      E en[C]tão pra [A7/C#]sempre i[D7]rei [A7]go - [D7/4]zar. [D7]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

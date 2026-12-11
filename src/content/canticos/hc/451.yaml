@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 451
 titulo: Meu Jesus Vem
 versoes:
-  - chordpro: |-
-      Os testemunhos indicam
-      Que breve Cristo virá;
-      Já os sinais testificam
-      Que Ele vem, não tardará.
-      Oh! Dia de grande glória,
-      Para os remidos será!
-      Dia será de vitória;
-      Jesus em breve virá.
+  - tom: G
+    chordpro: |-
+      [G]Os testemunhos in[C]dicam
+      [D]Que breve Cristo vi[G]rá;
+      [G]Já os sinais tes[C]tificam
+      [D]Que Ele vem, não tarda[G]rá.
+      [D]Oh! Dia de grande [G]glória,
+      [Em]Para os re[C]midos se[D]rá!
+      [G]Dia será de vi[C]tória;
+      [D]Jesus em breve vi[G]rá.
 
       {soc: Coro}
-      Meu Jesus vem, meu Jesus vem;
-      Vou encontrá-Lo no céu!
-      Os anjos nas harpas tangem,
-      Dando louvores a Deus!
+      [D]Meu Jesus vem, [G]meu Jesus vem;
+      [Em]Vou encon[C]trá-Lo no [D]céu!
+      [G]Os anjos nas harpas [C]tangem,
+      [D]Dando louvores a [G]Deus!
       {eoc}
 
-      Tudo é trevas no mundo,
-      A noite chegada está,
-      Mas voz de amor mui profundo
-      Diz que Jesus voltará.
-      Meu corpo já transformado,
-      Um céu aberto achará!
-      Com anjos mil a Seu lado,
-      Jesus em breve virá!
+      [G]Tudo é trevas no [C]mundo,
+      [D]A noite chegada es[G]tá,
+      [G]Mas voz de amor mui pro[C]fundo
+      [D]Diz que Jesus volta[G]rá.
+      [D]Meu corpo já transfor[G]mado,
+      [Em]Um céu a[C]berto acha[D]rá!
+      [G]Com anjos mil a Seu [C]lado,
+      [D]Jesus em breve vi[G]rá!
 
       {soc: Coro}
-      Meu Jesus vem, meu Jesus vem;
-      Vou encontrá-Lo no céu!
-      Os anjos nas harpas tangem,
-      Dando louvores a Deus!
+      [D]Meu Jesus vem, [G]meu Jesus vem;
+      [Em]Vou encon[C]trá-Lo no [D]céu!
+      [G]Os anjos nas harpas [C]tangem,
+      [D]Dando louvores a [G]Deus!
       {eoc}
 
-      Tristezas desaparecem
-      E dores não haverá;
-      Estrelas já resplandecem;
-      A festa começará!
-      Descanso ali prometido,
-      Minh'alma então gozará;
-      Ouve a mensagem, perdido;
-      Jesus em breve virá!
+      [G]Tristezas desapa[C]recem
+      [D]E dores não have[G]rá;
+      [G]Estrelas já resplan[C]decem;
+      [D]A festa começa[G]rá!
+      [D]Descanso ali prome[G]tido,
+      [Em]Minh'alma en[C]tão goza[D]rá;
+      [G]Ouve a mensagem, per[C]dido;
+      [D]Jesus em breve vi[G]rá!
 
       {soc: Coro}
-      Meu Jesus vem, meu Jesus vem;
-      Vou encontrá-Lo no céu!
-      Os anjos nas harpas tangem,
-      Dando louvores a Deus!
+      [D]Meu Jesus vem, [G]meu Jesus vem;
+      [Em]Vou encon[C]trá-Lo no [D]céu!
+      [G]Os anjos nas harpas [C]tangem,
+      [D]Dando louvores a [G]Deus!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

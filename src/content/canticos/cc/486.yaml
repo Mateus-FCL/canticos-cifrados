@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 486
 titulo: Doce Porvir
 versoes:
-  - chordpro: |-
-      Após as lutas desta vida,
-      Com o Senhor eu estarei;
-      Após vitória decidida,
-      Com o Senhor eu estarei.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Após as [Bb°]lutas desta [Bb]vida, [Cm]Com [F7]o Se[Bb]nhor [Eb]eu es[F]ta[Bb]rei;
+      [Eb]Após a minha triste [Bb4]li - [Bb]da,
+      [F7]Após vitória de[Eb/Bb]cidi - [Bb]da,
+      [F]Com [C]o Se[F]nhor [Cm]eu [F4]es-[F]ta-[Bb4]rei. [Bb]
 
-      Doce porvir, meu doce lar!
-      Vem, ó Senhor, sim, vem sem demora!
+      {soc: Coro}
+      [Bb]Do - [Bb/D]ce por[Eb]vir, meu [F7]doce [Bb]lar!
+      [Bb]Vem, [Bb/D]ó Se[Eb]nhor, sim, [Bb/F]Vem, sem de[F]mo[Bb]rar!
+      {eoc}
 
-      Depois de dores e gemidos,
-      Com o Senhor eu estarei;
-      Após meus dias concluídos,
-      Na companhia dos remidos,
-      Com o Senhor eu estarei.
+      De[Bb]pois de [Bb°]dores e ge[Bb]midos, [Cm]Com [F7]o Se[Bb]nhor [Eb]eu es[F]ta[Bb]rei;
+      [Eb]Após meus dias conclu[Bb4]í-[Bb]dos,
+      Na [F7]companhia dos re[Eb/Bb]mi - [Bb]dos,
+      [F]Com [C]o Se[F]nhor [Cm]eu [F4]es-[F]ta-[Bb4]rei. [Bb]
 
-      Depois do termo da jornada,
-      Com o Senhor eu estarei;
-      Após as urzes desta estrada,
-      Após a vida atribulada.
-      Com o Senhor eu estarei.
+      De[Bb]pois do [Bb°]têrmo da jor[Bb]nada, [Cm]Com [F7]o Se[Bb]nhor [Eb]eu es[F]ta[Bb]rei;
+      [Eb]Após as luzes desta [Bb4]estra - [Bb]da,
+      [F7]Após a vida atri[Eb/Bb]bula - [Bb]da,
+      [F]Com [C]o Se[F]nhor [Cm]eu [F4]es-[F]ta-[Bb4]rei. [Bb]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

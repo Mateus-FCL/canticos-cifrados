@@ -1,40 +1,44 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 437
 titulo: As Boas-novas
 versoes:
-  - chordpro: |-
-      Povo de Deus, cumpri o vosso encargo
-      De proclamar do nosso Deus o amor!
-      Pois ele, compassivo, não deseja
-      A perdição do pobre pecador.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Povo de Deus, cumpri o [F4]vosso en[F]car - [F#°]go [Gm]
+      [Eb]De procla[Bb]mar do [F7]nosso Deus o a[Bb]mor!
+      [Bb]Pois [F7/C]E[Bb/D]le, com[D7]passivo, não de[Eb]seja
+      [C/E]A perdi[F]ção do [C4]pobre pe[C]ca[F]dor!
 
-      As boas-novas anunciai!
-      Que Deus nos ama, contentes, proclamai!
+      {soc: Coro}
+      [F/Eb]As boas [Bb/D]novas [F7/C]anunci[Bb]ai!
+      [G7]Que Deus nos [Cm7]a - [Eb]ma, con[F4]tentes [F]procla[Bb]mai!
+      {eoc}
 
-      Oh, contemplai milhares que perecem
-      Presos nas garras do pecado e mal,
-      Sem que haja quem, com pena, lhes indique
-      Cristo Jesus, Libertador real!
+      [Bb]Oh! contemplai mi[F4]lhares [F]que pe[F#°]re - [Gm]cem
+      [Eb]Presos nas [Bb]garras [F7]do pecado e [Bb]mal,
+      [Bb]Sem que [F7/C]haja [Bb/D]quem, com [D7]pena, lhes in[Eb]dique
+      [C/E]Cristo Je[F]sus, Li[C4]berta[C]dor re[F]al!
 
-      Não consintais que fiquem desgarradas
-      As almas pelas quais Jesus sofreu;
-      Haja cuidado que ninguém se perca
-      Por descuidarmos o mandado seu!
+      [Bb]Não consintais que [F4]fiquem [F]desgar[F#°]ra - [Gm]das
+      [Eb]As almas [Bb]pelas [F7]quais Jesus so[Bb]freu;
+      [Bb]Ha - [F7/C]ja cui[Bb/D]dado [D7]que ninguém se [Eb]perca
+      [C/E]Por descui[F]darmos o [C4]manda[C]do [F]seu!
 
-      Disseminai entre as nações e tribos
-      Que o nosso Deus é o Deus do eterno amor;
-      Que ele deixou as glórias infinitas
-      Para salvar o mundo pecador.
+      [Bb]Disseminai entre [F4]as na[F]ções [F#°]e [Gm]tri - bos,
+      [Eb]Que o nosso [Bb]Deus é o [F7]Deus do eterno a[Bb]mor;
+      [Bb]Que [F7/C]E - [Bb/D]le dei[D7]xou as glórias infi[Eb]nitas
+      [C/E]Para sal[F]var o [C4]mundo pe[C]ca[F]dor!
 
-      Oh, consagrai os vossos bens e filhos
-      Pra difundir de Cristo a santa luz!
-      Com orações constantes, fervorosas,
-      Auxiliai a causa de Jesus!
+      [Bb]Oh! consagrai os [F4]vossos [F]bens e [F#°]fi - [Gm]lhos
+      [Eb]Pra difun[Bb]dir de [F7]Cristo a santa [Bb]luz!
+      [Bb]Com [F7/C]ora - [Bb/D]ções cons[D7]tantes, fervo[Eb]rosas,
+      [C/E]Auxili[F]ai a [C4]causa [C]de Je[F]sus!
 
-      Ei-lo que vem! Mas antes dessa vinda
-      Apregoai a graça e seu amor!
-      Que estejam prontos todos os remidos
-      Para aclamá-lo: Cristo! Redentor!
+      [Bb]Ei-lo que vem! Mas [F4]antes [F]dessa [F#°]vin - [Gm]da
+      [Eb]Apregoai a [Bb]graça e [F7]seu a[Bb]mor!
+      [Bb]Que es - [F7/C]tejam [Bb/D]prontos [D7]todos os re[Eb]midos
+      [C/E]Para acla[F]má-lo: [C4]Cristo! [C]Reden[F]tor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,22 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 528
 titulo: Eu Te Amo, Ó Deus
 versoes:
-  - chordpro: |-
-      Eu te amo, ó Deus, não só porque
-      Almejo o Céu fruir,
-      Nem só porque eu temo aqui
-      Na morte sucumbir.
+  - tom: Eb
+    chordpro: |-
+      Eu [Eb]te amo, ó Deus, não [Ab]só por[Eb]que
+      Al[Ab]mejo o Céu [Bb]fruir,
+      [Bb]Nem só por[Eb]que eu [Ab]temo a[Eb]qui
+      [Eb/G]Na morte [Ab]su[Bb]cum[Eb]bir.
 
-      Eu te amo, ó Deus, porque na cruz
-      Provaste o teu amor:
-      Jesus desceu e em meu lugar
-      Morreu, sofrendo a dor.
+      Eu [Eb]te amo, ó Deus, por[Ab]que na [Eb]cruz
+      Pro[Ab]vaste o teu a[Bb]mor:
+      Je[Bb]sus des[Eb]ceu e em [Ab]meu lu[Eb]gar
+      Mor[Eb/G]reu, so[Ab]fren[Bb]do a [Eb]dor.
 
-      Por isso, ó Deus, o meu amor
-      Eterno há de ser.
-      Cantar no Céu o teu louvor
-      Será o meu prazer.
+      [Eb]Por isso, ó Deus, o [Ab]meu a[Eb]mor
+      E[Ab]terno há de [Bb]ser.
+      Can[Bb]tar no [Eb]Céu o [Ab]teu lou[Eb]vor
+      [Eb/G]Será o [Ab]meu [Bb]pra[Eb]zer.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

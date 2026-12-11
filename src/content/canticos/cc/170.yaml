@@ -1,23 +1,26 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
-# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 170
 titulo: Oração de Consagração
 pessoas:
   - Philip Paulo Bliss (1838-1876)
 versoes:
-  - chordpro: |-
-      Oh! mais detestável, sim seja-me o mal,
-      Mais calma em pesares, mais alto ideal.
-      Mais fé no meu Mestre, mais consagração,
-      Mais gozo em serví-Lo mais grata oração.
-      Mais justo me faze, mais sábio Senhor,
-      Mais firme na causa, com muito fervor.
-      Mais reto na vida, mais triste ao pecar,
-      Um filho submisso, mais pronto em amar.
-      Mais puro me faze mais santo em Jesus,
-      Mais do Teu domínio, mais paz nessa cruz.
-      Mais rica esperança, mais obras aqui,
-      Do céu mais ansioso, mais vida por Ti!
+  - tom: D
+    chordpro: |-
+      [D]Oh! mais detes[D°]tá - [D]vel, [D/F#]sim, [G]seja-me o [D/A]mal, [A]
+      [D]Mais calma em pe[D°]sa - [D]res, [Bm]mais [E7]alto ide[A]al,
+      [A7]Mais fé no meu [Em/D]Mes - [D]tre, [G]mais consagra[D]ção,
+      [Bm]Mais [D7]gozo em ser[G]ví-[G°]lo, [D/A]mais [A7]grata ora[D]ção.
+
+      [D]Mais justo me [D°]fa - [D]ze, [D/F#]mais [G]sábio, Se[D/A]nhor, [A]
+      [D]Mais firme na [D°]cau - [D]sa, [Bm]com [E7]muito fer[A]vor,
+      [A7]Mais reto na [Em/D]vi - [D]da, [G]mais triste ao pe[D]car,
+      [Bm]Um [D7]filho sub[G]mis-[G°]so, [D/A]mais [A7]pronto em a[D]mar.
+
+      [D]Mais puro me [D°]fa - [D]ze, [D/F#]mais [G]santo em Je[D/A]sus, [A]
+      [D]Mais do teu do[D°]mí - [D]nio, [Bm]mais [E7]paz nessa [A]cruz,
+      [A7]Mais rica espe[Em/D]ran - [D]ça, [G]mais obras a[D]qui,
+      [Bm]Do [D7]céu mais an[G]sio-[G°]so, [D/A]mais [A7]vida por [D]ti.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

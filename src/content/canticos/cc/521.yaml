@@ -1,41 +1,50 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 521
 titulo: Jerusalém
 versoes:
-  - chordpro: |-
-      Dormindo no meu leito em sonho encantador,
-      Um dia eu vi Jerusalém, e o templo do Senhor
-      Ouvi cantar crianças, e em meio a seu cantar;
-      Rompeu a voz dos anjos do céu a proclamar.
-      Rompeu a voz do anjos, do céu a proclamar!
+  - tom: C
+    chordpro: |-
+      Dor[C]mindo no [C/E]meu leito, Em [G7/D]sonho encan[G/F]ta[C/E]dor,
+      Um [C]dia eu [C/E]vi [F]Jeru[C/E]salém, E o [D]templo do Se[G7]nhor.
+      Ou[Am]vi cantar cri[Em/G]anças, E, em [F]meio a seu can[C/G]tar,
+      Rom[C#°]peu a voz dos [G/D]anjos, Do [D7]céu a procla[G]mar,
+      Rom[D]peu a [D/C]voz dos [G/B]an - [B7]jo[Em]s,
+      [C]Do [G/D]céu a [D]pro[G]cla[G/F]mar: [C/E]
 
-      Jerusalém, Jerusalém, cantai ó santa grei;
-      Hosana, hosana! hosana ao vosso Rei!
+      {soc: Coro}
+      [G7/D]Je - [C]rusa[G7/D]lém! Jeru[C]salém!, [C/E]Can[F]tai, ó santa [F/A]grei! [C/G]
+      Ho[G]sana! [G/F]Ho - [Em]sa - [Am]na! [F]Ho - [C/G]sana ao [G]vosso [C]Rei!
+      {eoc}
 
-      Então o sonho se alterou, não mais o som feliz,
-      Ouvia das hosanas dos coros infantis.
-      O ar em torno se esfriou, do sol faltava a luz;
-      E num alto e tosco monte vi o vulto de uma cruz.
-      E num alto e tosco monte vi o vulto de uma cruz!
+      En[C]tão o [C/E]sonho se alte[G7/D]rou, Não [G/F]mais o som fe[C/E]liz,
+      [C]Ouvi dai ho[C/E]sa[F]nas [C/E] Dos [D]coros infan[G7]tis;
+      O [Am]ar em torno se es[Em/G]friou, Do [F]sol faltava a [C/G]luz,
+      E num [C#°]alto e tosco [G/D]monte vi, O [D7]vulto de uma [G]cruz!
+      E num [D]alto e [D/C]tosco [G/B]mon - [B7]te [Em]vi
+      [C]O [G/D]vulto [D]de uma [G]cruz! [G/F] [C/E]
 
-      Jerusalém, Jerusalém, aos anjos escutei;
-      Hosana, hosana! hosana ao vosso Rei!
+      {soc: Coro}
+      [G7/D]Je - [C]rusa[G7/D]lém! Jeru[C]salém! [C/E]Aos [F]anjos escu[F/A]tei: [C/G]
+      Ho[G]sana! [G/F]Ho - [Em]sa - [Am]na! [F]Ho - [C/G]sana ao [G]vosso [C]Rei!
+      {eoc}
 
-      Ainda a cena se mudou, surgia em resplendor,
-      A divinal cidade morada do Senhor
-      Da lua não brilhava a luz, nem sol nascia lá;
-      Mas só fulgia a luz de Deus
-      Mui pura em seu brilhar.
-      E todos que queriam sim, podiam logo entrar;
-      Na mui feliz Jerusalém, que nunca passará
-      Na mui feliz Jerusalém, que nunca passará
+      A[E]inda a [F#m/E]cena se mudou, Sur[Am6]gia em resplen[E]dor
+      A [E/B]di[A#°]vinal [E/B]cidade, Mo[A]rada [B]do Se[E]nhor; [B/D#]
+      Da [C#m]lua não bri[G#m]lhava a luz, Nem [G]sol nascia [D]lá,
+      Mas [G]só ful[G/B]gia [G7]a [C]luz de [Am]Deus,
+      [F]Mui [C/G]pura em [G]seu bri[C]lhar.
+      [E7]E [Am]todos que [E]queriam, sim, [Am]Po - [Am/G]diam [F]logo en[F°]trar [C/E]
+      Na [C]mui fe[C°]liz [C]Je - [G/D]rusalém, Que [D7]nunca passa[G]rá;
+      Na [D]mui fe[D/C]liz [G/B]Je - [B7]rusa[Em]lém,
+      [C]Que [G/D]nunca [D]pas[G]sa[G/F]rá. [C/E]
 
-      Jerusalém, Jerusalém, teu dia vai raiar;
-      Hosana, hosana, hosana sem cessar!
-      Hosana, hosana, hosana sem cessar!
-
-      Stephen Adams
-      F.E.Weatherly
+      {soc: Coro}
+      [G7/D]Je - [C]rusa[G7/D]lém! Jeru[C]salém! [C/E]Teu [F]dia vai rai[F/A]ar! [C/G]
+      Ho[G]sana! [G/F]Ho - [Em]sa - [Am]na! [F]Ho - [C/G]sana [G]sem ces[C]sar! [G]
+      Ho[C]sa - [G7/D]na! Ho[C/E]sa - [C12/E]na! [F9]
+      [F]Ho - [C/G]sana [G]sem ces[C]sar! [C/Bb] [F/A] [Fm/Ab] [C]
+      {eoc}
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,22 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 580
 titulo: Salmo 121
 versoes:
-  - chordpro: |-
-      Ergo os meus olhos para os altos montes:
-      O meu socorro, de onde me virá?
-      O meu socorro vem do Deus eterno
-      Que fez a terra, fez o céu e o mar.
+  - tom: G
+    chordpro: |-
+      [G]Ergo os meus [C]olhos [D]para os altos [G]montes:
+      [G]O meu so[C]cor[G]ro, de onde me vi[D]rá?
+      [D]O meu so[G]corro vem do Deus e[D]terno
+      [G]Que fez a [B]ter[C]ra, fez o [D]céu e o [G]mar.
 
-      Ele te guarda se teu pé vacila:
-      Teu guarda nunca tosquenejará.
-      É tua sombra: nem de noite a lua
-      Nem o sol de dia te molestarão.
+      [G]Ele te [C]guarda [D]se teu pé va[G]cila:
+      [G]Teu guarda [C]nun[G]ca tosqueneja[D]rá.
+      É tua [G]sombra: nem de noite a [D]lua
+      [G]Nem o sol de [B]dia [C]te mo[D]lesta[G]rão.
 
-      Todos os males Ele é quem afasta,
-      Pois tua alma Ela guardará.
-      Guarda a saída, guarda a tua entrada,
-      Sim, desde agora, para sempre, amém.
+      [G]Todos os [C]males [D]Ele é quem a[G]fasta,
+      [G]Pois tua [C]al[G]ma Ela guarda[D]rá.
+      [D]Guarda a [G]saída, guarda a tua en[D]trada,
+      [G]Sim, desde a[B]gora, [C]para [D]sempre, a[G]mém.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

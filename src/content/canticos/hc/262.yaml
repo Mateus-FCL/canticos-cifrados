@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 262
 titulo: Senhor, Estás Comigo
 versoes:
-  - chordpro: |-
-      Senhor, estás comigo em todo tempo,
-      Fazendo-me feliz no sofrimento,
-      O dá-me cada dia o Teu sustento
-      E graça p’ra cumprir Teu mandamento.
+  - tom: Bb
+    chordpro: |-
+      Se[Bb]nhor, estás comigo em todo tempo,
+      Fa[Bb]zendo-me feliz no sofri[F]mento,
+      O [F]dá-me cada dia o Teu sustento
+      E [Bb]graça p’ra cumprir Teu mandamento.
 
       {soc: Coro}
-      Sim, estás comigo em todo tempo,
-      Tu es o meu maná, meu alimento;
-      Jesus, estás comigo em todo tempo,
-      O dá-me Tua vida; Teu Sustento.
+      [Bb]Sim, estás comigo em todo [F]tempo,
+      Tu [F]es o meu maná, meu ali[Bb]mento;
+      Je[Bb]sus, estás comigo em todo [F]tempo,
+      O [F]dá-me Tua vida; Teu Sus[Bb]tento.
       {eoc}
 
-      Contigo, ó Senhor, vou caminhando,
-      O Evangelho santo proclamando:
-      A face do Senhor Jesus buscando,
-      E sempre do pecado me guardando.
+      Con[Bb]tigo, ó Senhor, vou caminhando,
+      O [Bb]Evangelho santo procla[F]mando:
+      A [F]face do Senhor Jesus buscando,
+      E [Bb]sempre do pecado me guardando.
 
       {soc: Coro}
-      Sim, estás comigo em todo tempo,
-      Tu es o meu maná, meu alimento;
-      Jesus, estás comigo em todo tempo,
-      O dá-me Tua vida; Teu Sustento.
+      [Bb]Sim, estás comigo em todo [F]tempo,
+      Tu [F]es o meu maná, meu ali[Bb]mento;
+      Je[Bb]sus, estás comigo em todo [F]tempo,
+      O [F]dá-me Tua vida; Teu Sus[Bb]tento.
       {eoc}
 
-      Por Deus estamos nós santificados
-      Em Ti, Jesus, que nos tens resgatado
-      Do mundo e de todo o vil pecado,
-      Também o nosso ser vivificado.
+      Por [Bb]Deus estamos nós santificados
+      Em [Bb]Ti, Jesus, que nos tens resga[F]tado
+      Do [F]mundo e de todo o vil pecado,
+      Tam[Bb]bém o nosso ser vivificado.
 
       {soc: Coro}
-      Sim, estás comigo em todo tempo,
-      Tu es o meu maná, meu alimento;
-      Jesus, estás comigo em todo tempo,
-      O dá-me Tua vida; Teu Sustento.
+      [Bb]Sim, estás comigo em todo [F]tempo,
+      Tu [F]es o meu maná, meu ali[Bb]mento;
+      Je[Bb]sus, estás comigo em todo [F]tempo,
+      O [F]dá-me Tua vida; Teu Sus[Bb]tento.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,25 +1,19 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 558
 titulo: Hino Vespertino
 versoes:
-  - chordpro: |-
-      Salvador, por ti guardados,
-      Desejamos descansar.
-      Os defeitos e os pecados
-      Tu nos podes perdoar.
-      Se de noite algum perigo
-      Contra nós puder surgir,
-      Teu amor nos dê abrigo
-      E nos deixe em paz dormir.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Salvador, por [Gm]ti guar[F4]da-[F]dos, Dese[Cm]jamos [F]descan[Bb]sar.
+      Os de[Bb]feitos e [Bb7]os pe[Eb]cados, Tu nos [Bb/F]podes [Eb/F]perdo[Bb]ar.
+      Se de [F7]noite algum pe[Bb]rigo, Contra [F7]nós puder sur[Bb]gir,
+      Teu amor [Bb7]nos dê [Eb]abrigo, E nos [Bb]deixe em [F]paz dor[Bb]mir.
 
-      Dos teus olhos trevas densas
-      Não nos podem ocultar;
-      Teu cuidado nos dispensas
-      Num constante vigiar.
-      Se esta noite adormecemos
-      Para o nosso fim mortal,
-      Com certeza acordaremos
-      Na mansão celestial.
+      Dos [Bb]teus olhos [Gm]trevas [F4]den-[F]sas, Não nos [Cm]podem [F]ocul[Bb]tar;
+      Teu cui[Bb]dado [Bb7]nos dis[Eb]pensas, Num cons[Bb/F]tante [Eb/F]vigi - [Bb]ar.
+      Se esta [F7]noite adorme[Bb]cemos, Para o [F7]nosso fim mor[Bb]tal,
+      Com cer[Bb7]teza a[Eb]cordaremos, Na man[Bb]são [F]celesti[Bb]al.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

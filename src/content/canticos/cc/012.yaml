@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 12
 titulo: Louvamos
@@ -6,29 +6,31 @@ pessoas:
   - Richard Holden (1828/1866)
   - John Francis Wade (1710-1786) - Adeste Fideles
 versoes:
-  - chordpro: |-
-      Louvamos, louvamos, Senhor e adoramos
-      A Ti, ó Deus Homem no céu assentado;
-      Que em tempo devido, na terra humilhado,
-      Por nossos pecados morreste na cruz,
-      Por nossos pecados morreste na cruz.
+  - tom: A
+    chordpro: |-
+      [A]Louvamos, lou[E/G#]vamos, Se[A]nhor, [E/G#]e [A]a[D/A]do[A]ra[E/G#]mos
+      A [F#m]Ti, [E]ó [B7]Deus-[E]Homem no [B7/4]céu [B7]assen[E4]ta[E]do;
+      Que em [A]tem[E7]po [A]de[E7]vi[A]do, na [E/G#]ter[A]ra [F#m]hu[B7]mi[E]lha[E/D]do,
+      Por [A/C#]nos - [E7/B]sos [A]pe[E/G#]ca[A]dos mor[A]res - [E/G#] - [A]te [E7]na [A]cruz, [E/G#]
+      Por [Bm]nos - [A] - [E/G#]sos [D/F#]pe - [E]ca - [E/D]dos [A/C#]mor[D]res - [A/E]te [E]na [A]cruz.
 
-      Louvamos, louvamos, Senhor e adoramos
-      A Ti, que justiça de Deus sustentaste;
-      A pena sofrendo por nós merecida,
-      A vida depondo pra assim nos remir,
-      A vida depondo pra assim nos remir
+      [A]Louvamos, lou[E/G#]vamos, Se[A]nhor, [E/G#]e [A]a[D/A]do[A]ra[E/G#]mos
+      A [F#m]Ti, que [E]a [B7]jus[E]tiça de [B7/4]Deus [B7]susten[E4]tas[E]te;
+      A [A]pe[E7]na [A]so[E7]fren[A]do [E/G#]por [A]nós [F#m]me[B7]re[E]ci[E/D]da,
+      A [A/C#]vi - [E7/B]da [A]de[E/G#]pon[A]do pra as[A]sim - [E/G#] - [A]nos [E7]re[A]mir, [E/G#]
+      A [Bm]vi - [A] - [E/G#]da [D/F#]de - [E]pon - [E/D]do [A/C#]pra as[D]sim [A/E]nos [E]re[A]mir.
 
-      Louvamos, louvamos, Senhor e adoramos
-      A glória divina por Ti revelada;
-      Que para nós brilha na luz espendente,
-      Fazendo-nos ver a real perfeição,
-      Fazendo-nos ver a real perfeição
+      [A]Louvamos, lou[E/G#]vamos, Se[A]nhor, [E/G#]e [A]a[D/A]do[A]ra[E/G#]mos
+      A [F#m]gló[E]ria [B7]di[E]vina por [B7/4]Ti [B7]reve[E4]la[E]da;
+      Que [A]pa[E7]ra [A]nós [E7]bri[A]lha [E/G#]na [A]luz [F#m]es[B7]plen[E]den[E/D]te,
+      Fa[A/C#]zen - [E7/B]do-[A]nos [E/G#]ver [A]a re[A]al - [E/G#] - [A]per[E7]fei[A]ção, [E/G#]
+      Fa[Bm]zen - [A] - [E/G#]do - [D/F#]nos [E]ver [E/D]a [A/C#]re - [D]al [A/E]per[E]fei[A]ção.
 
-      Em Ti concilia-se a santa justiça,
-      Que não pode a culpa deixar sem castigo,
-      Com a compaixão que por graça recebe
-      E exime de culpas o réu pecador,
-      E exime de culpas o réu pecador.
+      [A]Louvamos, lou[E/G#]vamos, Se[A]nhor, [E/G#]e [A]a[D/A]do[A]ra[E/G#]mos
+      Que [F#m]não [E]po[B7]de a [E]culpa dei[B7/4]xar [B7]sem cas[E4]ti[E]go,
+      Com [A]a [E7]com[A]pai[E7]xão [A]que [E/G#]por [A]gra[F#m]ça [B7]re[E]ce[E/D]be,
+      E e[A/C#]xi - [E7/B]me [A]de [E/G#]cul[A]pas o [A]ré - [E/G#] - [A]u [E7]pe[A]ca[E/G#]dor,
+      E e[Bm]xi - [A] - [E/G#]me [D/F#]de [E]cul - [E/D]pas [A/C#]o [D]réu [A/E]pe[E]ca[A]dor,
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

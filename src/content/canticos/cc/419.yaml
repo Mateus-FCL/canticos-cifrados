@@ -1,34 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 419
 titulo: Mãos ao Trabalho
 versoes:
-  - chordpro: |-
-      Mãos ao trabalho, crentes,
-      Vai já passando o alvor;
-      Vamos, enquanto temos
-      Nossa vida em flor!
-      Vamos, enquanto é dia,
-      Com força trabalhar;
-      Eia, que em vindo a noite,
-      Já não há lidar.
+  - tom: F
+    chordpro: |-
+      [F]Mãos ao trabalho, [Bb]cren-[F]tes, [Dm]Vai já passando o [C/E]al-[F]vor;
+      [F]Vamos, enquanto [Bb]te-[F]mos [Bb]nossa [C7]vida em [F]flor!
+      [Gm]Vamos, enquanto é [C7/4]di - [C7]a, [F]Com força traba-[G7]lhar; [C]
+      [F]Eia, que em vindo a [Bb]noi-[F]te, [Bb]já não [C7]há li[F]dar!
 
-      Mãos ao trabalho, crentes,
-      Já, ide, enquanto há luz;
-      Eia, que agora é tempo
-      De servir Jesus!
-      Ide o vigor da vida
-      Todos ao bem votar;
-      Eia, que em vindo a noite,
-      Já não há lidar!
+      [F]Mãos ao trabalho, [Bb]cren-[F]tes, [Dm]Já, ide, enquanto [C/E]há [F]luz;
+      [F]Eia, que agora é [Bb]tem-[F]po [Bb]de ser[C7]vir Je[F]sus!
+      [Gm]Ide o vigor da [C7/4]vi - [C7]da [F]todos ao bem [G7]vo-[C]tar:
+      [F]Eia, que em vindo a [Bb]noi-[F]te, [Bb]já não [C7]há li[F]dar!
 
-      Mãos ao trabalho, crentes,
-      Breve nos chega o fim;
-      Firmes, enquanto a morte
-      Não tocar clarim!
-      Vamos, irmãos, à obra,
-      Por Cristo trabalhar;
-      Eia, que em vindo a noite,
-      Vamos descansar.
+      [F]Mãos ao trabalho, [Bb]cren-[F]tes, [Dm]Breve nos chega [C/E]o [F]fim;
+      [F]Firmes, enquanto a [Bb]mor-[F]te [Bb]não to[C7]car cla[F]rim!
+      [Gm]Vamos, irmãos, à [C7/4]o - [C7]bra, [F]por Cristo tra[G7]ba-[C]lhar;
+      [F]Eia, que em vindo a [Bb]noi-[F]te, [Bb]já não [C7]há li[F]dar!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

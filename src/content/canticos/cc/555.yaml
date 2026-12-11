@@ -1,38 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 555
 titulo: Alerta, Jovens
 versoes:
-  - chordpro: |-
-      Vinde, ó mocidade,
-      Dedicar com todo o amor,
-      Sim, com ansiedade,
-      Vossa vida ao Salvador.
-      Ele vos convida
-      Para virdes trabalhar;
-      Nessa santa lida,
-      Vinde com prazer entrar.
+  - tom: G
+    chordpro: |-
+      [G]Vinde, ó moci[G/B]dade, dedi[D7/A]car com todo o a[D7]mor,
+      [Am]Sim, com ansie[D7]dade, vossa [G]vida ao [G°]Salva[G]dor.
+      [G]Ele vos con[G/B]vida para [D7/A]virdes traba[D7]lhar;
+      [A7]Nessa santa [D]lida vinde [A7]com prazer en[D]trar. [D7]
 
-      Trabalhar com todo o ardor,
-      Vinde vós, ó moços,
-      Por Jesus, Senhor! ( bis )
+      {soc: Coro}
+      [G]Traba[G/B]lhar com [C6]todo o ardor
+      [D7]Vinde vós, ó moços, por Je[G]sus, [C/G]Se - [G]nhor!
+      [G]Traba[G/B]lhar com [C6]todo o ar[C#°]dor
+      [G/D]Vinde [G/F]vós, ó [C/E]moços, [Cm/Eb]por Je[G/D]sus, [D]Se-[G]nhor!
+      {eoc}
 
-      Contemplai as almas
-      Longe do Senhor Jesus;
-      Como vivem calmas
-      Sem saber do amor da cruz!
-      Andam enganadas,
-      Sem pensar no triste fim;
-      Sem Jesus, coitadas,
-      É um triste estado, sim!
+      [G]Contemplai as [G/B]almas longe [D7/A]do Senhor Je[D7]sus;
+      [Am]Como vivem [D7]calmas sem sa[G]ber do a[G°]mor da [G]cruz!
+      [G]Andam enga[G/B]nadas, sem pen[D7/A]sar no triste [D7]fim;
+      [A7]Sem, Jesus, coi[D]tadas, é um [A7]triste estado, [D]sim! [D7]
 
-      Oh, levai a nova
-      Que Jesus lhes dá perdão!
-      Ide dar a prova
-      Desse amor da salvação!
-      Vede como as gentes,
-      Afastadas do bom Deus,
-      Todas descontentes,
-      Clamam pela luz dos céus.
+      [G]Oh! levai a [G/B]nova que Je[D7/A]sus lhes dá per[D7]dão!
+      [Am]Ide dar a [D7]prova desse a[G]mor da [G°]salva[G]ção!
+      [G]Vede como as [G/B]gentes, afas[D7/A]tadas do bom [D7]Deus,
+      [A7]Todas descon[D]tentes, clamam [A7]pela luz dos [D]céus. [D7]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

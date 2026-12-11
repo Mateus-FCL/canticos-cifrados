@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 22
 titulo: Ceia Do Senhor
 versoes:
-  - chordpro: |-
-      Em nossa alma nós tomamos.
-      O Teu corpo, ó Jesus!
-      Como oferta voluntária,
-      Que nos deste lá na cruz.
+  - tom: Ab
+    chordpro: |-
+      [Ab]Em nossa alma nós [Bbm]tomamos.
+      [Eb]O Teu corpo, ó Je[Ab]sus!
+      [Ab]Como oferta volun[Eb]tária,
+      [Bb]Que nos deste lá na [Eb]cruz.
 
       {soc: Coro}
       Como pão do céu desceste,
-      Vamos a Ti receber;
-      Pois unidos ao Teu corpo,
-      Nós queremos, sim, viver.
+      [Eb]Vamos a Ti rece[Ab]ber;
+      [Ab]Pois [Eb/G]unidos [Fm]ao [Ab/C]Teu cor[Db]po,
+      [Eb]Nós queremos, sim, vi[Ab]ver.
       {eoc}
 
-      Em figura, o Teu sangue
-      Nós bebemos, ó Senhor,
-      Pois só nEle há virtude
-      P'ra salvar o pecador.
+      [Ab]Em figura, o [Bbm]Teu sangue
+      [Eb]Nós bebemos, ó Se[Ab]nhor,
+      [Ab]Pois só nEle há vir[Eb]tude
+      [Bb]P'ra salvar o peca[Eb]dor.
 
       {soc: Coro}
       Como pão do céu desceste,
-      Vamos a Ti receber;
-      Pois unidos ao Teu corpo,
-      Nós queremos, sim, viver.
+      [Eb]Vamos a Ti rece[Ab]ber;
+      [Ab]Pois [Eb/G]unidos [Fm]ao [Ab/C]Teu cor[Db]po,
+      [Eb]Nós queremos, sim, vi[Ab]ver.
       {eoc}
 
-      Vem, concede à Tua Igreja
-      O perdão do Teu amor,
-      Para que nos dois emblemas,
-      Contemplemos-Te, Senhor.
+      [Ab]Vem, concede à Tua I[Bbm]greja
+      [Eb]O perdão do Teu a[Ab]mor,
+      [Ab]Para que nos dois em[Eb]blemas,
+      [Bb]Contemplemos-Te, Se[Eb]nhor.
 
       {soc: Coro}
       Como pão do céu desceste,
-      Vamos a Ti receber;
-      Pois unidos ao Teu corpo,
-      Nós queremos, sim, viver.
+      [Eb]Vamos a Ti rece[Ab]ber;
+      [Ab]Pois [Eb/G]unidos [Fm]ao [Ab/C]Teu cor[Db]po,
+      [Eb]Nós queremos, sim, vi[Ab]ver.
       {eoc}
 
-      Ó Senhor, por Teu Espírito
-      Em nós vem já residir,
-      Pra Teu corpo e Teu sangue
-      Nós podermos discernir.
+      Ó Senhor, por Teu [Bbm]Espírito
+      [Eb]Em nós vem já resi[Ab]dir,
+      [Ab]Pra Teu corpo e Teu [Eb]sangue
+      [Bb]Nós podermos discer[Eb]nir.
 
       {soc: Coro}
       Como pão do céu desceste,
-      Vamos a Ti receber;
-      Pois unidos ao Teu corpo,
-      Nós queremos, sim, viver.
+      [Eb]Vamos a Ti rece[Ab]ber;
+      [Ab]Pois [Eb/G]unidos [Fm]ao [Ab/C]Teu cor[Db]po,
+      [Eb]Nós queremos, sim, vi[Ab]ver.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

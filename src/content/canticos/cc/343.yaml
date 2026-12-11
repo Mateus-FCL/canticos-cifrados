@@ -1,5 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
-# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 343
 titulo: Sempre Firme
@@ -7,23 +6,29 @@ pessoas:
   - Ira David Sankey (1840-1908)
   - William Orcutt Cushing (1823-19025)
 versoes:
-  - chordpro: |-
-      Minha morada Jesus assegura, paz e conforto na luta feroz.
-      Dá me teu braço transporta-me à altura.
-      Onde escutar poderei Tua voz.
-      Vem dar-me paz ó meu Jesus, dá-me Teu braço ó Cristo,
-      Vou perecendo longe da cruz, e eu em clamar insisto!
-      Triste procuro refúgio ao Teu lado,
-      Volta-me a paz o descanso me vem.
-      Quando na terra me achar desprezado.
-      Glória terei noutra pátria de além.
-      Vem dar-me paz ó meu Jesus, dá-me Teu braço ó Cristo,
-      Vou perecendo longe da cruz, e eu em clamar insisto!
-      Quando da morte cercar-me a tristeza,
-      Finda a jornada do mundo cruel.
-      Certo terei nesse dia a certeza.
-      De ir me alegrar sob imenso docel.
-      Vem dar-me paz ó meu Jesus, dá-me Teu braço ó Cristo,
-      Vou perecendo longe da cruz, e eu em clamar insisto!
+  - tom: C
+    chordpro: |-
+      [C]Minha morada Je[A7]sus assegu[Dm]ra
+      [Dm/C]Paz e con[G/B]forto na [G7]luta fe[C]roz;
+      [G7]Dá-me teu [C]braço, [C/E]transpor[F]ta-me à al[C]tura
+      [F]Onde escu[C/G]tar pode[G7]rei tua [C]voz.
+
+      {soc: Coro}
+      [G7]Vem dar-me [C]paz, [G7]ó meu Je[C]sus,
+      [C/E]Dá-me teu [F]braço, ó [G4]Cris-[G]to!
+      [C]Vou pere[C/E]cendo [F]longe da [C/G]cruz,
+      [F/A]E eu em cha[C/G]mar in[G7]sis - [C]to!
+      {eoc}
+
+      [C]Triste, procuro re[A7]fúgio ao teu [Dm]lado,
+      [Dm/C]Volta-me a [G/B]paz, o des[G7]canso me [C]vem;
+      [G7]Quando na [C]ter - [C/E]ra me a[F]char despre[C]zado
+      [F]Glória te[C/G]rei noutra [G7]pátria de a[C]lém.
+
+      [C]Quando da morte cer[A7]car-me a tris[Dm]teza,
+      [Dm/C]Finda a jor[G/B]nada do [G7]mundo cru[C]el,
+      [G7]Certo, te[C]rei [C/E]nesse [F]dia a cer[C]teza
+      De [F]ir me ale[C/G]grar sob i[G7]menso do[C]cel.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

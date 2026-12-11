@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 581
 titulo: A Única Esperança
@@ -6,24 +6,41 @@ pessoas:
   - Bill H.Ichter (1925- ?)
   - Mario B.França (1909- ? )
 versoes:
-  - chordpro: |-
-      Do Amapá ao Rio Grande, do Recife a Cuiabá
-      Grita a angústia que se expande, a verdade onde estará?
-      Em São Paulo no Acre ou Minas, em Brasília ou Salvador,
-      Proclamemos as divinas Boas Novas do Senhor!
+  - tom: Bb
+    chordpro: |-
+      [Bb]Do Amapá ao [Eb]Ri - [F7]o [Bb]Gran[Bb/D]de,
+      Do Re[Eb]cife a [Eb/F]Cuia[Bb]bá,
+      Grita a an[Bb]gústia [Eb]que se ex[F7]pan[Bb]de: [Bb/D]
+      A ver[C7]dade onde es[F]ta[F7]rá?
+      Em São [Bb]Paulo, no [Eb]Acre ou [Bb]Minas,
+      Em Bra[Bb/D]sília ou [Eb]Sal - [G7]va - [Cm]dor, [Bb/D]
+      Procla[Eb]memos [E°]as di[Bb/F]vi[G7]nas
+      Boas [Cm]Novas [F7]do Se[Bb]nhor!
 
-      {c: Coro}
-      Cristo é a única esperança, neste mundo tão hostil,;
-      Para a santa liderança, do Evangelho no Brasil!
+      {soc: Coro}
+      [Bb]Cristo é a [Eb/F]única Espe[Bb]rança,
+      Neste [Bb/D]mundo [Eb]tão [G7]hos - [Cm]til, [Bb/D]
+      Para a [Eb]santa [E°]lide[Bb/F]ran[G7]ça,
+      Do E[Cm]vange[F7]lho no Bra[Bb]sil!
+      {eoc}
 
-      Nossa pátria amada e imensa, nosso povo humilde e bom
-      Tem por meta a recompensa do celeste e eterno Dom;
-      Do oriente ao ocidente e do norte ao sul feliz,
-      Cada qual se torne um crente, para bênçâo do país!
+      Nossa [Bb]Pátria a[Eb]mada [F7]e i[Bb]men[Bb/D]sa,
+      Nosso [Eb]povo hu[Eb/F]milde e [Bb]bom,
+      Tem por [Bb]meta a [Eb]re - [F7]com-[Bb]pen[Bb/D]sa
+      Do ce[C7]leste e eterno [F]dom; [F7]
+      Do Ori[Bb]ente ao [Eb]Oci[Bb]dente
+      E do [Bb/D]Norte ao [Eb]Sul, [G7]fe - [Cm]liz, [Bb/D]
+      Cada [Eb]qual se [E°]torne um [Bb/F]cren[G7]te,
+      Para [Cm]bênção [F7]do pa[Bb]ís.
 
-      Na campanha brasileira para evangelização
-      Seja a fé nosa bandeira, nossa espada a Salvação;
-      E por lema da porfia que garante o céu além:
-      "Trabalhar enquanto é dia, pois a noite perto vem!"
+      Na cam[Bb]panha [Eb]bra - [F7]si- [Bb]-lei[Bb/D]ra
+      Para e[Eb]vange[Eb/F]liza[Bb]ção
+      Seja a [Bb]fé nos[Eb]sa [F7]ban-[Bb]dei[Bb/D]ra,
+      Nossa es[C7]pada, a Salva[F]ção; [F7]
+      E por [Bb]lema [Eb]da por[Bb]fia
+      Que ga[Bb/D]rante o [Eb]céu, [G7]a - [Cm]lém: [Bb/D]
+      “Traba[Eb]lhar en[E°]quanto é [Bb/F]di[G7]a,
+      Pois a [Cm]noite [F7]perto [Bb]vem!”
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

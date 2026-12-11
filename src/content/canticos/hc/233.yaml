@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 233
 titulo: A Ceia Do Senhor
 versoes:
-  - chordpro: |-
-      Ó Jesus Cristo, aqui estamos
-      Unidos todos em um lugar,
-      Pra Tua morte nós relembrarmos,
-      Que Tu quiseste por nós provar.
+  - tom: A
+    chordpro: |-
+      Ó [E]Jesus [A]Cristo, a[E]qui [F#m]estamos
+      U[D]nidos [E]todos em um lu[A]gar,
+      Pra Tua [A]morte nós relem[D]brarmos,
+      Que Tu qui[A]seste por [E]nós pro[A]var.
 
-      Alegra-nos, é Jesus amado,
-      Enchendo-nos do Consolador;
-      Ó grande graça Tu nos tens dado,
-      Pois somos salvos p'lo Teu amor.
+      A[E]legra-[A]nos, é Je[E]sus a[F#m]mado,
+      En[D]chendo-[E]nos do Consolador;
+      Ó grande [A]graça Tu nos tens [D]dado,
+      Pois somos [A]salvos p'lo [E]Teu a[A]mor.
 
-      Que nós sejamos abençoados;
-      Também o pão e o vinho aqui,
-      P'lo Teu poder sejam consagrados
-      P'ra nos alimentarmos de Ti.
+      Que [E]nós se[A]jamos a[E]ben[F#m]çoados;
+      Tam[D]bém o [E]pão e o vinho a[A]qui,
+      P'lo Teu po[A]der sejam consa[D]grados
+      P'ra nos a[A]limentar[E]mos de [A]Ti.
 
-      E quando todos nos reunirmos,
-      Um dia, lá no Teu lar, nos céus,
-      Nós aleluias, sim, cantaremos,
-      Eterno hino ao nosso Deus.
+      E [E]quando [A]todos nos [E]reu[F#m]nirmos,
+      Um [D]dia, [E]lá no Teu lar, nos céus,
+      Nós ale[A]luias, sim, canta[D]remos,
+      Eterno [A]hino ao [E]nosso [A]Deus.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,27 +1,30 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 309
 titulo: Consagrando-nos
 versoes:
-  - chordpro: |-
-      Consagrando-nos a ti,
-      Implorando tua proteção;
-      Oh, presente sê aqui,
-      Concedendo tua direção!
+  - tom: G
+    chordpro: |-
+      [G]Consagrando-[C]nos a [G]ti,
+      Implo[C]ramos [G]tua prote[D]ção;
+      Oh! pre[G]sente [C]sê a[G]qui, Conce[C]dendo [G]tua [D]dire[G]ção.
 
-      Cada vez mais e mais
-      Mostra-nos o teu favor;
-      Une-nos em ti, Senhor,
-      Pelos laços do divino amor.
+      {soc: Coro}
+      [G]Cada vez [C/D]mais e [G]mais,
+      Mostra-[C]nos o teu fa[D]vor;
+      Une-[G]nos em [C]ti, Se[G]nhor,
+      Pelos [C]laços [G]do di[D]vino a[G]mor.
+      {eoc}
 
-      Através da provação
-      Guia sempre, sempre com amor;
-      Guarda-nos o coração,
-      Revestindo-o sempre de fervor.
+      [G]Através da [C]prova[G]ção,
+      Guia [C]sempre, [G]sempre com a[D]mor;
+      Guarda-[G]nos o [C]cora[G]ção,
+      Reves[C]tindo-o [G]sempre [D]de fer[G]vor.
 
-      Habilita-nos, Senhor,
-      Outorgando sempre mais poder;
-      Ao teu povo, bom Pastor,
-      Imploramos bênçãos conceder.
+      [G]Habilita-[C]nos, Se[G]nhor,
+      Outor[C]gando [G]sempre mais po[D]der;
+      Ao teu [G]povo, [C]bom Pas[G]tor,
+      Implo[C]ramos [G]bênçãos [D]conce[G]der.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

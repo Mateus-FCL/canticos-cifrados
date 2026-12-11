@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 112
 titulo: Vencendo Vem Jesus
@@ -6,37 +6,46 @@ pessoas:
   - John William Steffe
   - Julia Ward Howe (1819-1910)
 versoes:
-  - chordpro: |-
-      Já refulge a glória eterna de Jesus o Rei dos reis,
-      Breve os reinos deste mundo seguirão às Suas leis.
-      Os sinais da Sua vinda mais se mostram cada vez,
-      Vencendo vem Jesus!
+  - tom: A
+    chordpro: |-
+      [A]Já refulge a [E7]glória e[A]terna,
+      De Jesus, o Rei dos [A5+]reis;
+      Breve os [D]reinos deste mundo,
+      Segui[A]rão as suas [E7]leis!
+      Os si[A]nais da [E7]sua [A]vinda,
+      Mais se [C#7]mostram cada [F#m]vez.
+      [Bm]Ven[C#m]cen - do [D]vem [E7]Je - [A]sus!
 
-      Glória glória aleluia, glória glória aleluia,
-      Glória, glória aleluia, vencendo vem Jesus!
+      {soc: Coro}
+      [D/E] [A]Glória, glória! [D/E]A[A]lelu - [A5+]ia!
+      [D]Glória, glória! Ale[A]luia!
+      [D/E] [A]Glória, glória! [D/E]A[A]le-[C#7]lu - [F#m]ia!
+      Ven[Bm]cendo [D/E]vem [E7]Je[A]sus!
+      {eoc}
 
-      O clarim que chama os crentes à batalha já soou,
-      Cristo a frente do Seu povo multidões já conquistou.
-      O inimigo em retirada seu furor patenteou,
-      Vencendo vem Jesus!
+      O cla[A]rim que [E7]chama os [A]crentes,
+      À batalha já so[A5+]ou;
+      Cristo, à [D]frente do povo,
+      Multi[A]dões já conquis[E7]tou.
+      O ini[A]migo, em [E7]reti[A]rada,
+      Seu fu[C#7]ror paten[F#m]teou.
+      [Bm]Ven[C#m]cen - do [D]vem [E7]Je - [A]sus!
 
-      Glória glória aleluia, glória glória aleluia,
-      Glória, glória aleluia, vencendo vem Jesus!
+      [A]Eis que em glória [E7]refulgen[A]te,
+      Sobre as nuvens desce[A5+]rá,
+      E as na[D]ções e os reis da terra,
+      Com po[A]der governa[E7]rá.
+      Sim, em [A]paz e [E7]santi[A]dade,
+      Toda a [C#7]terra rege[F#m]rá.
+      [Bm]Ven[C#m]cen - do [D]vem [E7]Je - [A]sus!
 
-      Eis que em glória refulgente, sobre as nuvens descerá,
-      E as nações e os reis da terra com poder governará.
-      Sim em paz e santidade toda a terra regerá,
-      Vencendo vem Jesus!
-
-      Glória glória aleluia, glória glória aleluia,
-      Glória, glória aleluia, vencendo vem Jesus!
-
-      E por fim entronizado as nações há de julgar,
-      Todos grandes e pequenos o juiz hão de encarar.
-      E os remidos triunfantes em fulgor hão de cantar:
-      Vencido tem Jesus
-
-      Glória glória aleluia, glória glória aleluia,
-      Glória, glória aleluia, vencido tem Jesus!
+      [A]E por fim, en[E7]troni[A]zado,
+      As nações há de jul[A5+]gar;
+      Todos, [D]grandes e pequenos,
+      O Ju[A]iz hão de enca[E7]rar;
+      E os re[A]midos, [E7]triun[A]fantes,
+      Em ful[C#7]gor hão de can[F#m]tar,
+      [Bm]Ven[C#m]cen - do [D]vem [E7]Je - [A]sus!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,24 +1,26 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
+# Revisar: só 2 de 4 partes têm cifra
 hinario: hc
 numero: 3
 titulo: Plena Paz
 versoes:
-  - chordpro: |-
-      Plena paz e santo gozo,
-      Tenho em ti, ó meu Jesus!
-      Pois eu cri em Tua morte sobre a cruz;
-      No Senhor só confiando
-      Neste mundo viverei,
-      Entoando aleluias ao meu Rei!
+  - tom: G
+    chordpro: |-
+      [G]Plena paz e [C]santo [G]gozo,
+      Tenho em [D]ti, ó meu Je[G]sus!
+      [G]Pois eu cri em Tua [C]morte sobre a [G]cruz;
+      [G]No Senhor só [C]confi[G]ando
+      Neste [D]mundo vive[G]rei,
+      En[D]toando aleluias ao meu [G]Rei!
 
       {soc: Coro}
-      Oh! glória ao meu Jesus!
-      Pois é digno de louvor;
-      É meu Rei, meu bom Pastor,
-      E meu Senhor.
-      Como os anjos, que O louvam,
-      Eu também O louvarei,
-      Entoando aleluias ao meu Rei!
+      [G]Oh! glória ao [C]meu Je[G]sus!
+      Pois é [D]digno de lou[G]vor;
+      É meu [C]Rei, meu bom Pas[G]tor,
+      E meu Se[D]nhor.
+      Como os [G]anjos, [C]que O [G]louvam,
+      Eu tam[D]bém O louva[G]rei,
+      En[D]toando aleluias ao meu [G]Rei!
       {eoc}
 
       O amor de Jesus Cristo
@@ -29,13 +31,13 @@ versoes:
       Entoando aleluias ao meu Rei!
 
       {soc: Coro}
-      Oh! glória ao meu Jesus!
-      Pois é digno de louvor;
-      É meu Rei, meu bom Pastor,
-      E meu Senhor.
-      Como os anjos, que O louvam,
-      Eu também O louvarei,
-      Entoando aleluias ao meu Rei!
+      [G]Oh! glória ao [C]meu Je[G]sus!
+      Pois é [D]digno de lou[G]vor;
+      É meu [C]Rei, meu bom Pas[G]tor,
+      E meu Se[D]nhor.
+      Como os [G]anjos, [C]que O [G]louvam,
+      Eu tam[D]bém O louva[G]rei,
+      En[D]toando aleluias ao meu [G]Rei!
       {eoc}
 
       Este mundo não deseja
@@ -46,30 +48,14 @@ versoes:
       Entoando aleluias ao meu Rei!
 
       {soc: Coro}
-      Oh! glória ao meu Jesus!
-      Pois é digno de louvor;
-      É meu Rei, meu bom Pastor,
-      E meu Senhor.
-      Como os anjos, que O louvam,
-      Eu também O louvarei,
-      Entoando aleluias ao meu Rei!
-      {eoc}
-
-      Quando o povo israelita
-      Com Jesus se concertar,
-      Dando glória ao Seu nome, sem cessar.
-      Nesse tempo, céu e terra
-      Hão de ser a mesma grei,
-      Entoando aleluias ao meu Rei!
-
-      {soc: Coro}
-      Oh! glória ao meu Jesus!
-      Pois é digno de louvor;
-      É meu Rei, meu bom Pastor,
-      E meu Senhor.
-      Como os anjos, que O louvam,
-      Eu também O louvarei,
-      Entoando aleluias ao meu Rei!
+      [G]Oh! glória ao [C]meu Je[G]sus!
+      Pois é [D]digno de lou[G]vor;
+      É meu [C]Rei, meu bom Pas[G]tor,
+      E meu Se[D]nhor.
+      Como os [G]anjos, [C]que O [G]louvam,
+      Eu tam[D]bém O louva[G]rei,
+      En[D]toando aleluias ao meu [G]Rei!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

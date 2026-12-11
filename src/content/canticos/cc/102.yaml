@@ -1,28 +1,32 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 102
 titulo: Cristo Volta
 versoes:
-  - chordpro: |-
-      Cristo volta brevemente, para aqui no mundo ter,
-      em lugar de sofrimento, majestade com poder.
-      Ele volta, e em sua glória brilha a refulgente luz
-      desse dia tão querido dos remidos de Jesus.
+  - tom: C
+    chordpro: |-
+      [C]Cristo volta [G]breve[C]mente, Para aqui no mundo ter,
+      [C7]Em [F]lugar de sofrimento,
+      Majes[C]tade [Am]com po[G]der.
+      Ele [C]volta, e em [G]sua [C]glória, Brilha a reful[F]gente [C]luz
+      [C7]Desse [F]dia tão que[C]rido, [Am]Dos re[Dm]midos [F]de Je[C]sus.
 
-      Cristo volta! Cristo volta! Para o povo seu buscar;
-      Cristo volta triunfante, para com poder reinar.
-      Cristo volta! Cristo volta! Nosso amado Salvador.
-      Oh! que regozijo ao vê-lo sobre todos ser Senhor!
+      {soc: Coro}
+      Cristo [C]volta! Cristo [C/E]volta! Para o [F]povo seu bus[C]car;
+      Cristo [C]volta triun[C/E]fante, Para [F]com poder rei[C]nar.
+      Cristo [C]volta! Cristo volta! Nosso a[F]mado Salva[C]dor!
+      [C7]Oh, que [F]regozijo ao [C]vê-lo [Am]Sobre [Dm]todos [F]ser Se[C]nhor!
+      {eoc}
 
-      Cristo volta! Nem mais penas,
-      nem mais pranto, nem mais dor,
-      nem mais sombra de pecado, nem mais falta de vigor.
-      Ele volta para, à glória, sua igreja conduzir,
-      para tê-la então consigo no celestial porvir.
+      [C]Cristo volta! [G]Nem mais [C]penas, Nem mais pranto, nem mais dor,
+      [C7]Nem mais [F]sombra de pecado, Nem mais [C]falta [Am]de vi[G]gor.
+      Ele [C]volta [G]para à [C]glória, Sua igreja [F]condu[C]zir,
+      [C7]Para [F]tê-la, então, con[C]sigo, [Am]No ce[Dm]lestial [F]por[C]vir.
 
-      Cristo volta! Não sabemos em que dia tem de ser,
-      mas estamos confiados, que seu rosto iremos ver.
-      A palavra santa o afirma, e não poderá falhar,
-      e por isso esperaremos ver Jesus aqui voltar.
+      Cristo [C]volta! [G]Não sa[C]bemos, Em que dia tem ser,
+      [C7]Mas es[F]tamos confiados, Que seu [C]rosto i[Am]remos [G]ver.
+      A pa[C]lavra [G]santa o a[C]firma, E não pode[F]rá fa[C]lhar,
+      [C7]E por [F]isso espera[C]remos, [Am]Ver Je[Dm]sus [F]aqui vol[C]tar.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

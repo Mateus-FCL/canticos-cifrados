@@ -1,43 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 442
 titulo: O Missionário
 versoes:
-  - chordpro: |-
-      Desde um a outro pólo,
-      Da China ao Panamá,
-      E do africano solo
-      Até ao Canadá,
-      Por mui longínquas terras,
-      Nós vamos sem pavor,
-      Por vales e por serras,
-      Pregando o Salvador.
+  - tom: F
+    chordpro: |-
+      [F]Desde um a [C7]outro [F]polo, da [Am7]China ao [Bb]Pana[C4]má, [C]
+      E [F]do a[C7]fri[F]cano [Am7]so - [Dm7]lo [G7]a-[C]té ao Ca[C/Bb]nadá,
+      Por [F/A]mui longínquas [Bb]ter-[C]ras, [C/Bb]nós [F/A]vamos [Bb]sem pa[C4]vor. [C]
+      Por [F]vales [Am7]e por [Dm7]serras, pre[Bb]gando o [C4]Sal-[C]va-[F4]dor. [F]
 
-      De Deus as maravilhas,
-      Que vemos ao passar
-      Por terras e por ilhas,
-      E pelo argênteo mar,
-      São tantas, são imensas!
-      Mas, cegos, os pagãos,
-      Professam falsas crenças,
-      Adoram Deuses vãos.
+      De [F]Deus as [C7]mara[F]vilhas, que [Am7]vemos [Bb]ao pas[C4]sar [C]
+      Por [F]terras [C7]e por [F]i - [Am7]lhas, [Dm7]e pelo ar[G7]gên[C]teo [C/Bb]mar,
+      São [F/A]tantas; são i[Bb]men-[C]sas! [C/Bb]Mas, [F/A]cegos, [Bb]os pa[C4]gãos, [C]
+      Pro[F]fessam [Am7]falsas [Dm7]crenças, a[Bb]doram [C4]deu-[C]ses [F4]vãos. [F]
 
-      Mas nós, que conhecemos
-      A forte luz da fé,
-      Nas trevas deixaremos
-      Aquele que não crê?
-      Sem mais demora vamos
-      Falar-lhe do perdão
-      Que por Jesus gozamos:
-      A eterna salvação.
+      Mas [F]nós, que [C7]conhe[F]cemos a [Am7]forte [Bb]luz da [C4]fé, [C]
+      Nas [F]trevas [C7]deixa[F]re - [Am7]mos [Dm7]aquele [G7]que [C]não [C/Bb]crê?
+      Sem [F/A]mais demora [Bb]va-[C]mos [C/Bb]fa [F/A]- lar-lhe [Bb]do per[C4]dão [C]
+      Que [F]por Je[Am7]sus go[Dm7]zamos: a e[Bb]terna [C4]sal-[C]va-[F4]ção. [F]
 
-      Seu nome proclamando
-      A toda geração,
-      Iremos exaltando
-      De Cristo a salvação;
-      Que a alma decidida
-      Ao lado de Jesus
-      Terá a eterna vida
-      Que promanou da cruz.
+      [F]Seu nome [C7]procla[F]mando a [Am7]toda [Bb]gera[C4]ção, [C]
+      I[F]remos [C7]exal[F]tan - [Am7]do de [Dm7]Cristo a [G7]salva[C]ção; [C/Bb]
+      Que a [F/A]alma deci[Bb]di - [C]da [C/Bb]ao [F/A]lado [Bb]de Je[C4]sus [C]
+      Te[F]rá a e[Am7]terna [Dm7]vida, que pro[Bb]ma[C4]nou [C]da [F4]cruz. [F]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

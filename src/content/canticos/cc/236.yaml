@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 236
 titulo: Atribulado Coração
@@ -6,22 +6,29 @@ pessoas:
   - William James Kirkpatrick (1838-1921)
   - W.H.Belamy
 versoes:
-  - chordpro: |-
-      Atribulado coração, em Cristo alívio encontrarás,
-      Consolo paz e Seu perdão, sim dEle tu receberás.
+  - tom: C
+    chordpro: |-
+      [C]Atribulado [G7]cora[C]ção, [Am7]Em [Dm7]Cristo a[G7]lívio encontra[C]rás;
+      Con[C]solo, [C/E]paz e seu per[F]dão, [F#°]
+      Sim, [C/G]dele [G7]tu recebe[C]rás.
 
-      {c: Coro}
-      Oh vem sem demora ao Salvador,
-      Porque vacilar e ter temor?
-      Oh vem vem já, descanço te dará!
+      {soc: Coro}
+      Oh! [C]vem [C/E] [E°]sem de[Dm7]mora ao Salvador!
+      [Dm/C]Por [G/B]que [G/F] vaci[C/E]lar e ter te[F/G]mor? [G]
+      Oh! [C]vem! [C5+] Vem [F]já! [F#°] Des[C/G]canso [G7]te da[C]rá! [F] [C]
+      {eoc}
 
-      Dilacerado pela dor, das tuas culpas do pecar,
-      Vem sem demora ao Salvador, e vida nova hás de gozar.
+      Di[C]lace[G7]rado pela [C]dor, [Am7]Das [Dm7]tuas [G7]culpas, do pe[C]car,
+      Vem [C]sem de[C/E]mora ao Salva[F]dor, [F#°]
+      E [C/G]vida [G7]nova hás de go[C]zar.
 
-      Se para vir ao Salvador, tu tens fraquezas a vencer,
-      Oh vem pois Ele em seu amor, e em graça te dará poder.
+      Se, [C]para [G7]vir ao Salva[C]dor, [Am7]Tu [Dm7]tens fra[G7]quezas a ven[C]cer,
+      Oh! [C]vem, pois [C/E]ele em seu a[F]mor, [F#°]
+      Em [C/G]graça [G7]te dará po[C]der!
 
-      A Cristo sem demora vem, pois Ele almeja te valer,
-      E sempre quer buscar teu bem, confia nEle em teu viver.
+      A [C]Cristo, [G7]sem demora, [C]vem, [Am7]Pois [Dm7]ele al[G7]meja te va[C]ler;
+      E [C]sempre [C/E]quer buscar teu [F]bem; [F#°]
+      Con[C/G]fia [G7]nele em teu vi[C]ver!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

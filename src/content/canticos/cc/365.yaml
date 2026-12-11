@@ -1,27 +1,21 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 365
 titulo: Fé Persistente
 versoes:
-  - chordpro: |-
-      Almejo a fé que forte é
-      Diante do terror,
-      Que, calma, não recuará
-      Do mundo aterrador.
+  - tom: G
+    chordpro: |-
+      [G]Almejo a fé [D7]que [Em]for - [C]te [G]é Diante [Em]do ter[D]ror,
+      [D7]Que, [G]calma, [Em]não [D]re - [G]cua[C]rá [D]Do [G]mundo [D]ater - [D7]ra - [G]dor.
 
-      A fé que não me faz queixar
-      Na dor da correção;
-      Mas, quando o fogo mais arder,
-      Mais firma o coração.
+      [G]A fé que não [D7]me [Em]faz [C]quei - [G]xar Na dor da [Em]corre[D]ção,
+      [D7]Mas [G]quan[Em]to o [D]fo[G]go [C]mais ar[D]der, [G]Mais firma o [D]co[D7]ra[G]ção
 
-      A fé que sempre brilha mais
-      No negro furacão;
-      Que no perigo sente paz,
-      Audaz na escuridão.
+      [G]A fé que sem[D7]pre [Em]bri - [C]lha [G]mais No negro [Em]fura[D]cão,
+      [D7]Que [G]no [Em]peri-[D]go [G]sente [C]paz, [D]Au - [G]daz na [D]escu - [D7]ri - [G]dão.
 
-      Ó Deus, me dá tamanha fé,
-      Que, venha o que vier
-      Aqui na lide provarei
-      Celestial prazer.
+      [G]Ó Deus, me dá [D7]ta - [Em]ma - [C]nha [G]fé, Que venha o [Em]que vi[D]er!
+      [D7]En - [G]tão na [Em]li - [D]de pro[G]varei [C]Ce - [D]lestial [G]pra - [D]zer. [D7] [G]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

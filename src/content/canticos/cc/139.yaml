@@ -1,35 +1,25 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 139
 titulo: Dia do Senhor
 versoes:
-  - chordpro: |-
-      A semana já passou,
-      O Senhor guiou-nos bem;
-      O seu povo se lembrou
-      Que, reunido, bênçãos tem.
-      É dos sete o dia melhor,
-      De descanso e de louvor.
+  - tom: A
+    chordpro: |-
+      [A]A semana [D]já pas[A]sou, [F#m]O Se[A/E]nhor gui[E7]ou-nos [A]bem;
+      O seu [E]povo [E/D]se lem[A/C#]brou, [C°]Que reu[E7/B]nido, [E7]bênçãos [A]tem.
+      [A]É dos sete o [D]dia mel[A]hor, [F#m]De des[A/E]canso e [E7]de lou[A]vor.
 
-      Vimos Te pedir perdão,
-      Ó amado Redentor;
-      Mostra tua compaixão,
-      Nossas culpas tira e a dor!
-      Dá-nos, hoje, a tua paz,
-      Bênção que nos satisfaz!
+      [A]Desejamos [D]te lou[A]var, [F#m]Tua [A/E]graça a[E7]qui sen[A]tir;
+      Neste [E]culto [E/D]refor[A/C#]çar, [C°]Espe[E7/B]ranças [E7]do por[A]vir;
+      [A]Paz e glória, [D]lá dos [A]céus, [F#m]Mani[A/E]festa [E7]já ó [A]Deus!
 
-      Desejamos Te louvar,
-      Tua graça aqui sentir;
-      Neste culto reforçar
-      Esperanças do porvir;
-      Paz e glória, lá dos céus,
-      Manifesta já, ó Deus!
+      [A]Vimos te pe[D]dir per[A]dão, [F#m]O a[A/E]mado [E7]reden[A]tor;
+      Mostra [E]tua [E/D]compai[A/C#]xão, [C°]Nossas [E7/B]culpas [E7]tira a [A]dor!
+      [A]Dá-nos hoje a [D]tua [A]paz, [F#m]Bênção [A/E]que nos [E7]satis[A]faz!
 
-      O evangelho tem poder
-      Para o crente consolar,
-      Para o vício seu vencer,
-      Todo o mal abandonar.
-      Que hoje dê a pregação
-      Gozo e paz ao coração.
+      [A]O evangelho [D]tem po[A]der, [F#m]Para o [A/E]crente [E7]conso[A]lar,
+      Para o [E]vício [E/D]seu ven[A/C#]cer, [C°]Todo o [E7/B]mal [E7]abando[A]nar.
+      [A]Que hoje dê a [D]prega[A]ção, [F#m]Gozo e [A/E]paz ao [E7]cora[A]ção.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

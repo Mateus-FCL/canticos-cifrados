@@ -1,35 +1,33 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 313
 titulo: Proteção
 versoes:
-  - chordpro: |-
-      Ao crente é dada proteção
-      De Deus, seu Benfeitor;
-      Conforto dá ao coração
-      Do triste pecador.
-      Também amparo sempre dá
-      A quem com fé pedir;
-      Seu braço forte estenderá
-      A quem o mal ferir.
+  - tom: F
+    chordpro: |-
+      [F]Ao crente é [Dm]dada pro[C4]te[C]ção, De [Gm]Deus, seu [C]Benfei[F]tor;
+      Con[F]forto [Dm]dá ao [C4]cora[C]ção, Do [Gm]triste [C]peca[F]dor.
+      Tam[C4]bém amparo [C]sempre [F4]dá, A [F]quem com [C]fé pe[G7]dir; [C] [C7]
+      Seu [F]braço [F/A]forte esten[Bb]derá, A [F/C]quem o [C]mal fe[F]rir.
 
-      Oh, que grandioso amor
-      Tem o bom Redentor!
-      Concede-nos sem cessar
-      Tão ricos dons gozar.
+      {soc: Coro}
+      [F]Oh! [D7]que gran[Gm]dioso amor,
+      [Bbm]Tem [C7]o bom [Bb/F]Reden[F]tor! [F/Eb]
+      [Bb/D]Con - [B°]cede-nos [F/C]sem cessar,
+      Tão [C4]ricos [C]dons go[F4]zar. [F]
+      {eoc}
 
-      Jesus, sim, recompensará
-      A todo vencedor;
-      Mas ante os anjos negará
-      O indigno traidor.
-      Avante, então, ó campeões,
-      Na luta, pois, entrai;
-      Mantendo firmes convicções,
-      Por Cristo trabalhai!
+      [F]Jesus, sim, [Dm]recompen[C4]sa[C]rá, A [Gm]todo [C]vence[F]dor;
+      Mas [F]ante os [Dm]anjos ne[C4]ga[C]rá, O in[Gm]digno [C]trai[F]dor.
+      A[C4]vante então, ó [C]cam[F4]peões, Na [F]luta, [C]pois, en[G7]trai; [C] [C7]
+      Man[F]tendo [F/A]firmes con[Bb]vicções, Por [F/C]Cristo [C]traba[F]lhai!
 
-      Ele nos guadará,
-      Sempre nos guiará,
-      E vida celestial
-      Teremos afinal.
+      {soc: Coro}
+      [F]E - [D7]le nos [Gm]guardará,
+      [Bbm]Sem-[C7]pre nos [Bb/F]gui[F]a-rá, [F/Eb]
+      [Bb/D]E [B°] vida ce[F/C]lestial,
+      Te[C4]remos a[C]fi[F4]nal. [F]
+      {eoc}
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

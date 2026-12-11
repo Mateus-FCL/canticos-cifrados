@@ -1,37 +1,39 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 296
 titulo: Consagração
 versoes:
-  - chordpro: |-
-      A ti seja consagrada
-      Minha vida, ó meu Senhor;
-      Meus momentos e meus dias
-      Sejam só em teu louvor.
+  - tom: G
+    chordpro: |-
+      [G]A Ti [D7]seja [Am]con-[D7]sa[G]grada,
+      [G/B]Minha [Am]vida, ó [D7/4]meu Se[D7]nhor;
+      [G]Meus mo[D7/A]mentos [D7]e meus [G]dias,
+      [G#°]Sejam [Am]só em [G/D]teu [D7]lou-[G]vor.
 
-      Sempre minhas mãos se movam
-      Com presteza e com amor,
-      E meus pés velozes corram
-      Ao serviço do Senhor.
+      [G]Sempre [D7]minhas [Am]mãos se [D7]mo[G]vam,
+      [G/B]Com pres[Am]teza e [D7/4]com a[D7]mor,
+      [G]E meus [D7/A]pés ve[D7]lozes [G]corram,
+      [G#°]Ao [Am]ser - viço [G/D]do [D7]Se-[G]nhor.
 
-      Minha voz pra sempre toma,
-      Para o teu louvor cantar;
-      Toma os lábios meus, fazendo-os
-      A mensagem proclamar.
+      [G]Minha [D7]voz pra [Am]sempre [D7]to[G]ma,
+      [G/B]Para o [Am]teu lou[D7/4]vor can[D7]tar;
+      [G]Toma os [D7/A]lábios [D7]meus, fa[G]zendo-os,
+      [G#°]A [Am]men-sagem [G/D]pro-[D7]cla-[G]mar.
 
-      Minha prata e ouro toma;
-      Nada quero te esconder;
-      Minha inteligência guia
-      Só e só por teu saber.
+      [G]Minha [D7]prata e [Am]ou - [D7]ro [G]toma,
+      [G/B]Nada [Am]quero Te es[D7/4]con[D7]der;
+      [G]Minha in[D7/A]teli[D7]gência [G]guia,
+      [G#°]Só [Am]e só por [G/D]teu [D7]sa - [G]ber.
 
-      A vontade minha toma,
-      Sujeitando-a a ti, Senhor,
-      Do meu coração fazendo
-      O teu trono, ó Salvador.
+      [G]A von[D7]tade [Am]mi - [D7]nha [G]toma,
+      [G/B]Sujei[Am]tando-a a [D7/4]Ti, Se[D7]nhor,
+      [G]Do meu [D7/A]cora[D7]ção fa[G]zendo,
+      [G#°]O [Am]teu trono, [G/D]ó [D7]Sal-va-[G]dor.
 
-      Meu amor e meu desejo
-      Sejam só teu nome honrar;
-      Faze que meu corpo inteiro
-      Eu te possa consagrar.
+      [G]Meu a[D7]mor e [Am]meu [D7]de - [G]sejo,
+      [G/B]Sejam [Am]só teu [D7/4]nome hon[D7]rar;
+      [G]Faze [D7/A]que meu [D7]corpo in[G]teiro,
+      [G#°]Eu [Am]Te possa [G/D]con-[D7]sa-[G]grar.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

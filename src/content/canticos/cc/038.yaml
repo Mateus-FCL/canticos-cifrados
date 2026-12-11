@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 38
 titulo: Divino Amor
@@ -6,25 +6,31 @@ pessoas:
   - Mary Shekleton
   - Ira David Sankey (1840-1908)
 versoes:
-  - chordpro: |-
-      Quem pode o Teu imenso amor contar;
-      Ó Salvador Jesus, e esquadrinhar
-      Seus alicerces no divino Ser
-      Sua extensão ou sua altura ver? Amor sem fim!
+  - tom: C
+    chordpro: |-
+      [C]Quem pode o [G]teu [F]imenso a[G7]mor con[C]tar,
+      Ó [G7]Salvador Je[F]sus, e es[G7]quadri[C]nhar
+      Seus [C]alicerces no [F]divino [C]Ser,
+      Sua exten[G7]são ou [C]sua al[F]tura [F#°]ver?
+      A[C/G]mor [G7]sem [C]fim!
 
-      Quem pode amor tão vasto compreender?
-      Pois nem o céu o pode enfim conter.
-      Foi neste mundo que se revelou
-      Jesus sofrendo sobre a cruz mostrou: Divino amor
+      Quem [C]pode a[G]mor tão [F]vasto [G7]compreen[C]der?
+      Pois [G7]nem o céu o [F]pôde, en[G7]fim, con[C]ter.
+      Foi [C]neste mundo [F]que se reve[C]lou:
+      Jesus so[G7]frendo [C]sobre a [F]cruz mos[F#°]trou
+      Di[C/G]vino [G7]a - [C]mor.
 
-      Quem pode dar adoração capaz
-      A Ti que sem limite amor nos dá?
-      A par do qual o parcial louvor
-      Que temos dado ao nosso Salvador Parece vão
+      Quem [C]pode [G]dar ado[F]ra[G7]ção ca[C]paz
+      A [G7]ti, que, sem li[F]mite, a[G7]mor nos [C]dás?
+      A [C]par do [F]qual o parcial lou[C]vor
+      Que temos [G7]dado ao [C]nosso Sal[F]va[F#°]dor
+      Pa[C/G]re - [G7]ce [C]vão.
 
-      Mas sempre nos ensina o Teu amor,
-      Que embora fracos temos no Senhor.
-      A fonte inesgotável de afeição
-      Que sabe a voz do nosso coração, Apreciar.
+      Mas [C]sempre [G]nos en[F]sina o [G7]teu a[C]mor
+      Que, [G7]embora fracos, [F]temos [G7]no Se[C]nhor,
+      A [C]fonte [F]inesgotável de afei[C]ção,
+      Que sabe a [G7]voz do [C]nosso [F]cora[F#°]ção
+      A[C/G]pre - [G7]ci - [C]ar.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

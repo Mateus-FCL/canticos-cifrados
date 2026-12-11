@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 32
 titulo: Novas Tenho
@@ -6,21 +6,28 @@ pessoas:
   - Ira David Sankey (1840-1908)
   - João C.da Costa
 versoes:
-  - chordpro: |-
-      Alta noite estão pastores de Belém ao derredor;
-      E os cercou e resplendores Luz celeste do Senhor!
+  - tom: F
+    chordpro: |-
+      [F] [Bb/C]Alta [F]noite es[C7/G]tão pas[F/A]tores
+      [F#°]De Be[C7/G]lém no [C7]derre[F]dor;
+      [Bb/C]E os cer[F]cou de [C7/G]resplen[F/A]dores
+      [F#°]Luz ce[C7/G]leste [C7]do Se[F]nhor.
 
-      {c: Coro}
-      Novas tenho, dar-vos venho, disse um anjo com dulçor,
-      Eis nascido o Bem amado, Jesus Cristo o Salvador.
+      {soc: Coro}
+      [Eb/G] [F/A]“Novas [Bb]tenho... [C/Bb]dar-vos [Am7]venho”,
+      [D7/9-]Disse um [Gm7]anjo [C7/9-]com dul[F]çor; [Eb/G]
+      [F/A]“Eis que é [Bb]nado [C/Bb]o Bem a[Am7]mado,
+      [D7/9-]Jesus [Gm7]Cristo, [C7/9-]o Salva[F]dor”. [Bb/C]
+      {eoc}
 
-      Glória a Deus e paz bendita, eis o canto angelical;
-      Para toda a gente aflita, tão glorioso e triunfal!
+      Glória a [F]Deus e [C7/G]paz ben[F/A]dita, [F#°]Eis o [C7/G]canto ange[C7]li[F]cal,
+      [Bb/C]Para [F]toda a [C7/G]gente a[F/A]flita! [F#°]Tão glori[C7/G]oso e [C7]triun[F]fal!
 
-      Ver Jesus na manjedoura, onde veio repousar;
-      Querem eles sem demora, para a nova confirmar!
+      Ver [F]Jesus [C7/G]na man[F/A]jedoura, [F#°]Onde [C7/G]veio [C7]repou[F]sar,
+      [Bb/C]Querem [F]eles [C7/G]sem de[F/A]mora, [F#°]Para a [C7/G]nova [C7]confir[F]mar.
 
-      O Senhor de quanto existe quis pastores procurar;
-      Para deste berço triste Suas novas proclamar!
+      O Se[F]nhor de [C7/G]quanto e[F/A]xiste [F#°]Quis pas[C7/G]tores [C7]procu[F]rar,
+      [Bb/C]Para [F]deste [C7/G]berço [F/A]triste [F#°]Suas [C7/G]novas [C7]procla[F]mar.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

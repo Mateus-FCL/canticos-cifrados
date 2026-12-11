@@ -1,46 +1,48 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 116
 titulo: Livre Estou
 versoes:
-  - chordpro: |-
-      Eu vagava pela senda de horror,
-      Oprimido pelo pecado e temor.
-      Quando o Salvador eu vi,
-      Sua terna voz ouvi,
-      Meu Jesus me libertou por Seu amor.
+  - tom: F
+    chordpro: |-
+      Eu va[F]gava pela senda de horror,
+      Oprimi[F]do pelo pecado e te[C]mor.
+      Quando o [C]Salvador eu vi,
+      Sua [F]terna voz ouvi,
+      Meu Je[Gm]sus me liber[C]tou por Seu a[F]mor.
 
       {soc: Coro}
-      Livre estou! Livre estou!
-      Pela graça de Jesus livre estou;
-      Livre estou! Livre estou!
-      Aleluia! Pela fé, livre estou!
+      Livre es[F]tou! Livre estou!
+      Pela [C]graça de Je[G]sus livre es[C]tou;
+      Livre es[F]tou! Livre estou!
+      Ale[F]luia! Pela [C]fé, livre es[F]tou!
       {eoc}
 
-      Eu vagava pela senda de horror.
-      Não pensando no amor do Salvador;
-      Eu vagava sem ter luz,
-      Longe do Senhor Jesus,
-      Mas liberto, hoje canto a Deus louvor.
+      Eu va[F]gava pela senda de horror.
+      Não pen[F]sando no amor do Salva[C]dor;
+      Eu va[C]gava sem ter luz,
+      Longe [F]do Senhor Jesus,
+      Mas li[Gm]berto, hoje [C]canto a Deus lou[F]vor.
 
       {soc: Coro}
-      Livre estou! Livre estou!
-      Pela graça de Jesus livre estou;
-      Livre estou! Livre estou!
-      Aleluia! Pela fé, livre estou!
+      Livre es[F]tou! Livre estou!
+      Pela [C]graça de Je[G]sus livre es[C]tou;
+      Livre es[F]tou! Livre estou!
+      Ale[F]luia! Pela [C]fé, livre es[F]tou!
       {eoc}
 
-      Eu vagava pela senda de horror,
-      Mas, agora, quero andar com meu Senhor,
-      Quero ouvir Sua terna voz,
-      E segui-Lo sempre após,
-      Glória seja dada ao nosso bom Pastor.
+      Eu va[F]gava pela senda de horror,
+      Mas, a[F]gora, quero andar com meu Se[C]nhor,
+      Quero ou[C]vir Sua terna voz,
+      E se[F]gui-Lo sempre após,
+      Gló[Gm]ria seja dada [C]ao nosso bom Pas[F]tor.
 
       {soc: Coro}
-      Livre estou! Livre estou!
-      Pela graça de Jesus livre estou;
-      Livre estou! Livre estou!
-      Aleluia! Pela fé, livre estou!
+      Livre es[F]tou! Livre estou!
+      Pela [C]graça de Je[G]sus livre es[C]tou;
+      Livre es[F]tou! Livre estou!
+      Ale[F]luia! Pela [C]fé, livre es[F]tou!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

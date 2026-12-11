@@ -1,77 +1,79 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 137
 titulo: Liberto da Escravidão
 versoes:
-  - chordpro: |-
-      Em Babilônia, em prisão,
-      Estava Israel,
-      O povo santo de Sião,
-      Sofrendo dor cruel.
+  - tom: F
+    chordpro: |-
+      Em [F]Babilônia, [Bb]em prisão,
+      Es[C]tava Is[F]rael,
+      O [F]povo [Dm]san[Gm]to de Sião,
+      So[C]frendo dor [F]cruel.
 
       {soc: Coro}
-      Mas, um dia, se ouviu,
-      Que do rei a voz saiu
-      P’ra voltarem da escravidão.
-      Todo povo a Jubilar,
-      Com as harpas a cantar,
-      Foi em busca de Sião.
+      Mas, um [F]dia, se ou[Dm]viu,
+      Que do [Bb]rei a voz [Gm]saiu
+      P’ra vol[C]tarem da escravi[F]dão.
+      Todo po[F]vo a Jubi[Dm]lar,
+      Com as [Bb]harpas a can[Gm]tar,
+      Foi em [C]busca de [F]Sião.
       {eoc}
 
-      "Cantai" disseram os caldeus,
-      Os hinos de Sião,
-      Mas isto mais entristeceu,
-      Os filhos de Abraão.
+      "Can[F]tai" disseram [Bb]os caldeus,
+      Os [C]hinos de [F]Sião,
+      Mas [F]isto [Dm]mais en[Gm]tristeceu,
+      Os [C]filhos de A[F]braão.
 
       {soc: Coro}
-      Mas, um dia, se ouviu,
-      Que do rei a voz saiu
-      P’ra voltarem da escravidão.
-      Todo povo a Jubilar,
-      Com as harpas a cantar,
-      Foi em busca de Sião.
+      Mas, um [F]dia, se ou[Dm]viu,
+      Que do [Bb]rei a voz [Gm]saiu
+      P’ra vol[C]tarem da escravi[F]dão.
+      Todo po[F]vo a Jubi[Dm]lar,
+      Com as [Bb]harpas a can[Gm]tar,
+      Foi em [C]busca de [F]Sião.
       {eoc}
 
-      Libertos foram lá por Deus
-      Da vil escravidão.
-      E toda alma se encheu,
-      De riso e gratidão.
+      Li[F]bertos fo[Bb]ram lá por Deus
+      Da [C]vil escravi[F]dão.
+      E [F]to[Dm]da al[Gm]ma se encheu,
+      De [C]riso e grati[F]dão.
 
       {soc: Coro}
-      Mas, um dia, se ouviu,
-      Que do rei a voz saiu
-      P’ra voltarem da escravidão.
-      Todo povo a Jubilar,
-      Com as harpas a cantar,
-      Foi em busca de Sião.
+      Mas, um [F]dia, se ou[Dm]viu,
+      Que do [Bb]rei a voz [Gm]saiu
+      P’ra vol[C]tarem da escravi[F]dão.
+      Todo po[F]vo a Jubi[Dm]lar,
+      Com as [Bb]harpas a can[Gm]tar,
+      Foi em [C]busca de [F]Sião.
       {eoc}
 
-      Quão grandes coisas nos fez Deus!
-      Cantavam, já. então;
-      E qual um sonho pareceu
-      A volta pra Sião.
+      Quão [F]grandes coisas [Bb]nos fez Deus!
+      Can[C]tavam, já. en[F]tão;
+      E [F]qual um [Dm]sonho [Gm]pareceu
+      A [C]volta pra [F]Sião.
 
       {soc: Coro}
-      Mas, um dia, se ouviu,
-      Que do rei a voz saiu
-      P’ra voltarem da escravidão.
-      Todo povo a Jubilar,
-      Com as harpas a cantar,
-      Foi em busca de Sião.
+      Mas, um [F]dia, se ou[Dm]viu,
+      Que do [Bb]rei a voz [Gm]saiu
+      P’ra vol[C]tarem da escravi[F]dão.
+      Todo po[F]vo a Jubi[Dm]lar,
+      Com as [Bb]harpas a can[Gm]tar,
+      Foi em [C]busca de [F]Sião.
       {eoc}
 
-      E neste mundo, qual Babel,
-      Há muitos em prisão,
-      Sofrendo uma dor cruel,
-      Sem ter consolação.
+      E [F]neste mundo, [Bb]qual Babel,
+      Há [C]muitos em pri[F]são,
+      So[F]frendo [Dm]uma [Gm]dor cruel,
+      Sem [C]ter consolação.
 
       {soc: Coro}
-      Mas, um dia, se ouviu,
-      Que do rei a voz saiu
-      P’ra voltarem da escravidão.
-      Todo povo a Jubilar,
-      Com as harpas a cantar,
-      Foi em busca de Sião.
+      Mas, um [F]dia, se ou[Dm]viu,
+      Que do [Bb]rei a voz [Gm]saiu
+      P’ra vol[C]tarem da escravi[F]dão.
+      Todo po[F]vo a Jubi[Dm]lar,
+      Com as [Bb]harpas a can[Gm]tar,
+      Foi em [C]busca de [F]Sião.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

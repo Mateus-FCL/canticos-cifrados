@@ -1,43 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 538
 titulo: Oh, Vinde, Meninos
 versoes:
-  - chordpro: |-
-      Oh, vinde, meninos!
-      Cantai a linda história
-      Do bom Messias dos juDeus,
-      Jesus, o Salvador!
-      E repeti, com gratidão,
-      A doce e terna exclamação:
-      'Dexai os meninos,
-      Que venham a mim!'
+  - tom: C
+    chordpro: |-
+      [C]Oh! Vin[G]de, [C]me[C/E]ni-nos! Can[F]tai a [G]linda his[C]tória
+      Do [F]bom Mes[Dm]sias [F]dos ju[Dm]deus, Je[G]sus, o Salva[C]dor!
+      E [C]repeti com [F]grati[C]dão, A [Em]doce e[Am]terna ex[F]clama[C]ção:
+      [C/Bb]“Dei[F/A]xai [Fm/Ab]os [C/G]me[Am]ni - nos, que [F6]ve-[G]nham a [C]Mim!”
 
-      Pais crentes, devotos,
-      Traziam os filhinhos,
-      Buscando a bênção e oração
-      De Cristo-Emanuel.
-      Mas com palavras de rigor
-      São afastados do Senhor:
-      'Levai os meninos,
-      Tirai-os daqui!'
+      Pais [C]cren-[G]tes, [C]de[C/E]vo - tos, Tra[F]ziam [G]os fi[C]lhinhos,
+      Bus[F]cando a [Dm]bênção e o[F]ração, [Dm]De [G]Cristo Ema[C]nuel.
+      Mas [C]com pa[F]lavras [C]de ri[Em]gor, São a[Am]fastados [F]do Se[C]nhor:
+      [C/Bb]“Le[F/A]vai [Fm/Ab]os [C/G]me[Am]ni - nos, [F6]ti[G]rai-os da[C]qui!”
 
-      Mas, eis que o bom Mestre,
-      Com voz suave e meiga,
-      Os pequeninos chama a si,
-      E aos circunstantes diz:
-      'Sobre eles minhas mãos porei,
-      E pelo tais eu orarei;
-      Deixai os meninos
-      Que venham a mim!'
+      Mas, [C]eis [G]que o bom [C]Mes[C/E]-tre, Com [F]voz su[G]ave e [C]meiga
+      Os [F]pequeninos [Dm]chama a [F]si, E aos [Dm]circuns[G]tantes [C]diz:
+      “Sobre [C]eles minhas [F]mãos po[C]rei, E pe[Em]los [Am]tais eu o[F]ra[C]rei;
+      [C/Bb]Dei[F/A]xai [Fm/Ab]os [C/G]me[Am]ni - nos, que [F6]ve-[G]nham a [C]Mim!”
 
-      Oh, vinde, meninos!
-      Jesus vos deu seu sangue
-      E vos convida para os céus.
-      Buscai a salvação!
-      Ouvi a voz do Redentor,
-      Ele é o vosso bom Pastor:
-      'Dexai os meninos
-      Que venham a mim!'
+      Oh! [C]vin-[G]de, [C]me[C/E]ni - nos; Je[F]sus vos [G]deu seu [C]sangue
+      E [F]vos con[Dm]vida [F]para os [Dm]céus, Bus[G]cai a salva[C]ção!
+      Ouvi a [C]voz do Reden[F]tor, [C]Ele é o [Em]vosso [Am]bom Pas[F]tor: [C]
+      [C/Bb]“Dei[F/A]xai [Fm/Ab]os [C/G]me[Am]ni - nos, que [F6]ve-[G]nham a [C]Mim!”
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

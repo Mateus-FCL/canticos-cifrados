@@ -1,43 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 569
 titulo: O Ministério Santo
 versoes:
-  - chordpro: |-
-      Senhor da ceifa, atende
-      À nossa petição,
-      Que o teu trabalho siga
-      Com mais animação.
-      Os campos já branquejam,
-      Convidam a ceifar,
-      E mui preciosos frutos
-      Na igreja arrecadar.
+  - tom: E
+    chordpro: |-
+      [E]Senhor da [A]ceifa, a[E]tende [B/D#]à [C#m]nos - [A]sa [E/B]peti[B7]ção,
+      Que o [E]teu tra[A]balho [E]siga [E/G#]com [B/F#]mais [F#]anima[B4]ção. [B]
+      [B/A]Os campos já bran[E/G#]quejam, com[G#m]vidam a [Eb]cei - [G#m]far
+      [B/D#] [E]E [A]mui preci[E]osos [G#m]fru - [C#m]tos [A7M]na [A/B]igre - ja arre[E]cadar.
 
-      Somente a ti compete
-      Ceifeiros escolher;
-      Que façam o serviço
-      Conforme o teu querer.
-      As mentes, pois, prepara,
-      Inflama os corações
-      E manda bons obreiros
-      Pregar às multidões.
+      So[E]mente a [A]ti com[E]pete [B/D#]cei - [C#m]fei - [A]ros es[E/B]co[B7]lher;
+      Que [E]façam [A]o ser[E]viço [E/G#]con - [B/F#]forme o [F#]teu que[B4]rer. [B]
+      [B/A]As mentes, pois, pre[E/G#]para, in[G#m]flama os [Eb]cora[G#m]ções
+      [B/D#] [E]E [A]manda [E]bons o[G#m]brei - [C#m]ros [A7M]pre - [A/B]gar às multi[E]dões.
 
-      Se aquele que nos veio
-      Pra trabalhar aqui
-      No ministério santo
-      Mandado foi por ti,
-      Confirma seu trabalho
-      Com bênçãos especiais
-      E dá-lhe, em ricos frutos,
-      Divinas credenciais.
+      Se a[E]quele [A]que nos [E]veio [B/D#]pra [C#m]traba[A]lhar [E/B]a - [B7]qui
+      No [E]minis[A]tério [E]santo, [E/G#]man - [B/F#]dado [F#]foi [B4]por [B]ti,
+      [B/A]Confirma seu tra[E/G#]balho com [G#m]bênçãos espe[Eb]ci[G#m]ais,
+      [B/D#] [E]E [A]dá-lhe em [E]ricos [G#m]fru - [C#m]tos [A7M]di - [A/B]vinas creden[E]ciais.
 
-      Alenta-lhe a esperança,
-      Aumenta nele a fé;
-      Na lida não permitas
-      Que lhe vacile o pé.
-      E, cada vez mais forte,
-      Mais cheio de fervor,
-      A todos manifeste
-      A graça do Senhor.
+      A[E]lenta-lhe a [A]espe[E]rança, [B/D#]au - [C#m]men - [A]ta [E/B]nele a [B7]fé;
+      Na [E]lida [A]não per[E]mitas [E/G#]que [B/F#]lhe [F#]va[B4]cile o [B]pé.
+      [B/A]E, cada vez mais [E/G#]forte, mais [G#m]cheio [Eb]de fer[G#m]vor,
+      [B/D#] [E]A [A]todos [E]mani[G#m]fes - [C#m]te [A7M]a [A/B]graça do Se[E]nhor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

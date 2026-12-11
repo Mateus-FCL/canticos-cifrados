@@ -1,59 +1,61 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 386
 titulo: Vencidos os Combates
 versoes:
-  - chordpro: |-
-      Ó, não temas tu, Esposa de Jesus,
-      Em justiça Deus te edificará!
-      Tua tenda que dimana viva luz,
-      Ele mais aumentará.
+  - tom: Ab
+    chordpro: |-
+      Ó, não [Ab]temas tu, Esposa [Eb]de Jesus,
+      Em jus[Eb]tiça Deus te edifica[Ab]rá!
+      Tua [Ab]tenda que dimana [Eb]viva luz,
+      [Bb]Ele mais aumenta[Eb]rá.
 
       {soc: Coro}
-      Toda arma de rancor,
-      Contra ti se desfará,
-      Quando o inimigo
-      se erguer com seu furor
-      Ele não te vencerá!
+      [Eb]Toda arma de ran[Ab]cor,
+      [C]Contra ti se desfa[Fm][Eb]rá,
+      [Db]Quando o inimigo
+      se er[Ab]guer com seu furor
+      [Eb]Ele não te vence[Ab]rá!
       {eoc}
 
-      Toda arma fabricada com rancor.
-      Te combate, mas jamais te vencerá,
-      O inimigo que ataca com furor,
-      O Senhor abaterá.
+      Toda [Ab]arma fabricada [Eb]com rancor.
+      Te com[Eb]bate, mas jamais te vence[Ab]rá,
+      O ini[Ab]migo que ataca [Eb]com furor,
+      [Bb]O Senhor abate[Eb]rá.
 
       {soc: Coro}
-      Toda arma de rancor,
-      Contra ti se desfará,
-      Quando o inimigo
-      se erguer com seu furor
-      Ele não te vencerá!
+      [Eb]Toda arma de ran[Ab]cor,
+      [C]Contra ti se desfa[Fm][Eb]rá,
+      [Db]Quando o inimigo
+      se er[Ab]guer com seu furor
+      [Eb]Ele não te vence[Ab]rá!
       {eoc}
 
-      Lá no céu não hás de ter recordação
-      Dos combates que sofreste por amor;
-      Mas ali terás sublime posição
-      Com Jesus, teu Salvador.
+      Lá no [Ab]céu não hás de ter re[Eb]cordação
+      Dos com[Eb]bates que sofreste por a[Ab]mor;
+      Mas a[Ab]li terás sublime [Eb]posição
+      [Bb]Com Jesus, teu Salva[Eb]dor.
 
       {soc: Coro}
-      Toda arma de rancor,
-      Contra ti se desfará,
-      Quando o inimigo
-      se erguer com seu furor
-      Ele não te vencerá!
+      [Eb]Toda arma de ran[Ab]cor,
+      [C]Contra ti se desfa[Fm][Eb]rá,
+      [Db]Quando o inimigo
+      se er[Ab]guer com seu furor
+      [Eb]Ele não te vence[Ab]rá!
       {eoc}
 
-      Patriarcas e profetas já estão
-      Lá no céu te esperando com amor:
-      Sê fiel e guarda a divina! unção
-      Para as bodas d’esplendor.
+      Pa[Ab]triarcas e profetas [Eb]já estão
+      Lá no [Eb]céu te esperando com a[Ab]mor:
+      Sê [Ab]fiel e guarda a divi[Eb]na! unção
+      [Bb]Para as bodas d’esplen[Eb]dor.
 
       {soc: Coro}
-      Toda arma de rancor,
-      Contra ti se desfará,
-      Quando o inimigo
-      se erguer com seu furor
-      Ele não te vencerá!
+      [Eb]Toda arma de ran[Ab]cor,
+      [C]Contra ti se desfa[Fm][Eb]rá,
+      [Db]Quando o inimigo
+      se er[Ab]guer com seu furor
+      [Eb]Ele não te vence[Ab]rá!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

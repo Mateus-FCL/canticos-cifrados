@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 490
 titulo: Aleluia Sim É Céu
@@ -6,18 +6,29 @@ pessoas:
   - James Milton Black (1856-1938)
   - Benjameim Rufino Duarte (1874-1942)
 versoes:
-  - chordpro: |-
-      Depois que Cristo me salvou, em céu o mundo se tornou;
-      Até no meio do sofrer, é céu a Cristo conhecer!
+  - tom: G
+    chordpro: |-
+      [G]Depois que Cristo [C]me salvou,
+      Em céu o [G]mundo [D4]se tor[D]nou;
+      Até no [G]meio [C]do sofrer
+      É céu a [G]Cristo [D7]conhe[G]cer.
 
-      {c: Coro}
-      Oh Aleluia sim é céu, fruir perdão que concedeu;
-      Em terra ou mar seja onde for, é céu andar com o Senhor!
+      {soc: Coro}
+      Oh! [C]Aleluia! [G]Sim, é céu
+      Fruir per[G/B]dão que conce[D]deu!
+      Em [G]terra ou mar, seja [C]onde for,
+      É céu an[G/D]dar com [D]o Se[G]nhor.
+      {eoc}
 
-      Prá mim mui longe, estava o céu, mas quando Cristo me valeu;
-      Feliz senti meu coração, entrar no céu da retidão!
+      Pra mim mui [G]longe es[C]tava o céu,
+      Mas, quando [G]Cristo [D4]me va[D]leu,
+      Feliz, sen[G]ti meu [C]coração
+      Entrar no [G]céu da [D7]reti[G]dão.
 
-      Bem pouco importa eu ir morar, em alto monte, à beira mar;
-      Em casa ou gruta boa ou ruim, com Cristo aí é céu pra mim!
+      Bem pouco im[G]porta eu [C]ir morar
+      Em alto [G]monte, à [D4]beira-[D]mar,
+      Em casa ou [G]gruta, [C]boa ou ruim,
+      Com Cristo a[G]í é [D7]céu pra [G]mim.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

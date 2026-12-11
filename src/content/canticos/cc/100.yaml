@@ -1,34 +1,30 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 100
 titulo: Jesus Ressuscitado
 versoes:
-  - chordpro: |-
-      Eis Jesus ressuscitado!
-      Ele para o céu subiu,
-      as prisões quebrou da morte;
-      grandes feitos conseguiu.
-      Eis Jesus ressuscitado!
-      Vive e reina lá no céu!
-      Eis Jesus ressuscitado;
-      Voltará ao povo seu!
+  - tom: G
+    chordpro: |-
+      [G]Eis Jesus res[D7]susci[G]tado!
+      [Em]Ele [D7]para o céu su[G]biu.
+      As pri[G]sões que[D7]brou da [G]morte,
+      [Em]Grandes [D7]feitos conse[G]guiu.
+      [G/B]Eis [C]Jesus ressusci[G]tado! Vive e [D7]reina lá no [G]céu!
+      [G/B]Eis [C]Jesus ressusci[G]tado! Volta[D7]rá ao povo [G]seu!
 
-      Eis Jesus ressuscitado,
-      para nosso Mestre ser!
-      Conseguiu, na cruz morrendo,
-      pelo crente interceder.
-      Eis Jesus ressuscitado,
-      pra a vitória nos ganhar!
-      Eis Jesus ressuscitado,
-      para nos justificar!
+      Eis Je[G]sus res[D7]susci[G]tado,
+      [Em]Para [D7]nosso Mestre [G]ser!
+      Conse[G]guiu, na [D7]cruz mor[G]rendo,
+      [Em]Pelo [D7]crente interce[G]der.
+      [G/B]Eis [C]Jesus ressusci[G]tado, Pra a vi[D7]tória nos ga[G]nhar!
+      [G/B]Eis [C]Jesus ressusci[G]tado, Para [D7]nos justifi[G]car!
 
-      Eis Jesus ressuscitado!
-      Ele a morte aniqüilou
-      pra ressuscitar-nos todos,
-      sim, os crentes que salvou.
-      Eis Jesus ressuscitado!
-      Ele em breve voltará.
-      Eis Jesus ressuscitado,
-      e consigo nos terá!
+      Eis Je[G]sus res[D7]susci[G]tado!
+      [Em]Ele a [D7]morte aniqui[G]lou,
+      Pra res[G]susci[D7]tar-nos [G]todos,
+      Sim, os [D7]crentes que sal[G]vou.
+      [G/B]Eis [C]Jesus ressusci[G]tado! Ele em [D7]breve volta[G]rá.
+      [G/B]Eis [C]Jesus ressusci[G]tado, E con[D7]sigo nos te[G]rá!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

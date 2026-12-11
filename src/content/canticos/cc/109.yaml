@@ -1,22 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 109
 titulo: Por Pouco Tempo
 versoes:
-  - chordpro: |-
-      Anseio a paz, que qual um rio corre,
-      E no deserto faz brotar a flor;
-      Anseio a fé que, neste pouco tempo,
-      Descansa no bendito Salvador.
+  - tom: G
+    chordpro: |-
+      [G]Anseio a paz que [G/B]qual um [C]rio cor[G]re,
+      E no de[D7]serto faz brotar a [G]flor;
+      Anseio a [G]fé que, [G/B]neste [C]pouco tem[G]po,
+      Descansa no ben[Em]dito [C7M]Sal - [D7]va - [G]dor.
 
-      Há pouco tempo pra velar, orando,
-      E contra o inimigo batalhar;
-      Há pouco tempo para aqui, chorando,
-      Lançar semente, pra depois ceifar.
+      Há pouco [G]tempo [G/B]pra ve[C]lar, oran[G]do,
+      E contra o [D7]inimigo bata[G]lhar;
+      Há pouco [G]tempo [G/B]para a[C]qui, choran[G]do,
+      Lançar semente, [Em]pra de[C7M]pois [D7]cei - [G]far.
 
-      Por pouco tempo, as lâmpadas zelando,
-      Devemos, bem despertos, esperar;
-      Assim, pois, pressuroso o noivo vindo,
-      Com Ele nós iremos pra seu lar.
+      Por pouco [G]tempo, as [G/B]lâmpa[C]das zelan[G]do,
+      Devemos, [D7]bem despertos, espe[G]rar;
+      Assim, pois, [G]pres[G/B]suroso o [C]noivo vin[G]do,
+      Com Ele nós [Em]iremos [C7M]pra [D7]seu [G]lar.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,33 +1,26 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 289
 titulo: Ao Pé da Cruz
 versoes:
-  - chordpro: |-
-      Quero estar ao pé da cruz,
-      De onde rica fonte
-      Corre franca, salutar,
-      Do Calvário monte.
+  - tom: F
+    chordpro: |-
+      [F]Quero es[F/A]tar ao [Bb]pé da cruz, De [F/C]onde [Dm]rica [C4]fon-[C]te
+      [F]Corre [F/A]franca, sa[Bb]lutar, Do [F/C]Calvário, [Bb/C]mon - [F]te.
 
-      {c: Coro}
-      Sim, na cruz, sim, na cruz,
-      Sempre me glorio,
-      E no fim vou descansar,
-      Salvo, além do rio.
+      {soc: Coro}
+      [F]Sim, na [F/A]cruz, sim, [Bb]na cruz, [F/C]Sempre me [Dm]glori - [C4]o, [C]
+      [F]E en[F/Eb]fim vou [Bb/D]descansar, [F/C]Salvo, além [C7/9-]do ri - [F]o.
+      {eoc}
 
-      A tremer ao pé da cruz,
-      Graça eterna achou-me;
-      Matutina Estrela ali
-      Raios seus mandou-me.
+      [F]A tre[F/A]mer ao [Bb]pé da cruz, [F/C]Graça e[Dm]terna a[C4]chou-[C]me;
+      [F]Matu[F/A]tina Es[Bb]trela ali [F/C]Raios seus [Bb/C]man[F]dou-me.
 
-      Sempre a cruz, Jesus, meu Deus,
-      Queiras recordar-me;
-      Dela à sombra, Salvador,
-      Queiras abrigar-me.
+      [F]Sempre a [F/A]cruz, Je[Bb]sus, meu Deus, [F/C]Queiras [Dm]recor[C4]dar-[C]me;
+      [F]Dela à [F/A]sombra, [Bb]Salvador, [F/C]Queiras abri[Bb/C]gar-[F]me.
 
-      Junto a cruz, ardendo em fé.
-      Sem temor vigio,
-      Pois à terra santa irei,
-      Salvo, além do rio.
+      [F]Junto à [F/A]cruz, ar[Bb]dendo em fé, [F/C]Sem te[Dm]mor vi[C4]gi - [C]o,
+      [F]Pois à [F/A]terra [Bb]santa irei, [F/C]Salvo, além do [Bb/C]ri - [F]o.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

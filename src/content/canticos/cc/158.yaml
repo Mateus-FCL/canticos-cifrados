@@ -1,39 +1,30 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 158
 titulo: Em Oração
 versoes:
-  - chordpro: |-
-      Nosso Deus e Pai bondoso,
-      Ouve a nossa petição,
-      Que com verdadeiro gozo
-      E em humilde adoração
-      Te fazemos, neste ansioso
-      Suplicar do coração;
-      Livra-nos, ó Pai bondoso,
-      Em temível tentação.
+  - tom: G
+    chordpro: |-
+      [G]Nosso Deus e [D]Pai bon[C]do - [G]so, Ouve a [D7]nossa peti[G]ção,
+      Que com [C]verdadeiro [G]gozo, E em hu[D]milde [A7]adora[D7]ção
+      Te fa[Am]zemos, [D7]neste ansi[G]o - [Em]so, [G7]Supli[C]car de [Am]cora[B7]ção;
+      Livra-[D7]nos, ó Pai bon[G]doso, [G/B]Em te[C]mível [G/D]ten - [D7]ta - [G]ção.
 
-      Ouve, ó Deus, a nossa prece,
-      Feita em Nome de Jesus;
-      Teu amor nos enaltece,
-      Dá-nos fé, vigor e luz.
+      {soc: Coro}
+      Ouve, ó [D7]Deus, a nossa [C/G]pre - [G]ce,
+      Feita em [D7]nome [A7]de Je[D7]sus;
+      Teu a[G]mor nos enal[G/B]te - [C]ce, [Cm]Dá-nos [G]fé, vi[D7]gor e [G]luz.
+      {eoc}
 
-      Hoje temos este ensejo
-      De pedir a Ti, Senhor,
-      Que nos guardes no desejo
-      De servir ao Salvador,
-      Nosso Mestre Benfazejo,
-      Que nos livra, com amor,
-      Do maligno e vil cortejo
-      Do infernal enganador.
+      [G]Hoje temos [D]este en[C]se - [G]jo, De pe[D7]dir a ti, Se[G]nhor
+      Que nos [C]guardes no de[G]sejo, De ser[D]vir ao [A7]Salva[D7]dor,
+      Nosso [Am]Mestre [D7]benfa[G]ze - [Em]jo, [G7]Que nos [C]livra [Am]com a[B7]mor
+      Do ma[D7]ligno e vil cor[G]tejo, [G/B]Do in[C]fernal [G/D]enga - [D7]na - [G]dor.
 
-      Livra-nos, Senhor, de tudo
-      Que perturba a nossa paz
-      e reveste-nos do escudo
-      De uma fé real, veraz,
-      Para, em todo transe agudo,
-      Derrotarmos Satanás,
-      Pois da tua lei o estudo
-      Forças novas sempre traz.
+      [G]Livra-nos, Se[D]nhor, de [C]tu - [G]do, Que per[D7]turba a nossa [G]paz,
+      E re[C]veste-nos do es[G]cudo, De uma [D]fé re[A7]al, ve[D7]raz,
+      Para em [Am]todo o [D7]transe a[G]gu - [Em]do, [G7]Derro[C]tarmos [Am]Sata[B7]nás;
+      Pois da [D7]tua lei o es[G]tudo, [G/B]Forças [C]novas [G/D]sem[D7]pre [G]traz.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

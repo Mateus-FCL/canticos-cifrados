@@ -1,32 +1,26 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 549
 titulo: Alerta, Mocidade
 versoes:
-  - chordpro: |-
-      Alerta, mocidade!
-      À guerra vos chamou
-      Jesus, que sua vida
-      Por vós sacrificou.
+  - tom: F
+    chordpro: |-
+      [F]Alerta, [Bb]moci[F]dade!, À [Dm]guerra [Bb]vos cha[C]mou
+      Je[F]sus, que [Bb]sua [F]vi - [Dm]da, Por [Bb]vós sacri[C]fi[F]cou.
 
-      Alerta, mocidade!
-      A Cristo obedecei!
-      Olhando para Cristo,
-      A causa defendei.
+      {soc: Coro}
+      Le[Bb]ais, en[F]trai, [Dm] Na [Gm]guerra [C7]contra o [F]mal! [F7]
+      Ja[Bb]mais can[F]ceis, [Dm] Na [Gm]luta [C7]sem i[F]gual.
+      {eoc}
 
-      Alerta, mocidade!
-      E sede campeões;
-      Tomados de coragem,
-      Vencei as tentações.
+      A[F]lerta, [Bb]moci[F]dade!, A [Dm]Cristo [Bb]obede[C]cei!
+      O[F]lhando [Bb]para [F]Cris-[Dm]to, A [Bb]causa [C]defen[F]dei.
 
-      Alerta, mocidade!
-      Avante, sem temor!
-      Pois certa é a vitória
-      Dos crentes no Senhor.
+      A[F]lerta, [Bb]moci[F]dade!, E [Dm]sede [Bb]campe[C]ão
+      To[F]mado [Bb]de co[F]ra-[Dm]gem, ven[Bb]cei a [C]tenta[F]ção
 
-      Leais, entrai
-      Na guerra contra o mal!
-      Jamais canseis
-      Na luta sem igual. ( bis )
+      A[F]lerta, [Bb]moci[F]dade! A[Dm]vante, [Bb]sem te[C]mor!
+      Pois [F]certa [Bb]é a [F]vitó - [Dm]ria, Dos [Bb]crentes [C]no Se[F]nhor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

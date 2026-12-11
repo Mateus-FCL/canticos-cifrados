@@ -1,32 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 94
 titulo: Jesus na Cruz
 versoes:
-  - chordpro: |-
-      Só tu, Jesus, levaste a cruz,
-      humilde em teu amor;
-      no teu olhar brilhava a luz
-      de compaixão, Senhor!
+  - tom: G
+    chordpro: |-
+      [G]Só tu, Je[D7]sus levaste a [G]cruz, Humilde em [D7]teu a[G]mor;
+      [G7]No teu o[C]lhar bri[C/G]lhava a [G]luz, [Em]De compai[Am]xão, [D]Se[G]nhor!
 
-      Julgado foste como réu,
-      Pilatos foi juiz;
-      de enganador o teu labéu,
-      julgaram-te infeliz!
+      Julgado [D7]foste como [G]réu, Pilatos [D7]foi ju[G]iz;
+      [G7]De engana[C]dor foi [C/G]teu la[G]béu, [Em]Julgaram-te [Am]in - [D]fe - [G]liz!
 
-      Sofreste zombarias mil,
-      desdém e amargo fel;
-      feriu-te a rejeição hostil
-      de gente tão cruel!
+      Sofreste [D7]zombarias [G]mil, Desdém e a[D7]margo [G]fel;
+      [G7]Feriu-te a [C]rejei[C/G]ção hos[G]til, [Em]De gente [Am]tão [D]cru - [G]el!
 
-      Suspenso em um madeiro vil
-      mostraste o teu amor;
-      perdão, pra gente tão servil,
-      rogaste, Salvador!
+      Suspenso em [D7]um madeiro [G]vil, Mostraste o [D7]teu a[G]mor;
+      [G7]Perdão, pra [C]gente [C/G]tão ser[G]vil, [Em]Rogaste, [Am]Sal-[D]va-[G]dor!
 
-      Rendeste o espírito a Jeová
-      com grande brado teu,
-      sim: "Tudo consumado está."
-      Missão que o Pai te deu!
+      Rendeste o es[D7]pírito a Jeo[G]vá, Com grande [D7]brado [G]teu,
+      [G7]Sim: “Tudo [C]consu[C/G]mado es[G]tá”. [Em]Missão que o [Am]Pai [D]te [G]deu!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 375
 titulo: Segurança
@@ -6,36 +6,29 @@ pessoas:
   - Phoebe Palmer Knapp (1839-1908)
   - Fanny Jane Crosby (1820-1915)
 versoes:
-  - chordpro: |-
-      Vivo feliz pois sou de Jesus,
-      E já desfruto o gozo da Luz;
-      Sou por Jesus herdeiro de Deus,
-      Ele me leva à glória dos céus.
+  - tom: D
+    chordpro: |-
+      [D]Vivo fe[D/F#]liz, pois [G]sou de Je[D]sus,
+      [A/C#]E já des[Bm]fru[A]to [E]o gozo da [A]luz! [G/A]
+      [D]Sou por Je[D/F#]sus her[G]deiro de [D/A]Deus,
+      [D/C]Ele me [Em/B]leva à [G/A]glória dos [D]céus.
 
-      {c: Coro}
-      Canta minha alma canta ao Senhor,
-      Rende-Lhe sempre ardente louvor;
-      Canta minha alma, canta ao Senhor,
-      Rende-Lhe sempre ardente louvor!
+      {soc: Coro}
+      [G/A]Canta, minha [D/A]alma! [G]Canta ao Se[D]nhor!
+      [A/C#]Rende-lhe [Bm]sempre [E7]ar-[A4]dente lou[A]vor!
+      [A/G]Canta, minha [D/F#]alma! [G]Canta ao Se[D/A]nhor!
+      [D/C]Rende-lhe [Em/B]sempre ar[G/A]dente lou[D]vor!
+      {eoc}
 
-      Ao Seu amor eu me submeti,
-      E extasiado então me senti;
-      Anjos descendo, trazem dos céus,
-      ecos da excelsa graçã de Deus.
+      [D]Ao seu a[D/F#]mor eu [G]me subme[D]ti,
+      [A/C#]E exta[Bm]si[A]ado [E]en-tão me sen[A]ti! [G/A]
+      [D]Anjos des[D/F#]cendo, [G]trazem dos [D/A]céus
+      [D/C]Ecos da ex[Em/B]celsa [G/A]graça de [D]Deus.
 
-      Canta minha alma canta ao Senhor,
-      Rende-Lhe sempre ardente louvor;
-      Canta minha alma, canta ao Senhor,
-      Rende-Lhe sempre ardente louvor!
-
-      Sempre vivendo em seu grande amor,
-      Me regozijo em meu Salvador;
-      Esperançoso, vivo na Luz,
-      pela bondade do meu Jesus.
-
-      Canta minha alma canta ao Senhor,
-      Rende-Lhe sempre ardente louvor;
-      Canta minha alma, canta ao Senhor,
-      Rende-Lhe sempre ardente louvor!
+      [D]Sempre vi[D/F#]vendo em [G]seu grande a[D]mor
+      [A/C#]Me rego[Bm]zi[A]jo [E]em meu Salva[A]dor; [G/A]
+      [D]Esperan[D/F#]çoso [G]vivo na [D/A]luz,
+      [D/C]Pela bon[Em/B]dade [G/A]do meu Je[D]sus!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

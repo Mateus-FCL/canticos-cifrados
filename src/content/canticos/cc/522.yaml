@@ -1,61 +1,39 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 522
 titulo: Um Bom Amigo
 versoes:
-  - chordpro: |-
-      Há um bom amigo acima
-      Do céu azul, sem-par;
-      E mora nas alturas
-      Quem sabe bem amar;
-      Amigo mui constante,
-      Não tem igual aqui;
-      Jesus é meu abrigo,
-      E chama-me pra si.
+  - tom: D
+    chordpro: |-
+      Há um bom [D]a-[G]mi[A]go [A#°]a - [Bm]cima [Bm/A]do [G7M]céu a[A7/4]zul, [A7]sem [D]par;
+      E [D]mo-[G]ra [A]nas [A#°]al - [Bm]turas [Bm/A]quem [G7M]sabe [A7/4]bem [A7]a - [D]mar;
+      [A7]A[A#°]migo mui cons[Bm]tante, [Bm/A]não [G7M]tem i[E7/9]gual a[A7/4]qui;[A7]
+      Je[D]sus [C/E]é [D/F#]meu [G]a - [D/F#]brigo, e [Em]chama-[A7]me a [D]Si.
 
-      Há descanso lá acima
-      Do céu azul, sem-par;
-      E todos quantos amam
-      A Cristo o vão gozar.
-      Pecados e perigos
-      Desconhecidos são,
-      Pois Cristo reina firme,
-      Com poderosa mão.
+      Há des[D]can-[G]so [A]lá [A#°]a - [Bm]cima [Bm/A]do [G7M]céu a[A7/4]zul, [A7]sem [D]par;
+      E [D]to - [G]dos [A]quan-[A#°]tos [Bm]amam [Bm/A]a [G7M]Cristo o [A7/4]vão [A7]go-[D]zar.
+      [A7]Pe[A#°]cados e [Bm]perigos [Bm/A]des - [G7M]conhe - [E7/9]cidos [A7/4]são,[A7]
+      Pois [D]Cristo [C/E]rei - [D/F#]na [G]firme [D/F#]com [Em]pode[A7]rosa [D]mão.
 
-      Há morada lá acima
-      Do céu azul, sem-par;
-      Meninos e meninas,
-      Quereis ir lá morar?
-      O gozo deste mundo
-      Não é pra comparar
-      Ao gozo que há com Cristo
-      Ali no eterno lar.
+      Há mo[D]ra - [G]da [A]lá [A#°]a - [Bm]cima [Bm/A]do [G7M]céu a[A7/4]zul, [A7]sem [D]par;
+      Me[D]ni - [G]nos [A]e [A#°]me - [Bm]ninas, [Bm/A]que - [G7M]reis ir [A7/4]lá [A7]mo - [D]rar?
+      [A7]O [A#°]gozo [Bm]deste [Bm/A]mundo [G7M]não [E7/9]é pra [A7/4]compa[A7]rar
+      Ao [D]gozo que [C/E]há [D/F#]com [G]Cristo [D/F#]a - [Em]li no e[A7]terno [D]lar.
 
-      Há coroa lá acima
-      Do céu azul, sem-par;
-      E se eu, que sou criança,
-      A meu Jesus amar,
-      Terei no céu coroa,
-      Pois Deus de graça dá
-      Coroa de vitória,
-      Qua nunca murchará.
+      Há co[D]ro - [G]a [A]lá [A#°]a - [Bm]cima [Bm/A]do [G7M]céu a[A7/4]zul, [A7]sem [D]par;
+      E se [D]eu, [G]que [A]sou [A#°]cri - [Bm]ança, [Bm/A]a [G7M]meu Je[A7/4]sus [A7]a - [D]mar,
+      [A7]Te[A#°]rei no [Bm]céu co[Bm/A]roa, [G7M]pois [E7/9]Deus de [A7/4]graça [A7]dá
+      Co[D]roa [C/E]de [D/F#]vi - [G]tória [D/F#]que [Em]nunca [A7]murcha[D]rá.
 
-      Há um hino lá acima
-      Do céu azul, sem-par;
-      Um hino mui glorioso,
-      Pra sempre se cantar.
-      É hino o qual os anjos
-      Não sabem entoar;
-      Pertence aos pequeninos
-      Seu Salvador louvar.
+      Há um [D]hi - [G]no [A]lá [A#°]a - [Bm]cima [Bm/A]do [G7M]céu a[A7/4]zul, [A7]sem [D]par;
+      Um [D]hi-[G]no [A]mui [A#°]glori - [Bm]oso [Bm/A]pra [G7M]sempre se [A7/4]can-[A7] [D]tar.
+      [A7]É [A#°]hino o [Bm]qual os [Bm/A]anjos [G7M]não [E7/9]sabem en[A7/4]to - [A7]ar;
+      Per[D]tence aos [C/E]pe - [D/F#]que - [G]ninos [D/F#]seu [Em]Salva[A7]dor lou[D]var.
 
-      Há vestidos acima
-      Do céu azul, sem-par;
-      Há harpas afinadas,
-      E infantes a louvar,
-      Com todos os remidos,
-      No lar de resplendor,
-      Ao Salvador divino,
-      Seu Rei e seu Senhor.
+      Há ves[D]ti - [G]dos [A]lá [A#°]a - [Bm]cima [Bm/A]do [G7M]céu a[A7/4]zul, [A7]sem [D]par;
+      Há [D]har-[G]pas [A]a - [A#°]fi - [Bm]nadas, [Bm/A]e in[G7M]fantes [A7/4]a [A7]lou-[D]var,
+      [A7]Com [A#°]todos os re[Bm]midos, [Bm/A]no [G7M]lar de [E7/9]resplen[A7/4]dor,[A7]
+      Ao [D]salva[C/E]dor [D/F#]di - [G]vino, [D/F#]seu [Em]Rei e [A7]seu Se[D]nhor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,27 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 429
 titulo: Ceifando
 versoes:
-  - chordpro: |-
-      Espalhemos todos a semente santa,
-      Desde a madrugada até o anoitecer,
-      Calmos, aguardando o tempo da colheita,
-      Quando alegremente havemos de colher.
+  - tom: C
+    chordpro: |-
+      [C]Espalhemos todos [C/E]a semente [F]santa
+      [C]Desde a madrugada a[Am]té [D7]o anoite[G7]cer,
+      [C]Calmos, aguardando o [C/E]tempo da co[F]lheita,
+      [C]Quando alegremente ha[G]vemos de co[C]lher.
 
-      Havemos de colher! Havemos de colher!
-      Oh, quão jubilosos havemos de colher!
-      Havemos de colher! Havemos de colher!
-      Messes abundantes havemos de trazer!
+      {soc: Coro}
+      Ha[C]vemos de colher! [C/E] Ha[F]vemos de co[C]lher!
+      [C]Oh! quão [G/B]jubi-[Am]lo - [Am/G]sos [D/F#]havemos de co[G4]lher! [G]
+      Ha[C]vemos de colher! [C/E] Ha[F]vemos de co[C]lher!
+      [C]Messes a[F]bundan[C]tes ha[G]vemos de tra[C]zer!
+      {eoc}
 
-      Semeemos quando seres perniciosos
-      A semente boa querem destruir;
-      Deus abençoando, alegres, satisfeitos,
-      A colheita santa havemos de fruir.
+      [C]Semeemos quando [C/E]seres perni[F]ciosos
+      [C]A semente boa [Am]querem [D7]destru[G7]ir;
+      [C]Deus abençoando, a[C/E]legres, satis[F]feitos,
+      [C]A colheita santa ha[G]vemos de fru[C]ir.
 
-      Eia, pois, obreiros, semeai, ousados,
-      A semente viva da verdade e luz,
-      Proclamando Cristo, seu poder e glória,
-      Salvação perfeita que alcançou na cruz!
+      [C]Eia, pois, obreiros, [C/E]semeai, ou[F]sados,
+      [C]A semente viva [Am]da [D7]verdade e [G7]luz,
+      [C]Proclamando Cristo, [C/E]seu poder e [F]glória,
+      [C]Salvação perfeita que [G]alcançou na [C]cruz!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

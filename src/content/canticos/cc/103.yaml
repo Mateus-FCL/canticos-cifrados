@@ -1,32 +1,34 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 103
 titulo: Jesus Vindo
 versoes:
-  - chordpro: |-
-      Jesus desceu, a Bíblia o diz,
-      do seu celeste lar,
-      a fim de o grande amor de Deus
-      aos homens declarar.
+  - tom: D
+    chordpro: |-
+      [D]Jesus [D/F#]des - [G]ceu, [G#°]a [A7]Bí[A#°]blia o [G/B]diz,
+      [A/C#]Do [D]seu ce[A7]leste [D4]lar, [D]
+      [D/F#]A [G]fim [G#°]de o [A7]gran-[A#°]de a[G/B]mor de [D]Deus,
+      [D/A]Aos [A7]homens [D]decla[G]rar. [D]
 
-      Jesus morreu, a Bíblia o diz,
-      e fez expiação
-      do nosso mal, e, assim, achou
-      um meio de perdão.
+      Je[D]sus [D/F#]mor - [G]reu, [G#°]a [A7]Bí - [A#°]blia o [G/B]diz,
+      [A/C#]E [D]fez [A7]expi[D4]ração [D]
+      [D/F#]Do [G]nos - [G#°]so [A7]mal, e [A#°]as - [G/B]sim [A/C#]a - [D]chou,
+      [D/A]Um [A7]meio [D]de per[G]dão. [D]
 
-      A Bíblia diz que ressurgiu,
-      da morte vencedor,
-      e desde agora pode ser
-      o nosso Salvador.
+      A [D]Bí - [D/F#]blia [G]diz [G#°]que [A7]res - [A#°]sur - [G/B]giu,
+      [A/C#]Da [D]morte [A7]vence[D4]dor, [D]
+      [D/F#]E [G]des - [G#°]de [A7]ago - [A#°]ra [G/B]po - [A/C#]de [D]ser,
+      [D/A]O [A7]nosso [D]Salva[G]dor. [D]
 
-      A Bíblia diz que voltará,
-      a fim de nos levar
-      do mundo e da tristeza, aqui,
-      ao seu bendito lar.
+      A [D]Bí - [D/F#]blia [G]diz [G#°]que [A7]vol - [A#°]ta - [G/B]á,
+      [A/C#]A [D]fim de [A7]nos le[D4]var, [D]
+      [D/F#]Do [G]mundo [G#°]e [A7]da [A#°]tris - [G/B]te - [A/C#]za a - [D]qui,
+      [D/A]Ao [A7]seu ben[D]dito [G]lar. [D]
 
-      A Bíblia diz-nos que Jesus
-      no mundo reinará;
-      então, Senhor universal,
-      louvor sem fim terá.
+      A [D]Bí - [D/F#]blia [G]diz-nos [G#°]que [A7]Je - [A#°]sus,
+      [A/C#]No [D]mundo [A7]reina[D4]rá; [D]
+      [D/F#]En - [G]tão, [G#°]Se - [A7]nhor [A#°]u - [G/B]ni - [A/C#]ver - [D]sal,
+      [D/A]Lou[A7]vor sem [D]fim te[G]rá. [D]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

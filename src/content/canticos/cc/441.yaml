@@ -1,40 +1,43 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 441
 titulo: Graça e Salvação
 versoes:
-  - chordpro: |-
-      Ide a mensagem ao mundo levar:
-      Salvação do Senhor!
-      Cristo Jesus aos perdidos quer dar
-      Graças e salvação!
-      Vede os aflitos nas trevas do mal,
-      Eis, como aspiram a paz divinal!
-      Ide levar-lhes o gozo eternal:
-      Graça e salvação!
+  - tom: A
+    chordpro: |-
+      [A]Ide a mensagem ao mundo levar:
+      [E7]Salva[A]ção do Senhor!
+      [A]Cristo Jesus aos perdidos quer dar
+      [E7]Graça e salva[A]ção!
+      [E7]Vêde os aflitos nas [A]trevas do mal!
+      [E7]Eis, como aspiram a [A]paz divinal!
+      [A]Ide le[A7]var-lhes o [D]gozo e[F#7]ter[Bm]nal:
+      [A/E]Graça e [E7]salva[A]ção!
 
-      Deste convite de perdão
-      Por todo o mundo a mensagem levai!
-      Este convite de perdão,
-      Antes da vinda do Mestre, pregai!
+      {soc: Coro}
+      [A]Deste convite [B7]de perdão
+      [E7]Por todo o mundo a men[A]sagem [D]le[A]vai!
+      [A]Este convite [B7]de perdão,
+      [E7]Antes da vinda do [A]Mes-[E7]tre, pre[A]gai!
+      {eoc}
 
-      Forte é o braço daquele que dá
-      Salvação do Senhor.
-      Sua palavra declara que há
-      Graça e salvação!
-      Vós, ó remidos, bem alto cantai!
-      Ide, aos aflitos a paz proclamai!
-      Ide por todo lugar e mostrai
-      Graça e salvação!
+      [A]Forte é o braço daquele que dá
+      [E7]Salva[A]ção do Senhor!
+      [A]Sua palavra declara que há
+      [E7]Graça e salva[A]ção!
+      [E7]Vós, ó remidos, bem [A]alto cantai!
+      [E7]Ide, aos aflitos a [A]paz proclamai!
+      [A]Ide por [A7]todo o lu[D]gar [F#7]e mos[Bm]trai
+      [A/E]Graça e [E7]salva[A]ção!
 
-      Deus a mensagem por nós enviou:
-      Salvação do Senhor
-      São profundezas que nos revelou:
-      Graça e salvação!
-
-      Nós que sabemos da graça e do amor,
-      Vamos levá-los ao vil pecador!
-      Todos cantemos em alto louvor:
-      Graça e salvação!
+      [A]Deus a mensagem por nós enviou:
+      [E7]Salva[A]ção do Senhor!
+      [A]São profundezas que nos revelou:
+      [E7]Graça e salva[A]ção!
+      [E7]Nós que sabemos da [A]graça e do amor,
+      [E7]Vamos levá-los ao [A]vil pecador!
+      [A]Todos can[A7]temos em [D]al - [F#7]to lou[Bm]vor:
+      [A/E]Graça e [E7]salva[A]ção!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,39 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 513
 titulo: Triunfo
 versoes:
-  - chordpro: |-
-      Milhares de milhares
-      Eu vejo em santa luz;
-      São os guerreiros salvos,
-      Milícia de Jesus!
-      E tendo já completa
-      A longa luta aqui,
-      Com Cristo, seu Senhor e Rei,
-      Vão descansar ali.
+  - tom: C
+    chordpro: |-
+      [C]Milhares [F]de mi[C]lha-[C/E]res eu [F]vejo [G]em [Am]san - [F]ta [C/G] [G7]luz:
+      [C]São [F]os guer[C]reiros [C/E]sal[F]vos, mi - [C/G]lícia [G7]de [C]Je-sus!
+      E [G7]tendo [G/F]já com[C/E]pleta a [G7/D]longa luta [C]a-[G7]qui,
+      Com [C]Cristo, [C/E]seu Se[F]nhor e Rei, Vão [C/G]descansar [G7]a-[C]li.
 
-      Aleluia! Aleluia
-      A Cristo, seu Senhor!
-      Aleluia! Aleluia!
-      Vão ver seu Salvador.
+      {soc: Coro}
+      [G7]Aleluia! Ale[C]luia! A [G7]Cristo, seu Se[C]nhor,
+      [C/E]A[F]leluia! Ale[C/G]luia! Vão [F6]ver seu [G7]Salva[C]dor.
+      {eoc}
 
-      Que doces sinfonias,
-      Enchendo a terra e o céu!
-      Que coros de aleluias,
-      Rompendo além do véu!
-      É que chegou o dia,
-      O dia triunfal,
-      De Cristo, o Mestre, enfim, reinar,
-      Em glória divinal.
+      Que [C]doces [F]sin[C]fonias, [C/E]en[F]chen[G]do a [Am]terra e o [F]céu! [C/G] [G7]
+      Que [C]coros [F]de a[C]leluia, [C/E]rom-[F]pendo a[C/G]lém [G7]do [C]véu!
+      [G7]É [G/F]que che[C/E]gou o [G7/D]dia, o [C]dia triun-[G7]fal,
+      De [C]Cristo, o [C/E]Mestre, en[F]fim reinar, Em [C/G]glória [G7]di[C]vi-nal.
 
-      Então não há mais choro,
-      Não há mais tentação;
-      As dores, as tristezas,
-      Pra sempre fugirão.
-      Eis que os remidos todos
-      Verão seu Salvador,
-      E, transformados todos, sim,
-      Irão com o Senhor.
+      En[C]tão [F]não há [C]mais [C/E]choro, [F]não [G]há [Am]mais [F]ten-[C/G]ta - [G7]ção;
+      As [C]dores, [F]as tris[C]tezas, [C/E]pra [F]sempre [C/G]fu - [G7]gi - [C]rão.
+      Eis [G7]que os re[G/F]midos [C/E]todos ve[G7/D]rão seu [C]Salva-[G7]dor;
+      E, [C]transfor[C/E]mados [F]todos, sim, I[C/G]rão com o [G7]Se-[C]nhor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

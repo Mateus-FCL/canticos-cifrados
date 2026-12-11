@@ -1,38 +1,41 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 114
 titulo: A Vinda do Senhor
 versoes:
-  - chordpro: |-
-      Como foi para o céu, Jesus Cristo há de vir
-      Quando o som da trombeta ecoar;
-      Quando a voz do arcanjo no céu estrugir,
-      Eu irei com Jesus me encotrar.
+  - tom: A
+    chordpro: |-
+      [A]Como foi para o céu, Jesus [F#m]Cristo há de [Bm]vir
+      Quando o [Bm/A]som da trom[E/G#]beta e[A]co[D/E]ar;
+      Quando a [A]voz de um arcanjo no [F#m]céu estru[Bm]gir,
+      Eu i[Bm/A]rei com Je[E/G#]sus me encon[A]trar. [D/E]
 
-      {c: Coro}
-      Oh, que dia faustoso esse dia há de ser
-      Quando o som da trombeta ecoar;
-      Quando Cristo, nas nuvens, tiver de descer,
-      Para, assim, entre nós habitar!
+      {soc: Coro}
+      Oh, que [A]dia faus[C#m7]toso, esse [D]dia [D/E]há de [A]ser
+      Quando o [C#m7]som da trom[F#m]beta [B7]e[E7]coar;
+      Quando [A]Cristo, nas [C#7]nuvens, ti[D]ver de des[D#°]cer
+      Para, as[A]sim, entre [E7]nós habi[A]tar! [D] [A]
+      {eoc}
 
-      Nesse dia de glória meu corpo mortal
-      Semelhante ao de Cristo há de ser;
-      E já livre da morte, e já livre do mal,
-      O milênio de Cristo hei de ver.
+      Nesse [A]dia de glória, meu [F#m]corpo mor[Bm]tal
+      Seme[Bm/A]lhante ao de [E/G#]Cristo há de [A]ser; [D/E]
+      E já [A]livre da morte, e já [F#m]livre do [Bm]mal,
+      O mi[Bm/A]lênio de [E/G#]Cristo hei de [A]ver. [D/E]
 
-      Eu aqui, pela cruz, para o mundo morri,
-      Muita dor inda aqui sofrerei;
-      Minha vida com Cristo em meu Deus escondi,
-      E com Cristo eu aqui reinarei.
+      Eu a[A]qui, pela cruz, para o [F#m]mundo mor[Bm]ri,
+      Muita [Bm/A]dor inda a[E/G#]qui sofre[A]rei; [D/E]
+      Minha [A]vida com Cristo em meu [F#m]Deus escon[Bm]di,
+      E com [Bm/A]Cristo eu a[E/G#]qui reina[A]rei. [D/E]
 
-      Vem, Jesus, ó Senhor, vem depressa reinar,
-      Vem a paz e a justiça trazer;
-      Criação, povo teu, tudo almeja o raiar
-      Desse dia de glória e poder.
+      Vem Je[A]sus, ó Senhor, vem de[F#m]pressa rei[Bm]nar,
+      Vem a [Bm/A]paz e a jus[E/G#]tiça tra[A]zer; [D/E]
+      Cria[A]ção, povo teu, tudo al[F#m]meja o ra[Bm]iar
+      Desse [Bm/A]dia de [E/G#]glória e po[A]der. [D/E]
 
-      Este império do mal, vem, Senhor, destruir,
-      Vem, Esposo celeste, reinar!
-      Vem, ó Sol da Justiça, no mundo luzir;
-      Ó meu Rei, vem meu pranto estancar!
+      Este im[A]pério do mal, vem Se[F#m]nhor, destru[Bm]ir,
+      Vem, Es[Bm/A]poso ce[E/G#]leste, rei[A]nar! [D/E]
+      Vem, ó [A]Sol da justiça, no [F#m]mundo lu[Bm]zir;
+      Ó meu [Bm/A]Rei, vem meu [E/G#]pranto estan[A]car! [D/E]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

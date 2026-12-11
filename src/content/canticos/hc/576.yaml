@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 576
 titulo: Assim como estou
 versoes:
-  - chordpro: |-
-      Assim como estou: sem nada dizer,
-      Senão que por mim vieste a morrer.
-      E me convidaste a ti recorrer:
-      Bendito Jesus, me chego a ti!
+  - tom: F
+    chordpro: |-
+      As[F]sim [Bb]como [C]es[F]tou: sem nada dizer,
+      Se[Dm]não que por [Bb]mim [Gm]vieste a mor[C]rer.
+      E [C]me convidaste a [F]ti [G]recor[C]rer:
+      Ben[Gm]dito Je[Bb]sus, me che[C]go a [F]ti!
 
-      Assim como estou: sem mais demorar,
-      Minha alma do mal querendo limpar,
-      A ti, que de tudo me podes lavar:
-      Bendito Jesus, me chego a ti!
+      As[F]sim [Bb]como [C]es[F]tou: sem mais demorar,
+      Mi[Dm]nha alma do [Bb]mal que[Gm]rendo lim[C]par,
+      A [C]ti, que de tudo me [F]po[G]des la[C]var:
+      Ben[Gm]dito Je[Bb]sus, me [C]chego a [F]ti!
 
-      Assim como estou: em grande aflição.
-      Tão digno de morte e da perdição,
-      Rogando-te vida, com paz e perdão:
-      Bendito Jesus, me chego a ti!
+      As[F]sim [Bb]como [C]es[F]tou: em grande aflição.
+      Tão [Dm]digno de [Bb]morte e [Gm]da perdi[C]ção,
+      Ro[C]gando-te vida, com [F]paz [G]e per[C]dão:
+      Ben[Gm]dito Je[Bb]sus, me che[C]go a [F]ti!
 
-      Assim como estou: o teu grande amor
-      Me vence: e crendo em ti, sem temor,
-      Eu quero servir-te, divino Senhor!
-      - Bendito Jesus, me chego a ti!
+      As[F]sim [Bb]como [C]es[F]tou: o teu grande amor
+      Me [Dm]vence: e [Bb]crendo em [Gm]ti, sem te[C]mor,
+      Eu [C]quero servir-te, di[F]vi[G]no Se[C]nhor!
+      - Ben[Gm]dito Je[Bb]sus, me che[C]go a [F]ti!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

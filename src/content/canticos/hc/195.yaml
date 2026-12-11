@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 195
 titulo: Benigno Salvador
 versoes:
-  - chordpro: |-
-      Benigno Salvador! Com Tua aprovação,
-      Consagra em doce amor esta feliz união,
-      E sobre os noivos faz descer
-      A graça que lhes é mister.
+  - tom: D
+    chordpro: |-
+      Be[D]nigno [Bm]Sal[A]va[D]dor! Com [G]Tua aprova[A]ção,
+      Con[Bm]sa[E]gra em [A]doce amor es[G]ta fe[E]liz u[A]nião,
+      E [D]sobre os noivos faz descer
+      A [G]graça [D]que lhes [D]é [A]mis[D]ter.
 
-      Fá-los em paz andar unidos no Senhor,
-      E a vida aqui passar em terno e santo amor
-      Ligados no amor de Deus;
-      Caminhem juntos para os céus.
+      Fá-[D]los em [Bm]paz [A]an[D]dar u[G]nidos no Se[A]nhor,
+      E a [Bm]vi[E]da a[A]qui passar em [G]terno e [E]santo a[A]mor
+      Li[D]gados no amor de Deus;
+      Ca[G]minhem [D]juntos [D/A]pa[A]ra os [D]céus.
 
-      Ó digna-Te reger sua casa como Rei;
-      Seus corações manter dóceis,
-      à Tua lei; Livra-os de toda a tentação,
-      Consola-os na tribulação.
+      Ó [D]digna-[Bm]Te [A]re[D]ger sua [G]casa como [A]Rei;
+      Seus [Bm]co[E]ra[A]ções manter dó[G]ceis,
+      à [E]Tua [A]lei; Li[D]vra-os de toda a tentação,
+      Con[G]sola-os [D]na [D/A]tribu[A]la[D]ção.
 
-      Se o Salvador cumprir a nossa petição,
-      Podemos descobrir nesta bendita união
-      A sombra do celeste amor
-      Dos salvos e seu Salvador.
+      Se o [D]Salva[Bm]dor [A]cum[D]prir a [G]nossa peti[A]ção,
+      Po[Bm]de[E]mos [A]descobrir nes[G]ta ben[E]dita u[A]nião
+      A [D]sombra do celeste amor
+      Dos [G]sal[D]vos e seu [D/A]Sal[A]va[D]dor.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

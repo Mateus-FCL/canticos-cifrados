@@ -1,28 +1,33 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
-# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 191
 titulo: Eis a Nova
 pessoas:
   - Manuel A.de Souza (1886-1962)
 versoes:
-  - chordpro: |-
-      Oh que mensagem cheia da compaixão de Deus,
-      A do evangelho santo, que nos conduz aos céus!
-      Eis a Nova: Quem em Jesus confia,
-      DEle há de ter verdadira luz, vida perdão e alegria!
-      Incomparável graça, cheia de santo amor,
-      Que ao pecador perdido, trouxe o bom Salvador!
-      Eis a Nova: Quem em Jesus confia,
-      DEle há de ter verdadira luz, vida perdão e alegria!
-      Pois o pecado avilta, enche de escuridão,
-      A alma rebelde e errada, sob sua maldição!
-      Eis a Nova: Quem em Jesus confia,
-      DEle há de ter verdadira luz, vida perdão e alegria!
-      Temos na cruz de Cristo, benção e salvação,
-      Porta da vida aberta, única redenção!
-      Eis a Nova: Quem em Jesus confia,
-      DEle há de ter verdadira luz, vida perdão e alegria!
-      J.S.Fearis
+  - tom: A
+    chordpro: |-
+      [A]Oh! que men[A/C#]sagem [E4]che - [E]ia,
+      [Bm]Da compai[E7]xão de [D]Deus, [A]
+      [A]A do evan[A/C#]gelho [E/B]santo, [B7]Que nos conduz aos [E]céus! [E7]
+
+      {soc: Coro}
+      [E7]Eis [E/G#]a [A]nova: [F#m]Quem em Je[B7]sus con[E7]fia,
+      [A]Dele há de [E/D]ter verda[A/C#]deira [D]luz,
+      [A/E]Vida, perdão e ale[E7]gri - [A]a!
+      {eoc}
+
+      [A]Incompa[A/C#]rável [E4]gra-[E]ça,
+      [Bm]Cheia de [E7]santo a[D]mor, [A]
+      Que [A]ao peca[A/C#]dor per[E/B]dido, [B7]Trouxe o bom Salva[E]dor! [E7]
+
+      [A]Pois o pe[A/C#]cado a[E4]vil - [E]ta,
+      [Bm]Enche de [E7]escuri[D]dão [A]
+      [A]A alma re[A/C#]belde e er[E/B]rada, [B7]Sob sua maldi[E]ção! [E7]
+
+      [A]Temos na [A/C#]cruz de [E4]Cris-[E]to,
+      [Bm]Bênção e [E7]salva[D]ção; [A]
+      [A]Porta da [A/C#]vida a[E/B]berta; [B7]Única reden[E]ção! [E7]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 293
 titulo: Desejos Espirituais
 versoes:
-  - chordpro: |-
-      Em mim vem habitar, oh, vem, Jesus,
-      Em mim fazer brilhar a tua luz!
-      Eis a minha ambição: ter e sentir, Senhor,
-      Mais gratidão e mais amor.
+  - tom: G
+    chordpro: |-
+      [G]Em [C]mim vem [G]habitar, oh! [G]vem [D/F#] [C/E]Je - [D]sus
+      [G]Em [C]mim fa[G]zer brilhar [D]a tua [G]luz!
+      [C]Eis a minha am[C/D]bi[G]ção: [D]ter [D#°]e sen[Em]tir, Se[D]nhor,
+      [C]Mais grati[G]dão [Em] e [Am]mais [D]a[G]mor!
 
-      Os passos teus seguir eu quero, sim;
-      Servir e bendizer até o fim;
-      Eis o meu anelar, meu ideal maior:
-      Contigo andar, ó Salvador!
+      [G]Os [C]passos [G]teus seguir [G]eu [D/F#]que - [C/E]ro, [D]sim,
+      [G]Ser-[C]vir e [G]bendizer [D]até ao [G]fim;
+      [C]Eis o meu a[C/D]ne[G]lar, [D]meu [D#°]i-de[Em]al maior,
+      [C]Contigo an[G]dar, [Em] [Am]ó [D]Salva[G]dor!
 
-      Em meu interior, vem tu brilhar;
-      Faz-me, com mais ardor, da cruz falar.
-      Reveste o coração de teu excelso amor,
-      De retidão e de fervor!
+      [G]Em [C]meu in[G]terior, [G]vem [D/F#]Tu [C/E]bri - [D]lhar,
+      [G]Faz-[C]me, com [G]mais ardor, [D]da cruz fa[G]lar.
+      [C]Reveste o cora[C/D]ção [G]de [D]teu ex[D#°]cel[Em]so amor, [D]
+      [C]De reti[G]dão [Em] [Am]e [D]de fer[G]vor!
 
-      Oh, que consolação a Cristo amar,
-      Pois que com tanto amor me quis salvar!
-      nada me alegra mais, gozo não há maior
-      Que tua paz, ó Salvador!
+      [G]Oh! [C]que con[G]solação a [G]Cristo [D/F#] [C/E]a - [D]mar,
+      [G]Pois [C]que com [G]tanto amor [D]me quis sal[G]var!
+      [C]Nada me alegra [C/D]mais, [G]go - [D]zo [D#°]não há [Em]maior [D]
+      [C]Que tua [G]paz, [Em] [Am]ó [D]Salva[G]dor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

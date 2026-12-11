@@ -1,28 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 469
 titulo: Corajosos
 versoes:
-  - chordpro: |-
-      Um pendão real vos entregou o Rei,
-      A vós, soldados seus;
-      Corajosos, pois, de tudo o defendei,
-      Marchando para os céus.
+  - tom: A
+    chordpro: |-
+      [A]Um pendão real vos entre[E]gou o [A]Rei,
+      [F#m]A [E]vós, sol[E7]dados [A]seus; [E]
+      [A]Corajosos, pois, de tudo o de[E]fen[A]dei,
+      [F#m]Mar - [E]chando pa[B7]ra os [E]céus.
 
-      {c: Coro}
-      Com valor, sem temor,
-      Por Cristo prontos a sofrer,
-      Bem alto erguei o seu pendão,
-      Firmes sempre até morrer!
+      {soc: Coro}
+      Com va[Bm]lor, [E7] sem te[A]mor, [A7]
+      Por [D]Cristo prontos [B7]a so[E]frer, [E7]
+      Bem [A]alto er[A7]guei o [D]seu pen[Bm]dão,
+      [A/E]Firmes sempre a[E]té mor[A]rer! [E]
+      {eoc}
 
-      Eis formados já malignos batalhões,
-      Do grande usurpador!
-      Revelai-vos hoje bravos campeões;
-      Avante sem temor!
+      [A]Eis formados já malignos ba[E]ta[A]lhões,
+      [F#m]Do [E]grande usur[E7]pa[A]dor! [E]
+      [A]Revelai-vos hoje bravos cam[E]pe[A]ões;
+      [F#m]A - [E]vante [B7]sem te[E]mor!
 
-      Oh, sejamos todos a Jesus leais,
-      E a seu real pendão!
-      Os que na batalha sempre são fiéis
-      Com Ele reinarão.
+      Oh! [A]sejamos todos a Je[E]sus le[A]ais,
+      [F#m]E [E]à seu re[E7]al pen[A]dão! [E]
+      Os [A]que na batalha sempre [E]são fi[A]éis
+      [F#]Com [E]ele rei[B7]na[E]rão.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,34 +1,37 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 33
 titulo: Com Tua Mão Segura
 pessoas:
   - F.C Fanny Crosby
 versoes:
-  - chordpro: |-
-      Com Tua mão, segura bem a minha,
-      Pois eu tão fraco sou, ó Salvador!
-      Que não me atrevo a dar nem um só passo
-      Sem Teu amparo, meu Jesus Senhor!
+  - tom: Ab
+    chordpro: |-
+      [Ab]Com [Db/Ab]Tua mão, se[Ab]gura bem a [Eb]minha,
+      [Eb]Pois eu tão fraco [Bb]sou, ó Salva[Eb]dor!
+      [Ab]Que não me [Db/Ab]atrevo a [Ab]dar nem um só [Eb]passo
+      [Ab/C]Sem Teu am[Db]paro, [Eb]meu Jesus Se[Ab]nhor!
 
-      Com Tua mão, segura bem a minha,
-      E mais e mais unido a Ti, Jesus.
-      Ó traze-me, que nunca me desvie
-      De Ti, Senhor, a minha vida e luz!
+      [Ab]Com [Db]Tua [Ab]mão, se[Ab]gura bem a [Eb]minha,
+      [Eb]E mais e mais u[Bb]nido a Ti, Je[Eb]sus.
+      Ó tra[Db/Ab]ze-me, que [Ab]nunca me des[Eb]vie
+      [Ab/C]De Ti, Se[Db]nhor, a [Eb]minha vida e [Ab]luz!
 
-      Com Tua mão, segura bem a minha,
-      E, pelo mundo, alegre seguirei:
-      Mesmo onde as sombras caem mais escuras
-      Teu rosto vendo, nada temerei.
+      [Ab]Com [Db/Ab]Tua mão, se[Ab]gura bem a [Eb]minha,
+      [Eb]E, pelo mundo, a[Bb]legre segui[Eb]rei:
+      [Ab]Mesmo onde [Db/Ab]as sombras [Ab]caem mais es[Eb]curas
+      [Ab/C]Teu rosto [Db]vendo, [Eb]nada teme[Ab]rei.
 
-      E, se chegar à beira desse rio,
-      Que Tu por mim quiseste atravessar,
-      Com Tua mão segura bem a minha,
-      E sobre a morte eu hei de triunfar.
+      [Ab]E, se [Db/Ab]chegar à [Ab]beira desse [Eb]rio,
+      [Eb]Que Tu por mim qui[Bb]seste atraves[Eb]sar,
+      [Ab]Com [Db/Ab]Tua mão se[Ab]gura bem a [Eb]mi[Ab/C]nha,
+      E sobre a [Db]morte eu [Eb]hei de triun[Ab]far.
 
-      Quando voltares esses céus rompendo,
-      segura bem a minha mão, Senhor,
-      E, meu Jesus, ó leva-me contigo,
-      Para onde eu goze Teu eterno amor.
+      [Ab]Quando [Db/Ab]voltares [Ab]esses céus rom[Eb]pendo,
+      [Eb]segura bem a [Bb]minha mão, Se[Eb]nhor,
+      [Ab]E, meu [Db/Ab]Jesus, ó [Ab]leva-me con[Eb]ti[Ab/C]go,
+      Para onde eu [Db]goze [Eb]Teu eterno a[Ab]mor.
+      Autor: F.C Fanny Crosby
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

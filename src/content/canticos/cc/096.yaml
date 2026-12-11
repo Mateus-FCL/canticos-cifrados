@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 96
 titulo: Deslumbrante
@@ -6,32 +6,34 @@ pessoas:
   - Antonio José S.Neves (1827-1874)
   - Robert Lowry (1826-1899)
 versoes:
-  - chordpro: |-
-      Se nos cega o sol ardente,
-      Quando visto em seu fulgor;
-      Quem contemplará Aquele,
-      Que do sol é Criador?
-      Patriarcas nem profetas,
-      O chegaram a avistar;
-      Nem Adão chegou a ve-lo,
-      Antes mesmo de pecar.
+  - tom: E
+    chordpro: |-
+      [E]Se nos cega o [C#m]sol ar[F#m]dente,
+      [B7/4]Quando [B7]visto em [A]seu ful[E]gor,
+      [E]Quem contempla[C#m]rá, A[F#m]quele
+      [B7/4]Que do [B7]sol é [E]cria[E/G#]dor?
+      [A]Patriarcas, [E]nem profetas,
+      [B7/4]O che[B7]garam a [A]avis[E]tar, [E/G#]
+      [A]Nem Adão che[E]gou [G#m]a [C#m]vê-lo,
+      [F#m]Antes mesmo [B7]de pe[E]car.
 
-      Luz pra qual o sol é trevas,
-      Quem Te pode contemplar?
-      Nossos olhos nus, humanos,
-      Não Te podem encarar;
-      Fogo em cima da arca santa,
-      Sarça ardente no Sinai,
-      São figuras só, da glória,
-      Do Senhor do Eterno Pai.
+      [E]Luz, pra qual o [C#m]sol é [F#m]trevas,
+      [B7/4]Quem te [B7]pode [A]contem[E]plar?
+      [E]Nossos olhos [C#m]nus, hu[F#m]manos,
+      [B7/4]Não te po[B7]dem en[E]ca[E/G#]rar.
+      [A]Fogo em cima da [E]Arca Santa,
+      [B7/4]Sarça ar[B7]dente [A]no Si[E]nai, [E/G#]
+      [A]São figuras [E]só da [G#m]gló - [C#m]ria,
+      [F#m]Do Senhor, do e[B7]terno [E]Pai.
 
-      Para ter-mos nós com Ele,
-      Franca e doce comunhão;
-      Cristo, o Filho fez-se carne,
-      Fez-se nossa redenção;
-      Para que na glória eterna,
-      Nós miremo-Lo sem véu;
-      Cristo padeceu a morte,
-      Nova entrada abrindo ao céu.
+      [E]Para termos [C#m]nós com [F#m]Ele,
+      [B7/4]Franca e [B7]doce [A]comu[E]nhão,
+      [E]Cristo, o Filho, [C#m]fez-se [F#m]carne,
+      [B7/4]Fez-se nossa [B7]reden[E]ção. [E/G#]
+      [A]Para que na [E]glória eterna,
+      [B7/4]Nós mi[B7]remo-lo [A]sem [E]véu, [E/G#]
+      [A]Cristo pade[E]ceu a [G#m]mor - [C#m]te,
+      [F#m]Nova entrada [B7]abrindo ao [E]céu.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,30 +1,40 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 108
 titulo: Chamada Final
 pessoas:
   - James Milton Black (1856-1938)
 versoes:
-  - chordpro: |-
-      Quando Cristo sua trombeta lá no céu mandar tocar,
-      Quando o dia mui glorioso lá romper;
-      E aos remidos desta terra meu Jesus se incorporar,
-      E fizer-se então chamada lá estarei.
+  - tom: G
+    chordpro: |-
+      [G]Quando Cristo sua trom[G/B]beta,
+      Lá do [C]céu mandar to[G]car,
+      Quando o [G]dia [D/F#]mui glo[Em]rioso [A7]lá rom[Am7]per, [D]
+      E aos re[G]midos desta [G/B]terra,
+      Meu Je[C]sus se incorpo[G]rar,
+      E fi[G]zer-se, en[G/B]tão, cha[C]mada, [D]lá esta[G]rei. [C/D]
 
-      {c: Coro}
-      Quando se fizer chamada;
-      quando se fizer chamada,
-      Quando se fizer chamada,
-      Quando se fizer chamada lá estarei!
+      {soc: Coro}
+      Quando [G]se fizer cha[G/B]mada,
+      Quando [Am/C]se fizer cha[D7]mada
+      [D/C]Quando [G/B]se [F/G]fizer [C/G]chama - [F7/9]da,
+      Quando [G/D]se fizer cha[C/D]mada
+      Lá esta[G]rei!
+      {eoc}
 
-      Neste tão glorioso dia quando o crente ressurgir,
-      E da glória de Jesus participar.
-      Quando os crentes ressurgidos o saudarem no porvir,
-      E fizer-se então chamada lá estarei.
+      Nesse [G]tão glorioso [G/B]dia,
+      Quando o [C]crente ressur[G]gir
+      E da [G]glória [D/F#]de Je[Em]sus par[A7]tici[Am]par, [D]
+      Quando os [G]crentes ressur[G/B]gidos,
+      O sau[C]darem no por[G]vir,
+      E fi[G]zer-se, en[G/B]tão, cha[C]mada, [D]lá esta[G]rei. [C/D]
 
-      Lidarei então prá Cristo té o dia terminar,
-      Falarei do Seu amor por nós aqui.
-      Quando pois findar a vida e o labor aqui cessar,
-      E fizer-se então chamada lá estarei.
+      Lida[G]rei, então pra [G/B]Cristo,
+      Té o [C]dia termi[G]nar;
+      Fala[G]rei do [D/F#]seu a[Em]mor por [A7]nós a[Am]qui. [D]
+      Quando, [G]pois, findar a [G/B]vida,
+      E o la[C]bor aqui ces[G]sar,
+      E fi[G]zer-se en[G/B]tão cha[C]mada, [D]lá esta[G]rei. [C/D]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

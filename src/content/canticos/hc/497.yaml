@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 497
 titulo: Meu Bom Salvador
 versoes:
-  - chordpro: |-
-      Jesus é precioso, meu bom Salvador,
-      Pra sempre O louvo, pois deu-me a luz;
-      Se débil me encontro me dá Seu vigor,
-      Pra mim é precioso Jesus!
+  - tom: G
+    chordpro: |-
+      Je[G]sus é precioso, meu [C]bom Salva[G]dor,
+      Pra [D]sempre O louvo, pois [G]deu-me a [D]luz;
+      Se [G]débil me encontro me dá Seu vi[C]gor,
+      Pra [D]mim é precioso Je[G]sus!
 
       {soc: Coro}
-      Precioso é Jesus, meu Jesus!
-      Precioso é Jesus, minha luz!
-      Que glória será o Seu rosto mirar!
-      Pra mim é precioso Jesus!
+      Pre[G]cioso é Jesus, meu Jesus!
+      Pre[D]cioso é Jesus, minha [G]luz!
+      Que [G]glória será o Seu rosto mi[C]rar!
+      Pra [D]mim é precioso Je[G]sus!
       {eoc}
 
-      Andando no mundo, sem Deus, a vagar,
-      Na senda do mal, que a morte conduz,
-      Me disse Jesus: “Eu te quero salvar”
-      Pra mim á precioso Jesus!
+      An[G]dando no mundo, sem [C]Deus, a va[G]gar,
+      Na [D]senda do mal, que a [G]morte con[D]duz,
+      Me [G]disse Jesus: “Eu te quero sal[C]var”
+      Pra [D]mim á precioso Je[G]sus!
 
       {soc: Coro}
-      Precioso é Jesus, meu Jesus!
-      Precioso é Jesus, minha luz!
-      Que glória será o Seu rosto mirar!
-      Pra mim é precioso Jesus!
+      Pre[G]cioso é Jesus, meu Jesus!
+      Pre[D]cioso é Jesus, minha [G]luz!
+      Que [G]glória será o Seu rosto mi[C]rar!
+      Pra [D]mim é precioso Je[G]sus!
       {eoc}
 
-      Já por Sua graça, eu posso gozar;
-      Encheu-me de gozo do reino da luz;
-      Contemplo por fé, meu celeste lugar.
-      Pra mim é precioso Jesus!
+      Já [G]por Sua graça, eu [C]posso go[G]zar;
+      En[D]cheu-me de gozo do [G]reino da [D]luz;
+      Con[G]templo por fé, meu celeste lu[C]gar.
+      Pra [D]mim é precioso Je[G]sus!
 
       {soc: Coro}
-      Precioso é Jesus, meu Jesus!
-      Precioso é Jesus, minha luz!
-      Que glória será o Seu rosto mirar!
-      Pra mim é precioso Jesus!
+      Pre[G]cioso é Jesus, meu Jesus!
+      Pre[D]cioso é Jesus, minha [G]luz!
+      Que [G]glória será o Seu rosto mi[C]rar!
+      Pra [D]mim é precioso Je[G]sus!
       {eoc}
 
-      Jesus é precioso, pois me quis salvar,
-      Morrendo por mim pendurado na cruz,
-      E mui glorioso virá me buscar,
-      Pra mim é precioso Jesus!
+      Je[G]sus é precioso, pois [C]me quis sal[G]var,
+      Mor[D]rendo por mim pendu[G]rado na [D]cruz,
+      E [G]mui glorioso virá me bus[C]car,
+      Pra [D]mim é precioso Je[G]sus!
 
       {soc: Coro}
-      Precioso é Jesus, meu Jesus!
-      Precioso é Jesus, minha luz!
-      Que glória será o Seu rosto mirar!
-      Pra mim é precioso Jesus!
+      Pre[G]cioso é Jesus, meu Jesus!
+      Pre[D]cioso é Jesus, minha [G]luz!
+      Que [G]glória será o Seu rosto mi[C]rar!
+      Pra [D]mim é precioso Je[G]sus!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

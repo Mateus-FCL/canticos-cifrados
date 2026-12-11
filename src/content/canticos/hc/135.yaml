@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 135
 titulo: O Nome Precioso
 versoes:
-  - chordpro: |-
+  - tom: Bb
+    chordpro: |-
       Teu nome é precioso, amado Salvador,
-      E grande, glorioso, nos enche de amor,
+      E [F]grande, glo[Bb]rioso, nos [C]enche de a[F]mor,
       Nós todos Te adoramos com verdadeira fé,
-      Também nos humilhamos, aos Teus santos pés.
+      Tam[Eb]bém nos humi[Bb]lhamos, [F]aos Teus santos [Bb]pés.
 
       {soc: Coro}
-      Quantas bênçãos prometidas
-      No Teu nome, ó Salvador!
+      [Bb]Quantas bênçãos prome[Eb]tidas
+      [F]No Teu nome, ó Salva[Bb]dor!
       Hoje tenho vida. Graça é concedida,
-      No Teu nome, ó Salvador!
+      [Bb/F]No Teu nome, ó [C]Sal[F]va[Bb]dor!
       {eoc}
 
       Teu nome é sagrado, nos dá consolação;
-      Por Ele foi-nos dado, do céu, real perdão;
-      Aviva a esperança, aumenta nosso amor,
-      Dá firme confiança e mais do Teu vigor.
+      Por [F]Ele foi-nos [Bb]dado, do [C]céu, real per[F]dão;
+      A[Bb]viva a espe[F]rança, aumenta nosso a[Bb]mor,
+      Dá [Eb]firme con[Bb]fiança e [F]mais do Teu vi[Bb]gor.
 
       {soc: Coro}
-      Quantas bênçãos prometidas
-      No Teu nome, ó Salvador!
+      [Bb]Quantas bênçãos prome[Eb]tidas
+      [F]No Teu nome, ó Salva[Bb]dor!
       Hoje tenho vida. Graça é concedida,
-      No Teu nome, ó Salvador!
+      [Bb/F]No Teu nome, ó [C]Sal[F]va[Bb]dor!
       {eoc}
 
       Teu nome é nossa vida e paz, ó Salvador!
       A arca oferecida ao pobre pecador;
-      Por Ele abençoada é toda a nação,
-      Que foi predestinada à grande vocação.
+      [Bb]Por Ele aben[F]çoada é toda a na[Bb]ção,
+      Que [Eb]foi predesti[Bb]nada à [F]grande voca[Bb]ção.
 
       {soc: Coro}
-      Quantas bênçãos prometidas
-      No Teu nome, ó Salvador!
+      [Bb]Quantas bênçãos prome[Eb]tidas
+      [F]No Teu nome, ó Salva[Bb]dor!
       Hoje tenho vida. Graça é concedida,
-      No Teu nome, ó Salvador!
+      [Bb/F]No Teu nome, ó [C]Sal[F]va[Bb]dor!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

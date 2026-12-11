@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 135
 titulo: Louvor
@@ -6,31 +6,25 @@ pessoas:
   - John Jenkins Husband (1760-1825)
   - William Paton MacKay (1847-1929)
 versoes:
-  - chordpro: |-
-      Louvamos Te ó Deus,
-      pelo Dom de Jesus;
-      Que por nós pecadores
-      foi morto na cruz.
+  - tom: G
+    chordpro: |-
+      Lou[G]vamos-te, [C]ó [G]Deus, Pelo dom de Jesus,
+      Que por [G/B]nós peca[C]do-[G]res, Foi [A7]morto na [D7]cruz.
 
-      {c: Coro}
-      Aleluia toda a glória,
-      Te rendemos sem fim,
-      Aleluia Tua graça,
-      imploramos amém!
+      {soc: Coro}
+      Ale[G]luia, [C7M]toda a [G/B]glória,
+      Te ren[C]de-[G]mos, [Em]sem [D]fim;
+      Ale[G]lu - [D/F#]ia, tua [Em]graça, [Em/D]Implo[Am/C]ramos. [C/D]A - [G]mém!
+      {eoc}
 
-      Louvamos Te ó Deus,
-      e ao Teu Filho de amor;
-      Que foi morto mas vive,
-      Supremo Senhor.
+      Lou[G]vamos-te, [C]ó [G]Deus, E ao teu Filho de amor,
+      Que foi [G/B]morto, mas [C]vi - [G]ve, Su[A7]premo Se[D7]nhor.
 
-      Louvamos Te ó Deus,
-      pelo Espírito luz;
-      Que nos tira das trevas
-      e a Cristo conduz.
+      Lou[G]vamos-te, [C]ó [G]Deus, Pelo Espírito, luz
+      Que nos [G/B]tira das [C]tre-[G]vas, E a [A7]Cristo con[D7]duz.
 
-      Oh vem nos encher,
-      de celeste fervor;
-      E fazer nos fruir
-      Teu afável amor.
+      Oh, [G]vem nos [C]en-[G]cher, De celeste fervor,
+      E fa[G/B]zer-nos [C]fru - [G]ir, Teu a[A7]fável a[D7]mor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

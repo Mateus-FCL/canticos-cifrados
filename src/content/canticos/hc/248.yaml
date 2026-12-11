@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 248
 titulo: Hosana e Glória
 versoes:
-  - chordpro: |-
-      Já perto de Betfagé, o Mestre ordenou:
-      “Ó ide à aldeia, que avistando estou,
-      Trazei-Me um jumentinho, no qual ninguém montou
-      Dizei aos que perguntem: "Jesus requisitou".
+  - tom: Eb
+    chordpro: |-
+      Já [Eb]perto de Betfagé, o Mestre orde[Bb]nou:
+      “[Bb]Ó ide à aldeia, que avistando es[Eb]tou,
+      Tra[Eb]zei-Me um jumentinho, no [C]qual ninguém mon[Fm]tou
+      Di[F]zei aos que per[Bb]guntem: "Jesus requisi[Eb]tou".
 
       {soc: Coro}
-      Hosana e glória davam ao Senhor Jesus,
-      O Rei que vem trazendo amor, poder e luz;
-      Também vem concedendo eficaz perdão;
-      Por isso O louvam de todo o coração.
+      Ho[Eb]sana e glória davam [C]ao Senhor Je[Fm]sus,
+      O [Bb]Rei que vem trazendo amor, poder e [Eb]luz;
+      Tam[Eb]bém vem concedendo e[C]ficaz per[Fm]dão;
+      Por [Bb]isso O louvam de todo o cora[Eb]ção.
       {eoc}
 
-      Trouxeram o jumentinho, no qual Jesus montou,
-      Com ramos o caminho o povo enfeitou;
-      A que de Sião é filha, á logo lhe dizei:
-      Não temas mas exulta, aí vem o Rei.
+      Trou[Eb]xeram o jumentinho, no qual Jesus mon[Bb]tou,
+      Com [Bb]ramos o caminho o povo enfei[Eb]tou;
+      A [Eb]que de Sião é filha, á [C]logo lhe di[Fm]zei:
+      Não [F]temas mas e[Bb]xulta, aí vem o Rei.
 
       {soc: Coro}
-      Hosana e glória davam ao Senhor Jesus,
-      O Rei que vem trazendo amor, poder e luz;
-      Também vem concedendo eficaz perdão;
-      Por isso O louvam de todo o coração.
+      Ho[Eb]sana e glória davam [C]ao Senhor Je[Fm]sus,
+      O [Bb]Rei que vem trazendo amor, poder e [Eb]luz;
+      Tam[Eb]bém vem concedendo e[C]ficaz per[Fm]dão;
+      Por [Bb]isso O louvam de todo o cora[Eb]ção.
       {eoc}
 
-      No monte das Oliveiras, ouviu-se um clamor:
-      “Bendito o Rei que é vindo em nome do Senhor”;
+      No [Eb]monte das Oliveiras, ouviu-se um cla[Bb]mor:
+      “Ben[Bb]dito o Rei que é vindo em nome do Se[Eb]nhor”;
       Jesus diz aos que o mandam calar a multidão:
-      “Se estes se calarem, as pedras clamarão”.
+      “Se [F]estes se ca[Bb]larem, as pedras clama[Eb]rão”.
 
       {soc: Coro}
-      Hosana e glória davam ao Senhor Jesus,
-      O Rei que vem trazendo amor, poder e luz;
-      Também vem concedendo eficaz perdão;
-      Por isso O louvam de todo o coração.
+      Ho[Eb]sana e glória davam [C]ao Senhor Je[Fm]sus,
+      O [Bb]Rei que vem trazendo amor, poder e [Eb]luz;
+      Tam[Eb]bém vem concedendo e[C]ficaz per[Fm]dão;
+      Por [Bb]isso O louvam de todo o cora[Eb]ção.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

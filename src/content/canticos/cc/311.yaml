@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 311
 titulo: Confiança
@@ -6,10 +6,12 @@ pessoas:
   - Elisha A.Hoffmann (1839-1929)
   - Henry M. Wright (1849-1931)
 versoes:
-  - chordpro: |-
-      Sobre a cruz por meus pecados,
-      Quis Jesus por mim morrer
-      Em Jesus refugiado;
-      Nada tenho que temer
+  - tom: G
+    chordpro: |-
+      [G]Sobre a cruz por [G/B]meus pe[C6]cados,
+      Quis Je[Am]sus por [D7]mim mor[G]rer.
+      [G/B]Em Je[C]sus refu[G]giado,
+      Nada [D7]tenho que te[G]mer. [C] [G]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

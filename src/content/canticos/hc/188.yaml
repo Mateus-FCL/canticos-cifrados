@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 188
 titulo: O Gozo do Céu
 versoes:
-  - chordpro: |-
-      Bem sei, muitos não podem compreender
-      Porque feliz é o meu viver;
-      Entrar na Canaã de santo prazer,
-      É gozo do céu para mim.
-      É gozo do céu para mim;
-      Sim, gozo do céu para mim;
-      Entrar na Canaã de santo prazer,
-      É gozo do céu para mim.
+  - tom: G
+    chordpro: |-
+      Bem [G]sei, muitos não podem [D]compreender
+      Por[D]que feliz é o meu vi[G]ver;
+      En[G]trar na Canaã de [C]santo prazer,
+      É [D]gozo do céu para [G]mim.
+      É [G]gozo do céu para [D]mim;
+      Sim, [D]gozo do céu para [G]mim;
+      En[G]trar na Canaã de [C]santo prazer,
+      É [D]gozo do céu para [G]mim.
 
-      Os lindos acordes celestes ouvir,
-      No Evangelho que recebi;
-      Confiar em Jesus e segui-Lo aqui,
-      É gozo do céu para mim.
-      É gozo do céu para mim;
-      Sim, gozo do céu para mim;
-      Confiar em Jesus e segui-Lo aqui,
-      É gozo do céu para mim.
+      Os [G]lindos acordes ce[D]lestes ouvir,
+      No E[D]vangelho que rece[G]bi;
+      Con[G]fiar em Jesus e se[C]gui-Lo aqui,
+      É [D]gozo do céu para [G]mim.
+      É [G]gozo do céu para [D]mim;
+      Sim, [D]gozo do céu para [G]mim;
+      Con[G]fiar em Jesus e se[C]gui-Lo aqui,
+      É [D]gozo do céu para [G]mim.
 
-      Possuir o meu ser transformado em luz
-      Ter o ‘spírito de Jesus,
-      Negar a mim mesmo e tomar minha cruz,
-      É gozo do céu para mim.
-      É gozo do céu para mim;
-      Sim, gozo do céu para mim;
-      Negar a mim mesmo e tomar minha cruz,
-      É gozo do céu para mim.
+      Pos[G]suir o meu ser transfor[D]mado em luz
+      Ter [D]o ‘spírito de Je[G]sus,
+      Ne[G]gar a mim mesmo e to[C]mar minha cruz,
+      É [D]gozo do céu para [G]mim.
+      É [G]gozo do céu para [D]mim;
+      Sim, [D]gozo do céu para [G]mim;
+      Ne[G]gar a mim mesmo e to[C]mar minha cruz,
+      É [D]gozo do céu para [G]mim.
 
-      A vida eterna, em Cristo, gozar,
-      O que é “lá de cima” buscar,
-      Deixar meu Jesus em minha alma reinar,
-      É gozo do céu para mim.
-      É gozo do céu para mim;
-      Sim, gozo do céu para mim;
-      Deixar meu Jesus em minh'alma reinar,
-      É gozo do céu para mim.
+      A [G]vida eterna, em [D]Cristo, gozar,
+      O [D]que é “lá de cima” bus[G]car,
+      Dei[G]xar meu Jesus em minha [C]alma reinar,
+      É [D]gozo do céu para [G]mim.
+      É [G]gozo do céu para [D]mim;
+      Sim, [D]gozo do céu para [G]mim;
+      Dei[G]xar meu Jesus em mi[C]nh'alma reinar,
+      É [D]gozo do céu para [G]mim.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

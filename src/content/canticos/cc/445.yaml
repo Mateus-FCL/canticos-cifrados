@@ -1,39 +1,33 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 445
 titulo: Deves Divulgar
 versoes:
-  - chordpro: |-
-      Oh, que bela e doce história
-      Do bom Pai celestial,
-      Que nos vendo extraviados,
-      Em perigo sem igual,
-      Enviou seu Filho amado
-      Pra todos nós salvar!
-      Tão bela história, crente,
-      Tu deves divulgar!
+  - tom: G
+    chordpro: |-
+      [G]Oh! que bela e [C]doce his[D7]tória do bom [Am]Pai ce[D7]les[G]tial,
+      Que nos [G]vendo ex[Dm7]travi - [G7]a - [C]dos,
+      Em pe[G/D]rigo [D]sem i[G]gual,
+      En[D7]viou seu Filho a[G]mado [G/B]pra [C]todos [A/C#]nós sal[D]var!
+      Que [G]bela his[G7]tória, [C]crente, tu [G]deves [D7]divul[G]gar!
 
-      Sim, tu, irmão, tens que contar
-      A história de Jesus;
-      Seus feitos e palavras
-      Tu deves divulgar!
+      {soc: Coro}
+      Sim, [G]tu, ir[G7]mão, tens [C]que contar
+      A his[G]tória de Je[D7]sus;
+      Seus [G]feitos [G7]e pa[C]lavras tu [G]deves [D7]divul[G]gar! [F] [C]
+      {eoc}
 
-      Esta bela história é sempre
-      Poderosa pra salvar,
-      Transformando e abençoando
-      Quem a Cristo quer chegar.
-      Mas há muitos infelizes
-      Sem compreender a luz;
-      A eles vai e conta
-      A história de Jesus!
+      Esta [G]bela his[C]tória é [D7]sempre pode[Am]rosa [D7]pra sal[G]var,
+      Transfor[G]mando e a[Dm7]bençoan - [G7]do [C]
+      Quem a [G/D]Cristo [D]quer che[G]gar.
+      Mas há [D7]muitos infe[G]lizes [G/B]sem [C]compreen[A/C#]der a [D]luz;
+      A [G]eles [G7]vai e [C]conta a his[G]tória [D7]de Je[G]sus!
 
-      Oh, não digas que não podes
-      Essa história anunciar!
-      Faze tudo ao teu alcance
-      Para Cristo sempre honrar!
-      Vamos, crentes, proclamando
-      Jesus, o Salvador
-      A bela e doce história
-      De Deus e seu amor!
+      Oh! não [G]digas [C]que não [D7]podes, Essa his[Am]tória [D7]anunci[G]ar;
+      Faze [G]tudo ao [Dm7]teu al[G7]can-[C]ce,
+      Para a [G/D]Cristo [D]sempre hon[G]rar!
+      [D7]Vamos, crentes, procla[G]mando [G/B]Je-[C]sus, o [A/C#]Salva[D]dor,
+      A [G]bela e [G7]linda his[C]tória de [G]Deus e [D7]seu a[G]mor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

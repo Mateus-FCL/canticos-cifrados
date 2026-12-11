@@ -1,32 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 564
 titulo: Mais um Templo
 versoes:
-  - chordpro: |-
-      Hoje, inaugura-se aqui, santo Deus,
-      Mais um padrão de teu amor;
-      Um novo templo, fanal para os céus,
-      Causa de mais louvor!
+  - tom: G
+    chordpro: |-
+      [G]Hoje, inaugura-se a[C/D]qui, santo [G]Deus,
+      [Bm]Mais um pa[Em]drão [C/D]do teu a[G]mor;
+      [C/D]Um novo [G]templo, fa[C/D]nal para os [G]céus,
+      [Bm]Causa de [D7]mais lou[G]vor!
 
-      Casa de cultos e fonte de luz,
-      Onde o Senhor dá salvação
-      Pelo evangelho que trouxe Jesus
-      Com tanta compaixão!
+      {soc: Coro}
+      [D7]Glória a [G]Deus, [D7]glória a [G]Deus!
+      Cantem os [Bm]filhos [D7]teus!
+      [G]Glória a [C]Deus, [C/D]glória a [G]Deus!
+      [C]Glória nos [G]al-[D]tos [G]céus!
+      {eoc}
 
-      Marco sublime da proclamação
-      Do teu amor, do teu querer;
-      Os pecadores aqui ouvirão
-      Qual é o seu dever.
+      [G]Casa de cultos e [C/D]fonte de [G]luz,
+      [Bm]Onde o Se[Em]nhor [C/D]dá salva[G]ção
+      [C/D]Pelo e[G]vangelho que [C/D]trouxe Je[G]sus
+      [Bm]Com tanta [D7]compai[G]xão!
 
-      Seja esta casa lugar de oração,
-      Habitação certa de Deus,
-      Porta do céu e lugar de perdão,
-      Vida de paz dos céus!
-
-      Glória a Deus, glória a Deus!
-      Cantem os filhos teus!
-      Glória a Deus, glória a Deus!
-      Glória nos altos céus! ( bis )
+      [G]Marco sublime da [C/D]procla[G]mação
+      [Bm]Do teu a[Em]mor, [C/D]do teu que[G]rer;
+      [C/D]Os peca[G]dores a[C/D]qui ouvi[G]rão
+      [Bm]Qual é o [D7]seu de[G]ver.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

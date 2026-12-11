@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 131
 titulo: De Valor Em Valor
 versoes:
-  - chordpro: |-
-      Só em Ti, meu Senhor eu desejo estar,
-      E também receber Tua luz;
-      De valor em valor só por Ti avançar,
-      Ó me traz junto a Ti, meu Jesus.
+  - tom: Ab
+    chordpro: |-
+      Só em [Ab]Ti, meu Senhor eu de[Db]sejo estar,
+      E tam[Ab]bém rece[Bb]ber Tua [Eb]luz;
+      De va[Ab]lor em valor só por [Db]Ti avançar,
+      Ó me [Ab]traz junto a [Bb]Ti, meu [Eb]Je[Ab]sus.
 
       {soc: Coro}
-      Eu desejo, ó Deus, em Jesus habitar;
-      Pois minh’alma suspira por Ti;
-      De valor em valor, e na fé aumentar,
-      Para que vejam Cristo em mim.
+      Eu de[Eb]sejo, ó Deus, em Je[Ab]sus habitar;
+      Pois mi[Bb]nh’alma suspira por [Eb]Ti;
+      De va[Ab]lor em valor, e na [Db]fé aumentar,
+      Para [Ab]que vejam [Bb]Cristo [Eb]em [Ab]mim.
       {eoc}
 
-      O caminho, Senhor, faz-me mais conhecer,
-      Que me leva à santa Sião;
-      Por Teu grande favor, e com muito prazer
-      Entrarei na eternal mansão.
+      O ca[Ab]minho, Senhor, faz-me [Db]mais conhecer,
+      Que me [Ab]leva à [Bb]santa [Eb]Sião;
+      Por Teu [Ab]grande favor, e com [Db]muito prazer
+      Entra[Ab]rei na e[Bb]ternal [Eb]man[Ab]são.
 
       {soc: Coro}
-      Eu desejo, ó Deus, em Jesus habitar;
-      Pois minh’alma suspira por Ti;
-      De valor em valor, e na fé aumentar,
-      Para que vejam Cristo em mim.
+      Eu de[Eb]sejo, ó Deus, em Je[Ab]sus habitar;
+      Pois mi[Bb]nh’alma suspira por [Eb]Ti;
+      De va[Ab]lor em valor, e na [Db]fé aumentar,
+      Para [Ab]que vejam [Bb]Cristo [Eb]em [Ab]mim.
       {eoc}
 
-      Tua mão, ó Senhor! Queira me proteger,
-      E dos males daqui me livrar;
-      Na manhã d’esplendor, eu também quero ser
-      Dos fiéis, que vão ressuscitar.
+      Tua [Ab]mão, ó Senhor! Queira [Db]me proteger,
+      E dos [Ab]males da[Bb]qui me li[Eb]vrar;
+      Na [Ab]manhã d’esplendor, eu tam[Db]bém quero ser
+      Dos [Ab]fiéis, que vão [Bb]ressus[Eb]ci[Ab]tar.
 
       {soc: Coro}
-      Eu desejo, ó Deus, em Jesus habitar;
-      Pois minh’alma suspira por Ti;
-      De valor em valor, e na fé aumentar,
-      Para que vejam Cristo em mim.
+      Eu de[Eb]sejo, ó Deus, em Je[Ab]sus habitar;
+      Pois mi[Bb]nh’alma suspira por [Eb]Ti;
+      De va[Ab]lor em valor, e na [Db]fé aumentar,
+      Para [Ab]que vejam [Bb]Cristo [Eb]em [Ab]mim.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

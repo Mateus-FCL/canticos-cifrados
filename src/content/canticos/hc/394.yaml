@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 394
 titulo: A Mão ao Arado!
 versoes:
-  - chordpro: |-
-      Quem sua mão ao arado já pôs,
+  - tom: Eb
+    chordpro: |-
+      Quem sua [Eb]mão ao arado já pôs,
       Constante precisa ser;
       O sol declina e, logo após,
-      Vai escurecer.
-      Avante, em Cristo pensando,
-      Em oração vigiando,
-      Com gozo e amor trabalhando,
-      Pra teu Senhor.
+      Vai es[Eb]cu[Bb]re[Eb]cer.
+      [Eb]Avante, em Cristo pen[Bb]sando,
+      [Bb]Em oração vi[Eb]giando,
+      [Eb]Com gozo e amor traba[Ab]lhando,
+      Pra [Bb]teu Se[Eb]nhor.
 
-      Não desanimes, por ser tua cruz
-      Maior que a de teu irmão;
-      A mais pesada levou teu Jesus,
-      Te consola, então;
-      A tua cruz vai levando,
-      Como Jesus perdoando.
-      Alegremente andando
-      Pra o lindo céu.
+      [Eb]Não desanimes, por ser tua cruz
+      [Bb]Maior que a de teu ir[Eb]mão;
+      [Eb]A mais pesada le[Fm]vou teu Jesus,
+      Te con[Eb]so[Bb]la, en[Eb]tão;
+      [Eb]A tua cruz vai le[Bb]vando,
+      [Bb]Como Jesus per[Eb]doando.
+      [Eb]Alegremente an[Ab]dando
+      Pra o [Bb]lindo [Eb]céu.
 
-      Sê bom soldado de Cristo Jesus,
-      Sofrendo as aflições,
-      Não sufocando a mensagem da cruz,
-      Nas perseguições;
-      Vai Seu amor proclamando,
-      Novas de paz, sim, levando.
-      Aos que estão aguardando
-      A salvação.
+      [Eb]Sê bom soldado de [Fm]Cristo Jesus,
+      So[Bb]frendo as afli[Eb]ções,
+      [Eb]Não sufocando a [Fm]mensagem da cruz,
+      Nas per[Eb]se[Bb]gui[Eb]ções;
+      [Eb]Vai Seu amor procla[Bb]mando,
+      [Bb]Novas de paz, sim, le[Eb]vando.
+      [Eb]Aos que estão aguar[Ab]dando
+      A [Bb]salva[Eb]ção.
 
-      Quando, enfim, tu largares a cruz,
-      Jesus te coroará;
-      Com santo gozo em glória e luz
-      Te consolará.
-      Esquecerás teus lidares.
-      Tribulações e pesares,
-      Quando no céu desfrutares,
-      Perfeita paz.
+      [Eb]Quando, enfim, tu lar[Fm]gares a cruz,
+      Je[Bb]sus te coroa[Eb]rá;
+      [Eb]Com santo gozo em [Fm]glória e luz
+      Te con[Eb]so[Bb]la[Eb]rá.
+      [Eb]Esquecerás teus li[Bb]dares.
+      [Bb]Tribulações e pe[Eb]sares,
+      [Eb]Quando no céu desfru[Ab]tares,
+      Per[Bb]feita [Eb]paz.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

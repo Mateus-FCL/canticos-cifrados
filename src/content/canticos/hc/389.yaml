@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 389
 titulo: Lava-me ó Deus
 versoes:
-  - chordpro: |-
-      Tua justiça eu quero cumprir,
-      Alegremente me vou batizar
-      Por imersão, para Cristo seguir
-      E meus pecados, assim sepultar.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Tua justiça eu quero cum[Eb]prir,
+      A[F]legremente me vou bati[Bb]zar
+      [Bb]Por imersão, para Cristo se[Eb]guir
+      [Eb]E meus pe[Bb]cados, as[C]sim se[F]pul[Bb]tar.
 
       {soc: Coro}
-      Lava-me, lava-me, ó Deus de amor,
-      No sangue puro de Cristo Jesus;
-      Torna minh’alma mais alva que a luz,
-      No sangue puro de Cristo Jesus.
+      [Bb]Lava-me, lava-me, ó [Cm]Deus de amor,
+      [Gm]No sangue [F]puro de [Eb]Cristo Je[D]sus;
+      [Bb]Torna minh’alma mais alva que a [Eb]luz,
+      [Eb]No sangue [Bb]puro de [C]Cristo [F]Je[Bb]sus.
       {eoc}
 
-      Quando das águas eu ressuscitar,
-      Já criação nova sou em Jesus;
-      Posso e Ele servir e honrar,
-      Por crer na obra sublime da cruz.
+      [Bb]Quando das águas eu ressusci[Eb]tar,
+      [F]Já criação nova sou em Je[Bb]sus;
+      [Bb]Posso e Ele servir e hon[Eb]rar,
+      [Eb]Por crer [Bb]na obra su[C]blime [F]da [Bb]cruz.
 
       {soc: Coro}
-      Lava-me, lava-me, ó Deus de amor,
-      No sangue puro de Cristo Jesus;
-      Torna minh’alma mais alva que a luz,
-      No sangue puro de Cristo Jesus.
+      [Bb]Lava-me, lava-me, ó [Cm]Deus de amor,
+      [Gm]No sangue [F]puro de [Eb]Cristo Je[D]sus;
+      [Bb]Torna minh’alma mais alva que a [Eb]luz,
+      [Eb]No sangue [Bb]puro de [C]Cristo [F]Je[Bb]sus.
       {eoc}
 
-      Com toda força, meu bom Salvador,
-      Teu santo nome eu invocarei,
+      [Bb]Com toda força, meu bom Salva[Eb]dor,
+      [F]Teu santo nome eu invoca[Bb]rei,
       Para que eu vá de valor em valor,
       Ao céu de luz, onde descansarei.
 
       {soc: Coro}
-      Lava-me, lava-me, ó Deus de amor,
-      No sangue puro de Cristo Jesus;
-      Torna minh’alma mais alva que a luz,
-      No sangue puro de Cristo Jesus.
+      [Bb]Lava-me, lava-me, ó [Cm]Deus de amor,
+      [Gm]No sangue [F]puro de [Eb]Cristo Je[D]sus;
+      [Bb]Torna minh’alma mais alva que a [Eb]luz,
+      [Eb]No sangue [Bb]puro de [C]Cristo [F]Je[Bb]sus.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

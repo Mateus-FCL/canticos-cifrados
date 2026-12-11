@@ -1,48 +1,35 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 466
 titulo: Lutai por Cristo
 versoes:
-  - chordpro: |-
-      Lutai, irmãos, por Cristo
-      Soldados, sois da luz;
-      Alçai seu estandarte,
-      Lidai por Sua cruz!
-      Vencei os inimigos,
-      As hostes derrotai;
-      Oh, sede destemidos,
-      À frente Cristo vai!
+  - tom: G
+    chordpro: |-
+      [G]Lutai, irmãos, por Cristo - Sol[G/B]dados sois da [D7/A]luz;
+      Al[Am]çai [Am/G]seu estan[D/F#]darte, li[D7]dai por sua [G]cruz!
+      Ven[E7]cei os [Bm5-/7]ini - [Am]mi - [Cm]gos, [D7]as hostes derro[G]tai;
+      Oh! [B7]sede [Em]des - [C]te - [B7]midos, à frente [Em]Cris - [C]to [B7]vai! [D7]
 
-      Estai bem preparados,
-      Ao toque do clarim;
-      Segui de perto a Cristo
-      Até da luta o fim!
-      As armas empunhando,
-      Cobertos de valor,
-      Dispostos, bem ousados,
-      Marchai, pois, sem temor!
+      {soc: Coro}
+      Mar[G]chai, [G#°]ó [D7/A]crentes, Sol[D7]dados de Je[G]sus! [D7] [G]
+      [E7]Alçai seu [Am]es - [Cm]tan - [D7]dar - [G]te,
+      [G7]U - [C]ni[C#°]dos [G/D]lu - [C]tai [G]por [D]su - a [G]cruz!
+      {eoc}
 
-      Oh, confiai em Cristo,
-      Na sua proteção,
-      Pois, confiando em outro,
-      Só lutareis em vão!
-      Da santa vestidura
-      De Deus vos revesti;
-      Na brecha, no perigo,
-      Firmai-vos, resisti!
+      [G]Estai bem preparados ao [G/B]toque do cla[D7/A]rim;
+      Se[Am]gui de [Am/G]perto a [D/F#]Cristo a[D7]té da luta o [G]fim!
+      As [E7]armas [Bm5-/7]empu[Am]nhan - do, [Cm]Co - [D7]bertos de va[G]lor,
+      Dis[B7]postos, [Em]bem [C]ou - [B7]sados, Marchai, pois, [Em]sem [C]te-[B7]mor! [D7]
 
-      A luta já travada
-      Em pouco findará,
-      E o grito da vitória
-      Bem cedo soará;
-      Então a recompensa
-      Terá o vencedor,
-      Daquele Rei da glória,
-      Do forte Redentor.
+      [G]Oh! confiai em Cristo, na [G/B]sua prote[D7/A]ção;
+      Pois, [Am]confi[Am/G]ando em [D/F#]outro, só [D7]lutareis em [G]vão!
+      Da [E7]santa [Bm5-/7]vesti - [Am]du - [Cm]ra [D7]de Deus vos reves[G]ti;
+      Na [B7]brecha, [Em]no [C]pe - [B7]rigo, firmai-vos, [Em]re - [C]sis - [B7]ti! [D7]
 
-      Marchai, ó crentes,
-      Soldados de Jesus!
-      Alçai seu estandarte,
-      Unidos, lutai por Sua cruz!
+      A [G]luta já travada em pouco [G/B]finda[D7/A]rá,
+      E o [Am]grito [Am/G]da vi[D/F#]tória bem [D7]cedo soa[G]rá;
+      En[E7]tão a [Bm5-/7]recom[Am]pen - [Cm]sa [D7]te - rá o vence[G]dor,
+      Da[B7]quele [Em]Rei [C]da [B7]glória, do forte [Em]Re-[C]den-[B7]tor. [D7]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,22 +1,21 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 408
 titulo: Descanso Verdadeiro
 versoes:
-  - chordpro: |-
-      Cada coração procura
-      Onde possa descansar,
-      Mas descanso verdadeiro
-      Só Jesus o pode dar.
+  - tom: A
+    chordpro: |-
+      [A]Cada cora[F#m]ção pro[Bm]cura, [E7]Onde [A]pos - [F#m]sa [B7]descan[E7]sar
+      Mas des[A]canso [A/C#]verda[D]deiro, [D#°]Só [A/E]Jesus o [E7]pode [A]dar.
 
-      Pois meu coração te entrego.
-      Ó Jesus, meu Salvador!
-      Sejas tu pra sempre dele,
-      O seu Rei e seu Senhor.
+      {soc: Coro}
+      [A7]Cristo [D]sempre, e tão so[A]mente,
+      [F#m]Cristo, [E7]Salva[B7]dor e [E7]Rei;
+      [D/E]Meu a[A]brigo, [A/C#]meu a[D]migo, [D#°]Tudo, [A/E]tudo [E7]nele a[A]chei.
+      {eoc}
 
-      Cristo sempre, e tão somente
-      Cristo, Salvador e Rei;
-      Meu abrigo, meu amigo,
-      Tudo, tudo nele achei.
+      [A]Pois meu cora[F#m]ção te en[Bm]trego, [E7]Ó Je[A]sus, [F#m]meu [B7]Salva[E7]dor!
+      Sejas [A]tu pra [A/C#]sempre [D]dele, [D#°]O seu [A/E]Rei e [E7]seu Se[A]nhor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

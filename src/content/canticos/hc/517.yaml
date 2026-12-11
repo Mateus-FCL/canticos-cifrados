@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 517
 titulo: Cura Divina
 versoes:
-  - chordpro: |-
-      Cristo Jesus hoje vai te curar,
-      Se podes crer, se podes crer.
-      Pois tem virtude e graça sem par,
-      Pra curar teu ser!
+  - tom: Bb
+    chordpro: |-
+      [Bb]Cristo Jesus hoje [Eb]vai te cu[Bb]rar,
+      [Bb]Se podes [F]crer, se podes [Bb]crer.
+      [Bb]Pois tem virtude e [Eb]graça sem [Bb]par,
+      Pra cu[F]rar teu ser!
 
       {soc: Coro}
-      Vem, Vem, para te curar,
-      Crê, crê, que hás de ver;
-      Cura divina se manifestar
-      No teu fraco ser!
+      [Bb]Vem, Vem, [C]para te curar,
+      [F]Crê, crê, [Bb]que hás de ver;
+      [Eb]Cura di[C/E]vina se [Bb/F]manifestar
+      No teu [C]fra[F]co [Bb]ser!
       {eoc}
 
-      Crendo em Cristo irás receber.
-      Cura do céu, cura do céu;
-      Pois Ele tem ‘inda o mesmo poder,
-      O poder de Deus!
+      [Bb]Crendo em Cristo i[Eb]rás rece[Bb]ber.
+      [Bb]Cura do [F]céu, cura do [Bb]céu;
+      [Bb]Pois Ele tem ‘inda o [Eb]mesmo po[Bb]der,
+      O po[F]der de Deus!
 
       {soc: Coro}
-      Vem, Vem, para te curar,
-      Crê, crê, que hás de ver;
-      Cura divina se manifestar
-      No teu fraco ser!
+      [Bb]Vem, Vem, [C]para te curar,
+      [F]Crê, crê, [Bb]que hás de ver;
+      [Eb]Cura di[C/E]vina se [Bb/F]manifestar
+      No teu [C]fra[F]co [Bb]ser!
       {eoc}
 
-      Mui poderoso é Cristo Jesus,
-      Pra te curar, pra te curar.
-      Todas as doenças cravou sobre a cruz,
-      Para te sarar!
+      [Bb]Mui poderoso é [Eb]Cristo Je[Bb]sus,
+      [Bb]Pra te cu[F]rar, pra te cu[Bb]rar.
+      [Bb]Todas as doenças cra[Eb]vou sobre a [Bb]cruz,
+      Para [F]te sarar!
 
       {soc: Coro}
-      Vem, Vem, para te curar,
-      Crê, crê, que hás de ver;
-      Cura divina se manifestar
-      No teu fraco ser!
+      [Bb]Vem, Vem, [C]para te curar,
+      [F]Crê, crê, [Bb]que hás de ver;
+      [Eb]Cura di[C/E]vina se [Bb/F]manifestar
+      No teu [C]fra[F]co [Bb]ser!
       {eoc}
 
-      “Não te hei dito: Se creres em Mim,
-      Que hás de ver, que hás de ver;
-      Cura divina manando enfim,
-      Se puderes crer!”
+      “[Bb]Não te hei dito: [Eb]Se creres [Bb]em Mim,
+      [Bb]Que hás de [F]ver, que hás de [Bb]ver;
+      [Bb]Cura divina ma[Eb]nando en[Bb]fim,
+      Se pu[F]deres crer!”
 
       {soc: Coro}
-      Vem, Vem, para te curar,
-      Crê, crê, que hás de ver;
-      Cura divina se manifestar
-      No teu fraco ser!
+      [Bb]Vem, Vem, [C]para te curar,
+      [F]Crê, crê, [Bb]que hás de ver;
+      [Eb]Cura di[C/E]vina se [Bb/F]manifestar
+      No teu [C]fra[F]co [Bb]ser!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,33 +1,32 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 228
 titulo: Ouvi a Chamada
 versoes:
-  - chordpro: |-
-      Oh, escutai! Jesus vos chama;
-      Sim, escutai a quem vos ama!
-      Vinde sem hesitar,
-      Vinde, pois, aceitar.
-      Eis que está perto a salvação;
-      Cristo concede-vos perdão.
+  - tom: D
+    chordpro: |-
+      [D]Oh! escutai! Jesus [A7]vos [D]chama;
+      [D/F#]Sim, escu[G]tai [D/F#] a [Em]quem [D/A]vos [A7]ama!
+      [D]Vinde sem [A7]he[D]si - [D/F#]tar, [G]Vinde, pois, [G/B]a - [A/C#]cei - [D]tar.
+      [D/F#]Eis que está perto [G]a salva[D/A]ção;
+      [D]Cristo concede-[A4]vos [A]per[A/G]dão.
 
-      Cristo vos chama;
-      Oh, vinde sem mais hesitar!
-      Sim, vinde agora;
-      Deixai de tanto demorar!
+      {soc: Coro}
+      [D/F#]Cristo vos [G]chama; Oh! [A]vinde [A/C#]sem mais [G/D]hesi[D]tar!
+      [D/F#]Sim, vinde a[G]gora; [Em]Dei - [D/A]xai de tanto de[A]mo-[D]rar!
+      {eoc}
 
-      Eis que Jesus vos chama: Vinde.
-      Antes que o tempo próprio finde!
-      Oh, não fiqueis no mal,
-      Tendo um convite tal!
-      Oh, não temeis a perdição?
-      Cristo vos dá a salvação!
+      [D]Eis que Jesus vos [A7]cha[D]ma: Vinde!
+      [D/F#]Antes que o [G]tem [D/F#]- po [Em]pró - [D/A]prio [A7]finde!
+      [D]Oh! não fi[A7]queis [D]no [D/F#]mal, [G]Tendo um con[G/B]vi - [A/C#]te [D]tal!
+      [D/F#]Oh! não temeis [G]a perdi[D/A]ção?
+      [D]Cristo vos dá a [A4]sal[A]va[A/G]ção!
 
-      Cristo Jesus é o pão da vida;
-      Para aceitá-lo vos convida
-      Não desejais gozar
-      Vida no eterno lar?
-      Vinde e aceitai a salvação,
-      Não obdureis o coração!
+      [D]Cristo Jesus é o pão [A7]da [D]vida;
+      [D/F#]Para acei[G]tá - [D/F#]lo [Em]vos [D/A]con-[A7]vida!
+      [D]Não dese[A7]jais [D]go-[D/F#]zar, [G]Vida no e[G/B]ter - [A/C#]no [D]lar?
+      [D/F#]Vinde aceitai [G]a salva[D/A]ção,
+      [D]Não obdureis [A4]o [A]cora[A/G]ção!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

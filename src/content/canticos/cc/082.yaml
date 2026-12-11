@@ -1,33 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 82
 titulo: O Gólgota
 versoes:
-  - chordpro: |-
-      Mui longe o monte verde está,
-      ao norte de Sião,
-      no qual o bom Jesus na cruz,
-      nos deu a salvação.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Mui longe o [Eb]monte [Bb]verde está,
+      Ao [Eb]norte [C7]de Si[F7]ão,
+      No [Bb]qual o [Eb]bom Je[Bb]sus, na cruz,
+      Nos [Eb]deu a [F7]salva[Bb]ção.
 
-      {c: Coro}
-      Oh! quanto, quanto nos amou!
-      Amemo-lo também;
-      e confiando em seu amor,
-      façamos todo o bem!
+      {soc: Coro}
+      Oh, [D7]quanto! quanto [Gm]nos amou!
+      A[F]memo-[C7]lo tam[F]bém;
+      E [Bb]con[Eb]fiando em [Bb]seu amor,
+      Fa[Eb]çamos [F7]todo o [Bb]bem!
+      {eoc}
 
-      Quem sondará, quem contará
-      a dor que padeceu?
-      Mas crer podemos, foi por nós
-      o que na cruz sofreu.
+      Quem [Bb]sonda[Eb]rá, quem [Bb]contará,
+      A [Eb]dor que [C7]pade[F7]ceu?
+      Mas [Bb]crer po[Eb]demos, [Bb]foi por nós,
+      O [Eb]que na [F7]cruz so[Bb]freu.
 
-      Morreu pra dar-nos o perdão,
-      morreu pra sermos bons,
-      pra entrarmos na mansão de Deus,
-      com limpos corações.
+      Mor[Bb]reu pra [Eb]dar-nos [Bb]o perdão,
+      Mor[Eb]reu pra [C7]sermos [F7]bons,
+      Pra en[Bb]trarmos [Eb]na man[Bb]são de Deus,
+      Com [Eb]limpos [F7]cora[Bb]ções.
 
-      Ninguém podia, aqui, pagar
-      a pena universal,
-      só Cristo pôde nos remir,
-      a preço divinal.
+      Nin[Bb]guém po[Eb]dia, a[Bb]qui, pagar,
+      A [Eb]pena [C7]univer[F7]sal;
+      Só [Bb]Cristo [Eb]pode [Bb]nos remir,
+      Ao [Eb]preço [F7]divi[Bb]nal.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,22 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 321
 titulo: Abrigo Seguro
 versoes:
-  - chordpro: |-
-      Confio só em ti, Jesus, meu Salvador;
-      Em quem, senão em ti, descansarei, Senhor?
-      É só no teu excelso amor
-      Que tenho abrigo, ó meu Senhor!
+  - tom: D
+    chordpro: |-
+      [D]Confio [A/C#]só em [Bm]ti, Je[G]sus, meu [Em]Salva[A7/4]dor; [A]
+      Em [D]quem, se[Bm]não em [E7]ti, descansa[A]rei, [E7]Se-[A]nhor?
+      [A/G]É [D/F#]só no [Am7]teu ex[D7]celso amor,
+      Que [G]tenho a[E7]brigo, ó [A7/4]meu [A7]Se-[D]nhor!
 
-      Eu pobre escravo fui, mas tu, ó meu Jesus,
-      Do jugo que senti livraste-me na cruz;
-      E, preso pelo teu amor,
-      Agora sirvo a ti, Senhor!
+      [D]Eu, pobre es[A/C#]cravo [Bm]fui, mas [G]tu, ó [Em]meu Je[A7/4]sus, [A]
+      [D]Do jugo [Bm]que sen[E7]ti, livraste-[A]me [E7]na [A]cruz;
+      [A/G]E, [D/F#]preso pe[Am7]lo [D7]teu amor,
+      A[G]gora [E7]sirvo a [A7/4]Ti, [A7]Se-[D]nhor!
 
-      O dia alegre vem, o Amado voltará,
-      E então a vida além minha alma gozará;
-      Eu com Jesus descansarei,
-      E seu louvor entoarei.
+      [D]O dia a[A/C#]legre [Bm]vem, o A[G]mado [Em]volta[A7/4]rá, [A]
+      E en[D]tão a [Bm]vida a[E7]lém minha alma [A]go - [E7]za - [A]rá;
+      [A/G]Eu [D/F#]com Jesus [Am7]descan[D7]sarei,
+      E [G]seu lou[E7]vor en[A7/4]to - [A7]ar - [D]ei.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

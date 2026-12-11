@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 301
 titulo: Crer e Observar
@@ -6,39 +6,32 @@ pessoas:
   - Daniel B.Towner (1850-1919)
   - John H.Sammis (1846-1919)
 versoes:
-  - chordpro: |-
-      Em Jesus confiar,
-      Sua lei observar;
-      oh que gozo que benção que paz!
-      Satisfeitos guardar,
-      tudo quanto ordenar,
-      alegria perene nos traz.
+  - tom: F
+    chordpro: |-
+      [F]Em Jesus con[C]fi - [F]ar, sua [C7]lei obser[F]var,
+      [F/A]Oh! que [Bb]gozo, que [F/C]bênção, que [C7]paz!
+      [F]Satis[C]feito [F]guar-dar, tudo [C7]quanto orde[F]nar,
+      [F/A]Ale-[Bb]gria pe[F/C]rene [C7]nos [F]traz.
 
-      {c: Coro}
-      Crer e observar,
-      tudo quanto ordenar
-      O fiel obedece,
-      tudo ao que Cristo mandar
+      {soc: Coro}
+      [C7/G]Crer e obser[F/A]var, [Eb]Tudo [D]quanto orde[Gm]nar;
+      [Gm/F]O [C/E]fiel o[F]be[F/A]de - [Bb]ce, [F/C]Ao que [C]Cristo man-[F]dar!
+      {eoc}
 
-      O inimigo falaz,
-      e a calúnia mordaz;
-      Cristo pode desprestigiar!
-      Nem tristeza nem dor,
-      nem a intriga maior,
-      poderão ao fiel abalar.
+      O ini[F]migo [C]fa-[F]laz e a ca[C7]lúnia mor[F]daz
+      [F/A]Cristo [Bb]pode des[F/C]presti[C7]giar;
+      Nem tris[F]teza, [C]nem [F]dor, nem a in[C7]triga mai[F]or
+      [F/A]Pode[Bb]rão ao fi[F/C]el a[C7]ba-[F]lar.
 
-      Que delícia de amor,
-      comunhão com o Senhor;
-      tem o crente zeloso e leal!
-      O Seu rosto mirar,
-      Seus segredos privar;
-      seu consolo constante e real.
+      Que de[F]lícia de [C]a-[F]mor, comu[C7]nhão com o Se[F]nhor
+      [F/A]Tem o [Bb]crente ze[F/C]loso e le[C7]al;
+      O seu [F]rosto [C]mi-[F]rar, seus se[C7]gredos pri[F]var,
+      [F/A]Seu con[Bb]solo cons[F/C]tante e [C7]re-[F]al.
 
-      Resolutos Senhor,
-      e com fé zelo e ardor;
-      os Teus passos queremos seguir!
-      Teus preceitos guardar,
-      o Teu nome exaltar;
-      sempre a Tua vontade cumprir.
+      Reso[F]lutos, [C]Se-[F]nhor, e com [C7]fé, zelo e ar[F]dor,
+      [F/A]Os teus [Bb]passos que[F/C]remos se[C7]guir;
+      Teus pre[F]ceitos [C]guar-[F]dar, o teu [C7]nome exal[F]tar,
+      [F/A]Sempre a [Bb]tua von[F/C]tade [C7]cum[F]prir.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,24 +1,26 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 251
 titulo: Quase Achegado
 pessoas:
   - Philip Paul Bliss (1838-1876)
 versoes:
-  - chordpro: |-
-      Quase achegado ao bom Salvador,
-      Chega mais perto sim pecador;
-      Não penses em dizer: hoje não pode ser;
-      Vou amanhã fazer a decisão!
+  - tom: G
+    chordpro: |-
+      [G]Quase a[C]chega[G]do ao bom [Em]Salva[D/F#]dor? [G]
+      [G]Che[C]ga mais [G]per-[Em]to, [Am]sim, [D7]peca[G]dor!
+      [C]Não [D7]penses [Am/G]em [G]dizer: “Ho[D7]je não pode [Am/G]ser; [G]
+      [G]Vou [G/F]ama[C/E]nhã fa[G/D]zer a [D7]deci[G]são.”
 
-      Se resolveste a Cristo seguir,
-      Hoje é o tempo de decidir;
-      Ouve essa voz de amor que diz ó pecador;
-      Tempo não há melhor pra salvação!
+      [G]Se [C]resol[G]veste a [Em]Cris - [D/F#]to se[G]guir,
+      [G]Hoje [C]é o [G]tem[Em]po [Am]de [D7]deci[G]dir.
+      [C]Ouve [D7]essa [Am/G]voz de a[G]mor Que [D7]diz, ó pe[Am/G]ca[G]dor:
+      “[G]Tem[G/F]po não [C/E]há mel[G/D]hor pra [D7]salva[G]ção.”
 
-      Quase não basta faz perigar,
-      Tua esperança de ao céu chegar;
-      Quase não valerá, nunca te salvará;
-      Mas sim, te levará à perdição!
+      “[G]Qua-[C]se” não [G]basta: [Em]faz pe[D/F#]ri[G]gar
+      [G]Tua [C]espe[G]ran[Em]ça de [Am]ao [D7]céu che[G]gar.
+      “[C]Qua-[D7]se” não [Am/G]vale-[G]rá, [D7]Nunca te [Am/G]salva[G]rá,
+      [G]Mas, [G/F]sim, te [C/E]leva[G/D]rá à [D7]perdi[G]ção.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

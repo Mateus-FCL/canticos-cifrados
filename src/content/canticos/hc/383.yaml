@@ -1,87 +1,89 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 383
 titulo: O Sustento da Alma
 versoes:
-  - chordpro: |-
-      Dá sustento à minha vida,
-      A Palavra do Senhor;
-      A minh’alma abatida,
-      Vem poder Consolador:
-      Livramento glorioso
-      Nós achamos em Jesus,
-      NEle o coração ditoso
-      Já desfruta Sua luz.
+  - tom: C
+    chordpro: |-
+      Dá sus[C]tento à minha vida,
+      A Pa[Dm]lavra do Se[G]nhor;
+      A minh’[G]alma abatida,
+      Vem po[G]der Consola[C]dor:
+      Livra[C]mento glorioso
+      Nós a[C7]chamos em Je[F]sus,
+      NEle o [F]coração di[C]toso
+      Já des[C]fruta [G]Sua [C]luz.
 
       {soc: Coro}
-      Jesus Cristo deu-me salvação,
-      Também vida eternal;
-      Deu-me gozo no meu coração,
+      Jesus [G]Cristo deu-me [C]salvação,
+      Também vi[G]da eter[C]nal;
+      Deu-me [G]gozo no meu [C]coração,
       E poder celestial;
-      Sua graça é bastante,
-      Divina! é Seu amor;
-      Tenho vida exultante,
-      Pelo bom Consolador!
+      Sua [C]graça é bas[F]tante,
+      Divi[G]na! é Seu a[C]mor;
+      Tenho [C]vida exul[F]tante,
+      Pelo [G]bom Consola[C]dor!
       {eoc}
 
-      Santos, todos proclamemos
-      Que Jesus há de voltar,
-      E que Lhe servir devemos
-      E sinceros O amar.
-      Resaurgiu da sepultura,
-      E com vida se mostrou
-      As felizes criaturas,
-      Que no mundo tanto amou.
+      Santos, [C]todos proclamemos
+      Que Je[Dm]sus há de vol[G]tar,
+      E que [G]Lhe servir devemos
+      E sin[G]ceros O a[C]mar.
+      Resaur[C]giu da sepultura,
+      E com [C7]vida se mos[F]trou
+      As fe[F]lizes cria[C]turas,
+      Que no [C]mundo [G]tanto a[C]mou.
 
       {soc: Coro}
-      Jesus Cristo deu-me salvação,
-      Também vida eternal;
-      Deu-me gozo no meu coração,
+      Jesus [G]Cristo deu-me [C]salvação,
+      Também vi[G]da eter[C]nal;
+      Deu-me [G]gozo no meu [C]coração,
       E poder celestial;
-      Sua graça é bastante,
-      Divina! é Seu amor;
-      Tenho vida exultante,
-      Pelo bom Consolador!
+      Sua [C]graça é bas[F]tante,
+      Divi[G]na! é Seu a[C]mor;
+      Tenho [C]vida exul[F]tante,
+      Pelo [G]bom Consola[C]dor!
       {eoc}
 
-      Que não haja ociosos
-      Na Igreja do Senhor,
-      Mas, sim, crentes fervorosos
-      Trabalhando com vigor;
-      Quem aqui tiver vencido
-      Por Jesus e Seu amor,
-      Há de ter real vestido,
-      Para as bodas d’esplendor!
+      Que não [C]haja ociosos
+      Na I[Dm]greja do Se[G]nhor,
+      Mas, sim, [G]crentes fervorosos
+      Traba[G]lhando com vi[C]gor;
+      Quem a[C]qui tiver vencido
+      Por Je[C7]sus e Seu a[F]mor,
+      Há de [F]ter real ves[C]tido,
+      Para as [C]bodas d’[G]esplen[C]dor!
 
       {soc: Coro}
-      Jesus Cristo deu-me salvação,
-      Também vida eternal;
-      Deu-me gozo no meu coração,
+      Jesus [G]Cristo deu-me [C]salvação,
+      Também vi[G]da eter[C]nal;
+      Deu-me [G]gozo no meu [C]coração,
       E poder celestial;
-      Sua graça é bastante,
-      Divina! é Seu amor;
-      Tenho vida exultante,
-      Pelo bom Consolador!
+      Sua [C]graça é bas[F]tante,
+      Divi[G]na! é Seu a[C]mor;
+      Tenho [C]vida exul[F]tante,
+      Pelo [G]bom Consola[C]dor!
       {eoc}
 
-      Entraremos na formosa
-      Sala, cheia de fulgor,
-      Preparada para a Esposa
-      De Jesus, o Salvador;
-      Quando formos lá chegados
-      Grande festa haverá;
-      E Jesus, que nos tem dado
-      Salvação, nos servirá
+      Entra[C]remos na formosa
+      Sala, [Dm]cheia de ful[G]gor,
+      Prepa[G]rada para a Esposa
+      De Je[G]sus, o Salva[C]dor;
+      Quando [C]formos lá chegados
+      Grande [C7]festa have[F]rá;
+      E Je[F]sus, que nos tem [C]dado
+      Salva[C]ção, nos [G]servi[C]rá
 
       {soc: Coro}
-      Jesus Cristo deu-me salvação,
-      Também vida eternal;
-      Deu-me gozo no meu coração,
+      Jesus [G]Cristo deu-me [C]salvação,
+      Também vi[G]da eter[C]nal;
+      Deu-me [G]gozo no meu [C]coração,
       E poder celestial;
-      Sua graça é bastante,
-      Divina! é Seu amor;
-      Tenho vida exultante,
-      Pelo bom Consolador!
+      Sua [C]graça é bas[F]tante,
+      Divi[G]na! é Seu a[C]mor;
+      Tenho [C]vida exul[F]tante,
+      Pelo [G]bom Consola[C]dor!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

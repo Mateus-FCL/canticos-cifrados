@@ -1,27 +1,26 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 457
 titulo: Confiança em Deus
 versoes:
-  - chordpro: |-
-      Confia sempre, ó crente,
-      Na luta por Jesus,
-      Em Deus, pois que à vitória
-      Com glória nos conduz.
+  - tom: F
+    chordpro: |-
+      [F]Confia [Bb]sempre, ó [F]crente, Na [Dm]luta [Bb]por Je[C7]sus,
+      Em [F]Deus, pois, que [Bb]à [F]vitó - [Dm]ria,
+      Com [Bb]glória, [C7]nos con[F]duz.
 
-      Confia em Deus,
-      Na luta por Jesus;
-      Confia em Deus,
-      Que sempre nos conduz.
+      {soc: Coro}
+      Con[Bb]fia em [F]Deus, na [C7/4]luta [C7]por Je[F]sus. [F/A]
+      Con[Bb]fia em [F]Deus, [Dm] que [Gm]sempre [C]nos con[F]duz.
+      {eoc}
 
-      No meio dos perigos,
-      Sofrendo tentações,
-      Confia em Deus, que sempre
-      Vê tuas aflições.
+      No [F]meio [Bb]dos pe[F]rigos, So[Dm]frendo [Bb]tenta[C7]ções,
+      Con[F]fia em [Bb]Deus, que [F]sem-[Dm]pre
+      Vê [Bb]tuas [C7]afli[F]ções.
 
-      Jesus é poderoso,
-      Amigo sem igual;
-      Confia nele, ó crente,
-      Até o dia final.
+      Je[F]sus é [Bb]pode[F]roso, A[Dm]migo [Bb]sem i[C7]gual;
+      Con[F]fia [Bb]nele, ó [F]cren-[Dm]te,
+      A[Bb]té o [C7]dia fi[F]nal.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

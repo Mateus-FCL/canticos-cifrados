@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 569
 titulo: Morri na cruz por Ti
 versoes:
-  - chordpro: |-
-      “Morri na cruz por ti:
-      Morri pra te livrar!
-      Meu sangue, ali, verti,
-      E posso te salvar.”
+  - tom: C
+    chordpro: |-
+      “Mor[C]ri na cruz por [F]ti:
+      Mor[G]ri pra te li[C]vrar!
+      Meu [C]sangue, ali, ver[F]ti,
+      E [G]posso te sal[C]var.”
 
       {soc: Coro}
-      “Morri! morri na cruz por ti:
-      - Que fazes tu por mim?
-      Morri! morri na cruz por ti:
-      - Que fazes tu por mim?”
+      “Mor[G]ri! morri na [C]cruz por ti:
+      - Que [G]fazes tu por [C]mim?
+      Mor[G]ri! morri na [C]cruz por ti:
+      - Que [G]fazes tu por [C]mim?”
       {eoc}
 
-      “Vivi assim por ti,
-      Em dor, em dissabor,
-      E tudo fiz aqui
-      Pra ser teu Salvador.”
+      “Vi[C]vi assim por [F]ti,
+      Em [G]dor, em dissa[C]bor,
+      E [C]tudo fiz a[F]qui
+      Pra [G]ser teu Salva[C]dor.”
 
       {soc: Coro}
-      “Morri! morri na cruz por ti:
-      - Que fazes tu por mim?
-      Morri! morri na cruz por ti:
-      - Que fazes tu por mim?”
+      “Mor[G]ri! morri na [C]cruz por ti:
+      - Que [G]fazes tu por [C]mim?
+      Mor[G]ri! morri na [C]cruz por ti:
+      - Que [G]fazes tu por [C]mim?”
       {eoc}
 
-      "Sofri na cruz por ti, -
-      A fim de te salvar.
-      A vida consegui,
-      Que tu irás gozar.”
+      "So[C]fri na cruz por [F]ti, -
+      A [G]fim de te sal[C]var.
+      A [C]vida conse[F]gui,
+      Que [G]tu irás go[C]zar.”
 
       {soc: Coro}
-      “Morri! morri na cruz por ti:
-      - Que fazes tu por mim?
-      Morri! morri na cruz por ti:
-      - Que fazes tu por mim?”
+      “Mor[G]ri! morri na [C]cruz por ti:
+      - Que [G]fazes tu por [C]mim?
+      Mor[G]ri! morri na [C]cruz por ti:
+      - Que [G]fazes tu por [C]mim?”
       {eoc}
 
-      Eu trouxe a salvação,
-      Dos altos céus louvor.
-      É certo meu perdão,
-      É grande o meu amor!”
+      Eu [C]trouxe a salva[F]ção,
+      Dos [G]altos céus lou[C]vor.
+      É [C]certo meu per[F]dão,
+      É [G]grande o meu a[C]mor!”
 
       {soc: Coro}
-      “Morri! morri na cruz por ti:
-      - Que fazes tu por mim?
-      Morri! morri na cruz por ti:
-      - Que fazes tu por mim?”
+      “Mor[G]ri! morri na [C]cruz por ti:
+      - Que [G]fazes tu por [C]mim?
+      Mor[G]ri! morri na [C]cruz por ti:
+      - Que [G]fazes tu por [C]mim?”
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

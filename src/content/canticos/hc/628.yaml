@@ -1,23 +1,25 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 628
 titulo: Além do céu Azul
 versoes:
-  - chordpro: |-
-      Além do céu azul,
-      Foi Jesus preparar
-      Um lar pra dar a quem
-      A vitória alcançar.
-      Por Ele consegui
-      A vida do porvir,
-      Com fé no meu Senhor Jesus.
+  - tom: G
+    chordpro: |-
+      A[G]lém do céu azul,
+      Foi Je[D]sus preparar
+      Um [D]lar pra dar a quem
+      A vi[G]tória alcançar.
+      Por [G]Ele consegui
+      A vi[C]da do porvir,
+      Com [D]fé no meu Senhor Je[G]sus.
 
-      Bem sei que eu de mim
-      Nada tenho pra dar
-      Mas sei que meu Jesus
-      Já me veio salvar.
-      Por Ele livre estou,
-      Seguindo a Ele vou,
-      Até seu rosto ver além.
+      Bem [G]sei que eu de mim
+      Nada [D]tenho pra dar
+      Mas [D]sei que meu Jesus
+      Já me [G]veio salvar.
+      [G]Por Ele livre estou,
+      Se[C]guindo a Ele vou,
+      A[D]té seu rosto ver a[G]lém.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

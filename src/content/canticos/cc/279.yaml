@@ -1,32 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 279
 titulo: A Doce Luz
 versoes:
-  - chordpro: |-
-      Eu nas trevas vagueava
-      Sem a luz da retidão;
-      A minha alma estava morta,
-      E eu, sem fé no coração.
+  - tom: C
+    chordpro: |-
+      [C]Eu nas [C/E]trevas [G7/D]vague[G]ava,
+      [C]Sem a luz da [Am]reti[G7]dão;
+      [C]A mi[F]nha alma es[D7]tava [G]morta, E [E7]eu, sem [Am]fé no [E]coração.
 
-      Mas um dia a sua graça
-      Deus mandou e a doce luz;
-      Vi então caminho claro,
-      Sim, ouvi o meu Jesus.
+      {soc: Coro}
+      [C]Como é [F]triste an[F°]dar em [C/E]trevas,
+      [F]Sem per[C]dão do [D7]Salva[G7]dor!,
+      [C]Bela é a [G]vida, [Am]mas a [E]vida, [F]Domi[C/G]nada [G]pelo a[C]mor.
+      {eoc}
 
-      Dentro em mim meu 'homem velho'
-      Contra a retidão lutou;
-      Mas Jesus comigo estava,
-      Santamente me guiou.
+      [C]Mas um [C/E]dia a [G7/D]sua [G]graça,
+      [C]Deus mandou, e a [Am]doce [G7]luz
+      [C]Vi en[F]tão ca[D7]minho [G]claro, Sim, [E7]ouvi o [Am]meu Je[E]sus.
 
-      Foi um novo nascimento,
-      Honra e glória ao Redentor!
-      Ele deu-me luz e vida,
-      Santidade e seu amor.
+      [C]Dentro em [C/E]mim meu “[G7/D]homem [G]velho”,
+      [C]Contra a reti[Am]dão lu[G7]tou;
+      [C]Mas Je[F]sus co[D7]migo es[G]tava, [E7]Santa[Am]mente me gui[E]ou.
 
-      Como é triste andar em trevas,
-      Sem perdão do Salvador!
-      Bela é a vida, mas a vida
-      Dominada pelo amor.
+      [C]Foi um [C/E]novo [G7/D]nasci[G]mento.
+      [C]Honra e glória ao [Am]Reden[G7]tor!
+      [C]Ele [F]deu-me [D7]luz e [G]vida, [E7]Santi[Am]dade e seu a[E]mor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

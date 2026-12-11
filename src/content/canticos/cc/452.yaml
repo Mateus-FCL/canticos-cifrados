@@ -1,32 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 452
 titulo: Decisão
 versoes:
-  - chordpro: |-
-      Quem está ao lado do bom Salvador,
-      Pronto a dedicar-se, agora, ao seu Senhor?
-      Tudo abandonando pra Jesus seguir,
-      Encarando tudo quanto possa vir?
+  - tom: C
+    chordpro: |-
+      [C]Quem [F/G]está ao [C]lado [F/G]do bom Salva[C]dor,[C/E]
+      [F]Pronto a dedi[C]car-se, a[G]gora ao [D7]seu Se[G]nhor?
+      [G7]Tudo abando[F/G]nan - [C]do [Am]pra Je[Dm]sus se[E7]guir,
+      [C]Enca[E7]rando [F6]tudo [G4]quanto [G]possa [C]vir?
 
-      Quem de Cristo ao lado sempre quer andar
-      Quem quer ajudá-lo outros a chamar?
-      Pela tua graça, pelo teu amor,
-      Eis-nos a teu lado, somos teus, Senhor.
+      {soc: Coro}
+      [G]Quem de Cris - [C/G]to ao [G]lado [D7]sempre quer an[G]dar?
+      [G]Quem quer a - [C/G]ju[G]dá-lo [D7]outros a cha[G]mar?
+      [C]Pela [F/G]tua [C]graça, [F/G]pelo tu a[C]mor, [C/E]
+      [F]Eis-nos a [C/G]teu [G4]lado, [G]somos teus, Se[C]nhor.
+      {eoc}
 
-      Não ambicionando glórias ou poder,
-      Nos erguemos firmes para combater;
-      Quem o amor de Cristo logra conhecer,
-      Há de constrangido do seu lado ser!
+      [C]Não ambicio[F/G]nando [C]glória [F/G]ou po[C]der,[C/E]
+      [F]Nos er[C]guemos [G]firmes [D7]para com[G]bater;
+      [G7]Quem o a[F/G]mor de [C]Cris - [Am]to [Dm]logra conhe[E7]cer,
+      [C]Há de [E7]constran[F6]gido [G4]do seu [G]lado [C]ser!
 
-      Não com ouro ou prata, ó Jesus, Senhor,
-      Fomos redimidos, mas por teu amor;
-      Foi com teu precioso sangue remidor
-      Que nos resgataste; somos teus, Senhor!
+      [C]Não com [F/G]ouro ou [C]prata, [F/G]ó Jesus, Se[C]nhor[C/E]
+      [F]Fomos re[C]midos, [G]mas por [D7]teu a[G]mor;
+      [G7]Foi com teu [F/G]preci[C]o - [Am]so [Dm]sangue remi[E7]dor,
+      [C]Que nos [E7]resga[F6]tas-te; [G4]somos [G]teus, Se[C]nhor!
 
-      A peleja dura sempre tem de ser;
-      Inimigos fortes hemos nós de ter;
-      Mas onipotente é Cristo, o Rei dos reis.
-      A vitória é certa para os seus fiéis.
+      [C]A [F/G]pe[C]leja [F/G]dura sempre tem de [C]ser;[C/E]
+      [F]Inimigos [C]fortes [G]hemos [D7]nós de [G]ter;
+      [G7]Mas oni[F/G]potente [C]é [Am]Cristo o [Dm]Rei dos [E7]reis,
+      [C]A [E7]vi[F6]tória é [G4]certa [G]para os [C]seus fiéis.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,61 +1,63 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 38
 titulo: O Senhor é Rei
 versoes:
-  - chordpro: |-
-      Proclamei a todo o mundo que o Senhor é Rei!
-      Proclamai! Proclamai!
-      Proclamei que suave e doce é Sua santa lei!
-      Proclamai! Proclamai!
-      Proclamai como Ele se chama Salvador Jesus,
-      Como Ele por nós morreu na ensangüentada cruz,
-      Como Ele - o Cordeiro - sobre o trono está
-      O Deus de toda graça, que de graça tudo dá.
+  - tom: A
+    chordpro: |-
+      Procla[A]mei a todo o mundo que o Senhor é Rei!
+      Procla[E]mai! Proclamai!
+      Procla[A]mei que suave e doce é Sua santa lei!
+      Procla[E]mai! Procla[A]mai!
+      Procla[D]mai como Ele se chama Salva[A]dor Jesus,
+      Co[D]mo Ele por [E]nós mor[A]reu na ensangüen[D]ta[E]da [A]cruz,
+      Como [D]Ele - o Cordeiro - sobre o [E]trono está
+      O [D]Deus de toda [G]graça, que de [A]graça tudo [D]dá.
 
       {soc: Coro}
-      Proclama! a todo o mundo
-      que o Senhor é Rei!
-      Proclamai! Proclamai!
-      Proclama! que suave e doce
-      é Sua santa lei!
-      Proclamai! Proclamai!
+      Procla[A]ma! a todo o mundo
+      que o Se[A]nhor é Rei!
+      Procla[E]mai! Proclamai!
+      Procla[A]ma! que suave e doce
+      é Sua [A]santa lei!
+      Procla[E]mai! Procla[A]mai!
       {eoc}
 
-      Proclamei que reina em graça nosso Salvador!
-      Proclamei! Proclamei!
+      Procla[A]mei que reina em graça nosso Salvador!
+      Procla[E]mei! Proclamei!
       Que por cetro de Seu reino ele tem o amor!
       Proclamei! Proclamei!
-      Anunciei aos tristes que Ele vive lá;
-      E e todos os cansados que descanso Ele dá;
-      Contei aos pecadores que Ele veio salvar,
-      E a todos os cativos que Ele os pode libertar.
+      A[D]nunciei aos tristes que Ele [A]vive lá;
+      E e [D]todos [E]os can[A]sados que des[D]canso [E]Ele [A]dá;
+      Con[D]tei aos pecadores que Ele [E]veio salvar,
+      E a [D]todos os ca[G]tivos que Ele os [A]pode liber[D]tar.
 
       {soc: Coro}
-      Proclama! a todo o mundo
-      que o Senhor é Rei!
-      Proclamai! Proclamai!
-      Proclama! que suave e doce
-      é Sua santa lei!
-      Proclamai! Proclamai!
+      Procla[A]ma! a todo o mundo
+      que o Se[A]nhor é Rei!
+      Procla[E]mai! Proclamai!
+      Procla[A]ma! que suave e doce
+      é Sua [A]santa lei!
+      Procla[E]mai! Procla[A]mai!
       {eoc}
 
-      Proclamei que Ele, do céu em breve descerá!
-      Proclamei! Proclamei!
-      E com todos os Seus santos aparecerá!
-      Proclamei! Proclamei!
-      Que, sem demora, venham todos se render
-      E, com amor, em tudo e Cristo obedecer
-      Que estejam todos prontos quando Ele voltar,
-      E alegres, naquele dia, “Rei dos reis”, o aclamar
+      Procla[A]mei que Ele, do céu em breve descerá!
+      Procla[E]mei! Proclamei!
+      E com [A]todos os Seus santos aparecerá!
+      Procla[E]mei! Procla[A]mei!
+      Que, [D]sem demora, venham todos [A]se render
+      E, [D]com a[E]mor, em [A]tudo e Cristo o[D]be[E]de[A]cer
+      Que es[D]tejam todos prontos quando E[E]le voltar,
+      E a[D]legres, naquele [G]dia, “Rei dos [A]reis”, o acla[D]mar
 
       {soc: Coro}
-      Proclama! a todo o mundo
-      que o Senhor é Rei!
-      Proclamai! Proclamai!
-      Proclama! que suave e doce
-      é Sua santa lei!
-      Proclamai! Proclamai!
+      Procla[A]ma! a todo o mundo
+      que o Se[A]nhor é Rei!
+      Procla[E]mai! Proclamai!
+      Procla[A]ma! que suave e doce
+      é Sua [A]santa lei!
+      Procla[E]mai! Procla[A]mai!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

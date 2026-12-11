@@ -1,21 +1,23 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 63
 titulo: Jesus o Senhor
 versoes:
-  - chordpro: |-
-      Jesus, santo nome do Cristo de Deus,
-      por Deus posto acima de todos os céus!
-      Jesus, o bendito e divino Senhor,
-      Jesus o bondoso, fiel Redentor!
-      Fiel Redentor, fiel Redentor,
-      Jesus, o bondoso, fiel Redentor!
+  - tom: F
+    chordpro: |-
+      [F]Jesus, [Bb]santo [F]nome do [C4]Cris-[C]to de [F]Deus, [F/A]
+      Por [Bb]Deus posto a[F]cima de [C7]to - [G7]dos, nos [C4]céus! [C]
+      Je[F]sus, [Bb]o ben[F]dito e di[C4]vino [C]Se - [F]nhor; [F/A]
+      Je[Bb]sus, o bon[F]doso, fi[C4]el [C]Reden[F]tor!
+      [C7]Fiel Redentor! [F]Fiel Reden[C7]tor!
+      Je[F]sus, [C]o bon[F]doso, [B°]fi - [F/C]el [C7]Reden[F]tor!
 
-      Jesus Nazareno, sem honras aqui,
-      Jesus, Deus excelso, com glórias ali,
-      Jesus, que saudamos, real Salvador,
-      Jesus, que aclamamos, do mundo o Senhor!
-      Do mundo o Senhor, do mundo o Senhor,
-      Jesus, que aclamamos, do mundo o Senhor!
+      Je[F]sus, [Bb]Naza[F]reno, sem [C4]hon-[C]ras a[F]qui; [F/A]
+      Je[Bb]sus, Deus ex[F]celso, com [C7]gló - [G7]ria a[C4]li; [C]
+      Je[F]sus, [Bb]que sau[F]damos, re[C4]al [C]Salva[F]dor; [F/A]
+      Je[Bb]sus, que acla[F]mamos, do [C4]mundo [C]o Se[F]nhor!
+      [C7]Do mundo o Senhor! [F]Do mundo o Se[C7]nhor!
+      Je[F]sus, [C]que acla[F]mamos, [B°]do [F/C]mundo [C7]o Se[F]nhor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,66 +1,68 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 24
 titulo: Poder Pentecostal
 versoes:
-  - chordpro: |-
-      No Pentecostes sucedeu
-      O que Jesus falou,
-      Pois de repente lá do céu
-      Um vento assoprou,
-      Que veio a casa toda encher
-      E os corações com mui poder.
+  - tom: G
+    chordpro: |-
+      No [G]Pentecostes sucedeu
+      O [C]que Jesus fa[G]lou,
+      Pois [D]de repente [G]lá do céu
+      Um [A]vento asso[D]prou,
+      Que [G]veio a casa [C]toda en[G]cher
+      E os [G]corações com [D]mui po[G]der.
 
       {soc: Coro}
-      Poder, poder, poder pentecostal.
-      Ó vem nos Inflamar,
-      Também nos renovar;
-      Ó vem, sim, vem, ó chama divinal,
-      Teus servos batizar.
+      Po[G]der, poder, po[C]der pentecos[G]tal.
+      Ó [G]vem nos Infla[D]mar,
+      Tam[G]bém nos renovar;
+      Ó [G]vem, sim, vem, ó [C]chama divi[G]nal,
+      Teus [G/D]servos [D]bati[G]zar.
       {eoc}
 
       Em cada um veio repousar
       A preciosa luz,
-      O Preceptor que veio ficar
-      Co'os servos de Jesus;
-      Foi o fogo santo do Senhor.
-      Que os encheu com Seu vigor.
+      O [D]Preceptor que [G]veio ficar
+      Co'os [A]servos de Je[D]sus;
+      Foi o [G]fogo santo [C]do Se[G]nhor.
+      Que [G]os encheu com [D]Seu vi[G]gor.
 
       {soc: Coro}
-      Poder, poder, poder pentecostal.
-      Ó vem nos Inflamar,
-      Também nos renovar;
-      Ó vem, sim, vem, ó chama divinal,
-      Teus servos batizar.
+      Po[G]der, poder, po[C]der pentecos[G]tal.
+      Ó [G]vem nos Infla[D]mar,
+      Tam[G]bém nos renovar;
+      Ó [G]vem, sim, vem, ó [C]chama divi[G]nal,
+      Teus [G/D]servos [D]bati[G]zar.
       {eoc}
 
-      E começaram a falar, Repletos de poder,
-      Em outras línguas exaltar
-      Ao que mandou trazer
-      Os ricos dons do Seu amor
-      E o poder consolador.
+      E [G]começaram a falar, Repletos de poder,
+      Em [D]outras línguas [G]exaltar
+      Ao [A]que mandou tra[D]zer
+      Os [G]ricos dons do [C]Seu a[G]mor
+      E [G]o poder con[D]sola[G]dor.
 
       {soc: Coro}
-      Poder, poder, poder pentecostal.
-      Ó vem nos Inflamar,
-      Também nos renovar;
-      Ó vem, sim, vem, ó chama divinal,
-      Teus servos batizar.
+      Po[G]der, poder, po[C]der pentecos[G]tal.
+      Ó [G]vem nos Infla[D]mar,
+      Tam[G]bém nos renovar;
+      Ó [G]vem, sim, vem, ó [C]chama divi[G]nal,
+      Teus [G/D]servos [D]bati[G]zar.
       {eoc}
 
       E quem deseja receber
       Esta água salutar.
-      Que é prometida ao que crer
-      E humilde esperar,
-      Perseverando em oração,
-      Terá poder seu coração.
+      Que é [D]prometi[G]da ao que crer
+      E hu[A]milde espe[D]rar,
+      Per[G]severando em [C]ora[G]ção,
+      Te[G]rá poder seu [D]cora[G]ção.
 
       {soc: Coro}
-      Poder, poder, poder pentecostal.
-      Ó vem nos Inflamar,
-      Também nos renovar;
-      Ó vem, sim, vem, ó chama divinal,
-      Teus servos batizar.
+      Po[G]der, poder, po[C]der pentecos[G]tal.
+      Ó [G]vem nos Infla[D]mar,
+      Tam[G]bém nos renovar;
+      Ó [G]vem, sim, vem, ó [C]chama divi[G]nal,
+      Teus [G/D]servos [D]bati[G]zar.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

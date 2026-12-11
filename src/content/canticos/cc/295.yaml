@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 295
 titulo: Tudo Entregarei
@@ -6,30 +6,37 @@ pessoas:
   - Winfield Scott Weeden (1847-1908)
   - Judson W.Van de Venter (1855-1939)
 versoes:
-  - chordpro: |-
-      Tudo ó Cristo a Ti entrego, tudo sim por Ti darei,
-      Resoluto mas submisso, sempre sempre seguirei.
-      Tudo entregarei, tudo entregarei
-      Sim por Ti Jesus bendito tudo entregarei
+  - tom: D
+    chordpro: |-
+      [D]Tudo, ó [G/D]Cristo, [D]a [A/C#]Ti en[F#/A#]trego,
+      [Bm]Tudo, [Em]sim, [D/F#]por [G6]Ti [A6]da-[D]rei!
+      [D]Reso[G/D]lu - [D]to, [A/C#]mas sub[F#/A#]misso,
+      [Bm]Sempre, [Em]sem-[D/F#]pre, [G6]se-[A6]gui-[D]rei!
 
-      Tudo ó Cristo a Ti entrego, corpo e alma eis aqui,
-      Este mundo mau renego, ó Jesus me aceita a mim!.
-      Tudo entregarei, tudo entregarei
-      Sim por Ti Jesus bendito tudo entregarei
+      {soc: Coro}
+      [D]Tudo entrega[A7]rei! [A/G]Tudo entrega[D/F#]rei! [Gm6]
+      [D/A]Sim, por [Em]Ti, Je[D/F#]sus ben[G]dito, [D/A]Tudo [A7/4]dei-[A7]xa-[D]rei! [G] [D]
+      {eoc}
 
-      Tudo ó Cristo a Ti entrego, quero ser somente Teu,
-      Tão submisso à Tua vontade, como os anjos lá no céu.
-      Tudo entregarei, tudo entregarei
-      Sim por Ti Jesus bendito tudo entregarei
+      [D]Tudo, ó [G/D]Cristo, [D]a [A/C#]Ti en[F#/A#]trego,
+      [Bm]Corpo e [Em]al - [D/F#]ma, [G6]eis [A6]a-[D]qui!
+      [D]Este [G/D]mun-[D]do [A/C#]mau re[F#/A#]nego,
+      [Bm]Ó Je[Em]sus, [D/F#]me a - [G6]cei - [A6]ta a [D]mim!
 
-      Tudo ó Cristo a Ti entrego, oh eu sinto Teu amor,
-      Transformar a minha vida, e meu coração Senhor.
-      Tudo entregarei, tudo entregarei
-      Sim por Ti Jesus bendito tudo entregarei
+      [D]Tudo, ó [G/D]Cristo, [D]a [A/C#]Ti en[F#/A#]trego,
+      [Bm]Quero [Em]ser [D/F#]so - [G6]men-[A6]te [D]teu!
+      [D]Tão sub[G/D]misso [D]à [A/C#]tua von[F#/A#]tade,
+      [Bm]Como os [Em]an - [D/F#]jos [G6]lá [A6]no [D]céu!
 
-      Tudo ó Cristo a Ti entrego, oh que gozo meu Senhor,
-      Paz perfeita paz completa, glória glória ao Salvador.
-      Tudo entregarei, tudo entregarei
-      Sim por Ti Jesus bendito tudo entregarei
+      [D]Tudo, ó [G/D]Cristo, [D]a [A/C#]Ti en[F#/A#]trego,
+      [Bm]Oh! eu [Em]sin - [D/F#]to [G6]teu [A6]a - [D]mor
+      [D]Transfor[G/D]mar [D]a [A/C#]minha [F#/A#]vida,
+      [Bm]E meu [Em]co - [D/F#]ra - [G6]ção, [A6]Se-[D]nhor!
+
+      [D]Tudo, ó [G/D]Cristo, [D]a [A/C#]Ti en[F#/A#]trego,
+      [Bm]Oh! que [Em]go - [D/F#]zo, [G6]meu [A6]Se-[D]nhor!
+      [D]Paz per[G/D]fei - [D]ta, [A/C#]paz com[F#/A#]pleta!
+      [Bm]Glória, [Em]glória [D/F#]ao [G6]Sal-[A6]va-[D]dor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 479
 titulo: Ao Raiar do Novo Ano
 versoes:
-  - chordpro: |-
+  - tom: C
+    chordpro: |-
       É meia noite, o ano já fenece,
       Nós elevamos os olhos aos céus,
-      Todos orando para que comece
-      O ano novo na graça de Deus.
+      [C]Todos o[F]rando para que co[C]mece
+      [C]O ano [G]novo na graça de [C]Deus.
 
       {soc: Coro}
-      As nossas vozes juntas levantemos,
-      Com alegria e suave som;
-      Em gratidão a Cristo, jubilemos,
-      Pelo raiar de mais um ano bom.
+      [C]As nossas [F]vozes juntas levan[C]temos,
+      [C]Com ale[G]gria e suave [C]som;
+      [C]Em grati[F]dão a Cristo, jubi[C]lemos,
+      [C]Pelo [G]raiar de mais um ano [C]bom.
       {eoc}
 
-      Senhor, pedimos nós ardentemente,
-      Ouve, por Teu infinito amor;
-      Salva da nossa pátria toda gente,
-      Pra Tua honra, e pra Teu louvor.
+      [C]Senhor, pedimos [F]nós ardente[C]mente,
+      [C]Ouve, por [G]Teu infinito a[C]mor;
+      [C]Salva da [F]nossa pátria toda [C]gente,
+      [C]Pra Tua [G]honra, e pra Teu lou[C]vor.
 
       {soc: Coro}
-      As nossas vozes juntas levantemos,
-      Com alegria e suave som;
-      Em gratidão a Cristo, jubilemos,
-      Pelo raiar de mais um ano bom.
+      [C]As nossas [F]vozes juntas levan[C]temos,
+      [C]Com ale[G]gria e suave [C]som;
+      [C]Em grati[F]dão a Cristo, jubi[C]lemos,
+      [C]Pelo [G]raiar de mais um ano [C]bom.
       {eoc}
 
-      As nossas almas torna impolutas,
-      Não nos deixando em fraqueza cair,
-      Nossa oração, Senhor, hoje escuta,
-      Para podermos aqui Te servir.
+      [C]As nossas almas [F]torna impo[C]lutas,
+      [C]Não nos dei[G]xando em fraqueza [C]cair,
+      [C]Nossa ora[F]ção, Senhor, hoje es[C]cuta,
+      [C]Para po[G]dermos aqui Te ser[C]vir.
 
       {soc: Coro}
-      As nossas vozes juntas levantemos,
-      Com alegria e suave som;
-      Em gratidão a Cristo, jubilemos,
-      Pelo raiar de mais um ano bom.
+      [C]As nossas [F]vozes juntas levan[C]temos,
+      [C]Com ale[G]gria e suave [C]som;
+      [C]Em grati[F]dão a Cristo, jubi[C]lemos,
+      [C]Pelo [G]raiar de mais um ano [C]bom.
       {eoc}
 
-      Graças a Ti, por esse ano findo,
-      Pois nos supriste com muito poder;
-      Graças a Ti, por esse ano vindo,
-      Pois bênçãos mil vamos nós receber.
+      [C]Graças a Ti, por [F]esse ano [C]findo,
+      [C]Pois nos su[G]priste com muito po[C]der;
+      [C]Graças a [F]Ti, por esse ano [C]vindo,
+      [C]Pois bênçãos [G]mil vamos nós rece[C]ber.
 
       {soc: Coro}
-      As nossas vozes juntas levantemos,
-      Com alegria e suave som;
-      Em gratidão a Cristo, jubilemos,
-      Pelo raiar de mais um ano bom.
+      [C]As nossas [F]vozes juntas levan[C]temos,
+      [C]Com ale[G]gria e suave [C]som;
+      [C]Em grati[F]dão a Cristo, jubi[C]lemos,
+      [C]Pelo [G]raiar de mais um ano [C]bom.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

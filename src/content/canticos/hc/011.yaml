@@ -1,67 +1,69 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 11
 titulo: Ó Cristão, Eia Avante
 versoes:
-  - chordpro: |-
-      Ó Cristãos, eia avante, eia avante!
-      Por Jesus e Sua Igreja a lutar;
-      Co'a Palavra, essa espada flamante,
-      Vamos, vamos, irmãos, pelejar.
+  - tom: F
+    chordpro: |-
+      Ó Cris[F]tãos, eia a[Bb]vante, eia a[F]vante!
+      Por Je[C]sus e Sua Igreja a lu[F]tar;
+      Co'a Pa[Bb]lavra, essa espada fla[F]mante,
+      Va[Gm]mos, vamos, ir[C]mãos, pele[F]jar.
 
       {soc: Coro}
-      Ó Cristão, sempre avante na lida!
-      O Evangelho com fé a pregar;
-      Ao trabalho o Senhor nos convida,
-      Vamos, pois, com Jesus pelejar.
+      Ó Cris[Bb]tão, sempre avante na [F]lida!
+      O Evan[C]gelho com fé a pre[F]gar;
+      Ao tra[Bb]balho o Senhor nos con[F]vida,
+      Vamos, [Gm]pois, com Je[C]sus pele[F]jar.
       {eoc}
 
-      Ó cristãos, eia avante, eia avante!
-      Boa nova aos perdidos levar;
-      Por cidades e vilas adiante,
-      Salvação vamos nós proclamar.
+      Ó cris[F]tãos, eia a[Bb]vante, eia a[F]vante!
+      Boa [C]nova aos perdidos le[F]var;
+      Por ci[Bb]dades e vilas a[F]diante,
+      Salva[Gm]ção vamos [C]nós procla[F]mar.
 
       {soc: Coro}
-      Ó Cristão, sempre avante na lida!
-      O Evangelho com fé a pregar;
-      Ao trabalho o Senhor nos convida,
-      Vamos, pois, com Jesus pelejar.
+      Ó Cris[Bb]tão, sempre avante na [F]lida!
+      O Evan[C]gelho com fé a pre[F]gar;
+      Ao tra[Bb]balho o Senhor nos con[F]vida,
+      Vamos, [Gm]pois, com Je[C]sus pele[F]jar.
       {eoc}
 
-      Ó Cristãos, eia avante, eia avante!
-      Pois a aurora já vemos raiar,
-      Desse dia em que Cristo, triunfante.
-      Neste mundo há de sempre reinar.
+      Ó Cris[F]tãos, eia a[Bb]vante, eia a[F]vante!
+      Pois a au[C]rora já vemos [F]raiar,
+      Desse [Bb]dia em que Cristo, triun[F]fante.
+      Neste [Gm]mundo há de [C]sempre rei[F]nar.
 
       {soc: Coro}
-      Ó Cristão, sempre avante na lida!
-      O Evangelho com fé a pregar;
-      Ao trabalho o Senhor nos convida,
-      Vamos, pois, com Jesus pelejar.
+      Ó Cris[Bb]tão, sempre avante na [F]lida!
+      O Evan[C]gelho com fé a pre[F]gar;
+      Ao tra[Bb]balho o Senhor nos con[F]vida,
+      Vamos, [Gm]pois, com Je[C]sus pele[F]jar.
       {eoc}
 
-      Ó cristãos, eia avante, eia avante!
-      Vexilários da fé vamos ser;
-      E a vanguarda do exército brilhante
-      Que gloriosa vitória há de ter!
+      Ó cris[F]tãos, eia a[Bb]vante, eia a[F]vante!
+      Vexi[C]lários da fé vamos [F]ser;
+      E a van[Bb]guarda do exército bri[F]lhante
+      Que glo[Gm]riosa vi[C]tória há de [F]ter!
 
       {soc: Coro}
-      Ó Cristão, sempre avante na lida!
-      O Evangelho com fé a pregar;
-      Ao trabalho o Senhor nos convida,
-      Vamos, pois, com Jesus pelejar.
+      Ó Cris[Bb]tão, sempre avante na [F]lida!
+      O Evan[C]gelho com fé a pre[F]gar;
+      Ao tra[Bb]balho o Senhor nos con[F]vida,
+      Vamos, [Gm]pois, com Je[C]sus pele[F]jar.
       {eoc}
 
-      Ó cristãos, eia avante, eia avante!
-      Com coragem, sem nada temer;
-      Com Jesus, divinal comandante,
-      Nós havemos, irmãos, de vencer.
+      Ó cris[F]tãos, eia a[Bb]vante, eia a[F]vante!
+      Com co[C]ragem, sem nada te[F]mer;
+      Com Je[Bb]sus, divinal coman[F]dante,
+      Nós ha[Gm]vemos, ir[C]mãos, de ven[F]cer.
 
       {soc: Coro}
-      Ó Cristão, sempre avante na lida!
-      O Evangelho com fé a pregar;
-      Ao trabalho o Senhor nos convida,
-      Vamos, pois, com Jesus pelejar.
+      Ó Cris[Bb]tão, sempre avante na [F]lida!
+      O Evan[C]gelho com fé a pre[F]gar;
+      Ao tra[Bb]balho o Senhor nos con[F]vida,
+      Vamos, [Gm]pois, com Je[C]sus pele[F]jar.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,40 +1,42 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 428
 titulo: A estrela da Alva
 versoes:
-  - chordpro: |-
+  - tom: C
+    chordpro: |-
       Mostra-Te, estrela da manhã,
       Ó bondoso Salvador!
       Sem Tua luz, a vida é vã,
-      Sem Tua luz não temos vigor!
-      Sem Tua luz não temos vigor!
+      [F]Sem Tua [G]luz não temos vi[C]gor!
+      [F]Sem Tua [C]luz não [G]temos vi[C]gor!
 
       {soc: Coro}
-      Ó estrela da alva, estrela que salva
-      A perdida alma que vaga sem ter direção!
+      Ó estrela [G]da al[C]va, [G]estrela que [Am]sal[G]va
+      [C]A perdida [F]alma que [G]vaga sem ter dire[C]ção!
       {eoc}
 
       Cristo Jesus é, do fiel,
-      A estrela de fulgor,
-      Também o bom Emanuel,
-      Que de manhã nos enche de amor,
-      Que de manhã nos enche de amor.
+      [G]A estrela de ful[C]gor,
+      [C]Também o bom Ema[F][Am]nuel,
+      [F]Que de ma[G]nhã nos enche de a[C]mor,
+      [F]Que de ma[C]nhã nos [G]enche de a[C]mor.
 
       {soc: Coro}
-      Ó estrela da alva, estrela que salva
-      A perdida alma que vaga sem ter direção!
+      Ó estrela [G]da al[C]va, [G]estrela que [Am]sal[G]va
+      [C]A perdida [F]alma que [G]vaga sem ter dire[C]ção!
       {eoc}
 
       Bendita estrela dos hebreus,
-      Que o mundo iluminou.
-      E nos mandou os raios Seus,
-      Raios d’amor, que já nos salvou,
-      Raios d’amor, que já nos salvou.
+      [G]Que o mundo ilumi[C]nou.
+      [C]E nos mandou os [F]raios [Am]Seus,
+      [F]Raios d’a[G]mor, que já nos sal[C]vou,
+      [F]Raios d’a[C]mor, que [G]já nos sal[C]vou.
 
       {soc: Coro}
-      Ó estrela da alva, estrela que salva
-      A perdida alma que vaga sem ter direção!
+      Ó estrela [G]da al[C]va, [G]estrela que [Am]sal[G]va
+      [C]A perdida [F]alma que [G]vaga sem ter dire[C]ção!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

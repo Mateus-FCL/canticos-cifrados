@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 55
 titulo: Mais Perto da Tua Cruz
 versoes:
-  - chordpro: |-
-      Meu Senhor, sou Teu - Tua voz ouvi
-      A chamar-me, com amor;
-      Mais, de Ti, mais perto eu quero estar,
-      Ó bendito Salvador!
+  - tom: Eb
+    chordpro: |-
+      Meu Se[Eb]nhor, sou Teu - Tua [Ab]voz ouvi
+      A cha[Db]mar-me, com a[Ab]mor;
+      Mais, de [Eb]Ti, mais perto eu [Ab]quero estar,
+      Ó ben[Db]dito [Eb]Salva[Ab]dor!
 
       {soc: Coro}
-      Mais perto, perto da Tua cruz
-      Quero estar, ó Salvador!
-      Mais perto, perto, perto da Tua cruz
-      Leva-me, ó meu Senhor!
+      Mais [Ab]perto, [Db]perto da Tua [Ab]cruz
+      Quero es[Db]tar, ó [Bbm]Salva[Eb]dor!
+      Mais [Ab]perto, perto, [Db]perto da Tua cruz
+      Le[Ab/Eb]va-me, ó [Eb]meu Se[Ab]nhor!
       {eoc}
 
       A seguir-Te só, me consagro eu,
       Constrangido pelo amor,
-      E, alegre, já me declaro Teu,
-      P’ra servir-Te a Ti, Senhor.
+      E, a[Eb]legre, já me de[Ab]claro Teu,
+      P’ra ser[Db]vir-Te a [Eb]Ti, Se[Ab]nhor.
 
       {soc: Coro}
-      Mais perto, perto da Tua cruz
-      Quero estar, ó Salvador!
-      Mais perto, perto, perto da Tua cruz
-      Leva-me, ó meu Senhor!
+      Mais [Ab]perto, [Db]perto da Tua [Ab]cruz
+      Quero es[Db]tar, ó [Bbm]Salva[Eb]dor!
+      Mais [Ab]perto, perto, [Db]perto da Tua cruz
+      Le[Ab/Eb]va-me, ó [Eb]meu Se[Ab]nhor!
       {eoc}
 
-      Oh! Que pura e santa delicie é,
-      Aos Teus santos pés me achar,
-      E com viva e reverente fé,
-      Com meu Salvador falar.
+      Oh! Que [Eb]pura e santa de[Ab]licie é,
+      Aos Teus [Db]santos pés me a[Ab]char,
+      E com [Eb]viva e reve[Ab]rente fé,
+      Com meu [Db]Salva[Eb]dor fa[Ab]lar.
 
       {soc: Coro}
-      Mais perto, perto da Tua cruz
-      Quero estar, ó Salvador!
-      Mais perto, perto, perto da Tua cruz
-      Leva-me, ó meu Senhor!
+      Mais [Ab]perto, [Db]perto da Tua [Ab]cruz
+      Quero es[Db]tar, ó [Bbm]Salva[Eb]dor!
+      Mais [Ab]perto, perto, [Db]perto da Tua cruz
+      Le[Ab/Eb]va-me, ó [Eb]meu Se[Ab]nhor!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

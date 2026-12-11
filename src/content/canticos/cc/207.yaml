@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 207
 titulo: Mensagem Real
@@ -6,26 +6,29 @@ pessoas:
   - Flora Hamilton Cassel (1852-1911)
   - Elijah Taylor Cassel (1849-1930)
 versoes:
-  - chordpro: |-
-      Sou forasteiro aqui, em terra estranha estou,
-      Do reino lá do céu, embaixador eu sou.
-      Meu Rei e Salvador, vos manda em Seu amor:
-      As boas novas de perdão.
+  - tom: E
+    chordpro: |-
+      [E]Sou forasteiro aqui, [E/G#] em terra es[B7/F#]tranha es[B7]tou;
+      Do [B7/F#]reino lá do [B7]céu [E] embaixa[E/B]dor eu sou!
+      Meu [E]Rei e Salva[E/G#]dor vos manda em [A]seu amor
+      As [A#°]boas [E/B]novas de [B7]per-[E]dão.
 
-      {c: Coro}
-      Eis a mensagem que me deu,
-      Aquele que por nós morreu,
-      Reconciliai-vos já, é ordem que Ele dá,
-      Reconciliavos já com Deus!
+      {soc: Coro}
+      Eis a men[B7]sagem que me [E]deu [E/G#]
+      A[B7/F#]quele que por [F#7]nós mor-[B7]reu:
+      “Reconci[E]liai-vos já” [E/G#] é ordem que [A]ele dá,
+      “Re[A#°]conci[E/B]liai-vos já [B7]com [E]Deus!”
+      {eoc}
 
-      É ordem do meu Rei, que todo pecador,
-      Arrependido já, confesse ao Salvador.
-      Todo pecado seu, pois Ele prometeu,
-      Dar o perdão por Seu amor.
+      [E]É ordem do meu [E/G#]Rei que todo [B7/F#]peca[B7]dor
+      Arre[B7/F#]pendido já [B7] confesse ao [E]Salva[E/B]dor
+      [E]Todo o pecado [E/G#]seu; pois ele [A]prometeu
+      Dar o per[A#°]dão por [E/B]seu [B7]a - [E]mor.
 
-      No meu eterno lar, não há perturbação,
-      Eterno gozo e paz os salvos fruirão.
-      E quem obedecer a Cristo vai viver,
-      No Reino Eterno do meu Rei.
+      [E]No meu eterno [E/G#]lar não há per[B7/F#]turba[B7]ção;
+      E[B7/F#]terno gozo e [B7]paz os salvos [E]frui[E/B]rão!
+      E quem o[E]bedecer [E/G#] a Cristo, vai vi[A]ver
+      No [A#°]reino e[E/B]terno do [B7]meu [E]Rei.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

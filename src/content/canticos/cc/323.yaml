@@ -1,34 +1,47 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 323
 titulo: Castelo Forte
 pessoas:
   - Martin Luther (1483-1546)
 versoes:
-  - chordpro: |-
-      Castelo forte é nosso Deus, espada e bom escudo.
-      Com Seu poder defende os Seus,
-      Em todo transe agudo
-      Com fúria pertinaz, persegue satanás.
-      Com artimanhas tais, e astúcias tão cruéis,
-      Que iguais não há na terra!
+  - tom: D
+    chordpro: |-
+      [D]Castelo [A]forte [F#m]é [Bm]nos-[E]so [A]Deus,
+      [Bm]Es - [F#m]pa[G]da e [D]bom [B7]es - [Em]cu - [A]do. [D]
+      [D]Com seu po[A]der [F#m]de - [Bm]fende [E]os [A]seus,
+      [Bm]Em [F#m]to - [G]do [D]transe [B7]a - [Em]gu - [A]do [D]
+      Com [D]fúria [A]per-[E7]ti - [A]naz, [D]per[D/F#]se-gue [G]Sa - [F#]ta - [Bm]nás,
+      [F#/A#]Com [Bm]ar - [A/C#]ti - [D]ma-nhas [E]tais [A]
+      E as[G]tú-[D/F#]cias [G]tão [Em]cru - [F#]éis,
+      [Bm]Que [F#m]iguais [G]não [D]há [B7]na [Em]ter - [A]ra. [D]
 
-      A nossa força nada faz, estamos sim perdidos.
-      Mas nosso Deus socorro traz, e somos protegidos.
-      Defende nos Jesus, o que venceu na cruz.
-      Senhor dos altos céus, e sendo o próprio Deus,
-      Triunfa na batalha!
+      [D]A nossa [A]for - [F#m]ça [Bm]na - [E]da [A]faz,
+      [Bm]Es - [F#m]ta - [G]mos, [D]sim [B7]per - [Em]di - [A]dos; [D]
+      [D]Mas nosso [A]Deus [F#m]so - [Bm]cor - [E]ro [A]traz,
+      [Bm]E [F#m]so - [G]mos [D]pro - [B7]te - [Em]gi - [A]dos. [D]
+      Defen[D]de-nos [A]Je - [E7]sus, o [A]que [D]ven-[D/F#]ceu [G]na [F#] [Bm]cruz,
+      [F#/A#]Se - [Bm]nhor [A/C#]dos [D]al - [E]tos [A]céus
+      E, [G]sen-[D/F#]do o [G]pró-[Em]prio [F#]Deus,
+      [Bm]Tri - [F#m]un - [G]fa [D]na [B7]ba - [Em]ta - [A]lha. [D]
 
-      Se nos quisessem devorar, demônios não contados.
-      Não nos podiam assustar, nem somos derrotados.
-      O grande acusador, dos servos do Senhor.
-      Já condenado está, vencido cairá,
-      Por uma só palavra!
+      [D]Se nos qui[A]ses - [F#m]sem [Bm]de - [E]vo - [A]rar,
+      [Bm]De - [F#m]mô - [G]nios [D]não [B7]con - [Em]ta - [A]dos, [D]
+      [D]Não nos po[A]di - [F#m]am [Bm]as - [E]sus-[A]tar,
+      [Bm]Nem [F#m]so - [G]mos [D]der-[B7]ro - [Em]ta - [A]dos. [D]
+      O [D]grande a[A]cu-[E7]sa - [A]dor dos [D]ser-[D/F#]vos [G]do [F#]Se - [Bm]nhor,
+      [F#/A#]Já [Bm]con - [A/C#]de - [D]nado es - [E]tá [A]
+      [G]Venci - [D/F#]do [G]ca - [Em]i - [F#]rá
+      [Bm]Por [F#m]u - [G]ma [D]só [B7]pa - [Em]la - [A]vra. [D]
 
-      Sim que a palavra ficará, sabemos com certeza.
-      E nada nos assustará, com Cristo por defesa.
-      Se temos de perder, os filhos, bens mulher.
-      Embora a vida vá, por nós Jesus está,
-      E dar-nos-á Seu Reino!
+      [D]Sim, que a pa[A]la - [F#m]vra [Bm]fi - [E]ca - [A]rá,
+      [Bm]Sa - [F#m]be - [G]mos [D]com [B7]cer - [Em]te - [A]za, [D]
+      [D]E nada [A]nos [F#m]as - [Bm]sus - [E]ta - [A]rá,
+      [Bm]Com [F#m]Cris - [G]to [D]por [B7]de - [Em]fe - [A]sa. [D]
+      Se [D]temos [A]de [E7]per-[A]der os [D]fi - [D/F#]lhos, [G]bens, [F#]Mu - [Bm]lher,
+      [F#/A#]Em - [Bm]bo - [A/C#]ra a [D]vi - [E]da [A]vá,
+      Por [G]nós [D/F#]Je - [G]sus [Em]es - [F#]tá,
+      [Bm]E [F#m]dar-nos-[G]á [D]seu [B7]rei - [Em]no. [A] [D]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

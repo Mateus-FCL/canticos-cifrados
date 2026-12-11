@@ -1,34 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 562
 titulo: Templo Novo
 versoes:
-  - chordpro: |-
-      A ti, ó Deus, louvores altos damos,
-      Ao ser divino, com intenso ardor!
-      Concerto divinal aqui firmamos,
-      Teu culto celebramos com fervor.
-      Hoje, dedica-se este templo novo,
-      Marco altaneiro do favor de Deus;
-      Vem, ó Senhor, contempla aqui teu povo,
-      Sim, vem abençoá-lo lá dos céus!
+  - tom: D
+    chordpro: |-
+      [D]A ti, ó Deus, louvores [G]altos [D]damos,
+      [D]Ao [A/C#]ser [Bm]di[A/C#]vi - no, [D]com in[G/B]tenso ar[A4]dor! [A]
+      [D]Concerto divinal a[G]qui fir[D]mamos,
+      [D/F#]Teu [G]culto [D/A]cele[G/B]bramos [D/A]com [A]fer-[D]vor.
+      [D]Ho-[A7]je de[D]dica-se [G/B]este [A/C#]templo [D]novo,
+      [D]Marco [A/C#]altan[Bm]eiro [Bm/A]do fa[G]vor [E/G#]de [A4]Deus; [A]
+      [D]Vem, ó [A7]Senhor, [D]contem[G/B]pla a[A/C#]qui teu [D]povo,
+      [D]Sim, [A/C#]vem aben[Bm]ço[G]á-lo [D/A]lá [A7]dos [D]céus!
 
-      Mui fervorosas graças te rendemos
-      Por esta casa de oração aqui,
-      Pois nela, ó Deus, o culto a ti daremos,
-      Ungidos com ardente fé em ti.
-      Seja teu evangelho aqui pregado
-      Aos pecadores com tão santo amor,
-      Que busquem o perdão do seu pecado
-      Aos pés do nosso amado Redentor!
+      [D]Mui fervorosas graças [G]te ren[D]demos
+      [D]Por [A/C#]esta [Bm]ca [A/C#] - sa de [D]ora[G/B]ção, a[A4]qui; [A]
+      [D]Pois nela, ó Deus, o culto a [G]ti da[D]remos,
+      [D/F#]Un - [G]gidos [D/A]com ar[G/B]dente [D/A]fé [A]em [D]ti.
+      [D]Se-[A7]ja teu e[D]vange[G/B]lho a[A/C#]qui pre[D]gado
+      [D]Aos [A/C#]peca[Bm]dores [Bm/A]com tão [G]santo [E/G#]a - [A4]mor, [A]
+      [D]Que [A7]busquem [D]o per[G/B]dão do [A/C#]seu pe[D]cado
+      [D]Aos [A/C#]pés do [Bm]nosso a[G]mado [D/A]Re-[A7]den-[D]tor!
 
-      Oh, todos quantos nesta casa entrarem
-      Instruam-se de Deus na santa lei!
-      E possam, Pai, também se consolarem
-      Atribulados desta tua grei!
-      Faze que nesta casa sempre habitem
-      Os teus fiéis em plena comunhão,
-      Que tuas ricas bênçãos os incitem
-      A tua casa amar de coração!
+      [D]Oh! todos quantos nesta [G]casa en[D]trarem
+      [D]Ins-[A/C#]tru[Bm]am-[A/C#]se de [D]Deus na [G/B]santa [A4]lei! [A]
+      [D]E possam, Pai, também se [G]conso[D]larem
+      [D/F#]A - [G]tribu[D/A]lados [G/B]desta [D/A]tu - [A]a [D]grei!
+      [D]Fa-[A7]ze que [D]nesta [G/B]casa [A/C#]sempre ha[D]bitem
+      [D]Os [A/C#]teus fi[Bm]éis em [Bm/A]plena [G]co - [E/G#]mu - [A4]nhão, [A]
+      [D]Que [A7]tuas [D]ricas [G/B]bênçãos [A/C#]os in[D]citem
+      [D]À [A/C#]tua [Bm]casa a[G]mar de [D/A]co-[A7]ra-[D]ção!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

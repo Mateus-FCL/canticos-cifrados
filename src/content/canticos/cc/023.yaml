@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 23
 titulo: Deus Fonte da Vida
@@ -6,26 +6,35 @@ pessoas:
   - James D.Macey (1860- ? )
   - Henry M.Wright (1849-1931)
 versoes:
-  - chordpro: |-
-      Ó Deus do céu da terra e mar, humildes vimos Te adorar;
-      O Teu amor sim celebrar, que tudo dás.
+  - tom: D
+    chordpro: |-
+      Ó [D]Deus [A7]do [D]céu, [D/F#]da [G]terra e [D]mar,
+      Hu[Bm]mil[A]des [D]vi[Bm]mos-[E7]te [A7]adorar;
+      [D]O [A7]teu [D]a[Bm]mor, [C#7]sim, ce[F#m]le[B/D#]brar [Em]Que [A7]tu - [D]do dás.
 
-      A Luz benigna a luz solar, a brisa branda e salutar;
-      Que vem a tudo renovar, sim tudo dás
+      A [D]luz [A7]be[D]nig[D/F#]na, [G]luz so[D]lar,
+      A [Bm]bri - [A]sa [D]bran[Bm]da e [E7]salu[A7]tar,
+      Que [D]vem [A7]a [D]tu[Bm]do [C#7]re[F#m]no[B/D#]var, [Em]Sim, [A7]tu - [D]do dás.
 
-      A verde relva a linda flor, de ricos frutos o penhor;
-      Proclamam Teu constante amor, sim tudo dás.
+      A [D]ver[A7]de [D]rel[D/F#]va, a [G]linda [D]flor,
+      De [Bm]ri - [A]cos [D]fru[Bm]tos [E7]o pe[A7]nhor,
+      Pro[D]cla - [A7]mam [D]teu [Bm]cons[C#7]tan[F#m]te a[B/D#]mor. [Em]Sim, [A7]tu - [D]do dás.
 
-      Tu por um mundo pecador, Teu Filho deste o Salvador;
-      Com Ele tudo dás Senhor, sim tudo dás
+      [D]Tu, [A7]por [D]um [D/F#]mun[G]do peca[D]dor,
+      Teu [Bm]Fi - [A]lho [D]des[Bm]te, [E7]o Salva[A7]dor;
+      Com [D]E[A7]le [D]tu[Bm]do [C#7]dás, [F#m]Se[B/D#]nhor. [Em]Sim, [A7]tu - [D]do dás.
 
-      Dás vida aos mortos e perdão, dás aos perdidos Salvação;
-      De paz enchendo coração, sim tudo dás.
+      Dás [D]vida [A7]aos [D]mor[D/F#]tos [G]e per[D]dão,
+      Dás [Bm]aos - [A]per[D]di[Bm]dos [E7]salva[A7]ção,
+      De [D]paz [A7]en[D]chen[Bm]do o [C#7]co[F#m]ra[B/D#]ção. [Em]Sim, [A7]tu - [D]do dás.
 
-      Pureza dás e dás poder, a Graça que nos é mister;
-      Por Ti viver, por Ti morrer, sim tudo dás.
+      Pu[D]re - [A7]za [D]dás [D/F#]e [G]dás po[D]der,
+      A [Bm]gra - [A]ça [D]que [Bm]nos [E7]é mis[A7]ter,
+      Por [D]ti [A7]vi[D]ver, [Bm]por [C#7]ti [F#m]mor[B/D#]rer. [Em]Sim, [A7]tu - [D]do dás.
 
-      Ensina nos Senhor a amar, ensina nos Senhor a dar;
-      E a Ti a vida consagrar, pois tudo dás.
+      En[D]si - [A7]na-[D]nos, [D/F#]Se[G]nhor, a a[D]mar;
+      En[Bm]si - [A]na-[D]nos, [Bm]Se[E7]nhor, a [A7]dar,
+      E a [D]ti [A7]a [D]vi[Bm]da [C#7]con[F#m]sa[B/D#]grar, [Em]Pois [A7]tu - [D]do dás.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

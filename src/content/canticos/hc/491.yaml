@@ -1,67 +1,69 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 491
 titulo: Há Poder no Sangue de Jesus
 versoes:
-  - chordpro: |-
-      O teu pecado tu queres deixar?
-      No sangue há poder, sim, há poder;
-      Queres do mal a vitória ganhar?
-      Seu sangue tem este poder!
+  - tom: Bb
+    chordpro: |-
+      [Bb]O teu pecado tu [Eb]queres dei[Bb]xar?
+      No [F]sangue há poder, [Bb]sim, há poder;
+      [Bb]Queres do mal a vi[Eb]tória ga[Bb]nhar?
+      Seu [F]sangue tem este po[Bb]der!
 
       {soc: Coro}
-      Há poder, sim, força e vigor
-      Neste sangue de Jesus;
-      Há poder, sim, no bom Salvador;
-      Oh! Confia no Cristo da cruz.
+      Há po[Bb]der, sim, [Eb]força e vi[Bb]gor
+      Neste [F]sangue de Je[Bb]sus;
+      Há po[Bb]der, [Eb]sim, no bom Salva[Bb]dor;
+      Oh! Con[F]fia no Cristo da [Bb]cruz.
       {eoc}
 
-      Queres os vícios abandonar?
-      No sangue há poder, sim, há poder;
-      Confia em Cristo para te curar;
-      Seu sangue tem este poder!
+      [Bb]Queres os ví[Eb]cios abando[Bb]nar?
+      No [F]sangue há poder, [Bb]sim, há poder;
+      [Bb]Confia em Cristo pa[Eb]ra te cu[Bb]rar;
+      Seu [F]sangue tem este po[Bb]der!
 
       {soc: Coro}
-      Há poder, sim, força e vigor
-      Neste sangue de Jesus;
-      Há poder, sim, no bom Salvador;
-      Oh! Confia no Cristo da cruz.
+      Há po[Bb]der, sim, [Eb]força e vi[Bb]gor
+      Neste [F]sangue de Je[Bb]sus;
+      Há po[Bb]der, [Eb]sim, no bom Salva[Bb]dor;
+      Oh! Con[F]fia no Cristo da [Bb]cruz.
       {eoc}
 
-      Oh! Paralítico, queres andar?
-      No sangue há poder, sim, há poder;
-      Para fazer-te também caminhar,
-      Seu sangue tem esse poder!
+      [Bb]Oh! Paralítico, [Eb]queres an[Bb]dar?
+      No [F]sangue há poder, [Bb]sim, há poder;
+      [Bb]Para fazer-te tam[Eb]bém cami[Bb]nhar,
+      Seu [F]sangue tem esse po[Bb]der!
 
       {soc: Coro}
-      Há poder, sim, força e vigor
-      Neste sangue de Jesus;
-      Há poder, sim, no bom Salvador;
-      Oh! Confia no Cristo da cruz.
+      Há po[Bb]der, sim, [Eb]força e vi[Bb]gor
+      Neste [F]sangue de Je[Bb]sus;
+      Há po[Bb]der, [Eb]sim, no bom Salva[Bb]dor;
+      Oh! Con[F]fia no Cristo da [Bb]cruz.
       {eoc}
 
-      Queres pureza pra teu coração?
-      No sangue há poder, sim, há poder;
-      Mais lealdade, mais consagração,
-      Seu sangue tem este poder!
+      [Bb]Queres pureza pra [Eb]teu cora[Bb]ção?
+      No [F]sangue há poder, [Bb]sim, há poder;
+      [Bb]Mais lealdade, mais [Eb]consagra[Bb]ção,
+      Seu [F]sangue tem este po[Bb]der!
 
       {soc: Coro}
-      Há poder, sim, força e vigor
-      Neste sangue de Jesus;
-      Há poder, sim, no bom Salvador;
-      Oh! Confia no Cristo da cruz.
+      Há po[Bb]der, sim, [Eb]força e vi[Bb]gor
+      Neste [F]sangue de Je[Bb]sus;
+      Há po[Bb]der, [Eb]sim, no bom Salva[Bb]dor;
+      Oh! Con[F]fia no Cristo da [Bb]cruz.
       {eoc}
 
-      Queres de Cristo a mensagem levar?
-      No sangue há poder, sim, há poder;
-      Queres co’os anjos, na glória cantar?
-      Seu sangue tem este poder!
+      [Bb]Queres de Cristo a men[Eb]sagem le[Bb]var?
+      No [F]sangue há poder, [Bb]sim, há poder;
+      [Bb]Queres co’os anjos, na [Eb]glória can[Bb]tar?
+      Seu [F]sangue tem este po[Bb]der!
 
       {soc: Coro}
-      Há poder, sim, força e vigor
-      Neste sangue de Jesus;
-      Há poder, sim, no bom Salvador;
-      Oh! Confia no Cristo da cruz.
+      Há po[Bb]der, sim, [Eb]força e vi[Bb]gor
+      Neste [F]sangue de Je[Bb]sus;
+      Há po[Bb]der, [Eb]sim, no bom Salva[Bb]dor;
+      Oh! Con[F]fia no Cristo da [Bb]cruz.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

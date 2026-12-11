@@ -1,67 +1,69 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 570
 titulo: A Última Hora
 versoes:
-  - chordpro: |-
-      - Ao findar o labor desta vida
-      Quando a morte a teu lado chegar,
-      Que destino há de ter a tua alma?
-      Qual será no futuro teu lar?
+  - tom: F
+    chordpro: |-
+      - Ao fin[F]dar o la[Bb]bor desta [F]vida
+      Quando a mor[C]te a teu lado che[F]gar,
+      Que des[F]tino há de [Bb]ter a [F]tua alma?
+      Qual se[C]rá no futuro teu [F]lar?
 
       {soc: Coro}
-      Meu amigo, hoje tu tens a escolha:
-      - Vida ou morte - qual vais aceitar?
-      Amanhã pode ser muito tarde:
-      Hoje Cristo te quer libertar.
+      Meu a[Bb]migo, hoje tu tens a es[F]colha:
+      - Vida ou [C]morte - qual vais acei[F]tar?
+      Ama[Bb]nhã pode ser muito [F]tarde:
+      Hoje [C]Cristo te quer liber[F][Bb/F]tar.
       {eoc}
 
-      Tu procuras a paz neste mundo,
-      Em prazeres que passam em vão.
-      Mas, na última hora da vida,
-      Eles não mais te satisfarão.
+      Tu pro[F]curas a [Bb]paz neste [F]mundo,
+      Em praze[C]res que passam em [F]vão.
+      Mas, na [F]última [Bb]hora da [F]vida,
+      Eles [C]não mais te satisfa[F]rão.
 
       {soc: Coro}
-      Meu amigo, hoje tu tens a escolha:
-      - Vida ou morte - qual vais aceitar?
-      Amanhã pode ser muito tarde:
-      Hoje Cristo te quer libertar.
+      Meu a[Bb]migo, hoje tu tens a es[F]colha:
+      - Vida ou [C]morte - qual vais acei[F]tar?
+      Ama[Bb]nhã pode ser muito [F]tarde:
+      Hoje [C]Cristo te quer liber[F][Bb/F]tar.
       {eoc}
 
-      - Por acaso tu riste, ó amigo,
-      Quando ouviste falar de Jesus?
-      Mas somente Jesus pode dar-te
-      Salvação pela morte na cruz.
+      - Por a[F]caso tu [Bb]riste, ó a[F]migo,
+      Quando ou[C]viste falar de Je[F]sus?
+      Mas so[F]mente Je[Bb]sus pode [F]dar-te
+      Salva[C]ção pela morte na [F]cruz.
 
       {soc: Coro}
-      Meu amigo, hoje tu tens a escolha:
-      - Vida ou morte - qual vais aceitar?
-      Amanhã pode ser muito tarde:
-      Hoje Cristo te quer libertar.
+      Meu a[Bb]migo, hoje tu tens a es[F]colha:
+      - Vida ou [C]morte - qual vais acei[F]tar?
+      Ama[Bb]nhã pode ser muito [F]tarde:
+      Hoje [C]Cristo te quer liber[F][Bb/F]tar.
       {eoc}
 
-      Tens manchada tua alma e não podes
-      Contemplar o semblante de Deus:
-      Só os crentes de corações limpos
-      Poderão ter o gozo nos céus.
+      Tens man[F]chada tua [Bb]alma e não [F]podes
+      Contem[C]plar o semblante de [F]Deus:
+      Só os [F]crentes [Bb]de corações [F]limpos
+      Pode[C]rão ter o gozo nos [F]céus.
 
       {soc: Coro}
-      Meu amigo, hoje tu tens a escolha:
-      - Vida ou morte - qual vais aceitar?
-      Amanhã pode ser muito tarde:
-      Hoje Cristo te quer libertar.
+      Meu a[Bb]migo, hoje tu tens a es[F]colha:
+      - Vida ou [C]morte - qual vais acei[F]tar?
+      Ama[Bb]nhã pode ser muito [F]tarde:
+      Hoje [C]Cristo te quer liber[F][Bb/F]tar.
       {eoc}
 
-      Se decides deixar teus pecados,
-      E entregar tua vida a Jesus,
-      Trilharás, sim, na última hora
-      Um caminho brilhante de luz.
+      Se de[F]cides dei[Bb]xar teus pe[F]cados,
+      E entre[C]gar tua vida a Je[F]sus,
+      Trilha[F]rás, sim, [Bb]na última [F]hora
+      Um ca[C]minho brilhante de [F]luz.
 
       {soc: Coro}
-      Meu amigo, hoje tu tens a escolha:
-      - Vida ou morte - qual vais aceitar?
-      Amanhã pode ser muito tarde:
-      Hoje Cristo te quer libertar.
+      Meu a[Bb]migo, hoje tu tens a es[F]colha:
+      - Vida ou [C]morte - qual vais acei[F]tar?
+      Ama[Bb]nhã pode ser muito [F]tarde:
+      Hoje [C]Cristo te quer liber[F][Bb/F]tar.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

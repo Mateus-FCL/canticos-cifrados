@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 240
 titulo: Oh! Vem a Cristo
@@ -6,29 +6,32 @@ pessoas:
   - "Letra: Antônio José Millan (1830-1911)"
   - "Música: Ira David Sankey (1840-1908)"
 versoes:
-  - chordpro: |-
-      Jesus, lá na glória, de retidão vestido,
-      Por meu advogado se constituiu;
-      E sempre sustenta e defende o redimido.
-      Oh! Podes dizer que também te remiu?
+  - tom: G
+    chordpro: |-
+      Je[G]sus, lá na [G/B]glória, de [C]retidão [C/D]ves[G]tido,
+      Por [G]meu [D/F#]advo[Em]gado se [Am7]cons-[A7]ti-[D7]tuiu;
+      E [G]sempre sus[G/B]tenta e de[C]fende o [C/D]redi[G]mido.
+      [G/B]Oh! [C]podes di[G]zer [D/F#] [Em]que [Em/D]tam - [Em/C#]bém [C/D]te re[G]miu?
 
-      (Estribilho)
-      Oh! Vem a Jesus! Oh! Vem a Jesus!
-      Eterna ventura terás pela cruz!
+      {soc: Coro}
+      [G]Oh! vem [G/B]a [C]Je-[G]sus! [G]Oh! [G/B]vem [C]a [G]Je - [D7]sus!
+      [G/B]E - [C]terna ven[G/D]tura, Te[C]rás [D4]pela [D]cruz! [G]
+      {eoc}
 
-      Minha alma tem paz, tudo é calmo como um rio;
-      É a paz que no céu tem o seu manancial;
-      É Deus quem a deu por Jesus, em quem confio.
-      E tu inda não tens a paz divinal?
+      Minha [G]alma tem [G/B]paz; tudo é [C]calmo [C/D]como um [G]rio;
+      É a [G]paz que [D/F#]no [Em]céu tem o [Am7]seu [A7]ma-nan-[D7]cial;
+      É [G]Deus quem a [G/B]deu por Je[C]sus, em [C/D]quem con[G]fio.
+      [G/B]E [C]tu inda [G]não [D/F#] [Em]tens [Em/D]a [Em/C#]paz [C/D]divi-[G]nal?
 
-      Vestidos tão alvos eu tenho, já lavados
-      No sangue tão puro do meu Redentor;
-      OS crentes em Cristo por Deus são perdoados,
-      Também tu serás, crendo já no Senhor!
+      [G]Vestidos tão [G/B]alvos eu [C]tenho, [C/D]já la[G]vados
+      No [G]sangue [D/F#]tão [Em]puro do [Am7]meu [A7]Reden[D7]tor;
+      Os [G]crentes em [G/B]Cristo por [C]Deus são [C/D]perdo[G]ados,
+      [G/B]Tam-[C]bém tu se[G]rás, [D/F#] [Em]cren - [Em/D]do [Em/C#]já [C/D]no Se[G]nhor!
 
-      Morada já tenho com todos os remidos,
-      Por Cristo aprontada na casa de Deus;
-      Ali não há morte, nem mágoa, nem gemidos,
-      Também tu terás um lugar lá nos céus
+      [G]Morada já [G/B]tenho com [C]todos [C/D]os re[G]midos,
+      Por [G]Cristo a[D/F#]pronta[Em]da na [Am7]ca - [A7]sa de [D7]Deus;
+      A[G]li não há [G/B]morte, nem [C]mágoa, nem [C/D]ge[G]midos,
+      [G/B]Tam-[C]bém tu te[G]rás [D/F#] [Em]um [Em/D]lu - [Em/C#]gar [C/D]lá nos [G]céus.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

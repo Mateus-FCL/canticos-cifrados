@@ -1,33 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 278
 titulo: Cantai
 versoes:
-  - chordpro: |-
-      O meu coração sofredor
-      Descanso seguro encontrou,
-      Seguido os conselhos de amor
-      Do Pai que do mal me chamou.
+  - tom: A
+    chordpro: |-
+      [A]O meu cora[D/E]ção sofre[A]dor,
+      [F#m]Des - [Bm7]canso se[E]guro encon[A]trou,
+      [D/E] Se[A]guindo os con[D/E]selhos de [A]a[C#m]mor
+      [F#m]Do [B7]Pai que do [E7]mal me cha[A]mou. [A7]
 
-      {c: Coro}
-      Cantai, cantai
-      No templo de nosso Senhor!
-      Cantai, cantai!
-      Ao mundo mostrai seu amor!
+      {soc: Coro}
+      Can[D]tai, [D°] can[A/C#]tai [F#7]
+      No [Bm7]templo De [E7]nosso Se[A]nhor!
+      [G/A]Can[D]tai, [D°] can[A/C#]tai! [F#9-]
+      Ao [Bm7]mundo Mos[E7/9-]trai seu a[A]mor! [D/E]
+      {eoc}
 
-      Nos astros esparsos nos céus,
-      Da lua no brando clarão,
-      Eu leio poemas de Deus
-      Que outorga aos contritos perdão.
+      [D/E]Nos [A]astros es[D/E]parsos nos [A]céus, [F#m]
+      [Bm7]Da lua no [E]brando cla[A]rão,
+      [D/E]Eu [A]leio po[D/E]emas de [A]Deus, [C#m] [F#m]
+      Que [B7]outorga aos con[E7]tritos per[A]dão. [A7]
 
-      No livro bendito encontrei
-      Palavras de amor e de luz;
-      E canto celeste escutei
-      Dos anjos, saudando Jesus.
+      [D/E]No [A]livro ben[D/E]dito encon[A]trei [F#m]
+      [Bm7]Palavras de a[E]mor e de [A]luz;
+      [D/E]E [A]canto ce[D/E]leste escu[A]tei [C#m]
+      [F#m]Dos [B7]anjos, sau[E7]dando Je[A]sus. [A7]
 
-      Os males do mundo olvidei,
-      Por isso me pus a cantar;
-      Com Deus para sempre estarei,
-      Irei com Jesus ao seu lar.
+      [D/E]Os [A]males do [D/E]mundo olvi[A]dei, [F#m]
+      [Bm7]Por isso me [E]puz a can[A]tar;
+      [D/E]Com [A]Deus para [D/E]sempre esta[A]rei, [C#m]
+      [F#m]I - [B7]rei com Je[E7]sus ao seu [A]lar. [A7]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

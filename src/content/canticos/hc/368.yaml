@@ -1,49 +1,51 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 368
 titulo: Jesus, Tudo prá Mim
 versoes:
-  - chordpro: |-
-      Eu estava no pecado, perdido, triste a só,
-      Que diferença agora, Jesus de mim tem do.
-      Eu hoje só confio na graça que me deu;
-      O Seu amor conheço e ando para o céu.
+  - tom: G
+    chordpro: |-
+      Eu es[G]tava no pecado, perdi[C]do, triste a [G]só,
+      Que [D]diferença a[G]gora, Je[A]sus de mim tem [D]do.
+      Eu [G]hoje só confio na [C]graça que me [G]deu;
+      O [G]Seu amor co[C]nheço e an[D]do para o [G]céu.
 
       {soc: Coro}
-      Jesus, tudo é p’ra mim, de culpa me livrou;
-      Amor e paz eterna,
-      na cruz p’ra mim ganhou;
-      Sim, tudo é p’ra mim,
-      mostrou Seu imenso amor,
-      Glória ao santo nome. do amado Salvador!
+      Je[G]sus, tudo é p’ra mim, de culpa me li[D]vrou;
+      A[D]mor e paz eterna,
+      na [D]cruz p’ra mim ga[G]nhou;
+      Sim, [G]tudo é p’ra mim,
+      mos[G]trou Seu imenso a[C]mor,
+      Gló[C]ria ao santo [G]nome. do a[D]mado Salva[G]dor!
       {eoc}
 
-      Estou pra o mundo morto, mas vivo pra Jesus;
-      Só Ele é o piloto que certo; me conduz;
-      A Bíblia é que me ensina, que na cruz padeceu;
-      Comprou-me com Seu sangue e Sua paz me deu.
+      Es[G]tou pra o mundo morto, mas vi[C]vo pra Je[G]sus;
+      Só [D]Ele é o pi[G]loto que [A]certo; me con[D]duz;
+      A [G]Bíblia é que me ensina, que [C]na cruz pade[G]ceu;
+      Com[G]prou-me com Seu [C]sangue e [D]Sua paz me [G]deu.
 
       {soc: Coro}
-      Jesus, tudo é p’ra mim, de culpa me livrou;
-      Amor e paz eterna,
-      na cruz p’ra mim ganhou;
-      Sim, tudo é p’ra mim,
-      mostrou Seu imenso amor,
-      Glória ao santo nome. do amado Salvador!
+      Je[G]sus, tudo é p’ra mim, de culpa me li[D]vrou;
+      A[D]mor e paz eterna,
+      na [D]cruz p’ra mim ga[G]nhou;
+      Sim, [G]tudo é p’ra mim,
+      mos[G]trou Seu imenso a[C]mor,
+      Gló[C]ria ao santo [G]nome. do a[D]mado Salva[G]dor!
       {eoc}
 
-      Mui perto vou chegando do glorioso lar;
-      Me preparou morada, onde irei habitar,
-      Jesus me santifica, ajuda-me a lutar
-      Contra a vil injustiça e, mesmo me negar.
+      Mui [G]perto vou chegando do [C]glorioso [G]lar;
+      Me [D]preparou mora[G]da, onde i[A]rei habi[D]tar,
+      Je[G]sus me santifica, a[C]juda-me a lu[G]tar
+      Con[G]tra a vil injus[C]tiça e, [D]mesmo me ne[G]gar.
 
       {soc: Coro}
-      Jesus, tudo é p’ra mim, de culpa me livrou;
-      Amor e paz eterna,
-      na cruz p’ra mim ganhou;
-      Sim, tudo é p’ra mim,
-      mostrou Seu imenso amor,
-      Glória ao santo nome. do amado Salvador!
+      Je[G]sus, tudo é p’ra mim, de culpa me li[D]vrou;
+      A[D]mor e paz eterna,
+      na [D]cruz p’ra mim ga[G]nhou;
+      Sim, [G]tudo é p’ra mim,
+      mos[G]trou Seu imenso a[C]mor,
+      Gló[C]ria ao santo [G]nome. do a[D]mado Salva[G]dor!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,34 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 265
 titulo: Resgate
 versoes:
-  - chordpro: |-
-      Pendurado no madeiro,
-      Ó Jesus, quiseste assim
-      Abolir meu cativeiro
-      Pelo teu amor sem fim!
-      O teu sangue foi vertido;
-      Expiraste, ó meu Jesus,
-      E ficou por ti cumprido
-      Meu resgate sobre a cruz.
+  - tom: D
+    chordpro: |-
+      [D]Pendurado no ma[D/F#]deiro, [G]Ó [D]Jesus, quiseste as[A7]sim
+      A[D]bolir meu cati[D/F#]veiro [G]Pelo [D/A]teu a[A]mor sem [D]fim!
+      O [D]teu [B7]sangue [Em]foi vertido; [A7]Expi[E7]raste, ó meu Je[A]sus,
+      E fi[D]cou por ti cum[D/F#]prido, [G]Meu res[D/A]gate [A]sobre a [D]cruz!
 
-      Neste sangue que verteste
-      Purifica-me, Senhor;
-      Foi por mim que tu morreste.
-      Sê propício ao pecador!
-      Sê propício ao desgraçado,
-      Sob a dor da maldição;
-      Desse abismo do pecado
-      Salva-me com tua mão.
+      [D]Neste sangue que ver[D/F#]teste, [G]Puri[D]fica-me, Se[A7]nhor;
+      Foi por [D]mim que tu mor[D/F#]reste. [G]Sê pro[D/A]pício [A]ao peca[D]dor!
+      Sê pro[D]pício ao [B7]desgra[Em]çado, Sob a [A7]dor [E7]da maldi[A]ção;
+      Desse a[D]bismo do pe[D/F#]cado. [G]Salva-[D/A]me com [A]tua [D]mão.
 
-      'Vinde a mim', Jesus convida,
-      Com seu manso coração;
-      Já da fé na chama brilha
-      O penhor da salvação.
-      Ei-lo ali na cruz pregado;
-      Chama a todo pecador
-      A limpar o seu pecado,
-      Nesse sangue expiador.
+      “Vinde a [D]Mim”, Jesus con[D/F#]vida, [G]Com seu [D]manso cora[A7]ção
+      Já da [D]fé na chama [D/F#]brilha, [G]O pe[D/A]nhor da [A]salva[D]ção.
+      Ei-lo a[D]li na [B7]cruz pre[Em]gado; Chama a [A7]todo [E7]peca[A]dor
+      A lim[D]par o seu pe[D/F#]cado, [G]Nesse [D/A]sangue ex[A]pia[D]dor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

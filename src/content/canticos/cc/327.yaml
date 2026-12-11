@@ -1,28 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 327
 titulo: O Piloto
 versoes:
-  - chordpro: |-
-      Guia, Cristo, minha nau
-      Sobre o revoltoso mar;
-      Tão enfurecido e mau,
-      Quer fazê-la naufragar.
-      Vem, Jesus, oh, vem guiar,
-      Minha nau vem pilotar!
+  - tom: A
+    chordpro: |-
+      [A]Guia, Cris[A5+]to, [D]minha [A]nau
+      [D7+]Sobre o revol[E7]toso [A]mar, [E7]Tão enfure[A]cido e [D]mau, [A]
+      [E7]Quer fazê-la naufra[A]gar. [D] [A]
+      Vem Je[A5+]sus, [D]oh! vem gui[A]ar, [D7+]Minha nau vem [E7]pilo[A]tar!
 
-      Como sabe serenar
-      Boa mãe o filho seu,
-      Vem, acalma, assim, o mar,
-      Que se eleva até o céu.
-      Vem, Jesus, oh, vem guiar,
-      Minha nau vem pilotar!
+      [A]Como [A5+]sabe se[D]re[A]nar
+      [D7+]Boa mãe o [E7]filho [A]seu, [E7]Vem, acalma, assim, o [A]mar [D] [A]
+      [E7]Que se eleva até o [A]céu. [D] [A]
+      Vem Je[A5+]sus, [D]oh! Vem gui[A]ar, [D7+]Minha nau vem [E7]pilo[A]tar!
 
-      Se no porto, quando entrar,
-      Mais o mar se enfurecer,
-      Que me possa deleitar
-      Em ouvir Jesus dizer:
-      'Entra, pobre viajor,
-      No descanso do Senhor.'
+      [A]Se, no [A5+]porto [D]quando en[A]trar,
+      [D7+]Mais o mar se enfu[E7]re[A]cer, [E7]Que me possa delei[A]tar [D] [A]
+      [E7]Em ouvir Jesus di[A]zer: [D] [A]
+      “Entra, po[A5+]bre [D]via[A]jor, [D7+]No descanso [E7]do Se[A]nhor.”
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

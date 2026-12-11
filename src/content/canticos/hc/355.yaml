@@ -1,67 +1,69 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 355
 titulo: Fala do Amor de Cristo
 versoes:
-  - chordpro: |-
-      Fala do amor de Cristo
-      Ao triste pecador,
-      Amor por todos visto
-      Na cruz do Redentor;
-      Com alegria canta
-      A paz que vem do céu;
-      A tua voz levanta
-      Em glória a Deus.
+  - tom: G
+    chordpro: |-
+      [G]Fala do amor de Cristo
+      [G]Ao triste peca[D]dor,
+      [D]Amor por todos visto
+      [D]Na cruz do Reden[G]tor;
+      [G]Com alegria canta
+      [G]A paz que vem do [C]céu;
+      [C]A tua voz le[G]van[Em]ta
+      Em [D]glória a [G]Deus.
 
       {soc: Coro}
-      Cristo na cruz ganhou-nos
-      Eterna salvação.
+      [G]Cristo na cruz ganhou-nos
+      [G]Eterna salva[D]ção.
       Com sangue Seu lavou-nos
-      O Rei da redenção!
-      No templo, o véu rasgado;
-      Caminho abriu Jesus
+      [D]O Rei da reden[G]ção!
+      No [G]templo, o véu rasgado;
+      [G]Caminho abriu Je[C]sus
       Na cruz, inaugurado
-      P’ro céu de luz!
+      P’ro [D]céu de [G]luz!
       {eoc}
 
-      Para os aflitos, canta,
-      As bênçãos que em Deus há;
-      Da cruz pendão levanta
-      Pois ânimo nos dá.
-      Canta para os perdidos
-      A graça de Jesus;
-      Seu sangue já vertido,
-      Que flui da cruz!
+      [G]Para os aflitos, canta,
+      [G]As bênçãos que em Deus [D]há;
+      [D]Da cruz pendão levanta
+      [D]Pois ânimo nos [G]dá.
+      [G]Canta para os perdidos
+      [G]A graça de Je[C]sus;
+      [C]Seu sangue já ver[G]ti[Em]do,
+      Que [D]flui da [G]cruz!
 
       {soc: Coro}
-      Cristo na cruz ganhou-nos
-      Eterna salvação.
+      [G]Cristo na cruz ganhou-nos
+      [G]Eterna salva[D]ção.
       Com sangue Seu lavou-nos
-      O Rei da redenção!
-      No templo, o véu rasgado;
-      Caminho abriu Jesus
+      [D]O Rei da reden[G]ção!
+      No [G]templo, o véu rasgado;
+      [G]Caminho abriu Je[C]sus
       Na cruz, inaugurado
-      P’ro céu de luz!
+      P’ro [D]céu de [G]luz!
       {eoc}
 
-      Canta com esperança,
-      Na escuridão também,
-      Canta com confiança,
-      Há vida no além;
-      Canta no alvor do dia,
-      E quando a noite vem;
-      Em Cristo, harmonia
-      Com Deus se obtém!
+      [G]Canta com esperança,
+      [G]Na escuridão tam[D]bém,
+      [D]Canta com confiança,
+      [D]Há vida no a[G]lém;
+      [G]Canta no alvor do dia,
+      [G]E quando a noite [C]vem;
+      [C]Em Cristo, harmo[G][Em]nia
+      Com [D]Deus se ob[G]tém!
 
       {soc: Coro}
-      Cristo na cruz ganhou-nos
-      Eterna salvação.
+      [G]Cristo na cruz ganhou-nos
+      [G]Eterna salva[D]ção.
       Com sangue Seu lavou-nos
-      O Rei da redenção!
-      No templo, o véu rasgado;
-      Caminho abriu Jesus
+      [D]O Rei da reden[G]ção!
+      No [G]templo, o véu rasgado;
+      [G]Caminho abriu Je[C]sus
       Na cruz, inaugurado
-      P’ro céu de luz!
+      P’ro [D]céu de [G]luz!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

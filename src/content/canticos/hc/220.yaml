@@ -1,52 +1,54 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 220
 titulo: Ide Segar
 versoes:
-  - chordpro: |-
-      Para os campos a segar,
-      Eis o trigo a lourejar,
-      Ide ceifar, ide segar;
-      Todo dia trabalhai
-      E só de Jesus falai;
-      Ide ceifar, ide pregar!
+  - tom: Eb
+    chordpro: |-
+      Para os [Bb]campos a segar,
+      Eis o [Eb]trigo a loure[Bb]jar,
+      Ide cei[Gm]far, ide se[F]gar;
+      Todo [Bb]dia trabalhai
+      E só [Eb]de Jesus fa[Bb]lai;
+      Ide cei[F]far, ide pre[Bb]gar!
 
       {soc: Coro}
-      Ide segar, ide ceifar!
-      Sim, trabalhai, e proclamai!
-      Eis que o amor do Salvador
-      Vos impele ao Seu labor
-      Sem demorar, ide segar.
+      Ide se[Eb]gar, ide cei[Bb]far!
+      Sim, traba[F]lhai, e procla[Bb]mai!
+      Eis que o a[Bb]mor do Salvador
+      Vos im[Eb]pele ao Seu la[Bb]bor
+      Sem demo[F]rar, ide se[Bb]gar.
       {eoc}
 
-      Para o vale, monte ou mar,
-      O Senhor vos quer mandar
-      A proclamar, anunciar;
-      Os perdidos procurar,
+      Para o [Bb]vale, monte ou mar,
+      O Se[Eb]nhor vos quer man[Bb]dar
+      A procla[Gm]mar, anun[F]ciar;
+      Os per[Bb]didos procurar,
       Pois Jesus os quer salvar;
       Ide falar, e proclamar!
 
       {soc: Coro}
-      Ide segar, ide ceifar!
-      Sim, trabalhai, e proclamai!
-      Eis que o amor do Salvador
-      Vos impele ao Seu labor
-      Sem demorar, ide segar.
+      Ide se[Eb]gar, ide cei[Bb]far!
+      Sim, traba[F]lhai, e procla[Bb]mai!
+      Eis que o a[Bb]mor do Salvador
+      Vos im[Eb]pele ao Seu la[Bb]bor
+      Sem demo[F]rar, ide se[Bb]gar.
       {eoc}
 
-      Falaremos com fervor,
-      Do poder do Salvador,
-      Ao pecador, ao sofredor;
-      Pronto chegará o fim,
-      Soará do céu o clarim,
-      Tereis, então, o galardão.
+      Fala[Bb]remos com fervor,
+      Do po[Eb]der do Salva[Bb]dor,
+      Ao peca[Gm]dor, ao sofre[F]dor;
+      Pronto [Bb]chegará o fim,
+      Soa[Eb]rá do céu o cla[Bb]rim,
+      Tereis, en[F]tão, o galar[Bb]dão.
 
       {soc: Coro}
-      Ide segar, ide ceifar!
-      Sim, trabalhai, e proclamai!
-      Eis que o amor do Salvador
-      Vos impele ao Seu labor
-      Sem demorar, ide segar.
+      Ide se[Eb]gar, ide cei[Bb]far!
+      Sim, traba[F]lhai, e procla[Bb]mai!
+      Eis que o a[Bb]mor do Salvador
+      Vos im[Eb]pele ao Seu la[Bb]bor
+      Sem demo[F]rar, ide se[Bb]gar.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

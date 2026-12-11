@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 446
 titulo: Ó Vem Já!
 versoes:
-  - chordpro: |-
-      Vem, ó alma cansada, que sentes dor,
-      A teu bom Salvador, a Jesus,
-      E confia no sangue do Redentor,
-      Derramado, que foi lá na cruz.
+  - tom: Ab
+    chordpro: |-
+      Vem, [Ab]ó alma cansada, que [Eb]sentes dor,
+      A teu [Eb]bom Salvador, a Je[Ab]sus,
+      E con[Ab]fia no sangue do [Eb]Redentor,
+      Derra[Eb]mado, que foi lá na [Ab]cruz.
 
       {soc: Coro}
-      Ó vem Já! Ó vem Já! A Jesus vem como estás;
-      Não demores pecador aceitar o teu Salvador.
-      Ó vem Já! Ó vem Já! A Jesus vem como estás,
-      Não demores pecador aceitar o teu Salvador.
+      [Ab]Ó vem [Db]Já! Ó vem [Ab]Já! A Jesus vem [Eb]como estás;
+      [Ab]Não demores [Db]pecador acei[Eb]tar o teu [Ab]Salvador.
+      [Ab]Ó vem [Db]Já! Ó vem Já! [Ab]A Jesus vem [Eb]como estás,
+      [Ab]Não demores [Db]pecador acei[Eb]tar o teu [Ab]Salvador.
       {eoc}
 
-      Tu que vagas mui longe do Salvador,
-      No pecado, no mal preso estás;
-      Só Jesus é que vai te livrar da dor.
-      Salvação hoje mesmo te dar.
+      Tu que [Ab]vagas mui longe do [Eb]Salvador,
+      No pe[Eb]cado, no mal preso es[Ab]tás;
+      Só Je[Ab]sus é que vai te li[Eb-]vrar da dor.
+      Salva[Eb]ção hoje mesmo te [Ab]dar.
 
       {soc: Coro}
-      Ó vem Já! Ó vem Já! A Jesus vem como estás;
-      Não demores pecador aceitar o teu Salvador.
-      Ó vem Já! Ó vem Já! A Jesus vem como estás,
-      Não demores pecador aceitar o teu Salvador.
+      [Ab]Ó vem [Db]Já! Ó vem [Ab]Já! A Jesus vem [Eb]como estás;
+      [Ab]Não demores [Db]pecador acei[Eb]tar o teu [Ab]Salvador.
+      [Ab]Ó vem [Db]Já! Ó vem Já! [Ab]A Jesus vem [Eb]como estás,
+      [Ab]Não demores [Db]pecador acei[Eb]tar o teu [Ab]Salvador.
       {eoc}
 
-      Cristo chama ainda: "Ó vindes Mim,
-      Oprimidos, cansados, sem paz;
-      Vida eterna darei para vós, enfim,
-      No meu reino de gozo veraz".
+      Cristo [Ab]chama ainda: "Ó [Eb]vindes Mim,
+      Opri[Eb]midos, cansados, sem [Ab]paz;
+      Vida e[Ab]terna darei para [Eb]vós, enfim,
+      No meu [Eb]reino de gozo ve[Ab]raz".
 
       {soc: Coro}
-      Ó vem Já! Ó vem Já! A Jesus vem como estás;
-      Não demores pecador aceitar o teu Salvador.
-      Ó vem Já! Ó vem Já! A Jesus vem como estás,
-      Não demores pecador aceitar o teu Salvador.
+      [Ab]Ó vem [Db]Já! Ó vem [Ab]Já! A Jesus vem [Eb]como estás;
+      [Ab]Não demores [Db]pecador acei[Eb]tar o teu [Ab]Salvador.
+      [Ab]Ó vem [Db]Já! Ó vem Já! [Ab]A Jesus vem [Eb]como estás,
+      [Ab]Não demores [Db]pecador acei[Eb]tar o teu [Ab]Salvador.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

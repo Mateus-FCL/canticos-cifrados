@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 46
 titulo: Jesus Me Transformou
@@ -6,25 +6,24 @@ pessoas:
   - Howard E.Smith (1863-1918)
   - James Rowe (1865-1933)
 versoes:
-  - chordpro: |-
-      Eu perdido pecador, longe do meu Jesus
-      Já me achava sem vigor a perecer sem luz
-      Meu estado Cristo viu, dando-me Sua mão
-      E salvar-me conseguiu da perdição
+  - tom: A
+    chordpro: |-
+      [A]Eu, per[D/E]dido, pe[A]cador, Longe do [F#m]meu Je[E7]sus,
+      [Bm]Já me [F#5+]a[Bm7]chava [E7]sem vigor, [E5+]A pere[A]cer sem [E7]luz;
+      [A]Meu es[D/E]tado [A]Cristo viu, [A5+]Dando-me [D]sua [F#]mão,
+      [Bm]E sal[C°]var-me [A/C#]conse[D]guiu, [A/E]Da per - [E7]di[A]ção.
 
-      Cristo me amou, e me livrou
-      O Seu imenso amor me transformou
-      Foi o Seu poder, o Seu querer
-      Sim, Cristo o Salvador me transformou
+      {soc: Coro}
+      [A]Cris[E7]to me a[A]mou, e [C#7]me li[D]vrou;
+      [D#°]O seu i[A/E]menso a[F#m]mor [B7/4]me [B7]transfor[Bm]mou. [E7]
+      [A]Foi [E7]seu po[A]der, o [C#7]seu que[D]rer;
+      [D#°]Sim, Cristo, o [A/E]Salva[F#m]dor [B7/9]Me [E/G#]transfor[A]mou.
+      {eoc}
 
-      Minha vida, todo o ser quero Lhe consagrar;
-      A Seu lado vou viver, o Seu amor cantar
-      A mensagem transmitir aos que perdidos são,
-      Venham todos já fruir A Salvação
-
-      Cristo me amou, e me livrou
-      O Seu imenso amor me transformou
-      Foi o Seu poder, o Seu querer
-      Sim, Cristo o Salvador me transformou
+      [A]Minha vida, [D/E]todo o [A]ser, Quero-lhe [F#m]consa[E7]grar;
+      [Bm]A seu [F#5+]lado [Bm7]vou vi[E7]ver, [E5+]O seu a[A]mor can[E7]tar;
+      [A]A mensagem [D/E]trans[A]mitir, Aos que per[A5+]di[D]dos [F#]são.
+      [Bm]Venham [C°]todos [A/C#]já fru[D]ir, A [A/E]sal - [E7]va - [A]ção.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

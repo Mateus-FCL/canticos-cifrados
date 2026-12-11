@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 517
 titulo: Querido Lar
@@ -6,29 +6,37 @@ pessoas:
   - William A.Ogden (1841-1897)
   - Mary Eliza Leslie (1834- ? )
 versoes:
-  - chordpro: |-
-      De todas as terras irão chegar um a um, um a um;
-      Na eterna mansão para ali morar, sim um a um!
-      Vestidos de trajes celestiais, bem longe do mundo e dos tristes ais,
-      Desfrutam com Cristo a perfeita paz, gozando uma vida que satisfaz.
+  - tom: A
+    chordpro: |-
+      [A]De todas as [A/C#]terras i[D]rão chegar,
+      [E7]Um a um! [A4]Um a [A]um!
+      Na e[A]terna man[A/C#]são, para a[D]li mo[B/D#]rar, [E7]Sim, um a [A]um!
+      Ves[D]tidos de trajes ce[A]lestiais,
+      Bem [E7]longe do mundo e dos [A]tristes [A7]ais,
+      Des[D]frutam com Cristo per[A]fei[F#m]ta paz,
+      Go[Bm]zando uma [E7]vida que [A]sa-[E]fis-[A]taz.
 
-      No eterno lar querido lar, ei-los entrando um a um;
-      No eterno lar, no lindo lar, sim um a um!
+      {soc: Coro}
+      No e[A]terno [A/C#]lar, que[D]rido [Bm]lar,
+      [E7]Ei-los entrando [A]um a [D/E]um!
+      [A]No eterno [A/C#]lar, no [D]lindo [Bm]lar, [E]sim, [A]um [E]a [A]um!
+      {eoc}
 
-      Também nós havemos de ali chegar, um a um, um a um!
-      Da glória dos salvos compartilhar, sim um a um!
-      Irão uns entrar nesse lar de além, sem muito sofrer no viver de aquém,
-      Mas outros terão de lutar, sofrer, porém hão de entrar sem desfalecer.
+      Tam[A]bém nós ha[A/C#]vemos de a[D]li chegar,
+      [E7]Um a um! [A4]Um a [A]um!
+      Da [A]glória dos [A/C#]salvos compar[D]ti[B/D#]lhar, [E7]Sim, um a [A]um!
+      I[D]rão uns entrar nesse [A]lar de além
+      Sem [E7]muito sofrer no vi[A]ver de a[A7]quém,
+      Mas [D]outros terão de lu[A]tar, so[F#m]frer,
+      Po[Bm]rém hão de en[E7]trar sem des[A]fa-[E]le-[A]cer.
 
-      No eterno lar querido lar, ei-los entrando um a um;
-      No eterno lar, no lindo lar, sim um a um!
-
-      Humildes, submissos a Ti Senhor, todos nós, todos nós;
-      Queremos viver sob o Teu favor, sim todos nós!
-      Contigo almejamos participar, da vida gloriosa do eterno lar,
-      Ó Tu, que dominas a terra e os céus, transporta-nos todos nos braços Teus!
-
-      No eterno lar querido lar, ei-los entrando um a um;
-      No eterno lar, no lindo lar, sim um a um!
+      Hu[A]mildes, sub[A/C#]missos a [D]ti, Senhor,
+      [E7]Todos nós! [A4]Todos [A]nós!
+      Que[A]remos vi[A/C#]ver sob o [D]teu [B/D#]favor, [E7]Sim, todos [A]nós!
+      Con[D]tigo almejamos parti[A]cipar
+      Da [E7]vida gloriosa do e[A]terno [A7]lar.
+      Ó [D]Tu, que dominas a [A]terra e os [F#m]céus,
+      Trans[Bm]porta-nos [E7]todos nos [A]bra-[E]ços [A]teus!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

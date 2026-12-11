@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 398
 titulo: Perto do Meu Redentor
 versoes:
-  - chordpro: |-
-      Desejo estar em um lugar
-      Mui perto do meu Redentor;
-      Ali eu posso descansar,
-      Por Seu amparo e Seu amor.
+  - tom: Ab
+    chordpro: |-
+      De[Ab]sejo estar em um lu[Db]gar
+      Mui [Eb]perto do meu Reden[Ab]tor;
+      A[Ab]li eu posso descan[Db]sar,
+      Por [Eb]Seu amparo e Seu a[Ab]mor.
 
       {soc: Coro}
-      Mui perto do meu Redentor,
-      Seguro abrigo encontrarei;
-      Me guardará do tentador,
-      Assim eu nada temerei.
+      Mui [Eb]perto do meu Reden[Ab]tor,
+      Se[Ab]guro abrigo encontra[Eb]rei;
+      Me [Ab]guardará do tenta[Db]dor,
+      As[Eb]sim eu nada teme[Ab]rei.
       {eoc}
 
-      Ninguém me poderá tirar
-      A paz que frui o coração;
-      Jesus bondoso vai me dar
-      A mais segura proteção.
+      Nin[Ab]guém me poderá ti[Db]rar
+      A [Eb]paz que frui o cora[Ab]ção;
+      Je[Ab]sus bondoso vai me [Db]dar
+      A [Eb]mais segura prote[Ab]ção.
 
       {soc: Coro}
-      Mui perto do meu Redentor,
-      Seguro abrigo encontrarei;
-      Me guardará do tentador,
-      Assim eu nada temerei.
+      Mui [Eb]perto do meu Reden[Ab]tor,
+      Se[Ab]guro abrigo encontra[Eb]rei;
+      Me [Ab]guardará do tenta[Db]dor,
+      As[Eb]sim eu nada teme[Ab]rei.
       {eoc}
 
-      Tristezas, nem temor terei,
-      Estando perto de Jesus;
-      Envolto sempre me verei,
-      Com Seu fulgor, com Sua luz.
+      Tris[Ab]tezas, nem temor te[Db]rei,
+      Es[Eb]tando perto de Je[Ab]sus;
+      En[Ab]volto sempre me ve[Db]rei,
+      Com [Eb]Seu fulgor, com Sua [Ab]luz.
 
       {soc: Coro}
-      Mui perto do meu Redentor,
-      Seguro abrigo encontrarei;
-      Me guardará do tentador,
-      Assim eu nada temerei.
+      Mui [Eb]perto do meu Reden[Ab]tor,
+      Se[Ab]guro abrigo encontra[Eb]rei;
+      Me [Ab]guardará do tenta[Db]dor,
+      As[Eb]sim eu nada teme[Ab]rei.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,28 +1,30 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 428
 titulo: Luz nas Trevas
 versoes:
-  - chordpro: |-
-      Avançai! Avançai! Derramai santa luz
-      Sobre os povos da terra que não têm Jesus!
-      Ide, pois, diz o Mestre. De vós, quem irá,
-      Observando o preceito que Cristo nos dá?
-      Confiai no Senhor; não tenhais mais temor!
-      Avançai com Jesus, avançai!
+  - tom: F
+    chordpro: |-
+      [F]Avançai, a[C]van[F]çai, derra[F]mai [F°]santa [F]luz
+      Sobre os [F]po - [F°]vos da [F]terra que [C]não [F]têm [C/E]Je-[Dm]sus! [C]
+      [Gm]Ide, [C7]pois, diz o [F4]Mes-[F]tre. [C]De [F]vós [C7]quem i[F]rá,
+      Obser[C7]vando o pre[F4]cei-[F]to [C]que [F]Cris-[C7]to nos [F]dá?
+      Confi[F]ai [F°]no Se[F]nhor, não te[F]nhais [F°]mais te[F]mor!
+      [Bb]Avançai [F/C]com Jesus, a[C7]van[F]çai!
 
-      Avançai! Avançai! Com a Bíblia na mão;
-      Proclamai às nações que já há remissão!
-      Encarai os perigos com fé em Jesus!
-      Se sofrermos aqui, reinaremos em luz;
-      Vinde, crente, lutai; nos trabalhos entrai!
-      Avançai sem temor, avançai!
+      [F]Avançai, a[C]van[F]çai com a [F]Bí[F°]blia na [F]mão;
+      Procla[F]mai [F°]às na[F]ções que já [C]há [F]re - [C/E]mis - [Dm]são! [C]
+      [Gm]Enca[C7]rai os pe[F4]ri-[F]gos [C]com [F]fé [C7]em Je[F]sus;
+      Se so[C7]frermos a[F4]qui, [F]rei-[C]na-[F]re-[C7]mos em [F]luz.
+      Vinde, [F]cren-[F°]tes, lu[F]tai, nos tra[F]ba-[F°]lhos en[F]trai!
+      [Bb]Avançai [F/C]sem temor, a[C7]van[F]çai!
 
-      Avançai! Avançai! A pregar aos milhões
-      Que perecem nas trevas e sem salvação!
-      Foi por ele tembém que Jesus padeceu,
-      Que na terra pobreza e insultos sofreu.
-      Proclamai redenção! Em Jesus há perdão!
-      Avançai com amor, avançai!
+      [F]Avançai, a[C]van[F]çai, a pre[F]gar [F°]aos mi[F]lhões
+      Que pe[F]re-[F°]cem nas [F]trevas e [C]sem [F]sal - [C/E]va - [Dm]ção! [C]
+      [Gm]Foi por [C7]eles tam[F4]bém [F]que [C]Je-[F]sus [C7]pade[F]ceu,
+      [C7]Que na terra po[F4]bre-[F]za e [C]in[F]sultos [C7]so-[F]freu.
+      Procla[F]mai [F°]reden[F]ção! Em Je[F]sus [F°]há per[F]dão!
+      [Bb]Avançai [F/C]com amor, a[C7]van[F]çai!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

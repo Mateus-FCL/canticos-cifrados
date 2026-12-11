@@ -1,32 +1,35 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 370
 titulo: Crendo em Cristo
 versoes:
-  - chordpro: |-
-      Mestre divino, ó Jesus, meu Senhor,
-      Eu creio em ti, sim, creio em ti;
-      Força recebo, sustento e vigor,
-      Quando, Senhor, creio em ti!
+  - tom: G
+    chordpro: |-
+      [G]Mes-[G°]tre di[G]vino, ó Jesus, [C/D]meu Se[G]nhor,
+      [D4]Eu creio em [D]Ti, [C/G]sim, creio em [G]Ti;
+      [G]For-[G°]ça re[G]cebo, sustento [C/D]e vi[G]gor
+      [G/B]Quan-[C]do, Se[D]nhor, creio em [G]Ti!
 
-      Quando me cercam as ondas do mar,
-      Eu creio em ti, sim, creio em ti;
-      Gozo e prazer tenho e graça sem-par,
-      Quando, Senhor, creio em ti!
+      {soc: Coro}
+      [C]Creio, [C/D]cre-[G]io, Cristo Je[D]sus, [A7]creio em [D]Ti! [C/E] [D/F#]
+      [G]Go-[G°]zo con[G]cedes-me, [C/D]força, vi[G]gor,
+      [G/B]Quan-[C]do, Se[D]nhor, creio em [G]Ti.
+      {eoc}
 
-      Inda que as trevas encubram o céu,
-      Eu creio em ti, sim, creio em ti;
-      Paz, gozo eu tenho através desse véu,
-      Quando, Senhor, creio em ti!
+      [G]Quan-[G°]do me [G]cercam as ondas [C/D]do [G]mar,
+      [D4]Eu creio em [D]Ti, [C/G]sim, creio em [G]Ti;
+      [G]Gozo [G°]e pra[G]zer tenho e graça [C/D]sem [G]par,
+      [G/B]Quan-[C]do, Se[D]nhor, creio em [G]ti!
 
-      Cristo Jesus, meu Amigo leal,
-      Eu creio em ti, sim, creio em ti;
-      Sempre refúgio, defesa real,
-      Cristo Jesus, creio em ti!
+      [G]In - [G°]da que as [G]trevas encubram [C/D]o [G]céu,
+      [D4]Eu creio em [D]Ti, [C/G]sim, creio em [G]Ti;
+      [G]Paz, [G°]gozo eu [G]tenho através [C/D]desse [G]véu,
+      [G/B]Quan-[C]do, Se[D]nhor, creio em [G]Ti!
 
-      Creio, creio,
-      Cristo Jesus, creio em ti!
-      Gozo concedes-me, força, vigor,
-      Quando, Senhor, creio em ti.
+      [G]Cris-[G°]to Je[G]sus, meu amigo [C/D]le[G]al,
+      [D4]Eu creio em [D]Ti, [C/G]sim, creio em [G]Ti;
+      [G]Sem-[G°]pre re[G]fúgio, de[C/D]fesa re[G]al,
+      [G/B]Cris - [C]to Je[D]sus, creio em [G]Ti!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

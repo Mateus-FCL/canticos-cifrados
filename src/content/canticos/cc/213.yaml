@@ -1,24 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 213
 titulo: Quem Ouvir as Novas
 versoes:
-  - chordpro: |-
-      Quem ouvir as novas, vá proclamar;
-      Salvação de graça vinde desfrutar!
-      Oh que o mundo inteiro ouça anunciar: todo o que quiser é vir
+  - tom: D
+    chordpro: |-
+      [D]Quem ouvir as [D/F#]novas, [G]vá pro[D]clamar:
+      Salva[A/C#]ção de [Bm]gra - [Bm/A]ça, [E/G#]vinde desfru[A7/4]tar! [A7]
+      [D]Oh! que o mundo in[D/F#]teiro [G]ouça anunci[D/A]ar:
+      [A7/4]Todo o que qui[A7]ser, é [D]vir!
 
-      {c: Coro}
-      Todo o que quiser, venha receber,
-      Possam todos essa boa nova ouvir
-      É o Pai celeste que convida assim: todo o que quiser é vir!
+      {soc: Coro}
+      [A7]Todo o que qui[D]ser, [G]venha rece[D]ber!
+      [D/F#]Possam todos [G]essa boa [E/G#]nova ou[A]vir.
+      [D]É o [Am7]Pai ce[D7]leste [G]que convida as[E/G#]sim:
+      [A7/4]Todo o que qui[A7]ser, é [D]vir!
+      {eoc}
 
-      Quem quiser agora, venha aceitar;
-      Eis a porta aberta já podeis entrar!
-      É Jesus caminho para o céu chegar, todo o que quiser é vir!
+      [D]Quem quiser a[D/F#]gora, [G]venha acei[D]tar;
+      Eis a [A/C#]porta a[Bm]ber - [Bm/A]ta, [E/G#]já podeis en[A7/4]trar; [A7]
+      [D]É Jesus ca[D/F#]minho [G]para ao céu che[D/A]gar;
+      [A7/4]Todo o que qui[A7]ser, é [D]vir!
 
-      Que fiel promessa tens pecador,
-      Queres tua vida? vem ao Salvador!
-      Ele a todos fala com mui terno amor, todo o que quiser é vir!
+      [D]Que fiel pro[D/F#]messa [G]tens peca[D]dor!
+      Queres [A/C#]tua [Bm]vi - [Bm/A]da? [E/G#]Vem ao Salva[A7/4]dor! [A7]
+      [D]Ele a todos [D/F#]fala [G]com mui terno a[D/A]mor:
+      [A7/4]Todo o que qui[A7]ser, é [D]vir!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

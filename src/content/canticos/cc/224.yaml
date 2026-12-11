@@ -1,56 +1,42 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 224
 titulo: Um Passo Só
 versoes:
-  - chordpro: |-
-      Um passo só pra Cristo!
-      Por que mais demora?
-      Ele oferece, agora,
-      A paz e bem-estar.
+  - tom: G
+    chordpro: |-
+      [G]Um passo [C]só pra [A/C#]Cristo! Por [G/D]que mais [Em]demo[D4]rar? [D]
+      [G]Ele ofe[C]rece a[A/C#]gora, A [G/D]paz e [D]bem-es[G]tar.
 
-      Um passo só! Um passo só!
-      Vem, ó pecador,
-      Com arrependimento,
-      Tudo lhe confessando!
-      Um passo só pra Cristo!
-      Oh, vem sem demorar!
+      {soc: Coro}
+      [C]Um passo só! [G]Um passo só! [Bm7]Vem [Em]ó [Am7]peca[D7]dor
+      [Am]Com arre[Am/G]pendi[D/F#]mento, [G]Tudo lhe con[C/D]fessan[G]do!
+      [G]Um passo [G/B]só pra [C]Cris-[C#°]to! Oh! [G/D]vem sem [D]demo[G]rar!
+      {eoc}
 
-      Um passo só pra Cristo!
-      Das trevas para a luz;
-      Para inefável gozo,
-      Ao lado de Jesus.
+      [G]Um passo [C]só pra [A/C#]Cristo! Das [G/D]trevas [Em]para a [D4]luz; [D]
+      [G]Para ine[C]fável [A/C#]gozo, Ao [G/D]lado [D]de Je[G]sus.
 
-      Um passo só pra Cristo!
-      Ó vem, decide já!
-      Com terno amor te espera,
-      Perdão te outorgará.
+      [G]Um passo [C]só pra [A/C#]Cristo! Oh! [G/D]vem, de[Em]cide [D4]já! [D]
+      [G]Com terno a[C]mor te es[A/C#]pera, Per[G/D]dão te ou[D]torga[G]rá.
 
-      Um passo só pra Cristo!
-      Oh, deixa todo o mal,
-      As seduções do mundo,
-      E aceita a paz real!
+      [G]Um passo [C]só pra [A/C#]Cristo! Oh! [G/D]deixa [Em]todo o [D4]mal, [D]
+      [G]As sedu[C]ções do [A/C#]mundo, E a[G/D]ceita a [D]paz re[G]al.
 
-      Um passo só pra Cristo!
-      Não queiras hesitar;
-      Pois corre grande risco
-      Quem mais de demorar.
+      [G]Um passo [C]só pra [A/C#]Cristo! Não [G/D]queiras [Em]hesi[D4]tar; [D]
+      [G]Pois corre [C]grande [A/C#]risco, Quem [G/D]mais se [D]demo[G]rar.
 
-      Um passo só pra Cristo!
-      Mui breve a morte vem;
-      Como viver sem ele
-      Na eternidade, além?
+      [G]Um passo [C]só pra [A/C#]Cristo! Mui [G/D]breve a [Em]morte [D4]vem; [D]
+      [G]Como vi[C]ver sem [A/C#]ele, Na e[G/D]terni[D]dade, a[G]lém?
 
-      Um passo só pra Cristo!
-      Oh, clama, pecador:
-      'Salva-me, que eu pereço,
-      Socorre-me, Senhor!'
+      [G]Um passo [C]só pra [A/C#]Cristo! Oh! [G/D]clama, [Em]peca[D4]dor; [D]
+      “[G]Salva-me, que [C]eu [A/C#]pereço, So[G/D]corre-[D]me, Se[G]nhor!”
 
-      Um passo dou, para o Senhor,
-      Para o Salvador,
-      Com arrependimento
-      E nele confiando!
-      O passo dou pra Cristo
-      Sem mais me demorar!
+      {soc: Coro}
+      [C]Um passo dou, [G]para o Senhor, [Bm7]Para o [Em]Salva[Am7]dor, [D7]
+      [Am]Com arre[Am/G]pendi[D/F#]mento, [G]E nele [C/D]confi[G]ando!
+      [G]O passo [G/B]dou pra [C]Cris - [C#°]to, Sem [G/D]mais me [D]demo[G]rar!
+      {eoc}
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

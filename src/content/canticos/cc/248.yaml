@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 248
 titulo: Filho Pródigo
 pessoas:
   - Robert Lowry (1826-1889)
 versoes:
-  - chordpro: |-
-      Ide meu filho procurar, já prestes a perecer.
-      No meio dos males, no pecar, sua alma a se corromper.
+  - tom: G
+    chordpro: |-
+      [G]Ide meu [C]filho pro[D7]curar, [G]Já [C]prestes [Cm]a pere[G]cer
+      No meio [C]dos ma[D7]les, no pe[Em]car,
+      Sua [C6]alma a [D]se corrom[G]per.
 
-      Oh! ide buscpa-lo já, oh ide buscá-lo já!
-      Oh com amor, com intenso fervor, oh ide buscá-lo já!
+      {soc: Coro}
+      [G]Oh! [C]ide bus[Cm]cá-lo [G]já! Oh! [D]ide bus[A7]cá-lo [D]já! [D7]
+      Oh! [G]com amor, com in[G7]tenso fer[C]vor,
+      Oh! [G]ide bus[D7]cá-lo [G]já!
+      {eoc}
 
-      Oh quem me dera contemplar, agora esse filho meu.
-      Oh como desejo ve-lo entrar na senda que vai ao céu.
+      [G]Oh! quem me [C]dera con[D7]templar A[G]gora [C]esse [Cm]filho [G]meu!
+      Oh! como de[C]sejo [D7]vê-lo en[Em]trar
+      Na [C6]senda que [D]vai ao [G]céu!
 
-      Oh! ide buscpa-lo já, oh ide buscá-lo já!
-      Oh com amor, com intenso fervor, oh ide buscá-lo já!
-
-      Ide buscar meu filho já, tão vil é o seu viver.
-      Trazei-me meu filho como está, pois tanto o desejo ter.
-
-      Oh! ide buscpa-lo já, oh ide buscá-lo já!
-      Oh com amor, com intenso fervor, oh ide buscá-lo já!
+      [G]Ide bus[C]car meu [D7]filho [G]já, Tão [C]vil é o [Cm]seu vi[G]ver;
+      Trazei-me meu [C]filho [D7]como es[Em]tá,
+      Pois [C6]tanto o de[D]sejo [G]ter!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

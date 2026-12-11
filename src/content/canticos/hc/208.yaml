@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 208
 titulo: Vem a Cristo
 versoes:
-  - chordpro: |-
-      Hoje queres te entregar p'ra Jesus Cristo,
-      Ó cansado e triste pecador?
-      Para aquele, que, no Gólgota. foi visto
-      Padecendo nossa culpa, nossa dor?
+  - tom: Eb
+    chordpro: |-
+      Hoje [Eb]queres te entre[Bb]gar p'ra Jesus [Eb]Cristo,
+      Ó can[Ab]sado e triste peca[Eb]dor?
+      Para a[Eb]quele, que, no [Bb]Gólgota. foi [Eb]visto
+      Pade[F]cendo nossa culpa, nossa [Bb]dor?
 
       {soc: Coro}
-      Vem a Cristo, vem a Cristo,
-      Que te chama com amor celestial;
-      Vem a Cristo, vem a Cristo,
-      Pois Jesus é o rochedo divinal.
+      Vem a [Eb]Cristo, vem a [Ab]Cristo,
+      Que te [Bb]chama com amor celes[Eb]tial;
+      Vem a [Eb]Cristo, vem a [Ab]Cristo,
+      Pois Je[Eb]sus é o ro[Ab]chedo [Bb]divi[Eb]nal.
       {eoc}
 
-      Hoje queres obter a liberdade,
-      Que se encontra no Senhor Jesus
-      Receber no coração a santidade,
-      Pelo sangue derramado lá na cruz?
+      Hoje [Eb]queres ob[Bb]ter a liber[Eb]dade,
+      Que se en[Ab]contra no Senhor Je[Eb]sus
+      Rece[Eb]ber no cora[Bb]ção a santi[Eb]dade,
+      Pelo [F]sangue derramado lá na [Bb]cruz?
 
       {soc: Coro}
-      Vem a Cristo, vem a Cristo,
-      Que te chama com amor celestial;
-      Vem a Cristo, vem a Cristo,
-      Pois Jesus é o rochedo divinal.
+      Vem a [Eb]Cristo, vem a [Ab]Cristo,
+      Que te [Bb]chama com amor celes[Eb]tial;
+      Vem a [Eb]Cristo, vem a [Ab]Cristo,
+      Pois Je[Eb]sus é o ro[Ab]chedo [Bb]divi[Eb]nal.
       {eoc}
 
-      Hoje queres desfrutar a paz divina,
-      Que no mundo não se pode achar?
-      Vem a Cristo, que te salva, que te ensina,
-      Onde podes esta paz do céu gozar!
+      Hoje [Eb]queres desfru[Bb]tar a paz di[Eb]vina,
+      Que no [Ab]mundo não se pode a[Eb]char?
+      Vem a [Eb]Cristo, que te [Bb]salva, que te en[Eb]sina,
+      Onde [F]podes esta paz do céu go[Bb]zar!
 
       {soc: Coro}
-      Vem a Cristo, vem a Cristo,
-      Que te chama com amor celestial;
-      Vem a Cristo, vem a Cristo,
-      Pois Jesus é o rochedo divinal.
+      Vem a [Eb]Cristo, vem a [Ab]Cristo,
+      Que te [Bb]chama com amor celes[Eb]tial;
+      Vem a [Eb]Cristo, vem a [Ab]Cristo,
+      Pois Je[Eb]sus é o ro[Ab]chedo [Bb]divi[Eb]nal.
       {eoc}
 
-      Hoje queres renunciar o bem terreno
-      Crendo em Cristo, o grande Salvador?
-      Queres vir após o meigo Nazareno,
-      Vê-Lo um dia lá no céu de resplendor?
+      Hoje [Eb]queres renun[Bb]ciar o bem ter[Eb]reno
+      Crendo em [Ab]Cristo, o grande Salva[Eb]dor?
+      Queres [Eb]vir após o [Bb]meigo Naza[Eb]reno,
+      Vê-Lo um [F]dia lá no céu de resplen[Bb]dor?
 
       {soc: Coro}
-      Vem a Cristo, vem a Cristo,
-      Que te chama com amor celestial;
-      Vem a Cristo, vem a Cristo,
-      Pois Jesus é o rochedo divinal.
+      Vem a [Eb]Cristo, vem a [Ab]Cristo,
+      Que te [Bb]chama com amor celes[Eb]tial;
+      Vem a [Eb]Cristo, vem a [Ab]Cristo,
+      Pois Je[Eb]sus é o ro[Ab]chedo [Bb]divi[Eb]nal.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

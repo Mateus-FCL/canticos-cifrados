@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 18
 titulo: Grata Nova
 versoes:
-  - chordpro: |-
-      Grata nova Deus proclama
-      Hoje, ao mundo pecador!
-      Doce nova revelada,
-      Lá na cruz do Salvador;
-      Cego e desviado, o homem,
-      Dos caminhos do Senhor,
-      Desconhece e desconfia
-      Deste Deus, o Deus de amor.
+  - tom: F
+    chordpro: |-
+      Gra[Dm]ta nova [A]Deus pro[Dm]clama
+      Hoje, ao [Dm]mundo peca[Gm]dor!
+      Do[Gm]ce nova reve[A]lada,
+      Lá na [Dm]cruz do [A]Salva[Dm]dor;
+      Cego e [Dm]desviado, o homem,
+      Dos ca[Dm]minhos do Se[Gm]nhor,
+      Desco[Gm]nhece e descon[A]fia
+      Deste [Dm]Deus, o [A]Deus de a[Dm]mor.
 
       {soc: Coro}
-      Grata nova, doce nova,
-      Vem dos lábios do Senhor;
+      Grata [F]nova, [C]doce [F]nova,
+      Vem dos [F]lábios do Se[C]nhor;
       Escutai com alegria:
-      “Deus é luz, Deus é amor”.
+      “Deus é [F]luz, Deus [C]é a[F]mor”.
       {eoc}
 
-      Com ofertas e obras mortas,
-      Sacrifícios sem valor,
-      Enganado, pensa o homem,
-      Propiciar Seu Criador,
-      Meios de salvar-se inventa;
-      Clama, roga em seu favor,
-      A supostos mediadores,
-      Desprezando o Deus de amor.
+      Com o[Dm]fertas [A]e obras [Dm]mortas,
+      Sacri[Dm]fícios sem va[Gm]lor,
+      Enga[Gm]nado, pensa o [A]homem,
+      Propi[Dm]ciar Seu [A]Cria[Dm]dor,
+      [Dm]Meios de salvar-se inventa;
+      Clama, [Dm]roga em seu fa[Gm]vor,
+      A su[Gm]postos mediado[A]res,
+      Despre[Dm]zando o [A]Deus de a[Dm]mor.
 
       {soc: Coro}
-      Grata nova, doce nova,
-      Vem dos lábios do Senhor;
+      Grata [F]nova, [C]doce [F]nova,
+      Vem dos [F]lábios do Se[C]nhor;
       Escutai com alegria:
-      “Deus é luz, Deus é amor”.
+      “Deus é [F]luz, Deus [C]é a[F]mor”.
       {eoc}
 
-      Luz divina, resplandece!
-      Mostra ao triste pecador,
-      Que na cruz estão unidos
-      A justiça e o amor.
-      Fala aos corações feridos,
-      Mostra-te, Deus Salvador;
-      E sem fim, proclamaremos:
-      “Deus é luz! Deus é amor!”
+      Luz di[Dm]vina, [A]resplan[Dm]dece!
+      Mostra ao [Dm]triste peca[Gm]dor,
+      Que na [Gm]cruz estão u[A]nidos
+      A jus[Dm]tiça [A]e o a[Dm]mor.
+      Fala aos [Dm]corações feridos,
+      Mostra-[Dm]te, Deus Salva[Gm]dor;
+      E sem [Gm]fim, proclama[A]remos:
+      “Deus é [Dm]luz! Deus [A]é a[Dm]mor!”
 
       {soc: Coro}
-      Grata nova, doce nova,
-      Vem dos lábios do Senhor;
+      Grata [F]nova, [C]doce [F]nova,
+      Vem dos [F]lábios do Se[C]nhor;
       Escutai com alegria:
-      “Deus é luz, Deus é amor”.
+      “Deus é [F]luz, Deus [C]é a[F]mor”.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

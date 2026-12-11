@@ -1,39 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 174
 titulo: Faça-se a Luz
 versoes:
-  - chordpro: |-
-      Tu que mandaste, ó Deus,
-      Dando ordem com poder;
-      "Faça-se a luz!"
-      Ouve-nos com favor,
-      Onde teu sumo amor
-      Não brilha com fulgor,
-      Faça-se a luz!
+  - tom: D
+    chordpro: |-
+      [D]Tu que man[A/C#]daste, ó [D]Deus,
+      [Em/D]Dando ordem [A4]com [A]po[D]der: [A/C#]“Fa - [E7/B]ça-se [A4]a [A]luz!”
+      [D]Ouve-[A/C#]nos com [D]favor, [D]onde [A/C#]teu [D]sumo amor
+      [D/F#]Não [G]brilha com [D/A]fulgor, [Bm]fa - [Em]ça-se [A]a [D]luz!
 
-      Fonte de luz dos céus,
-      Temos em nosso Deus,
-      Nosso Jesus.
-      Cegos, há claridão!
-      Impios, eis o perdão!
-      Dentro do coração
-      Faça-se a luz!
+      [D]Fonte de [A/C#]luz dos [D]céus,
+      [Em/D]Temos em [A4]nosso [A]Deus, [D]nos - [A/C#]so [E7/B]Je - [A4]sus. [A]
+      [D]Cegos, [A/C#]há [D]claridão! [D]Ímpios, [A/C#]eis [D]o perdão!
+      [D/F#]Den - [G]tro do [D/A]coração, [Bm]fa - [Em]ça-se [A]a [D]luz!
 
-      Mestre consolador,
-      Ânimo abrasador
-      Em nós produz.
-      Paz, zelo, fé, poder
-      Sempre ansiamos ter!
-      Cumpra-se teu prazer:
-      Faça-se a luz!
+      [D]Mestre con[A/C#]sola[D]dor,
+      [Em/D]Ânimo a[A4]brasa[A]dor [D]em [A/C#]nós [E7/B]pro - [A4]duz; [A]
+      [D]Paz, ze - [A/C#]lo, [D]fé, poder, [D]sempre [A/C#]ansi-[D]amos ter!
+      [D/F#]Cum[G]pra-se [D/A]teu prazer: [Bm]fa - [Em]ça-se [A]a [D]luz!
 
-      Nunca tiveste igual,
-      Único és e imortal!
-      Dá-nos a luz!
-      Pai, santo é teu amor;
-      És eternal Senhor,
-      Terno Consolador,
-      Faça-se a luz!
+      [D]Nunca ti[A/C#]veste i[D]gual,
+      [Em/D]Único és e i[A4]mor[A]tal! [D]Dá-[A/C#]nos [E7/B] [A4]a [A]luz!
+      [D]Pai! santo [A/C#]é [D]teu amor; [D]és [A/C#]eter-[D]nal Senhor,
+      [D/F#]Ter - [G]no Con[D/A]solador. [Bm]fa - [Em]ça-se [A]a [D]luz!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,56 +1,58 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 488
 titulo: O Áureo Dia
 versoes:
-  - chordpro: |-
-      Ao ralar do áureo dia, o bom Jesus vem nos buscar
-      Pra com Ele, sempre estarmos lá no céu;
-      Os milhões purificados pelo sangue de Jesus
-      Subirão pra contemplar o amado Seu.
+  - tom: D
+    chordpro: |-
+      Ao [D]ralar do áureo dia, o bom [Em]Jesus vem nos buscar
+      Pra com [A]Ele, sempre estarmos lá no [D]céu;
+      Os mi[D]lhões purificados pelo [Em]sangue de Jesus
+      Subi[A]rão pra contemplar o amado [D]Seu.
 
       {soc: Coro}
-      Quando os salvos congregados,
-      Dentre os povos e nações,
-      Virem Cristo mui amado,
-      Oh! Que gozo encherá seus corações.
+      Quando os [D]salvos congre[Em]gados,
+      Dentre os [A]povos e na[D]ções,
+      Virem [D]Cristo mui a[G]mado,
+      Oh! Que [A]gozo encherá seus cora[D]ções.
       {eoc}
 
       Lá da Índia vem um povo que Jesus purificou
       E da África, as tribos chegarão,
-      Quem de Cristo, a mensagem lhes levou, os conquistou
-      Juntos todos, lá no céu se alegrarão.
+      Quem de [D]Cristo, a mensagem lhes le[Em]vou, os conquistou
+      Juntos [A]todos, lá no céu se alegra[D]rão.
 
       {soc: Coro}
-      Quando os salvos congregados,
-      Dentre os povos e nações,
-      Virem Cristo mui amado,
-      Oh! Que gozo encherá seus corações.
+      Quando os [D]salvos congre[Em]gados,
+      Dentre os [A]povos e na[D]ções,
+      Virem [D]Cristo mui a[G]mado,
+      Oh! Que [A]gozo encherá seus cora[D]ções.
       {eoc}
 
-      Quando os milhões da China,
-      todos que Jesus ganhou
-      Juntos dos que foram salvos no Brasil,
-      Lá no céu unidos, glória derem todos a Jesus,
-      Triunfantes estarão no Seu redil.
+      Quando [D]os milhões da China,
+      todos [Em]que Jesus ganhou
+      Juntos [A]dos que foram salvos no Bra[D]sil,
+      Lá no [D]céu unidos, glória derem [Em]todos a Jesus,
+      Triun[A]fantes estarão no Seu re[D]dil.
 
       {soc: Coro}
-      Quando os salvos congregados,
-      Dentre os povos e nações,
-      Virem Cristo mui amado,
-      Oh! Que gozo encherá seus corações.
+      Quando os [D]salvos congre[Em]gados,
+      Dentre os [A]povos e na[D]ções,
+      Virem [D]Cristo mui a[G]mado,
+      Oh! Que [A]gozo encherá seus cora[D]ções.
       {eoc}
 
-      Espalhemos a mensagem, que Jesus nos entregou
-      Da gloriosa nova que vem lá da cruz;
-      Que Seu sangue precioso purifica o pecador,
-      Derramando nele gloriosa luz.
+      Espa[D]lhemos a mensagem, que Je[Em]sus nos entregou
+      Da glo[A]riosa nova que vem lá da [D]cruz;
+      Que Seu [D]sangue precioso puri[Em]fica o pecador,
+      Derra[A]mando nele gloriosa [D]luz.
 
       {soc: Coro}
-      Quando os salvos congregados,
-      Dentre os povos e nações,
-      Virem Cristo mui amado,
-      Oh! Que gozo encherá seus corações.
+      Quando os [D]salvos congre[Em]gados,
+      Dentre os [A]povos e na[D]ções,
+      Virem [D]Cristo mui a[G]mado,
+      Oh! Que [A]gozo encherá seus cora[D]ções.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

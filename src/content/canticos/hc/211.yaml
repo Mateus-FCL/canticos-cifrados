@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 211
 titulo: Vem a Deus
 versoes:
-  - chordpro: |-
-      Vem, enquanto Deus te chama
-      E tu sentes Seu amor,
-      Pois do céu poder derrama
-      Pra salvar o pecador!
+  - tom: D
+    chordpro: |-
+      [D]Vem, en[A]quanto Deus te [D]chama
+      E tu [A]sentes Seu a[D]mor,
+      Pois do [A]céu poder [D]derrama
+      Pra sal[A]var o peca[D]dor!
 
       {soc: Coro}
-      Vem a Deus, a Jesus,
-      entregar teu coração;
-      E terás Sua luz...
-      A perfeita salvação!
+      Vem a [G]Deus, a Je[D]sus,
+      entre[A]gar teu cora[D]ção;
+      E te[G]rás Sua [D]luz...
+      A per[A]feita salva[D]ção!
       {eoc}
 
-      Se da vida tens o fardo
-      E tu’alma triste está,
-      Crê em Deus, não sejas tardo,
-      Que Jesus te salvará!
+      [D]Se da [A]vida tens o [D]fardo
+      E tu’[A]alma triste es[D]tá,
+      Crê em [A]Deus, não sejas [D]tardo,
+      Que Je[A]sus te salva[D]rá!
 
       {soc: Coro}
-      Vem a Deus, a Jesus,
-      entregar teu coração;
-      E terás Sua luz...
-      A perfeita salvação!
+      Vem a [G]Deus, a Je[D]sus,
+      entre[A]gar teu cora[D]ção;
+      E te[G]rás Sua [D]luz...
+      A per[A]feita salva[D]ção!
       {eoc}
 
-      Neste mundo vais andando,
-      Sem tranqüilidade e paz;
-      - Volta a Deus, mas confiando,
-      E feliz então serás.
+      [D]Neste [A]mundo vais an[D]dando,
+      Sem tran[A]qüilidade e [D]paz;
+      - Volta a [A]Deus, mas con[D]fiando,
+      E fe[A]liz então se[D]rás.
 
       {soc: Coro}
-      Vem a Deus, a Jesus,
-      entregar teu coração;
-      E terás Sua luz...
-      A perfeita salvação!
+      Vem a [G]Deus, a Je[D]sus,
+      entre[A]gar teu cora[D]ção;
+      E te[G]rás Sua [D]luz...
+      A per[A]feita salva[D]ção!
       {eoc}
 
-      Vem a Cristo, que te espera,
-      Não demores, pecador!
-      Nos Seus braços Deus quisera
-      Receber-te com amor!
+      [D]Vem a [A]Cristo, que te es[D]pera,
+      Não demo[A]res, peca[D]dor!
+      Nos Seus [A]braços Deus qui[D]sera
+      Rece[A]ber-te com a[D]mor!
 
       {soc: Coro}
-      Vem a Deus, a Jesus,
-      entregar teu coração;
-      E terás Sua luz...
-      A perfeita salvação!
+      Vem a [G]Deus, a Je[D]sus,
+      entre[A]gar teu cora[D]ção;
+      E te[G]rás Sua [D]luz...
+      A per[A]feita salva[D]ção!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

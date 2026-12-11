@@ -1,36 +1,41 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 52
 titulo: Jesus Glorioso
 versoes:
-  - chordpro: |-
-      Oh! sim, Jesus é tão maravilhoso
-      que Deus lhe deu o nome: o santo de Israel,
-      e lhe chamou de Todo-Poderoso
-      e Deus da paz, Senhor, Emanuel.
-      O Cristo Rei, que a santa lei
-      cumpriu com gozo, é sol divino e Salvador fiel.
+  - tom: C
+    chordpro: |-
+      Oh, [C]sim, Jesus é [C°]tão maravi[C]lhoso
+      Que [G]Deus lhe [G7]deu o [Dm7]nome: o Santo [G7]de Israel!
+      E [C]lhe chamou de [C°]Todo-Pode[C]roso,
+      E [G]Deus da paz, Se[D7]nhor, Emanu[G7]el.
+      O Cristo [C]rei, que a santa [C°]lei cumpriu com [C]gozo,
+      [D7]É Sol divino e Salvador fi[G7]el!
 
-      {c: Coro}
-      Só Cristo Salvador, em tudo é vencedor;
-      pois padeceu, na cruz sofreu humilhação!
-      Ó vinde desfrutar o seu amor;
-      buscai com grande ardor,
-      com devocão o seu favor.
-      Amai, irmãos, a quem nos deu perdão!
+      {soc: Coro}
+      Só Cristo, [C]Sal-[F]va-[C]dor,
+      Em tudo é [F]vence[C]dor;
+      [Bb°]Pois [G/B]pa - [Bb°]de - [G/B]ceu, [Bb°]na [G/B]cruz
+      [G/B]Cruz [Bb°]so - [G/B]freu [Bb°]hu - [G/B]milha[G]ção!
+      Ó [C]vin - [F]de [C]desfrutar o [F]seu a[C]mor;
+      Bus[Am]cai com [Ab7]grande ar[C]dor, Com [G7]devo[C]ção
+      o [C]Seu [F]fa[C]vor, [G/B] [Am]a[Am/G]mai, [Am/F#]irmãos,
+      A [C/G]quem nos deu [G7]per[C]dão!
+      {eoc}
 
-      Jesus Senhor assim glorificado,
-      do céu notando o povo entregue a todo mal,
-      quis vir aqui salvá-lo do pecado,
-      e o fez, porém, com grande dor moral.
-      Cumpriu a lei, salvou a grei do triste estado,
-      e encheu-a de favor celestial.
+      Je[C]sus, Senhor as[C°]sim glorifi[C]cado,
+      Do [G]céu no[G7]tando o [Dm7]povo entregue a [G7]todo mal,
+      Quis [C]vir aqui salvá-lo [C°]do pe[C]cado.
+      E o [G]fez, porém com [D7]grande dor mo[G7]ral.
+      Cumpriu a [C]lei, salvou a grei do [C°]triste es[C]tado,
+      [D7]E encheu-a de favor celesti[G7]al.
 
-      Notai, irmãos, e vede que bondade!
-      Jamais se ouviu de alguém que assim provasse amar.
-      Deveis ouvir Jesus com lealdade
-      dizer que Deus por Cristo pode dar Real perdão,
-      a Salvação e liberdade!
-      Ó vinde a Cristo a vida consagrar!
+      No[C]tai, irmãos, e [C°]vede que bon[C]dade!
+      Ja[G]mais se ou[G7]viu de al[Dm7]guém que assim pro[G7]vasse amar.
+      De[C]veis ouvir Je[C°]sus com leal[C]dade
+      Di[G]zer que Deus por [D7]Cristo pode [G7]dar
+      Real per[C]dão, a salva[C°]ção e liber[C]dade!
+      Oh, [D7]vinde a Cristo a vida consa[G7]grar!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

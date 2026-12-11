@@ -1,27 +1,23 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 294
 titulo: Necessitado
 versoes:
-  - chordpro: |-
-      De ti, Jesus, Senhor,
-      Eu tenho precisão;
-      Só teu divino amor
-      Dá paz ao coração.
+  - tom: G
+    chordpro: |-
+      [G]De Ti, Jesus Se[G/B]nhor, Eu [C]tenho preci[G]são,
+      Só [D7]teu divino a[G]mor, Dá [D]paz ao [A7]cora[D]ção.
 
-      Ó meu Jesus, comigo
-      Vem estar agora,
-      Té que no céu contigo
-      Eu vá morar.
+      {soc: Coro}
+      Ó [G]meu Jesus, co[D4]mi-[D]go, [D7]Vem estar a[G4]go - [G]ra
+      [G/B]Té [C]que no céu con[G]tigo, [Am/G]Eu [G/D]vá [D7]mo-[G]rar.
+      {eoc}
 
-      Oh, dá-me, meu Jesus,
-      Fruir teu rico amor,
-      E andar em tua luz,
-      Submisso a ti, Senhor!
+      [G]Oh! dá-me, meu Je[G/B]sus, Fru[C]ir teu rico a[G]mor,
+      E an[D7]dar em tua [G]luz, Sub[D]misso a [A7]Ti, Se[D]nhor!
 
-      Vencendo a tentação,
-      Contente viverei
-      Sob tua proteção,
-      Ó meu bendito Rei!
+      Ven[G]cendo a tenta[G/B]ção, Con[C]tente vive[G]rei
+      Sob [D7]tua prote[G]ção, Ó [D]meu ben[A7]dito [D]Rei!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

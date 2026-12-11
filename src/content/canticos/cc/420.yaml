@@ -1,39 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 420
 titulo: Servir Alegremente
 versoes:
-  - chordpro: |-
-      Ao Mestre, alegremente,
-      Irmãos, deveis servir;
-      Ao Salvador bendito
-      Obedecer, seguir.
-      Os céus e a terra toda
-      Proclamam seu poder;
-      Milhões alegremente
-      Observam seu querer.
+  - tom: G
+    chordpro: |-
+      [G]Ao Mestre, a[D7]legre[G]mente, ir[D7]mãos, deveis ser[G]vir,
+      Ao [G]Salva[D7]dor ben[G]dito obe[D]de[A7]cer, se[D]guir.
+      [D7]Os céus e a terra [G]toda pro[D7]clamam seu po[G]der;
+      Mi[G]lhões a[D]legre[G]mente ob[C]servam [D4]seu [D]que-[G]rer.
 
-      Ao Mestre, alegremente
-      Irmãos, deveis servir;
-      Ao salvador bendito
-      Obedecer, seguir.
+      {soc: Coro}
+      Ao [D7]Mestre, alegre[G4]men-[G]te, Ir[E7]mãos, deveis ser[Am]vir;
+      Ao [D7]Salva[D/C]dor ben[G/B]di - [C]to O[G/D]bede[D]cer, se[G]guir.
+      {eoc}
 
-      Ao Mestre, alegremente,
-      Hosanas entoai;
-      Ao Deus do mundo inteiro,
-      Prostrados, adorai;
-      Qual rocha inabalável
-      O que ordenou nos é,
-      Eterno, indubitável,
-      O autor da nossa fé.
+      [G]Ao Mestre, a[D7]legre[G]mente, ho[D7]sanas ento[G]ai;
+      Ao [G]Deus do [D7]mundo in[G]teiro, pros[D]tra[A7]dos, ado[D]rai;
+      Qual [D7]rocha inaba[G]lável o [D7]que ordenou-nos [G]é,
+      E[G]terno, in[D]dubi[G]tável, o au[C]tor da [D4]nos-[D]sa [G]fé.
 
-      Ao Mestre, alegremente,
-      Na vossa vida honrai,
-      A fama dele ao mundo
-      Inteiro anunciai.
-      Domínio e majestade,
-      Com honra e com poder,
-      Um reino sempiterno
-      Jesus há de exercer.
+      [G]Ao Mestre, a[D7]legre[G]mente, na [D7]vossa vida hon[G]rai,
+      A [G]fama [D7]dele ao [G]mundo in[D]tei[A7]ro anunci[D]ai.
+      [D7]Domínio e majes[G]tade, com [D7]honra e com po[G]der,
+      Um [G]reino [D]sempi[G]terno Je[C]sus há de [D4]e - [D]xer - [G]cer.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

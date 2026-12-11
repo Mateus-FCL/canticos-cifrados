@@ -1,87 +1,89 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 392
 titulo: Peregrinos Somos
 versoes:
-  - chordpro: |-
-      Peregrinos somos aqui
-      Té o labor findar;
-      Deste mundo queremos ir
-      Ao celeste lar.
+  - tom: Eb
+    chordpro: |-
+      [Ab]Peregrinos somos aqui
+      [Ab]Té o labor fin[Eb]dar;
+      [Ab]Deste mundo queremos ir
+      [Bb]Ao celeste [Eb]lar.
 
       {soc: Coro}
-      Oh! Pátria mui feliz
-      Em ti irei morar;
-      Eu irei morar
-      Eu irei morar
-      Jerusalém, oh meu país
-      E meu querido lar!
-      Jerusalém, oh meu país
-      E meu querido lar!
+      Oh! [Eb]Pátria mui feliz
+      [Ab]Em ti irei morar;
+      [Eb]Eu irei morar
+      [Ab]Eu irei morar
+      Je[Eb]rusalém, oh [Ab]meu país
+      E [Ab]meu que[Eb]rido [Ab]lar!
+      Jerusa[Eb]lém, oh meu [Ab]país
+      E [Ab]meu que[Eb]rido [Ab]lar!
       {eoc}
 
-      Minha grande consolação
-      É sempre em ti morar,
-      Oh, querida, bela Sião,
-      Meu eterno lar!
+      [Ab]Minha grande consola[Ab]ção
+      É sempre em ti mo[Eb]rar,
+      [Ab]Oh, querida, bela Sião,
+      [Bb]Meu eterno [Eb]lar!
 
       {soc: Coro}
-      Oh! Pátria mui feliz
-      Em ti irei morar;
-      Eu irei morar
-      Eu irei morar
-      Jerusalém, oh meu país
-      E meu querido lar!
-      Jerusalém, oh meu país
-      E meu querido lar!
+      Oh! [Eb]Pátria mui feliz
+      [Ab]Em ti irei morar;
+      [Eb]Eu irei morar
+      [Ab]Eu irei morar
+      Je[Eb]rusalém, oh [Ab]meu país
+      E [Ab]meu que[Eb]rido [Ab]lar!
+      Jerusa[Eb]lém, oh meu [Ab]país
+      E [Ab]meu que[Eb]rido [Ab]lar!
       {eoc}
 
-      Como o povo de Abraão,
-      Sempre a viajar,
-      Para a terra da promissão,
-      Santo e doce lar.
+      [Ab]Como o povo de Abraão,
+      [Ab]Sempre a via[Eb]jar,
+      [Ab]Para a terra da promissão,
+      [Bb]Santo e doce [Eb]lar.
 
       {soc: Coro}
-      Oh! Pátria mui feliz
-      Em ti irei morar;
-      Eu irei morar
-      Eu irei morar
-      Jerusalém, oh meu país
-      E meu querido lar!
-      Jerusalém, oh meu país
-      E meu querido lar!
+      Oh! [Eb]Pátria mui feliz
+      [Ab]Em ti irei morar;
+      [Eb]Eu irei morar
+      [Ab]Eu irei morar
+      Je[Eb]rusalém, oh [Ab]meu país
+      E [Ab]meu que[Eb]rido [Ab]lar!
+      Jerusa[Eb]lém, oh meu [Ab]país
+      E [Ab]meu que[Eb]rido [Ab]lar!
       {eoc}
 
       Ó Senhor, queremos vencer,
       E de Ti alcançar
-      Gozo, paz, eterno prazer,
-      No bendito lar!
+      [Ab]Gozo, paz, eterno prazer,
+      [Bb]No bendito [Eb]lar!
 
       {soc: Coro}
-      Oh! Pátria mui feliz
-      Em ti irei morar;
-      Eu irei morar
-      Eu irei morar
-      Jerusalém, oh meu país
-      E meu querido lar!
-      Jerusalém, oh meu país
-      E meu querido lar!
+      Oh! [Eb]Pátria mui feliz
+      [Ab]Em ti irei morar;
+      [Eb]Eu irei morar
+      [Ab]Eu irei morar
+      Je[Eb]rusalém, oh [Ab]meu país
+      E [Ab]meu que[Eb]rido [Ab]lar!
+      Jerusa[Eb]lém, oh meu [Ab]país
+      E [Ab]meu que[Eb]rido [Ab]lar!
       {eoc}
 
       É o meu desejo, Jesus,
       Sempre peregrinar;
-      Dirigido por lua luz
-      Té que chegue ao lar.
+      [Ab]Dirigido por lua luz
+      [Bb]Té que chegue ao [Eb]lar.
 
       {soc: Coro}
-      Oh! Pátria mui feliz
-      Em ti irei morar;
-      Eu irei morar
-      Eu irei morar
-      Jerusalém, oh meu país
-      E meu querido lar!
-      Jerusalém, oh meu país
-      E meu querido lar!
+      Oh! [Eb]Pátria mui feliz
+      [Ab]Em ti irei morar;
+      [Eb]Eu irei morar
+      [Ab]Eu irei morar
+      Je[Eb]rusalém, oh [Ab]meu país
+      E [Ab]meu que[Eb]rido [Ab]lar!
+      Jerusa[Eb]lém, oh meu [Ab]país
+      E [Ab]meu que[Eb]rido [Ab]lar!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

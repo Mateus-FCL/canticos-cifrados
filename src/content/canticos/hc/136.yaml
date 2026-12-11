@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 136
 titulo: Jesus, Nosso Socorro
 versoes:
-  - chordpro: |-
-      Em nosso socorro vem, ó vem, Jesus!
-      Pois grande tristeza nos ofusca a luz;
-      A Ti recorremos, vem nos dar vigor,
-      Reveste-nos todos do Teu grande amor!
+  - tom: F
+    chordpro: |-
+      [F]Em nosso socorro [C]vem, ó vem, Je[F]sus!
+      [F]Pois grande tristeza [G]nos ofusca a [C]luz;
+      [C]A Ti recor[F]remos, [C]vem nos dar vi[F]gor,
+      [F]Reveste-nos todos do [C]Teu grande a[F]mor!
 
-      Em nosso socorro vem, ó vem Jesus!
-      Em Ti confiamos, és a nossa luz;
-      Protege-nos sempre do vil tentador,
-      Reveste-nos todos do Teu grande amor!
+      [F]Em nosso socorro [C]vem, ó vem Je[F]sus!
+      [F]Em Ti confiamos, [G]és a nossa [C]luz;
+      [C]Protege-nos [F]sempre [C]do vil tenta[F]dor,
+      Re[F]veste-nos todos do [C]Teu grande a[F]mor!
 
-      Em nosso socorro vem, ó vem, Jesus!
-      Combate o inimigo com a Tua luz;
-      A Ti nós clamamos, responde, Senhor,
-      Reveste-nos todos do Teu grande amor!
+      [F]Em nosso socorro [C]vem, ó vem, Je[F]sus!
+      [F]Combate o inimigo [G]com a Tua [C]luz;
+      [C]A Ti nós cla[F]mamos, [C]responde, Se[F]nhor,
+      [F]Reveste-nos todos do [C]Teu grande a[F]mor!
 
-      Em nosso socorro vem, ó vem, Jesus!
-      A plena vitória, hoje nos conduz;
-      Dá-nos Tua graça, poder e valor.
-      Reveste-nos todos do Teu grande amor!
+      [F]Em nosso socorro [C]vem, ó vem, Je[F]sus!
+      A plena vitória, [G]hoje nos con[C]duz;
+      [C]Dá-nos Tua [F]graça, [C]poder e va[F]lor.
+      Re[F]veste-nos todos do [C]Teu grande a[F]mor!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

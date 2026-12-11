@@ -1,27 +1,30 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 357
 titulo: Guia-me
 versoes:
-  - chordpro: |-
-      Guia-me, meu Salvador;
-      Sempre me conduz, Senhor;
-      Certo, firme e forte estou,
-      Pois contigo andando vou.
+  - tom: C
+    chordpro: |-
+      [C]Gui[C/E]a-me, meu [F]Salva[C]dor, [G7] [C]
+      [G7]Sempre [G/B]me conduz, Se[C]nhor;
+      [C]Certo, [C/E]firme e forte es[F]tou,
+      [G]Pois, con[D7]tigo andando [G]vou. [F/A] [G/B]
 
-      Guia, guia,
-      Sempre guia, Salvador;
-      Com ternura, com amor,
-      Guia-me, meu Redentor.
+      {soc: Coro}
+      [C]Guia, guia, Sempre [Am7]guia, Salva[Dm7]dor; [G7]
+      [C]Com ter[C7]nura, com a[F]mor,
+      [F#°]Guia-[C/G]me, [Am7]meu [Dm7]Re - [G7]den-[C]tor. [F] [C]
+      {eoc}
 
-      Confiando sempre em Ti,
-      Bom auxílio consegui;
-      Oh, dirige-me, Senhor,
-      Neste mundo enganador!
+      [C]Confi[C/E]ado [F]sempre em [C]Ti, [G7] [C]
+      [G7]Bom au[G/B]xílio conse[C]gui.
+      [C]Oh! di[C/E]rige-me, Se[F]nhor,
+      [G]Neste [D7]mundo engana[G]dor! [F/A] [G/B]
 
-      Tu me guiarás a mim,
-      Té chegar da vida o fim,
-      Para a terra do fulgor,
-      Na presença do Senhor.
+      [C]Tu me [C/E]gui[F]arás a [C]mim, [G7] [C]
+      [G7]Té che[G/B]gar da vida o [C]fim,
+      [C]Para a [C/E]terra do ful[F]gor,
+      [G]Na pre[D7]sença do Se[G]nhor. [F/A] [G/B]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

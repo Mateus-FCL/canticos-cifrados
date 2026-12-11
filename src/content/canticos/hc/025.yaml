@@ -1,35 +1,25 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 25
 titulo: Jesus Tu és Bom
 versoes:
-  - chordpro: |-
-      Meu Jesus, Tu és bom;
-      Tu és tudo pra mim!
-      Foste morto, mas vives em mim;
-      Tu mereces louvor,
-      Ó Cordeiro de Deus!
-      Tu és tudo, sim, tudo p'ra mim!
+  - tom: C
+    chordpro: |-
+      [C]Meu Jesus, Tu és [C]bom; / [G]Tu és tudo pra mim!
+      [Dm7]Foste mor[G]to, mas vi[C]ves em mim; / [C]Tu mereces louvor,
+      [C]Ó Cor[G]deiro de [C]Deus! / [G]Tu és tudo, sim, [C]tudo pra mim!
 
-      Quero a Ti dar louvor,
-      Pois és Rei sobre reis;
-      Tu és tudo, mas nada eu sou;
-      Enche meu coração
-      De ternura e paz;
-      Honra eterna e glória Te dou.
+      [C]Quero a Ti dar lou[C]vor, / [G]Pois és Rei sobre reis;
+      [Dm7]Tu és tu[G]do, mas na[C]da eu sou; / [C]Enche meu coração
+      [C]De ter[G]nura e [C]paz; / [G]Honra eterna e [C]glória Te dou.
 
-      O Teu nome é amor,
-      Pois Tu amas a mim,
-      E eu quero andar neste amor;
-      Triunfante estou,
-      Confiando em Ti,
-      Meu Jesus, grande Consolador.
+      [C]O Teu nome é a[C]mor, / [G]Pois Tu amas a mim,
+      [Dm7]E eu que[G]ro an[C]dar neste amor; / [C]Triunfante estou,
+      [C]Confi[G]ando em [C]Ti, / [G]Meu Jesus, grande [C]Consolador.
 
-      Ó Ungido de Deus,
-      Trazes paz e perdão;
-      Salvação, vida, tens para os Teus;
-      Que mensagem do céu
-      E de transformação,
-      Enviada do trono de Deus!
+      [C]Ó Ungido de [C]Deus, / [G]Trazes paz e perdão;
+      [Dm7]Salva[G]ção, vi[C]da, tens para os [C]Teus; / [C]Que mensagem do céu
+      [C]E de [G]transfor[C]mação, / [G]Enviada do [C]trono de Deus!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

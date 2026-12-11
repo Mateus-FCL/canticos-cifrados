@@ -1,16 +1,17 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 118
 titulo: Santo Espírito
 versoes:
-  - chordpro: |-
-      Jesus, ao céu subindo,
-      Se penhorou mandar
-      Seu bom e santo Espírito,
-      A fim de nos guiar;
-      E o grande, excelso Guia,
-      Em nós agora está,
-      O mundo além revela,
-      Conduz-nos para lá.
+  - tom: C
+    chordpro: |-
+      [C]Jesus, ao [F]céu [G]su-[C]bindo,
+      Se [G]pe-[Am]nho - [F]rou [G]man-[C]dar
+      [C]Seu bom e [F]santo [G]Es-[C]pírito,
+      A [G]fim [Am]de [F]nos [G]gui-[C]ar;
+      E o [C]grande, [G]ex-[Am]cel - [G]so [D]Gui - [Em]as,
+      Em [Am]nós [G]a - [D7]gora es[G]tá,
+      O [C]mundo a[F]lém [C]re - [G]ve - [Am]la, Con[Dm]duz-nos [G]para [C]lá.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,30 +1,34 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 503
 titulo: Face a Face
 versoes:
-  - chordpro: |-
-      Em breve a vida vai findar;
-      Aqui não mais eu cantarei,
-      Porque no céu irei morar,
-      Lá na presença do meu Rei.
+  - tom: F
+    chordpro: |-
+      [F]Em [Bb/C]breve a [F]vida [C]vai fin[F]dar;
+      [F/A]A[Bb]qui não [G/B]mais eu can[C4]ta[C]rei,
+      [Bb/C]Por[F]que no [Bb/C]céu i[F]rei morar,
+      [F/A]Lá [Bb]na pre[F/C]sença [C7]do [F]meu Rei.
 
-      Chegando o dia de esplendor,
-      Quando Jesus me vier buscar,
-      Bem certo estou de que o Senhor
-      No céu a mim dará lugar.
+      {soc: Coro}
+      E [F]face a [C/E]face [Dm7]vê-lo-[Am7]ei! De [C7/G]graça salvo, [C7]canta[F]rei!
+      E face a [C/E]face [Dm7]vê-lo-[Am7]ei! De [F7]graça [Bb]salvo, [F/C]can - [C7]ta[F]rei!
+      {eoc}
 
-      Ali a voz me soará
-      De Cristo, eterno Redentor;
-      "Fiel, bom servo, bem está;
-      Desfruta o gozo do Senhor."
+      [Bb/C]Chegado o [F]dia de [C]esplen[F]dor,
+      [F/A]Quando Je[Bb]sus me vi[G/B]er bus[C4]car,[C]
+      [Bb/C]Bem [F]certo es[Bb/C]tou de que o Se[F]nhor,
+      [F/A]No [Bb]céu a [F/C]mim da[C7]rá [F]lugar.
 
-      Por meu Jesus eu vou viver,
-      Fazer a minha luz brilhar,
-      E cada dia vou fazer
-      Aquilo que ao Senhor honrar.
+      [Bb/C]Ali a [F]voz me so[C]a[F]rá,
+      [F/A]De [Bb]Cristo, e[G/B]terno Re[C4]den[C]tor:
+      [Bb/C]“Fi[F]el, bom [Bb/C]servo, bem es[F]tá;
+      [F/A]Des[Bb]fruta o [F/C]gozo [C7]do [F]Senhor.”
 
-      E face a face vê-lo-ei (bis)
-      De graça salvo, cantarei!
+      [F]Por [Bb/C]meu Je[F]sus eu [C]vou vi[F]ver,
+      [F/A]Fa[Bb]zer a [G/B]minha [C4]luz bri[C]lhar;
+      [Bb/C]E [F]cada [Bb/C]dia vou fa[F]zer
+      [F/A]A[Bb]quilo [F/C]que o Se[C7]nhor [F]honrar.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

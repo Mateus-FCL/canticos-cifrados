@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 221
 titulo: Opera em Mim
 versoes:
-  - chordpro: |-
-      Eis-me a Teus pés, Senhor, opera em mim!
-      Espero mais vigor, opera em mim!
-      Eu gozo vou fruir, se Tua lei cumprir:
-      O dá-me Teu amor: opera em mim!
+  - tom: Eb
+    chordpro: |-
+      [Eb]Eis-me a Teus pés, Se[Bb]nhor, opera em [Eb]mim!
+      [Eb]Espero mais vi[Cm][Bb]gor, opera em [Eb]mim!
+      [Bb]Eu gozo [Eb]vou [Ab]fruir, se Tua [Eb]lei cum[Bb]prir:
+      O dá-me Teu a[Cm][Bb]mor: opera em [Eb]mim!
 
-      Sedento, com ardor, opera em mim!
-      Te peço mais amor, opera em mim!
-      Tu só me podes dar a perfeição sem par,
-      O bom Consolador: opera em mim!
+      [Eb]Sedento, com ar[Bb]dor, opera em [Eb]mim!
+      [Eb]Te peço mais a[Cm][Bb]mor, opera em [Eb]mim!
+      [Bb]Tu só me [Eb]podes dar [Ab]a perfei[Eb]ção sem [Bb]par,
+      O bom Consola[Cm][Bb]dor: opera em [Eb]mim!
 
-      Ó meu Senhor Jesus, opera em mim!
-      Por Tua santa luz, opera em mim!
-      Revela-me o valor da morte do Senhor,
-      Por mim, na dura cruz; opera em mim!
+      Ó meu Senhor Jesus, [Bb]opera em [Eb]mim!
+      [Eb]Por Tua san[Cm]ta [Bb]luz, opera em [Eb]mim!
+      [Bb]Revela-[Eb]me o valor [Ab]da morte [Eb]do Se[Bb]nhor,
+      [Eb]Por mim, na dura [Cm][Bb]cruz; opera em [Eb]mim!
 
-      Não tardes mais. Senhor, opera em mim!
-      Escuta o meu clamor, opera em mim!
-      No sangue de Jesus, vertido lá na cruz,
-      Me guarda por favor, opera em mim!
+      [Eb]Não tardes mais. Se[Bb]nhor, opera em [Eb]mim!
+      [Eb]Escuta o meu cla[Cm][Bb]mor, opera em [Eb]mim!
+      [Bb]No sangue [Eb]de Jesus, [Ab]vertido [Eb]lá na [Bb]cruz,
+      [Eb]Me guarda por [Cm]fa[Bb]vor, opera em [Eb]mim!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

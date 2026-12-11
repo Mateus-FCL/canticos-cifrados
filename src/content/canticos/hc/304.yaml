@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 304
 titulo: A Face Adorada de Jesus
 versoes:
-  - chordpro: |-
-      Desprezando toda a dor eu vou a cantar,
-      E o Calvário, ao pecador, sempre apontar;
-      Flechas traspassaram-me, padeci gran dor;
-      Mas Jesus, minha luz, fez-me vencedor.
+  - tom: Ab
+    chordpro: |-
+      [Ab]Desprezando toda a dor eu [Db]vou a can[Ab]tar,
+      [Ab]E o Calvário, ao pecador, sempre [Bb]apon[Eb]tar;
+      [Ab]Flechas traspassaram-me, pade[Db]ci gran [Ab]dor;
+      [Fm]Mas Jesus, [Eb]minha luz, fez-me vence[Ab]dor.
 
       {soc: Coro}
-      A face adorada de Jesus verei,
-      Com a grei amada, no céu estarei,
-      Na mansão dourada, hinos vou cantar
-      A Jesus, minha luz, que me quis salvar!
+      [Ab]A face adorada [Db]de Jesus ve[Ab]rei,
+      [Ab]Com a grei amada, [Bb]no céu esta[Eb]rei,
+      [Ab]Na mansão dourada, [Db]hinos vou can[Ab]tar
+      [Fm]A Jesus, [Eb]minha luz, [Ab]que me [Eb]quis sal[Ab]var!
       {eoc}
 
-      Pode a noite escura ser ao servir Jesus,
-      Mas clamando, com poder brilhará a luz;
-      Podem os laços de Satan, todos, me cercar,
-      Mas Jesus, pela cruz, faz-me triunfar!
+      [Ab]Pode a noite escura ser ao ser[Db]vir Je[Ab]sus,
+      [Ab]Mas clamando, com poder brilha[Bb]rá a [Eb]luz;
+      [Ab]Podem os laços de Satan, todos, [Db]me cer[Ab]car,
+      [Fm]Mas Jesus, [Eb]pela cruz, faz-me triun[Ab]far!
 
       {soc: Coro}
-      A face adorada de Jesus verei,
-      Com a grei amada, no céu estarei,
-      Na mansão dourada, hinos vou cantar
-      A Jesus, minha luz, que me quis salvar!
+      [Ab]A face adorada [Db]de Jesus ve[Ab]rei,
+      [Ab]Com a grei amada, [Bb]no céu esta[Eb]rei,
+      [Ab]Na mansão dourada, [Db]hinos vou can[Ab]tar
+      [Fm]A Jesus, [Eb]minha luz, [Ab]que me [Eb]quis sal[Ab]var!
       {eoc}
 
-      Quando estou a contemplar a montanha além,
-      Onde a luta a governar, está Jesus também,
-      Que estende a Sua mão sobre nós dali;
-      Sei assim, que por mim, Cristo vela aqui.
+      [Ab]Quando estou a contemplar a mon[Db]tanha a[Ab]lém,
+      [Ab]Onde a luta a governar, está Je[Bb]sus tam[Eb]bém,
+      [Ab]Que estende a Sua mão sobre [Db]nós da[Ab]li;
+      [Fm]Sei assim, [Eb]que por mim, Cristo vela a[Ab]qui.
 
       {soc: Coro}
-      A face adorada de Jesus verei,
-      Com a grei amada, no céu estarei,
-      Na mansão dourada, hinos vou cantar
-      A Jesus, minha luz, que me quis salvar!
+      [Ab]A face adorada [Db]de Jesus ve[Ab]rei,
+      [Ab]Com a grei amada, [Bb]no céu esta[Eb]rei,
+      [Ab]Na mansão dourada, [Db]hinos vou can[Ab]tar
+      [Fm]A Jesus, [Eb]minha luz, [Ab]que me [Eb]quis sal[Ab]var!
       {eoc}
 
-      Se entre as ondas estou sem luz, quase a perecer,
-      Meu Piloto é Jesus, pode me valer;
-      O meu barco guia bem pelo bravo mar,
-      Sim, Jesus me conduz, posso sossegar!
+      [Ab]Se entre as ondas estou sem luz, quase a [Db]pere[Ab]cer,
+      [Ab]Meu Piloto é Jesus, pode [Bb]me va[Eb]ler;
+      [Ab]O meu barco guia bem pelo [Db]bravo [Ab]mar,
+      Sim, Jesus [Eb]me conduz, posso sosse[Ab]gar!
 
       {soc: Coro}
-      A face adorada de Jesus verei,
-      Com a grei amada, no céu estarei,
-      Na mansão dourada, hinos vou cantar
-      A Jesus, minha luz, que me quis salvar!
+      [Ab]A face adorada [Db]de Jesus ve[Ab]rei,
+      [Ab]Com a grei amada, [Bb]no céu esta[Eb]rei,
+      [Ab]Na mansão dourada, [Db]hinos vou can[Ab]tar
+      [Fm]A Jesus, [Eb]minha luz, [Ab]que me [Eb]quis sal[Ab]var!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

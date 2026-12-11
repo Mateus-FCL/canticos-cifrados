@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 125
 titulo: Redenção
@@ -6,36 +6,39 @@ pessoas:
   - James McGranahan (1840-1907)
   - Daniel Webster Whittle (1840-1901)
 versoes:
-  - chordpro: |-
-      Minha alma canta ao Salvador,
-      Que te remiu com tanto amor,
-      Que te livrou da escravidão,
-      Seu sangue dando em redenção.
+  - tom: C
+    chordpro: |-
+      [C]Minha alma, canta ao [A7]Salva[Dm]dor,
+      Que te re[F]miu com [G7]tanto a[C]mor,
+      Que te li[C/E]vrou da escravi[F]dão,
+      Seu [F#°]Sangue [C/G]dando em [G7]reden[C]ção!
 
-      {c: Coro}
-      Na redenção firmado estou,
-      meu cativeiro já findou,
-      Contente cantarei louvor,
-      a meu glorioso Redentor!
+      {soc: Coro}
+      [F/G]Na [C]redenção [E/G#]firmado es[F]tou,
+      Meu [C/E]cati[D]veiro [D/C]já fin[G/B]dou,
+      Con[G7]tente, [C]canta[C7]rei lou[F]vor,
+      [F#°]A meu [C/G]glori[G7]oso Reden[C]tor.
+      {eoc}
 
-      Longe eu andava do meu Deus,
-      seguindo nos caminhos meus;
-      O Salvador me descobriu,
-      e com Seu sangue me remiu.
+      Longe eu an[C]dava [A7]do meu [Dm]Deus,
+      Seguindo [F]nos ca[G7]minhos [C]meus;
+      O Salva[C/E]dor me desco[F]briu
+      E [F#°]com seu [C/G]sangue [G7]me re[C]miu.
 
-      Feliz momento quando vi,
-      na triste cruz morrer por mim,
-      Prá libertar-me do opressor,
-      meu santo e justo Remidor.
+      Feliz mo[C]mento [A7]quando [Dm]vi,
+      Na triste [F]cruz, mor[G7]rer por [C]mim,
+      Pra liber[C/E]tar-me do opres[F]sor,
+      Meu [F#°]santo e [C/G]justo [G7]Remi[C]dor.
 
-      Prá minha justificação,
-      o esforço meu foi todo vão,
-      Perante Deus só tem valor,
-      o sangue do meu Remidor.
+      Pra minha [C]justi[A7]fica[Dm]ção
+      O esforço [F]meu foi [G7]todo [C]vão;
+      Perante [C/E]Deus só tem va[F]lor
+      O [F#°]sangue [C/G]do meu [G7]Remi[C]dor.
 
-      Vem alma opressa descançar,
-      na redenção tão singular;
-      Jesus garante a salvação,
-      Seu sangue vale a redenção!
+      Vem, alma o[C]pressa, [A7]descan[Dm]sar
+      Na reden[F]ção tão [G7]singu[C]lar;
+      Jesus ga[C/E]rante a salva[F]ção;
+      Seu [F#°]sangue [C/G]vale a [G7]reden[C]ção.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

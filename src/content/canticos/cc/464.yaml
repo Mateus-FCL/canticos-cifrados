@@ -1,34 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 464
 titulo: Sempre Fiéis
 versoes:
-  - chordpro: |-
-      Sempre fiéis, sim, a Ti nós seremos,
-      Por tua graça, por teu grande amor!
-      Sempre fiéis, sim, por Ti lutatemos,
-      Sob teu pendão, ó Jesus Salvador!
+  - tom: G
+    chordpro: |-
+      [G]Sempre fiéis, sim, a [D]Ti nós se[G]remos,
+      [C]Por tua [G]graça, por teu grande a[D]mor!
+      [G]Sempre fiéis, sim, por [C]ti luta[G]remos,
+      [C]Sob teu pen[G]dão, ó Je[D]sus Salva[G]dor!
 
-      Sempre fiéis, irmãos! Irmãos, sejamos
-      Sempre fiéis a Cristo Jesus!
-      Ele por nós prosseguiu té a morte
-      E libertou-nos, morrendo na cruz!
+      {soc: Coro}
+      [D]Sempre fiéis, ir[A7]mãos! Irmãos, se[D]jamos
+      [G]Sempre fi[D]éis a [A7]Cristo Je[D]sus! [D7]
+      [G]Ele por nós prosse[C]guiu ’té à [G]morte
+      [C]E liber[G]tou-nos, mor[D]rendo na [G]cruz!
+      {eoc}
 
-      Por Ti viver, ó bendito Cordeiro,
-      Quem não deseja, se te conhecer?
-      Quem que se diga cristão verdadeiro
-      Não se disponha por Ti a sofrer?
+      [G]Por ti viver, ó ben[D]dito Cor[G]deiro,
+      [C]Quem não de[G]seja, se Te conhe[D]cer?
+      [G]Quem que se diga cris[C]tão verda[G]deiro
+      [C]Não se dis[G]ponha por [D]Ti a so[G]frer?
 
-      Mas Salvador, se imperfeitos nós somos,
-      Como podemos deixar de cair,
-      Se por Ti mesmo guardados não formos?
-      Quem té a morte te pode seguir?
+      [G]Mas Salvador, se imper[D]feitos nós [G]somos,
+      [C]Como po[G]demos deixar de ca[D]ir,
+      [G]Se por ti mesmo guar[C]dados não [G]formos?
+      [C]Quem ’té à [G]morte, Te [D]pode se[G]guir?
 
-      Sempre fiéis!
-      Sim, mesmo até à morte!
-      Sempre fiéis!
-      Tomemos a cruz!
-      Eis a divisa que a nos nos pertence,
-      Os libertados por Cristo Jesus!
+      [G]Sempre fiéis! Sim, mesmo [D]até a [G]morte!
+      “[C]Sempre fi[G]éis! Tomemos a [D]Cruz!”
+      [G]Eis a divisa que a [C]nós nos per[G]tence,
+      [C]Os liber[G]tados por [D]Cristo Je[G]sus!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

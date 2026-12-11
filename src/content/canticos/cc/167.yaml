@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 167
 titulo: Vem Inflama
@@ -6,20 +6,29 @@ pessoas:
   - Ira David Sankey (1840-1908)
   - Guilherme Luiz S.Ferreira (1850-1943)
 versoes:
-  - chordpro: |-
-      Meu pecado resgatado foi na cruz por Teu amor,
-      E da morte, triste sorte Me livraste Tu Senhor.
+  - tom: F
+    chordpro: |-
+      [F]Meu pecado [Gm7]resga-[F/A]tado
+      [Bb]Foi na [C7]cruz por [Bb/C]teu a[F]mor,
+      [Bb/C]E da [F]morte, [Gm7]triste [F/A]sorte,
+      [Bb]Me li[C7]vraste [Bb/C]tu, Se[F]nhor!
 
-      {c: Coro}
-      Vem inflama viva chama,
-      Em meu peito bem sem fim;
-      Eu Te adoro sempre imploro:
-      Ó Jesus habita em mim!
+      {soc: Coro}
+      [F/A]Vem, in[Bb]flama [C/Bb]viva [Am7]chama
+      [D7/9-]Em meu [Gm7]peito, [C7/9-]bem sem [F]fim!
+      [F/A]Eu te a[Bb]doro, [C/Bb]sempre im[Am7]ploro:
+      [D7/9-]Ó Je[Gm7]sus, ha[C7/9-]bita em [F]mim!
+      {eoc}
 
-      Se hesitante vacilante, ouço a voz do tentador,
-      Tu me guias me auxilias, e me tornas vencedor.
+      [Bb/C]Se hesi[F]tante, [Gm7]vaci - [F/A]lante
+      [Bb]Ouço a [C7]voz do [Bb/C]tenta[F]dor,
+      [Bb/C]Tu me [F]guias, [Gm7]me auxi[F/A]lias
+      [Bb]E me [C7]tornas [Bb/C]vence[F]dor.
 
-      Redimida só tem vida, a minha alma em Teu amor,
-      Com apreço, reconheço, quanto devo a Ti Senhor.
+      [Bb/C]Redi-[F]mida, [Gm7]só tem [F/A]vida
+      [Bb]A minha [C7]alma em [Bb/C]teu a[F]mor;
+      [Bb/C]Com a[F]preço, [Gm7]reco-[F/A]nheço,
+      [Bb]Quanto [C7]devo a [Bb/C]ti, Se[F]nhor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

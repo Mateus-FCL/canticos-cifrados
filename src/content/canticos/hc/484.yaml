@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 484
 titulo: Meus Pecados Levou
 versoes:
-  - chordpro: |-
-      Houve Um que morreu por meus crimes na cruz,
-      'Inda indigno e vil como sou;
-      Sou feliz, pois Seu sangue verteu meu Jesus
-      E com este, meus crimes lavou.
+  - tom: Eb
+    chordpro: |-
+      Houve [Eb]Um que morreu por meus [Ab]crimes na [Eb]cruz,
+      'Inda [Bb]indigno e vil como [Eb]sou;
+      Sou fe[Eb]liz, pois Seu sangue ver[Ab]teu meu Je[Eb]sus
+      E com [Bb]este, meus crimes la[Eb]vou.
 
       {soc: Coro}
-      Meus pecados levou na cruz onde morreu
-      O sublime e meigo Jesus: os desprezos sofreu,
-      A minh ‘alma salvou
-      E mudou minhas trevas em luz.
+      Meus pe[Eb]cados levou na cruz onde morreu
+      O su[F]blime e meigo Je[Bb]sus: os des[Eb]prezos sofreu,
+      A mi[Ab]nh ‘alma sal[Eb]vou
+      E mu[Ab]dou minhas [Bb]trevas em [Eb]luz.
       {eoc}
 
-      Ele é terno e amável, não há outro igual!
-      Pois converte o infiel coração;
-      E por essa paciência e amor divinal
-      Estou livre da condenação.
+      Ele é [Eb]terno e amável, não [Ab]há outro i[Eb]gual!
+      Pois con[Bb]verte o infiel cora[Eb]ção;
+      E [Eb]por essa paciência e a[Ab]mor divi[Eb]nal
+      Estou [Bb]livre da condena[Eb]ção.
 
       {soc: Coro}
-      Meus pecados levou na cruz onde morreu
-      O sublime e meigo Jesus: os desprezos sofreu,
-      A minh ‘alma salvou
-      E mudou minhas trevas em luz.
+      Meus pe[Eb]cados levou na cruz onde morreu
+      O su[F]blime e meigo Je[Bb]sus: os des[Eb]prezos sofreu,
+      A mi[Ab]nh ‘alma sal[Eb]vou
+      E mu[Ab]dou minhas [Bb]trevas em [Eb]luz.
       {eoc}
 
-      Meu anelo constante é em Cristo viver,
-      Meu caminho, Seu exemplo marcou;
-      E pra dar-me a vida, Jesus quis morrer;
-      Sobre a cruz meus pecados levou.
+      Meu a[Eb]nelo constante é em [Ab]Cristo vi[Eb]ver,
+      Meu ca[Bb]minho, Seu exemplo mar[Eb]cou;
+      E pra [Eb]dar-me a vida, Je[Ab]sus quis mor[Eb]rer;
+      Sobre a [Bb]cruz meus pecados le[Eb]vou.
 
       {soc: Coro}
-      Meus pecados levou na cruz onde morreu
-      O sublime e meigo Jesus: os desprezos sofreu,
-      A minh ‘alma salvou
-      E mudou minhas trevas em luz.
+      Meus pe[Eb]cados levou na cruz onde morreu
+      O su[F]blime e meigo Je[Bb]sus: os des[Eb]prezos sofreu,
+      A mi[Ab]nh ‘alma sal[Eb]vou
+      E mu[Ab]dou minhas [Bb]trevas em [Eb]luz.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

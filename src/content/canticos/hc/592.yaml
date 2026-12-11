@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 592
 titulo: O Lugar de Bênção e Paz
 versoes:
-  - chordpro: |-
-      Eu estou no lugar onde há bênção e paz,
-      Onde sinto comigo Jesus.
-      Aos humildes seu sangue assegura perdão:
-      Seu Espírito os enche de luz.
+  - tom: G
+    chordpro: |-
+      Eu es[G]tou no lu[C]gar onde há [G]bênção e paz,
+      Onde [G]sinto comigo Je[D]sus.
+      Aos hu[G]mildes seu sangue asse[C]gura per[G]dão:
+      Seu Es[C]pírito os [G]en[D]che de [G]luz.
 
       {soc: Coro}
-      Estou no lugar onde há bênção e paz,
-      Onde Cristo nos mostra afeição.
-      Descansai! exulta!! confessai-o!
-      - Publicai que nele há salvação.
+      Es[D]tou no lugar onde há [G]bênção e paz,
+      Onde [C]Cristo nos [G]mostra afei[D]ção.
+      Descan[G]sai! exulta!! confes[C]sai-o!
+      - Publi[G]cai que nele [D]há salva[G][C]ção.
       {eoc}
 
-      Que alegria estar onde há bênção e paz!
-      Que riqueza de amor sem igual:
-      O cansado recebe alimento e vigor:
-      Para o triste há consolo real!
+      Que ale[G]gria es[C]tar onde há [G]bênção e paz!
+      Que ri[G]queza de amor sem i[D]gual:
+      O can[G]sado recebe ali[C]mento e vi[G]gor:
+      Para o [C]triste há con[G]so[D]lo [G]real!
 
       {soc: Coro}
-      Estou no lugar onde há bênção e paz,
-      Onde Cristo nos mostra afeição.
-      Descansai! exulta!! confessai-o!
-      - Publicai que nele há salvação.
+      Es[D]tou no lugar onde há [G]bênção e paz,
+      Onde [C]Cristo nos [G]mostra afei[D]ção.
+      Descan[G]sai! exulta!! confes[C]sai-o!
+      - Publi[G]cai que nele [D]há salva[G][C]ção.
       {eoc}
 
-      Que ternura estar onde há bênção e paz,
-      E perdão de inefável valor!
-      Mas somente os fiéis é que podem contar
-      Esta graça do bom Salvador.
+      Que ter[G]nura es[C]tar onde há [G]bênção e paz,
+      E per[G]dão de inefável va[D]lor!
+      Mas so[G]mente os fiéis é que [C]podem con[G]tar
+      Esta [C]graça do [G]bom [D]Salva[G]dor.
 
       {soc: Coro}
-      Estou no lugar onde há bênção e paz,
-      Onde Cristo nos mostra afeição.
-      Descansai! exulta!! confessai-o!
-      - Publicai que nele há salvação.
+      Es[D]tou no lugar onde há [G]bênção e paz,
+      Onde [C]Cristo nos [G]mostra afei[D]ção.
+      Descan[G]sai! exulta!! confes[C]sai-o!
+      - Publi[G]cai que nele [D]há salva[G][C]ção.
       {eoc}
 
-      Há louvor sem igual onde há bênção e paz!
-      E eis que os anjos desejam cantar
-      Com os homens, em coro, a bendita mercê
-      De Jesus, que nos veio salvar!
+      Há lou[G]vor sem i[C]gual onde há [G]bênção e paz!
+      E eis que os [G]anjos desejam can[D]tar
+      Com os [G]homens, em coro, a ben[C]dita mer[G]cê
+      De Je[C]sus, que nos [G][D]veio sal[G]var!
 
       {soc: Coro}
-      Estou no lugar onde há bênção e paz,
-      Onde Cristo nos mostra afeição.
-      Descansai! exulta!! confessai-o!
-      - Publicai que nele há salvação.
+      Es[D]tou no lugar onde há [G]bênção e paz,
+      Onde [C]Cristo nos [G]mostra afei[D]ção.
+      Descan[G]sai! exulta!! confes[C]sai-o!
+      - Publi[G]cai que nele [D]há salva[G][C]ção.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

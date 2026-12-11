@@ -1,43 +1,33 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 360
 titulo: Companheiro
 versoes:
-  - chordpro: |-
-      De teu cuidado terno
-      Me cerca, ó Salvador;
-      Porque se Tu ao longe estás
-      Eu fico sem vigor!
-      Ao pé de Ti desejo,
-      Meu Deus, meu Pai, viver,
-      E Tua forte mão sentir
-      A minha mão suster.
+  - tom: Bb
+    chordpro: |-
+      [Bb]De teu cui[Bb/D]dado [B°]ter - [Cm]no,
+      [Eb/F]Me cerca, ó [F]Salva[E°]dor; [Bb/F]
+      Por[Bb]que se [Bb/D]Tu ao [B°]longe es[Cm]tás, Eu [Eb/F]fico [F7]sem vi[Bb]gor!
+      Ao [Bb]pé de [Am5-/7]Ti [D7]de[Gm]se - jo, Meu [Dm]Deus, meu [A7]Pai, vi[Dm]ver, [F7]
+      E [Bb]tua [Bb7]forte [Eb]mão sentir, [E°]A [Bb/F]minha [F7]mão sus[Bb]ter.
 
-      Tu és o meu amparo,
-      Meu Guia e Protetor;
-      A graça, a paz, reside em Ti,
-      Em Ti reside o amor.
-      No auge da ventura
-      Ou das tribulações,
-      Teu santo nome bendirei,
-      Ó luz dos corações!
+      [Bb]Tu és o [Bb/D]meu am[B°]pa - [Cm]ro,
+      [Eb/F]Meu Guia e [F]Prote[E°]tor; [Bb/F]
+      A [Bb]graça, a [Bb/D]paz re[B°]side em [Cm]Ti, Em [Eb/F]Ti re[F7]side o a[Bb]mor.
+      No [Bb]auge [Am5-/7]da [D7]ven[Gm]tu - ra, Ou [Dm]das tribu[A7]la[Dm]ções, [F7]
+      Teu [Bb]santo [Bb7]nome [Eb]bendirei, [E°]Ó [Bb/F]Luz dos [F7]cora[Bb]ções!
 
-      Sem Ti, Jesus benigno,
-      De que me serve andar
-      Num chão florido, ou sobre mim
-      O belo sol brilhar?
-      Sem Ti é sempre noite,
-      Senhor, é afrontar,
-      Em frágil nau, ou num batel,
-      Encapelado mar.
+      [Bb]Sem Ti, Je[Bb/D]sus be[B°]nig - [Cm]no,
+      [Eb/F]De que me [F]serve an[E°]dar [Bb/F]
+      Num [Bb]chão flo[Bb/D]rido, ou [B°]sobre [Cm]mim, O [Eb/F]belo [F7]sol bri[Bb]lhar?
+      Sem [Bb]Ti é [Am5-/7]sempre [D7]noi - [Gm]te, Se[Dm]nhor, é a[A7]fron[Dm]tar, [F7]
+      Em [Bb]frágil [Bb7]nau, ou [Eb]num batel, [E°]Enca[Bb/F]pelado [F7]mar! [Bb]
 
-      Só Tu da morte as sombras
-      Poder tens de afastar,
-      E as portas da mansão feliz
-      Abrir de par em par.
-      A Ti, naquele dia,
-      No dia sem igual,
-      Com os remidos cantarei
-      O hino triunfal.
+      [Bb]Só Tu da [Bb/D]morte as [B°]som-[Cm]bras,
+      [Eb/F]Poder tens [F]de afas[E°]tar, [Bb/F]
+      E as [Bb]portas [Bb/D]da man[B°]são fe[Cm]liz, A[Eb/F]brir de [F7]par em [Bb]par.
+      A [Bb]Ti, na[Am5-/7]quele [D7]di - [Gm]a, No [Dm]dia sem i[A7]gual, [Dm] [F7]
+      Com [Bb]os re[Bb7]midos [Eb]cantarei, [E°]O [Bb/F]hino [F7]triun[Bb]fal.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

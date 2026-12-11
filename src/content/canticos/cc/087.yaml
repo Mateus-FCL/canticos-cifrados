@@ -1,28 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 87
 titulo: Calvário
 versoes:
-  - chordpro: |-
-      Oh! como foi que meu Jesus
-      assim sofreu na triste cruz?
-      Não só na cruz, mas no jardim
-      agonizou, e foi por mim!
+  - tom: Bb
+    chordpro: |-
+      [Bb]Oh, como foi que meu Je[F7]sus
+      Assim so[Cm]freu [F7] na triste [Bb]cruz?!
+      [F]Não só na [Bb]cruz, [Bb7] mas no jar[Eb]dim [G7] [Cm]
+      [Eb/F]Ago[Bb]nizou, e [F7]foi por [Bb]mim!
 
-      {c: Coro}
-      Ali na cruz, ali na cruz,
-      oh!, sim Jesus por mim sofreu!
-      Ali na cruz, ali na cruz,
-      oh!, sim Jesus por mim morreu!
+      {soc: Coro}
+      A[F7]li na cruz, a[Eb]li na [Bb]cruz,
+      Oh, [Eb]sim Je[G7/D]sus por [Cm7]mim [C7]so - [F4]freu! [F]
+      A[Bb]li na cruz, [Bb7]a - [Eb]li na cruz,
+      [E°]Oh, [Bb]sim, Jesus [F7]por mim mor[Bb]reu!
+      {eoc}
 
-      O grande horror da escuridão
-      apavorou a multidão;
-      rasgado o véu lhes fêz saber
-      que terminou o seu sofrer.
+      O [Bb]grande horror da escuri[F7]dão
+      Apavo[Cm]rou [F7] a multi[Bb]dão;
+      [F]Rasgado o [Bb]véu [Bb7] lhes fez sa[Eb]ber [G7] [Cm]
+      Que [Eb/F]termi[Bb]nou o [F7]seu so[Bb]frer.
 
-      Que dor cruel na cruz sofreu,
-      seu sangue ali Jesus verteu;
-      sim, foi por mim, pra me salvar,
-      para eu, enfim, no céu morar.
+      Que dor cru[Bb]el na cruz so[F7]freu!
+      Seu sangue a[Cm]li [F7] Jesus ver[Bb]teu;
+      [F]Sim, foi por [Bb]mim, pra [Bb7]me sal[Eb]var, [G7] [Cm]
+      Para [Eb/F]eu, en[Bb]fim, no [F7]céu mo[Bb]rar.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

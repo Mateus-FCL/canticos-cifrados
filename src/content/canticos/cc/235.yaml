@@ -1,27 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 235
 titulo: Chamada
 versoes:
-  - chordpro: |-
-      Cristo te chama, chama, chama
-      Das densas trevas, ó pecador!
-      Ele te salva, salva, salva;
-      Vem sem demora a Jesus, Redentor.
+  - tom: C
+    chordpro: |-
+      [C]Cristo te chama, [F]chama, [C]chama
+      Das densas [C/E]trevas, [F]ó peca[G4]dor! [G]
+      [C]Ele te salva, [F]salva, [C]salva;
+      [C]Vem [F]sem de[C/G]mora a Je[G]sus, Reden[C]tor.
 
-      Cristo te salva! Cristo te salva!
-      Já, sem demora, vem, vem, pecador!
-      Chega-te agora, dize a teu Mestre:
-      Tu me salvaste, meu Redentor!
+      {soc: Coro}
+      [C]Cristo te [Am]sal-[G]va! [G/F]Cristo te [C/E]salva!
+      [Am]Já sem de[F]mora, vem, [E7]vem pecador!
+      [G7]Chega-te a[C]gora, [F]dize a teu [C]Mestre:
+      [C/E]Tu me sal[F]vaste, [G7]meu Reden[C]tor!
+      {eoc}
 
-      Inda te espera, espera, espera -
-      Tão compassível é o Salvador!
-      É Cristo mesmo, mesmo, mesmo,
-      Quem te convida com tão grande amor.
+      [C]Inda te espera, es[F]pera, es[C]pera,
+      Tão compas[C/E]sivo [F]é o Salva[G4]dor! [G]
+      [C]É Cristo mesmo, [F]mesmo, [C]mesmo,
+      [C]Quem [F]te con[C/G]vida com tão [G]grande a[C]mor.
 
-      Com amor grande, grande, grande,
-      Já veio ao mundo teu Salvador!
-      Vem tu a Cristo, Cristo, Cristo;
-      Há salvação para o vil pecador!
+      [C]Com amor, grande, [F]grande, [C]grande
+      Já veio ao [C/E]mundo [F]teu Salva[G4]dor! [G]
+      [C]Vem tu a Cristo, [F]Cristo, [C]Cristo;
+      [C]Há [F]salva[C/G]ção para o [G]vil peca[C]dor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,40 +1,42 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 182
 titulo: Jesus no Getsêmane
 versoes:
-  - chordpro: |-
-      Jesus no Getsêmane foi ligado,
-      E pelos ímpios foi arrastado
-      A corte, onde foi muito insultado,
-      E atingido, por meu pecado;
-      E a sentença da turba foi o brado:
-      "Que seja Cristo crucificado."
-      Vituperado e flagelado
-      Jesus sofreu o meu pecado.
-      Vituperado e flagelado
-      Jesus sofreu o meu pecado.
+  - tom: Gm
+    chordpro: |-
+      Jesus no [Gm]Getsêmane foi li[D]gado,
+      E pe[D]los ímpios foi ar[Gm]rastado
+      A cor[Gm]te, onde foi muito insul[D]tado,
+      E atin[D]gido, por meu [Gm]pecado;
+      E a sen[F]tença da turba foi o [Bb]brado:
+      "Que seja [F]Cristo crucifi[Bb]cado."
+      Vitupe[Gm]rado e flage[Bb]lado
+      Jesus so[D]freu o meu pe[Gm]cado.
+      Vitupe[Cm]rado e fla[Gm]gelado
+      Jesus so[D]freu o meu pe[Gm]cado.
 
-      Então, na cruz, foi o Cristo pendurado
-      E duma lança foi traspassado;
-      Ali estava Jesus ensangüentado,
-      Por meus pecados atormentado!
-      “Deus meu, Deus meu, por que tens m’abandonado?"
-      Clamava Cristo crucificado;
-      “Perdoa o povo tão enganado,
-      Que cometeu um tal pecado”.
-      “Perdoa o povo tão enganado,
-      Que cometeu um tal pecado".
+      Então, na [Gm]cruz, foi o Cristo pendu[D]rado
+      E duma [D]lança foi traspas[Gm]sado;
+      Ali [Gm]estava Jesus ensangüen[D]tado,
+      Por meus pe[D]cados atormen[Gm]tado!
+      “Deus meu, Deus [F]meu, por que tens m’abando[Bb]nado?"
+      Clamava [F]Cristo crucifi[Bb]cado;
+      “Perdoa [Gm]o povo tão enga[Bb]nado,
+      Que come[D]teu um tal pe[Gm]cado”.
+      “Perdoa [Cm]o povo tão enga[Gm]nado,
+      Que come[D]teu um tal pe[Gm]cado".
 
-      Depois Jesus Cristo foi da cruz tirado,
-      E ao sepulcro foi carregado;
-      Por santos, Seu corpo foi embalsamado,
-      E entre ricos foi sepultado;
-      Estando Cristo Jesus já enterrado;
-      O Seu sepulcro foi bem guardado;
-      Após três dias, Jesus amado,
-      Da morte foi ressuscitado.
-      Após três dias Jesus amado,
-      Da morte foi ressuscitado.
+      Depois Je[Gm]sus Cristo foi da cruz ti[D]rado,
+      E ao se[D]pulcro foi carre[Gm]gado;
+      Por santos, [Gm]Seu corpo foi embalsa[D]mado,
+      E entre [D]ricos foi sepul[Gm]tado;
+      Estando [F]Cristo Jesus já enter[Bb]rado;
+      O Seu se[F]pulcro foi bem guar[Bb]dado;
+      Após [Gm]três dias, Jesus a[Bb]mado,
+      Da morte [D]foi ressusci[Gm]tado.
+      Após [Cm]três dias Jesus a[Gm]mado,
+      Da morte [D]foi ressusci[Gm]tado.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

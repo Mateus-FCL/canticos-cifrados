@@ -1,31 +1,33 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 267
 titulo: Jesus Minha Força
 versoes:
-  - chordpro: |-
-      Vai chegando mais perto e causando terror,
-      A predita enchente de pecados e dor;
-      Mas eu sei que potente é a mão do Senhor,
-      Por isso, tranquilo, não tenho temor.
+  - tom: G
+    chordpro: |-
+      Vai che[G]gando mais [D]perto e causando ter[G]ror,
+      A pre[G]dita enchente de pecados e [D]dor;
+      Mas eu [G]sei que po[D]tente é a mão do Se[G]nhor,
+      [C]Por isso, tran[G]quilo, não [D]tenho te[G]mor.
 
       {soc: Coro}
-      É Jesus minha força, meu amado Senhor,
-      Se Ele é o guarda, não tenho temor;
-      Eu desejo encher-me do Seu grande amor,
-      Vivendo na graça do meu Salvador.
+      É Je[G]sus mi[D]nha for[G]ça, meu a[C]mado Se[G]nhor,
+      Se E[C]le é o [G]guarda, não [A]tenho te[D]mor;
+      Eu de[G]sejo en[D]cher-[G]me do [C]Seu grande a[G]mor,
+      Vi[C]vendo na [G]graça do [D]meu Salva[G]dor.
       {eoc}
 
-      Mais chegado a Cristo eu desejo ficar;
-      Mais alegre e contente quero sempre andar,
-      Nos Seus passos seguindo para nunca errar,
-      Até que um dia eu vá descansar.
+      Mais chega[G]do a [D]Cristo eu desejo fi[G]car;
+      Mais a[G]legre e contente quero sempre an[D]dar,
+      Nos Seus [G]passos se[D]guindo para nunca er[G]rar,
+      A[C]té que um [G]dia eu [D]vá descan[G]sar.
 
       {soc: Coro}
-      É Jesus minha força, meu amado Senhor,
-      Se Ele é o guarda, não tenho temor;
-      Eu desejo encher-me do Seu grande amor,
-      Vivendo na graça do meu Salvador.
+      É Je[G]sus mi[D]nha for[G]ça, meu a[C]mado Se[G]nhor,
+      Se E[C]le é o [G]guarda, não [A]tenho te[D]mor;
+      Eu de[G]sejo en[D]cher-[G]me do [C]Seu grande a[G]mor,
+      Vi[C]vendo na [G]graça do [D]meu Salva[G]dor.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

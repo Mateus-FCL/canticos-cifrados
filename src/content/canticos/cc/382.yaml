@@ -1,32 +1,37 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 382
 titulo: Vamos à Igreja
 versoes:
-  - chordpro: |-
-      Tenho gozo e alegria celeste
-      Quando vou adorar ao Senhor
-      Com os crentes em Cristo, na igreja,
-      Quando juntos rendemos louvor.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Tenho gozo e a[Eb]le[Bb]gria ce[F4]les-[F]te
+      Quando [F]vou ado[F/A]rar ao Se[Bb]nhor
+      [Bb/D]Com os [Eb]crentes em [E°]Cristo, na i[Bb/F]greja,
+      [Bb]Quando [F7/C]juntos ren[F7]demos lou[Bb]vor.
 
-      Vamos, crentes em Cristo, à igreja,
-      Conversar com o nosso bom Deus;
-      Escutar os seus ricos conselhos,
-      Recolher ricas bênçãos dos céus.
+      {soc: Coro}
+      [F7]Oh! [Bb]vem, vem, vem, vem, [F]sim,
+      [Bb]Vem [Eb]à i[Bb]greja co[Gm]mi-[F]go,
+      [Eb/F]Sim, vamos ser[F]vir ao Se[Bb]nhor!
+      [Bb/D]Pois mai[Eb]or alegria [E°]não te[Bb/F]mos
+      [Bb]Do que [F7/C]ter comu[F7]nhão em a[Bb]mor. [Eb/F]
+      {eoc}
 
-      Com prazer eu aguardo a chegada
-      Desse dia do meu Salvador;
-      Nele, pois, a minha alma, contente,
-      Se derrama em ações de louvor.
+      [Bb]Vamos, cren - [Eb]tes em [Bb]Cristo, à i[F4]gre-[F]ja,
+      Conver[F]sar com o [F/A]nosso bom [Bb]Deus;
+      [Bb/D]Escutar [Eb]os seus [E°]ricos con[Bb/F]selhos,
+      [Bb]Reco[F7/C]lher ricas [F7]bênçãos dos [Bb]céus.
 
-      Ó meu Mestre divino e amado,
-      Eu contigo desejo viver;
-      Tua lei, tua causa e teu povo
-      Quero sempre abraçar, defender.
+      Com pra[Bb]zer eu [Eb]aguar[Bb]do a che[F4]ga-[F]da
+      Desse [F]dia do [F/A]meu Salva[Bb]dor;
+      [Bb/D]Nele, [Eb]pois, a mi[E°]nha alma con[Bb/F]tente
+      [Bb]Se der[F7/C]rama em a[F7]ções de lou[Bb]vor.
 
-      Oh, vem, sim, vem à igreja comigo,
-      Sim, vamos servir ao Senhor,
-      Pois maior alegria não temos
-      Do que ter comunhão em amor.
+      Ó meu [Bb]Mes - [Eb]tre di[Bb]vino e a[F4]ma-[F]do,
+      Eu con[F]tigo de[F/A]sejo vi[Bb]ver;
+      [Bb/D]Tua [Eb]lei, tua [E°]causa e teu [Bb/F]povo
+      [Bb]Quero [F7/C]sempre abra[F7]çar, defen[Bb]der.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

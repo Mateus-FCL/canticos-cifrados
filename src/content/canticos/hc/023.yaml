@@ -1,57 +1,59 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 23
 titulo: Glória a Jesus
 versoes:
-  - chordpro: |-
-      Cantam os santos com fervor,
-      A quem por mim foi imolado,
+  - tom: D
+    chordpro: |-
+      [D]Cantam os santos [E]com fer[A]vor,
+      [D]A quem por [G]mim [A]foi imo[D]lado,
       Na cruz, sofrendo o meu pecado.
 
       {soc: Coro}
-      Glória a Jesus!
-      Glória a Jesus!
-      Glória a Jesus, o Salvador!
+      [D]Glória a Je[G]sus!
+      [E]Glória a Je[A]sus!
+      [D]Glória a Je[G]sus, o [A]Salva[D]dor!
       {eoc}
 
-      Deus é o Justificador
-      De quem crer no Seu Enviado
+      [D]Deus é o Justi[E]fica[A]dor
+      [D]De quem crer [G]no Seu [A]En[D]viado
       Sim, no Seu Filho mui amado.
 
       {soc: Coro}
-      Glória a Jesus!
-      Glória a Jesus!
-      Glória a Jesus, o Salvador!
+      [D]Glória a Je[G]sus!
+      [E]Glória a Je[A]sus!
+      [D]Glória a Je[G]sus, o [A]Salva[D]dor!
       {eoc}
 
-      Do Seu Pai recebeu louvor,
-      E com poder foi exaltado,
-      Por isso é glorificado.
+      [D]Do Seu Pai rece[E]beu lou[A]vor,
+      [D]E com po[G]der foi [A]exal[D]tado,
+      Por isso é glorifica[D]do.
 
       {soc: Coro}
-      Glória a Jesus!
-      Glória a Jesus!
-      Glória a Jesus, o Salvador!
+      [D]Glória a Je[G]sus!
+      [E]Glória a Je[A]sus!
+      [D]Glória a Je[G]sus, o [A]Salva[D]dor!
       {eoc}
 
-      Do "sangue purificador",
-      Eu quero sempre ter lembrança,
+      Do "sangue puri[E]fica[A]dor",
+      [D]Eu quero [G]sempre [A]ter lem[D]brança,
       E nEle ter mais confiança.
 
       {soc: Coro}
-      Glória a Jesus!
-      Glória a Jesus!
-      Glória a Jesus, o Salvador!
+      [D]Glória a Je[G]sus!
+      [E]Glória a Je[A]sus!
+      [D]Glória a Je[G]sus, o [A]Salva[D]dor!
       {eoc}
 
-      Por nós, na cruz, sofreu a dor,
-      Com sangue fomos nós comprados,
+      [D]Por nós, na cruz, so[E]freu a [A]dor,
+      [D]Com sangue [G]fomos [A]nós com[D]prados,
       E do pecado resgatados.
 
       {soc: Coro}
-      Glória a Jesus!
-      Glória a Jesus!
-      Glória a Jesus, o Salvador!
+      [D]Glória a Je[G]sus!
+      [E]Glória a Je[A]sus!
+      [D]Glória a Je[G]sus, o [A]Salva[D]dor!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

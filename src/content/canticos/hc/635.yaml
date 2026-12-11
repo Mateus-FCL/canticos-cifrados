@@ -1,22 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 635
 titulo: Eis o Brasil em Tuas Mãos
 versoes:
-  - chordpro: |-
-      Ó nosso Rei e Redentor,
-      Vem atender-nos a oração;
-      Sê o supremo Protetor,
-      Eis o Brasil em tua mão.
+  - tom: Eb
+    chordpro: |-
+      Ó nos[Eb/G]so Rei [Ab]e [Eb]Re[F]den[Bb]tor,
+      [Eb]Vem aten[Ab]der-[Eb]nos [Bb]a oração;
+      [Eb]Sê o supremo [Ab]Prote[Bb]tor,
+      [Eb]Eis o Brasil em [Bb]tua [Eb]mão.
 
-      Dá compreensão e bênçãos mil
-      Aos que dirigem a nação;
-      Põe neles zelo mais febril
-      Por tua Lei e retidão.
+      [Eb]Dá compreen[Eb/G]são [Ab]e [Eb]bên[F]çãos [Bb]mil
+      [Eb]Aos que di[Ab]ri[Eb]gem [Bb]a nação;
+      [Eb]Põe neles zelo [Ab]mais fe[Bb]bril
+      [Eb]Por tua Lei e [Bb]reti[Eb]dão.
 
-      Pai, quando, enfim, voltar Jesus,
-      Vier para dar-nos galardão,
-      Com os remidos lá na luz,
-      Dá ao Brasil a salvação.
+      [Eb]Pai, quando, en[Eb/G]fim, [Ab]vol[Eb]tar [F]Je[Bb]sus,
+      [Eb]Vier para [Ab]dar-[Eb]nos [Bb]galardão,
+      [Eb]Com os remidos [Ab]lá na [Bb]luz,
+      [Eb]Dá ao Brasil a [Bb]salva[Eb]ção.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

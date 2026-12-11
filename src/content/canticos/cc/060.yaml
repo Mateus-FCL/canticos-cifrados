@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 60
 titulo: Coroai
@@ -6,21 +6,35 @@ pessoas:
   - James Ellor (1819-1899)
   - Esward Perronet (1726-1792)
 versoes:
-  - chordpro: |-
-      Saudai o nome de Jesus! arcanjos vos Prostai!
-      Arcanjos vos Prostai; o Filho do glorioso Deus
+  - tom: G
+    chordpro: |-
+      [G]Saudai o [G/B]no - [C]me [D7]de Je[G]sus!
+      Ar[D]canjos, [D/C]vos pros[G/B]trai! [G7]Ar-[C]can - [Am]jos, [G/D]vos [D7]pros-[G]trai!
+      O [G]Filho [G/B]do glori[D/C]o - [D7]so [G]Deus
+      [G/B]Com [C]gló - [G/D] [D7] - [G]ória [G/B]
+      [C]Glória, [D/C]glória, [Bm]glória
+      Com [Em]gló - [Am/C]ria [G/D]co - [D7]ro - [G]ai!
 
-      {c: Coro}
-      Com glória, glória, glória, glória!
-      Com glória coroai
+      Ó [G]esco[G/B]lhi - [C]da [D7]gera[G]ção,
+      Do [D]bom, [D/C]eterno [G/B]Pai, [G7]Do [C]bom, [Am]e - [G/D]ter - [D7]no [G]Pai,
+      O [G]grande Au[G/B]tor da [D/C]Sal - [D7]va - [G]ção,
+      [G/B]Com [C]gló - [G/D] [D7] - [G]ória [G/B]
+      [C]Glória, [D/C]glória, [Bm]glória
+      Com [Em]gló - [Am/C]ria [G/D]co - [D7]ro - [G]ai!
 
-      Ó escolhida geração, do bom eterno Pai
-      Do bom eterno Pai, o grande autor da Salvação
+      Ó [G]perdo[G/B]a - [C]dos [D7]por Je[G]sus,
+      A[D]legres [D/C]ado-[G/B]rai! [G7]A - [C]le - [Am]gres [G/D]a - [D7]do - [G]rai!
+      O [G]Deus da [G/B]paz, o [D/C]Deus [D7]da [G]luz,
+      [G/B]Com [C]gló - [G/D] [D7] - [G]ória [G/B]
+      [C]Glória, [D/C]glória, [Bm]glória
+      Com [Em]gló - [Am/C]ria [G/D]co - [D7]ro - [G]ai!
 
-      Ó perdoadados por Jesus; alegres adorai!
-      Alegres adorai O Deus de paz o Deus de luz
-
-      Ó raças, tribos e nações; ao Rei dinino honrai
-      Ao Rei divino honrai a quem quebrou os vis grilhões
+      Ó [G]raças, [G/B]tribos [C]e [D7]na[G]ções,
+      O [D]rei [D/C]divino [G/B]honrai; [G7]O [C]rei [Am]di - [G/D]vino [D7]hon-[G]rai
+      A [G]quem que[G/B]brou os [D/C]vis [D7]gri - [G]lhões
+      [G/B]Com [C]gló - [G/D] [D7] - [G]ória [G/B]
+      [C]Glória, [D/C]glória, [Bm]glória
+      Com [Em]gló - [Am/C]ria [G/D]co - [D7]ro - [G]ai!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

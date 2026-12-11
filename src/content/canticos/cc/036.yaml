@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 36
 titulo: O Amor de Jesus
@@ -6,31 +6,34 @@ pessoas:
   - Philip Paul Bliss (1838-1876)
   - Manuel A.Santos (1886-1962)
 versoes:
-  - chordpro: |-
-      Oh! maravilha do amor de Jesus,
-      Desse admirável amor sem igual!
-      Cristo penou e morreu numa cruz,
-      Para salvar-me da morte eternal.
+  - tom: G
+    chordpro: |-
+      [G]Ó maravilha do a[C/D]mor de Je[G]sus,
+      [D]Desse admirável a[C/D]mor sem i[G]gual!
+      [G]Cristo penou e mor[C/D]reu numa [G]cruz,
+      [D]Para salvar-me da [C/D]morte eter[G]nal.
 
-      {c: Coro}
-      Cristo meu Mestre veio por mim,
-      Veio por mim veio por mim
-      Cristo meu Mestre veio por mim,
-      Veio prá me salvar
+      {soc: Coro}
+      [G]Cristo, meu [G/B]Mestre, [C]veio por mim,
+      [D7]Veio por mim, [C/D]veio por [G]mim;
+      [G]Cristo, meu [G/B]Mestre, [C]veio por [C#°]mim,
+      [G/D]Veio pra [D7]me sal[C/G]var. [G]
+      {eoc}
 
-      Oh! duvidar poderei eu jamais,
-      Desse insondável amor de Jesus.
-      Ele me veio trazer Sua paz,
-      Dando-me entrada no reino de luz
+      [G]Oh! duvidar pode[C/D]rei eu ja[G]mais
+      [D]Desse insondável a[C/D]mor de Je[G]sus.
+      [G]Ele me veio tra[C/D]zer sua [G]paz,
+      [D]Dando-me entrada no [C/D]reino de [G]luz.
 
-      Cristo meu Mestre divino, meu Deus,
-      Quis me remir e me dar Seu favor,
-      Ele me abriu o caminho dos céus,
-      E me adotou como filho de amor
+      [G]Cristo, meu Mestre di[C/D]vino, meu [G]Deus,
+      [D]Quis me remir e me [C/D]dar seu fa[G]vor;
+      [G]Ele me abriu o ca[C/D]minho dos [G]céus,
+      [D]E me adotou como [C/D]filho de a[G]mor.
 
-      Vou me entregar a Jesus e fiel,
-      Quero fazer conhecido esse amor
-      Que me salvou de uma morte cruel,
-      Quero viver para meu Salvador.
+      [G]Vou me entregar a Je[C/D]sus, e, fi[G]el,
+      [D]Quero fazer conhe[C/D]cido esse a[G]mor
+      [G]Que me salvou de uma [C/D]morte cru[G]el;
+      [D]Quero viver para [C/D]meu Salva[G]dor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

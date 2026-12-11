@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 496
 titulo: Jesus me Tirou da Lama
 versoes:
-  - chordpro: |-
-      Jazia num lago de fama, de horror,
-      Não tinha esperança em mim, pecador,
-      Mas tenho clamado a Jesus Salvador,
-      Pra fora do lago me tirou o Senhor.
+  - tom: Eb
+    chordpro: |-
+      Ja[Eb]zia num lago de [Bb]fama, de horror,
+      Não [Ab]tinha espe[Eb]rança em [Bb]mim, pecador,
+      Mas [Eb]tenho clamado a Je[Ab]sus Salvador,
+      Pra [Eb]fora do lago me ti[Bb]rou o Se[Eb]nhor.
 
       {soc: Coro}
-      Dum lago horrível Jesus me tirou,
-      Sobre a rocha meus pós firmou!
-      Um novo canto em mim soou,
-      Ao Salvador, Aleluia!
+      [Eb]Dum lago horrível Jesus me tirou,
+      [Cm]Sobre a rocha meus [F]pós fir[Bb]mou!
+      [Eb]Um novo canto em [Ab]mim soou,
+      Ao [Eb]Salvador, Ale[Bb][Eb]luia!
       {eoc}
 
-      Agora desejo a Cristo seguir,
-      Com todo o meu ser eu O quero sentir,
-      Pois Ele salvou-me a fim de O servir,
-      E para Seu gozo, eu também fruir.
+      A[Eb]gora desejo a [Bb]Cristo seguir,
+      Com [Ab]todo o meu [Eb]ser eu O [Bb]quero sentir,
+      [Eb]Pois Ele salvou-me a [Ab]fim de O servir,
+      E [Eb]para Seu gozo, eu tam[Bb]bém [Eb]fruir.
 
       {soc: Coro}
-      Dum lago horrível Jesus me tirou,
-      Sobre a rocha meus pós firmou!
-      Um novo canto em mim soou,
-      Ao Salvador, Aleluia!
+      [Eb]Dum lago horrível Jesus me tirou,
+      [Cm]Sobre a rocha meus [F]pós fir[Bb]mou!
+      [Eb]Um novo canto em [Ab]mim soou,
+      Ao [Eb]Salvador, Ale[Bb][Eb]luia!
       {eoc}
 
-      Somente eu quero servir ao Senhor,
-      Com todo prazer e com muito fervor,
-      Assim vou andar de valor em valor,
-      Na luz gloriosa do Consolador!
+      So[Eb]mente eu quero ser[Bb]vir ao Senhor,
+      Com [Ab]todo pra[Eb]zer e com [Bb]muito fervor,
+      As[Eb]sim vou andar de va[Ab]lor em valor,
+      Na [Eb]luz gloriosa do [Bb]Consola[Eb]dor!
 
       {soc: Coro}
-      Dum lago horrível Jesus me tirou,
-      Sobre a rocha meus pós firmou!
-      Um novo canto em mim soou,
-      Ao Salvador, Aleluia!
+      [Eb]Dum lago horrível Jesus me tirou,
+      [Cm]Sobre a rocha meus [F]pós fir[Bb]mou!
+      [Eb]Um novo canto em [Ab]mim soou,
+      Ao [Eb]Salvador, Ale[Bb][Eb]luia!
       {eoc}
 
-      Pra sempre agora eu proclamarei,
-      "Foi crendo em Cristo que me libertei,
-      E foi no Seu sangue que me lavei,
-      Na rocha eterna mais me firmarei!"
+      Pra [Eb]sempre agora eu [Bb]proclamarei,
+      "Foi [Ab]crendo em [Eb]Cristo que [Bb]me libertei,
+      E [Eb]foi no Seu sangue [Ab]que me lavei,
+      Na [Eb]rocha eterna mais me [Bb]firma[Eb]rei!"
 
       {soc: Coro}
-      Dum lago horrível Jesus me tirou,
-      Sobre a rocha meus pós firmou!
-      Um novo canto em mim soou,
-      Ao Salvador, Aleluia!
+      [Eb]Dum lago horrível Jesus me tirou,
+      [Cm]Sobre a rocha meus [F]pós fir[Bb]mou!
+      [Eb]Um novo canto em [Ab]mim soou,
+      Ao [Eb]Salvador, Ale[Bb][Eb]luia!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

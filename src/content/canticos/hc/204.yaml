@@ -1,49 +1,51 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 204
 titulo: O Peregrino da Terra
 versoes:
-  - chordpro: |-
-      Sou peregrino na terra
-      E longe estou do meu lar,
-      Mlnh'alma anelante espera
-      Que Cristo a venha buscar;
-      Aqui só há descrença,
-      As lutas não têm fim,
-      Mas de Jesus, a presença,
-      Glória será para mim!
+  - tom: Eb
+    chordpro: |-
+      [Eb]Sou peregrino na [Ab]terra
+      [Bb]E longe estou do meu [Eb]lar,
+      [Eb]Mlnh'alma anelante es[Ab]pera
+      [Bb]Que Cristo a venha bus[Eb]car;
+      [Bb]Aqui só há des[Eb]crença,
+      [Bb]As lutas não têm [Eb]fim,
+      [Eb]Mas de Jesus, a pre[Ab]sença,
+      [Bb]Glória será pa[Eb]ra mim!
 
       {soc: Coro}
-      No céu de luz vou descansar,
-      Com meu Jesus hei de morar.
+      [Eb]No céu de [Bb]luz vou descan[Eb]sar,
+      [Eb]Com meu Je[Bb]sus hei de mo[Eb]rar.
       {eoc}
 
-      Em Cristo tendo já crido,
-      Só pela fé viverei,
-      Pois Deus me tem prometido,
-      Que no céu descansarei!
-      Eu tenho permanente
-      O bom Consolador,
-      Guiando-me brandamente
-      À fonte viva de amor.
+      [Eb]Em Cristo tendo já [Ab]crido,
+      [Bb]Só pela fé vive[Eb]rei,
+      [Eb]Pois Deus me tem prome[Ab]tido,
+      [Bb]Que no céu descansa[Eb]rei!
+      [Bb]Eu tenho perma[Eb]nente
+      [Bb]O bom Consola[Eb]dor,
+      [Eb]Guiando-me branda[Ab]mente
+      À fonte viva de a[Eb]mor.
 
       {soc: Coro}
-      No céu de luz vou descansar,
-      Com meu Jesus hei de morar.
+      [Eb]No céu de [Bb]luz vou descan[Eb]sar,
+      [Eb]Com meu Je[Bb]sus hei de mo[Eb]rar.
       {eoc}
 
-      Embora às vezes o crente
-      As dores sofra da cruz,
-      Gozo terá permanente,
-      Quando no céu vir Jesus
+      [Eb]Embora às vezes o [Ab]crente
+      [Bb]As dores sofra da [Eb]cruz,
+      [Eb]Gozo terá perma[Ab]nente,
+      [Bb]Quando no céu vir Je[Eb]sus
       De glória coroado
       No trono divina!,
-      Por anjos sempre louvado,
-      Num coro celestial.
+      [Eb]Por anjos sempre lou[Ab]vado,
+      [Bb]Num coro celes[Eb]tial.
 
       {soc: Coro}
-      No céu de luz vou descansar,
-      Com meu Jesus hei de morar.
+      [Eb]No céu de [Bb]luz vou descan[Eb]sar,
+      [Eb]Com meu Je[Bb]sus hei de mo[Eb]rar.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

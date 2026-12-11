@@ -1,52 +1,54 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 431
 titulo: Cristo Chama o Pecador
 versoes:
-  - chordpro: |-
-      Cristo chama, chama, chama com muito amor,
-      “Hoje vem a Mim, pecador!”
+  - tom: F
+    chordpro: |-
+      [F]Cris[Dm]to chama, [C]chama, [F]cha[C]ma com muito amor,
+      “[C]Hoje vem a [F][C]Mim, pecador!”
       A Cristo dá teu coração,
       Manchado já por mal atroz;
-      Vem, hoje, vem! Bela ocasião!
-      Não queres vir a esta voz?
+      Vem, hoje, [F]vem! Bela ocasião!
+      Não queres [C]vir a esta [F]voz?
 
       {soc: Coro}
-      Aceitarás ao Salvador?
-      É teu Senhor, e benfeitor;
-      Te chama já, vem sem tardar,
-      Aceitarás o Salvador?
-      Aceitarás o Salvador?
+      [C]Aceita[F]rás ao Salvador?
+      [C]É teu Senhor, e benfeitor;
+      [F]Te chama [Bb]já, vem sem tardar,
+      [C]Aceitarás o Salva[F]dor?
+      Aceita[C]rás o Salva[F]dor?
       {eoc}
 
-      Cristo chama, chama, chama com muito amor;
-      “Hoje vem a Mim, pecador!’
-      A t’esperar está Jesus,
-      Pois quer te dar amor sem par;
-      Não tardes mais, vem para luz,
-      Não ouves tu Jesus chamar?
+      [F]Cristo [Dm]chama, [C]chama, [F]cha[C]ma com muito amor;
+      “[C]Hoje vem a [F][C]Mim, pecador!’
+      A t’espe[F]rar está Jesus,
+      Pois quer te [Bb]dar amor sem [C]par;
+      Não tardes [F]mais, vem para luz,
+      Não ouves [C]tu Jesus cha[F]mar?
 
       {soc: Coro}
-      Aceitarás ao Salvador?
-      É teu Senhor, e benfeitor;
-      Te chama já, vem sem tardar,
-      Aceitarás o Salvador?
-      Aceitarás o Salvador?
+      [C]Aceita[F]rás ao Salvador?
+      [C]É teu Senhor, e benfeitor;
+      [F]Te chama [Bb]já, vem sem tardar,
+      [C]Aceitarás o Salva[F]dor?
+      Aceita[C]rás o Salva[F]dor?
       {eoc}
 
-      Cristo chama, chama, chama com muito amor;
-      “Hoje vem a Mim, pecador!”
-      Oh! Amanhã? Não viverás...
-      E por lavar... teu coração?
-      Tempo feliz tu perderás
-      E não terás mais salvação.
+      [F]Cristo [Dm]chama, [C]chama, [F]cha[C]ma com muito amor;
+      “[C]Hoje vem a [F]Mim, [C]pecador!”
+      Oh! Ama[F]nhã? Não viverás...
+      E por la[Bb]var... teu cora[C]ção?
+      Tempo fe[F]liz tu perderás
+      E não te[C]rás mais salva[F]ção.
 
       {soc: Coro}
-      Aceitarás ao Salvador?
-      É teu Senhor, e benfeitor;
-      Te chama já, vem sem tardar,
-      Aceitarás o Salvador?
-      Aceitarás o Salvador?
+      [C]Aceita[F]rás ao Salvador?
+      [C]É teu Senhor, e benfeitor;
+      [F]Te chama [Bb]já, vem sem tardar,
+      [C]Aceitarás o Salva[F]dor?
+      Aceita[C]rás o Salva[F]dor?
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 225
 titulo: Voz de Ternura
@@ -6,26 +6,23 @@ pessoas:
   - John Hart Stockton (1813-1877)
   - William Hunter (1811-1877)
 versoes:
-  - chordpro: |-
-      A terna voz do Salvador,
-      a todos nos convida,
-      Chamando-nos por Seu amor,
-      querendo dar-nos vida.
+  - tom: D
+    chordpro: |-
+      [D]A terna [Em7]voz do [D/F#]Salvador, A [G7M]todos [D]nos con[G/A]vi - [D]da,
+      Cha[D]mando-[Em7]nos por [D/F#]seu amor, Que[G7M]rendo [D]dar-nos [G/A]vi - [D]da.
 
-      {c: Coro}
-      Quer no presente ou no porvir,
-      nunca na terra ou céu de luz;
-      Mais doce nota se há de ouvir
-      que o nome de Jesus.
+      {soc: Coro}
+      [D]Quer no presente ou [G]no por[D]vir,
+      [D]Nunca na terra ou [G]céu de [D]luz,
+      Mais [D]doce [Em7]nota se [D/F#]há de ouvir
+      Que o [G7M]nome [D]de Je[G/A]sus. [D]
+      {eoc}
 
-      O cálix cheio de amargor,
-      Jesus tem esgotado,
-      Afim de dar ao pecador
-      perdão do seu pecado.
+      O [D]cálix [Em7]cheio de [D/F#]amargor, Je[G7M]sus tem [D]esgo[G/A]ta - [D]do
+      A [D]fim de [Em7]dar ao [D/F#]pecador, Per[G7M]dão do seu [G/A]pe[D]ca - do.
 
-      Por esta grande Salvação,
-      dê graças todo crente.
-      É digna de celebração
-      agora e eternamente.
+      Por [D]essa [Em7]grande [D/F#]salvação, Dê [G7M]graças [D]todo [G/A]cren-[D]te.
+      É [D]digna [Em7]de ce[D/F#]lebração, A[G7M]gora e eterna[G/A]men-[D]te.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

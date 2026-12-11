@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 337
 titulo: Nada de Desanimo
@@ -6,27 +6,42 @@ pessoas:
   - Charles H.Gabriel (1856-1932)
   - Civilla D.Martin (1869-1948)
 versoes:
-  - chordpro: |-
-      Queres desanimar-te, já não tens teu fervor?
-      De coração pesado, não crês em teu Senhor?.
-      Pois Cristo é Teu amigo, teu guia e Protetor,
-      De tudo o que careces, te supre Seu favor,
-      De tudo o que careces, te supre Seu favor.
+  - tom: C
+    chordpro: |-
+      [C]Queres de[Am]sani[G7]mar-[C]te? [C/E]
+      [F]Já não tens teu fer[C]vor? [C]De cora[A7]ção pe[Dm]sado,
+      [G7]Não crês em teu Se[C]nhor?
+      Pois [C]Cristo [F]é [C]teu A[G°]mi[G7]go
+      Teu [C]Guia e [C/E]Prote[F]tor;
+      [A7]De [Dm]tudo [G]que [G/F]ca[C/E]reces
+      [C#°]Te [G7/D]supre [G7]seu fa[C]vor,
+      De [C]tudo [C7]que ca[F]reces [Bb7/9]
+      [C/G]Te supre [G7]seu fa[C]vor. [F] [C]
 
-      {c: Coro}
-      Exulta ó crente exulta, ao Salvador bendiz!
-      Por Ele protegido És livre e és feliz!
+      {soc: Coro}
+      [G]Exulta, ó [G/F]crente, e[C/E]xulta! Ao [G/D]Salva[G]dor ben[C]diz!
+      Por [C]ele [C7]prote[F]gido, [Bb7/9] [C/G]És livre e [G7]és fe[C]liz.
+      {eoc}
 
-      Sendo porém tentado, prestes a sucumbir;
-      Turvo o teu horizonte, mui feio o teu porvir.
-      Procura já chegar-te, bem junto ao Salvador,
-      Pois tudo te garante, teu guia e Protetor
-      Pois tudo te garante, teu guia e Protetor.
+      [C]Sendo, po[Am]rém, ten[G7]ta - [C]do, [C/E]
+      [F]Prestes a sucum[C]bir, [C]Turvo o teu [A7]hori[Dm]zonte,
+      [G7]Mui feio o teu por[C]vir,
+      Pro[C]cura [F]já [C]che[G°]gar-[G7]te
+      Bem [C]junto ao [C/E]Salva[F]dor,
+      [A7]Pois [Dm]tudo [G]te [G/F]ga[C/E]rante [C#°]
+      [G7/D]Teu Guia e [G7]Prote[C]tor,
+      Pois [C]tudo [C7]te ga[F]rante [Bb7/9]
+      [C/G]Teu Guia e [G7]Prote[C]tor. [F] [C]
 
-      Nunca se turbe ó crente, teu triste coração;
-      Eis com ternura exclama, Quem te deu a Salvação.
-      "Confia em mim somente, somente em Meu poder
-      E nas mansões eternas, comigo irás viver;
-      E nas mansões eternas, comigo irás viver".
+      “[C]Nunca se [Am]turbe, ó [G7]cren-[C]te, [C/E]
+      [F]Teu triste cora[C]ção!” [C]Eis com ter[A7]nura ex[Dm]clama
+      [G7]Quem te deu salva[C]ção.
+      Con[C]fia em [F]Mim [C]so[G°]men[G7]te,
+      So[C]mente em [C/E]meu po[F]der;
+      [A7] [Dm]E [G]nas man[G/F]sões e[C/E]ternas [C#°]
+      [G7/D]Comigo i[G7]rás vi[C]ver,
+      E [C]nas man[C7]sões e[F]ternas [Bb7/9]
+      [C/G]Comigo [G7]irás vi[C]ver. [F] [C]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

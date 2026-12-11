@@ -1,37 +1,39 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 165
 titulo: A Armadura Cristã
 versoes:
-  - chordpro: |-
-      Ao bom Combate vamos, repletos de amor,
-      Vestidos de justiça, ferventes no Senhor;
-      Co’os lombos bem cingidos de verdadeira luz,
-      Calçados do Evangelho do Salvador Jesus.
+  - tom: F
+    chordpro: |-
+      Ao [F]bom Combate va[C]mos, repletos de a[F]mor,
+      Ves[F]tidos de jus[C]tiça, ferventes no Se[F]nhor;
+      Co’os [C]lombos bem cin[F]gidos de [G]verdadeira [C]luz,
+      Cal[F]çados do Evan[Bb]gelho do [C]Salvador Je[F]sus.
 
       {soc: Coro}
-      De Deus, a armadura - de Cristo, o valor,
-      irmão meu, segura - p’ra seres vencedor.
+      [F]De Deus, a arma[C]dura - de Cristo, o [F]valor,
+      [Bb]irmão meu, se[F]gura - p’ra [C]seres vence[F]dor.
       {eoc}
 
-      Da fé, o escudo, que pode vos salvar
-      Dos dardos inflamados, que vem vos atirar
-      O grande inimigo, o astuto tentador
-      Que sempre vos procura tragar, Com seu furor.
+      Da [F]fé, o es[C]cudo, que pode vos sal[F]var
+      Dos [F]dardos infla[C]mados, que vem vos ati[F]rar
+      O [C]grande inimi[F]go, o as[G]tuto tenta[C]dor
+      Que [F]sempre vos procu[Bb]ra tra[C]gar, Com seu fu[F]ror.
 
       {soc: Coro}
-      De Deus, a armadura - de Cristo, o valor,
-      irmão meu, segura - p’ra seres vencedor.
+      [F]De Deus, a arma[C]dura - de Cristo, o [F]valor,
+      [Bb]irmão meu, se[F]gura - p’ra [C]seres vence[F]dor.
       {eoc}
 
-      Entrai no bom combate, em nome do Senhor
-      Com zelo, com coragem, unidos em amor;
-      O inimigo, breve, assim, se vencerá,
-      E sob os pés nossos .Jesus nô-lo porá.
+      En[F]trai no bom com[C]bate, em nome do Se[F]nhor
+      Com ze[F]lo, com co[C]ragem, unidos em a[F]mor;
+      [C]O inimigo, [F]breve, as[G]sim, se vence[C]rá,
+      E [F]sob os pés [Bb]nossos .Je[C]sus nô-lo po[F]rá.
 
       {soc: Coro}
-      De Deus, a armadura - de Cristo, o valor,
-      irmão meu, segura - p’ra seres vencedor.
+      [F]De Deus, a arma[C]dura - de Cristo, o [F]valor,
+      [Bb]irmão meu, se[F]gura - p’ra [C]seres vence[F]dor.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 21
 titulo: Do Mundo Deus Se Condoeu
@@ -6,25 +6,27 @@ pessoas:
   - John Hatton ( ? -1793)
   - Salomão Luiz Ginsburg (1867-1927)
 versoes:
-  - chordpro: |-
-      Do mundo Deus se condoeu;
-      De tal maneira que lhe deu,
-      Por Salvador o Filho Seu,
-      Louvor ao Pai e ao Filho dai!
+  - tom: E
+    chordpro: |-
+      [E]Do mundo [E/G#]Deus se [A]con[F#7]do[B7]eu
+      [E/G#]De tal [A]ma[E/G#]nei[F#m]ra [E]que [B7/4]lhe [B7]deu
+      [E]Por [B7]sal[E]vador [A]o [F#m]fi[B7/4]lho [B7]seu.
+      [B7]Lou[B/A]vor [E/G#]ao [A]Pai e ao [E/B]Fi[B7]lho [E]dai!
 
-      Jesus sofreu sim, como réu;
-      A fim de nos levar ao céu,
-      Foi quem rasgou da morte o véu,
-      Louvor ao Pai e ao Filho dai!
+      [E]Jesus so[E/G#]freu, sim, [A]co[F#7]mo [B7]réu,
+      [E/G#]A fim de [A]nos [E/G#]le - [F#m] - [E]var [B7/4]ao [B7]céu
+      [E]Foi [B7]quem ras[E]gou da [A]mor[F#m]te [B7/4]o [B7]véu.
+      [B7]Lou[B/A]vor [E/G#]ao [A]Pai e ao [E/B]Fi[B7]lho [E]dai!
 
-      E Cristo por morrer na cruz;
-      Outorga vida, gôzo e luz,
-      Sim tudo temos em Jesus,
-      Louvor ao Pai e ao Filho dai!
+      [E]E Cristo, [E/G#]por mor[A]rer [F#7]na [B7]cruz,
+      [E/G#]Outorga [A]vi[E/G#]da, [F#m]go[E]zo [B7/4]e [B7]luz;
+      [E]Sim, [B7]tudo [E]temos [A]em [F#m]Je - [B7/4] - [B7]sus.
+      [B7]Lou[B/A]vor [E/G#]ao [A]Pai e ao [E/B]Fi[B7]lho [E]dai!
 
-      Morreu Jesus e nos remiu;
-      Foi sepultado e ressurgiu,
-      E para Deus depois subiu,
-      Louvor ao Pai e ao Filho dai!
+      [E]Morreu Je[E/G#]sus e [A]nos [F#7]re[B7]miu,
+      [E/G#]Foi sepul[A]ta[E/G#]do [F#m]e [E]res[B7/4]sur[B7]giu,
+      [E]E [B7]para [E]Deus de[A]pois [F#m]su - [B7/4] - [B7]biu.
+      [B7]Lou[B/A]vor [E/G#]ao [A]Pai e ao [E/B]Fi[B7]lho [E]dai!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

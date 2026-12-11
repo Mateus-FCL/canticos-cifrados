@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 264
 titulo: Ó Pai Celeste
 versoes:
-  - chordpro: |-
-      Ó Pai celeste no nome santo
-      Do Teu amado Filho Jesus,
-      Grato Te sela o nosso canto,
-      Que reverente Tua grei produz;
-      Ó Deus, preside Teu povo unido,
-      Com Tua graça e com Teu poder,
-      No Santo Espírito já recebido,
-      Nós desejamos aqui viver.
+  - tom: Ab
+    chordpro: |-
+      Ó Pai celeste [Eb]no nome [Ab]santo
+      [Ab]Do Teu ama[Fm]do [Bb]Filho Je[Eb]sus,
+      [Ab]Grato Te sela o nosso can[Db]to,
+      [Eb]Que reve[Bb]rente Tua [Eb]grei pro[Ab]duz;
+      Ó Deus, preside Teu povo u[Ab]nido,
+      [Fm]Com Tua [Db]gra[Ab]ça e [Bb]com Teu po[Eb]der,
+      [Ab]No Santo Espírito [Db]já recebido,
+      [Bb]Nós dese[Eb]jamos aqui vi[Ab]ver.
 
-      Rocha divina, nossa firmeza,
-      Dá-nos a graça, dá-nos poder;
-      És dos Teus servos a fortaleza,
-      Onde, abrigados, não têm pavor;
-      Chuvas de bênçãos sempre derrama
-      Em abundância dos altos céus;
-      A nossa alma, qual cervo brama
-      Em grande seca por Ti, bom Deus!
+      [Ab]Rocha divina, [Eb]nossa fir[Ab]meza,
+      [Ab]Dá-nos a gra[Fm][Bb]ça, dá-nos po[Eb]der;
+      És dos Teus servos a fortale[Db]za,
+      [Eb]Onde, abri[Bb]gados, não [Eb]têm pa[Ab]vor;
+      [Eb]Chuvas de bênçãos sempre [Ab]derrama
+      [Fm]Em abun[Db]dân[Ab]cia [Bb]dos altos [Eb]céus;
+      [Ab]A nossa alma, [Db]qual cervo brama
+      [Bb]Em grande [Eb]seca por Ti, bom [Ab]Deus!
 
-      Rebanho santo, por Deus selado,
-      Duma só mente, dum coração,
-      E que assim seja realizado,
-      Ver, esperamos, com prontidão;
-      Ó nos defende com o Teu braço,
-      Do inimigo, do tentador;
-      Sempre dirige os nossos passos,
-      As vivas fontes que dão vigor!
+      [Ab]Rebanho santo, [Eb]por Deus se[Ab]lado,
+      [Ab]Duma só men[Fm]te, [Bb]dum cora[Eb]ção,
+      [Ab]E que assim seja realiza[Db]do,
+      [Eb]Ver, espe[Bb]ramos, com [Eb]pronti[Ab]dão;
+      Ó nos defende com o Teu [Ab]braço,
+      [Fm]Do ini[Db]mi[Ab]go, [Bb]do tenta[Eb]dor;
+      [Ab]Sempre dirige [Db]os nossos passos,
+      As vivas [Eb]fontes que dão vi[Ab]gor!
 
-      Manda, Senhor, a Tua mensagem
-      Pela divina e sacra unção,
-      Qual o maná, que trouxe, em viagem,
-      Para Teu povo, a consolação;
-      Tua Palavra, água da vida,
-      Do nosso cálice, faz transbordar,
-      Cheia de graça, bem dirigida,
-      Para os sedentos poder saciar.
+      [Ab]Manda, Se[Eb]nhor, a Tua men[Ab]sagem
+      [Ab]Pela divi[Fm]na e [Bb]sacra un[Eb]ção,
+      [Ab]Qual o maná, que trouxe, em via[Db]gem,
+      [Eb]Para [Bb]Teu povo, a [Eb]consola[Ab]ção;
+      [Eb]Tua Palavra, água da [Ab]vida,
+      [Fm]Do nosso [Db]cáli[Ab]ce, [Bb]faz transbor[Eb]dar,
+      [Ab]Cheia de graça, [Db]bem dirigida,
+      [Bb]Para os se[Eb]dentos poder sa[Ab]ciar.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

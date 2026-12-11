@@ -1,29 +1,33 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 104
 titulo: O Bom Porvir
 versoes:
-  - chordpro: |-
-      O dia alegre chega, radiante em santa luz,
-      quando afinal, vencido o mal, vier reinar Jesus.
-      O Salvador domínio terá de mar a mar,
-      e sob a sua proteção os seus vem congregar.
+  - tom: G
+    chordpro: |-
+      [G]O dia alegre chega, Radi[G/B]ante em [C]santa [G]luz,
+      Quando, [D]afinal, ven[Em]cido o mal, Vi[D]er rei[C/E]nar Je[D/F#]sus.
+      O [G]Salvador domínio, Te[G/B]rá de [C]mar a [G]mar,
+      E [G/B]sob a Sua pro[C]teção, Os [G/D]seus vem [D]congre[G]gar.
 
-      Breve o dia vem, breve o dia vem;
-      o dia alegre chega, bem perto a aurora está;
-      breve o dia vem, breve o dia vem,
-      em que essa paz que Cristo traz,
-      seu povo gozará.
+      {soc: Coro}
+      [C/D]Breve o dia [G]vem; [G/B] [C]breve o dia [G]vem.
+      O [G]dia a[D/F#]legre [Em]che - [Em/D]ga,
+      Bem [Em/C#]perto a aurora es[C/D]tá; [D]
+      [C/D]Breve o dia [G]vem; [G/B] [C]breve o dia [G]vem
+      Em que [G]essa paz, que [G/F]Cristo [C/E]traz,
+      Seu [G/D]povo [D7]goza[G]rá.
+      {eoc}
 
-      Jamais a voz do engano no mundo se ouvirá;
-      jamais o horror do tentador o povo afligirá;
-      mas todos a verdade somente falarão,
-      e ao grande Deus, os santos seus,
-      com gozo adorarão.
+      Ja[G]mais a voz do engano, No [G/B]mundo se [C]ouvi[G]rá;
+      Ja[D]mais o horror do [Em]tentador, O [D]povo [C/E]afligi[D/F#]rá;
+      Mas [G]todos a verdade, So[G/B]mente [C]fala[G]rão,
+      E ao [G/B]grande Deus os [C]santos seus, Com [G/D]gozo a[D]dora[G]ção.
 
-      Por esse dia alegre suspira a criação
-      em dor, aqui, oculta em si, sob dura escravidão;
-      mas, das tristezas, dores, então se livrará,
-      ao refulgir, no bom porvir, a luz que bênção dá.
+      Por [G]esse dia alegre, Sus[G/B]pira a [C]cria[G]ção,
+      Em [D]dor, aqui, o[Em]culta em si, Sob [D]dura escra[C/E]vi[D/F#]dão;
+      Mas [G]das tristezas, dores, En[G/B]tão se [C]livra[G]rá,
+      Ao [G/B]refulgir, no [C]bom porvir, A [G/D]luz que [D]bênção [G]dá.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

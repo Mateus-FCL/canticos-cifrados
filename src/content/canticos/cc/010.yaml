@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 10
 titulo: Auxílio Divino
@@ -6,15 +6,17 @@ pessoas:
   - Louis M.Gottschalk (1829-1869)
   - Andrew Reed (1787-1862)
 versoes:
-  - chordpro: |-
-      Santo Deus vem inflamar;
-      Nossos débeis corações,
-      Vem as nuvens dissipar,
-      Livra-nos de imperfeições!
+  - tom: Bb
+    chordpro: |-
+      [Bb]San[Bb°]to [Bb]Deus, [F7/13]vem [F#°]in[Gm7]fla[Bb/F]mar
+      [C7/E]Nos[Ebm]sos [Bb]débeis [C7]co[Eb/F]ra[F7]ções;
+      [Bb]Vem [Bb°]as [Bb]trevas [F7/13]dis[F#°]si[Gm7]par,
+      [E°]Livra-[Bb/F]nos de im[F7/13]per[F7]fei[Bb]ções.
 
-      Sim ó Deus vem dirigir;
-      Este culto a celebrar,
-      Vem ó vem nos revestir,
-      De fervor prá Te louvar!
+      [Bb]Sim, [Bb°]ó [Bb]Deus [F7/13]vem [F#°]di[Gm7]ri[Bb/F]gir
+      [C7/E]Es[Ebm]te [Bb]culto a [C7]ce[Eb/F]le[F7]brar;
+      [Bb]Vem, [Bb°]ó [Bb]vem-nos [F7/13]re[F#°]ves[Gm7]tir
+      [E°]De [Bb/F]fervor pra [F7/13]Te [F7]lou[Bb]var.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

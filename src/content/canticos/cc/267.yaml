@@ -1,12 +1,14 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 267
 titulo: Salvação pela Fé
 versoes:
-  - chordpro: |-
-      Qualquer que crer, Jesus o diz,
-      Certo, tem a salvação,
-      Eu creio em ti, ó meu Senhor,
-      E, crendo, tenho a salvação!
+  - tom: A
+    chordpro: |-
+      [A]Qualquer que [C#m]crer, [F#m]Je[Bm]sus o [Bm/A]diz,
+      [E/G#]Certo, [E]tem a salva[A]ção. [E7]
+      Eu [A]creio em [E]ti, ó meu Se[A]nhor, [E7/B] [A/C#]
+      E [E4]crendo [E]tenho a salva[A]ção! [D] [A]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 533
 titulo: Honras Sejam ao Cordeiro
 versoes:
-  - chordpro: |-
-      Cristo, nosso Salvador,
-      Adoramos-te, Senhor!
-      Gratos, damos-te louvor,
-      Honras sejam ao Cordeiro!
+  - tom: C
+    chordpro: |-
+      [C]Cristo, nosso [Am]Salva[E]dor,
+      [F]Ado[C]ramos-[D]te, Se[G]nhor!
+      [C]Gratos, damos-te louvor,
+      Honras [C]se[G]jam ao Cordeiro!
 
-      Ele foi que padeceu,
-      Que por nós na cruz morreu!
-      E que assim por nós se deu,
-      Honras sejam ao Cordeiro!
+      [C]Ele foi que [Am]pade[E]ceu,
+      [F]Que por [C]nós na [D]cruz mor[G]reu!
+      [C]E que assim por nós se deu,
+      Honras [C]se[G]jam ao Cor[F/G]dei[C]ro!
 
-      Sofredor que ali penou,
-      Vencedor que triunfou!
-      Salvador que nos amou,
-      Honras sejam ao Cordeiro!
+      [C]Sofredor que a[Am]li pe[E]nou,
+      [F]Vence[C]dor que [D]triun[G]fou!
+      [C]Salvador que nos amou,
+      Honras [C]se[G]jam ao Cor[G]dei[C]ro!
 
-      Digno és Tu, Senhor, que a ti
-      Demos nosso culto aqui!
-      Como os teus, nos céus, ali
-      Honras sejam ao Cordeiro!
+      [C]Digno és Tu, Se[Am]nhor, que a [E]ti
+      [F]Demos [C]nosso [D]culto a[G]qui!
+      [C]Como os teus, nos céus, ali
+      Honras [C]se[G]jam ao Cordeiro!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

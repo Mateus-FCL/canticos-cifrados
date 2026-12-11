@@ -1,42 +1,44 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 53
 titulo: A Esperança da Igreja
 versoes:
-  - chordpro: |-
-      Até que volte o Salvador,
-      Cercando a mesa do Senhor,
-      A Ceia vimos celebrar,
-      De Cristo, a morte anunciar,
-      E com humilde devoção,
-      Render a Deus adoração.
+  - tom: Eb
+    chordpro: |-
+      A[Eb]té que volte o [Ab]Salva[Eb]dor,
+      Cer[Eb]cando a [Bb]mesa [Eb]do Se[Bb]nhor,
+      A [Eb]Ceia vimos [Ab]cele[Eb]brar,
+      De [Eb]Cristo, a [Ab]morte a[Bb]nun[Eb]ciar,
+      E [Bb]com hu[Eb]milde devoção,
+      Ren[Ab]der a [Eb]Deus a[Fm]do[Bb]ra[Eb]ção.
 
-      Até que volte o Salvador,
-      Aqui mostremos Seu amor;
-      Com viva fá e gratidão,
-      Participemos deste pão,
-      Obedientes a Jesus,
-      Lembrando assim a Sua cruz!
+      A[Eb]té que volte o [Ab]Salva[Eb]dor,
+      A[Eb]qui mos[Bb]tremos [Eb]Seu a[Bb]mor;
+      Com [Eb]viva fá e [Ab]grati[Eb]dão,
+      Par[Eb]tici[Ab]pemos [Bb]deste [Eb]pão,
+      O[Bb]be[Eb]dientes a Jesus,
+      Lem[Ab]brando as[Eb]sim a [Fm][Bb]Sua [Eb]cruz!
 
-      Até que volte o Salvador,
-      Bebendo o cálice do Senhor,
-      Seu nome queremos bendizer,
-      E mais e mais engrandecer,
-      O sangue que Ele derramou,
-      O sangue que nos resgatou!
+      A[Eb]té que volte o [Ab]Salva[Eb]dor,
+      Be[Eb]bendo o [Bb]cálice [Eb]do Se[Bb]nhor,
+      Seu [Eb]nome que[Ab]remos [Eb]bendizer,
+      E [Eb]mais e [Ab]mais en[Bb]grande[Eb]cer,
+      O [Bb]sangue [Eb]que Ele derramou,
+      O [Ab]sangue [Eb]que nos [Fm]res[Bb]ga[Eb]tou!
 
-      Se duras são as provações,
-      Se fortes as perseguições,
-      Se as lutas fazem-se sentir,
-      E custa-nos as resistir,
-      Não nos deixemos perturbar:
-      São só até Jesus voltar!
+      Se [Eb]duras são as [Ab]prova[Eb]ções,
+      Se [Eb]fortes [Bb]as per[Eb]segui[Bb]ções,
+      Se as [Eb]lutas fazem-[Ab]se sen[Eb]tir,
+      E [Eb]custa-[Ab]nos as [Bb]resis[Eb]tir,
+      Não [Bb]nos dei[Eb]xemos perturbar:
+      São [Ab]só a[Eb]té Je[Fm]sus [Bb]vol[Eb]tar!
 
-      Bem prontos para O receber,
-      Devemos sempre aqui viver;
-      O tempo foge, o dia vem,
-      A glória esperamos além,
-      Pois trabalhemos, com fervor,
-      Até que volte o Salvador.
+      [Eb]Bem prontos [Ab]para O [Eb]receber,
+      De[Eb]vemos [Bb]sempre a[Eb]qui vi[Bb]ver;
+      O [Eb]tempo foge, o [Ab]dia [Eb]vem,
+      A [Eb]glória [Ab]espera[Bb]mos a[Eb]lém,
+      Pois [Bb]traba[Eb]lhemos, com fervor,
+      A[Ab]té que [Eb]volte o [Fm]Sal[Bb]va[Eb]dor.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

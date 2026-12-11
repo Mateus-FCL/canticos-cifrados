@@ -1,31 +1,33 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 226
 titulo: Cristo, Teu Santo Amor
 versoes:
-  - chordpro: |-
-      Cristo, Teu Santo amor deste para mim
-      Nada pra Ti, Senhor, negarei aqui;
-      Me prostro em gratidão,
-      Cumpro com prontidão,
-      Me guia Tua mão, oh! me rendo a Ti.
+  - tom: G
+    chordpro: |-
+      [G]Cristo, Teu [C]Santo amor [D]deste para [G]mim
+      [G]Nada pra [C]Ti, Senhor, [D]negarei a[G]qui;
+      [D]Me prostro em gratidão,
+      [G]Cumpro com prontidão,
+      [G]Me guia [C]Tua mão, [D]oh! me rendo a [G]Ti.
 
-      Perante o trono estou, pede Tu, por mim,
-      Ao nosso Pai eu vou, só Jesus, por Ti;
-      A cruz hei de levar,
-      Teu nome proclamar,
-      Um hino a Deus cantar, sim, Jesus, por Ti.
+      [G]Perante o [C]trono estou, [D]pede Tu, por [G]mim,
+      [G]Ao nosso [C]Pai eu vou, [D]só Jesus, por [G]Ti;
+      [D]A cruz hei de levar,
+      [G]Teu nome proclamar,
+      [G]Um hino a [C]Deus cantar, [D]sim, Jesus, por [G]Ti.
 
-      Um coração de amor, quero, ó meu Jesus,
-      Ao Teu igual, Senhor, espalhando a luz;
-      A Ti eu vou servir,
-      O tempo redimir,
-      As almas conduzir, quero eu a Ti.
+      [G]Um cora[C]ção de amor, [D]quero, ó meu Je[G]sus,
+      [G]Ao Teu i[C]gual, Senhor, [D]espalhando a [G]luz;
+      [D]A Ti eu vou servir,
+      [G]O tempo redimir,
+      [G]As almas [C]conduzir, [D]quero eu a [G]Ti.
 
-      Tudo que tenho ou sou, é por Teu favor;
-      Alegre sempre vou, junto ali, Senhor;
-      Teu rosto, sim, verei,
-      Contigo eu estarei,
-      E sempre viverei, ia no céu por Ti!
+      [G]Tudo que [C]tenho ou [D]sou, é por Teu fa[G]vor;
+      [G]Alegre [C]sempre vou, [D]junto ali, Se[G]nhor;
+      [D]Teu rosto, sim, verei,
+      [G]Contigo eu estarei,
+      [G]E sempre [C]viverei, [D]ia no céu por [G]Ti!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

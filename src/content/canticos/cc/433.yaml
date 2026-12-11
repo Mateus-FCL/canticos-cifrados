@@ -1,5 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
-# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 433
 titulo: A Colheita Além
@@ -7,30 +6,35 @@ pessoas:
   - Philip Paul Bliss (1838-1876)
   - Emily S. Oakey (1829-1883)
 versoes:
-  - chordpro: |-
-      Cai a semente no bom frescor, é semeada sim no calor;
-      É semeada na viração, é semeada na escuridão.
-      Oh! qual há de ser além, a ceifa do mal ou bem?
-      Sempre lançada com força ou langor,
-      Com ousadia com medo e tremor;
-      Já ou nos dias do certo porvir messe bendita e gloriosa tem de vir!
-      Sobre os rochedos irá murchar, ou nas estradas se esperdiçar;
-      Entre os espinhos vai se perder, ou nas campinas há de crescer.
-      Oh! qual há de ser além, a ceifa do mal ou bem?
-      Sempre lançada com força ou langor,
-      Com ousadia com medo e tremor;
-      Já ou nos dias do certo porvir messe bendita e gloriosa tem de vir!
-      Há sementeira pois de amargor, há de remorso e de negro horror;
-      Há de vergonha e de confusão há de miséria e de perdição.
-      Oh! qual há de ser além, a ceifa do mal ou bem?
-      Sempre lançada com força ou langor,
-      Com ousadia com medo e tremor;
-      Já ou nos dias do certo porvir messe bendita e gloriosa tem de vir!
-      Vale-me Tu grande Semeador, faz prosperar todo o meu labor;
-      Quero servir-Te meu Rei Jesus, quero contigo ceifar em luz.
-      Oh! qual há de ser além, a ceifa do mal ou bem?
-      Sempre lançada com força ou langor,
-      Com ousadia com medo e tremor;
-      Já ou nos dias do certo porvir messe bendita e gloriosa tem de vir!
+  - tom: C
+    chordpro: |-
+      [C]Cai a semente no [Am]bom fres[G]cor,
+      [Dm7]É semeada, sim, [G]no ca[C]lor,
+      [C]É semea[Am]da na [G]viração,
+      [G]É semeada na es[D7]curi[G]dão.
+
+      {soc: Coro}
+      [G7]Oh! [C]qual há de [C/E]ser, a[F6]lém, A [C]ceifa do [G6]mal [G7]ou [C]bem?
+      [C]Sempre lan[C/E]çada com [F]força ou lan[C]gor,
+      [G7]Com ousadia, com [F]medo e tre[C]mor!
+      [C]Já, ou nos [C7]dias do [F]certo por[C]vir, [C/E]
+      [F]Messe ben[Dm]di[G7]ta e glori[C]osa [G6]tem [G7]de [C]vir!
+      {eoc}
+
+      [C]Sobre os rochedos i[Am]rá mur[G]char,
+      [Dm7]Ou nas estradas se [G]esper[C]diçar;
+      [C]Entre os espinhos [Am]vai se per[G]der,
+      [G]Ou nas campinas [D7]há de cres[G]cer.
+
+      [C]Há sementeira, pois, [Am]de amar[G]gor,
+      [Dm7]Há de remorso e de [G]negro hor[C]ror,
+      [C]Há de vergonha e de [Am]confu[G]são,
+      [G]Há de miséria e [D7]de perdi[G]ção.
+
+      [C]Vale-me Tu, grande Se[Am]mea[G]dor!
+      [Dm7]Faz prosperar todo o [G]meu la[C]bor;
+      [C]Quero servir-te, meu [Am]Rei, Je[G]sus,
+      [G]Quero contigo cei[D7]far em [G]luz.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

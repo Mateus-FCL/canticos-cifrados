@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 239
 titulo: A Luz do Céu
@@ -6,29 +6,28 @@ pessoas:
   - Charles Hutchison Gabriel (1856-1932)
   - Ada Blenkhorn
 versoes:
-  - chordpro: |-
-      Tu anseias hoje mesmo a salvação?
-      Tens desejo de banir a escuridão?
-      Abre então de par em par teu coração,
-      Deixa a Luz do Céu entrar!
+  - tom: G
+    chordpro: |-
+      [G]Tu anseias [G/B]hoje mesmo a [D/C]salva[D7]ção?
+      [D]Tens desejo [Am7]de ba[D7]nir a es[Am/G]cu-ri[G]dão?
+      [G]Abre então de [G5+]par em par teu [C]co - [E7/B]ra - [Am]ção! [Cm/Eb]
+      [G/D]Deixa a luz do [D7]céu en[G]trar! [C/E] [D/F#]
 
-      Deixa a Luz do Céu entrar, Deixa a Luz do Céu entrar!
-      Abre bem a porta do teu coração, Deixa a Luz do Céu entrar!
+      {soc: Coro}
+      [G]Deixa a luz do [G/B]céu [C]en-[D7]trar! [Am7]Deixa a luz do [D7]céu en[G]trar!
+      [G]Abre bem a [G/B]porta do teu [C]co - [E7/B]ra - [Am]ção! [Cm/Eb]
+      [G/D]Deixa a luz do [D7]céu en[G]trar! [C/E] [D/F#]
+      {eoc}
 
-      Cristo a Luz do céu em ti quer habitar,
-      Para as trevas do pecado dissipar!
-      Teu caminho e coração iluminar,
-      Deixa a Luz do Céu entrar!
+      [G]Cristo, a luz do [G/B]céu, em ti quer [D/C]ha-bi[D7]tar
+      [D]Para as trevas [Am7]do pe[D7]cado [Am/G]dissi[G]par,
+      [G]Teu caminho e [G5+]coração i[C]lu - [E7/B]mi - [Am]nar! [Cm/Eb]
+      [G/D]Deixa a luz do [D7]céu en[G]trar! [C/E] [D/F#]
 
-      Deixa a Luz do Céu entrar, Deixa a Luz do Céu entrar!
-      Abre bem a porta do teu coração, Deixa a Luz do Céu entrar!
-
-      Que alegria andar ao brilho desta Luz,
-      Vida Eterna e paz no coração produz.
-      Oh aceita agora o Salvador Jesus,
-      Deixa a Luz do Céu entrar!
-
-      Deixa a Luz do Céu entrar, Deixa a Luz do Céu entrar!
-      Abre bem a porta do teu coração, Deixa a Luz do Céu entrar!
+      [G]Que alegria, an[G/B]dar ao brilho [D/C]dessa [D7]luz!
+      [D]Vida eterna e [Am7]paz no [D7]coração [Am/G]pro[G]duz!
+      [G]Oh! aceita a[G5+]gora o Salva[C]dor [E7/B]Je - [Am]sus! [Cm/Eb]
+      [G/D]Deixa a luz do [D7]céu en[G]trar! [C/E] [D/F#]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

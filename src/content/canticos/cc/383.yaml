@@ -1,32 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 383
 titulo: Satisfação
 versoes:
-  - chordpro: |-
-      Senhor Jesus, eu te amo mais
-      Que o mundo e seu prazer;
-      Pois deste-me perfeita paz,
-      Que nunca irei perder.
+  - tom: C
+    chordpro: |-
+      [C]Senhor Jesus, eu Te [F]amo [C]mais
+      Que o [Am]mundo e [G]seu [D7]pra-[G]zer;
+      Pois [C]deste-me per[F]feita [C]paz
+      Que [G7]nunca irei per[C]der.
 
-      Senhor, de mim mais perto estás
-      Que amigos meus aqui!
-      Oh, quanto à alma satisfaz
-      O só pensar em ti!
+      {soc: Coro}
+      Me[C]tade [F]nunca se con[C]tou [G] [C]
+      Do a[G7]mor de Deus Jeo[C]vá!
+      Me[C]tade [F]nunca se con[C]tou [G] [C]
+      Da [G7]paz que aos salvos [C]dá! [F] [C]
+      {eoc}
 
-      E de prazer meu coração
-      Eu sinto transbordar;
-      Sem ti comigo, os dias são
-      Quais noites sem luar.
+      Se[C]nhor, de mim mais [F]perto es[C]tás
+      Que a[Am]migos [G]meus [D7]a - [G]qui!
+      Oh! [C]quanto a alma [F]satis[C]faz
+      O [G7]só pensar em [C]Ti!
 
-      Ó meu precioso Salvador,
-      Que gozo é caminhar
-      Aqui contigo, e sem temor
-      Teu rosto contemplar!
+      E [C]de prazer meu [F]cora[C]ção
+      Eu [Am]sinto [G]trans-[D7]bor-[G]dar;
+      Sem [C]ti comigo, os [F]dias [C]são
+      Quais [G7]noites sem lu[C]ar.
 
-      Metade nunca se contou
-      Do amor de Deus Jeová!
-      Metade nunca se contou
-      Da paz que aos salvos dá!
+      Ó [C]meu precioso [F]Salva[C]dor,
+      Que [Am]gozo é [G]ca-[D7]mi-[G]nhar
+      A[C]qui contigo, e [F]sem te[C]mor
+      Teu [G7]rosto contem[C]plar.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

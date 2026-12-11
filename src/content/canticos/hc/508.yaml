@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 508
 titulo: Sua Palavra Revelada
 versoes:
-  - chordpro: |-
-      Justa, explícita e mui pura
-      É a lei do meu Senhor;
-      Para os tristes dá ventura,
-      Libertando-os do temor.
+  - tom: C
+    chordpro: |-
+      [C]Justa, ex[F]plí[G]cita e mui [C]pura
+      É a [G]lei do [D]meu Se[G]nhor;
+      [C]Para os [F]tristes [G]dá ven[C]tura,
+      [C]Liber[F]tando-os [G]do te[C]mor.
 
-      Sua Palavra revelada
-      É caudal de gran poder.
-      Donde a alma atribulada,
-      Pode a seu sabor beber.
+      [C]Sua Pa[F]lavra [G]reve[C]lada
+      É cau[G]dal de [D]gran po[G]der.
+      [C]Donde a [F]alma a[G]tribu[C]lada,
+      [C]Pode a [F]seu sa[G]bor be[C]ber.
 
-      Olha para o céu tão belo
-      Onde está teu Redentor;
-      Para sempre cesse o duelo;
-      Faze a paz com teu Senhor.
+      O[C]lha [F]para o [G]céu tão [C]belo
+      [C]Onde es[G]tá teu [D]Reden[G]tor;
+      [C]Para [F]sempre [G]cesse o [C]duelo;
+      [C]Faze a [F]paz com [G]teu Se[C]nhor.
 
-      Clama ao Salvador, e a alma
-      Lhe entrega, ó pecador!
-      Ele paz dará e calma,
-      Dando fim à tua dor!
+      [C]Clama ao [F]Salva[G]dor, e [C]a alma
+      [C]Lhe en[G]trega, ó [D]peca[G]dor!
+      [C]Ele [F]paz da[G]rá e [C]calma,
+      [C]Dando [F]fim à [G]tua [C]dor!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

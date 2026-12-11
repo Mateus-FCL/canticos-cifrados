@@ -1,52 +1,54 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 542
 titulo: História de Cristo
 versoes:
-  - chordpro: |-
-      Conta-me a história de Cristo,
-      Grava-a no meu coração,
-      A linda história inaudita,
-      De graça, paz e perdão!
-      Conta como Ele, encarnando,
-      Veio no mundo morar,
-      E aos pecadores, indignos,
-      De Deus o amor revelar!
+  - tom: Eb
+    chordpro: |-
+      [Eb]Conta-me a história de [Bb]Cristo,
+      [Cm]Grava-a no [Bb]meu cora[Eb]ção,
+      [Eb]A linda história inaudi[Cm]ta,
+      [Bb]De graça, paz e perdão!
+      [Bb]Conta como Ele, encarnando,
+      [Ab]Veio no mundo morar,
+      [Cm]E aos peca[G]dores, in[Ab]dignos,
+      [Bb]De Deus o amor reve[Eb]lar!
 
-      Conta como Ele, bondoso,
-      Nunca a ninguém rejeitou,
-      Como, de mãos estendidas,
-      Todos a si convidou!
-      Como não pode o bom Mestre,
-      Seja a quem for, recusar,
-      Se, convencido e contrito,
-      O seu convite aceitar.
+      [Eb]Conta como Ele, bon[Bb]doso,
+      [Cm]Nunca a nin[Bb]guém rejei[Eb]tou,
+      [Eb]Como, de mãos estendi[Cm]das,
+      [Bb]Todos a si convidou!
+      [Bb]Como não pode o bom Mestre,
+      [Ab]Seja a quem for, recusar,
+      [Cm]Se, conven[G]cido e con[Ab]trito,
+      [Bb]O seu convite acei[Eb]tar.
 
-      Conta-me quando no monte
-      Sobre a cidade chorou,
-      pois orgulhosa e rebelde
-      O seu amor rejeitou!
-      Conta como Ele ainda chora
-      Sobre os que seguem o mal;
-      E, endurecidos, resistem
-      Ao seu amor divinal.
+      [Eb]Conta-me quando no [Bb]monte
+      [Cm]Sobre a ci[Bb]dade cho[Eb]rou,
+      [Eb]pois orgulhosa e re[Cm]belde
+      [Bb]O seu amor rejeitou!
+      [Bb]Conta como Ele ainda chora
+      [Ab]Sobre os que seguem o [Eb]mal;
+      [Cm]E, endure[G]cidos, re[Ab]sistem
+      [Bb]Ao seu amor divi[Eb]nal.
 
-      Conta também como Cristo,
-      Mesmo na cruz, se lembrou
-      Dos seus cruéis inimigos,
-      E ao Pai por eles rogou!
-      Como ao ladrão moribundo
-      Tão prontamente escutou,
-      E, nesse dia, consigo
-      Para o descanso o levou!
+      [Eb]Conta também como [Bb]Cristo,
+      [Cm]Mesmo na [Bb]cruz, se lem[Eb]brou
+      [Eb]Dos seus cruéis inimi[Cm]gos,
+      [Bb]E ao Pai por eles rogou!
+      [Bb]Como ao ladrão moribundo
+      [Ab]Tão prontamente escu[Eb]tou,
+      [Cm]E, nesse [G]dia, con[Ab]sigo
+      [Bb]Para o descanso o le[Eb]vou!
 
-      Conta-me as duras afrontas
-      Que mansamente sofreu:
-      Como, na cruz levantado,
-      Ele por ímpios morreu!
-      Dá-me o viver na certeza
-      De que foi mesmo por mim!
-      Que seu amor inefável
-      Não tem mudança nem fim!
+      [Eb]Conta-me as duras a[Bb]frontas
+      [Cm]Que mansa[Bb]mente so[Eb]freu:
+      [Eb]Como, na cruz levanta[Cm]do,
+      [Bb]Ele por ímpios morreu!
+      [Bb]Dá-me o viver na certeza
+      [Ab]De que foi mesmo por mim!
+      [Cm]Que seu a[G]mor inefá[Ab]vel
+      [Bb]Não tem mudança nem [Eb]fim!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

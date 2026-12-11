@@ -1,27 +1,23 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 552
 titulo: Mocidade Crente
 versoes:
-  - chordpro: |-
-      Levantai-vos, jovens crentes,
-      Firmes pela cruz!
-      Combatei os inimigos
-      Do Senhor Jesus!
+  - tom: D
+    chordpro: |-
+      [D]Levantai-vos, jovens crentes, [D/F#]Firmes [F°]pe[Em]la [A7]cruz!
+      [D]Combatei os [D/F#]inimigos, [A/E]Do Se[E7]nhor Je[A]sus!
 
-      Lealdade, ó jovens crentes,
-      A Jesus Senhor!
-      Firmes sempre nas doutrinas
-      Do bom Redentor. ( bis )
+      {soc: Coro}
+      [D]Lealdade, ó [D/F#]jovens crentes, [G]A Jesus Se[A]nhor!
+      [D]Firmes sempre [G]nas doutrinas, [D/A]Do bom [A7]Reden[D]tor.
+      {eoc}
 
-      Vede as hostes temerárias,
-      Cheias de furor;
-      Oh, unidos combatamos
-      Sempre, sem temor!
+      [D]Vêde as hostes teme[D/F#]rárias, [F°]Cheias [Em]de fu[A7]ror;
+      [D]Oh! unidos com[D/F#]batamos, [A/E]Sempre, [E7]sem te[A]mor!
 
-      Avançai com lealdade,
-      Firmes em Jesus!
-      Seja a Bíblia vosso guia,
-      Seja vossa luz.
+      [D]Avançai com leal[D/F#]dade, [F°]Firmes [Em]em Je[A7]sus!
+      [D]Seja a Bíblia [D/F#]vosso [A/E]guia, [E7]Seja [A]vossa luz.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

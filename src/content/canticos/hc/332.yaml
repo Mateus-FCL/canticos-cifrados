@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 332
 titulo: Para o Céu eu vou
 versoes:
-  - chordpro: |-
-      Para o céu eu vou, embora, for nublado;
-      O caminho, às vezes, espinhoso está,
-      Por Jesus, meu Mestre, sempre bem guiado,
-      Em Seus passos sigo, até que chegue lá.
+  - tom: F
+    chordpro: |-
+      Para o [F]céu eu vou, embora, for nu[Bb]blado;
+      O ca[C]minho, às vezes, espinhoso es[F]tá,
+      Por Je[F]sus, meu Mestre, sempre bem [Bb]guiado,
+      Em Seus [C]passos sigo, até que chegue [F]lá.
 
       {soc: Coro}
-      Aleluia! P’ro céu vou caminhando,
-      Nada me desanimará!
-      Para o céu eu me vou aproximando,
-      Sempre meu Jesus me guiará!
+      Ale[F]luia! P’ro céu vou cami[Bb]nhando,
+      Nada [C]me desanima[F]rá!
+      Para o [F]céu eu me vou aproxi[Bb]mando,
+      Sempre [C]meu Jesus me guia[F]rá!
       {eoc}
 
-      Para o céu eu vou, ainda que lutando
-      Contra tentações, que surgem ante mim:
-      Sob o sangue de Jesus me abrigando,
-      Escondido e bem seguro, estou assim.
+      Para o [F]céu eu vou, ainda que lu[Bb]tando
+      Contra [C]tentações, que surgem ante [F]mim:
+      Sob o [F]sangue de Jesus me abri[Bb]gando,
+      Escon[C]dido e bem seguro, estou as[F]sim.
 
       {soc: Coro}
-      Aleluia! P’ro céu vou caminhando,
-      Nada me desanimará!
-      Para o céu eu me vou aproximando,
-      Sempre meu Jesus me guiará!
+      Ale[F]luia! P’ro céu vou cami[Bb]nhando,
+      Nada [C]me desanima[F]rá!
+      Para o [F]céu eu me vou aproxi[Bb]mando,
+      Sempre [C]meu Jesus me guia[F]rá!
       {eoc}
 
-      Para o céu eu vou, embora, mui cansado,
-      E amigos velhos, voltem-se pra trás.
-      Forte sigo co'o Senhor Jesus ao lado,
-      Convidando a outros aceitar a paz.
+      Para o [F]céu eu vou, embora, mui can[Bb]sado,
+      E a[C]migos velhos, voltem-se pra [F]trás.
+      Forte [F]sigo co'o Senhor Jesus ao [Bb]lado,
+      Convi[C]dando a outros aceitar a [F]paz.
 
       {soc: Coro}
-      Aleluia! P’ro céu vou caminhando,
-      Nada me desanimará!
-      Para o céu eu me vou aproximando,
-      Sempre meu Jesus me guiará!
+      Ale[F]luia! P’ro céu vou cami[Bb]nhando,
+      Nada [C]me desanima[F]rá!
+      Para o [F]céu eu me vou aproxi[Bb]mando,
+      Sempre [C]meu Jesus me guia[F]rá!
       {eoc}
 
-      Para o céu eu vou, alegre caminhando:
-      Breve findará a peregrinação,
-      Se cansado, neste mundo vou andando,
-      Eu repousarei na divina! mansão.
+      Para o [F]céu eu vou, alegre cami[Bb]nhando:
+      Breve [C]findará a peregrina[F]ção,
+      Se can[F]sado, neste mundo vou an[Bb]dando,
+      Eu re[C]pousarei na divina! man[F]são.
 
       {soc: Coro}
-      Aleluia! P’ro céu vou caminhando,
-      Nada me desanimará!
-      Para o céu eu me vou aproximando,
-      Sempre meu Jesus me guiará!
+      Ale[F]luia! P’ro céu vou cami[Bb]nhando,
+      Nada [C]me desanima[F]rá!
+      Para o [F]céu eu me vou aproxi[Bb]mando,
+      Sempre [C]meu Jesus me guia[F]rá!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

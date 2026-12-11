@@ -1,21 +1,25 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 282
 titulo: Maravilha
 versoes:
-  - chordpro: |-
-      Chegado á cruz do meu Salvador,
-      Prostrado aos pés do meu Redentor,
-      Ele atendeu logo a meu clamor;
-      Glória ao Salvador!
+  - tom: G
+    chordpro: |-
+      [G]Chegado à [G/B]cruz do [C]meu Salva[G]dor,
+      Prostados aos [Bm]pés do meu [Em]Reden[D]tor,
+      [G]Ele aten[G/B]deu logo o [C]meu cla[G]mor;
+      [G]Glória ao [C/D]Salva[G]dor! [G/B]
 
-      Que maravilha, Jesus me amou!
-      Tudo de graça me perdoou!
-      Quebrou meus laços e me livrou!
-      Glória ao Salvador!
+      {soc: Coro}
+      [C]Glória ao Salva[G]dor! [Bm]Glória ao [Em]Salva[Am]dor! [D]
+      [G]Agora [G/B]sei que ele [C]me sal[G]vou.
+      [G]Glória ao [C/D]Salva[G]dor!
+      {eoc}
 
-      Glória ao Salvador! ( bis )
-      Agora sei que ele me salvou.
-      Glória ao Salvador!
+      [G]Que mara[G/B]vilha, Je[C]sus me a[G]mou!
+      Tudo de [Bm]graça me [Em]per[D]doou!
+      [G]Quebrou meus [G/B]laços e [C]me li[G]vrou!
+      [G]Glória ao [C/D]Salva[G]dor! [G/B]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

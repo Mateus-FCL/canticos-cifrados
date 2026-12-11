@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 5
 titulo: Presença Divina
@@ -6,21 +6,27 @@ pessoas:
   - Anon.trad- Justus Henry Nelson (1849/1931)
   - Felice de Giardini (1716-1796)
 versoes:
-  - chordpro: |-
-      Onipotente Rei, Aqui presente sê No Teu poder;
-      Em Teu excelso amor, Inspira-nos louvor;
-      Queremos Te, Senhor, engrandecer
+  - tom: G
+    chordpro: |-
+      [G]Onipo[Am]ten[D7]te [G]Rei, A[D7]qui presen[G]te [D7]sê
+      [G]No teu poder, [D7]em teu ex[G]celso amor,
+      [D7]Inspira-[G]no louvor;
+      [G]Queremos-Te, [C]Se[G]nhor, [C]engran[D7]de[G]cer.
 
-      Ó poderoso Deus, nos ouve lá dos céus A petição.
-      Vem nos abençoar, E vem fazer brotar
-      O que semear no coração
+      [G]Ó pode[Am]ro[D7]so [G]Deus, nos [D7]ouve lá [G]dos [D7]céus
+      [G]A petição [D7]Vem nos a[G]bençoar,
+      [D7]E vem fa[G]zer brotar
+      [G]O que se se[C]me[G]ar [C]no co[D7]ra[G]ção.
 
-      Vem Tu, Consolador, Sê testificador Da Redenção
-      No templo vem entrar, A obra completar
-      Das manchas vem limpar o coração
+      [G]Vem Tu, Con[Am]so[D7]la[G]dor, Sê [D7]testifi[G]ca[D7]dor
+      [G]Da redenção, [D7]No templo [G]vem entrar,
+      [D7]A obra [G]completar,
+      [G]Das manchas vem [C]lim[G]par [C]o co[D7]ra[G]ção.
 
-      Ó grande trino Deus, sim, Te adoramos nós, E só a Ti
-      Santificar-nos-ás, ao céu nos levarás
-      A glória nos darás, Contigo aí
+      [G]Ó grande [Am]tri[D7]no [G]Deus, Sim, [D7]Te adora[G]mos [D7]nós,
+      [G]E só a Ti! [D7]Santifi[G]car-nos-ás,
+      [D7]Ao céu nos [G]levarás,
+      [G]A glória nos [C]da[G]rás, [C]contigo [D7]a[G]í.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

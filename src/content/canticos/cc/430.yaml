@@ -1,32 +1,35 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 430
 titulo: Em Cada Lugar
 versoes:
-  - chordpro: |-
-      Se já estás salvo por Cristo, o Senhor
-      Dize-o em cada lugar!
-      E se ele perdido te achou, pecador
-      Dize-o em cada lugar!
+  - tom: G
+    chordpro: |-
+      Se [G]já estás [C/D]salvo por [G]Cristo, o Senhor,
+      [G]Dize-o em [G/B]ca - [D/A]da [G]lu-[D]gar!
+      E, se [G]Ele, per[C/D]dido, te a[G]chou, pe[D]ca-[G]dor, [C/D]
+      [G]Dize-o em [D]cada lu[G]gar!
 
-      Se Cristo expiou tua culpa na cruz,
-      Dize-o em cada lugar!
-      Se sabes que te ama e que ao céu te conduz
-      Dize-o em cada lugar!
+      {soc: Coro}
+      Ir[G]mão! [C/D] Ir[G]mão! [C/D]Di-[G°]ze-o [G]em [C/G]ca - [G]da lu[D4]gar! [D]
+      Se [G]tu os per[C/D]didos qui[G]seres [D]sal-[G]var, [C/D]
+      [G]Dize-o em [D]cada [G4]lu[G]gar!
+      {eoc}
 
-      Se queres servir a Jesus por amor,
-      Dize-o em cada lugar!
-      Se tens boas-novas do teu Salvador,
-      Dize-o em cada lugar!
+      Se [G]Cristo ex[C/D]piou tua [G]culpa na cruz,
+      [G]Dize-o em [G/B]ca - [D/A]da [G]lu-[D]gar!
+      Se [G]sabes que te a[C/D]ma e que ao [G]céu te [D]con-[G]duz, [C/D]
+      [G]Dize-o em [D]cada lu[G]gar!
 
-      Se tu és herdeiro com Cristo nos céus,
-      Dize-o em cada lugar!
-      Até a presença chegares de Deus,
-      Dize-o em cada lugar!
+      Se [G]queres ser[C/D]vir a Je[G]sus, por amor,
+      [G]Dize-o em [G/B]ca - [D/A]da [G]lu-[D]gar!
+      Se [G]tens boas [C/D]novas do [G]teu Sal[D]va-[G]dor, [C/D]
+      [G]Dize-o em [D]cada lu[G]gar!
 
-      Irmão! Irmão!
-      Dize-o em cada lugar!
-      Se tu os perdidos quiseres salvar,
-      Dize-o em cada lugar!
+      Se [G]tu és her[C/D]deiro com [G]Cristo nos céus,
+      [G]Dize-o em [G/B]ca - [D/A]da [G]lu-[D]gar!
+      [G]Até a pre[C/D]sença che[G]gares, [D]de [G]Deus, [C/D]
+      [G]Dize-o em [D]cada lu[G]gar!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

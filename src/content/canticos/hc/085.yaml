@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 85
 titulo: Deixai Entrar o Espírito de Deus
 versoes:
-  - chordpro: |-
-      Do Santo Espírito, está escrito,
-      Que sois o templo, sim, templo de Deus;
-      Já recebestes, depois que crestes,
-      O dom glorioso descido do céu?
+  - tom: Ab
+    chordpro: |-
+      [Ab]Do Santo Espírito, está es[Db]crito,
+      [Db]Que sois o [Bbm]templo, sim, [Eb]templo de Deus;
+      [Ab]Já recebestes, depois que [Db]crestes,
+      [Db]O dom glo[Eb]rioso descido do [Ab]céu?
 
       {soc: Coro}
-      Deixai entrar, para morar,
-      O Espírito de Deus;
-      Dom prometido, já concedido,
-      Bendito dom dos altos céus.
+      [Eb]Deixai entrar, [Ab]para morar,
+      O Es[Eb]píri[Bb]to de [Eb]Deus;
+      Dom prome[Ab]tido, já conce[Db]dido,
+      Bendito [Eb]dom dos altos [Ab]céus.
       {eoc}
 
-      O que vos salva, também vos lava,
-      P'ra vossa alma de manchas limpar;
-      Purificados de vis pecados,
-      O Santo Espírito já pode entrar.
+      [Ab]O que vos salva, também vos [Db]lava,
+      [Db]P'ra vos[Bbm]sa alma de [Eb]manchas limpar;
+      [Ab]Purificados de vis pe[Db]cados,
+      [Db]O Santo Es[Eb]pírito já pode en[Ab]trar.
 
       {soc: Coro}
-      Deixai entrar, para morar,
-      O Espírito de Deus;
-      Dom prometido, já concedido,
-      Bendito dom dos altos céus.
+      [Eb]Deixai entrar, [Ab]para morar,
+      O Es[Eb]píri[Bb]to de [Eb]Deus;
+      Dom prome[Ab]tido, já conce[Db]dido,
+      Bendito [Eb]dom dos altos [Ab]céus.
       {eoc}
 
-      Ó peregrinos, vede o destino,
-      Entrai na terra de leite e mel,
-      Santificados, por Deus chamados,
-      Sereis guiados, por guia fiel.
+      Ó peregrinos, vede o des[Db]tino,
+      [Db]Entrai [Bbm]na terra de [Eb]leite e mel,
+      [Ab]Santificados, por Deus cha[Db]mados,
+      [Db]Sereis [Eb]guiados, por guia [Ab]fiel.
 
       {soc: Coro}
-      Deixai entrar, para morar,
-      O Espírito de Deus;
-      Dom prometido, já concedido,
-      Bendito dom dos altos céus.
+      [Eb]Deixai entrar, [Ab]para morar,
+      O Es[Eb]píri[Bb]to de [Eb]Deus;
+      Dom prome[Ab]tido, já conce[Db]dido,
+      Bendito [Eb]dom dos altos [Ab]céus.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

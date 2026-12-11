@@ -1,27 +1,27 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 579
 titulo: Olhando para Cristo
 versoes:
-  - chordpro: |-
-      Ruge forte, contundente, a guerra do pecado,
-      Mas os seus clangores vis não podem me afligir.
-      Sei em quem confio, pois na Rocha estou firmado,
-      E celestes bênçãos irei fruir.
+  - tom: B
+    chordpro: |-
+      1. Ru [B][F7][B]ge for te, con tun den te,a guer ra do pe ca do,
+      Mas os seus clan [E][B][C7][F7]go res vis não po dem mea fli gir.
+      Sei em quem con [B][F7][B]fi o, pois na Ro chaes tou fir ma do,
+      [E][B][F7][B][B]E ce les tes bên çãos i rei fru ir. O lhan do pa ra
+      Cris to, gran deau tor da sal va ção, Pros [Cm][F][F7]si go, pois a
+      vis [B][C7][F7][B]to so be ra no ga lar dão. De Deus mi nis tro, me re
+      vis to do po der do meu Se [E][B][B/F][F7][B]nhor Pa ra ser vi lo com to doar dor.
 
-      Olhando para Cristo, grande autor da salvação,
-      Prossigo, pois avisto soberano galardão.
-      De Deus ministro, me revisto do poder do meu Senhor
-      Para servi-lo com todo ardor.
+      2. Ve [B][F7][B]joao lon ge cam pos vas tos, pron tos pra co lhei ta:
+      Mul [E][B][C7][F7]ti dões, sem luz, sem Deus, a guar dam sal va ção!
+      Vem, ó Deus, des [B][F7][B]per taoa mor da ge ra ção e lei ta,
+      Pa [E][B][F7][B][B]raos teus o brei ros con ce deun ção.
 
-      Vejo ao longe campos vastos, prontos pra colheita:
-      Multidões, sem luz, sem Deus, aguardam salvação!
-      Vem, ó Deus, desperta o amor da geração eleita,
-      Para os teus obreiros concede unção.
-
-      Desprezando deste mundo as sendas ardilosas,
-      Volto o meu olhar pra a cruz de quem me resgatou;
-      Dele tenho na alma, então, as bênçãos mui gloriosas,
-      E, feliz, com Cristo, cantando vou!
+      3. Des [B][F7][B]pre zan do des te mun doas sen das ar di lo sas,
+      Vol [E][B][C7][F7]too meu o lhar praa cruz de quem me res ga tou;
+      De [B][F7][B]le te nho naal ma,en tão, as bên çãos mui glo rio sas,
+      [E][B][F7][B][B]E, fe liz, com Cris to, can tan do vou!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

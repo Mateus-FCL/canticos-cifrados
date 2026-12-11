@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 37
 titulo: Cristo Pra Mim
 versoes:
-  - chordpro: |-
-      Oh! que descanso em Jesus encontrei!
-      Cristo p'ra mim! Cristo p'ra mim!
-      Oh! que tesouros infindos achei!
-      Cristo p'ra mim! Cristo p'ra mim!
-      'Scolham os outros o mundo pra si.
-      Busquem riquezas, delicias aqui;
-      Eu acolherei, ó Jesus, sempre a Ti!
-      Cristo p'ra mim! Cristo p'ra mim!
+  - tom: Ab
+    chordpro: |-
+      [Ab]Oh! que descanso em Jesus encontrei!
+      [Ab]Cristo p'ra [Eb]mim! Cristo p'ra [Ab]mim!
+      [Ab]Oh! que tesouros infindos achei!
+      [Ab]Cristo p'ra [Eb]mim! Cristo p'ra [Ab]mim!
+      'S[Eb]colham os outros o mundo pra [Ab]si.
+      [Eb]Busquem riquezas, delicias a[Ab]qui;
+      [Ab]Eu acolherei, ó Jesus, sempre a Ti!
+      [Ab]Cristo p'ra [Eb]mim! Cristo p'ra [Ab]mim!
 
-      Quer na aflição, na doença ou na dor:
-      Cristo p’ra mim! Cristo p'ra mim!
-      Quer na saúde, na força ou vigor;
-      Cristo p’ra mim! Cristo p'ra mim!
+      [Ab]Quer na aflição, na doença ou na dor:
+      [Ab]Cristo p’ra [Eb]mim! Cristo p'ra [Ab]mim!
+      [Ab]Quer na saúde, na força ou vigor;
+      [Ab]Cristo p’ra [Eb]mim! Cristo p'ra [Ab]mim!
       Sempre ao meu lado pra me socorrer,
       Com Seu amor, sim, e com Seu poder;
-      Em cada transe pronto a me valer;
-      Cristo p'ra mim! Cristo p'ra mim!
+      [Ab]Em cada transe pronto a me valer;
+      [Ab]Cristo p'ra [Eb]mim! Cristo p'ra [Ab]mim!
 
-      No dia amargo da perseguição:
-      Cristo p’ra mim! Cristo p’ra mim!
-      Nas duras provas e na tentação:
-      Cristo p’ra mim! Cristo p’ra mim!
-      Ele, o pecado e o mundo venceu
-      Quando, por mim, no Calvário morreu;
-      E da vitória a certeza me deu;
-      Cristo p'ra mim! Cristo p'ra mim!
+      [Ab]No dia amargo da perseguição:
+      [Ab]Cristo p’ra [Eb]mim! Cristo p’ra [Ab]mim!
+      [Ab]Nas duras provas e na tentação:
+      [Ab]Cristo p’ra [Eb]mim! Cristo p’ra [Ab]mim!
+      [Eb]Ele, o pecado e o mundo ven[Ab]ceu
+      [Eb]Quando, por mim, no Calvário mor[Ab]reu;
+      [Ab]E da vitória a certeza me deu;
+      [Ab]Cristo p'[Eb]ra mim! Cristo p'ra [Ab]mim!
 
-      Quando no vale da morte eu entrar,
-      Cristo p'ra mim! Cristo p'ra mim!
+      [Ab]Quando no vale da morte eu entrar,
+      [Ab]Cristo p'ra [Eb]mim! Cristo p'ra [Ab]mim!
       Quando perante meu Deus m’encontrar:
       Cristo p'ra mim! Cristo p’ra mim!
       Só no Teu sangue confio, Senhor,
       Só no Teu sempre imutável amor!
-      Inda outra vez cantarei, Salvador:
-      Cristo p'ra mim! Cristo p'ra mim!
+      [Ab]Inda outra vez cantarei, Salvador:
+      [Ab]Cristo p'ra [Eb]mim! Cristo p'ra [Ab]mim!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

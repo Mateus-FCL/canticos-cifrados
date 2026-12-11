@@ -1,31 +1,41 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
-# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 192
 titulo: Só por Jesus
 pessoas:
   - Philip P.Bliss (1838-1876)
 versoes:
-  - chordpro: |-
-      Cristo veio dos santos céus, veio do mal salvar-nos,
-      Dado foi pelo amor de Deus, em nossa redenção.
-      Por Jesus somente, salvo está o crente.
-      Só por Jesus, só por Jesus, é que nós somos salvos,
-      Só por Jesus, só por Jesus, é que nós somos salvos.
-      Oh que graça nos revelou, quando Ele veio ao mundo,
-      Compaixão sem igual mostrou a todo pecador.
-      Sim por Sua morte temos vera sorte.
-      Só por Jesus, só por Jesus, é que nós somos salvos,
-      Só por Jesus, só por Jesus, é que nós somos salvos.
-      Nem as lágrimas nem a dor, podem a paz ganhar-nos,
-      Nossas obras são sem valor, para o perdão comprar.
-      Sem pagarmos nada, vida nos é dada.
-      Só por Jesus, só por Jesus, é que nós somos salvos,
-      Só por Jesus, só por Jesus, é que nós somos salvos.
-      Confiados em Cristo já, pleno perdão nós temos,
-      Fez-nos nosso Pai, Deus Jeová, filhos por adoção.
-      Salvos nEle estamos, glória a Deus rendamos.
-      Só por Jesus, só por Jesus, é que nós somos salvos,
-      Só por Jesus, só por Jesus, é que nós somos salvos.
+  - tom: G
+    chordpro: |-
+      [G]Cristo [G/B]veio dos [D/C]santos céus,
+      [D7]Veio do mal sal[C/G]var-[G]nos;
+      [G]Dado [G/B]foi, pelo a[D/C]mor de Deus,
+      [D7]Em nossa reden[G]ção.
+      [G]Por Je[G/B]sus so[C]men-[G]te, [G]Salvo es[G/B]tá o [C]cren-[G]te.
+
+      {soc: Coro}
+      [D7]Só por Jesus, [Em]só por Jesus,
+      [D7]É que nós somos [G]sal-[G/B]vos.
+      [D/C]Só por Je[D]sus, [Em]só por Jesus,
+      [D7]É que nós somos [C/G]sal-[C]vos.
+      {eoc}
+
+      [G]Oh! que [G/B]graça nos re[D/C]velou,
+      [D7]Quando ele veio ao [C/G]mun-[G]do!
+      [G]Compai[G/B]xão sem i[D/C]gual, mostrou,
+      [D7]A todo peca[G]dor.
+      [G]Sim, por [G/B]sua [C]mor-[G]te, [G]Temos [G/B]vera [C]sor-[G]te.
+
+      [G]Nem as [G/B]lágrimas, [D/C]nem a dor,
+      [D7]Podem a paz ga[C/G]nhar-[G]nos.
+      [G]Nossas [G/B]obras são [D/C]sem valor,
+      [D7]Para o perdão com[G]prar.
+      [G]Sem pa[G/B]garmos [C]na-[G]da, [G]Vida [G/B]nos é [C]da-[G]da.
+
+      [G]Confi[G/B]ados em [D/C]Cristo já,
+      [D7]Pleno perdão nós [C/G]te - [G]mos;
+      [G]Fêz-nos, [G/B]nosso Pai, [D/C]Deus Jeová, [D7]Filhos por ado[G]ção!
+      [G]Salvos [G/B]nele es[C]ta - [G]mos, [G]Glória a [G/B]Deus ren[C]da-[G]mos.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

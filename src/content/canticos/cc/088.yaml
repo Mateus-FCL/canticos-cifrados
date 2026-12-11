@@ -1,35 +1,25 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 88
 titulo: Que Fazes por Mim
 versoes:
-  - chordpro: |-
-      Das glórias eternais
-      ao mundo vil desci;
-      a sorte eu assumi
-      dos míseros mortais;
-      e tudo foi por ti,
-      que fazes tu por Mim?
+  - tom: D
+    chordpro: |-
+      [D]Das [A/C#]glórias [D]e - [G]ter[A7]nais, [D]Ao [G]mun[A]do [G]vil [A]des[D]ci;
+      [A]A [D]sorte [A/C#]Eu [D]as - [G]su - [A7]mi, [D]Dos [G]mí - [A]se - [G]ros [A]mor[D]tais;
+      [Bm]E [G]tu[F#]do [Bm]foi [Em]por [F#]ti, [G]Que [D]fa - [G]zes [D]tu [A]por [D]mim?
 
-      Meu sangue derramei,
-      e, no sofrer cruel,
-      bebi vinagre e fel;
-      na cruz eu expirei;
-      e tudo foi por ti,
-      que fazes tu por Mim?
+      [D]Meu [A/C#]sangue [D]der[G]ra[A7]mei, [D]E, [G]no [A]so[G]frer [A]cru[D]el,
+      [A]Be[D]bi [A/C#]vi - [D]nagre [G]e [A7]fel; [D]Na [G]cruz [A]Eu [G]ex[A]pi[D]rei;
+      [Bm]E [G]tu[F#]do [Bm]foi [Em]por [F#]ti, [G]Que [D]so - [G]fres [D]tu [A]por [D]mim?
 
-      Pra dar-te a salvação
-      sofri, penei, morri;
-      teu substituto fui
-      em dura escravidão;
-      e tudo foi por ti,
-      que fazes tu por Mim?
+      [D]Pra [A/C#]dar-te [D]a [G]sal[A7]va[D]ção, [G]So[A]fri, [G]pe[A]nei, [D]morri;
+      [A]Teu [D]subs[A/C#]ti - [D]tu - [G]to [A7]fui, [D]Em [G]dura [A]es - [G]cra - [A]vi - [D]dão;
+      [Bm]E [G]tu[F#]do [Bm]foi [Em]por [F#]ti, [G]Que [D]so - [G]fres [D]tu [A]por [D]mim?
 
-      Do Pai celestial
-      completa redenção,
-      a eterna salvação,
-      a dita perenal
-      te dou de graça a ti;
-      não temas, vem a Mim.
+      [D]Do [A/C#]Pai [D]ce - [G]les[A7]ti - [D]al, [G]Comple[A]ta [G]re[A]den[D]ção,
+      [A]A [D]e[A/C#]ter - [D]na [G]sal[A7]va - [D]ção, [G]A [A]di - [G]ta [A]pe - re - [D]nal
+      [Bm]Te [G]dou [F#]de [Bm]graça [Em]a [F#]ti; [G]Não [D]te[G]mas, [D]vem [A]a [D]mim.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

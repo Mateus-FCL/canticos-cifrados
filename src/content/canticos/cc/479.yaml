@@ -1,25 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 479
 titulo: Vou à Pátria
 versoes:
-  - chordpro: |-
-      Vou à pátria, eu, peregrino,
-      A viver eternamente com Jesus,
-      Que me marcava feliz destino
-      No dia quando por mim morreu na cruz.
+  - tom: G
+    chordpro: |-
+      [G]Vou à pátria, eu, [G/B]pere[Am/C]grino,
+      A vi[D7]ver eternamente com Je[G]sus, [C/D]
+      Que mar[G]cava [E7] feliz des[Am]tino
+      No dia [D]quando por [D/C]mim mor[B7]reu na [D7]cruz.
 
-      Vou à pátria, eu, peregrino, (bis)
-      A viver eternamente com Jesus.
+      {soc: Coro}
+      Vou à [G]pátria, eu, [G/B]pere[Am/C]grino,
+      A vi[D7]ver eternamente com Je[G]sus. [C/D]
+      Vou à [G]pátria, [E7] eu, pere[Am]grino, [C]
+      A vi[G/D]ver eterna[D7]mente com Je[G]sus.
+      {eoc}
 
-      Dor e pena, tristeza e morte
-      Nunca mais conseguirão ferir-me, lá,
-      Pois Jesus Cristo será meu norte,
-      E ao Deus bendito minha alma louvará.
+      [G]Dor e pena, [G/B]tristeza e [Am/C]morte
+      Nunca [D7]mais conseguirão ferir-me [G]lá, [C/D]
+      Pois Je[G]sus [E7]Cristo será meu [Am]norte,
+      E ao Deus ben[D]dito mi[D/C]nha alma [B7]louva[D7]rá.
 
-      Terra santa, formosa e pura,
-      Salvo por Jesus, eu cantarei em ti;
-      Felicidade, paz e doçura,
-      Terei na glória! Ah, quando irei daqui?
+      [G]Terra santa, for[G/B]mosa e [Am/C]pura,
+      Salvo [D7]por Jesus, eu cantarei em [G]ti; [C/D]
+      Felici[G]dade, [E7] paz e do[Am]çura,
+      Terei na [D]glória! [D/C]Ah! Quando i[B7]rei da[D7]qui?
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

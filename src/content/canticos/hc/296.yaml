@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 296
 titulo: No Jardim
 versoes:
-  - chordpro: |-
-      No jardim. Jesus Cristo clamava,
-      Quando os ímpios O foram prender;
-      E falando co'o Pai suplicava,
-      Pelo cálice que ia beber.
+  - tom: D
+    chordpro: |-
+      No jar[D]dim. Jesus [G]Cristo cla[D]mava,
+      Quando [D]os ímpios O [A]foram pren[D]der;
+      E fa[D]lando co'o [G]Pai supli[D]cava,
+      Pelo [E]cálice que ia be[A]ber.
 
       {soc: Coro}
-      Com Jesus a min'alma deseja estar
-      No jardim, em constante oração;
-      Quando a noite chegar, e o mal me cercar,
-      Quero estar em constante oração.
+      Com Je[A]sus a min'alma de[D]seja estar
+      No jar[A]dim, em constante ora[D]ção;
+      Quando a [D]noite chegar, e o [G]mal me cercar,
+      Quero es[A]tar em constante ora[D]ção.
       {eoc}
 
-      Qual orvalho que dá vida às flores,
-      Assim é para o crente a oração;
-      Meus cuidados, tristezas e dores,
-      Cristo as sabe por minha oração.
+      Qual or[D]valho que [G]dá vida às [D]flores,
+      Assim [D]é para o [A]crente a ora[D]ção;
+      Meus cui[D]dados, tris[G]tezas e [D]dores,
+      Cristo as [E]sabe por minha ora[A]ção.
 
       {soc: Coro}
-      Com Jesus a min'alma deseja estar
-      No jardim, em constante oração;
-      Quando a noite chegar, e o mal me cercar,
-      Quero estar em constante oração.
+      Com Je[A]sus a min'alma de[D]seja estar
+      No jar[A]dim, em constante ora[D]ção;
+      Quando a [D]noite chegar, e o [G]mal me cercar,
+      Quero es[A]tar em constante ora[D]ção.
       {eoc}
 
-      Jesus teve completa vitória,
-      Porque sempre viveu em oração,
-      Muitos santos chegaram à glória,
-      Sob o manto da doce oração.
+      Jesus [D]teve comple[G]ta vi[D]tória,
+      Porque [D]sempre vi[A]veu em ora[D]ção,
+      Muitos [D]santos che[G]garam à [D]glória,
+      Sob o [E]manto da doce ora[A]ção.
 
       {soc: Coro}
-      Com Jesus a min'alma deseja estar
-      No jardim, em constante oração;
-      Quando a noite chegar, e o mal me cercar,
-      Quero estar em constante oração.
+      Com Je[A]sus a min'alma de[D]seja estar
+      No jar[A]dim, em constante ora[D]ção;
+      Quando a [D]noite chegar, e o [G]mal me cercar,
+      Quero es[A]tar em constante ora[D]ção.
       {eoc}
 
-      Renovados em forças seremos,
-      Nós teremos u'a nova unção;
-      E com Deus, no jardim falaremos,
-      Se vivermos sempre em oração.
+      Reno[D]vados em [G]forças se[D]remos,
+      Nós te[D]remos u'a [A]nova un[D]ção;
+      E com [D]Deus, no jar[G]dim fala[D]remos,
+      Se vi[E]vermos sempre em ora[A]ção.
 
       {soc: Coro}
-      Com Jesus a min'alma deseja estar
-      No jardim, em constante oração;
-      Quando a noite chegar, e o mal me cercar,
-      Quero estar em constante oração.
+      Com Je[A]sus a min'alma de[D]seja estar
+      No jar[A]dim, em constante ora[D]ção;
+      Quando a [D]noite chegar, e o [G]mal me cercar,
+      Quero es[A]tar em constante ora[D]ção.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

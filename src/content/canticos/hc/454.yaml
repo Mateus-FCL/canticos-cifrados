@@ -1,31 +1,33 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 454
 titulo: Alegrai-vos, ó Remidos
 versoes:
-  - chordpro: |-
-      Glorioso é o Cordeiro,
-      Ele é digno de louvor;
-      É o resgate verdadeiro
-      Do pecado e do horror,
-      Alegrai-vos, ó remidos;
-      Cantai glória ao Redentor!
+  - tom: Eb
+    chordpro: |-
+      [Eb]Glo[Bb]rioso [Eb]é o Cor[Bb]deiro,
+      [Eb]Ele é [Ab]digno [Bb]de lou[Eb]vor;
+      É o res[Bb]gate [Eb]verda[Bb]deiro
+      [Eb]Do pe[Ab]cado [Bb]e do hor[Eb]ror,
+      [Eb]Alegrai-[Bb]vos, ó re[Eb]midos;
+      [Eb]Cantai glória ao [Bb]Reden[Eb]tor!
 
       {soc: Coro}
-      Aleluia! Aleluia! Cantai glória e dai louvor!
-      Aleluia! Aleluia! Cantai glória ao Redentor!
+      [Eb]Ale[Cm]luia! [Ab]Ale[Bb]luia! [Eb]Cantai [Cm]glória e [Bb]dai lou[Eb]vor!
+      [Eb]Ale[Cm]luia! [Ab]Ale[Bb]luia! [Eb]Cantai [Cm]glória ao [Bb]Reden[Eb]tor!
       {eoc}
 
-      Honra, glória e domínio
-      A Jesus, o Rei dos reis!
-      Que no santo vaticínio
-      É a luz dos Seus fiéis.
-      Alegrai-vos, ó remidos:
-      Cantai glória, e vencereis!
+      [Eb]Honra, [Bb]gló[Eb]ria e do[Bb]mínio
+      [Eb]A Je[Ab]sus, o [Bb]Rei dos [Eb]reis!
+      [Eb]Que no [Bb]santo [Eb]vati[Bb]cínio
+      [Eb]É a [Ab]luz dos [Bb]Seus [Eb]fiéis.
+      [Eb]Alegrai-[Bb]vos, ó re[Eb]midos:
+      [Eb]Cantai glória, e [Bb]vence[Eb]reis!
 
       {soc: Coro}
-      Aleluia! Aleluia! Cantai glória e dai louvor!
-      Aleluia! Aleluia! Cantai glória ao Redentor!
+      [Eb]Ale[Cm]luia! [Ab]Ale[Bb]luia! [Eb]Cantai [Cm]glória e [Bb]dai lou[Eb]vor!
+      [Eb]Ale[Cm]luia! [Ab]Ale[Bb]luia! [Eb]Cantai [Cm]glória ao [Bb]Reden[Eb]tor!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

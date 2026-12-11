@@ -1,34 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 440
 titulo: A Pátria Feliz
 versoes:
-  - chordpro: |-
-      A Pátria para Cristo!
-      Esta é minha oração!
-      Ó Pátria abençoada,
-      É teu meu coração!
-      Querido lar paterno,
-      Ó Pátria, ó meu amor!
-      Ó Deus de excelsa graça,
-      Dispensa-lhe favor!
+  - tom: F
+    chordpro: |-
+      [F]A pátria [Bb/F]para [F]Cristo! [C/E]Esta [Dm]é minha [Bb]ora[C7]ção!
+      Ó [F]pátria a[G7]ben[C]çoada, é [G4]teu [G7]meu cora[C4]ção! [C]
+      Que[Gm]rido [C7]lar pa[F]ter - [C/E]no, ó [Dm]pá[Gm]tria, ó [D4]meu [D]a-[Gm]mor!
+      Ó [Bbm]Deus, de ex[C7]celsa [C4]gra-[C]ça, [Am]dis[Gm]pensa-lhe [C4]fa-[C]vor! [F4] [F]
 
-      Ó povo brasileiro,
-      Oh, contemplai Jesus,
-      O qual por vós foi morto
-      Na ensangüentada cruz!
-      A pena do pecado
-      Com grande amor sofreu;
-      Seu sangue tão precioso
-      Ali por vós verteu!
+      Ó [F]povo [Bb/F]brasi[F]leiro, oh! [C/E]contem[Dm]plai Je[Bb]sus [C7]
+      O [F]qual por [G7]vós foi [C]morto na ensan[G4]güen[G7]tada [C4]cruz! [C]
+      A [Gm]pena [C7]do pe[F]ca - [C/E]do com [Dm]grande a[Gm]mor [D4]so-[D]freu; [Gm]
+      Seu [Bbm]sangue [C7]tão pre[C4]cio-[C]so [Am]a - [Gm]li por [C4]vós [C]ver-[F4]teu! [F]
 
-      A Pátria para Cristo!
-      Oh, seja assim, meu Deus,
-      Que todo brasileiro
-      Ouça os apelos teus!
-      E quando nós ouvirmos
-      A tua voz de além,
-      Que todo brasileiro
-      Atenda e goze o bem!
+      A [F]pátria [Bb/F]para [F]Cristo! [C/E]Oh! [Dm]seja as[Bb]sim, meu [C7]Deus,
+      Que [F]todo [G7]brasi[C]leiro ouça os a[G4]pe[G7]los [C4]teus! [C]
+      E [Gm]quando [C7]nós ou[F]vir - [C/E]mos à [Dm]tua [Gm]voz de [D4]a-[D]lém, [Gm]
+      Que [Bbm]todo [C7]brasi[C4]lei-[C]ro [Am]a - [Gm]tenda e [C]goze o [F4]bem! [F]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

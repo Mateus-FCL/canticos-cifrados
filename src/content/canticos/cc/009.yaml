@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 9
 titulo: Santo Santo
@@ -6,25 +6,27 @@ pessoas:
   - Reginald Heber (1783-1826)
   - John Bacchus Dykes (1823-1876)
 versoes:
-  - chordpro: |-
-      Santo! Santo! Santo! Deus onipotente
-      Cedo de manhã, cantaremos Teu louvor.
-      Santo! Santo! Santo! Deus Jeová Triúno!
-      És um só Deus excelso Criador.
+  - tom: D
+    chordpro: |-
+      [D]Santo! [Bm]Santo! [A]San[A/C#]- [D]to! [D/F#] [G]Deus o[G/B]ni[A/C#]po[D]tente!
+      [A/C#]Cedo [D]de [A/C#]ma[Bm]nhã [A/C#]can[D]ta[A/E]remos [E7]teu [A4]lou[A]vor.
+      [D]Santo! [Bm]Santo! [A]San[A/C#]- [D]to! [D/F#] [G]Deus Je[G/B]ová [A/C#]tri[D]úno!
+      [Bm]És [F#m]um só [G]Deus, [B7]ex[Em]celso [A4]Cri - [A] [D4]a[D]dor.
 
-      Santo! Santo! Santo! Todos os remidos,
-      Juntos com os anjos, proclamam Teu louvor.
-      Antes de formar-se o firmamento e a terra,
-      Eras e sempre és e hás de ser, Senhor.
+      [D]Santo! [Bm]Santo! [A]San[A/C#]- [D]to! [D/F#] [G]Todos [G/B]os [A/C#]re[D]midos,
+      [A/C#]Juntos [D]com [A/C#]os [Bm]an[A/C#]jos, [D]pro[A/E]clamam [E7]teu [A4]lou[A]vor.
+      [D]Antes [Bm]de [A]for[A/C#]mar - [D]se [D/F#] [G]o firma[G/B]mento [A/C#]e a [D]terra,
+      [Bm]E - [F#m]ras e [G]sempre [B7]és e [Em]hás de [A4]ser, [A]Se[D4]nhor. [D]
 
-      Santo! Santo! Santo! Nós os pecadores
-      Não podemos ver Tua glória sem tremor.
-      Tu somente és santo; não há nenhum outro
-      Puro e perfeito, excelso Benfeitor.
+      [D]Santo! [Bm]Santo! [A]San[A/C#]- [D]to! [D/F#] [G]Nós os [G/B]pe[A/C#]ca[D]dores
+      [A/C#]Não po[D]de[A/C#]mos [Bm]ver [A/C#]tu[D]a [A/E]glória [E7]sem [A4]tre[A]mor.
+      [D]Tu so[Bm]mente és [A]san[A/C#]- [D]to; [D/F#] [G]não há [G/B]ne[A/C#]nhum [D]outro,
+      [Bm]Puro [F#m]e per[G]feito, [B7]ex[Em]celso [A4]Ben - [A] [D4]fei[D]tor.
 
-      Santo! Santo! Santo! Deus onipotente!
-      Tuas obras louvam Teu nome com fervor.
-      Santo! Santo! Santo! justo e compassivo!
-      És um só Deus, supremo Criador.
+      [D]Santo! [Bm]Santo! [A]San[A/C#]- [D]to! [D/F#] [G]Deus o[G/B]ni[A/C#]po[D]tente!
+      [A/C#]Tuas [D]o[A/C#]bras [Bm]lou[A/C#]vam [D]teu [A/E]nome [E7]com [A4]fer[A]vor.
+      [D]Tu so[Bm]mente és [A]san[A/C#]- [D]to; [D/F#] [G]Justo e [G/B]com[A/C#]pas[D]sivo!
+      [Bm]És [F#m]um só [G]Deus, [B7]su[Em]premo [A4]Cri - [A] [D4]a[D]dor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

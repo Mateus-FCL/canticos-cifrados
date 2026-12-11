@@ -1,12 +1,14 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 40
 titulo: Amor de Cristo
 versoes:
-  - chordpro: |-
-      Qual grande vaga
-      de um imenso mar,
-      vem o amor de Cristo
-      minha alma transbordar.
+  - tom: D
+    chordpro: |-
+      [D]Qual [D/F#]grande [G]va[E/G#]ga
+      [A]De um i[A/C#]menso [D]mar, [D#°] [Em] [A7]
+      [D]Vem o a[D/F#]mor de [G]Cris[E/G#]to
+      Minha [A]alma [A/C#]trans[D4]bor[D]dar.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

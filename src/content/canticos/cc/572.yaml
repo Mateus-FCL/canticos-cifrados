@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 572
 titulo: Dormir em Cristo
 versoes:
-  - chordpro: |-
-      Dormir em Cristo é muito bom,
-      Já livre de perturbação,
-      Fruindo, assim, ditoso dom:
-      Do mundo ter libertação.
+  - tom: D
+    chordpro: |-
+      [D]Dormir em Cristo é muito [A]bom,
+      [A7]Já livre de perturba[D]ção,
+      [D]Fruindo as[D7]sim ditoso [G]dom:
+      Do mundo [D]ter li[A7]berta[D]ção.
 
-      Dormindo em Cristo o nosso irmão,
-      Já livre está de todo mal;
-      Não sofre dor nem tentação,
-      Já goza a vida perenal.
+      [D]Dormindo em Cristo o nosso ir[A]mão,
+      [A7]Já livre está de todo [D]mal,
+      [D]Não sofre [D7]dor nem tenta[G]ção,
+      Já goza a [D]vida pe[A7]re[D]nal.
 
-      Dormindo em Cristo o nosso irmão,
-      Bem junto está do Salvador;
-      Já goza a santa comunhão
-      Com os remidos do Senhor.
+      [D]Dormindo em Cristo o nosso ir[A]mão
+      [A7]Bem junto está do Salva[D]dor;
+      [D]Já goza a [D7]santa comu[G]nhão
+      Com os re[D]midos [A7]do Se[D]nhor.
 
-      Dormir em Cristo é estar em paz;
-      O despertar, supremo bem,
-      Pois ele transportar-nos faz
-      Ao gozo divinal de além.
+      [D]Dormir em Cristo é estar em [A]paz;
+      [A7]O despertar, supremo [D]bem,
+      [D]Pois Ele [D7]transportar-nos [G]faz
+      Ao gozo di[D]vinal [A7]de a[D]lém.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

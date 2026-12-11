@@ -1,67 +1,69 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 425
 titulo: Perdido Andei
 versoes:
-  - chordpro: |-
-      Perdido neste mundo andei,
-      Imerso em sua escuridão;
-      Em vãs promessas confiei;
-      Não tinha Deus, nem salvação.
+  - tom: Bb
+    chordpro: |-
+      Per[Bb]dido neste mundo an[F]dei,
+      I[Eb]merso em [C]sua escuri[F]dão;
+      Em [Bb]vãs promessas confiei;
+      Não [Eb]tinha [F]Deus, nem salva[Bb]ção.
 
       {soc: Coro}
-      Perdido andei, mas me salvei,
-      Sendo guiado pela luz,
-      Que no Calvário avistei
-      E me levou ao Rei Jesus!
+      Perdido an[F]dei, mas me sal[Bb]vei,
+      Sendo guia[Eb]do pela [F]luz,
+      Que no Cal[Gm]vário [Eb]avis[Cm]tei
+      E me le[F]vou ao Rei Je[Bb]sus!
       {eoc}
 
       Sem forças 'stava pra viver,
       Sem nada mais eu esperar;
-      Quando uma luz eu pude ver,
-      Que veio me iluminar.
+      Quan[Bb]do uma luz eu pude ver,
+      Que [Eb]veio [F]me ilumi[Bb]nar.
 
       {soc: Coro}
-      Perdido andei, mas me salvei,
-      Sendo guiado pela luz,
-      Que no Calvário avistei
-      E me levou ao Rei Jesus!
+      Perdido an[F]dei, mas me sal[Bb]vei,
+      Sendo guia[Eb]do pela [F]luz,
+      Que no Cal[Gm]vário [Eb]avis[Cm]tei
+      E me le[F]vou ao Rei Je[Bb]sus!
       {eoc}
 
       Fitei a luz e logo cri,
       E muito alegre eu fiquei;
-      Prazer do céu também senti;
-      Quando essa luz eu abracei.
+      Pra[Bb]zer do céu também senti;
+      Quan[Eb]do essa [F]luz eu abra[Bb]cei.
 
       {soc: Coro}
-      Perdido andei, mas me salvei,
-      Sendo guiado pela luz,
-      Que no Calvário avistei
-      E me levou ao Rei Jesus!
+      Perdido an[F]dei, mas me sal[Bb]vei,
+      Sendo guia[Eb]do pela [F]luz,
+      Que no Cal[Gm]vário [Eb]avis[Cm]tei
+      E me le[F]vou ao Rei Je[Bb]sus!
       {eoc}
 
-      Confesso com satisfação,
-      Que nessa luz me sinto bem;
-      A paz entrou no coração,
-      Porque vi um abrigo além.
+      Con[Bb]fesso com satisfa[F]ção,
+      Que [Eb]nessa [C]luz me sinto [F]bem;
+      A [Bb]paz entrou no coração,
+      Por[Eb]que vi [F]um abrigo a[Bb]lém.
 
       {soc: Coro}
-      Perdido andei, mas me salvei,
-      Sendo guiado pela luz,
-      Que no Calvário avistei
-      E me levou ao Rei Jesus!
+      Perdido an[F]dei, mas me sal[Bb]vei,
+      Sendo guia[Eb]do pela [F]luz,
+      Que no Cal[Gm]vário [Eb]avis[Cm]tei
+      E me le[F]vou ao Rei Je[Bb]sus!
       {eoc}
 
-      Nos braços do Senhor Jesus,
-      Prazer eu tenho em viver,
-      Unido à salvadora luz,
-      Que Cristo veio me trazer.
+      Nos [Bb]braços do Senhor Je[F]sus,
+      Pra[Eb]zer eu [C]tenho em vi[F]ver,
+      U[Bb]nido à salvadora luz,
+      Que [Eb]Cristo [F]veio me tra[Bb]zer.
 
       {soc: Coro}
-      Perdido andei, mas me salvei,
-      Sendo guiado pela luz,
-      Que no Calvário avistei
-      E me levou ao Rei Jesus!
+      Perdido an[F]dei, mas me sal[Bb]vei,
+      Sendo guia[Eb]do pela [F]luz,
+      Que no Cal[Gm]vário [Eb]avis[Cm]tei
+      E me le[F]vou ao Rei Je[Bb]sus!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

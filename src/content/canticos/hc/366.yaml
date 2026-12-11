@@ -1,79 +1,81 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 366
 titulo: O Nascimento de Jesus
 versoes:
-  - chordpro: |-
-      Em Belém nasceu Jesus,
-      Nosso grande Redentor,
-      Sendo a bendita luz
-      Para um mundo pecador.
+  - tom: Ab
+    chordpro: |-
+      Em Be[Ab]lém nasceu Je[Eb]sus,
+      Nosso [Eb]grande Reden[Ab]tor,
+      Sendo [Ab]a bendita [Db]luz
+      Para um [Eb]mundo peca[Ab]dor.
 
       {soc: Coro}
-      Oh! Aleluia a Cristo Jesus,
-      O Enviado, Filho de Deus!
-      Gozo e luz que vida produz,
-      Cristo trouxe lá dos céus!
+      Oh! Ale[Db]luia a Cristo Je[Ab]sus,
+      O En[Eb]viado, Filho de [Ab]Deus!
+      Gozo e [Db]luz que vida pro[Ab]duz,
+      Cristo [Ab]trouxe [Eb]lá dos [Ab]céus!
       {eoc}
 
-      Com pastores, a Belém
-      Vamos a Jesus louvar,
-      Nossa gratidão, também,
-      Dar a quem nos quis salvar.
+      Com pas[Ab]tores, a Be[Eb]lém
+      Vamos [Eb]a Jesus lou[Ab]var,
+      Nossa [Ab]gratidão, tam[Db]bém,
+      Dar a [Eb]quem nos quis sal[Ab]var.
 
       {soc: Coro}
-      Oh! Aleluia a Cristo Jesus,
-      O Enviado, Filho de Deus!
-      Gozo e luz que vida produz,
-      Cristo trouxe lá dos céus!
+      Oh! Ale[Db]luia a Cristo Je[Ab]sus,
+      O En[Eb]viado, Filho de [Ab]Deus!
+      Gozo e [Db]luz que vida pro[Ab]duz,
+      Cristo [Ab]trouxe [Eb]lá dos [Ab]céus!
       {eoc}
 
-      Em humilde adoração
-      A Jesus, sim, ofertar
-      Nosso grato coração,
-      Que sentiu o amor sem par.
+      Em hu[Ab]milde adora[Eb]ção
+      A Je[Eb]sus, sim, ofer[Ab]tar
+      Nosso [Ab]grato cora[Db]ção,
+      Que sen[Eb]tiu o amor sem [Ab]par.
 
       {soc: Coro}
-      Oh! Aleluia a Cristo Jesus,
-      O Enviado, Filho de Deus!
-      Gozo e luz que vida produz,
-      Cristo trouxe lá dos céus!
+      Oh! Ale[Db]luia a Cristo Je[Ab]sus,
+      O En[Eb]viado, Filho de [Ab]Deus!
+      Gozo e [Db]luz que vida pro[Ab]duz,
+      Cristo [Ab]trouxe [Eb]lá dos [Ab]céus!
       {eoc}
 
-      Lá do céu Jesus desceu,
-      Fez-se homem, sendo Deus;
-      Nossas dores padeceu,
-      Pra levar-nos para os céus.
+      Lá do [Ab]céu Jesus des[Eb]ceu,
+      Fez-[Eb]se homem, sendo [Ab]Deus;
+      Nossas [Ab]dores pade[Db]ceu,
+      Pra le[Eb]var-nos para os [Ab]céus.
 
       {soc: Coro}
-      Oh! Aleluia a Cristo Jesus,
-      O Enviado, Filho de Deus!
-      Gozo e luz que vida produz,
-      Cristo trouxe lá dos céus!
+      Oh! Ale[Db]luia a Cristo Je[Ab]sus,
+      O En[Eb]viado, Filho de [Ab]Deus!
+      Gozo e [Db]luz que vida pro[Ab]duz,
+      Cristo [Ab]trouxe [Eb]lá dos [Ab]céus!
       {eoc}
 
-      Demos glória, glória a Deus,
-      Pelo dom do Seu amor!
-      Louvaremos, sim, nos céus,
-      A Jesus, com mais fervor.
+      Demos [Ab]glória, glória a [Eb]Deus,
+      Pelo [Eb]dom do Seu a[Ab]mor!
+      Louva[Ab]remos, sim, nos [Db]céus,
+      A Je[Eb]sus, com mais fer[Ab]vor.
 
       {soc: Coro}
-      Oh! Aleluia a Cristo Jesus,
-      O Enviado, Filho de Deus!
-      Gozo e luz que vida produz,
-      Cristo trouxe lá dos céus!
+      Oh! Ale[Db]luia a Cristo Je[Ab]sus,
+      O En[Eb]viado, Filho de [Ab]Deus!
+      Gozo e [Db]luz que vida pro[Ab]duz,
+      Cristo [Ab]trouxe [Eb]lá dos [Ab]céus!
       {eoc}
 
-      Cantam anjos, glória a Deus!
-      Para os homens santa paz!
-      Cantam glória os filhos Seus:
-      Salve o Rei, que gozo traz.
+      Can[Ab]tam anjos, glória a [Eb]Deus!
+      Para os [Eb]homens santa [Ab]paz!
+      Cantam [Ab]glória os filhos [Db]Seus:
+      Salve o [Eb]Rei, que gozo [Ab]traz.
 
       {soc: Coro}
-      Oh! Aleluia a Cristo Jesus,
-      O Enviado, Filho de Deus!
-      Gozo e luz que vida produz,
-      Cristo trouxe lá dos céus!
+      Oh! Ale[Db]luia a Cristo Je[Ab]sus,
+      O En[Eb]viado, Filho de [Ab]Deus!
+      Gozo e [Db]luz que vida pro[Ab]duz,
+      Cristo [Ab]trouxe [Eb]lá dos [Ab]céus!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

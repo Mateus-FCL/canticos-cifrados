@@ -1,32 +1,28 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 559
 titulo: Fim do Ano
 versoes:
-  - chordpro: |-
-      Já termina o ano velho;
-      Damos a Jesus louvor,
-      Que do mal nos tem guardado
-      Todo este ano com amor.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Já ter[F]mina o [F7]ano [Bb]velho; [Bb/D]Damos a [Eb]Jesus lou[D7]vor,
+      [G7]Que do [C7]mal nos [F7]tem guar[Bb]dado,
+      [Bb7]Todo [Eb]este a[F]no com a[Bb]mor.
 
-      Cristo eterno, te rogamos
-      Que na eternidade além,
-      De teu Pai, no trono excelso,
-      Nós gozemos todo bem.
+      [Bb]Cristo e[F]terno, [F7]te ro[Bb]gamos, [Bb/D]Que na e[Eb]ternidade a[D7]lém,
+      [G7]De teu [C7]Pai, no [F7]trono ex[Bb]celso,
+      [Bb7]Nós go[Eb]zemos [F]todo [Bb]bem.
 
-      A verdade em nós conserva;
-      Tem nossa alma em proteção;
-      De doutrina falsa e ímpia
-      Livra nosso coração.
+      [Bb]A ver[F]dade em [F7]nós con[Bb]serva; [Bb/D]Tem nossa [Eb]alma em prote[D7]ção;
+      [G7]De dou[C7]trina [F7]falsa e [Bb]ímpia,
+      [Bb7]Livra [Eb]nosso [F]cora[Bb]ção.
 
-      Do pecado nos afasta,
-      Nossos passos vem guiar,
-      E, esquecidas nossas culpas,
-      Um bom ano vem nos dar.
+      [Bb]Do pe[F]cado [F7]nos a[Bb]fasta, [Bb/D]Nossos [Eb]passos vem gui[D7]ar,
+      [G7]E, esque[C7]cidas [F7]nossas [Bb]culpas,
+      [Bb7]Um bom [Eb]ano [F]vem nos [Bb]dar.
 
-      Dá-nos vida santa e justa,
-      Em teus passos sempre andar,
-      E, no dia derradeiro,
-      Junto a ti feliz lugar.
+      [Bb]Dá-nos [F]vida [F7]santa e [Bb]justa, [Bb/D]Em teus [Eb]passos sempre an[D7]dar,
+      [G7]E, no [C7]dia [F7]derra[Bb]deiro, [Bb7]Junto a [Eb]ti fe[F]liz lu[Bb]gar.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

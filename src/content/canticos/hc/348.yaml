@@ -1,46 +1,48 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 348
 titulo: Longe de Jesus
 versoes:
-  - chordpro: |-
-      Vagava longe de Jesus, em plena solidão,
-      Até que a preciosa luz encheu meu coração,
-      Assim, os meus pecados vi, qual negra escuridão;
-      Ao pé da cruz, então, caí, e recebi perdão.
+  - tom: Eb
+    chordpro: |-
+      Va[Cm]gava longe de Jesus, em plena soli[G]dão,
+      A[Cm]té que a preciosa luz encheu meu [Bb]cora[Eb]ção,
+      As[Bb]sim, os meus pe[Eb]cados vi, qual [Fm]negra es[Bb]curi[Eb]dão;
+      Ao [Bb]pé da cruz, en[Eb]tão, caí, [Cm]e re[Ab]cebi per[G]dão.
 
       {soc: Coro}
-      Cristo por mim sofrendo, lá na cruz morrendo,
-      Minh’alma salvou e meus grilhôes já quebrou
-      Aleluia!
-      Cristo por mim sofrendo, lá na cruz morrendo
-      Deu-me paz, perdão, no meu coração.
+      [Eb]Cristo por mim so[Bb]frendo, lá na cruz mor[Eb]rendo,
+      [Ab]Minh’alma sal[Eb]vou e [F]meus grilhôes já que[Bb]brou
+      Ale[Bb]luia!
+      [Eb]Cristo por mim so[Bb]frendo, lá na cruz mor[Eb]rendo
+      [Ab]Deu-me paz, [Eb]perdão, no [Fm]meu [Bb]cora[Eb]ção.
       {eoc}
 
       Jesus morreu em grande dor, a fim de me salvar,
-      Verteu Seu sangue expiador, que pôde me lavar:
-      Sem murmurar, sofreu Jesus por mim, vil pecador;
-      Por isso vim ao pé da cruz, vencido pelo amor.
+      Ver[Cm]teu Seu sangue expiador, que pôde [Bb]me la[Eb]var:
+      Sem [Bb]murmurar, so[Eb]freu Jesus por [Fm]mim, [Bb]vil peca[Eb]dor;
+      [Bb]Por isso vim ao [Eb]pé da cruz, ven[Cm]cido [Ab]pelo a[G]mor.
 
       {soc: Coro}
-      Cristo por mim sofrendo, lá na cruz morrendo,
-      Minh’alma salvou e meus grilhôes já quebrou
-      Aleluia!
-      Cristo por mim sofrendo, lá na cruz morrendo
-      Deu-me paz, perdão, no meu coração.
+      [Eb]Cristo por mim so[Bb]frendo, lá na cruz mor[Eb]rendo,
+      [Ab]Minh’alma sal[Eb]vou e [F]meus grilhôes já que[Bb]brou
+      Ale[Bb]luia!
+      [Eb]Cristo por mim so[Bb]frendo, lá na cruz mor[Eb]rendo
+      [Ab]Deu-me paz, [Eb]perdão, no [Fm]meu [Bb]cora[Eb]ção.
       {eoc}
 
-      Escuta a voz do Salvador que chama-te pra luz;
-      Confessa-te um pecador, e vem ao bom Jesus,
-      Que te dará real poder, o gozo e paz de Deus;
-      E quando tudo fenecer, tu viverás no céu.
+      Es[Cm]cuta a voz do Salvador que chama-te pra [G]luz;
+      Con[Cm]fessa-te um pecador, e vem ao [Bb]bom Je[Eb]sus,
+      [Bb]Que te dará [Eb]real poder, o [Fm]gozo e [Bb]paz de [Eb]Deus;
+      E [Bb]quando tudo [Eb]fenecer, tu [Cm]vive[Ab]rás no [G]céu.
 
       {soc: Coro}
-      Cristo por mim sofrendo, lá na cruz morrendo,
-      Minh’alma salvou e meus grilhôes já quebrou
-      Aleluia!
-      Cristo por mim sofrendo, lá na cruz morrendo
-      Deu-me paz, perdão, no meu coração.
+      [Eb]Cristo por mim so[Bb]frendo, lá na cruz mor[Eb]rendo,
+      [Ab]Minh’alma sal[Eb]vou e [F]meus grilhôes já que[Bb]brou
+      Ale[Bb]luia!
+      [Eb]Cristo por mim so[Bb]frendo, lá na cruz mor[Eb]rendo
+      [Ab]Deu-me paz, [Eb]perdão, no [Fm]meu [Bb]cora[Eb]ção.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

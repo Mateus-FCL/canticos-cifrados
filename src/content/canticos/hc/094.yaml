@@ -1,71 +1,73 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 94
 titulo: Na Jerusalém de Deus
 versoes:
-  - chordpro: |-
-      Quando a luta desta vida
-      Trabalhosa se findar,
-      O adeus a este mundo vamos dar;
-      Para o céu então iremos,
-      Com Jesus nos encontrar
-      Na Jerusalém de Deus.
+  - tom: A
+    chordpro: |-
+      Quando a [A]luta desta [D/A]vida
+      Trabalho[A]sa se findar,
+      O a[A]deus a este mundo vamos [E]dar;
+      Para o [A]céu então iremos,
+      Com Je[D]sus nos encon[A]trar
+      Na Je[D]rusa[E]lém de [A]Deus.
 
       {soc: Coro}
       Oh! que gozo e alegria,
-      Quando o povo ali chegar,
-      Em Jerusalém! Em Jerusalém!
+      Quando o po[A]vo ali chegar,
+      Em Je[E]rusalém! Em Je[A]rusalém!
       Sempre ali cantando hosanas,
-      Pois o Rei no trono esta,
-      Na Jerusalém de Deus.
+      Pois o [A]Rei no trono esta,
+      Na Je[E]rusalém de [A]Deus.
       {eoc}
 
-      O caminho é extenso,
-      Mas Jesus vai me guiar,
-      Quando, pelas provações aqui passar;
-      Pois olhando nEle, eu sigo.
-      Para brevemente estar,
-      Na Jerusalém de Deus.
+      O ca[A]minho é ex[D/A]tenso,
+      Mas Je[A]sus vai me guiar,
+      Quando, pe[A]las provações aqui pas[E]sar;
+      Pois o[A]lhando nEle, eu sigo.
+      Para [D]brevemente es[A]tar,
+      Na Je[D]rusa[E]lém de [A]Deus.
 
       {soc: Coro}
       Oh! que gozo e alegria,
-      Quando o povo ali chegar,
-      Em Jerusalém! Em Jerusalém!
+      Quando o po[A]vo ali chegar,
+      Em Je[E]rusalém! Em Je[A]rusalém!
       Sempre ali cantando hosanas,
-      Pois o Rei no trono esta,
-      Na Jerusalém de Deus.
+      Pois o [A]Rei no trono esta,
+      Na Je[E]rusalém de [A]Deus.
       {eoc}
 
-      Ao sairmos deste mundo,
-      Para a divina! mansão,
-      Gozaremos a perfeita salvação;
-      E Jesus contemplaremos
-      A estender-nos Sua mão,
-      Na Jerusalém de Deus.
+      Ao [A]sairmos deste [D]mundo,
+      Para a [A]divina! mansão,
+      Goza[A]remos a perfeita salva[E]ção;
+      E Je[A]sus contemplaremos
+      A esten[D]der-nos Sua [A]mão,
+      Na Je[D]rusa[E]lém de [A]Deus.
 
       {soc: Coro}
       Oh! que gozo e alegria,
-      Quando o povo ali chegar,
-      Em Jerusalém! Em Jerusalém!
+      Quando o po[A]vo ali chegar,
+      Em Je[E]rusalém! Em Je[A]rusalém!
       Sempre ali cantando hosanas,
-      Pois o Rei no trono esta,
-      Na Jerusalém de Deus.
+      Pois o [A]Rei no trono esta,
+      Na Je[E]rusalém de [A]Deus.
       {eoc}
 
-      Quando, unidos com os salvos,
-      Lá na pátria do Senhor,
-      Contemplarmos a Jesus, o Salvador,
-      Sempre nos alegraremos
-      Onde há perfeito amor;
-      Na Jerusalém de Deus.
+      Quando, u[A]nidos com os [D/A]salvos,
+      Lá na [A]pátria do Senhor,
+      Contem[A]plarmos a Jesus, o Salva[E]dor,
+      Sempre [A]nos alegraremos
+      Onde [D]há perfeito a[A]mor;
+      Na Je[D]rusa[E]lém de [A]Deus.
 
       {soc: Coro}
       Oh! que gozo e alegria,
-      Quando o povo ali chegar,
-      Em Jerusalém! Em Jerusalém!
+      Quando o po[A]vo ali chegar,
+      Em Je[E]rusalém! Em Je[A]rusalém!
       Sempre ali cantando hosanas,
-      Pois o Rei no trono esta,
-      Na Jerusalém de Deus.
+      Pois o [A]Rei no trono esta,
+      Na Je[E]rusalém de [A]Deus.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

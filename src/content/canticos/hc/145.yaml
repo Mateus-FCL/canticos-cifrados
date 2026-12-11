@@ -1,51 +1,53 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 145
 titulo: União do Crente Com Seu Senhor
 versoes:
-  - chordpro: |-
-      A minha alma Te ama, ó Senhor!
-      E desfalece sedenta de amor;
-      meu consolo na aflição,
-      E luz perfeIta na escuridão;
-      Meu verdadeiro pão.
+  - tom: Db
+    chordpro: |-
+      [Db]A [Gb/Db]minha [Db]alma Te ama, ó Se[Ab]nhor!
+      [Ab]E desfalece sedenta de a[Db]mor;
+      [Db]meu consolo na aflição,
+      E [Db]luz perfeIta na escuridão;
+      Meu [Db]verda[Ab]deiro [Db]pão.
 
       {soc: Coro}
-      A minha alma ama-Te; Senhor,
-      De Ti só recebe vida e amor!
+      [Db]A mi[Gb]nha alma [Ab]ama-Te; Se[Db]nhor,
+      [Db]De Ti só re[Gb]cebe [Ab]vida e a[Db]mor!
       {eoc}
 
-      A minha alma Te ama, ó Senhor!
-      Almeja sempre andar no Teu temor:
-      Tu vives já no meu coração
-      E guias-me pela Tua mão;
-      És minha salvação.
+      [Db]A mi[Db]nha alma Te ama, ó Se[Ab]nhor!
+      [Ab]Almeja sempre andar no Teu te[Db]mor:
+      [Db]Tu vives já no meu coração
+      E [Db]guias-me pela Tua mão;
+      És [Db]minha [Ab]salva[Db]ção.
 
       {soc: Coro}
-      A minha alma ama-Te; Senhor,
-      De Ti só recebe vida e amor!
+      [Db]A mi[Gb]nha alma [Ab]ama-Te; Se[Db]nhor,
+      [Db]De Ti só re[Gb]cebe [Ab]vida e a[Db]mor!
       {eoc}
 
-      A minha alma Te ama, ó Senhor!
-      A Tua face procura com fervor:
-      Desejo ter a celeste paz,
-      O gozo santo, que satisfaz,
-      E salvação veraz.
+      [Db]A [Gb]mi[Db]nha [Db]alma Te ama, ó Se[Ab]nhor!
+      [Ab]A Tua face procura com fer[Db]vor:
+      De[Db]sejo ter a celeste paz,
+      O [Db]gozo santo, que satisfaz,
+      E [Db]salva[Ab]ção ve[Db]raz.
 
       {soc: Coro}
-      A minha alma ama-Te; Senhor,
-      De Ti só recebe vida e amor!
+      [Db]A mi[Gb]nha alma [Ab]ama-Te; Se[Db]nhor,
+      [Db]De Ti só re[Gb]cebe [Ab]vida e a[Db]mor!
       {eoc}
 
-      A minha alma Te ama, ó Senhor!
-      Por mim sofreste incomparável dor;
-      Teu nome quero, aqui louvar;
-      Os Teus preceitos e leis honrar,
-      E sempre em Ti pensar.
+      [Db]A minha [Db]alma Te ama, ó Se[Ab]nhor!
+      [Ab]Por mim sofreste incomparável [Db]dor;
+      Teu [Db]nome quero, aqui louvar;
+      Os [Db]Teus preceitos e leis honrar,
+      E [Db]sempre em [Ab]Ti pen[Db]sar.
 
       {soc: Coro}
-      A minha alma ama-Te; Senhor,
-      De Ti só recebe vida e amor!
+      [Db]A mi[Gb]nha alma [Ab]ama-Te; Se[Db]nhor,
+      [Db]De Ti só re[Gb]cebe [Ab]vida e a[Db]mor!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

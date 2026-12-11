@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 271
 titulo: Na Mansão do Salvador
 versoes:
-  - chordpro: |-
-      Lá na mansão do Salvador,
-      Não há, jamais, tribulação;
-      Nenhum pesar, nenhuma dor,
-      Que me quebrante o coração.
+  - tom: Ab
+    chordpro: |-
+      Lá na man[Ab]são do Salva[Db]dor,
+      Não há, ja[Ab]mais, tribula[Eb]ção;
+      Nenhum pe[Ab]sar, nenhuma [Db]dor,
+      Que me que[Eb]brante o cora[Ab]ção.
 
       {soc: Coro}
-      Ali não há tristeza e dor,
-      Nenhum pesar, nem aflição;
-      Quando eu estiver morando lá
-      Direi: Não há tribulação.
+      Ali não [Ab]há tristeza e [Eb]dor,
+      Nenhum pe[Eb]sar, nem afli[Ab]ção;
+      Quando eu es[Ab]tiver morando [Db]lá
+      Direi: Não [Eb]há tribula[Ab]ção.
       {eoc}
 
-      Pra mim é triste estar aqui,
-      Mui longe, sim, do Salvador,
-      Pois moram já com Ele ali,
-      Os salvos pelo Seu amor.
+      Pra mim é [Ab]triste estar a[Db]qui,
+      Mui longe, [Ab]sim, do Salva[Eb]dor,
+      Pois mo[Ab]ram já com Ele a[Db]li,
+      Os salvos [Eb]pelo Seu a[Ab]mor.
 
       {soc: Coro}
-      Ali não há tristeza e dor,
-      Nenhum pesar, nem aflição;
-      Quando eu estiver morando lá
-      Direi: Não há tribulação.
+      Ali não [Ab]há tristeza e [Eb]dor,
+      Nenhum pe[Eb]sar, nem afli[Ab]ção;
+      Quando eu es[Ab]tiver morando [Db]lá
+      Direi: Não [Eb]há tribula[Ab]ção.
       {eoc}
 
-      Perfeito amor encontrarei,
-      Lá na mansão do meu Senhor,
-      Completa paz, ai terei,
-      Pois me dará o Salvador.
+      Perfeito a[Ab]mor encontra[Db]rei,
+      Lá na man[Ab]são do meu Se[Eb]nhor,
+      Completa [Ab]paz, ai te[Db]rei,
+      Pois me da[Eb]rá o Salva[Ab]dor.
 
       {soc: Coro}
-      Ali não há tristeza e dor,
-      Nenhum pesar, nem aflição;
-      Quando eu estiver morando lá
-      Direi: Não há tribulação.
+      Ali não [Ab]há tristeza e [Eb]dor,
+      Nenhum pe[Eb]sar, nem afli[Ab]ção;
+      Quando eu es[Ab]tiver morando [Db]lá
+      Direi: Não [Eb]há tribula[Ab]ção.
       {eoc}
 
-      Estando lá. eu gozarei
-      De toda a bênção divinal;
-      Também, com Cristo reinarei,
-      Na Sua glória eternal.
+      Estando [Ab]lá. eu goza[Db]rei
+      De toda a [Ab]bênção divi[Eb]nal;
+      Também, com [Ab]Cristo reina[Db]rei,
+      Na Sua [Eb]glória eter[Ab]nal.
 
       {soc: Coro}
-      Ali não há tristeza e dor,
-      Nenhum pesar, nem aflição;
-      Quando eu estiver morando lá
-      Direi: Não há tribulação.
+      Ali não [Ab]há tristeza e [Eb]dor,
+      Nenhum pe[Eb]sar, nem afli[Ab]ção;
+      Quando eu es[Ab]tiver morando [Db]lá
+      Direi: Não [Eb]há tribula[Ab]ção.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

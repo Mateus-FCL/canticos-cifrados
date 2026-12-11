@@ -1,50 +1,37 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 209
 titulo: Venham Escutar
 versoes:
-  - chordpro: |-
-      Desprezado foi o verbo
-      Por aqueles que criou;
-      Não obstante, as nossas dores
-      Ele foi quem as levou;
-      Foi por esses sofrimentos
-      Que alcançamos nós a paz;
-      Sua morte no Calvário
-      Para nós a vida traz.
+  - tom: D
+    chordpro: |-
+      [D]Desprezado foi o Verbo por aqueles [A7]que cri[D]ou,
+      [D/F#]Não obs[G]tante, as nossas dores, [D/F#]Ele [E]foi quem [E/D]as le[A/C#]vou;
+      [A7]Foi por [D]esses sofri[D/F#]mentos que alcan[G]çamos nós a [E/G#]paz;
+      Sua [A7]morte no Calvário para [D]nós a [G]vida [D]traz.
 
-      Ele foi desamparado
-      Para termos proteção,
-      E por nós se fez pecado
-      Para dar-nos retidão;
-      Sim, do seu querido Filho
-      Deus o rosto desviou,
-      Nessa ocasião solene
-      Quando Cristo nos salvou.
+      {soc: Coro}
+      [D]Venham todos es[A7]cu[D]tar: [A7] [A]
+      [D/F#]Salva[G]ção [E/G#] Deus quer vos [A7]dar,
+      Entre[D]gando o Filho a[D/F#]mado,
+      Deus mos[G]trou-nos seu a[E/G#]mor,
+      Seu pro[A7]pósito benigno de sal[D]var [G]o peca[D]dor.
+      {eoc}
 
-      Para nós tem começado
-      Novo, refulgente dia;
-      Em lugar de triste choro,
-      Desfrutamos alegria;
-      E provamos hoje as bênçãos
-      Desse lar além, nos céus,
-      Onde moraremos juntos
-      Com Jesus e nosso Deus.
+      [D]Ele foi desamparado para termos [A7]prote[D]ção,
+      [D/F#]E por [G]nós se fêz pecado [D/F#]para [E]dar-nos [E/D]reti[A/C#]dão;
+      [A7]Sim, do [D]seu querido [D/F#]Filho Deus o [G]rosto desvi[E/G#]ou,
+      Nessa o[A7]casião solene quando [D]Cristo [G]nos sal[D]vou.
 
-      Provações de toda sorte
-      Não nos devem assustar.
-      Nem apertos, nem perigos
-      Nossa fé prejudicar;
-      Pois que Deus tem prometido
-      O seu povo proteger;
-      Por aquele que nos ama
-      Sempre havemos de vencer.
+      [D]Para nós tem começado novo, reful[A7]gente [D]dia;
+      [D/F#]Em lu[G]gar de triste choro, [D/F#]des[E]fruta[E/D]mos ale[A/C#]gria;
+      [A7]E pro[D]vamos hoje as [D/F#]bênçãos desse [G]lar além, nos [E/G#]céus,
+      Onde mo[A7]raremos juntos com Je[D]sus e [G]nosso [D]Deus.
 
-      Venham todos escutar:
-      Salvação Deus quer-vos dar,
-      Entregando o Filho amado,
-      Deus mostrou-nos seu amor,
-      Seu propósito benigno
-      De salvar o pecador.
+      [D]Provações de toda sorte não nos devem [A7]assus[D]tar,
+      [D/F#]Nem a[G]pertos, nem perigos [D/F#]nossa [E]fé preju[E/D]di[A/C#]car;
+      [A7]Pois que [D]Deus tem prome[D/F#]tido o seu [G]povo prote[E/G#]ger;
+      Por a[A7]quele que nos ama sempre ha[D]vemos [G]de ven[D]cer.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,27 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 435
 titulo: Ainda Há Lugar
 versoes:
-  - chordpro: |-
-      Oh, convidai-os, pois há lugar
-      No banquete celestial!
-      Sim, ide ajuntá-los, e a casa enchei
-      De famintos do pão real.
+  - tom: G
+    chordpro: |-
+      [G]Oh! convidai-os, pois [C/E]há [D/F#] lu - [G]gar,
+      [G/B]No ban[C]que-[G]te celes - [D7]ti - [A7]al; [D7]
+      Sim, [G]ide ajuntá-los, e a [C/E]casa [D/F#]en-[G]chei
+      [C]De fa[G]mintos do [D7]pão re[G]al.
 
-      Pelo caminhos, pelos valados,
-      Oh, ide, sim, proclamar
-      Que tudo, tudo já pronto está:
-      Não há de faltar lugar!
+      {soc: Coro}
+      [C]Pelos caminhos, [G]pelos va[G/B]lados!
+      [D]Oh! ide, [A7]sim, procla[D]mar
+      [D7]Que [G]tudo, [D]tudo já [Em]pronto [B7]es - [C]tá:
+      [C#°]Não [G/D]há de fal[C/D]tar [D]lu-[G]gar!
+      {eoc}
 
-      Oh, convidai-os, pois há lugar
-      Para todos que queiram vir!
-      Não sabem do amor eternal de Deus,
-      Que com gozo nos quer ouvir.
+      [G]Oh! convidai-os, pois [C/E]há [D/F#] lu - [G]gar,
+      [G/B]Para [C]to-[G]dos que quei-[D7]ram [A7]vir; [D7]
+      Não [G]sabem do amor e[C/E]ter[D/F#]nal de [G]Deus,
+      [C]Que com [G]gozo nos [D7]quer ou[G]vir.
 
-      Oh, convidai-os, pois há lugar!
-      É mensagem de um Deus de amor!
-      Deveis convidá-los, sem exceção,
-      Ao banquete do Salvador!
+      [G]Oh! convidai-os, pois [C/E]há [D/F#] lu - [G]gar,
+      [G/B]É men[C]sagem [G]de um Deus de [D7]a-[A7]mor! [D7]
+      De[G]veis convidá-los sem [C/E]ex - [D/F#]ce - [G]ção,
+      [C]Ao ban[G]quete do [D7]Salva[G]dor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 637
 titulo: Hino à Bandeira Nacional
 versoes:
-  - chordpro: |-
-      Salve lindo pendão da esperança!
-      Salve, símbolo augusto da paz!
-      Tua nobre presença à lembrança
-      A grandeza da Pátria nos traz.
+  - tom: Ab
+    chordpro: |-
+      [Ab]Salve [Eb]lindo pendão da espe[Ab]rança!
+      [Eb]Salve, símbolo augusto da paz!
+      [Ab]Tua [Eb]nobre presença à lem[Fm]brança
+      A gran[Db]deza da Pátria nos [C]traz.
 
       {soc: Coro}
-      Recebe o afeto que se encerra
-      Em nosso peito juvenil,
-      Querido símbolo da terra,
-      Da amada terra do Brasil!
+      Re[Db]cebe o a[Eb]feto que se en[Ab]cerra
+      Em nosso [Db]peito [Eb]juve[Ab]nil,
+      Que[Db]rido [Eb]símbolo [Ab]da terra,
+      Da a[Ab]mada terra [Eb]do Bra[Ab]sil!
       {eoc}
 
-      Em teu seio formoso retratas
-      Este céu de puríssimo azul,
-      A verdura sem-par destas matas,
-      E o esplendor do Cruzeiro do Sul.
+      [Ab]Em teu [Eb]seio formoso re[Ab]tratas
+      [Eb]Este céu de puríssimo azul,
+      [Ab]A ver[Eb]dura sem-par destas [Fm]matas,
+      E o es[Db]plendor do Cruzeiro do [C]Sul.
 
       {soc: Coro}
-      Recebe o afeto que se encerra
-      Em nosso peito juvenil,
-      Querido símbolo da terra,
-      Da amada terra do Brasil!
+      Re[Db]cebe o a[Eb]feto que se en[Ab]cerra
+      Em nosso [Db]peito [Eb]juve[Ab]nil,
+      Que[Db]rido [Eb]símbolo [Ab]da terra,
+      Da a[Ab]mada terra [Eb]do Bra[Ab]sil!
       {eoc}
 
-      Contemplando teu vulto sagrado,
-      Compreendemos o nosso dever,
-      E o Brasil. por seus filhos amado,
-      Poderoso e feliz há de ser.
+      [Ab]Contem[Eb]plando teu vulto sa[Ab]grado,
+      [Eb]Compreendemos o nosso dever,
+      [Ab]E o Bra[Eb]sil. por seus filhos a[Fm]mado,
+      Pode[Db]roso e feliz há de [C]ser.
 
       {soc: Coro}
-      Recebe o afeto que se encerra
-      Em nosso peito juvenil,
-      Querido símbolo da terra,
-      Da amada terra do Brasil!
+      Re[Db]cebe o a[Eb]feto que se en[Ab]cerra
+      Em nosso [Db]peito [Eb]juve[Ab]nil,
+      Que[Db]rido [Eb]símbolo [Ab]da terra,
+      Da a[Ab]mada terra [Eb]do Bra[Ab]sil!
       {eoc}
 
-      Sobre a imensa nação brasileira,
-      Nos momentos de festa ou de dor,
-      Paira sempre, sagrada bandeira,
-      Pavilhão da justiça e do amor!
+      [Ab]Sobre a i[Eb]mensa nação brasi[Ab]leira,
+      [Eb]Nos momentos de festa ou de dor,
+      [Ab]Paira [Eb]sempre, sagrada ban[Fm]deira,
+      Pavi[Db]lhão da justiça e do a[C]mor!
 
       {soc: Coro}
-      Recebe o afeto que se encerra
-      Em nosso peito juvenil,
-      Querido símbolo da terra,
-      Da amada terra do Brasil!
+      Re[Db]cebe o a[Eb]feto que se en[Ab]cerra
+      Em nosso [Db]peito [Eb]juve[Ab]nil,
+      Que[Db]rido [Eb]símbolo [Ab]da terra,
+      Da a[Ab]mada terra [Eb]do Bra[Ab]sil!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

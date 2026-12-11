@@ -1,31 +1,35 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 113
 titulo: O Dia Glorioso
 versoes:
-  - chordpro: |-
-      Regozijai-vos, sim, ó crentes,
-      O Senhor não tardará!
-      Já vem o dia mui glorioso
-      Em que Cristo voltará!
+  - tom: A
+    chordpro: |-
+      [A]Regozi[A/C#]jai-vos, [D]sim, ó [D/E]crentes,
+      O Se[A]nhor não [F#m]tarda[E7]rá!
+      Já [A]vem [D]o [C#7]dia [D]mui glorioso,
+      Em que [A]Cristo [E4]vol-[E]ta-[A]rá!
 
-      Ó dia triunfal de Cristo,
-      Quando lá do céu descer!
-      Estejamos prontos, jubilosos,
-      O Senhor a receber!
-      Regozijai-vos, sim, ó crentes!
-      O Senhor não tardará!
-      Já vem o dia mui glorioso
-      Em que Cristo voltará!
+      {soc: Coro}
+      [E]Ó [B7]di - [E]a [B7]tri - [E]un - fal de Cristo,
+      Quando [B7]lá do céu des[A]cer! [E]
+      [E]Esteja-[B7]mos [E]pron-[B7]tos, [E]jubilosos,
+      O Se[B7]nhor a rece[E]ber!
+      [A]Rego[A/C#]zijai-vos, [D]sim, ó [D/E]crentes!
+      O Se[A]nhor não [F#m]tarda[E7]rá!
+      Já [A]vem [D]o [C#7]dia [D]mui glorioso,
+      Em que [A]Cristo [E4]vol-[E]ta-[A]rá!
+      {eoc}
 
-      Eis, com milhares de milhares,
-      Sobre as nuvens Ele vem;
-      E todos juntos entraremos
-      Com Jesus na glória além!
+      [A]Eis, com mi[A/C#]lhares [D]de mi[D/E]lhares,
+      Sobre as [A]nuvens [F#m]Ele [E7]vem;
+      E [A]to-[D]dos [C#7]juntos en[D]traremos,
+      Com Je[A]sus na [E4]glória [E]a-[A]lém!
 
-      E então será glorificado
-      Nos remidos o Senhor;
-      E o mundo ficará pasmado,
-      Vendo a Cristo em seu fulgor!
+      [A]E então se[A/C#]rá [D]glori[D/E]ficado,
+      Nos re[A]midos [F#m]o Se[E7]nhor;
+      E o [A]mun-[D]do [C#7]fica[D]rá pasmado,
+      Vendo a [A]Cristo em [E4]seu [E]ful[A]gor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

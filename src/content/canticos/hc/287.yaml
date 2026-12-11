@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 287
 titulo: Oh, Foi o Sangue
 versoes:
-  - chordpro: |-
-      Oh, foi o sangue do Senhor
-      Que me salvou, sim, me salvou;
-      Sim, este sangue tem poder,
-      De toda a mancha me lavou.
+  - tom: C
+    chordpro: |-
+      Oh, [G]foi o sangue [C]do Senhor
+      Que me sal[G]vou, sim, me sal[C]vou;
+      Sim, [C]este sangue tem poder,
+      De [D]toda a mancha me la[G]vou.
 
       {soc: Coro}
       Jesus pra todos tem poder e salvação,
-      Meu amigo, a Ele vem, aceitando a remissão;
-      Glória ao Salvador! Glória ao meu Jesus!
-      O Seu sangue me salvou!
+      Meu ami[G]go, a Ele vem, acei[C]tando a remissão;
+      Glória ao [C]Salvador! Glória ao [F]meu Je[C]sus!
+      O Seu [C]sangue [G]me sal[C]vou!
       {eoc}
 
-      Oh! maravilha de amor
-      A mim mostrou, sim, me mostrou;
-      Jesus sofreu tão grande dor.
-      E tua vida resgatou.
+      Oh! [G]maravilha [C]de amor
+      A mim mos[G]trou, sim, me mos[C]trou;
+      Je[C]sus sofreu tão grande dor.
+      E [D]tua vida resga[G]tou.
 
       {soc: Coro}
       Jesus pra todos tem poder e salvação,
-      Meu amigo, a Ele vem, aceitando a remissão;
-      Glória ao Salvador! Glória ao meu Jesus!
-      O Seu sangue me salvou!
+      Meu ami[G]go, a Ele vem, acei[C]tando a remissão;
+      Glória ao [C]Salvador! Glória ao [F]meu Je[C]sus!
+      O Seu [C]sangue [G]me sal[C]vou!
       {eoc}
 
-      Em mim não há poder algum
-      Mui débil 'stou, mereço dó.
-      Mas por Jesus eu vencerei,
-      Ainda que eu seja pó.
+      Em [G]mim não há po[C]der algum
+      Mui débil 's[G]tou, mereço [C]dó.
+      Mas [C]por Jesus eu vencerei,
+      [D]Ainda que eu seja [G]pó.
 
       {soc: Coro}
       Jesus pra todos tem poder e salvação,
-      Meu amigo, a Ele vem, aceitando a remissão;
-      Glória ao Salvador! Glória ao meu Jesus!
-      O Seu sangue me salvou!
+      Meu ami[G]go, a Ele vem, acei[C]tando a remissão;
+      Glória ao [C]Salvador! Glória ao [F]meu Je[C]sus!
+      O Seu [C]sangue [G]me sal[C]vou!
       {eoc}
 
-      Meu Pai me deu o Consolador,
-      Pra me guiar, me iluminar,
-      Jamais temerei o tentador,
-      Jesus sempre há de me guardar.
+      Meu [G]Pai me deu o Con[C]solador,
+      Pra me [G]guiar, me ilumi[C]nar,
+      Ja[C]mais temerei o tentador,
+      Je[D]sus sempre há de me guar[G]dar.
 
       {soc: Coro}
       Jesus pra todos tem poder e salvação,
-      Meu amigo, a Ele vem, aceitando a remissão;
-      Glória ao Salvador! Glória ao meu Jesus!
-      O Seu sangue me salvou!
+      Meu ami[G]go, a Ele vem, acei[C]tando a remissão;
+      Glória ao [C]Salvador! Glória ao [F]meu Je[C]sus!
+      O Seu [C]sangue [G]me sal[C]vou!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

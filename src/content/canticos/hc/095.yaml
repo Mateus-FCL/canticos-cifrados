@@ -1,35 +1,37 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 95
 titulo: Ouve, ó Pecador
 versoes:
-  - chordpro: |-
-      Ouve, ouve, ó pecador!
-      Ouve bem, presta atenção
-      A Jesus, o Salvador,
-      Que do céu trouxe o perdão;
-      Ouve a Sua meiga voz;
-      Digna é de aceitação.
+  - tom: Bb
+    chordpro: |-
+      Ouve, [Bb]ouve, ó [Eb]peca[Bb]dor!
+      Ouve [Eb]bem, pres[F]ta aten[Bb]ção
+      A Je[F]sus, o Salva[Bb]dor,
+      Que do [F]céu trouxe o per[Bb]dão;
+      Ouve a [Bb]Sua [Eb]meiga [Bb]voz;
+      Digna [Eb]é de a[F]ceita[Bb]ção.
 
-      Ouve o que diz o Senhor,
-      Por Sua mensagem de amor;
-      "Será livre de temor
-      Todo que vier a Mim”;
-      Vem a Cristo, Salvador,
-      E aceita o Seu amor.
+      Ou[Bb]ve o que [Eb]diz o Se[Bb]nhor,
+      Por Sua [Eb]mensa[F]gem de a[Bb]mor;
+      "Será [F]livre de te[Bb]mor
+      Todo [F]que vier a [Bb]Mim”;
+      Vem a [Bb]Cristo, [Eb]Salva[Bb]dor,
+      E a[Eb]ceita o [F]Seu a[Bb]mor.
 
-      Ouve, ouve, ó pecador!
-      E medita com atenção;
-      Deixa o mundo enganador;
-      De Jesus, terás perdão;
-      Ele diz: “Quem crer em Mim,
-      Há de ter a Salvação”.
+      Ouve, [Bb]ouve, ó [Eb]peca[Bb]dor!
+      E me[Eb]dita com a[F]ten[Bb]ção;
+      Deixa o [F]mundo engana[Bb]dor;
+      De Je[F]sus, terás per[Bb]dão;
+      Ele [Bb]diz: “Quem [Eb]crer em [Bb]Mim,
+      Há de [Eb]ter a [F]Salva[Bb]ção”.
 
-      Ouvi já, amigos meus,
-      Não tenhais hesitação;
-      Vinde ao Filho, sim, de Deus;
-      Dai-Lhe o vosso coração;
-      Ele diz: “Quem crer em Mim,
-      Não terá condenação”.
+      Ouvi [Bb]já, a[Eb]migos [Bb]meus,
+      Não te[Eb]nhais he[F]sita[Bb]ção;
+      Vinde ao [F]Filho, sim, de [Bb]Deus;
+      Dai-Lhe o [F]vosso cora[Bb]ção;
+      Ele [Bb]diz: “Quem [Eb]crer em [Bb]Mim,
+      Não te[Eb]rá conde[F]na[Bb]ção”.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

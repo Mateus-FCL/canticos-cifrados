@@ -1,19 +1,21 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 309
 titulo: Ao Findar do Dia
 versoes:
-  - chordpro: |-
-      Finda a lida deste dia, ó bendito Salvador;
-      Eis-nos todos reunidos a cantar o Teu louvor;
-      Vem encher-nos do Teu santo e doce amor!
+  - tom: E
+    chordpro: |-
+      [E]Finda a lida [A]deste [E][A]dia, ó ben[E]dito [F#]Salva[B]dor;
+      [B]Eis-nos [E]todos [C#m]reu[F#]nidos [B]a can[E]tar o [B]Teu louvor;
+      [E]Vem en[A]cher-[E]nos [B]do Teu [E]santo e [B]doce a[E]mor!
 
-      A leitura da Palavra, vem, Senhor, abençoar,
-      E no coração dos crentes Teus ensinos vem gravar.
-      Tuas bênçãos continua a derramar!
+      [E]A leitura [A]da Pa[E]lavra, [A]vem, Se[E]nhor, a[F#]ben[B]çoar,
+      [B]E no [E]cora[C#m]ção dos [F#]crentes [B]Teus en[E]sinos [B]vem gravar.
+      [E]Tuas [A]bên[E]çãos [B]conti[E]nua [B]a der[E]ramar!
 
-      Congregados nos achamos constrangidos pelo amor
-      Que emana do Teu nome, ó amado Salvador;
-      Aprendendo no Teu livro, ó Senhor! Amém.
+      [E]Congregados [A]nos a[E]chamos [A]constran[E]gidos [F#]pelo a[B]mor
+      [B]Que e[E]mana [C#m]do Teu [F#]nome, [B]ó a[E]mado [B]Salvador;
+      [E]Apren[A]den[E]do [B]no Teu li[E]vro, [B]ó Se[E][A/E]nhor! A[E]mém.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

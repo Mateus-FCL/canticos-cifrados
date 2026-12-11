@@ -1,32 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 44
 titulo: A Linda História
 versoes:
-  - chordpro: |-
-      Cantarei a linda história
-      de Jesus, o Salvador,
-      que deixou seu lar na glória
-      pra salvar o pecador.
+  - tom: D
+    chordpro: |-
+      [D]Cantarei a [G]linda his[D]tória,
+      De Je[A7]sus, o Salva[D]dor,
+      Que deixou seu [G]lar na [D]glória,
+      Pra sal[A7]var o peca[D]dor.
 
-      Cantarei a linda história
-      de Jesus, meu Salvador;
-      cantarei na sua glória
-      com os santos, com fervor.
+      {soc: Coro}
+      Cantarei a [G]linda his[D]tória,
+      De Je[A]sus, meu [A/C#]Salva[D]dor;
+      Cantarei na [G]sua [D]glória,
+      Com os san[A]tos, [A/C#]com fer[D]vor.
+      {eoc}
 
-      Eu perdi-me e Ele achou-me,
-      longe, longe do meu lar;
-      abraçou-me então, tomou-me
-      pra com Ele eu ir morar.
+      Eu per[D]di-me e [G]Ele a[D]chou-me,
+      Longe, [A7]longe do meu [D]lar;
+      Abraçou-me en[G]tão, to[D]mou-me
+      Pra com [A7]Ele eu ir mo[D]rar.
 
-      Jesus Cristo deparou-me
-      quando fraco, pra morrer;
-      as feridas Ele untou-me
-      e livrou-me com poder.
+      Jesus [D]Cristo [G]depa[D]rou-me,
+      Quando [A7]fraco, pra mor[D]rer;
+      As feridas [G]Ele un[D]tou-me,
+      E li[A7]vrou-me com po[D]der.
 
-      Dias negros inda tenho,
-      sofrimento e dissabor;
-      mas a Ele eu tudo exponho,
-      e me livra com amor.
+      Dias [D]negros [G]inda [D]tenho,
+      Sofri[A7]mento e dissa[D]bor;
+      Mas a Ele eu [G]tudo ex[D]ponho,
+      E me [A7]livra com a[D]mor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

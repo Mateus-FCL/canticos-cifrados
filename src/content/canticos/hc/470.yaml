@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 470
 titulo: Batismo
 versoes:
-  - chordpro: |-
-      Tua graça. é Deus amado,
-      Vem agora conceder,
-      Aos que vão ser batizados,
-      Dá-lhes o Espírito e poder.
+  - tom: F
+    chordpro: |-
+      Tua [F]graça. é Deus amado,
+      Vem ago[C]ra conce[F]der,
+      Aos que [F]vão ser batizados,
+      Dá-lhes [Bb]o Espí[C]rito e po[F]der.
 
       {soc: Coro}
-      Com o Teu Espírito Santo,
-      Estas almas vem selar;
-      Dá-lhes vida e novo canto,
-      P’ra Tua glória conquistar.
+      Com o [Bb]Teu Espírito [F]Santo,
+      Estas [G]almas vem se[C]lar;
+      Dá-lhes vi[F]da e novo canto,
+      P’ra Tua [Bb]glória [C]conquis[F]tar.
       {eoc}
 
-      A fim de pra Ti viverem,
-      Mortos para o mundo estão;
-      Para o Espírito receberem,
-      Dá-lhes puro coração.
+      A fim [F]de pra Ti viverem,
+      Mortos [C]para o mundo es[F]tão;
+      Para o Es[F]pírito receberem,
+      Dá-lhes [Bb]puro [C]cora[F]ção.
 
       {soc: Coro}
-      Com o Teu Espírito Santo,
-      Estas almas vem selar;
-      Dá-lhes vida e novo canto,
-      P’ra Tua glória conquistar.
+      Com o [Bb]Teu Espírito [F]Santo,
+      Estas [G]almas vem se[C]lar;
+      Dá-lhes vi[F]da e novo canto,
+      P’ra Tua [Bb]glória [C]conquis[F]tar.
       {eoc}
 
-      Com Espírito por Deus dado,
-      Vem, ó vem já batizar,
-      Os que hoje seus pecados,
-      Vêm nas águas, sepultar.
+      Com Espí[F]rito por Deus dado,
+      Vem, ó [C]vem já bati[F]zar,
+      Os que [F]hoje seus pecados,
+      Vêm nas [Bb]águas, se[C]pul[F]tar.
 
       {soc: Coro}
-      Com o Teu Espírito Santo,
-      Estas almas vem selar;
-      Dá-lhes vida e novo canto,
-      P’ra Tua glória conquistar.
+      Com o [Bb]Teu Espírito [F]Santo,
+      Estas [G]almas vem se[C]lar;
+      Dá-lhes vi[F]da e novo canto,
+      P’ra Tua [Bb]glória [C]conquis[F]tar.
       {eoc}
 
-      Já contigo ressurgidos,
-      O Teu nome louvarão;
-      Em Jerusalém, vestidos;
-      Sim, de branco, reinarão!
+      Já con[F]tigo ressurgidos,
+      O Teu [C]nome louva[F]rão;
+      Em Je[F]rusalém, vestidos;
+      Sim, de [Bb]branco, [C]reina[F]rão!
 
       {soc: Coro}
-      Com o Teu Espírito Santo,
-      Estas almas vem selar;
-      Dá-lhes vida e novo canto,
-      P’ra Tua glória conquistar.
+      Com o [Bb]Teu Espírito [F]Santo,
+      Estas [G]almas vem se[C]lar;
+      Dá-lhes vi[F]da e novo canto,
+      P’ra Tua [Bb]glória [C]conquis[F]tar.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

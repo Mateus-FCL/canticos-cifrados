@@ -1,37 +1,39 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 392
 titulo: Extraviado
 versoes:
-  - chordpro: |-
-      Bem longe de Deus eu andava,
-      Um pobre perdido fui eu;
-      Pensava que fosse impossível
-      Entrar a minha alma no céu.
+  - tom: G
+    chordpro: |-
+      [G]Bem longe de [G/B]Deus eu an[C]da-[G]va,
+      Um [G]pobre per[G/B]dido fui [D7]eu
+      Pen[G]sava que [G7]fosse impos[C]sível
+      En[G/D]trar a mi[D7]nha alma no [G]céu.
 
-      Vaguei tão errante nas trevas,
-      Nem raio de luz vinha a mim,
-      E triste, cansada a minha alma,
-      Não via perdão para mim.
+      Va[G]guei tão er[G/B]rante nas [C]tre-[G]vas,
+      Nem [G]raio de [G/B]luz vinha a [D7]mim,
+      E [G]triste, can[G7]sada mi[C]nha alma,
+      Não [G/D]via per[D7]dão para [G]mim
 
-      Estando no meio das trevas,
-      Bem clara uma voz eu ouvi,
-      Dizendo-me: "Sou poderoso
-      Pra dar salvação hoje a ti."
+      Es[G]tando no [G/B]meio das [C]tre-[G]vas,
+      Bem [G]clara uma [G/B]voz eu ou[D7]vi
+      Di[G]zendo-me: “[G7]Sou pode[C]roso
+      Pra [G/D]dar salva[D7]ção hoje a [G]ti.”
 
-      Parei; era a voz do meu Mestre,
-      Falando palavras de amor;
-      Clamei: "Sou um pobre perdido;
-      Oh, tem compaixão, Salvador!"
+      Pa[G]rei, era a [G/B]voz do meu [C]Mes-[G]tre,
+      Fa[G]lando pa[G/B]lavras de a[D7]mor;
+      Cla[G]mei: “Sou um [G7]pobre per[C]dido,
+      Oh! [G/D]tem compai[D7]xão, Salva[G]dor!”
 
-      Então me entreguei a meu Mestre;
-      Feliz Jesus Cristo me fez.
-      A todos eu vou proclamando:
-      Foi ele que me satisfez.
+      En[G]tão me entre[G/B]guei a meu [C]Mes-[G]tre,
+      Fe[G]liz Jesus [G/B]Cristo me [D7]fez.
+      A [G]todos eu [G7]vou procla[C]mando:
+      Foi [G/D]ele que [D7]me satis[G]fez.
 
-      E quando, por graça de Cristo,
-      O céu alcançar afinal,
-      Louvores darei para sempre
-      A quem me deu vida eternal
+      E [G]quando, por [G/B]graça de [C]Cris-[G]to,
+      O [G]céu alcan[G/B]çar afi[D7]nal,
+      Lou[G]vores da[G7]rei para [C]sempre
+      A [G/D]quem me deu [D7]vida eter[G]nal.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

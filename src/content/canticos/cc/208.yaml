@@ -1,30 +1,33 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 208
 titulo: Justificação
 pessoas:
   - Philip P.Bliss(1838-1876)
 versoes:
-  - chordpro: |-
-      Das águas da vida quem queira beber,
-      Bem arrependido no Salvador crer.
-      Da pena da morte liberto será;
-      Pois Cristo a Seu povo do mal salvará!
+  - tom: A
+    chordpro: |-
+      [A]Das águas da vida quem [F#m]queira be[E]ber,
+      Bem arre[Bm]pendido no [E7]Salvador [A]crer,
+      [D/E]Da pena da [A]morte li[A/C#]berto se[D]rá,
+      Pois Cristo a seu [A/E]povo do [E7]mal salva[A]rá.
 
-      {c: Coro}
-      O Dom é de graça e Cristo é capaz,
-      De satisfazer com dulcíssima paz!
-      Ao homem que aceita Seu pleno perdão,
-      Sem outra esperança de obter salvação.
+      {soc: Coro}
+      O [D/E]dom é de [A]graça, e [F#m]Cristo é ca[E]paz
+      De satis[Bm]fazer com dul[E7]císsima [A]paz,
+      Ao [D/E]homem que a[A]ceite seu [A/C#]pleno per[D]dão,
+      Sem outra espe[A/E]rança de ob[E7]ter salva[A]ção.
+      {eoc}
 
-      Por meio do sangue que Cristo verteu,
-      Ficou consumado o resgate do réu.
-      E o Pai lhe oferece por Seu terno amor;
-      Lugar em Seu lar, com o bom Salvador!
+      Por [D/E]meio do [A]sangue que [F#m]Cristo ver[E]teu
+      Ficou consu[Bm]mado o res[E7]gate do [A]réu;
+      E o [D/E]Pai lhe ofe[A]rece, por [A/C#]seu terno a[D]mor,
+      Lugar em seu [A/E]lar, com o [E7]bom Salva[A]dor.
 
-      É Deus quem afirma que dá salvação,
-      De todo pecado concede perdão.
-      E então vos convida quem assim como estais;
-      Vós sem mais receios a Cristo venhais!
+      É [D/E]Deus quem a[A]firma que [F#m]dá salva[E]ção;
+      De todo pe[Bm]cado con[E7]cede per[A]dão;
+      E en[D/E]tão vos con[A]vida que as[A/C#]sim como es[D]tais,
+      Vós sem mais re[A/E]ceios a [E7]Cristo ve[A]nhais.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

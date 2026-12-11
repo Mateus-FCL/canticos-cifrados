@@ -1,29 +1,27 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 481
 titulo: Ao Lar Celestial
 versoes:
-  - chordpro: |-
-      À Pátria abençoada vou
-      Ansioso peregrino sou,
-      Em busca do feliz lugar
-      No qual eu hei de descansar.
+  - tom: G
+    chordpro: |-
+      [G]À pátria a[D4]ben[D]ço - [C/G]ada [G]vou, An[C]sioso pe[E7]regri[Am]no [A]sou,
+      [D7]Em [G]busca do fe[D7]liz lu[G/B]gar, [Bm]No [Em]qual eu [Am]hei de des[D]can[G]sar.
 
-      Oh, bela terra de esplendor,
-      Querida herança do Senhor;
-      Olhando, vejo, além do mar,
-      Que breve eu hei de atravessar,
-      A praia áurea, perenal,
-      Do lindo lar celestial.
+      {soc: Coro}
+      [D/C]Oh! bela [G/B]terra de esplendor,
+      Que[Bb°]rida he[Am7]rança [D]do Se[G]nhor
+      [Bm]O-[Em]lhando, [Am]vejo, a[D7]lém do mar,
+      Que breve eu [G]hei de a[D7]traves[G]sar,
+      [G/F]A [G/E]praia áurea, pe[G/D]re[Em]nal, Do [Am]lindo [D]lar ce[C/G]les[G]tial.
+      {eoc}
 
-      Comigo vai o meu Senhor,
-      Do mal me guarda com amor,
-      De paz inunda o coração
-      E dá-me eterna salvação.
+      [G]Comigo [D4]vai [D]o [C/G]meu Se[G]nhor,
+      Do mal me [C]guar-[E7]da com [Am]a[A]mor,
+      [D7]De [G]paz inunda o [D7]cora[G/B]ção, [Bm]E [Em]dá-me e[Am]terna salva[D]ção. [G]
 
-      Na vastidão celestial
-      Ressoa o canto angelical
-      Da triunfante multidão
-      Feliz por sua redenção.
+      [G]Na vasti[D4]dão [D]celes[C/G]tial, [G]Ressoa o [C]canto an[E7]geli[Am]cal [A]
+      [D7]Da [G]triunfante [D7]multi[G/B]dão, [Bm]Fe - [Em]liz por [Am]sua re[D]den[G]ção.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

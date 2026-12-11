@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 476
 titulo: Brilho Celeste
@@ -6,26 +6,29 @@ pessoas:
   - G.H.Cook
   - H.T.Zelley (1859-1942)
 versoes:
-  - chordpro: |-
-      Peregrinando vou pelos montes,
-      E pelos vales sempre na Luz!
-      Cristo promete nunca deixar-me,
-      Eis me convosco, disse Jesus.
+  - tom: G
+    chordpro: |-
+      [G]Peregrinando vou pelos [D]mon[C/D]tes
+      E pe[G]los [Em]val - [A7]es sempre na [Am7]luz! [C/D]
+      Cristo pro[G]mete nunca dei[D]xar-[C/D]me;
+      “Eis-me con[G]vos - [G/B]co,” [C]dis[D]se Je[G]sus. [F/G]
 
-      CORO:
-      Brilho celeste, brilho celeste,
-      Enche a minha alma, a glória dos céus!
-      Com aleluias sigo cantando,
-      Canto louvores, indo prá os céus!
+      {soc: Coro}
+      [G/B]Brilho ce[C]leste, brilho ce[G]leste!
+      [C/D]Enche a mi[G]nha al - [Am7]ma, [G/B]a [C7M]glória de [D]Deus! [C/D]
+      [C/D]Com ale[G]gria sigo can[D]tan[C/D]do,
+      Canto lou[G]vo - [G/B]res, [C]indo [D]pra os [G]céus! [F] [G]
+      {eoc}
 
-      Sombras à roda nuvens em cima,
-      O Salvador não hão de ocultar!
-      Ele é a Luz que nunca se apaga,
-      Junto a seu lado sempre hei de andar.
+      [G]Sombras à roda, nuvens em [D]ci[C/D]ma
+      O Salva[G]dor [Em]não [A7] hão de ocul[Am7]tar; [C/D]
+      Ele é a [G]luz que nunca se a[D]pa[C/D]ga,
+      Junto a seu [G]la - [G/B]do [C]sem[D]pre hei de an[G]dar. [F/G]
 
-      Vão me guiando raios benditos,
-      Que me conduzem para a mansão!
-      Mais e mais perto, o Mestre seguindo,
-      Canto os louvores da Salvação.
+      Vão me gui[G]ando raios ben[D]di[C/D]tos,
+      Que me con[G]du - [Em]zem [A7] para a man[Am7]são; [C/D]
+      Mais e mais [G]perto, o Mestre se[D]guin[C/D]do,
+      Canto lou[G]vo - [G/B]res [C]da [D]salva[G]ção. [F/G]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

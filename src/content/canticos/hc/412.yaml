@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 412
 titulo: Jesus Cristo, Bem Amado
 versoes:
-  - chordpro: |-
-      Glória ao Salvador divino.
-      Nosso guia e Redentor,
-      Glória seja ao Deus trino;
-      Aleluia ao Deus de amor!
+  - tom: G
+    chordpro: |-
+      Glória ao [G]Salvador di[D]vino.
+      Nosso [D]guia e Reden[G]tor,
+      Glória [G]seja ao Deus [D]trino;
+      Ale[D]luia ao Deus de a[G]mor!
 
       {soc: Coro}
-      Jesus Cristo, bem amado,
-      Poderoso Salvador,
-      Ele era ontem, é hoje,
-      Será sempre o Deus de amor!
+      Jesus [D]Cristo, bem a[G]mado,
+      Pode[A]roso Salva[D]dor,
+      Ele [G]era ontem, é [D]hoje,
+      Será [C]sempre o [D]Deus de a[G]mor!
       {eoc}
 
-      Alegrar-se todos devem
-      Pela grande salvação;
-      Honra e glória a Deus elevem,
-      Pois nos dá Seu galardão.
+      Ale[G]grar-se todos [D]devem
+      Pela [D]grande salva[G]ção;
+      Honra e [G]glória a Deus e[D]levem,
+      Pois nos [D]dá Seu galar[G]dão.
 
       {soc: Coro}
-      Jesus Cristo, bem amado,
-      Poderoso Salvador,
-      Ele era ontem, é hoje,
-      Será sempre o Deus de amor!
+      Jesus [D]Cristo, bem a[G]mado,
+      Pode[A]roso Salva[D]dor,
+      Ele [G]era ontem, é [D]hoje,
+      Será [C]sempre o [D]Deus de a[G]mor!
       {eoc}
 
-      Adorei a Deus, com canto,
-      Ele é compassivo e bom,
-      Ó divino Espírito Santo,
-      Desça sobre nós Teu dom.
+      Ado[G]rei a Deus, com [D]canto,
+      Ele é [D]compassivo e [G]bom,
+      Ó di[G]vino Espírito [D]Santo,
+      Desça [D]sobre nós Teu [G]dom.
 
       {soc: Coro}
-      Jesus Cristo, bem amado,
-      Poderoso Salvador,
-      Ele era ontem, é hoje,
-      Será sempre o Deus de amor!
+      Jesus [D]Cristo, bem a[G]mado,
+      Pode[A]roso Salva[D]dor,
+      Ele [G]era ontem, é [D]hoje,
+      Será [C]sempre o [D]Deus de a[G]mor!
       {eoc}
 
-      Ao Teu nome seja glória,
-      O bendito e bom Senhor!
-      Tu nos guias pra vitória,
-      Aleluia ao Redentor!
+      Ao Teu [G]nome seja [D]glória,
+      O ben[D]dito e bom Se[G]nhor!
+      Tu nos [G]guias pra vi[D]tória,
+      Ale[D]luia ao Reden[G]tor!
 
       {soc: Coro}
-      Jesus Cristo, bem amado,
-      Poderoso Salvador,
-      Ele era ontem, é hoje,
-      Será sempre o Deus de amor!
+      Jesus [D]Cristo, bem a[G]mado,
+      Pode[A]roso Salva[D]dor,
+      Ele [G]era ontem, é [D]hoje,
+      Será [C]sempre o [D]Deus de a[G]mor!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

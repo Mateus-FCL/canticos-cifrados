@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 216
 titulo: Louvai a Deus
 versoes:
-  - chordpro: |-
-      Louvai a Deus, com júbilo, cantando,
-      E Seu amor ao mundo anunciai!
-      De Cristo. as glórias, juntos celebrando;
-      Do Salvador, a fama publicai.
+  - tom: F
+    chordpro: |-
+      [F]Lou[C]vai a [F]Deus, com júbilo, cantando,
+      [Bb]E Seu a[F]mor ao [C]mundo anunciai!
+      [F]De [C]Cristo. as [F]glórias, juntos celebrando;
+      [Bb]Do Salva[C]dor, a fama publi[F]cai.
 
       {soc: Coro}
-      Os prodígios cantaremos
-      De Jesus, o Redentor;
-      Força, vida, bens daremos
-      P’ra falar do Seu amor!
+      [F]Os prodígios cantaremos
+      [C]De Jesus, o [F]Reden[A]tor;
+      [F]For[C]ça, [F]vida, bens daremos
+      P’[Bb]ra fa[C]lar do Seu a[F]mor!
       {eoc}
 
-      Louvei a Deus. Senhor onipotente,
-      A quem devemos nossa salvação,
-      Que habita os céus, porém, aqui presente.
-      Seguros, guia os Seus por Sua mão!
+      [F]Lou[C]vei a [F]Deus. Senhor onipotente,
+      [Bb]A quem de[F]vemos [C]nossa salvação,
+      [F]Que ha[C]bita os [F]céus, porém, aqui presente.
+      [Bb]Seguros, [C]guia os Seus por Sua [F]mão!
 
       {soc: Coro}
-      Os prodígios cantaremos
-      De Jesus, o Redentor;
-      Força, vida, bens daremos
-      P’ra falar do Seu amor!
+      [F]Os prodígios cantaremos
+      [C]De Jesus, o [F]Reden[A]tor;
+      [F]For[C]ça, [F]vida, bens daremos
+      P’[Bb]ra fa[C]lar do Seu a[F]mor!
       {eoc}
 
-      Louvai a Deus e alegres, adorai-O;
-      Mil graças demos por Seu grande amor;
-      Com a celeste multidão louvai-O,
-      Deus, sempiterno e nosso Redentor.
+      [F]Lou[C]vai a [F]Deus e alegres, adorai-O;
+      [Bb]Mil graças [F]demos [C]por Seu grande amor;
+      [F][C]Com a ce[F]leste multidão louvai-O,
+      [Bb]Deus, sempi[C]terno e nosso Reden[F]tor.
 
       {soc: Coro}
-      Os prodígios cantaremos
-      De Jesus, o Redentor;
-      Força, vida, bens daremos
-      P’ra falar do Seu amor!
+      [F]Os prodígios cantaremos
+      [C]De Jesus, o [F]Reden[A]tor;
+      [F]For[C]ça, [F]vida, bens daremos
+      P’[Bb]ra fa[C]lar do Seu a[F]mor!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

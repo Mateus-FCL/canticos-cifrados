@@ -1,46 +1,48 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 223
 titulo: Na Minh’Alma Reina a Paz
 versoes:
-  - chordpro: |-
-      Em escuridão, sem Jesus, me vi,
-      Com mil penas e grande dor;
-      Mas Jesus chamou: "Vem, sim, vem a Mim,
-      Quero ser teu Salvador".
+  - tom: Ab
+    chordpro: |-
+      Em es[Ab]curidão, sem Je[Db]sus, me vi,
+      Com mil [Ab]penas e grande [Eb]dor;
+      Mas Je[Ab]sus chamou: "Vem, sim, [Db]vem a Mim,
+      Quero [Eb]ser teu Salva[Ab]dor".
 
       {soc: Coro}
-      Na minh ‘alma reina paz;
-      Desde que vim a Jesus;
-      Tenho sempre paz
-      E gozo mui veraz.
-      Pois avistei de Deus, a luz!
+      Na mi[Db]nh ‘alma reina [Ab]paz;
+      Desde [Bb]que vim a Je[Eb]sus;
+      Tenho [Ab]sempre paz
+      E gozo [Db]mui veraz.
+      Pois avis[Eb]tei de Deus, a [Ab]luz!
       {eoc}
 
-      Pelas grandes ondas da perdição,
-      Fui cercado no alto mar,
-      Sem ter um piloto no furacão,
-      Que pudesse me guiar.
+      Pelas [Ab]grandes ondas da [Db]perdição,
+      Fui cer[Ab]cado no alto [Eb]mar,
+      Sem ter [Ab]um piloto no [Db]furacão,
+      Que pu[Eb]desse me [Ab]guiar.
 
       {soc: Coro}
-      Na minh ‘alma reina paz;
-      Desde que vim a Jesus;
-      Tenho sempre paz
-      E gozo mui veraz.
-      Pois avistei de Deus, a luz!
+      Na mi[Db]nh ‘alma reina [Ab]paz;
+      Desde [Bb]que vim a Je[Eb]sus;
+      Tenho [Ab]sempre paz
+      E gozo [Db]mui veraz.
+      Pois avis[Eb]tei de Deus, a [Ab]luz!
       {eoc}
 
-      E se te encontrares a pelejar,
-      Sem auxilio ter eficaz,
-      Clama ao Salvador, clama sem tardar,
-      Sua graça é mui veraz.
+      E se [Ab]te encontrares a [Db]pelejar,
+      Sem au[Ab]xilio ter efi[Eb]caz,
+      Clama [Ab]ao Salvador, clama [Db]sem tardar,
+      Sua [Eb]graça é mui ve[Ab]raz.
 
       {soc: Coro}
-      Na minh ‘alma reina paz;
-      Desde que vim a Jesus;
-      Tenho sempre paz
-      E gozo mui veraz.
-      Pois avistei de Deus, a luz!
+      Na mi[Db]nh ‘alma reina [Ab]paz;
+      Desde [Bb]que vim a Je[Eb]sus;
+      Tenho [Ab]sempre paz
+      E gozo [Db]mui veraz.
+      Pois avis[Eb]tei de Deus, a [Ab]luz!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

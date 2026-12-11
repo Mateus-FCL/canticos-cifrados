@@ -1,25 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 275
 titulo: Contentamento
 versoes:
-  - chordpro: |-
-      Eu já contente estou; tenho Jesus!
-      Com alegria vou; tenho Jesus!
-      Gozo que o mundo traz
-      Bem cedo se desfaz;
-      Tenho perfeita paz, paz em Jesus.
+  - tom: D
+    chordpro: |-
+      [D]Eu [G]já con[D]tente estou; [A7]tenho Je[D]sus!
+      [D]Com [G]ale[D]gria [Bm]vou; [A7]tenho Je[D]sus!
+      [A7]Gozo que o [D]mundo traz, [G]Bem cedo [D]se des[A7]faz;
+      [D]Te-[G]nho per[D]feita [Bm]paz, [D/A]paz [A7]em Je[D]sus.
 
-      Eu posso envelhecer, nunca Jesus!
-      Eu posso empobrecer, nunca Jesus!
-      Tudo me suprirá,
-      Sempre me valerá,
-      Nada me faltará, tenho Jesus.
+      [D]Eu [G]posso en[D]velhecer, [A7]nunca Je[D]sus!
+      [D]Eu [G]posso em[D]pobre[Bm]cer, [A7]nunca Je[D]sus!
+      [A7]Tudo me [D]suprirá, [G]Sempre me [D]vale[A7]rá,
+      [D]Na-[G]da me [D]falta[Bm]rá, [D/A]ten - [A7]do Je[D]sus.
 
-      Vai tudo aqui findar, menos Jesus!
-      Quando o Juiz chegar, é meu Jesus!
-      Bem grato me há de ser
-      Quando meu Rei descer;
-      Certo, ele irá dizer: 'Sou teu Jesus.'
+      [D]Vai [G]tudo a[D]qui findar, [A7]menos Je[D]sus!
+      [D]Quando o [G]Juiz [D]che[Bm]gar, [A7]é meu Je[D]sus!
+      [A7]Bem grato me há de [D]ser, [G]Quando meu [D]Rei des[A7]cer;
+      [D]Certo [G]Ele i[D]rá [Bm]dizer: “[D/A]Sou [A7]teu Je[D]sus.”
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

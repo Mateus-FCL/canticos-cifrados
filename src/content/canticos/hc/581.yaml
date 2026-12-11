@@ -1,47 +1,49 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 581
 titulo: Castelo Forte
 versoes:
-  - chordpro: |-
-      Castelo forte é nosso Deus,
-      Amparo e fortaleza:
-      Com seu poder defende os seus
-      Na luta e na fraqueza.
-      Nos tenta Satanás,
-      Com fúria pertinaz,
-      Com artimanhas tais
-      E astúcias tão cruéis,
-      Que iguais não há na Terra.
+  - tom: D
+    chordpro: |-
+      Cas[D]telo forte [Bm]é nos[E]so [A]Deus,
+      Ampa[D]ro e for[Em]tale[A][D]za:
+      Com [D]seu poder de[Bm]fen[E]de os [A]seus
+      Na [D]luta e na [Em]fra[A]que[D]za.
+      Nos [D]tenta [E]Sata[A]nás,
+      Com fú[D]ria [G]perti[D]naz,
+      Com [Bm]artimanhas [A]tais
+      E as[G]tú[D]cias [B]tão [Em]cruéis,
+      Que i[G]guais não [D]há [Em]na [A]Ter[D]ra.
 
-      A nossa força nada faz:
-      Estamos, sim, perdidos.
-      Mas nosso Deus socorro traz
-      E somos protegidos.
-      Defende-nos Jesus,
-      O que venceu na cruz
-      O Senhor dos altos céus.
-      E sendo também Deus,
-      Triunfa na batalha.
+      A [D]nossa força [Bm]na[E]da [A]faz:
+      Es[D]tamos, sim, [Em]perdi[A][D]dos.
+      Mas [D]nosso Deus so[Bm]cor[E]ro [A]traz
+      E [D]somos pro[Em]tegi[A][D]dos.
+      De[D]fende-[E]nos Je[A]sus,
+      O [D]que ven[G]ceu na [D]cruz
+      O Se[Bm]nhor dos altos [A]céus.
+      E [G]sen[D]do [B]tam[Em]bém [F#]Deus,
+      [G]Triunfa [D]na [Em]bata[A][D]lha.
 
-      Se nos quisessem devorar
-      Demônios não contados,
-      Não nos podiam assustar,
-      Nem somos derrotados.
-      O grande acusador
-      Dos servos do Senhor
-      Já condenado está:
-      Vencido cairá
-      Por uma só palavra.
+      Se [D]nos quisessem [Bm]de[E]vo[A]rar
+      Demô[D]nios não [Em]con[A]ta[D]dos,
+      Não [D]nos podiam [Bm]as[E]sus[A]tar,
+      Nem [D]somos der[Em]rota[A][D]dos.
+      O [D]grande a[E]cusa[A]dor
+      Dos [D]servos [G]do Se[D]nhor
+      Já [Bm]condenado es[A]tá:
+      Ven[G]ci[D]do [B][Em]cai[F#]rá
+      Por [G]uma [D]só [Em]pala[A][D]vra.
 
-      Que Deus a luta vencerá,
-      Sabemos com certeza,
-      E nada nos assustará
-      Com Cristo por defesa.
-      Se temos de perder
-      Família, bens, poder,
-      E, embora a vida vá,
-      Por nós Jesus está,
-      E dar-nos-á seu reino
+      Que [D]Deus a luta [Bm]ven[E]ce[A]rá,
+      Sa[D]bemos com [Em]cer[A]te[D]za,
+      E [D]nada nos as[Bm]sus[E]ta[A]rá
+      Com [D]Cristo por de[A]fe[D]sa.
+      Se [D]temos [E]de per[A]der
+      Famí[D]lia, [G]bens, po[D]der,
+      E, em[Bm]bora a vida [A]vá,
+      Por [G]nós [D]Je[B][Em]sus es[F#]tá,
+      E [G]dar-nos-[D]á [Em]seu [A]rei[D]no
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

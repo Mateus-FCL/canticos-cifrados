@@ -1,32 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 124
 titulo: Cantarei
 versoes:
-  - chordpro: |-
-      Cantarei do amor de Cristo,
-      Nunca houve amor igual;
-      Deu a vida pra salvar-nos
-      Da condenação fatal.
+  - tom: C
+    chordpro: |-
+      [C]Cantarei do a[F]mor de [C]Cristo,
+      Nunca [G7]houve amor i[C]gual;
+      Deu a [C]vida [F]pra sal[C]var-nos,
+      Da con[G7]dena[D7]ção fa[G]tal.
 
-      Cantarei das suas palavras,
-      Tão repletas de poder,
-      Que consolam e me inspiram
-      A Jesus obedecer.
+      {soc: Coro}
+      Canta[Dm7]rei [G7] de Jesus [C]Cristo,
+      [C/E]Pode[F]roso [D7]Salva[G]dor;
+      Pois trans[C]forma, [C7M] [C7] rege[F]nera, [D#°]
+      O per[C/G]dido, in[Am7]digno [Dm7]mal - [G7]fei - [C]tor. [F] [C]
+      {eoc}
 
-      Cantarei da imensa graça
-      Do seu terno coração;
-      Pela fé que tenho nEle
-      Me garante o meu perdão.
+      [C]Cantarei das [F]suas pa[C]lavras,
+      Tão re[G7]pletas de po[C]der,
+      Que con[C]solam [F]e me ins[C]piram,
+      A Je[G7]sus o[D7]bede[G]cer.
 
-      O seu Nome tão glorioso
-      Com fervor proclamarei;
-      Junto com os seus remidos
-      Esse Nome exaltarei.
+      [C]Cantarei da i[F]mensa [C]graça,
+      Do seu [G7]terno cora[C]ção;
+      Pela [C]fé que [F]tenho [C]nele,
+      Me ga[G7]rante o [D7]meu per[G]dão.
 
-      Cantarei de Jesus Cristo,
-      Poderoso Salvador;
-      Pois transforma, regenera
-      O perdido, indigno malfeitor.
+      [C]O seu nome [F]tão glori[C]oso,
+      Com fer[G7]vor proclama[C]rei;
+      Junto [C]com os [F]seus re[C]midos,
+      Esse [G7]nome e[D7]xalta[G]rei.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

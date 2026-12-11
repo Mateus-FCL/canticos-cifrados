@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 561
 titulo: Que Bênção!
 versoes:
-  - chordpro: |-
-      Que bênção: a lua brilhando no espaço!
-      Que bênção: as ondas que rolam no mar!
-      Que bênção: as flores brotando nos campos!
-      Mas a maior bênção eu vou te contar:
+  - tom: G
+    chordpro: |-
+      Que [G]bênção: a lua brilhando no espaço!
+      Que [C]bênção: as [G]ondas que [D]rolam no mar!
+      Que [G]bênção: as flores brotando nos campos!
+      Mas [C]a maior [G]bênção eu [D]vou te con[G]tar:
 
       {soc: Coro}
-      Jesus me salvou, dos pecados meus,
-      Que bênção, Jesus! que bênção, meu Deus!
-      Jesus me salvou, dos pecados meus,
-      Que bênção, Jesus! que bênção, meu Deus!
+      Je[G]sus me sal[C]vou, dos pecados [G]meus,
+      Que [C]bênção, Je[G]sus! que [D]bênção, meu [G]Deus!
+      Je[G]sus me sal[C]vou, dos pecados [G]meus,
+      Que [C]bênção, Je[G]sus! que [D]bênção, meu [G]Deus!
       {eoc}
 
-      Que bênção: as aves que cantam e encantam!
-      Que bênção: crianças em simples brincar!
-      Que bênção: rebanhos pastando entre os rios!
-      Mas a maior bênção eu vou te contar:
+      Que [G]bênção: as aves que cantam e encantam!
+      Que [C]bênção: [G]crianças em [D]simples brincar!
+      Que [G]bênção: rebanhos pastando entre os rios!
+      Mas [C]a maior [G]bênção eu [D]vou te con[G]tar:
 
       {soc: Coro}
-      Jesus me salvou, dos pecados meus,
-      Que bênção, Jesus! que bênção, meu Deus!
-      Jesus me salvou, dos pecados meus,
-      Que bênção, Jesus! que bênção, meu Deus!
+      Je[G]sus me sal[C]vou, dos pecados [G]meus,
+      Que [C]bênção, Je[G]sus! que [D]bênção, meu [G]Deus!
+      Je[G]sus me sal[C]vou, dos pecados [G]meus,
+      Que [C]bênção, Je[G]sus! que [D]bênção, meu [G]Deus!
       {eoc}
 
-      Que bênção: amigos que a mim procuram!
-      Que bênção: a Pátria, a qual posso amar!
-      Que bênção: família, saúde, fartura!
-      Mas a maior bênção eu vou te contar:
+      Que [G]bênção: amigos que a mim procuram!
+      Que [C]bênção: a [G]Pátria, a [D]qual posso amar!
+      Que [G]bênção: família, saúde, fartura!
+      Mas [C]a maior [G]bênção eu [D]vou te con[G]tar:
 
       {soc: Coro}
-      Jesus me salvou, dos pecados meus,
-      Que bênção, Jesus! que bênção, meu Deus!
-      Jesus me salvou, dos pecados meus,
-      Que bênção, Jesus! que bênção, meu Deus!
+      Je[G]sus me sal[C]vou, dos pecados [G]meus,
+      Que [C]bênção, Je[G]sus! que [D]bênção, meu [G]Deus!
+      Je[G]sus me sal[C]vou, dos pecados [G]meus,
+      Que [C]bênção, Je[G]sus! que [D]bênção, meu [G]Deus!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,35 +1,25 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 56
 titulo: Rei da Glória
 versoes:
-  - chordpro: |-
-      A Jesus, o Rei da glória,
-      hinos de louvor cantai;
-      aos seus pés humildemente,
-      seu poder, pois, exaltai.
-      Perdoados, resgatados,
-      sua glória proclamai!
+  - tom: C
+    chordpro: |-
+      [C]A Jesus, o Rei [F]da [C]glória, [C]Hi[G/B]nos [Am]de lou[D7]vor can[G]tai;
+      Aos seus [C]pés, hu[C/E]milde[F]mente, [F#°]Seu po[C/G]der, pois, e[G]xal[C]tai.
+      [C]Perdo[Am]ados, [D7]resga[G7]tados. [F]Sua [Dm]glória pro[G7]cla[C]mai!
 
-      Seu perdão e sua graça
-      aos perdidos dispensou;
-      tão paciente e mui bondoso
-      aos rebeldes se mostrou;
-      libertou-os, transformou-os,
-      dos castigos os salvou!
+      [C]Seu perdão e [F]sua [C]graça, [C]Aos [G/B]per - [Am]didos [D7]dispen[G]sou;
+      Tão paci[C]ente e [C/E]mui bon[F]doso, [F#°]Aos re[C/G]beldes [G]se mos[C]trou;
+      [C]Liber[Am]tou-os, [D7]transfor[G7]mou-os, [F]Dos cas[Dm]tigos [G7]os sal[C]vou!
 
-      Nossas tentações conhece,
-      pois Satã o quis vencer;
-      triunfante, Cristo agora
-      aos tentados quer valer.
-      Poderoso e tão bondoso,
-      ele pode socorrer!
+      [C]Nossas tenta[F]ções [C]conhece, [C]Pois [G/B]Sa - [Am]tã o [D7]quis ven[G]cer;
+      Triun[C]fante, [C/E]Cristo a[F]gora, [F#°]Aos ten[C/G]tados [G]quer va[C]ler.
+      [C]Pode[Am]roso e [D7]tão bon[G7]doso, [F]Ele [Dm]pode [G7]socor[C]rer!
 
-      Contemplando sua face,
-      ó remidos, O adorai!
-      Dedicados, consagrados,
-      sua fama publicai.
-      Oh! louvai-O, exaltai-O,
-      seu amor anunciai!
+      [C]Contemplando [F]sua [C]face, [C]Ó [G/B]re - [Am]midos, [D7]O ado[G]rai!
+      Dedi[C]cados, [C/E]consa[F]grados, [F#°]Sua [C/G]fama [G]publi[C]cai.
+      [C]Oh, lou[Am]vai-O [D7]exal[G7]tai-O, [F]Seu a[Dm]mor [G7]anunci[C]ai!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

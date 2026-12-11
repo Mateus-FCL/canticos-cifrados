@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 461
 titulo: Fujamos da Tentação
 versoes:
-  - chordpro: |-
-      Sempre combatamos toda tentação,
-      Pois infelicita nosso coração;
-      Sempre dominemos toda vil paixão,
-      A Jesus seguindo sempre em união.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Sempre comba[D7]tamos [Gm]to - [Eb]da tenta[D7]ção,
+      [Eb]Pois infe[Bb]lici - [Gm]ta [F4]nos-[F]so cora[Bb]ção;
+      [Bb]Sempre domi[D7]nemos [Gm]to - [Eb]da vil pai[D7]xão,
+      [Eb]A Jesus se[Bb]guin-[Gm]do [F4]sempre [F]em uni[Bb]ão.
 
-      Em Jesus procuremos
-      Força, auxílio e graça;
-      Ele está nos ouvindo,
-      Ele no-los quer dar.
+      {soc: Coro}
+      [Bb]Em Je[F7/C]sus procu[Bb/D]remos, [F7/C]Força, au[F7]xílio e [Bb]gra - [Bb/Ab]ça;
+      [Eb/G]Ele [Ebm/Gb]está-nos ou[Bb/F]vin - [Gm]do, [C7/9]Ele [F7]no-los quer [Bb]dar.
+      {eoc}
 
-      Das más companhias não queirais saber,
-      A Jesus não ouvem, querem vos perder.
-      Sede fervorosos, com bom coração,
-      A Jesus seguindo sempre em união.
+      [Bb]Das más compa[D7]nhias [Gm]não [Eb]queirais sa[D7]ber;
+      [Eb]A Jesus não [Bb]ou - [Gm]vem, [F4]que - [F]rem vos per[Bb]der.
+      [Bb]Sede fervo[D7]rosos, [Gm]com [Eb]bom cora[D7]ção,
+      [Eb]A Jesus se[Bb]guin - [Gm]do [F4]sempre [F]em uni[Bb]ão.
 
-      Cristo galardoa só a quem vencer;
-      Ide, pois, avante, nada há que temer.
-      Oh, volvei pra Cristo vossa atenção,
-      A Jesus seguindo sempre em união.
+      [Bb]Cristo galar[D7]doa [Gm]só [Eb]a quem ven[D7]cer;
+      [Eb]Ide, pois, a[Bb]van - [Gm]te, [F4]nada [F]há que te[Bb]mer.
+      [Bb]Oh! volvei pra [D7]Cristo, [Gm]vos - [Eb]sa aten[D7]ção,
+      [Eb]A Jesus se[Bb]guin - [Gm]do [F4]sempre [F]em uni[Bb]ão.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

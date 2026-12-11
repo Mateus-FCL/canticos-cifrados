@@ -1,19 +1,21 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 180
 titulo: Despedida
 versoes:
-  - chordpro: |-
-      Grande Deus, em paz, agora,
-      Vem, despede-nos, Senhor;
-      Certos de fruir as bênçãos,
-      Que provêm do teu amor.
-      Dá-nos forças, neste mundo de amargor!
+  - tom: E
+    chordpro: |-
+      [E]Grande [B7]Deus, [E]em [F#m]paz [B7/4]ago - [B7]ra,
+      [A]Vem, des[E/G#]pede-[F#]nos, Se[B]nhor;
+      [B/A]Certos [E/G#]de [C#m]fru - [F#]ir [F#/E]as bênçãos
+      [B/D#]Que pro[E]vêm de [F#4]teu [F#]a - [B]mor.
+      [E]Dá-[E/G#]nos [A]for - [E/B]ças, [B7]neste [E]mun-[A6]do [E/B]de a - [B7]mar-[E]gor!
 
-      Graças, graças Te rendemos
-      Pela tua redenção;
-      E rogamos, fervorosos,
-      Tua firme proteção;
-      Teu Espírito domine o coração.
+      [E]Graças, [B7]gra-[E]ças [F#m]te [B7/4]rende - [B7]mos
+      [A]Pela [E/G#]tua [F#]reden[B]ção;
+      [B/A]E ro[E/G#]gamos, [C#m]fervo[F#]ro - [F#/E]sos,
+      [B/D#]Tua [E]firme [F#4]pro - [F#]te - [B]ção;
+      [E]Teu [E/G#]Es - [A]pí - [E/B]ri - [B7]to, [E]Domine [A6]o [E/B]co - [B7]ra - [E]ção.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

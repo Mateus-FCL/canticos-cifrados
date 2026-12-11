@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 92
 titulo: Substituição
@@ -6,31 +6,26 @@ pessoas:
   - Frances Ridley Havergal (1836-1879)
   - Philip Paul Bliss (1838-1876)
 versoes:
-  - chordpro: |-
-      Morri, na cruz por ti,
-      morri prá te livrar
-      Meu sangue sim verti,
-      e posso te salvar
+  - tom: C
+    chordpro: |-
+      [C]Morri na [C7]cruz por [F]ti, Mor[C]ri pra [G7]te li[C]vrar;
+      Meu [C]sangue, [C7]sim ver[F]ti, E [C]posso [G7]te sal[C]var.
 
-      {c: Coro}
-      Morri, morri na cruz por ti,
-      que fazes tu por mim?
-      Morri, morri na cruz por ti,
-      que fazes tu por mim?
+      {soc: Coro}
+      [G7]Morri, morri na [C]cruz por ti;
+      Que [G7]fazes tu por [C]mim?
+      [G7]Morri, morri na [C]cruz por ti;
+      Que [G7]fazes tu por [C]mim?
+      {eoc}
 
-      Aqui vivi por ti,
-      Com muito dissabor
-      Sim tudo fiz aqui,
-      prá ser teu Salvador
+      A[C]qui [C7]vivi por [F]ti, Com [C]muito [G7]dissa[C]bor;
+      Sim, [C]tudo [C7]fiz a[F]qui, Pra [C]ser teu [G7]Salva[C]dor.
 
-      Sofrei na cruz por ti,
-      a fim de te salvar
-      A vida consegui,
-      que tu irás gozar
+      So[C]fri na [C7]cruz por [F]ti, A [C]fim de [G7]te sal[C]var;
+      A [C]vida [C7]conse[F]gui, Que [C]tu i[G7]rás go[C]zar.
 
-      Eu trouxe salvação,
-      dos altos céus favor
-      É livre meu perdão,
-      sincero meu amor
+      Eu [C]trouxe [C7]salva[F]ção, Dos [C]altos [G7]céus, fa[C]vor;
+      É [C]livre [C7]meu per[F]dão; Sin[C]cero, [G7]meu a[C]mor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

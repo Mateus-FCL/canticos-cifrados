@@ -1,40 +1,43 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 71
 titulo: Amigo Eterno
 versoes:
-  - chordpro: |-
-      Irmãos, todos juntos louvemos
-      a Cristo Jesus, nosso Deus,
-      pois, muitos têm sido os favores
-      que dele tiveram os seus.
-      Sim, muito nós temos sofrido
-      de incrédulos e fariseus.
-      Alegres, irmãos, prossigamos
-      na senda que vai para os céus!
+  - tom: G
+    chordpro: |-
+      [G]Irmãos, todos [C/G]juntos lou[G]vemos
+      A [D7]Cristo Jesus, nosso [G]Deus,
+      Pois, [G]muitos têm [C/G]sido os fa[G]vores
+      Que [D]dele ti[A7]veram os [D]seus.
+      Sim, [Am]muito nós [D7]temos so[G]frido
+      De in[D7]crédulos e fari[G]seus.
+      A[B7]legres, irmãos, prossi[Em]gamos
+      Na [Am]senda que [D7]vai para os [G]céus!
 
-      {c: Coro}
-      Oh! sim, prossigamos, irmãos,
-      na senda que vai para os céus.
-      Alegres, irmãos! Alegres, irmãos!
-      Na senda que vai para os céus!
+      {soc: Coro}
+      Oh! [G]sim, prossi[C/G]gamos, ir[G]mãos,
+      Na senda que vai para os [G/B]céus.
+      [D7/A]Alegres, irmãos! A[G7]legres, irmãos!
+      Na [D7]senda que vai para os [G]céus!
+      {eoc}
 
-      E, crentes, lembrai-vos, portanto,
-      de todos que estão ao redor,
-      os quais inda jazem nas trevas,
-      não crendo em Jesus Salvador.
-      Alerta, pois, crentes, alerta!
-      Firmeza no bom Redentor;
-      E, gratos, a cada momento
-      falai, pois, do seu grande amor.
+      [G]E, crentes, lem[C/G]brai-vos, por[G]tanto,
+      De [D7]todos que estão ao re[G]dor,
+      Os [G]quais inda [C/G]jazem nas [G]trevas,
+      Não [D]crendo em Je[A7]sus, Salva[D]dor.
+      [Am]Alerta, pois [D7]crentes, a[G]lerta!
+      Fir[D7]meza no bom Reden[G]tor;
+      E, [B7]gratos a cada mo[Em]mento
+      Fa[Am]lai, pois, do [D7]seu grande a[G]mor.
 
-      Cuidai bem de vossos deveres;
-      de Deus não se deve zombar;
-      ouvi, sempre, sempre a seu Filho,
-      e assim nunca haveis de falhar.
-      Jesus é amigo mui terno,
-      é firme, fiel, e sem par;
-      o seu grande amor e seu braço
-      de tudo vos podem livrar.
+      [G]Cuidai bem de [C/G]vossos de[G]veres;
+      De [D7]Deus não se deve zom[G]bar;
+      Ou[G]vi, sempre, [C/G]sempre a seu [G]Filho,
+      E as[D]sim nunca ha[A7]veis de fa[D]lhar.
+      Je[Am]sus é a[D7]migo mui [G]terno,
+      É [D7]firme, fiel, e sem [G]par;
+      O [B7]seu grande amor e seu [Em]braço
+      De [Am]tudo vos [D7]podem li[G]vrar.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

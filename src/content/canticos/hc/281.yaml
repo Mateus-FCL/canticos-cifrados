@@ -1,67 +1,69 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 281
 titulo: Vem Sem Tardar
 versoes:
-  - chordpro: |-
-      Vem a Cristo, sem tardar,
-      Não te queiras recusar,
-      Ó amigo, vem depressa a Jesus!
-      Vem das trevas para a luz,
-      Cristo quer te consolar,
-      Vem a Ele, ó perdido, sem tardar!
+  - tom: Ab
+    chordpro: |-
+      Vem a [Ab]Cristo, [Eb]sem tar[Fm]dar,
+      Não te [Fm]quei[Ab]ras recu[Db]sar,
+      Ó a[Bb]migo, vem depressa a Je[Eb]sus!
+      Vem das [Ab]trevas [Eb]para a [Fm]luz,
+      Cristo [Fm]quer [Ab]te conso[Db]lar,
+      Vem a [Eb]Ele, ó perdido, sem tar[Ab]dar!
 
       {soc: Coro}
-      Sem tardar, vem sem tardar;
-      Sem tardar, vem sem tardar.
-      O aceita a salvação,
-      No teu pobre coração,
-      Jesus Cristo te convida: “Sem tardar”.
+      Sem tar[Eb]dar, vem sem tar[Ab]dar;
+      Sem tar[Bb]dar, vem sem tar[Eb]dar.
+      O a[Ab]ceita a [Eb]salva[Fm]ção,
+      No teu [Fm]po[Ab/C]bre cora[Db]ção,
+      Jesus [Eb]Cristo te convida: “Sem tar[Ab]dar”.
       {eoc}
 
-      Vem a Cristo, sem tardar,
-      Um tesouro te quer dar;
-      Ele quer te conceder real perdão;
-      Cristo vê teu coração,
-      Tua alma a soluçar;
-      Vem a Ele, á perdido, sem tardar!
+      Vem a [Ab]Cristo, [Eb]sem tar[Fm]dar,
+      Um te[Fm]sou[Ab/C]ro te quer [Db]dar;
+      Ele [Bb]quer te conceder real per[Eb]dão;
+      Cristo [Ab]vê teu [Eb]cora[Fm]ção,
+      [Fm]Tua alma [Ab/C]a solu[Db]çar;
+      Vem a [Eb]Ele, á perdido, sem tar[Ab]dar!
 
       {soc: Coro}
-      Sem tardar, vem sem tardar;
-      Sem tardar, vem sem tardar.
-      O aceita a salvação,
-      No teu pobre coração,
-      Jesus Cristo te convida: “Sem tardar”.
+      Sem tar[Eb]dar, vem sem tar[Ab]dar;
+      Sem tar[Bb]dar, vem sem tar[Eb]dar.
+      O a[Ab]ceita a [Eb]salva[Fm]ção,
+      No teu [Fm]po[Ab/C]bre cora[Db]ção,
+      Jesus [Eb]Cristo te convida: “Sem tar[Ab]dar”.
       {eoc}
 
-      Vem a Cristo, sem tardar,
-      Com Seus dons te quer fartar,
-      Com riquezas que jamais se perderão.
-      Vem, estende a tua mão,
-      Cristo quer te perdoar!
-      Vem a Ele, ó perdido, sem tardar!
+      Vem a [Ab]Cristo, [Eb]sem tar[Fm]dar,
+      Com Seus [Fm]dons te [Ab/C]quer far[Db]tar,
+      Com ri[Bb]quezas que jamais se perde[Eb]rão.
+      Vem, [Ab]estende a [Eb]tua [Fm]mão,
+      Cristo [Fm]quer [Ab]te per[Db]doar!
+      Vem a [Eb]Ele, ó perdido, sem tar[Ab]dar!
 
       {soc: Coro}
-      Sem tardar, vem sem tardar;
-      Sem tardar, vem sem tardar.
-      O aceita a salvação,
-      No teu pobre coração,
-      Jesus Cristo te convida: “Sem tardar”.
+      Sem tar[Eb]dar, vem sem tar[Ab]dar;
+      Sem tar[Bb]dar, vem sem tar[Eb]dar.
+      O a[Ab]ceita a [Eb]salva[Fm]ção,
+      No teu [Fm]po[Ab/C]bre cora[Db]ção,
+      Jesus [Eb]Cristo te convida: “Sem tar[Ab]dar”.
       {eoc}
 
-      Vem a Cristo sem tardar,
-      Tua tenda vem firmar
-      Sobre a rocha que do mal te guardará;
-      O receio larga já,
-      Vem pra Cristo te salvar;
-      Ele mesmo te avisa: “Sem tardar”!
+      Vem a [Ab]Cristo [Eb]sem tar[Fm]dar,
+      Tua [Fm]tenda [Ab/C]vem fir[Db]mar
+      Sobre a [Bb]rocha que do mal te guarda[Eb]rá;
+      O re[Ab]ceio [Eb]larga [Fm]já,
+      Vem pra [Fm]Cris[Ab/C]to te sal[Db]var;
+      Ele [Eb]mesmo te avisa: “Sem tar[Ab]dar”!
 
       {soc: Coro}
-      Sem tardar, vem sem tardar;
-      Sem tardar, vem sem tardar.
-      O aceita a salvação,
-      No teu pobre coração,
-      Jesus Cristo te convida: “Sem tardar”.
+      Sem tar[Eb]dar, vem sem tar[Ab]dar;
+      Sem tar[Bb]dar, vem sem tar[Eb]dar.
+      O a[Ab]ceita a [Eb]salva[Fm]ção,
+      No teu [Fm]po[Ab/C]bre cora[Db]ção,
+      Jesus [Eb]Cristo te convida: “Sem tar[Ab]dar”.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

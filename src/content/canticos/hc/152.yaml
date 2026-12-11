@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 152
 titulo: Pela Cruz ao Céu Irei
 versoes:
-  - chordpro: |-
-      Ao Calvário, só Jesus se transportou
-      Levando pesada cruz,
-      E morrendo, lá p'ra o mortal deixou,
-      Um fanal de gloriosa luz.
+  - tom: Ab
+    chordpro: |-
+      Ao Cal[Ab]vário, só Jesus se transportou
+      Le[Db]vando pesada [Ab]cruz,
+      E mor[Eb]rendo, lá p'ra o mor[Ab]tal deixou,
+      Um fa[Eb]nal de gloriosa luz.
 
       {soc: Coro}
-      Pela cruz ao céu irei;
-      Pela cruz eu seguirei
-      Pare o lar de paz e eterno amor
-      Pela cruz ao céu irei.
+      Pela [Ab]cruz ao céu irei;
+      Pela [Ab]cruz eu seguirei
+      Pare o [Eb]lar de paz e e[Ab]terno amor
+      Pe[Db]la cruz ao [Eb]céu i[Ab]rei.
       {eoc}
 
-      Só na cruz, a alma sedenta achará
-      A fonte de Inspiração;
-      E ali o fardo de dor cairá;
-      No Calvário, há salvação.
+      Só na [Ab]cruz, a alma sedenta achará
+      A [Db]fonte de Inspira[Ab]ção;
+      E a[Eb]li o fardo de [Ab]dor cairá;
+      No Cal[Eb]vário, há salvação.
 
       {soc: Coro}
-      Pela cruz ao céu irei;
-      Pela cruz eu seguirei
-      Pare o lar de paz e eterno amor
-      Pela cruz ao céu irei.
+      Pela [Ab]cruz ao céu irei;
+      Pela [Ab]cruz eu seguirei
+      Pare o [Eb]lar de paz e e[Ab]terno amor
+      Pe[Db]la cruz ao [Eb]céu i[Ab]rei.
       {eoc}
 
-      Pela cruz irei à mansão celestial.
-      O rumo marcado está,
+      Pela [Ab]cruz irei à mansão celestial.
+      O [Db]rumo marcado es[Ab]tá,
       Em minha vida obscura será o fanal;
       Em sua luz minha alma irá.
 
       {soc: Coro}
-      Pela cruz ao céu irei;
-      Pela cruz eu seguirei
-      Pare o lar de paz e eterno amor
-      Pela cruz ao céu irei.
+      Pela [Ab]cruz ao céu irei;
+      Pela [Ab]cruz eu seguirei
+      Pare o [Eb]lar de paz e e[Ab]terno amor
+      Pe[Db]la cruz ao [Eb]céu i[Ab]rei.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

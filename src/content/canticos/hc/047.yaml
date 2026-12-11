@@ -1,35 +1,37 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 47
 titulo: Rocha Eterna
 versoes:
-  - chordpro: |-
-      Rocha eterna, meu Jesus,
-      Que, por mim, na amarga cruz,
-      Foste morto eu meu lugar,
-      Morto para me salvar;
-      Em Ti quero me esconder,
-      Só Tu podes me valer.
+  - tom: D
+    chordpro: |-
+      [D]Rocha eterna, [G]meu Je[D]sus,
+      [D]Que, por [A]mim, na a[G]mar[A]ga [D]cruz,
+      [D]Foste morto eu [G]meu lu[D]gar,
+      [D]Morto para [E]me sal[A]var;
+      [D]Em Ti quero [G]me escon[D]der,
+      [D]Só Tu podes [D/A]me [A]va[D]ler.
 
-      Minhas obras, eu bem sei,
-      Nada valem ante a lei;
-      Se eu chorasse sem cessar.
-      Trabalhasse sem cansar,
-      Tudo inútil, tudo em vão!
-      Só em Ti há salvação.
+      Mi[D]nhas obras, [G]eu bem [D]sei,
+      [D]Nada [A]valem [G]an[A]te [D]a lei;
+      [D]Se eu chorasse [G]sem ces[D]sar.
+      [D]Trabalhasse [E]sem can[A]sar,
+      [D]Tudo inútil, [G]tudo em [D]vão!
+      [D]Só em Ti há [D/A]sal[A]va[D]ção.
 
-      Nada trago a Ti, Senhor!
-      'Spero só em Teu amor!
-      Todo indigno e imundo sou,
-      Eis, sem Ti, perdido estou!
-      No Teu sangue, ó Salvador,
-      Lava um pobre pecador.
+      [D]Nada trago a [G]Ti, Se[D]nhor!
+      'S[D]pe[A]ro só em [G][A]Teu a[D]mor!
+      [D]Todo indigno e i[G]mundo [D]sou,
+      [D]Eis, sem Ti, per[E]dido es[A]tou!
+      [D]No Teu sangue, ó [G]Salva[D]dor,
+      [D]Lava um po[D/A]bre pe[A]ca[D]dor.
 
-      Quando a morte me chamar,
-      E ante Ti me apresentar,
-      Rocha eterna, meu Jesus,
-      Que por mim, na amarga cruz,
-      Foste morto em meu lugar,
-      Quero em Ti só me abrigar.
+      [D]Quando a morte [G]me cha[D]mar,
+      [D]E an[A]te Ti me a[G]pre[A]sen[D]tar,
+      [D]Rocha eterna, [G]meu Je[D]sus,
+      [D]Que por mim, na a[E]marga [A]cruz,
+      [D]Foste morto em [G]meu lu[D]gar,
+      [D]Quero em Ti só [D]me a[A]bri[D]gar.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

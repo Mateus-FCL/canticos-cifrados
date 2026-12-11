@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 458
 titulo: Guia Meus Passos
 versoes:
-  - chordpro: |-
-      Guia meus passos, Senhor Jesus,
-      Senhor de consolação,
-      Leva-me à estrada da Tua luz,
-      A fonte do Teu perdão.
+  - tom: G
+    chordpro: |-
+      [G]Guia meus passos, Senhor Jesus,
+      Se[Am]nhor de con[D]sola[G]ção,
+      [G]Leva-me à estrada da Tua luz,
+      A [Am]fonte do [D]Teu per[G]dão.
 
       {soc: Coro}
-      Lá fora, eis a chorar, sem Deus.
-      sem luz, sem lar.
-      O pecador... Ouve, Senhor,
-      a queixa do pecador.
+      [G]Lá fora, eis a cho[C]rar, [G]sem Deus.
+      sem luz, sem [D]lar.
+      [G]O pecador... Ouve, Senhor,
+      a [A]queixa do [D]peca[G]dor.
       {eoc}
 
-      Tuas ovelhas fiéis conduz
-      Por vales, vergéis em flor,
-      Ao Teu aprisco, Senhor Jesus...
-      Jesus, nosso bom Pastor.
+      [G]Tuas ovelhas fiéis conduz
+      [Am]Por vales, ver[D]géis em [G]flor,
+      [G]Ao Teu aprisco, Senhor Jesus...
+      Je[Am]sus, nosso [D]bom Pas[G]tor.
 
       {soc: Coro}
-      Lá fora, eis a chorar, sem Deus.
-      sem luz, sem lar.
-      O pecador... Ouve, Senhor,
-      a queixa do pecador.
+      [G]Lá fora, eis a cho[C]rar, [G]sem Deus.
+      sem luz, sem [D]lar.
+      [G]O pecador... Ouve, Senhor,
+      a [A]queixa do [D]peca[G]dor.
       {eoc}
 
-      Na larga estrada vai triste e só
-      O filho de Belial...
-      Triste, faminto, envolto em pó,
-      Escravo infeliz do mal.
+      [G]Na larga estrada vai triste e só
+      [Am]O filho de Be[D][G]lial...
+      [G]Triste, faminto, envolto em pó,
+      Es[Am]cravo infe[D]liz do [G]mal.
 
       {soc: Coro}
-      Lá fora, eis a chorar, sem Deus.
-      sem luz, sem lar.
-      O pecador... Ouve, Senhor,
-      a queixa do pecador.
+      [G]Lá fora, eis a cho[C]rar, [G]sem Deus.
+      sem luz, sem [D]lar.
+      [G]O pecador... Ouve, Senhor,
+      a [A]queixa do [D]peca[G]dor.
       {eoc}
 
-      Senhor dos simples, Senhor Jesus,
-      Oh! Glorioso Deus de amor!
-      A ovelha errante atrai, conduz
-      Ao Teu redil, bom Pastor.
+      [G]Senhor dos simples, Senhor Jesus,
+      Oh! [Am]Glorioso [D]Deus de a[G]mor!
+      [G]A ovelha errante atrai, conduz
+      Ao [Am]Teu redil, [D]bom Pas[G]tor.
 
       {soc: Coro}
-      Lá fora, eis a chorar, sem Deus.
-      sem luz, sem lar.
-      O pecador... Ouve, Senhor,
-      a queixa do pecador.
+      [G]Lá fora, eis a cho[C]rar, [G]sem Deus.
+      sem luz, sem [D]lar.
+      [G]O pecador... Ouve, Senhor,
+      a [A]queixa do [D]peca[G]dor.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

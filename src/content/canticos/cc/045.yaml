@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 45
 titulo: Por Amor de Nós
 versoes:
-  - chordpro: |-
-      Senhor, quão admirável é teu divino amor!
-      Eterno e perdurável, motivo de louvor.
-      Amando-nos, baixaste a este mundo aqui;
-      querendo assim remir-nos e nos chamar a ti.
+  - tom: F
+    chordpro: |-
+      [F]Senhor quão [C7]admi[F]rável, [Am7]É [Bb]teu di[C4]vino a[C]mor!
+      E[F]terno e [C7]perdu[F]rá - [Am7]vel, [Dm7]Mo[G7]tivo [C]de lou[C/Bb]vor.
+      A[F/A]mando-nos, bai[Bb]xas - [C]te, [C/Bb]A [F/A]este [Bb]mundo a[C4]qui; [C]
+      Que[F]rendo, as[Am7]sim, re[Dm7]mir-nos, E [Bb]nos cha[C4]mar [C]a [F]ti.
 
-      Tu, por amor, provaste a nossa condição,
-      e, por amor, levaste a nossa punição.
-      Sofreste o desamparo, a ira e o dissabor,
-      devidos ao pecado, ó grande Sofredor!
+      Tu, [F]por a[C7]mor, pro[F]vaste, A [Am7]nossa [Bb]con[C4]di[C]ção,
+      E, [F]por a[C7]mor, le[F]vas[Am7]te, [Dm7]A [G7]nossa [C]puni[C/Bb]ção.
+      So[F/A]freste o desam[Bb]pa - [C]ro, [C/Bb]A [F/A]ira e o [Bb]dissa[C4]bor, [C]
+      De[F]vidos [Am7]ao pe[Dm7]cado, Ó [Bb]grande [C4]So - [C]fre - [F]dor!
 
-      Por nós tu deste a vida, morrendo sobre a cruz;
-      qual nosso substituto sofreste tu, Jesus.
-      Por isso te cercamos com grata adoração;
-      perante a ti prostramos corpo, alma e coração.
+      Por [F]nós tu [C7]deste a [F]vida, Mor[Am7]rendo [Bb]sobre a [C4]cruz; [C]
+      Qual [F]nosso [C7]substi[F]tuto, [Am7]So[Dm7]fres - [G7]te [C]tu, Je[C/Bb]sus.
+      Por [F/A]isto, te cer[Bb]ca-[C]mos, [C/Bb]Com [F/A]grata [Bb]adora[C4]ção; [C]
+      Pe[F]rante [Am7]ti pros[Dm7]tamos, Corpo, [Bb]alma e [C4]co[C]ra[F]ção.
 
-      E não julgamos pouco, em prova desse amor,
-      o ser-nos permitido servir-te aqui, Senhor.
-      Ou seja em culto alegre, ou seja no sofrer,
-      ou seja nos trabalhos, segundo o teu querer.
+      E [F]não jul[C7]gamos [F]pouco, Em [Am7]prova [Bb]desse a[C4]mor, [C]
+      O [F]ser-nos [C7]permi[F]tido, [Am7]Ser - [Dm7]vir-te a[G7]qui, [C]Se[C/Bb]nhor.
+      Ou [F/A]seja em culto a[Bb]le[C]gre, [C/Bb]Ou [F/A]seja [Bb]no so[C4]frer, [C]
+      Ou [F]seja [Am7]nos tra[Dm7]balhos, Se[Bb]gundo o [C4]teu [C]que[F]rer.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 379
 titulo: Salvo de Graça
 versoes:
-  - chordpro: |-
-      Que alegria, Jesus me salvou.
-      Por Sua graça, pois Ele levou
-      Os meus pecados, cravando-os na cruz,
-      Fazendo brilhar sobre mim a luz.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Que alegria, Je[Eb]sus me sal[Bb]vou.
+      [F]Por Sua graça, pois Ele le[Bb]vou
+      [Bb]Os meus pecados, cra[Eb]vando-os na [C]cruz,
+      Fa[F]zendo bri[Bb]lhar sobre [Eb]mim [F]a [Bb]luz.
 
       {soc: Coro}
-      Salvo de graça por meu Jesus!
-      Salvo de graça, Já tenho a luz!
-      Demos-Lhe glória por grande vitória,
-      Que por mim ganhou o Senhor Jesus.
+      [Bb]Salvo de graça por meu Jesus!
+      [Bb]Salvo de graça, [Gm]Já tenho a [D]luz!
+      [Bb]Demos-Lhe glória por [Eb]grande vi[Bb]tória,
+      Que [Eb]por mim ga[Bb]nhou o Se[Eb]nhor [F]Je[Bb]sus.
       {eoc}
 
-      Sempre errante no mundo andei,
-      Longe de Deus, dos preceitos da lei,
-      Que me promete o gozo sem par,
-      Também liberdade aqui me dar.
+      [Bb]Sempre errante no [Eb]mundo an[Bb]dei,
+      [F]Longe de Deus, dos preceitos da [Bb]lei,
+      [Bb]Que me promete o [Eb]gozo sem [C]par,
+      Tam[F]bém liber[Bb]dade a[Eb]qui [F]me [Bb]dar.
 
       {soc: Coro}
-      Salvo de graça por meu Jesus!
-      Salvo de graça, Já tenho a luz!
-      Demos-Lhe glória por grande vitória,
-      Que por mim ganhou o Senhor Jesus.
+      [Bb]Salvo de graça por meu Jesus!
+      [Bb]Salvo de graça, [Gm]Já tenho a [D]luz!
+      [Bb]Demos-Lhe glória por [Eb]grande vi[Bb]tória,
+      Que [Eb]por mim ga[Bb]nhou o Se[Eb]nhor [F]Je[Bb]sus.
       {eoc}
 
-      Choro e prantos não podem valer,
-      Nem seus esforços, nem grande saber,
-      Para um perdido sedento de luz,
-      Se ele não crer no Senhor Jesus.
+      [Bb]Choro e prantos [Eb]não podem va[Bb]ler,
+      [F]Nem seus esforços, nem grande sa[Bb]ber,
+      [Bb]Para um perdido se[Eb]dento de [C]luz,
+      Se [F]ele não [Bb]crer no Se[Eb]nhor [F]Je[Bb]sus.
 
       {soc: Coro}
-      Salvo de graça por meu Jesus!
-      Salvo de graça, Já tenho a luz!
-      Demos-Lhe glória por grande vitória,
-      Que por mim ganhou o Senhor Jesus.
+      [Bb]Salvo de graça por meu Jesus!
+      [Bb]Salvo de graça, [Gm]Já tenho a [D]luz!
+      [Bb]Demos-Lhe glória por [Eb]grande vi[Bb]tória,
+      Que [Eb]por mim ga[Bb]nhou o Se[Eb]nhor [F]Je[Bb]sus.
       {eoc}
 
-      Tenho descanso do céu, gozo enfim,
-      Pois Jesus Cristo salvou-me a mim;
-      Quando eu entrar no Seu reino de luz.
-      Melhor vou louvar o Senhor Jesus.
+      [Bb]Tenho descanso do [Eb]céu, gozo en[Bb]fim,
+      [F]Pois Jesus Cristo salvou-me a [Bb]mim;
+      [Bb]Quando eu entrar no Seu [Eb]reino de [C]luz.
+      Me[F]lhor vou lou[Bb]var o Se[Eb]nhor [F]Je[Bb]sus.
 
       {soc: Coro}
-      Salvo de graça por meu Jesus!
-      Salvo de graça, Já tenho a luz!
-      Demos-Lhe glória por grande vitória,
-      Que por mim ganhou o Senhor Jesus.
+      [Bb]Salvo de graça por meu Jesus!
+      [Bb]Salvo de graça, [Gm]Já tenho a [D]luz!
+      [Bb]Demos-Lhe glória por [Eb]grande vi[Bb]tória,
+      Que [Eb]por mim ga[Bb]nhou o Se[Eb]nhor [F]Je[Bb]sus.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,34 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 133
 titulo: Exultação
 versoes:
-  - chordpro: |-
-      Tributai, ó vós, remidos,
-      Gratos hinos a Jesus;
-      Tendes uma herança boa,
-      Abrigada em santa luz!
-      Pois cantai com alegria,
-      Que descanso encontrareis;
-      E no derradeiro dia
-      A Jesus encontrareis.
+  - tom: F
+    chordpro: |-
+      [F]Tributai, ó [Am7]vós, re[Dm]midos,
+      [Gm7]Gratos [C7]hinos a Je[F]sus; [Bb/C]
+      [F]Tendes uma he[Am7]rança [Dm]boa,
+      [Gm7]Abri[C7]gada em santa [F]luz! [Gm7]
+      [F/A] [Bb]Pois cantai com [F]ale[F/A]gria,
+      [Bb]Que des[Gm7]canso encontra[C]reis;
+      [Bb/C] [F]E no derra[Am7]deiro [Dm]dia,
+      [Gm7]A Je[C7]sus encontra[F]reis. [Bb/C]
 
-      Nesta vida achais tristezas,
-      Morte, dor, separação;
-      Achareis no céu riquezas
-      Que jamais se acabarão.
-      Na cidade mui gloriosa
-      Reina Cristo com fulgor;
-      Não há pranto, nem pecado,
-      Na presença do Senhor.
+      [F]Nesta vida a[Am7]chais tris[Dm]teza,
+      [Gm7]Morte, [C7]dor, separa[F]ção; [Bb/C]
+      [F]Achareis no [Am7]céu ri[Dm]quezas,
+      [Gm7]Que ja[C7]mais se acaba[F]rão; [Gm7]
+      [F/A] [Bb]Na cidade [F]mui glo[F/A]riosa,
+      [Bb]Reina [Gm7]Cristo com ful[C]gor;
+      [Bb/C] [F]Não há pranto, [Am7]nem pe[Dm]cado,
+      [Gm7]Na pre[C7]sença do Se[F]nhor. [Bb/C]
 
-      Para as bodas do Cordeiro,
-      Ó remidos, entrareis;
-      E, de novo, no seu reino,
-      Vós do cálix bebereis.
-      Exultai, sim, alegrai-vos,
-      Que vereis o bom Jesus!
-      Louvareis eternamente
-      Ao Cordeiro em santa luz!
+      [F]Para as bodas [Am7]do Cor[Dm]deiro,
+      [Gm7]Ó re[C7]midos, entra[F]reis; [Bb/C]
+      [F]E, de novo, [Am7]no seu [Dm]reino,
+      [Gm7]Vós do [C7]cálix bebe[F]reis. [Gm7]
+      [F/A] [Bb]Exultai, sim, [F]ale[F/A]grai-vos,
+      [Bb]Que ve[Gm7]reis o bom Je[C]sus!
+      [Bb/C] [F]Louvarei e[Am7]terna[Dm]mente,
+      [Gm7]Ao Cor[C7]deiro em santa [F]luz!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

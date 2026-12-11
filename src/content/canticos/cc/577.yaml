@@ -1,71 +1,51 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 577
 titulo: Hino Nacional Brasileiro
 versoes:
-  - chordpro: |-
-      Ouviram do Ipiranga as margens plácidas
-      De um povo heróico o brado retumbante,
-      E o sol da Liberdade, em raios fúlgidos,
-      Brilhou no céu da Pátria nesse instante.
+  - tom: F
+    chordpro: |-
+      [F]Ouviram do Ipiranga as margens [F°]plá[F]cidas
+      De um povo heróico o brado retum[D/F#]ban - [Gm]te,
+      E o sol da liberdade, em raios [G°]fúl[Gm]gidos
+      [C7]Brilhou no céu da Pátria nesse ins[F°]tan - [F]te.
+      Se o pe[A7/4]nhor [A7] dessa igual[Dm]da[Bb]de
+      Conse[Dm]guirmos conquis[A7/4]tar com [A7]braço [Dm]forte,
+      [Dm/C]Em [G/B]teu seio, [G] ó liber[C]dade,
+      Desa[G7]fio o nosso peito à própria [Bb/C]mor[C]te!
+      Ó Pátria a[Gm]mada, idola[Gm7]trada, salve! [Bb/C]Salve!
+      [C7]Bra-[F]sil, um sonho intenso, um raio [F°]vívi[F]do
+      De amor e de esperança à [D/F#]terra [Gm]desce.
+      Se em teu formoso céu, risonho e [G°]lím[Gm]pido
+      A i[C7]magem do Cruzeiro resplan[F°]des-[F]ce.
+      [Cm7]Gigante pela [F7]própria natu[Bb]reza. [F/A]
+      És [G]belo, és forte impávido co[C]los[Bb]so.
+      E o [A7/4]teu futuro es[A7]pelha essa gran[Dm]de[Bb]za.
 
-      Se o penhor dessa igualdade
-      Conseguimos conquistar com braço forte,
-      Em teu seio, ó Liberdade,
-      Desafia o nosso peito a própria morte!
+      {soc: Coro}
+      Terra ado[F]ra[C/Bb]da.
+      Entre outras [F/A]mil és tu, Bra[Bb]sil, Ó Pátria a[F/C]ma[C/Bb]da!
+      Dos filhos [F/A]deste solo és [Bb]mãe gen[F/C]til.
+      Pátria a[C7]mada, Bra[F]sil!
+      {eoc}
 
-      Ó Pátria amada,
-      Idolatrada,
-      Salve! Salve!
-
-      Brasil, um sonho intenso, um raio vívido
-      De amor e de esperança à terra desce,
-      Se em teu formoso céu, risonho e límpido,
-      A imagem do Cruzeiro resplandece.
-
-      Gigante pela própria natureza,
-      És belo, és forte, impávido colosso,
-      E o teu futuro espelha essa grandeza
-
-      Terra adorada,
-      Entre outras mil,
-      És tu, Brasil,
-      Ó Pátria amada!
-
-      Dos filhos deste solo és mãe gentil,
-      Pátria amada,
-      Brasil!
-
-      Deitado eternamente em berço esplêndido,
-      Ao som do mar e à luz do céu profundo,
-      Fulguras, ó Brasil, florão da América,
-      Iluminado ao sol do Novo Mundo!
-
-      Do que a terra mais garrida
-      Teus risonhos, lindos campos têm mais flores;
-      "Nossos bosques têm mais vida",
-      "Nossa vida" no teu seio "mais amores".
-
-      Ó Pátria amada,
-      Idolatrada,
-      Salve! Salve!
-
-      Brasil, de amor eterno seja símbolo
-      O lábaro que ostentas estrelado,
-      E diga o verde-louro desta flâmula
-      - Paz no futuro e glória no passado.
-
-      Mas, se ergues da justiça a clava forte,
-      Verás que um filho teu não foge à luta,
-      Nem teme, quem te adora, a própria morte.
-
-      Terra adorada
-      Entre outras mil,
-      És tu, Brasil,
-      Ó Pátria amada!
-
-      Dos filhos deste solo és mãe gentil,
-      Pátria amada,
-      Brasil!
+      [F]Deitado eternamente em berço es[F°]plên[F]dido
+      Ao som do mar e à luz do céu pro[D/F#]fun - [Gm]do
+      Fulguras, ó Brasil, florão da A[G°]méri - [Gm]ca,
+      Iluminado ao [C7]sol do Novo [F°]Mun - [F]do!
+      Do que a [A7/4]ter - [A7]ra mais gar[Dm]ri[Bb]da
+      Teus ri[Dm]sonhos, lindos [A7/4]campos [A7]têm mais [Dm]flores;
+      [Dm/C]“Nossos [G/B]bosques [G] têm mais [C]vida,
+      Nossa [G7]vida”, no teu seio, “mais a[Bb/C]mo[C]res”.
+      Ó Pátria a[Gm]mada, idola[Gm7]trada, salve! [Bb/C]Salve!
+      [C7]Bra-[F]sil, de amor eterno seja [F°]símbo[F]lo
+      O lábaro que ostentas estre[D/F#]la - [Gm]do.
+      E diga o verde louro desta [G°]flâmu[Gm]la:
+      “Paz [C7]no futuro e glória no [F°]pas[F]sa - do.”
+      Mas se [Cm7]ergues da jus[F7]tiça a clava [Bb]for[F/A]te
+      Ve[G]rás que um filho teu não foge à [C]lu[Bb]ta,
+      Nem [A7/4]teme, quem te a[A7]dora, a própria [Dm]mor[Bb]te.
+      [F]Terra adorada..
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

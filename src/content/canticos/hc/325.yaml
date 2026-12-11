@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 325
 titulo: A Luz do Céu Raiou
 versoes:
-  - chordpro: |-
-      Noutro tempo, sei como eu andei,
-      Do pecado sob o véu,
-      Mas do céu raiou e em mim entrou
-      A luz do glorioso céu.
+  - tom: Eb
+    chordpro: |-
+      Noutro [Eb]tempo, sei co[Bb]mo eu andei,
+      Do pe[Bb]cado sob o [Eb]véu,
+      Mas do [Eb]céu raiou e em [Bb]mim entrou
+      A luz [Bb]do glorioso [Eb]céu.
 
       {soc: Coro}
-      Em meu coração a luz raiou
-      Desde a glória, pois Jesus me amou;
-      E agora vivo sempre alegre,
-      Depois que luz do céu raiou!
+      Em meu [Eb]coração a luz [Bb]raiou
+      Desde a [Bb]glória, pois Jesus me a[Eb]mou;
+      E a[Eb]gora vivo sempre a[Ab]legre,
+      Depois [Bb]que luz do céu [Eb]raiou!
       {eoc}
 
-      E poder me dá, que só vem de lá,
-      De Jesus, que me salvou;
-      E eu vivo aqui, a louvar a Deus,
-      Que minh’alma libertou.
+      E po[Eb]der me dá, que só [Bb]vem de lá,
+      De Je[Bb]sus, que me sal[Eb]vou;
+      E eu [Eb]vivo aqui, a lou[Bb]var a Deus,
+      Que minh’[Bb]alma liber[Eb]tou.
 
       {soc: Coro}
-      Em meu coração a luz raiou
-      Desde a glória, pois Jesus me amou;
-      E agora vivo sempre alegre,
-      Depois que luz do céu raiou!
+      Em meu [Eb]coração a luz [Bb]raiou
+      Desde a [Bb]glória, pois Jesus me a[Eb]mou;
+      E a[Eb]gora vivo sempre a[Ab]legre,
+      Depois [Bb]que luz do céu [Eb]raiou!
       {eoc}
 
-      O descanso entrou e o lutar findou,
-      Com Jesus, meu Salvador;
-      Seu amor sem fim revelado a mim,
-      Enche-me de paz e amor.
+      O des[Eb]canso entrou e o lu[Bb]tar findou,
+      Com Je[Bb]sus, meu Salva[Eb]dor;
+      Seu a[Eb]mor sem fim reve[Bb]lado a mim,
+      Enche-[Bb]me de paz e a[Eb]mor.
 
       {soc: Coro}
-      Em meu coração a luz raiou
-      Desde a glória, pois Jesus me amou;
-      E agora vivo sempre alegre,
-      Depois que luz do céu raiou!
+      Em meu [Eb]coração a luz [Bb]raiou
+      Desde a [Bb]glória, pois Jesus me a[Eb]mou;
+      E a[Eb]gora vivo sempre a[Ab]legre,
+      Depois [Bb]que luz do céu [Eb]raiou!
       {eoc}
 
-      Vou morar, então, na feliz Sião,
-      Com meu Salvador Jesus,
-      Para sempre ali, gozarei prazer
-      Lá na gloriosa luz.
+      Vou mo[Eb]rar, então, na fe[Bb]liz Sião,
+      Com meu [Bb]Salvador Je[Eb]sus,
+      Para [Eb]sempre ali, goza[Bb]rei prazer
+      Lá na [Bb]gloriosa [Eb]luz.
 
       {soc: Coro}
-      Em meu coração a luz raiou
-      Desde a glória, pois Jesus me amou;
-      E agora vivo sempre alegre,
-      Depois que luz do céu raiou!
+      Em meu [Eb]coração a luz [Bb]raiou
+      Desde a [Bb]glória, pois Jesus me a[Eb]mou;
+      E a[Eb]gora vivo sempre a[Ab]legre,
+      Depois [Bb]que luz do céu [Eb]raiou!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

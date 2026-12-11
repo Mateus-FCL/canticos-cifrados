@@ -1,49 +1,51 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 60
 titulo: Exultação do Crente
 versoes:
-  - chordpro: |-
-      Vinde, cantai e entoei
-      Louvores a Jesus,
-      Que, para nossa salvação,
-      Morreu na amarga cruz,
-      Seu sangue derramou, de tudo me lavou,
-      Mais alvo do que a neve me tornou.
+  - tom: F
+    chordpro: |-
+      Vin[F]de, cantai e entoei
+      Lou[Gm]vores a Jesus,
+      Que, [C]para nossa salvação,
+      Mor[F]reu na amarga cruz,
+      Seu [F]sangue derramou, [Gm]de tudo me lavou,
+      Mais [C]alvo do que a neve me tor[F]nou.
 
       {soc: Coro}
-      O sangue de Jesus me lavou, me lavou!
-      O sangue de Jesus me lavou, me lavou!
-      Alegre cantarei louvores ao meu Rei,
-      A meu Senhor Jesus, que me salvou.
+      O [F]sangue de Jesus me la[C]vou, me lavou!
+      O [C]sangue de Jesus me la[F]vou, me lavou!
+      A[F]legre cantarei lou[Gm]vores ao meu Rei,
+      A [C]meu Senhor Jesus, que me sal[F]vou.
       {eoc}
 
-      Vinde conosco vos unir
-      Na guerra contra o mal;
-      E com nosso Salvador,
-      Em marcha triunfal,
-      A todos proclamar, Sua graça e Seu poder.
-      Seu sangue derramou p’ra nos salvar!
+      Vin[F]de conosco vos unir
+      Na [Gm]guerra contra o mal;
+      E [C]com nosso Salvador,
+      Em [F]marcha triunfal,
+      A [F]todos proclamar, Sua [Gm]graça e Seu poder.
+      Seu [C]sangue derramou p’ra nos sal[F]var!
 
       {soc: Coro}
-      O sangue de Jesus me lavou, me lavou!
-      O sangue de Jesus me lavou, me lavou!
-      Alegre cantarei louvores ao meu Rei,
-      A meu Senhor Jesus, que me salvou.
+      O [F]sangue de Jesus me la[C]vou, me lavou!
+      O [C]sangue de Jesus me la[F]vou, me lavou!
+      A[F]legre cantarei lou[Gm]vores ao meu Rei,
+      A [C]meu Senhor Jesus, que me sal[F]vou.
       {eoc}
 
-      O Capitão da salvação
-      É Cristo, o Salvador;
-      O Rei dos reis, o Redentor.
-      Jesus, nosso Senhor;
-      Ele tudo vencerá, vitória nos dará;
-      A glória salvos, nos conduzirá.
+      O Ca[F]pitão da salvação
+      É [Gm]Cristo, o Salvador;
+      O [C]Rei dos reis, o Redentor.
+      Je[F]sus, nosso Senhor;
+      Ele [F]tudo vencerá, [Gm]vitória nos dará;
+      A [C]glória salvos, nos conduzi[F]rá.
 
       {soc: Coro}
-      O sangue de Jesus me lavou, me lavou!
-      O sangue de Jesus me lavou, me lavou!
-      Alegre cantarei louvores ao meu Rei,
-      A meu Senhor Jesus, que me salvou.
+      O [F]sangue de Jesus me la[C]vou, me lavou!
+      O [C]sangue de Jesus me la[F]vou, me lavou!
+      A[F]legre cantarei lou[Gm]vores ao meu Rei,
+      A [C]meu Senhor Jesus, que me sal[F]vou.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

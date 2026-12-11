@@ -1,23 +1,26 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 2
 titulo: Justo És Senhor
 pessoas:
   - "Adaptado por: João Gomes da Rocha (1861/1917)"
 versoes:
-  - chordpro: |-
-      Justo és, Senhor, nos Teus santos caminhos;
-      És digno em tôdas as Tuas obras
+  - tom: C
+    chordpro: |-
+      [C]Justo és, Senhor, nos teus [G/B]santos ca[C]minhos;
+      [Am]És digno em [G/B]to[C]das as [G/D]tu[D7]as [G]obras;
+      [C]Justo és, Senhor, nos teus [G/B]santos ca[C]minhos;
+      [Am]És digno em [G/B]to[C]das as [G/D]tu[D7]as [G]obras;
 
-      Justo és, Senhor, nos Teus santos caminhos;
-      És digno em tôdas as Tuas obras
-
-      Eis, perto estás de todos que Te invocam
-      De todos que Te invocam em verdade
-
-      Eis, perto estás de todos que Te invocam
-      De todos que Te invocam em verdade
-
-      Aleluia! Aleluia!
+      {soc: Coro}
+      [G]Eis [G/B]perto [C]es[G/B]tás
+      [C]Eis [C7]perto es[F]tás [C]dos [Dm]que Te [G/B]in[C]vocam,
+      [C/E]De [F]todos [Am]que Te [G]in[C]vo[G]cam [Am]em [F]ver[G7]da[C]de.
+      [G]Eis [G/B]perto [C]es[G/B]tás
+      [C]Eis [C7]perto es[F]tás [C]dos [Dm]que Te [G/B]in[C]vocam,
+      [C/E]De [F]todos [Am]que Te [G]in[C]vo[G]cam [Am]em [F]ver[G7]da[C]de.
+      [C]Aleluia! Ale[F]lu[C]ia!
+      {eoc}
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

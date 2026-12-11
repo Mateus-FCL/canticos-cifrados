@@ -1,37 +1,30 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 488
 titulo: Cada Vez Mais
 versoes:
-  - chordpro: |-
-      É grato relembrar
-      Que cada dia estou
-      Mais perto do celeste lar
-      Em que morar eu vou.
+  - tom: Bb
+    chordpro: |-
+      [Bb]É grato [Eb]relem[Bb]brar, Que [Eb]cada [F]dia es[Bb]tou
+      [Bb]Mais [Eb]perto do [Bb]celeste lar, Em [Eb]que mo[F7]rar eu [Bb]vou.
 
-      Cada vez mais,
-      Cada vez mais,
-      Perto estou do eterno lar
-      Em que morar eu vou.
+      {soc: Coro}
+      [F]Cada vez [Bb]mais, [Gm]Cada vez [F7]mais,
+      [Bb/D]Perto eu es[Eb]tou do e[Bb/F]terno lar,
+      Em [F7]que morar eu [Bb]vou.
+      {eoc}
 
-      Mais perto estou dos céus,
-      Meu lar, meu ideal;
-      Mais perto dos amados meus,
-      Na casa paternal.
+      [Bb]Mais perto es[Eb]tou dos [Bb]céus, Meu [Eb]lar, meu i[F]de[Bb]al;
+      [Bb]Mais [Eb]perto dos [Bb]amados meus, Na [Eb]casa pa[F7]ter[Bb]nal.
 
-      Em breve vou partir
-      Para onde não há dor;
-      Prazer infindo vou fruir
-      Com Cristo, meu Senhor.
+      [Bb]Em [Eb]breve [Bb]vou partir, Para [Eb]onde [F]não há [Bb]dor;
+      [Bb]Pra[Eb]zer in[Bb]findo vou fruir, Com [Eb]Cristo, [F7]meu Se[Bb]nhor.
 
-      Oh, quando ali chegar
-      Serei, então, feliz!
-      Descanso e paz irei gozar
-      Naquele bom país.
+      [Bb]Oh! [Eb]quando a[Bb]li chegar, Se[Eb]rei en[F]tão fe[Bb]liz!
+      [Bb]Des[Eb]canso e [Bb]paz irei gozar, Na[Eb]quele [F7]bom pa[Bb]ís.
 
-      Eu sempre quero estar
-      Ao lado teu, Senhor,
-      Até que possa descansar
-      Naquele lar de amor.
+      [Bb]Eu [Eb]sempre [Bb]quero estar, Ao [Eb]lado [F]teu, Se[Bb]nhor,
+      [Bb]Até que [Eb]eu possa [Bb]descansar, Na[Eb]quele [F7]lar de a[Bb]mor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

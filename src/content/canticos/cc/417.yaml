@@ -1,5 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
-# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 417
 titulo: Brilha no Meio do Teu Viver
@@ -7,27 +6,29 @@ pessoas:
   - Charles H.Gabriel (1856-1932)
   - Ina Duley Ogden
 versoes:
-  - chordpro: |-
-      Não somente prá fazer um feito singular,
-      É mister agir com muito ardor;
-      Mas as coisas mais humildes por executar,
-      Deves faze-las com fervor!
-      Brilha no meio do teu viver, Brilha no meio do teu viver!
-      Pois talvez algum aflito possa socorrer,
-      Brilha no meio do teu viver!
-      Ó talvez alguma vida possas alegrar,
-      Com palavras doces em amor;
-      Ou talvez algumas almas tristes alcançar,
-      Com a mensagem do Senhor!
-      Brilha no meio do teu viver, Brilha no meio do teu viver!
-      Pois talvez algum aflito possa socorrer,
-      Brilha no meio do teu viver!
-      Por maior que seja teu esforço a exercer,
-      Por mais firme a tua devoção;
-      Em redor oh quantas almas vivem sem prazer,
-      Jazem na negra escuridão!
-      Brilha no meio do teu viver, Brilha no meio do teu viver!
-      Pois talvez algum aflito possa socorrer,
-      Brilha no meio do teu viver!
+  - tom: D
+    chordpro: |-
+      [D]Não somente pra fazer um feito [D/F#]sin - [F°]gu - [Em]lar
+      É mis[A7]ter agir com muito ar[D]dor,
+      Mas as [D]coisas mais hu[D/F#]mildes por [G(5b)]exe-[G]cutar
+      [G#°]Deves fa[D/A]zê-las [A4]com [A]fer-[D]vor.
+
+      {soc: Coro}
+      [D]Brilha no [D/F#]meio do [A7/E]teu vi[A7]ver,
+      [A7]Brilha no meio do [G/D]teu vi[D]ver,
+      [D]Pois talvez al[D/F#]gum aflito [G(5b)]possas [G]socor[G#°]rer;
+      [D/A]Brilha no meio do [E7/9]teu [A7]vi - [D]ver.
+      {eoc}
+
+      [D]Oh! talvez alguma vida possas [D/F#]a - [F°]le - [Em]grar
+      Com pa[A7]lavras doces, em a[D]mor;
+      Ou tal[D]vez algumas [D/F#]almas tristes [G(5b)]alcan[G]çar
+      [G#°]Com a men[D/A]sagem [A4]do [A]Se-[D]nhor.
+
+      [D]Por maior que seja teu esforço [D/F#]a [F°]e - [Em]xer - cer,
+      Por mais [A7]firme a tua devo[D]ção,
+      Em re[D]dor, oh! quantas [D/F#]almas vivem [G(5b)]sem pra[G]zer,
+      [G#°]Jazem na [D/A]negra es[A4]cu - [A]ri - [D]dão.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

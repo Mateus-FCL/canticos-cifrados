@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 459
 titulo: As Firmes Promessas
 versoes:
-  - chordpro: |-
-      De Deus mui firmes são as promessas
-      Mais firmes que as montanhas são.
-      Quando o socorro terrestre cessa,
-      Os de Deus não falharão!
+  - tom: Ab
+    chordpro: |-
+      De Deus mui [Ab]firmes são as promessas
+      Mais firmes [Eb]que as montanhas [Ab]são.
+      Quando o so[Ab]corro terrestre cessa,
+      Os de Deus [Eb]não falha[Ab]rão!
 
       {soc: Coro}
-      De Deus mui firmes são as promessas,
-      Falhando tudo, não falharão;
-      Se das estrelas o brilho cessa,
-      Mas as promessas brilharão!
+      De Deus mui [Eb]firmes são as pro[Ab]messas,
+      Falhando [Eb]tudo, não falha[Ab]rão;
+      Se das es[Eb]trelas o brilho [Ab]cessa,
+      Mas as pro[Eb]messas brilha[Ab]rão!
       {eoc}
 
-      Se a fé te falta, nos teus apertos,
-      Nas Suas promessas descansa em paz.
-      Quando és tentado, estou bem certo
-      Que Cristo auxílio te traz.
+      Se a fé [Ab]te falta, nos teus apertos,
+      Nas Suas pro[Eb]messas descansa em [Ab]paz.
+      Quando és ten[Ab]tado, estou bem certo
+      Que Cristo au[Eb]xílio te [Ab]traz.
 
       {soc: Coro}
-      De Deus mui firmes são as promessas,
-      Falhando tudo, não falharão;
-      Se das estrelas o brilho cessa,
-      Mas as promessas brilharão!
+      De Deus mui [Eb]firmes são as pro[Ab]messas,
+      Falhando [Eb]tudo, não falha[Ab]rão;
+      Se das es[Eb]trelas o brilho [Ab]cessa,
+      Mas as pro[Eb]messas brilha[Ab]rão!
       {eoc}
 
       Se a febre arde, se extingue a vida
       E quer a morte te arrebatar,
-      Nas Suas promessas terás guarida
-      Bastante pra te abrigar.
+      Nas Suas pro[Ab]messas terás guarida
+      Bastante [Eb]pra te abri[Ab]gar.
 
       {soc: Coro}
-      De Deus mui firmes são as promessas,
-      Falhando tudo, não falharão;
-      Se das estrelas o brilho cessa,
-      Mas as promessas brilharão!
+      De Deus mui [Eb]firmes são as pro[Ab]messas,
+      Falhando [Eb]tudo, não falha[Ab]rão;
+      Se das es[Eb]trelas o brilho [Ab]cessa,
+      Mas as pro[Eb]messas brilha[Ab]rão!
       {eoc}
 
-      Promessa temos que ao céu de gozo
-      Virá levar-nos o Rei Jesus;
-      Então ao crente fiel, corajoso,
-      Dará coroa de luz.
+      Promessa [Ab]temos que ao céu de gozo
+      Virá le[Eb]var-nos o Rei Je[Ab]sus;
+      Então ao [Ab]crente fiel, corajoso,
+      Dará co[Eb]roa de [Ab]luz.
 
       {soc: Coro}
-      De Deus mui firmes são as promessas,
-      Falhando tudo, não falharão;
-      Se das estrelas o brilho cessa,
-      Mas as promessas brilharão!
+      De Deus mui [Eb]firmes são as pro[Ab]messas,
+      Falhando [Eb]tudo, não falha[Ab]rão;
+      Se das es[Eb]trelas o brilho [Ab]cessa,
+      Mas as pro[Eb]messas brilha[Ab]rão!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

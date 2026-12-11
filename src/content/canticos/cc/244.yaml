@@ -1,29 +1,47 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 244
 titulo: Graça Admirável
 pessoas:
   - John Zundel (1815-1882)
 versoes:
-  - chordpro: |-
-      Vinde aflitos pecadores, cheios de tristeza e dor.
-      A Jesus que vos convida com instante eterno amor.
-      Ele é forte, Ele é forte; confiai em Seu favor.
-      Ele é forte, Ele é forte; confiai em Seu favor.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Vinde, aflitos [F/D]pe - [F#°]ca - [Gm7]dores,
+      [Eb]Cheios [Cm]de tris[Eb/F]teza e [Bb]dor,
+      [Bb]A Jesus, que [F/D]vos [F#°]con - [Gm7]vida,
+      [Eb]Com ins[Bb/F]tante e [F7]terno a[Bb]mor.
+      [Gm]Ele é [Eb7+]forte, [Gm]Ele é [D/F#]forte;
+      [Bb]Confi[Eb]ai [Bb]em seu [F7]fa - [C7]vor. [F7]
+      [Bb]Ele é forte, [F/D]Ele [F#°]é [Gm7]forte;
+      [Eb]Confi[Bb/F]ai em [F7]seu fa[Bb]vor.
 
-      Vinde pobres e famintos, e o favor de Deus buscai.
-      Fé bendita, toda a graça só em Cristo procurai.
-      Sem dinheiro, sem dinheiro, vinde a Cristo e já comprai.
-      Sem dinheiro, sem dinheiro, vinde a Cristo e já comprai.
+      [Bb]Vinde, pobres, [F/D]e [F#°]fa - [Gm7]mintos,
+      [Eb]E [Cm]o favor [Eb/F]de Deus bus[Bb]cai;
+      [Bb]Fé bendita, [F/D]to - [F#°]da a [Gm7]graça,
+      [Eb]Só em [Bb/F]Cristo [F7]procu[Bb]rai.
+      [Gm]Sem din[Eb7+]heiro, [Gm]sem din[D/F#]heiro;
+      [Bb]Vinde a [Eb]Cris-[Bb]to e [F7]já [C7]com[F7]prai
+      [Bb]Sem dinheiro, [F/D]sem [F#°]di - [Gm7]nheiro;
+      [Eb]Vinde a [Bb/F]Cristo e [F7]já com[Bb]prai
 
-      A consciência diz bem claro: és indigno de favor.
-      Diz Jesus: Eu pelo indigno já morri, sou fiador.
-      Vinde logo, vinde logo; aceitai Seu rico amor.
-      Vinde logo, vinde logo; aceitai Seu rico amor.
+      [Bb]A consciência [F/D]diz [F#°]bem [Gm7]claro:
+      [Eb]És in[Cm]digno [Eb/F]de fa[Bb]vor.
+      [Bb]Diz Jesus: Eu [F/D]pelo in[F#°]di - [Gm7]gno,
+      [Eb]Já mor[Bb/F]ri, sou [F7]fia[Bb]dor.
+      [Gm]Vinde [Eb7+]logo, [Gm]vinde [D/F#]logo;
+      [Bb]Acei[Eb]tai [Bb]seu [F7]rico [C7]a-[F7]mor.
+      [Bb]Vinde logo, [F/D]vin - [F#°]de [Gm7]logo;
+      [Eb]Acei[Bb/F]tai seu [F7]rico a[Bb]mor.
 
-      Eis Jesus, Deus humanado, sobre o trono de esplendor.
-      Eis ferida a fronte e o lado, mostra o sangue redentor.
-      Isso basta, isso basta; vinde, vinde sem temor.
-      Isso basta, isso basta; vinde, vinde sem temor.
+      [Bb]Eis Jesus, [F/D]Deus [F#°]huma[Gm7]nado,
+      [Eb]Sobre o [Cm]trono [Eb/F]de esplen[Bb]dor;
+      [Bb]Eis ferida a [F/D]fron - [F#°]te e o [Gm7]lado,
+      [Eb]Mostra o [Bb/F]sangue [F7]reden[Bb]tor.
+      [Gm]Isso [Eb7+]basta, [Gm]isso [D/F#]basta;
+      [Bb]Vinde, [Eb]vinde [Bb]sem [F7]te - [C7]mor. [F7]
+      [Bb]Isso basta, [F/D]is - [F#°]so [Gm7]basta;
+      [Eb]Vinde, [Bb/F]vinde [F7]sem te[Bb]mor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

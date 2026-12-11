@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 453
 titulo: Deus é o mesmo
 versoes:
-  - chordpro: |-
-      Oh! Como é bom dos tempos primitivos lembrar
-      E dos avivamentos de que ouvimos falar;
-      Deus quer nos dar mais fervor espiritual.
-      Ao Seu povo mandar o poder pentecostal.
+  - tom: Eb
+    chordpro: |-
+      Oh! Co[Eb]mo é bom dos tempos primitivos lembrar
+      E dos [Ab]aviva[Eb]mentos de que ou[Cm]vimos fa[Bb]lar;
+      Deus quer [Eb]nos dar mais fervor espiri[Ab]tual.
+      Ao Seu [Ab]povo man[Eb]dar o poder [Bb]pentecos[Eb]tal.
 
       {soc: Coro}
-      Nosso Deus é o mesmo hoje como então,
-      Ele cura, batiza e nos dá salvação.
-      Abundante é aqui a vida espiritual
-      Para os que recebem poder pentecostal!
+      Nosso [Eb]Deus é o mesmo hoje como então,
+      Ele [Eb]cura, batiza e nos [Cm]dá salvação.
+      Abun[Eb]dante é aqui a vida espiri[Ab]tual
+      Para [Ab]os que re[Eb]cebem poder [Bb]pentecos[Eb]tal!
       {eoc}
 
-      Oh! Como é bom dos crentes primitivos lembrar
-      As ferventes orações, o seu alegre cantar,
-      Deus os ouviu e sempre os livrou do mal,
-      E também os encheu de poder pentecostal!
+      Oh! Co[Eb]mo é bom dos crentes primitivos lembrar
+      As fer[Ab]ventes o[Eb]rações, o seu a[Cm]legre can[Bb]tar,
+      Deus os [Eb]ouviu e sempre os livrou do [Ab]mal,
+      E tam[Ab]bém os en[Eb]cheu de poder [Bb]pentecos[Eb]tal!
 
       {soc: Coro}
-      Nosso Deus é o mesmo hoje como então,
-      Ele cura, batiza e nos dá salvação.
-      Abundante é aqui a vida espiritual
-      Para os que recebem poder pentecostal!
+      Nosso [Eb]Deus é o mesmo hoje como então,
+      Ele [Eb]cura, batiza e nos [Cm]dá salvação.
+      Abun[Eb]dante é aqui a vida espiri[Ab]tual
+      Para [Ab]os que re[Eb]cebem poder [Bb]pentecos[Eb]tal!
       {eoc}
 
-      Alguns dizem: "Mudado tudo hoje está".
-      Mas eu sei que meu Deus nunca jamais mudará;
-      Deus permanecerá qual farol eternal,
-      Enviando ao Seu povo poder pentecostal!
+      Alguns [Eb]dizem: "Mudado tudo hoje está".
+      Mas eu [Ab]sei que meu [Eb]Deus nunca ja[Cm]mais muda[Bb]rá;
+      Deus per[Eb]manecerá qual farol eter[Ab]nal,
+      En[Ab]viando ao Seu [Eb]povo poder [Bb]pentecos[Eb]tal!
 
       {soc: Coro}
-      Nosso Deus é o mesmo hoje como então,
-      Ele cura, batiza e nos dá salvação.
-      Abundante é aqui a vida espiritual
-      Para os que recebem poder pentecostal!
+      Nosso [Eb]Deus é o mesmo hoje como então,
+      Ele [Eb]cura, batiza e nos [Cm]dá salvação.
+      Abun[Eb]dante é aqui a vida espiri[Ab]tual
+      Para [Ab]os que re[Eb]cebem poder [Bb]pentecos[Eb]tal!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,37 +1,46 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 55
 titulo: Hosana nas Alturas
 versoes:
-  - chordpro: |-
-      Bendito o Rei que vem em nome do Senhor!
-      A quem nós esperamos;
-      ao qual nós adoramos!
-      Bendito o Rei que vem em nome do Senhor!
-      Hosana! Hosana! Hosana nas alturas!
-      Hosana! Hosana! Hosana nas alturas!
-      Os seus gloriosos feitos celebrai com fervor!
-      Em todo o vale soa nova pra nós tão boa!
-      Bendito o Rei que vem em nome do Senhor!
+  - tom: G
+    chordpro: |-
+      [G]Bendito o [C]Rei que [G]vem em nome do [D7]Se-[G]nhor,
+      [D7]A quem nós espe[G]ramos, [D7]Ao qual nós ado[G]ramos!
+      [C]Bendito o Rei que [G]vem [C]em [G]nome do [D7]Se-[G]nhor!
 
-      Bendito o Rei que vem em nome do Senhor!
-      Oh! rendam-lhe louvores,
-      a Cristo em seus fulgores!
-      Bendito o Rei que vem em nome do Senhor!
-      Hosana! Hosana! Hosana nas alturas!
-      Hosana! Hosana! Hosana nas alturas!
-      Ó vinde todos a Jesus, o Rei, Salvador!
-      Todos com alegria, vozes em harmonia!
-      Bendito o Rei que vem em nome do Senhor!
+      {soc: Coro}
+      Ho[D7]sana! Ho[G]sana! Ho[G/B]sa - [D]na [A7]nas al[D7]turas!
+      Ho[D7]sana! Ho[G]sana! Ho[G/B]sa - [D]na [A7]nas al[D7]turas!
+      [G]Os seus glori[C]osos [G]feitos celebrai com [D7]fer-[G]vor!
+      [D7]Em todo o vale [G]soa [D7]Nova pra nós tão [G]boa!
+      [C]Bendito o Rei que [G]vem [C]em [G]nome do [D7]Se-[G]nhor!
+      {eoc}
 
-      Bendito o Rei que vem em nome do Senhor!
-      Sim, vem tão majestoso
-      Jesus, o Rei bondoso!
-      Bendito o Rei que vem em nome do Senhor!
-      Hosana! Hosana! Hosana nas alturas!
-      Hosana! Hosana! Hosana nas alturas!
-      O Salvador seu povo chama a si com amor!
-      Venham os pequeninos! Venham já, os meninos!
-      Bendito o Rei que vem em nome do Senhor!
+      [G]Bendito o [C]Rei que [G]vem em nome do [D7]Se-[G]nhor,
+      [D7]Oh, rendam-lhe lou[G]vores,
+      [D7]A Cristo em seus ful[G]gores!
+      [C]Bendito o Rei que [G]vem [C]em [G]nome do [D7]Se-[G]nhor!
+
+      {soc: Coro}
+      Ho[D7]sana! Ho[G]sana! Ho[G/B]sa - [D]na [A7]nas al[D7]turas!
+      Ho[D7]sana! Ho[G]sana! Ho[G/B]sa - [D]na [A7]nas al[D7]turas!
+      [G]Oh, vinde [C]todos [G]a Jesus, o Rei, Sal[D7]va-[G]dor!
+      [D7]Todos com ale[G]gria, [D7]Vozes em harmo[G]nia!
+      [C]Bendito o Rei que [G]vem [C]em [G]nome do [D7]Se-[G]nhor!
+      {eoc}
+
+      [G]Bendito o [C]Rei que [G]vem em nome do [D7]Se-[G]nhor,
+      [D7]Sim, vem tão majes[G]toso, [D7]Jesus, o Rei bon[G]doso!
+      [C]Bendito o Rei que [G]vem [C]em [G]nome do [D7]Se-[G]nhor!
+
+      {soc: Coro}
+      Ho[D7]sana! Ho[G]sana! Ho[G/B]sa - [D]na [A7]nas al[D7]turas!
+      Ho[D7]sana! Ho[G]sana! Ho[G/B]sa - [D]na [A7]nas al[D7]turas!
+      [G]O Salva[C]dor seu [G]povo chama a si com [D7]a-[G]mor!
+      [D7]Venham os peque[G]ninos! [D7]Venham já os me[G]ninos!
+      [C]Bendito o Rei que [G]vem [C]em [G]nome do [D7]Se-[G]nhor!
+      {eoc}
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

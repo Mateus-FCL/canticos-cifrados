@@ -1,34 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 405
 titulo: Queres Perdão
 versoes:
-  - chordpro: |-
-      Queres ser salvo, queres perdão,
-      Paz e repouso no coração?
-      O que farás para teres a luz?
-      Com toda a força - Crê em Jesus;
-      Se hoje queres em Cristo crer.
-      Inda que morto hás de viver;
-      Deixa este mundo enganador,
-      Crê só em Cristo. teu Salvador.
+  - tom: Ab
+    chordpro: |-
+      [Ab]Queres ser salvo, [Eb]queres per[Ab]dão,
+      [Db]Paz e repouso [Ab]no cora[Eb]ção?
+      [Ab]O que farás para teres a [Db]luz?
+      [Eb]Com toda a força - [Eb]Crê em Je[Ab]sus;
+      [Ab]Se hoje queres em Cristo crer.
+      [Eb]Inda que morto hás de vi[Ab]ver;
+      [Ab]Deixa este mundo [Db]enganador,
+      [Eb]Crê só em Cris[Bb]to. [Eb]teu Salva[Ab]dor.
 
-      Ó crê em Cristo - ei-Lo aqui
-      Em nosso meio, chora por ti;
-      Ele te ama; queres a luz?
-      Queres vitória? - Crê em Jesus,
+      Ó crê em Cris[Eb]to - ei-Lo a[Ab]qui
+      [Db]Em nosso meio, [Ab]chora por [Eb]ti;
+      [Ab]Ele te ama; queres a [Db]luz?
+      [Eb]Queres vitória? - [Eb]Crê em Je[Ab]sus,
       Sim! Hoje creio no Salvador,
       E minha vida, meu Redentor;
-      Nas minhas lutas, o Capitão;
-      Creio em Cristo de coração.
+      [Ab]Nas minhas lu[Db]tas, o Capitão;
+      [Eb]Creio em Cris[Bb]to [Eb]de cora[Ab]ção.
 
-      Quando o inimigo com seu terror
-      Ruge em torno com mui furor
-      Não desanimes por tua cruz,
-      Olha pra cima - Crê em Jesus;
-      E nas terríveis provas d’horror,
-      Segue avante com teu Senhor,
-      Ele te guarda da corrupção
-      E te liberta da tentação.
+      [Ab]Quando o inimigo [Eb]com seu ter[Ab]ror
+      [Db]Ruge em torno [Ab]com mui fu[Eb]ror
+      [Ab]Não desanimes por tua [Db]cruz,
+      [Eb]Olha pra cima - [Eb]Crê em Je[Ab]sus;
+      [Ab]E nas terríveis provas d’horror,
+      [Eb]Segue avante com teu Se[Ab]nhor,
+      [Ab]Ele te guarda [Db]da corrupção
+      [Eb]E te li[Bb]berta [Eb]da tenta[Ab]ção.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

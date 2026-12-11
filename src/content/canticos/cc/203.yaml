@@ -1,5 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
-# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 203
 titulo: Olha para Cristo
@@ -7,18 +6,22 @@ pessoas:
   - Philip P.Bliss (1838-1876)
   - Henry Burton (1840-1930)
 versoes:
-  - chordpro: |-
-      Olha para Cristo, olha pecador,
-      Pois por ti tragou o cálix de amargor;
-      Toda a tua culpa Cristo já pagou,
-      Todo o teu pecado sobre Si tomou.
-      Olha para Cristo, que por ti morreu,
-      Pelos teus pecados Ele padeceu;
-      Ele dor amarga lá na cruz sentiu,
-      Por Seu sangue puro, Cristo te remiu.
-      O poder das trevas Ele conquistou,
-      O terror da morte já aniquilou;
-      Eis o véu rasgado, eis do céu a Luz,
-      Tudo está cumprido; olha prá Jesus.
+  - tom: F
+    chordpro: |-
+      [F]Olha [C7/G]para [F/A]Cristo, [Bb7M]olha [Bb/C]peca-[F]dor,
+      [Dm]Pois por ti [A/C#]tra - [Dm]gou o [G4]cálix de [G]amar[C]gor;
+      [C7]Toda a tua [F]culpa [Dm]Cristo [Bb]já pa[C]gou,
+      [F]Todo o [F/A]teu pe[Bb]ca - [B°]do [F/C]sobre [C]si to[F]mou.
+
+      [F]Olha [C7/G]para [F/A]Cristo [Bb7M]que por [Bb/C]ti mor[F]reu;
+      [Dm]Pelos teus [A/C#]pe - [Dm]cados [G4]ele [G]pade[C]ceu.
+      [C7]Ele dor a[F]marga [Dm]lá na [Bb]cruz sen[C]tiu,
+      [F]Por seu [F/A]sangue [Bb]pu - [B°]ro, [F/C]Cristo [C]te re[F]miu.
+
+      [F]O po[C7/G]der das [F/A]trevas [Bb7M]ele [Bb/C]conquis[F]tou,
+      [Dm]O terror [A/C#]da [Dm]morte [G4]já [G]aniqui[C]lou;
+      [C7]Eis o véu ras[F]gado, [Dm]eis do [Bb]céu a [C]luz,
+      [F]Tudo es[F/A]tá cum[Bb]pri - [B°]do; [F/C]olha [C]pra Je[F]sus.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,12 +1,14 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 615
 titulo: Vou Rumo ao Meu Lar
 versoes:
-  - chordpro: |-
-      Vou rumo ao meu lar, meu lar celestial;
-      Vou rumo ao meu lar e a Cristo;
-      Lá, não mais pesar, tristezas ou dor;
-      Vou rumo ao meu lar e a Cristo.
+  - tom: G
+    chordpro: |-
+      Vou [G]rumo ao meu lar, meu [C]lar celestial;
+      Vou [G]rumo ao meu lar e a [A]Cris[D]to;
+      Lá, [G]não mais pesar, tris[C]tezas ou dor;
+      Vou [G]rumo ao meu lar e a [D]Cris[G]to.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

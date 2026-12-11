@@ -1,38 +1,42 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 18
 titulo: Amor Sem Igual
 pessoas:
   - Anônimo - Stuart E.McNair (1867-1959)
 versoes:
-  - chordpro: |-
-      Oh não tens ouvido do amor sem igual,
-      do amor que teu Deus tem por ti?
-      Do amor que O levou a Seu Filho entregar
-      pr'os salvos levar para Si!
+  - tom: E
+    chordpro: |-
+      [E]Oh! não tens ouvido do a[B7]mor sem i[E]gual,
+      Do a[A]mor que teu [E/B]Deus tem por [B7]ti!
+      Do a[E]mor que O levou a seu [B7]Filho entre[E]gar
+      Pra os [B]salvos le[F#]var para [B7]Si?!
 
-      {c: Coro}
-      Oh cre! oh cre, a graça de Deus te chama dos céus
-      Oh cre neste amor sem igual!
+      {soc: Coro}
+      Oh! [E]crê! [B7] Oh! [E]crê! [A] [E]
+      A graça de Deus te [A]chama dos [B7]céus;
+      Oh! [F#m]crê nesse a[B7]mor sem i[E]gual!
+      {eoc}
 
-      Não foram os grandes que Cristo chamou,
-      nem justos veio Ele salvar;
-      Mas pobres e fracos, culpados e maus,
-      mandou pelos servos chamar!
+      Não [E]foram os grandes que [B7]Cristo cha[E]mou,
+      Nem [A]justos [E/B]veio Ele sal[B7]var;
+      Mas [E]pobres e fracos, cul[B7]pados e [E]maus,
+      Man[B]dou pelos [F#]servos cha[B7]mar.
 
-      O homem, porém não podia chegar
-      à santa presença de Deus.
-      Porque seus pecados qual grande montão,
-      vendavam-lhe a entrada nos céus!
+      O [E]homem, porém, não po[B7]dia che[E]gar
+      À [A]santa pre[E/B]sença de [B7]Deus;
+      Por[E]que seus pecados qual [B7]grande mon[E]tão,
+      Ve[B]davam-lhe a en[F#]trada nos [B7]céus.
 
-      Mas pelo Seu sangue Jesus expiou
-      a culpa dos crentes na cruz,
-      Tirando o pecado caminho mostrou,
-      o qual para o céu nos conduz.
+      Mas [E]pelo seu sangue Je[B7]sus expi[E]rou
+      A [A]culpa dos [E/B]crentes na [B7]cruz;
+      Ti[E]rando o pecado, ca[B7]minho mos[E]trou,
+      O [B]qual para o [F#]céu nos con[B7]duz.
 
-      E tu pecador não desejas então,
-      o amor do teu Deus conhecer?
-      Por fé no Senhor, como teu Salvador,
-      irás alcançar tal prazer.
+      E [E]tu, pecador, não de[B7]sejas en[E]tão
+      O a[A]mor do teu [E/B]Deus conhe[B7]cer?
+      Por [E]fé no Senhor, como [B7]teu Salva[E]dor,
+      I[B]rás alcan[F#]çar tal pra[B7]zer.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

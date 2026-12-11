@@ -1,34 +1,33 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 258
 titulo: Chora Agora
 versoes:
-  - chordpro: |-
-      Pecador, confessa a chora
-      Teus pecados sem tardar;
-      Olha bem que o tempo foge,
-      É perigo demorar.
-      Louco estás se não te emendas,
-      Sabes que te há de julgar
-      Em Deus reto e justiceiro,
-      Que te pode condenar.
+  - tom: F
+    chordpro: |-
+      [F]Peca[F/A]dor, con[Bb]fessa e [C7]cho-[F]ra, [Bb]Teus pe[F/A]cados, [G7]sem tar[C]dar;
+      [F]Olha [F/A]bem que o [Bb]tempo [C7]fo-[F]ge,
+      [Bb]É pe[F/A]rigo [G7]demo[C]rar.
+      [Gm]Louco es[C7]tás se [Gm]não te e[C7]mendas,
+      [F/A]Sa - [C7/G]bes [F]que [Dm] te há [G7]de jul[C]gar [C/Bb]
+      [F/A]Um Deus [Bb]re - [F]to e [Bb]justi[C7]cei - [F]ro
+      [C]Que [C/Bb]te [F/A]po - [Bb]de [F/C]con - [C]de - [F]nar.
 
-      Chora agora as tuas culpas,
-      Vai a Deus as confessar;
-      E se não, sem mais remédio,
-      Tarde, então hás de chorar.
-      Ah, se a dor aqui te aflige,
-      Como então hás de sofrer
-      No tormento, sem alívio,
-      Para sempre a padecer?
+      [F]Chora a[F/A]gora as [Bb]tuas [C7]cul[F]pas, [Bb]Vai a [F/A]Deus as [G7]confes[C]sar;
+      [F]E se [F/A]não, sem [Bb]mais re[C7]mé-[F]dio,
+      [Bb]Tarde en[F/A]tão hás [G7]de cho[C]rar
+      [Gm]Ah! se a [C7]dor a[Gm]qui te a[C7]flige,
+      [F/A]Como [C7/G]en - [F]tão [Dm] hás [G7]de so[C]frer [C/Bb]
+      [F/A]No [Bb]tor[F]men-[Bb]to, [C7]sem a[F]lí-vio,
+      [C]Pa - [C/Bb]ra [F/A]sem-[Bb]pre a [F/C]pa - [C]de - [F]cer?
 
-      Com remorso e pranto tarde
-      Tu dirés: 'Eu infeliz!
-      Eu perverso e desgraçado!
-      Deus chamou-me e não quis.'
-      Ouve a Deus, escuta agora,
-      Sim, enquanto a vida der;
-      Pois naquele grande dia
-      Justiceiro ele há de ser.
+      [F]Com re[F/A]morso e [Bb]pranto [C7]tar-[F]de, [Bb]Tu di[F/A]rás: “Eu [G7]infe[C]liz!
+      [F]Eu per[F/A]verso e [Bb]desgra[C7]ça-[F]do!
+      [Bb]Deus cha[F/A]mou-me e [G7]eu não [C]quis.”
+      [Gm]Ouve a [C7]Deus, es[Gm]cuta a[C7]gora,
+      [F/A]Sim, [C7/G]en- [F]quanto [Dm]a [G7]vida [C]der; [C/Bb]
+      [F/A]Pois na[Bb]que - [F]le [Bb]grande [C7]di - [F]a
+      [C]Jus - [C/Bb]ti - [F/A]ceiro [Bb]Ele [F/C]há [C]de [F]ser.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

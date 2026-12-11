@@ -1,30 +1,34 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 162
 titulo: Vigiar e Orar
 versoes:
-  - chordpro: |-
-      Bem de manhã, embora o céu sereno
-      Pareça um dia calmo anunciar,
-      Vigia e ora; o coração pequeno
-      um temporal pode abrigar.
+  - tom: C
+    chordpro: |-
+      [C]Bem de manhã, em[Am]bora o [A7]céu se[Dm]re[Dm/C]no,
+      Pa[G/B]reça um [G7]dia calmo anunci[C]ar,
+      Vi[G]gia e [C]ora o cora[C/E]ção pe[F]queno,
+      Um tempo[G]ral pode a[D7]bri[G]gar [G7]
 
-      Bem de manhã, e sem cessar,
-      Vigiar, sim, e orar!
+      {soc: Coro}
+      Bem de ma[C]nhã e [C7]sem ces[F]sar; [F#°]
+      Vi[C/G]giar [G7] sim e o[C]rar. [F/G]
+      {eoc}
 
-      Ao meio-dia, e quando os sons da terra
-      Abafam mais de Deus a voz de amor,
-      Recorre à oração, evita a guerra
-      E goza paz com o Senhor.
+      Ao meio [C]dia e [Am]quando os [A7]sons da [Dm]ter[Dm/C]ra,
+      Aba[G/B]fam mais de [G7]Deus a voz de a[C]mor
+      Re[G]corre à [C]oração e[C/E]vita a [F]guerra,
+      E goza [G]paz com o [D7]Se[G]nhor... [G7]
 
-      Do dia ao fim, após os teus lidares,
-      Relembra as bênçãos do celeste amor,
-      E conta a Deus prazeres e pesares,
-      Deixando em suas mãos a dor.
+      Do dia ao [C]fim a[Am]pós os [A7]teus li[Dm]da[Dm/C]res,
+      Re[G/B]lembra as bênçãos [G7]do celeste a[C]mor
+      E [G]conta a [C]Deus pra[C/E]zeres e pe[F]sares,
+      Dei[G]xando em suas [D7]mãos a [G]dor... [G7]
 
-      E sem cessar, vigia a cada instante,
-      Que o inimigo ataca sem parar;
-      Só com Jesus em comunhão constante
-      É que o fiel vai triunfar.
+      E sem ces[C]sar, vi[Am]gia a [A7]cada ins[Dm]tan[Dm/C]te,
+      Que o ini[G/B]migo ataca [G7]sem pa[C]rar
+      Só [G]com Je[C]sus em comu[C/E]nhão cons[F]tante,
+      É que o fi[G]el vai [D7]triun[G]far. [G7]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,27 +1,25 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 281
 titulo: Fonte Divina
 versoes:
-  - chordpro: |-
-      Achei a fonte carmesim
-      Que meu Jesus abriu.
-      Na cruz morrendo ali por mim,
-      Minha alma redimiu.
+  - tom: C
+    chordpro: |-
+      [C]Achei a fonte [F]carme[C]zim, Que [Em]meu Je[Am]sus a[Dm]bri[G]u
+      Na [C]cruz, morrendo a[F]li por [C]mim, Minha [G7]alma redi[C]miu.
 
-      Eu creio, sim, eu creio, sim,
-      Jesus por mim morreu;
-      E sobre a cruz, pra me salvar,
-      Castigo padeceu.
+      {soc: Coro}
+      Eu [C]creio, [G]sim, eu [F]creio, sim,
+      Je[C]sus por [Am]mim mor[Dm]reu; [G]
+      E [C]sobre a cruz, pra [F]me sal[C]var,
+      Cas[G7]tigo pade[C]ceu.
+      {eoc}
 
-      Na cruz meu Cristo já pagou
-      O mal que cometi;
-      E pela morte que passou
-      A vida eu consegui.
+      Na [C]cruz meu Cristo [F]já pa[C]gou, O [Em]mal que [Am]come[Dm]ti; [G]
+      E [C]pela morte [F]que pas[C]sou, A vida [G7]eu conse[C]gui.
 
-      Assim, pois, fez-me, com amor,
-      Andar no trilho seu;
-      Confio sempre com fervor
-      Em quem por mim morreu.
+      As[C]sim, pois, fez-me [F]com a[C]mor, An[Em]dar no [Am]trilho [Dm]seu; [G]
+      Con[C]fio sempre [F]com fer[C]vor, Em que por [G7]mim mor[C]reu.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

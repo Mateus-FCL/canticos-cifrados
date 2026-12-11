@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 27
 titulo: Natal
@@ -6,23 +6,30 @@ pessoas:
   - Charles Wesley (1707-1788)
   - Felix Mendelssohn Bartholdy (1809-1847)
 versoes:
-  - chordpro: |-
-      Eis os anjos a harmonia, cantam glória ao novo Rei;
-      Paz aos homens e alegria, paz com Deus e suave lei!
-      Ouçam povos exultantes, ergam salmos triunfantes;
-      Aclamando o seu Senhor,
-      Nasce Cristo o Redentor!
+  - tom: G
+    chordpro: |-
+      [G]Eis dos anjos a [C/G]harmo[D/G]nia,
+      Cantam [D]gló - [C/E]ria ao [D/F#]novo [G]Rei;
+      [C/D]Paz aos [G]homens e a[C/G]le[D/G]gria,
+      Paz [A7]com [D]Deus e su[A7]ave [D7]lei.
+      [G]Ouçam [G/B]povos [C]e - [G]xul[D4]tan[D]tes,
+      [G]Ergam [G/B]salmos [C]tri[G]un[D4]fan[D]tes,
+      [C]Acla[E7]mando o [Am]seu [E7]Se[Am]nhor;
+      [D]Nas[D/C]ce [G/B]Cris - [C]to, o [G/D]Re[D7]den[G]tor.
 
-      Toda a terra e altos céus
-      Cantem glória ao Homem Deus!
+      {soc: Coro}
+      [C]Toda a terra [E7]e [Am]al[E7]tos [Am]céus
+      [D]Can[D/C]tem [G/B]gló - [C]ria ao [G/D]Ho[D7]mem-[G]Deus!
+      {eoc}
 
-      Cante o povo resgatado: Glória ao Príncipe da paz,
-      Deus em Cristo revelado, vida e luz ao mundo traz.
-      Nasce prá que renasçamos, vive para que vivamos,
-      Rei, Profeta e Salvador,
-      Louvem todos ao Senhor!
-
-      Toda a terra e altos céus
-      Cantem glória ao Homem Deus!
+      [G]Cante o povo [C/G]resga[D/G]tado: “Glória ao
+      “Glória ao [D]Prín - [C/E]ci - [D/F#]pe da [G]paz”.
+      [C/D]Deus, em [G]Cristo [C/G]reve[D/G]lado,
+      [A7]Vida e [D]luz ao [A7]mundo [D7]traz.
+      [G]Nasce [G/B]pra que [C]re[G]nas[D4]ça[D]mos;
+      [G]Vive [G/B]para [C]que [G]vi[D4]va[D]mos,
+      [C]Rei, Pro[E7]feta e [Am]Sal[E7]va[Am]dor!
+      [D]Lou[D/C]vem [G/B]to - [C]dos [G/D]ao [D7]Se[G]nhor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

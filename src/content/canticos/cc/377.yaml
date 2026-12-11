@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 377
 titulo: Não Sei Porque
@@ -6,22 +6,25 @@ pessoas:
   - James McGranahan (1840-1907)
   - Daniel Webster Whittle (1840-1901)
 versoes:
-  - chordpro: |-
-      Não sei porque de Deus o amor, A mim se revelou;
-      Porque razão o Salvador, prá Si me resgatou.
+  - tom: E
+    chordpro: |-
+      1. Não sei por que [E]de Deus oa mor A mim se re ve
+      lou, Por que ra [B][B7][E][B7]zão o Sal va dor Pra si me res ga
+      tou. Mas eu sei em quem te [E]nho cri do, Ees tou bem
+      cer [B7][E]to queé po de ro so Pra guar
+      dar [A][E][B7][E]o meu te sou ro A té o di a fi nal.
 
-      CORO:
-      Mas eu sei em quem tenho crido,
-      E estou bem certo que é poderoso;
-      Prá guardar o meu tesouro, até o dia final!
+      2. Ig no [E]ro co moo Es pí ri to Con ven ce nos do
+      mal, Re [B][B7][E][B7]ve la Cris to, Ver bo seu, Con so la dor re
+      [E]al.
 
-      Ignoro como o Espírito, Convence-nos do mal;
-      Revela Cristo Verbo Seu, Consolador real.
+      3 Não sei o que [E]de mal ou bem É des ti na doa
+      mim; Se maus ou áu [B][B7][E][B7]reos di as vêm, A té da vi dao
+      fim. [E]
 
-      Não sei o que de mal ou bem, É destinado a mim;
-      Se maus ou áureos dias vem, até da vida o fim.
-
-      E quando vem Jesus não sei, Se breve ou tarde vem;
-      Mas sei que meu Senhor virá, na glória que Ele tem.
+      4. E quan [E]do vem Je sus não sei, Se bre veou tar de
+      vem; Mas sei que meu [B][B7][E][B7]Se nhor vi rá Na gló ria quee le
+      tem. [E]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

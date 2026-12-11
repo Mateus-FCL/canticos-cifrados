@@ -1,35 +1,37 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 477
 titulo: Como Andar
 versoes:
-  - chordpro: |-
-      Peregrinos, quais estrangeiros,
-      Nós seguimos pelo mundo a viajar;
-      Aqui há trevas e iniquidade,
-      Aqui há lutas contra a maldade;
-      Peregrinos, quais estrangeiros,
-      Nós seguimos pelo mundo a viajar.
+  - tom: G
+    chordpro: |-
+      [G]Peregrinos, quais estran[D7]geiros,
+      Nós [G]seguimos [D7]pelo mundo a via[G]jar;
+      Aqui [D7]há trevas e iniqüi[G]dade,
+      A[D7]qui há [A7]luta contra a [D7]maldade;
+      Pere[G]grinos quais estran[D7]geiros,
+      Nós [G]seguimos [D7]pelo mundo a via[G]jar.
 
-      Do adversário aqui é o reino,
-      É com Ele que nós temos de lutar.
-      Astucioso, e também malvado,
-      E nos incita para o pecado.
-      Quais bons servos, quais bons soldados,
-      Nosso Rei nos manda sempre pelejar.
+      [G]Do adver[D7]sário, aqui é o reino,
+      É [G]com ele que [D7]nós temos de lu[G]tar.
+      Astu[D7]cioso, é também mal[G]vado,
+      E [D7]nos in[A7]cita para o [D7]pecado.
+      Quais [G]bons servos, quais bons sol[D7]dados,
+      Nosso [G]Rei manda [D7]sempre pele[G]jar.
 
-      E na pátria, para onde vamos,
-      Nem ciladas nem contendas haverá:
-      Só alegria, só caridade
-      E só descanso na santidade.
-      Animosos e esperançosos,
-      Nós seguimos pelo mundo a transitar.
+      [G]E na pá[D7]tria, para onde vamos,
+      Nem [G]ciladas nem con[D7]tendas have[G]rá:
+      Só [D7]alegria, só cari[G]dade,
+      E [D7]só des[A7]canso na santi[D7]dade.
+      Ani[G]mosos e esperan[D7]çosos,
+      Nós [G]seguimos [D7]pelo mundo a transi[G]tar.
 
-      Quão glorioso o lugar ditoso,
-      Onde vamos nós estar com Cristo, o Rei,
-      Pra seu semblante na luz fitarmos
-      E da presença de Deus gozarmos!
-      Cidadãos, pois, daquela pátria,
-      Nós seguimos pelo mundo a caminhar.
+      [G]Quão glori[D7]oso o lugar ditoso,
+      On[G]de vamos nós es[D7]tar com Cristo, o [G]Rei,
+      Pra [D7]seu semblante na luz fi[G]tarmos
+      E [D7]da pre[A7]sença de Deus go[D7]zarmos!
+      Cida[G]dãos, pois, daquela pá[D7]tria,
+      Nós [G]seguimos [D7]pelo mundo a cami[G]nhar.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

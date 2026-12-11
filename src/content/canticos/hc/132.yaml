@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 132
 titulo: Obreiros do Senhor
 versoes:
-  - chordpro: |-
-      Somos obreiros do Senhor,
-      À messe vamos, com amor,
-      A proclamar a salvação
-      De Cristo e o Seu perdão;
-      Pois trabalhemos por amor
-      De Cristo, nosso Salvador,
-      Que por nós o sangue derramou,
-      E no Calvário expirou.
+  - tom: Bb
+    chordpro: |-
+      Somos o[Bb]breiros do Senhor,
+      À messe [Bb]vamos, com a[F]mor,
+      A procla[F]mar a salva[Bb]ção
+      De [C]Cristo e o Seu per[F]dão;
+      Pois traba[Bb]lhemos por amor
+      De Cristo, [Bb]nosso Sal[B°]vador,
+      Que por [F/C]nós o [C]sangue [F]derramou,
+      E no Cal[C]vário expi[F]rou.
 
       {soc: Coro}
       À colheita vinde já, pois Jesus vos chama;
-      “Todos devem trabalhar”, o Senhor proclama,
+      “[F]Todos devem trabalhar”, o Senhor pro[Bb]clama,
       Breve, tudo findará, não se poderá segar;
-      Vinde crentes, vinde trabalhar.
+      Vinde [Bb/F]cren[F]tes, vinde traba[Bb]lhar.
       {eoc}
 
-      O Evangelho, á pregai,
-      A todo mundo, sim chamai,
-      E, sem temor, as novas dai
-      E a bandeira levantai
+      O Evan[Bb]gelho, á pregai,
+      A todo [Bb]mundo, sim cha[F]mai,
+      E, sem te[F]mor, as novas [Bb]dai
+      E a ban[C]deira levan[F]tai
       Em nossas mãos Deus confiou,
       A graça que nos enviou.
-      As novas dai, não vacileis,
-      Que a vitória obtereis.
+      As novas [F/C]dai, não [C]vaci[F]leis,
+      Que a vi[C]tória obte[F]reis.
 
       {soc: Coro}
       À colheita vinde já, pois Jesus vos chama;
-      “Todos devem trabalhar”, o Senhor proclama,
+      “[F]Todos devem trabalhar”, o Senhor pro[Bb]clama,
       Breve, tudo findará, não se poderá segar;
-      Vinde crentes, vinde trabalhar.
+      Vinde [Bb/F]cren[F]tes, vinde traba[Bb]lhar.
       {eoc}
 
-      As horas, prestes, passarão,
-      E nunca mais a vós virão,
-      Se não falardes de Jesus,
-      Alguns jamais verão a luz.
+      As horas, [Bb]prestes, passarão,
+      E nunca [Bb]mais a vós vi[F]rão,
+      Se não fa[F]lardes de Je[Bb]sus,
+      Alguns ja[C]mais verão a [F]luz.
       Ainda hoje há perdão,
       O mundo jaz na perdição,
-      Oh! não desprezeis o favor
-      Do amoroso Salvador.
+      Oh! não [F/C]despre[C]zeis o fa[F]vor
+      Do amoro[C]so Salva[F]dor.
 
       {soc: Coro}
       À colheita vinde já, pois Jesus vos chama;
-      “Todos devem trabalhar”, o Senhor proclama,
+      “[F]Todos devem trabalhar”, o Senhor pro[Bb]clama,
       Breve, tudo findará, não se poderá segar;
-      Vinde crentes, vinde trabalhar.
+      Vinde [Bb/F]cren[F]tes, vinde traba[Bb]lhar.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

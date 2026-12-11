@@ -1,79 +1,81 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 478
 titulo: Eis-me Jesus
 versoes:
-  - chordpro: |-
-      Eis-me, Jesus, Te louvando,
-      Pois Tu padeceste assim;
-      O sangue Teu derramando,
-      Na dura cruz por mim.
+  - tom: G
+    chordpro: |-
+      [G]Eis-me, Jesus, Te lou[C]vando,
+      Pois [D]Tu padeceste as[G]sim;
+      [G]O sangue Teu derra[C]mando,
+      Na [D]dura cruz por [G]mim.
 
       {soc: Coro}
       Glória, aleluia! ó Cordeiro,
-      Tua vida deu-me paz!
-      Dou-Te louvor verdadeiro,
-      Por graça tão veraz!
+      Tua [D]vida deu-me [G]paz!
+      [E]Dou-Te louvor verda[Am]deiro,
+      Por [D]graça tão ve[G]raz!
       {eoc}
 
-      Do Teu amor me encheste,
-      Oh! Maravilhoso Jesus;
-      Quando o Espírito me deste,
-      Trazendo gozo à flux!
+      [G]Do Teu amor me en[C]cheste,
+      Oh! Ma[D]ravilhoso Je[G]sus;
+      [G]Quando o Espírito me [C]deste,
+      Tra[D]zendo gozo à [G]flux!
 
       {soc: Coro}
       Glória, aleluia! ó Cordeiro,
-      Tua vida deu-me paz!
-      Dou-Te louvor verdadeiro,
-      Por graça tão veraz!
+      Tua [D]vida deu-me [G]paz!
+      [E]Dou-Te louvor verda[Am]deiro,
+      Por [D]graça tão ve[G]raz!
       {eoc}
 
-      Os Teus discípulos, fizeste
-      Em línguas estranhas falar;
-      O mesmo a mim concedeste,
-      E dás a quem buscar.
+      [G]Os Teus discípulos, fi[C]zeste
+      Em [D]línguas estranhas fa[G]lar;
+      [G]O mesmo a mim conce[C]deste,
+      E [D]dás a quem bus[C]car.
 
       {soc: Coro}
       Glória, aleluia! ó Cordeiro,
-      Tua vida deu-me paz!
-      Dou-Te louvor verdadeiro,
-      Por graça tão veraz!
+      Tua [D]vida deu-me [G]paz!
+      [E]Dou-Te louvor verda[Am]deiro,
+      Por [D]graça tão ve[G]raz!
       {eoc}
 
-      Que Teu Espírito desça,
-      A fim de Teu povo selar,
-      Realizando a promessa
-      Naquele que confiar.
+      [G]Que Teu Espírito [C]desça,
+      A [D]fim de Teu povo se[G]lar,
+      [G]Realizando a pro[C]messa
+      Na[D]quele que con[G]fiar.
 
       {soc: Coro}
       Glória, aleluia! ó Cordeiro,
-      Tua vida deu-me paz!
-      Dou-Te louvor verdadeiro,
-      Por graça tão veraz!
+      Tua [D]vida deu-me [G]paz!
+      [E]Dou-Te louvor verda[Am]deiro,
+      Por [D]graça tão ve[G]raz!
       {eoc}
 
-      Os dons do Santo Espírito
-      São nove, que Cristo nos dá;
-      E ao que pede contrito,
-      Jesus não os negará.
+      [G]Os dons do Santo Es[C]pírito
+      São [D]nove, que Cristo nos [G]dá;
+      [G]E ao que pede con[C]trito,
+      Je[D]sus não os nega[G]rá.
 
       {soc: Coro}
       Glória, aleluia! ó Cordeiro,
-      Tua vida deu-me paz!
-      Dou-Te louvor verdadeiro,
-      Por graça tão veraz!
+      Tua [D]vida deu-me [G]paz!
+      [E]Dou-Te louvor verda[Am]deiro,
+      Por [D]graça tão ve[G]raz!
       {eoc}
 
       É Teu amor, céu e gozo,
       No qual sempre me alegrarei;
-      Ao meu Senhor tão bondoso,
-      Mil glórias Lhe darei!
+      [G]Ao meu Senhor tão bon[C]doso,
+      Mil [D]glórias Lhe da[G]rei!
 
       {soc: Coro}
       Glória, aleluia! ó Cordeiro,
-      Tua vida deu-me paz!
-      Dou-Te louvor verdadeiro,
-      Por graça tão veraz!
+      Tua [D]vida deu-me [G]paz!
+      [E]Dou-Te louvor verda[Am]deiro,
+      Por [D]graça tão ve[G]raz!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,37 +1,41 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 450
 titulo: Igreja, Alerta
 versoes:
-  - chordpro: |-
-      É tempo, é tempo, o mestre está chamando já!
-      Marchar! Marchar! Confiando em seu amor!
-      Partir! Partir! A salvação a proclamar,
-      Com a palavra santa do bom Salvador!
+  - tom: C
+    chordpro: |-
+      [C]É tempo, é tempo, o Mestre está cha[F]man[C]do já!
+      Mar[G]char! Marchar! Confi[Dm7]ando em seu a[G]mor!
+      Par[C]tir! Partir! A salva[F]ção a pro[C]clamar,
+      Com [F]a palavra [D7]santa do bom [C/G]Sal - [G]va - [C]dor!
 
-      Sim, marchar avante!
-      Todos seguindo a divinal bandeira!
-      Sim, marchar avante!
-      Unidos, firmes sempre no avançar!
-      Glória, glória, eis que canta a multidão!
-      Consagrai-lhe todo o vosso coração
-      Pra Jesus obedecer!
-      E ao cumprir o seu querer
-      Entoai louvores altos! Avançai!
+      {soc: Coro}
+      [C]Sim, mar[F]char a[C]vante!
+      [G7]Todos seguindo a di[C]vinal bandeira!
+      [C]Sim, mar[F]char a[C]vante!
+      U[G]nidos, firmes [D7]sempre no avan[G]çar! [G7]
+      [Dm7]Glória, [G7]glória, eis que [C]canta a multidão!
+      [G7]Consagrai-lhe todo o [C]vosso coração
+      [Am]Pra Jesus obedecer!
+      E [E7]ao cumprir o seu querer
+      [F]Entoai lou[F#°]vores altos! [C/G]A - [G]van - [C]çai!
+      {eoc}
 
-      "Queremos luz" - é o grito das nações pagãs,
-      Que vem atravessando o imenso mar.
-      Ir já, sim, já, levando as novas com amor,
-      Sem esquecer também aqui de semear.
+      “Que[C]remos luz!” é o grito das na[F]ções pa[C]gãs,
+      Que [G]vem atraves[Dm7]sando o imenso [G]mar.
+      Ir [C]já, sim, já levando as [F]novas [C]com amor,
+      Sem [F]esquecer tam[D7]bém aqui de [C/G]se - [G]me - [C]ar.
 
-      Desperta, igreja! O teu poder vem exercer;
-      A todos faze Cristo conhecer;
-      A tua mão estende com paciente amor,
-      Da morte eterna esforça-te para os deter.
+      [C]Desperta, igreja! O teu poder vem e[F]xer[C]cer;
+      A [G]todos faze [Dm7]Cristo conhe[G]cer;
+      A [C]tua mão estende com paci[F]ente a[C]mor,
+      Da [F]morte eterna es[D7]força-te para [C/G]os [G]de - [C]ter.
 
-      Igreja, alerta! O dia prometido vem,
-      Quando aclamado o Salvador será;
-      Por toda parte o bem amado Redentor
-      Eterna glória, honra com louvor terá.
+      [C]Igreja, alerta! O dia prome[F]tido [C]vem,
+      Quando a[G]clamado o [Dm7]Salvador se[G]rá;
+      Por [C]toda parte o bem amado [F]Reden[C]tor
+      E[F]terna glória, [D7]honra com lou[C/G]vor [G]te - [C]rá.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

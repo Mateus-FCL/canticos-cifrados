@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 310
 titulo: Avante Eu Vou
 versoes:
-  - chordpro: |-
-      Jesus é o Redentor, que veio nos salvar,
-      Do mundo de horror, das ondas deste mar;
-      A todo o que crer vitória lhe, dará,
-      Também real poder, que gozo lhe trará.
+  - tom: A
+    chordpro: |-
+      Je[A]sus é o Redentor, que veio nos salvar,
+      Do [D]mundo de hor[A]ror, das [E]ondas deste mar;
+      A [A]todo o que crer vitória lhe, dará,
+      Tam[D]bém real po[A]der, que go[E]zo lhe tra[A]rá.
 
       {soc: Coro}
-      Avante eu vou, avante eu vou,
-      Para entrar no céu, na divinal mansão;
-      Tenho gozo mui profundo; Jesus no coração,
-      Não olhando para o mundo, avante eu vou.
+      Avante eu [E]vou, avante eu [A]vou,
+      Para en[A]trar no céu, na divinal man[E]são;
+      Tenho [A]gozo mui profundo; Je[D]sus no cora[A]ção,
+      Não o[A]lhando para o [E]mundo, avante eu [A]vou.
       {eoc}
 
-      Jesus meu Salvador, ao Céu me levará,
-      E do destruidor, o corpo esmagará,
-      Ao caro Redentor, fiel aqui serei,
-      A Ele, com fervor, somente seguirei.
+      Je[A]sus meu Salvador, ao Céu me levará,
+      E [D]do destrui[A]dor, o [E]corpo esmagará,
+      Ao [A]caro Redentor, fiel aqui serei,
+      A E[D]le, com fer[A]vor, so[E]mente segui[A]rei.
 
       {soc: Coro}
-      Avante eu vou, avante eu vou,
-      Para entrar no céu, na divinal mansão;
-      Tenho gozo mui profundo; Jesus no coração,
-      Não olhando para o mundo, avante eu vou.
+      Avante eu [E]vou, avante eu [A]vou,
+      Para en[A]trar no céu, na divinal man[E]são;
+      Tenho [A]gozo mui profundo; Je[D]sus no cora[A]ção,
+      Não o[A]lhando para o [E]mundo, avante eu [A]vou.
       {eoc}
 
-      Trombeta soará do nosso Criador;
-      A grei se elevará dos santos do Senhor;
-      Em glória e poder Jesus regressará,
-      Seus servos hão de O ver, pois breve voltará.
+      Trombe[A]ta soará do nosso Criador;
+      A [D]grei se eleva[A]rá dos [E]santos do Senhor;
+      Em [A]glória e poder Jesus regressará,
+      Seus [D]servos hão de O [A]ver, pois [E]breve volta[A]rá.
 
       {soc: Coro}
-      Avante eu vou, avante eu vou,
-      Para entrar no céu, na divinal mansão;
-      Tenho gozo mui profundo; Jesus no coração,
-      Não olhando para o mundo, avante eu vou.
+      Avante eu [E]vou, avante eu [A]vou,
+      Para en[A]trar no céu, na divinal man[E]são;
+      Tenho [A]gozo mui profundo; Je[D]sus no cora[A]ção,
+      Não o[A]lhando para o [E]mundo, avante eu [A]vou.
       {eoc}
 
-      Eis que virá Jesus, afim de me levar,
-      A desfrutar em luz, o Seu amor sem par;
-      Abraão, Isaque e Jó ali no céu verei,
-      Ao lado de Jacó, com eles cearei.
+      Eis [A]que virá Jesus, afim de me levar,
+      A [D]desfrutar em [A]luz, o [E]Seu amor sem par;
+      A[A]braão, Isaque e Jó ali no céu verei,
+      Ao [D]lado de Ja[A]có, com e[E]les cea[A]rei.
 
       {soc: Coro}
-      Avante eu vou, avante eu vou,
-      Para entrar no céu, na divinal mansão;
-      Tenho gozo mui profundo; Jesus no coração,
-      Não olhando para o mundo, avante eu vou.
+      Avante eu [E]vou, avante eu [A]vou,
+      Para en[A]trar no céu, na divinal man[E]são;
+      Tenho [A]gozo mui profundo; Je[D]sus no cora[A]ção,
+      Não o[A]lhando para o [E]mundo, avante eu [A]vou.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

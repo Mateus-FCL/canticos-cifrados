@@ -1,34 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 121
 titulo: Ecos de Louvor
 versoes:
-  - chordpro: |-
-      Aquele que, de amor por nós,
-      À morte se entregou
-      E, pela mão tomando-nos,
-      Do mal nos libertou;
-      Que nos levou de novo a Deus,
-      O Deus de todo o amor,
-      A Cristo soem, pelos céus,
-      Os ecos de louvor.
+  - tom: C
+    chordpro: |-
+      [C]Àque[G/B]le [Am]que, de a[F]mor [G7]por [C]nós,
+      À [G]mor - [Em]te se [Am]en - [D7]tre-[G]gou,
+      E, [G]pe - [G/F]la [C/E]mão to[F]man-[D/F#]do-[G4]nos, [G]
+      [G/F]Do [C/E]mal nos [F]li-[G7]ber-[C]tou;
+      Que [Am]nos [F]le-[E7]vou de [E7/G#]novo a [Am]Deus,
+      [Em]O [Am]Deus de [Em]todo o [B7]a-[Em]mor,
+      [G7]A [C]Cris - [C/E]to [F]soem, pe[D7]los [G4]céus, [G]
+      [G/F]Os [C/E]ecos [F]de [G]lou-[C]vor.
 
-      Louvado seja quem nos quis
-      De Deus aproximar,
-      E em reino e sacerdotes seus
-      Com sangue consagrar.
-      Louvado seja quem o dom
-      Do Espírito nos deu;
-      Louvado seja, pois que abriu
-      A entrada para o céu.
+      [C]Lou[G/B]vado [Am]seja quem [F]nos [G7]qui[C]s,
+      De [G]Deus [Em]a - [Am]pro - [D7]xi-[G]mar,
+      E em [G]reino [G/F]e [C/E]sacer[F]do - [D/F#]tes [G4]seus, [G]
+      [G/F]Com [C/E]sangue [F]con-[G7]sa-[C]grar.
+      Lou[Am]va - [F]do [E7]seja [E7/G#]quem o [Am]dom,
+      Do [Em]Es - [Am]pí - [Em]rito [B7]nos [Em]deu;
+      [G7]Lou-[C]va - [C/E]do [F]seja, [D7]pois que a[G4]briu, [G]
+      [G/F]A en[C/E]trada [F]para [G]o [C]céu.
 
-      Aos teus ouvidos, santo Pai,
-      Eleve-se o louvor,
-      Que destes fracos lábios sai,
-      A Cristo, Salvador,
-      Pois muito nos apraz saber
-      Que a Ti, no santo lar,
-      Louvor a Cristo agrada ouvir
-      Na terra celebrar.
+      Aos [C]teus [G/B]ou - [Am]vidos, [F]san - [G7]to [C]Pai,
+      [G]Ele - [Em]ve-se [Am]o [D7]lou-[G]vor,
+      Que [G]des-[G/F]tes [C/E]fracos [F]lá - [D/F#]bios [G4]sai, [G]
+      [G/F]A [C/E]Cristo, [F]Sal-[G7]va-[C]dor,
+      Pois [Am]mui - [F]to [E7]nos [E7/G#]apraz sa[Am]ber,
+      [Em]Que a [Am]ti, no [Em]san - [B7]to [Em]lar,
+      [G7]Lou-[C]vor [C/E]a [F]Cristo agrada [D7]ou[G4]vir, [G]
+      [G/F]Na [C/E]terra [F]ce-[G]le-[C]brar.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

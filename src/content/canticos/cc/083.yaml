@@ -1,32 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 83
 titulo: A Cruz de Cristo
 versoes:
-  - chordpro: |-
-      Pendurado foste, ó Senhor Jesus,
-      numa cruz, exposto ao desprezo, assim,
-      cena que a pensar muita gente induz;
-      sofreste tanto, creio, foi por mim!
+  - tom: Bb
+    chordpro: |-
+      [Bb]Pendurado [Eb/G]foste, ó Se[F4]nhor Je[F]sus,
+      Numa [Eb/F]cruz, exposto ao des[Bb4]prezo, as[Bb]sim,
+      Cena [Bb]que a pen[Bb7]sar muita [Eb]gente in[Cm]duz;
+      [C#°]So - [Bb/D]freste [Eb/F]tanto, [F7]creio, [Eb/Bb]foi por [Bb]mim!
 
-      Tu, Jesus, vieste me salvar,
-      Tu, Jesus, vieste me salvar.
-      Eu confio em ti, teu amor senti;
-      sofreste tanto, creio, foi por mim!
+      {soc: Coro}
+      [Eb/F]Tu, Je[Bb]sus, vieste [F4]me sal[F]var.
+      Tu, Je[Cm]sus, [F7] vieste [Eb/Bb]me sal[Bb]var.
+      [Eb/F]Eu con[Bb]fio em [Bb7]ti, Teu a[Eb]mor [G7/D]sen - [Cm]ti,
+      [C#°]So - [Bb/D]freste [Eb/F]tanto, [F7]creio, [Eb/Bb]foi por [Bb]mim!
+      {eoc}
 
-      Sangue tu verteste pra me salvar,
-      deste tua vida, meu Redentor.
-      Certo estou, foi tudo em me resgatar;
-      sofreste tanto, creio, meu Senhor!
+      Sangue [Bb]tu ver[Eb/G]teste pra [F4]me sal[F]var,
+      Deste [Eb/F]tua vida, meu [Bb4]Reden[Bb]tor.
+      Certo es[Bb]tou, foi [Bb7]tudo em me [Eb]resga[Cm]tar;
+      [C#°]So - [Bb/D]freste [Eb/F]tanto, [F7]creio, [Eb/Bb]meu Se[Bb]nhor!
 
-      Tua morte veio me libertar;
-      grande foi o peso de tal paixão.
-      Teu amor, oh! quem poderá sondar?!
-      Sofreste, creio em tua compaixão!
+      Tua [Bb]morte [Eb/G]veio me [F4]liber[F]tar;
+      Grande [Eb/F]foi o peso de [Bb4]tal pai[Bb]xão.
+      Teu a[Bb]mor, oh, [Bb7]quem pode[Eb]rá son[Cm]dar?!
+      [C#°]So - [Bb/D]freste, [Eb/F]creio, em [F7]tua [Eb/Bb]compai[Bb]xão!
 
-      Toda a maldição do pecado meu
-      tu levaste, pois, sobre ti, Senhor.
-      Gozo paz, tornei-me um herdeiro teu,
-      sofreste tudo, creio, pelo amor!
+      Toda a [Bb]mal[Eb/G]dição do pe[F4]cado [F]meu
+      Tu le[Eb/F]vaste, pois, sobre [Bb4]ti, Se[Bb]nhor.
+      Gozo [Bb]paz, tor[Bb7]nei-me um [Eb]herdeiro [Cm]teu,
+      [C#°]So - [Bb/D]freste [Eb/F]tudo, [F7]creio, [Eb/Bb]pelo a[Bb]mor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

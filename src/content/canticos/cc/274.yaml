@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 274
 titulo: Côro Santo
@@ -6,22 +6,29 @@ pessoas:
   - George Frederick Root (1820-1895)
   - William Orcutt Cushing (1832-1902)
 versoes:
-  - chordpro: |-
-      Oh que belos hinos cantam lá nos céus,
-      Pois do mundo o filho mau voltou.
-      Vede no caminho o bom Pai a abraçar, Este filho que Ele tanto amou!
+  - tom: A
+    chordpro: |-
+      [A]Oh! que belos [A/C#]hinos [D]cantam lá nos [D#°]céus!
+      [E]Pois do mundo o filho [E7]mau vol[A]tou! [E]
+      [A]Vêde no ca[A/C#]minho o [D]bom Pai a abra[D#°]çar
+      [E]Esse filho que Ele [E7]tanto a[A]mou! [E]
 
-      {c: Coro}
-      Glória, glória os anjos cantam lá, Glória, glória as harpas tocam já!
-      É o santo coro, dando glória a Deus
-      Por mais um remido entrar nos céus!
+      {soc: Coro}
+      [A]Glória, glória, os [E]anjos [F#m]cantam [C#7]lá!
+      [D]Glória, [B7]glória, as harpas [E]to-[B7]cam [E7]já!
+      [A]É o santo [A/C#]coro, [D]dando glória a [D#°]Deus,
+      [E]Por mais um remido en[E7]trar nos [A]céus. [E]
+      {eoc}
 
-      Oh que belos hinos cantam lá nos céus, É que já se reconciliou.
-      A alma revoltosa, que submissa a Deus,
-      Convertida o mundo abandonou.
+      [A]Oh! que belos [A/C#]hinos [D]cantam lá nos [D#°]céus!
+      [E]É que já se recon[E7]ci[A]liou [E]
+      [A]A alma revol[A/C#]tosa, que, [D]submissa a [D#°]Deus,
+      [E]Convertida o mundo a[E7]bando[A]nou! [E]
 
-      Ó arrependidos, hoje festejai, Como os anjos fazem com fervor.
-      Ide pressurosos, vós e anunciai,
-      Que se resgatou um pecador!
+      [A]Ó arre[A/C#]pendidos, [D]hoje feste[D#°]jai,
+      [E]Como os anjos fazem [E7]com fer[A]vor! [E]
+      [A]Ide, pressu[A/C#]rosos, [D]vós, e anunci[D#°]ai
+      [E]Que se resgatou um [E7]peca[A]dor! [E]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

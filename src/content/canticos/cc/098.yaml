@@ -1,28 +1,30 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 98
 titulo: Jesus Triunfou
 versoes:
-  - chordpro: |-
-      Jesus Cristo está sentado
-      no seu trono de poder;
-      tudo já tem consumado
-      do que quis aqui fazer.
-      Oh! que glória, oh! que glória
-      no Senhor se pode ver!
+  - tom: C
+    chordpro: |-
+      [C]Jesus Cristo es[G]tá sen[C]tado,
+      [F]No seu [C]trono [G7]de po[C]der;
+      [C]Tudo já tem [G]consu[Am]ma - [E]do,
+      [Am]Do [E]que [Am]quis [G]aqui [D7]fa - [G]zer.
+      Oh, que [G7]glória! [C]oh, [C/E] que [F]glória,
+      [Dm]No [C/E]Se-[F]nhor se [G7]pode [C]ver!
 
-      Desde o seu primeiro advento
-      em humana encarnação
-      té o pleno cumprimento
-      dessa terreal missão
-      vemos glória, vemos glória,
-      que é dos céus admiração.
+      [C]Desde o seu pri[G]meiro ad[C]vento,
+      [F]Em hu[C]mana en[G7]carna[C]ção,
+      [C]Té o pleno [G]cumpri[Am]men - [E]to,
+      [Am]Des-[E]sa [Am]terre[G]al [D7]mis-[G]são,
+      Vemos [G7]glória, [C]ve - [C/E]mos [F]glória,
+      Que [Dm]é [C/E]dos [F]céus [G7]admira[C]ção.
 
-      Na agonia extrema vemos
-      que vitória então ganhou;
-      por morrer, nós compreendemos,
-      ele a vida nos legou;
-      com que glória, com que glória
-      sobre a morte triunfou!
+      [C]Na agonia ex[G]trema [C]vemos.
+      [F]Que vi[C]tória en[G7]tão ga[C]nhou;
+      [C]Por morrer, nós [G]compre[Am]ende-[E]mos,
+      [Am]Ele [E]a [Am]vida [G]nos [D7]le-[G]gou;
+      Com que [G7]glória, [C]com [C/E] que [F]glória,
+      [Dm]Sobre [C/E]a [F]morte [G7]triun[C]fou!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

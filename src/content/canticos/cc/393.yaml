@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 393
 titulo: Cristo para Mim
 versoes:
-  - chordpro: |-
-      Oh! que descanso em Jesus encontrei:
-      Cristo pra mim! Cristo pra mim!
-      Oh! que tesouros infindos achei:
-      Cristo pra mim! Cristo pra mim!
-      Que outros escolham o mundo pra si;
-      queiram riquezas, delícias, aqui;
-      eu buscarei, ó Jesus, sempre a ti:
-      Cristo pra mim! Cristo pra mim!
+  - tom: G
+    chordpro: |-
+      [G]Oh! que descanso em Je[Bm]sus encon[Em]trei:
+      [E7]Cristo pra [Am]mim! [D7]Cristo pra [G]mim!
+      [G]Oh! que te[Bm]souros in[Em]findos achei:
+      [E7]Cristo pra [Am]mim! [D7]Cristo pra [G]mim!
+      Que [Bm]ou - [Em]tros es[Am]colham o [D7]mundo pra [G]si;
+      [Bm]Quei-[Em]ram ri[Am]quezas, de[D7]lícias, a[G]qui;
+      [G]Eu buscarei, ó Je[Bm]sus, sempre a [Em]ti:
+      [E7]Cristo pra [Am]mim! [D7]Cristo pra [G]mim!
 
-      Quer na aflição, na doença ou na dor:
-      Cristo pra mim! Cristo pra mim!
-      Quer na saúde, na força ou vigor:
-      Cristo pra mim! Cristo pra mim!
-      Sempre ao meu lado, pra me socorrer
-      com seu amor, sim, e com seu poder;
-      em cada transe pronto a me valer:
-      Cristo pra mim! Cristo pra mim!
+      [G]Quer na aflição, na do[Bm]ença ou na [Em]dor:
+      [E7]Cristo pra [Am]mim! [D7]Cristo pra [G]mim!
+      [G]Quer na saúde, na [Bm]força ou vi[Em]gor:
+      [E7]Cristo pra [Am]mim! [D7]Cristo pra [G]mim!
+      [Bm]Sempre [Em]ao meu [Am]lado, pra [D7]me socor[G]rer
+      [Bm]Com [Em]seu a[Am]mor, sim, e [D7]com seu po[G]der;
+      [G]Em cada transe pronto [Bm]a me va[Em]ler:
+      [E7]Cristo pra [Am]mim! [D7]Cristo pra [G]mim!
 
-      No dia amargo da perseguição
-      Cristo pra mim! Cristo pra mim!
-      Nas duras provas e na tentação:
-      Cristo pra mim! Cristo pra mim!
-      Ele na cruz o pecado venceu,
-      quando por mim no Calvário morreu
-      e da vitória a certeza me deu:
-      Cristo pra mim! Cristo pra mim!
+      [G]No dia amargo da [Bm]perse[Em]guição
+      [E7]Cristo pra [Am]mim! [D7]Cristo pra [G]mim!
+      [G]Nas duras provas e [Bm]na tenta[Em]ção:
+      [E7]Cristo pra [Am]mim! [D7]Cristo pra [G]mim!
+      [Bm]E - [Em]le na [Am]cruz o pe[D7]cado ven[G]ceu,
+      [Bm]Quan-[Em]do por [Am]mim no Cal[D7]vário mor[G]reu
+      [G]E da vitória a cer[Bm]teza me [Em]deu:
+      [E7]Cristo pra [Am]mim! [D7]Cristo pra [G]mim!
 
-      Quando no vale da morte eu entrar:
-      Cristo pra mim! Cristo pra mim!
-      Quando perante meu Deus me encontrar:
-      Cristo pra mim! Cristo pra mim!
-      Só no teu sangue confio, Senhor!
-      Só no teu sempre imutável amor!
-      Inda outra vez cantarei, Salvador:
-      Cristo pra mim! Cristo pra mim!
+      [G]Quando no vale da [Bm]morte eu en[Em]trar:
+      [E7]Cristo pra [Am]mim! [D7]Cristo pra [G]mim!
+      [G]Quando perante meu [Bm]Deus me encon[Em]trar:
+      [E7]Cristo pra [Am]mim! [D7]Cristo pra [G]mim!
+      [Bm]Só [Em]no teu [Am]sangue con[D7]fio, Se[G]nhor!
+      [Bm]Só [Em]no teu [Am]sempre imu[D7]tável a[G]mor!
+      [G]Inda outra vez canta[Bm]rei, Salva[Em]dor:
+      [E7]Cristo pra [Am]mim! [D7]Cristo pra [G]mim!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

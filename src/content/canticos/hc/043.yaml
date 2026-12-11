@@ -1,47 +1,49 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 43
 titulo: Doce Lar
 versoes:
-  - chordpro: |-
-      Na pátria celeste, de Deus o doce lar,
-      Prepara Jesus, para os Seus, um lugar,
-      Pois longe do mal, do pecado e da dor,
-      Consigo p'ra sempre os quer ter seu Senhor.
+  - tom: Eb
+    chordpro: |-
+      Na [Eb]pátria celeste, de [Bb]Deus o doce [Eb]lar,
+      Pre[Eb]para Jesus, para os [Fm]Seus, [Bb]um lu[Eb]gar,
+      Pois [Eb]longe do mal, do pe[Bb]cado e da [Eb]dor,
+      Con[Eb]sigo p'ra sempre os [Fm]quer ter [Bb]seu Se[Eb]nhor.
 
       {soc: Coro}
-      Oh! Doce, doce lar!
-      Ali, com Jesus, vou para sempre descansar
+      [Eb]Oh! [Bb]Doce, [Cm]doce [G]lar!
+      A[Eb]li, com Jesus, vou para [Ab]sempre [Bb]descan[Eb]sar
       {eoc}
 
-      Oh! lar sacrossanto de paz e de amor!
-      Ali sobre o trono, verei meu Senhor,
-      O meigo Cordeiro, reinando em luz,
-      Por todos louvado, bendito Jesus!
+      Oh! [Eb]lar sacrossanto de [Bb]paz e de a[Eb]mor!
+      A[Eb]li sobre o trono, [Fm]verei [Bb]meu Se[Eb]nhor,
+      O [Eb]meigo Cordeiro, rei[Bb]nando em [Eb]luz,
+      Por [Eb]todos louvado, ben[Fm]di[Bb]to Je[Eb]sus!
 
       {soc: Coro}
-      Oh! Doce, doce lar!
-      Ali, com Jesus, vou para sempre descansar
+      [Eb]Oh! [Bb]Doce, [Cm]doce [G]lar!
+      A[Eb]li, com Jesus, vou para [Ab]sempre [Bb]descan[Eb]sar
       {eoc}
 
-      Que puras delícias se encontram em ti!
-      Que gozos supremos esperam ali,
-      Aqueles a quem juntos Si Deus quer ter,
-      E perpetuamente os satisfazer!
+      Que [Eb]puras delícias se en[Bb]contram [Eb]em ti!
+      Que [Eb]gozos supremos es[Fm]pe[Bb]ram a[Eb]li,
+      A[Eb]queles a quem jun[Bb]tos Si Deus quer [Eb]ter,
+      E [Eb]perpetuamente os [Fm]sa[Bb]tisfa[Eb]zer!
 
       {soc: Coro}
-      Oh! Doce, doce lar!
-      Ali, com Jesus, vou para sempre descansar
+      [Eb]Oh! [Bb]Doce, [Cm]doce [G]lar!
+      A[Eb]li, com Jesus, vou para [Ab]sempre [Bb]descan[Eb]sar
       {eoc}
 
-      Não são seus prazeres que anseio gozar,
-      Mas, sim, com Jesus para sempre morar!
-      Jamais desonrá-Lo, jamais ofender
-      A quem, p'ra ganhar-me, por mim quis morrer.
+      Não [Eb]são seus prazeres que an[Bb]seio go[Eb]zar,
+      Mas, [Eb]sim, com Jesus para [Fm]sem[Bb]pre mo[Eb]rar!
+      Ja[Eb]mais desonrá-Lo, ja[Bb]mais ofen[Eb]der
+      A [Eb]quem, p'ra ganhar-me, por [Fm]mim [Bb]quis mor[Eb]rer.
 
       {soc: Coro}
-      Oh! Doce, doce lar!
-      Ali, com Jesus, vou para sempre descansar
+      [Eb]Oh! [Bb]Doce, [Cm]doce [G]lar!
+      A[Eb]li, com Jesus, vou para [Ab]sempre [Bb]descan[Eb]sar
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

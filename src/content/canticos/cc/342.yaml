@@ -1,29 +1,34 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
-# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 342
 titulo: A Minha Cruz
 pessoas:
   - Ballington Booth (1859-1940)
 versoes:
-  - chordpro: |-
-      A cruz que me deu Jesus Cristo, fortalece o meu amor,
-      As dores que sempre me ferem, não me apartam do Senhor.
-      A cruz que me deu para eu levar,
-      As dores que a mim vem assaltar.
-      Não escondem meu Jesus, pois eu ando em Sua luz
-      Vou vencendo para os céus!
-      O mundo a meu Mestre despreza, e persegue os de Jesus,
-      Mas por seu amor, pela graça, levarei a minha cruz.
-      A cruz que me deu para eu levar,
-      As dores que a mim vem assaltar.
-      Não escondem meu Jesus, pois eu ando em Sua luz
-      Vou vencendo para os céus!
-      Fazer a vontade de Cristo, eu desejo sempre sim,
-      Contando eu a tão bela história, tenho gozo e paz sem fim.
-      A cruz que me deu para eu levar,
-      As dores que a mim vem assaltar.
-      Não escondem meu Jesus, pois eu ando em Sua luz
-      Vou vencendo para os céus!
+  - tom: D
+    chordpro: |-
+      [D]A cruz que me [B7]deu Jesus [Em]Cristo [Em/D]
+      For[A7/C#]tale[A7]ce o [D]meu a[A7]mor;
+      As [D]dores que [D/F#]sempre me [G(5b)]fe - [G]rem
+      Não me a[D]partam [A7]do Se[D]nhor.
+
+      {soc: Coro}
+      [D]A cruz que me [D°]deu para eu le[D]var,
+      [D]As dores que a [D°]mim vêm assal[D]tar,
+      Não es[A7/4]condem meu Je[A7]sus,
+      Pois eu [G/D]ando em sua [D]luz,
+      [D7]Vou ven[G7M]cendo [A7/4]para [A7]os [D]céus.
+      {eoc}
+
+      [D]O mundo a meu [B7]Mestre des[Em]preza, [Em/D]
+      E per[A7/C#]segue [A7]os de [D]Jesus; [A7]
+      Mas [D]por seu a[D/F#]mor, pela [G(5b)]gra - [G]ça,
+      Leva[D]rei a [A7]minha [D]cruz.
+
+      Fa[D]zer a von[B7]tade de [Em]Cristo [Em/D]
+      Eu [A7/C#]dese[A7]jo sempre, [D]sim; [A7]
+      Con[D]tando eu a [D/F#]tão bela his[G(5b)]tó - [G]ria
+      Tenho [D]gozo e [A7]paz sem [D]fim.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

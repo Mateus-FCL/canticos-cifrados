@@ -1,37 +1,39 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 334
 titulo: O Fim Vem, Cuidado!
 versoes:
-  - chordpro: |-
-      O fim de todas coisas vem, não tarda, cuidado!
-      Não queiras hoje recusar a graça do Salvador:
-      Procura bem depressa, ficar abrigado,
-      No sangue do Cordeiro, no sangue remidor.
+  - tom: F
+    chordpro: |-
+      O [F]fim de todas coisas vem, não [C]tarda, cui[F]dado!
+      Não [F]queiras hoje recusar a [C]graça do Salva[F]dor:
+      Pro[C]cura bem de[F]pressa, fi[C]car abri[F]gado,
+      No [F]sangue do Cordeiro, no [C]sangue remi[F]dor.
 
       {soc: Coro}
-      Que sangue precioso, saiu de meu Jesus!
-      Que sangue glorioso, vertido foi, na cruz!
+      Que [F]san[Gm]gue pre[C]cio[F]so, [C]saiu de meu Je[F]sus!
+      Que [F]sangue glorio[C][F]so, ver[Gm]tido foi, [C]na [F]cruz!
       {eoc}
 
-      O fundamento do cristão é a rocha eleita,
-      Por isco pode resistir os ventos da tentação.
-      A todo o que sincero, a Cristo aceita,
-      O sangue do Cordeiro garante salvação.
+      O [F]fundamento do cristão é a [C]rocha e[F]leita,
+      Por [F]isco pode resistir os [C]ventos da tenta[F]ção.
+      A [C]todo o que sin[F]cero, a [C]Cristo a[F]ceita,
+      O [F]sangue do Cordeiro ga[C]rante salva[F]ção.
 
       {soc: Coro}
-      Que sangue precioso, saiu de meu Jesus!
-      Que sangue glorioso, vertido foi, na cruz!
+      Que [F]san[Gm]gue pre[C]cio[F]so, [C]saiu de meu Je[F]sus!
+      Que [F]sangue glorio[C][F]so, ver[Gm]tido foi, [C]na [F]cruz!
       {eoc}
 
-      Quem pois ouvir, há de viver com Cristo na glória,
-      Quem não ouvir há de morrer, tormentos padecerá,
-      Pois quem deseja sobre o mal a vitória,
-      No sangue do Cordeiro poder encontrará.
+      Quem [F]pois ouvir, há de viver com [C]Cristo na [F]glória,
+      Quem [F]não ouvir há de morrer, tor[C]mentos padece[F]rá,
+      Pois [C]quem deseja [F]sobre o [C]mal a vi[F]tória,
+      No [F]sangue do Cordeiro po[C]der encontra[F]rá.
 
       {soc: Coro}
-      Que sangue precioso, saiu de meu Jesus!
-      Que sangue glorioso, vertido foi, na cruz!
+      Que [F]san[Gm]gue pre[C]cio[F]so, [C]saiu de meu Je[F]sus!
+      Que [F]sangue glorio[C][F]so, ver[Gm]tido foi, [C]na [F]cruz!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

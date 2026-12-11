@@ -1,42 +1,44 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 598
 titulo: Riquezas do Céu
 versoes:
-  - chordpro: |-
-      Oh! buscai, não as riquezas
-      Deste mundo de incertezas!
-      As do Céu não têm tristezas:
-      Oh! buscai-as, sim, buscai!
+  - tom: D
+    chordpro: |-
+      Oh! bus[D]cai, não as riquezas
+      Deste [E]mundo de incerte[A]zas!
+      As do [D]Céu não têm tris[G]tezas:
+      Oh! bus[A]cai-as, sim, bus[D]cai!
 
-      Oh! buscai. não as loucuras
-      Que só trazem amarguras.
-      Mas as eternais venturas:
-      Oh! buscai-as, sim. buscai!
+      Oh! bus[D]cai. não as loucuras
+      Que só [E]trazem amar[A]guras.
+      Mas as [D]eternais ven[G]turas:
+      Oh! bus[A]cai-as, sim. bus[D]cai!
 
-      Oh! buscai Jesus primeiro,
-      Ao real, fiel Cordeiro!
-      Nele há gozo verdadeiro:
-      Oh! buscai-o, sim, buscai!
+      Oh! bus[D]cai Jesus primeiro,
+      Ao [E]real, fiel Cor[A]deiro!
+      Nele há [D]gozo verda[G]deiro:
+      Oh! bus[A]cai-o, sim, bus[D]cai!
 
-      Sim, buscai Jesus bendito,
-      Seu amor é infinito,
-      Inefável, inaudito:
-      Oh! buscai-o, sim, buscai!
+      Sim, bus[D]cai Jesus bendito,
+      Seu a[E]mor é infi[A]nito,
+      Ine[D]fável, inau[G]dito:
+      Oh! bus[A]cai-o, sim, bus[D]cai!
 
-      Oh! buscai a santidade,
-      A pureza, a caridade!
-      Com temor, com humildade,
-      Oh! buscai-as! sim, buscai!
+      Oh! bus[D]cai a santidade,
+      A pure[E]za, a cari[A]dade!
+      Com te[D]mor, com humil[G]dade,
+      Oh! bus[A]cai-as! sim, bus[D]cai!
 
-      De Jesus imitadores,
-      Sede bons trabalhadores!
-      E buscai os pecadores:
-      Oh! buscai-os, sim, buscai!
+      De Je[D]sus imitadores,
+      Sede [E]bons trabalha[A]dores!
+      E bus[D]cai os peca[G]dores:
+      Oh! bus[A]cai-os, sim, bus[D]cai!
 
-      Com amor, a convidá-los.
-      Ide agora procurá-los,
-      Pois Jesus manda chamá-los:
-      Oh! buscai-os, sim, buscai!
+      Com a[D]mor, a convidá-los.
+      Ide a[E]gora procu[A]rá-los,
+      Pois Je[D]sus manda cha[G]má-los:
+      Oh! bus[A]cai-os, sim, bus[D]cai!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

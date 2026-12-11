@@ -1,32 +1,34 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 356
 titulo: Oração Dominical
 versoes:
-  - chordpro: |-
-      Ó nosso Pai que estás no céu,
-      Do universo o benfeitor;
-      Santificado seja o nome Teu,
-      O glorioso Deus de amor!
+  - tom: F
+    chordpro: |-
+      Ó nosso [Bb/F]Pai [F]que es[C]tás no [F]céu,
+      [C]Do uni[F]verso o [G]benfei[C]tor;
+      [F]Santificado [Bb]seja o nome [C]Teu,
+      O glo[F][F]rioso [C]Deus de a[F]mor!
 
-      O reino Teu, venha com poder,
-      Conforme o anúncio Teu;
-      E seja feito sempre Teu querer,
-      Na terra, como lá no céu.
+      [F]O rei[Bb/F]no Teu, [F]venha [C]com po[F]der,
+      [C]Conforme [F]o a[G]núncio [C]Teu;
+      [F]E seja fei[Bb]to sempre Teu que[C]rer,
+      [F]Na ter[F]ra, [F]como [C]lá no [F]céu.
 
-      E cada dia o nosso pão,
-      Dá-nos Senhor, e sem faltar;
-      E nossas almas que sedentas estão,
-      Vem para sempre saciar.
+      [F]E ca[Bb/F]da dia [F]o [C]nosso [F]pão,
+      [C]Dá-nos Se[F]nhor, e [G]sem fal[C]tar;
+      [F]E nossas almas [Bb]que sedentas es[C]tão,
+      [F]Vem pa[F]ra [F]sempre [C]sa[F]ciar.
 
-      Vem perdoar nossas faltas, vem,
-      Pai glorioso eterna!;
-      Pois perdoado temos nós, também,
-      Os que a nós fizeram mal.
+      [F]Vem per[Bb]doar [F]nossas [C]faltas, [F]vem,
+      [C]Pai glo[F]rioso [G]eter[C]na!;
+      [F]Pois perdoado [Bb]temos nós, tam[C]bém,
+      [F]Os [F]que a [F]nós fi[C]zeram [F]mal.
 
-      Da tentação queiras nos livrar,
-      E do mal nos afastar bem,
-      Pois Te pertence o céu, a terra e o mar.
-      O reino para sempre, amém!
+      [F]Da tenta[Bb]ção [F]queiras [C]nos li[F]vrar,
+      [C]E do mal [F]nos a[G]fastar [C]bem,
+      [F]Pois Te pertence o [Bb]céu, a terra e o [C]mar.
+      [F]O rei[F]no [F]para [C]sempre, a[F]mém!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

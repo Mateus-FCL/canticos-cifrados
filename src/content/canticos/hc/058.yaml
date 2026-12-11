@@ -1,49 +1,51 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 58
 titulo: Não Temas
 versoes:
-  - chordpro: |-
-      “Não temas! Contigo, Eu sempre estarei!
-      Oh! rica promessa do bondoso Rei;
-      Qual estrela que brilha, lá na escuridão,
-      Esta linda promessa brilha no meu coração.
+  - tom: C
+    chordpro: |-
+      “[C]Não temas! Contigo, [F]Eu sempre esta[C]rei!
+      [G]Oh! rica promessa do bondoso [C]Rei;
+      [C]Qual estrela que brilha, [F]lá na escuri[C]dão,
+      [G]Esta linda promessa brilha no meu cora[C]ção.
 
       {soc: Coro}
-      Comigo estar! Comigo estar!
-      Sim, Jesus me promete,
+      [C]Comigo estar! [F]Comigo es[C]tar!
+      [G]Sim, Jesus me promete,
       Sempre comigo estar.
-      Comigo estar! Comigo estar!
-      Sim, Jesus me promete,
+      [C]Comigo estar! [F]Comigo es[C]tar!
+      [G]Sim, Jesus me promete,
       Sempre comigo estar.
       {eoc}
 
-      Os lírios mais alvos, ei-los murchos estão!
-      Os dias mais belos, quão depressa vão!
-      Cristo, o lírio dos vales, nunca mudará:
-      Cristo, a luz celeste, sempre comigo estará!
+      [C]Os lírios mais alvos, [F]ei-los murchos es[C]tão!
+      [G]Os dias mais belos, quão depressa [C]vão!
+      [C]Cristo, o lírio dos va[F]les, nunca muda[C]rá:
+      [G]Cristo, a luz celeste, sempre comigo esta[C]rá!
 
       {soc: Coro}
-      Comigo estar! Comigo estar!
-      Sim, Jesus me promete,
+      [C]Comigo estar! [F]Comigo es[C]tar!
+      [G]Sim, Jesus me promete,
       Sempre comigo estar.
-      Comigo estar! Comigo estar!
-      Sim, Jesus me promete,
+      [C]Comigo estar! [F]Comigo es[C]tar!
+      [G]Sim, Jesus me promete,
       Sempre comigo estar.
       {eoc}
 
-      E, se pelas águas tiver de passar,
-      Seus braços eternos hão de me guardar;
-      Sim, mesmo no fogo. que vem me provar,
-      Meu Senhor me promete sempre comigo estar!
+      [C]E, se pelas águas [F]tiver de pas[C]sar,
+      [G]Seus braços eternos hão de me guar[C]dar;
+      [C]Sim, mesmo no fogo. [F]que vem me pro[C]var,
+      [G]Meu Senhor me promete sempre comigo es[C]tar!
 
       {soc: Coro}
-      Comigo estar! Comigo estar!
-      Sim, Jesus me promete,
+      [C]Comigo estar! [F]Comigo es[C]tar!
+      [G]Sim, Jesus me promete,
       Sempre comigo estar.
-      Comigo estar! Comigo estar!
-      Sim, Jesus me promete,
+      [C]Comigo estar! [F]Comigo es[C]tar!
+      [G]Sim, Jesus me promete,
       Sempre comigo estar.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

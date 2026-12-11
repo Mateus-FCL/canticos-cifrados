@@ -1,32 +1,39 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 77
 titulo: O Melhor Amigo
 pessoas:
   - Philip Bilhorn (1861-1936)
 versoes:
-  - chordpro: |-
-      Sei que o amigo melhor é Cristo,
-      Quando a tempestade assalta a fé
-      Pronto estende a Sua mão tranquiliza o coração,
-      Sim o amigo melhor é Cristo
+  - tom: G
+    chordpro: |-
+      [G]Sei que o amigo mel[G/B]hor é [Am/C]Cris - [A/C#]to;
+      Quando a [D]tempestade as[D/C]salta [G/B]a [C/D]fé,
+      Pronto es[G]tende a sua [G/B]mão, Tranqüi[C]liza o [E7]cora[Am]ção.
+      [E7]Sim, o a[Am]migo mel[D7]hor [Am/G]é [G]Cris - [C/D]to.
 
-      {c: Coro}
-      Jesus é o melhor amigo Jesus é o melhor amigo
-      Sim repreende com dulçor e me anima com vigor
-      Sim o amigo melhor é Cristo
+      {soc: Coro}
+      Je[G]sus é o mel[E7]hor a[Am]migo.
+      Je[Cm/Eb]sus é o mel[D7]hor [Am/G]ami - [G]go.
+      [C/D]Sim, re[G]preende com dul[Bm7]çor,
+      [E7]E me a[Am]nima com vi[C]gor.
+      [A#°]Sim, o a[G/B]migo melhor é [C/D]Cris - [G]to.
+      {eoc}
 
-      Oh! que amigo precioso é Cristo!
-      NEle encontro amor consôlo e paz
-      Em seu braço esperarei nenhum golpe temerei,
-      Sim o amigo melhor é Cristo
+      [G]Oh, que amigo pre[G/B]cioso [Am/C]é Cris - [A/C#]to!
+      Nele en[D]contro amor, con[D/C]solo [G/B]e [C/D]paz.
+      Em seu [G]braço espera[G/B]rei; Nenhum [C]golpe [E7]teme[Am]rei.
+      [E7]Sim, o a[Am]migo mel[D7]hor [Am/G]é [G]Cris - [C/D]to.
 
-      Ao passar pelo vale escuro, E chegando às águas do Jordão
-      Não receio pois Jesus salvo à pátria me conduz,
-      Sim o amigo melhor é Cristo
+      Ao pas[G]sar pelo [G/B]vale es[Am/C]cu - [A/C#]ro
+      E che[D]gando às águas [D/C]do [G/B]Jor[C/D]dão,
+      Não re[G]ceio, pois Je[G/B]sus, Salvo, à [C]pátria [E7]me con[Am]duz.
+      [E7]Sim, o a[Am]migo mel[D7]hor [Am/G]é [G]Cris - [C/D]to.
 
-      Na mansão eternal eu junto, Com os santos transformados já
-      Este canto de louvor entoaremos ao Senhor,
-      Sempre o amigo melhor é Cristo
+      Na man[G]são eter[G/B]nal eu [Am/C]jun - [A/C#]to
+      Com os [D]santos, transfor[D/C]mados [G/B]já, [C/D]
+      Este [G]canto de lou[G/B]vor Entoa[C]remos [E7]ao Se[Am]nhor:
+      [E7]Sempre o a[Am]migo mel[D7]hor [Am/G]é [G]Cris - [C/D]to!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

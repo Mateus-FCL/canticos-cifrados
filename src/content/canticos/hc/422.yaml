@@ -1,70 +1,72 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 422
 titulo: No Céu não Entra Pecado
 versoes:
-  - chordpro: |-
-      No céu não entra pecado
-      Fadiga, tristeza, nem dor;
-      Não há coração quebrantado,
-      Pois todos são cheios de amor,
-      As nuvens da vida terrestre
-      Não podem a glória ofuscar
-      Do reino de gozo celeste,
-      Que Deus quis pra mim preparar!
+  - tom: Eb
+    chordpro: |-
+      No [Eb]céu não [Bb]entra pe[Eb]cado
+      Fa[Eb]diga, [Bb]tristeza, nem [Eb]dor;
+      Não [Eb]há cora[Bb]ção que[Eb]brantado,
+      Pois [Eb]todos são [Bb]cheios de a[Eb]mor,
+      As [Eb]nuvens da [Ab]vida ter[Eb]restre
+      Não [Eb]podem a [Bb]glória ofus[Eb]car
+      Do [Ab]reino de gozo ce[Eb]leste,
+      Que [Eb]Deus quis pra [Bb]mim prepa[Eb]rar!
 
       {soc: Coro}
-      Irei eu p’ra linda cidade,
-      Jesus me dará um lugar,
-      Co’os crentes de todas Idades,
-      A Deus hei de sempre louvar.
-      Do céu tenho muitas saudades,
-      Das glórias que lá hei de ver;
-      Oh! Que gozo vou ter,
-      Quando eu vir meu Senhor,
-      Rodeado de grande esplendor!
+      I[Eb]rei eu p’ra linda cidade,
+      Je[Eb]sus me dará um lu[Bb]gar,
+      Co’os [Bb]crentes de todas Idades,
+      A [Bb]Deus hei de sempre lou[Eb]var.
+      Do [Eb]céu tenho muitas saudades,
+      Das [Eb]glórias que lá hei de [Ab]ver;
+      Oh! Que [Ab]gozo vou [Eb]ter,
+      Quando eu [Eb]vir meu Se[Ab]nhor,
+      Ro[Eb/Bb]deado de [Bb]grande esplen[Eb]dor!
       {eoc}
 
-      Pagar não é necessário
-      A casa, que lá hei de ter;
-      E meu eternal vestuário,
-      No céu, nunca vai se romper.
-      Jamais viverei em pobreza,
-      Aflito no meu santo lar,
-      Ali há bastante riqueza,
-      Da qual podarei desfrutar.
+      Pa[Eb]gar não [Bb]é neces[Eb]sário
+      A [Eb]casa, que [Bb]lá hei de [Eb]ter;
+      E [Eb]meu eter[Bb]nal ves[Eb]tuário,
+      No [Eb]céu, nunca [Bb]vai se rom[Eb]per.
+      Ja[Eb]mais vive[Ab]rei em po[Eb]breza,
+      A[Eb]flito no [Bb]meu santo [Eb]lar,
+      [Ab]Ali há bastante ri[Eb]queza,
+      Da [Eb]qual poda[Bb]rei desfru[Eb]tar.
 
       {soc: Coro}
-      Irei eu p’ra linda cidade,
-      Jesus me dará um lugar,
-      Co’os crentes de todas Idades,
-      A Deus hei de sempre louvar.
-      Do céu tenho muitas saudades,
-      Das glórias que lá hei de ver;
-      Oh! Que gozo vou ter,
-      Quando eu vir meu Senhor,
-      Rodeado de grande esplendor!
+      I[Eb]rei eu p’ra linda cidade,
+      Je[Eb]sus me dará um lu[Bb]gar,
+      Co’os [Bb]crentes de todas Idades,
+      A [Bb]Deus hei de sempre lou[Eb]var.
+      Do [Eb]céu tenho muitas saudades,
+      Das [Eb]glórias que lá hei de [Ab]ver;
+      Oh! Que [Ab]gozo vou [Eb]ter,
+      Quando eu [Eb]vir meu Se[Ab]nhor,
+      Ro[Eb/Bb]deado de [Bb]grande esplen[Eb]dor!
       {eoc}
 
-      No céu o luto é banido,
-      Enterros não hão de passar;
-      Sepulcros jamais são erguidos,
-      Lá mortos não vou encontrar.
-      Os velhos serão transformados;
-      Mudados nós vamos ficar.
-      Quais astros por Deus espalhados
-      No céu, para sempre brilhar.
+      No [Eb]céu o [Bb]luto é ba[Eb]nido,
+      En[Eb]terros não [Bb]hão de pas[Eb]sar;
+      Se[Eb]pulcros ja[Bb]mais são er[Eb]guidos,
+      Lá [Eb]mortos não [Bb]vou encon[Eb]trar.
+      Os [Eb]velhos se[Ab]rão transfor[Eb]mados;
+      Mu[Eb]dados nós [Bb]vamos fi[Eb]car.
+      Quais [Ab]astros por [Eb]Deus espa[Eb]lhados
+      No [Bb]céu, para sempre bri[Eb]lhar.
 
       {soc: Coro}
-      Irei eu p’ra linda cidade,
-      Jesus me dará um lugar,
-      Co’os crentes de todas Idades,
-      A Deus hei de sempre louvar.
-      Do céu tenho muitas saudades,
-      Das glórias que lá hei de ver;
-      Oh! Que gozo vou ter,
-      Quando eu vir meu Senhor,
-      Rodeado de grande esplendor!
+      I[Eb]rei eu p’ra linda cidade,
+      Je[Eb]sus me dará um lu[Bb]gar,
+      Co’os [Bb]crentes de todas Idades,
+      A [Bb]Deus hei de sempre lou[Eb]var.
+      Do [Eb]céu tenho muitas saudades,
+      Das [Eb]glórias que lá hei de [Ab]ver;
+      Oh! Que [Ab]gozo vou [Eb]ter,
+      Quando eu [Eb]vir meu Se[Ab]nhor,
+      Ro[Eb/Bb]deado de [Bb]grande esplen[Eb]dor!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

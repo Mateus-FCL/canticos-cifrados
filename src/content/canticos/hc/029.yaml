@@ -1,47 +1,49 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 29
 titulo: O Precioso Sangue
 versoes:
-  - chordpro: |-
-      Oh! que precioso sangue,
-      Meu Senhor verteu,
-      Quando, para resgatar-nos,
-      Padeceu!
+  - tom: Ab
+    chordpro: |-
+      [Eb]Oh! que [Ab]pre[Eb]cioso [Ab]sangue,
+      [Ab]Meu Se[Bb]nhor ver[Eb]teu,
+      [Eb]Quando, [Ab]para [Cm]resga[Fm]tar-nos,
+      [Eb]Pade[Ab]ceu!
 
-      Oh! que precioso sangue,
-      Sangue de Jesus,
-      Que por nós, foi derramado
-      Sobre a cruz!
+      [Eb]Oh! que [Ab]pre[Eb]cioso [Ab]sangue,
+      [Ab]Sangue [Bb]de Je[Eb]sus,
+      [Eb]Que por [Ab]nós, [Cm]foi der[Fm]ramado
+      [Eb]Sobre a [Ab]cruz!
 
-      Oh! que precioso sangue,
-      Sangue remidor!
-      Sim, com este nos remiste,
-      Redentor!
+      [Eb]Oh! que [Ab]pre[Eb]cioso [Ab]sangue,
+      [Ab]San[Bb]gue remi[Eb]dor!
+      [Eb]Sim, [Ab]com es[Cm]te nos re[Fm]miste,
+      [Eb]Reden[Ab]tor!
 
-      Oh! que precioso sangue,
-      Sangue expiador!
-      Eis o que da pena !ivra
-      O malfeitor!
+      [Eb]Oh! que [Ab]pre[Eb]cioso [Ab]sangue,
+      [Ab]Sangue ex[Bb]pia[Eb]dor!
+      [Eb]Eis o [Ab]que da [Cm]pena ![Fm]ivra
+      [Eb]O malfei[Ab]tor!
 
-      Oh! que precioso sangue,
-      Purificador!
-      Que de toda a mancha lava
-      O pecador!
+      [Eb]Oh! que [Ab]pre[Eb]cioso [Ab]sangue,
+      [Ab]Puri[Bb]fica[Eb]dor!
+      [Eb]Que de [Ab]toda a [Cm]man[Fm]cha lava
+      [Eb]O peca[Ab]dor!
 
-      Oh! que precioso sangue,
-      Fala-nos de paz;
-      Tudo quanto a lei exige,
-      Satisfaz!
+      [Eb]Oh! que [Ab]pre[Eb]cioso [Ab]sangue,
+      [Ab]Fala-[Bb]nos de [Eb]paz;
+      [Eb]Tudo [Ab]quan[Cm]to a lei e[Fm]xige,
+      [Eb]Satis[Ab]faz!
 
-      Oh! que precioso sangue.
-      Por Ele entrarei
-      Sem receio, na presença
-      Do meu Rei!
+      [Eb]Oh! que [Ab]pre[Eb]cioso [Ab]sangue.
+      [Ab]Por E[Bb]le entra[Eb]rei
+      [Eb]Sem re[Ab][Cm]ceio, na [Fm]presença
+      [Eb]Do meu [Ab]Rei!
 
-      Oh! que precioso sangue,
-      Do bom Salvador!
-      Hoje, a todos manifesta
-      Seu amor!
+      [Eb]Oh! que [Ab]pre[Eb]cioso [Ab]sangue,
+      [Ab]Do bom [Bb]Salva[Eb]dor!
+      [Eb]Hoje, a [Ab]todos [Cm]mani[Fm]festa
+      [Eb]Seu a[Ab]mor!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

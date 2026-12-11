@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 558
 titulo: Daí-me a Bíblia
 versoes:
-  - chordpro: |-
-      Dai-me a Bíblia, que eu tanto anelo:
-      Por seu caminho quero sempre andar.
-      Por suas palavras são a grata nova
-      Que Jesus Cristo veio anunciar.
+  - tom: Ab
+    chordpro: |-
+      [Ab]Dai-me a Bíblia, [Eb]que eu tanto a[Ab]nelo:
+      [Db]Por seu caminho [Ab]quero sempre an[Eb]dar.
+      [Ab]Por suas palavras [Eb]são a grata [Ab]nova
+      [Db]Que Jesus Cristo [Eb]veio anun[Ab]ciar.
 
       {soc: Coro}
-      Dai-me a Bíblia, livro tão precioso!
-      Doutrina Santa: fonte é de luz.
-      E seus ensinos, qual farol glorioso,
-      A nós conduzem ao Senhor Jesus.
+      [Ab]Dai-me a Bíblia, livro tão pre[Db]cioso!
+      [Ab]Doutrina Santa: fonte é de [Eb]luz.
+      [Ab]E seus ensinos, [Eb]qual farol glo[Ab]rioso,
+      [Db]A nós conduzem [Eb]ao Senhor Je[Ab]sus.
       {eoc}
 
-      Dai-me a Bíblia: dela eu preciso,
-      Pois do pecado a mim vai livrar
-      E suas palavras são tão poderosas,
-      Que minha alma podem renovar.
+      [Ab]Dai-me a Bíblia: [Eb]dela eu pre[Ab]ciso,
+      [Db]Pois do pecado [Ab]a mim vai li[Eb]vrar
+      [Ab]E suas palavras [Eb]são tão pode[Ab]rosas,
+      [Db]Que minha alma [Eb]podem reno[Ab]var.
 
       {soc: Coro}
-      Dai-me a Bíblia, livro tão precioso!
-      Doutrina Santa: fonte é de luz.
-      E seus ensinos, qual farol glorioso,
-      A nós conduzem ao Senhor Jesus.
+      [Ab]Dai-me a Bíblia, livro tão pre[Db]cioso!
+      [Ab]Doutrina Santa: fonte é de [Eb]luz.
+      [Ab]E seus ensinos, [Eb]qual farol glo[Ab]rioso,
+      [Db]A nós conduzem [Eb]ao Senhor Je[Ab]sus.
       {eoc}
 
-      Dai-me a Bíblia! Que meu guia seja!
-      E nesta vida meu caminho e luz!
-      E seus ensinos - o roteiro certo -,
-      Que me conduzam para o bom Jesus.
+      [Ab]Dai-me a Bíblia! [Eb]Que meu guia [Ab]seja!
+      [Db]E nesta vida [Ab]meu caminho e [Eb]luz!
+      [Ab]E seus ensi[Eb]nos - o roteiro [Ab]certo -,
+      [Db]Que me conduzam [Eb]para o bom Je[Ab]sus.
 
       {soc: Coro}
-      Dai-me a Bíblia, livro tão precioso!
-      Doutrina Santa: fonte é de luz.
-      E seus ensinos, qual farol glorioso,
-      A nós conduzem ao Senhor Jesus.
+      [Ab]Dai-me a Bíblia, livro tão pre[Db]cioso!
+      [Ab]Doutrina Santa: fonte é de [Eb]luz.
+      [Ab]E seus ensinos, [Eb]qual farol glo[Ab]rioso,
+      [Db]A nós conduzem [Eb]ao Senhor Je[Ab]sus.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

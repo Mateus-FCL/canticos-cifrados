@@ -1,40 +1,42 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 130
 titulo: Cristo é Meu!
 versoes:
-  - chordpro: |-
-      Manso Pastor já no mundo viveu e Ele é meu,
-      Nos dando a vida, por nós padeceu e Ele é meu;
-      Graça tão vasta não posso sondar, mas Ele é meu.
-      Sou perdoado já posso cantar, que Ele é meu.
+  - tom: G
+    chordpro: |-
+      [G]Manso Pastor já no mundo viveu e [G]Ele [D]é [G]meu,
+      [G]Nos dando a vida, por nós padeceu e [A]Ele é [D]meu;
+      [G]Graça tão vasta não posso sondar, mas [C]Ele é [B]meu.
+      [C]Sou per[A/C#]doado já [G]posso can[E]tar, que [A]E[D]le é [G]meu.
 
       {soc: Coro}
-      Cristo é meu! Cristo é meu!
-      Maravilhoso, mas certo é dizer:
-      Jesus é meu!
+      [G]Cris[D/F#]to é [Em]meu! [C]Cristo é [B]meu!
+      [C]Maravi[A/C#]lhoso, mas [G]certo é di[E]zer:
+      Je[A]sus [D]é [E]meu!
       {eoc}
 
-      Há um amigo de amor sem igual e Ele é meu;
-      Sempre o mais forte, o mais firme e leal e Ele é meu.
-      Sou tão indigno de ser um dos Seus, mas Ele é meu.
-      Vou Seu amor desfrutar, lá nos céus, pois Ele é meu.
+      [G]Há um amigo de amor sem igual e [G]E[D]le é [G]meu;
+      [G]Sempre o mais forte, o mais firme e leal e [A]Ele é [D]meu.
+      [G]Sou tão indigno de ser um dos Seus, mas [C]Ele é [B]meu.
+      [C]Vou Seu a[A/C#]mor desfru[G]tar, lá nos [E]céus, pois [A]Ele [D]é [G]meu.
 
       {soc: Coro}
-      Cristo é meu! Cristo é meu!
-      Maravilhoso, mas certo é dizer:
-      Jesus é meu!
+      [G]Cris[D/F#]to é [Em]meu! [C]Cristo é [B]meu!
+      [C]Maravi[A/C#]lhoso, mas [G]certo é di[E]zer:
+      Je[A]sus [D]é [E]meu!
       {eoc}
 
       Ele mandou-nos o Consolador, também é meu.
-      Cheio de graça, de paz e de amor, e tudo é meu.
-      Nada me nega dos Seus ricos dons, pois tudo é meu.
-      Grandes tesouros, tão puros e bons, são todos meus.
+      [G]Cheio de graça, de paz e de amor, e [A]tudo é [D]meu.
+      [G]Nada me nega dos Seus ricos dons, pois [C]tudo é [B]meu.
+      [C]Grandes te[A/C#]souros, tão [G]puros e [E]bons, são [A]to[D]dos [G]meus.
 
       {soc: Coro}
-      Cristo é meu! Cristo é meu!
-      Maravilhoso, mas certo é dizer:
-      Jesus é meu!
+      [G]Cris[D/F#]to é [Em]meu! [C]Cristo é [B]meu!
+      [C]Maravi[A/C#]lhoso, mas [G]certo é di[E]zer:
+      Je[A]sus [D]é [E]meu!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 194
 titulo: Jesus Me Guiará
 versoes:
-  - chordpro: |-
-      Há quem vele as pisadas
-      Que eu dou na sombra ou luz,
-      Pelas sendas escarpadas,
-      Velará por mim Jesus;
-      Pelos vales, pelos montes,
-      Me conduz a Sua mão;
-      Vejo já os horizontes
-      Duma perene mansão.
+  - tom: F
+    chordpro: |-
+      [F]Há quem vele as pisadas
+      [C]Que eu dou na sombra ou [F]luz,
+      [F]Pelas sendas escarpadas,
+      [G]Velará por mim Je[C]sus;
+      [C]Pelos vales, pelos mon[F]tes,
+      [Dm]Me conduz a Sua [A]mão;
+      [F]Vejo já os hori[Bb]zon[Bbm]tes
+      [F/C]Duma pe[C]rene man[F]são.
 
       {soc: Coro}
-      Há quem vele as pisadas,
-      Minha senda traçará;
-      Para as célicas moradas,
-      Sim, Jesus me guiará
+      [F]Há quem vele as pi[C]sadas,
+      Mi[C]nha senda traça[F]rá;
+      [F]Para as célicas mo[Bb]ra[Bbm]das,
+      [F/C]Sim, Je[C]sus me guia[F]rá
       {eoc}
 
-      Há contacto que m’explica
-      A presença do Senhor,
-      Que as manchas purifica
-      E me livra de temor;
-      Cristo com a mão ferida,
-      Proteção me pode dar,
-      Quando vejo desta vida
-      O inquieto e forte mar.
+      [F]Há contacto que m’explica
+      [C]A presença do Se[F]nhor,
+      [F]Que as manchas purifica
+      [G]E me livra de te[C]mor;
+      [C]Cristo com a mão feri[F]da,
+      [Dm]Proteção me pode [A]dar,
+      [F]Quando vejo des[Bb]ta vi[Bbm]da
+      [F/C]O in[C]quieto e forte [F]mar.
 
       {soc: Coro}
-      Há quem vele as pisadas,
-      Minha senda traçará;
-      Para as célicas moradas,
-      Sim, Jesus me guiará
+      [F]Há quem vele as pi[C]sadas,
+      Mi[C]nha senda traça[F]rá;
+      [F]Para as célicas mo[Bb]ra[Bbm]das,
+      [F/C]Sim, Je[C]sus me guia[F]rá
       {eoc}
 
-      Há um coração amante,
-      De infinita compaixão,
-      Que concede paz constante
-      Ao contrito coração;
-      Há favor e liberdade
-      Em Jesus, o Salvador,
-      Muita graça e verdade
-      E poder consolador.
+      [F]Há um coração amante,
+      [C]De infinita compai[F]xão,
+      [F]Que concede paz constante
+      [G]Ao contrito cora[C]ção;
+      [C]Há favor e liberda[F]de
+      [Dm]Em Jesus, o Salva[A]dor,
+      [F]Muita graça e [Bb]verda[Bbm]de
+      [F/C]E po[C]der consola[F]dor.
 
       {soc: Coro}
-      Há quem vele as pisadas,
-      Minha senda traçará;
-      Para as célicas moradas,
-      Sim, Jesus me guiará
+      [F]Há quem vele as pi[C]sadas,
+      Mi[C]nha senda traça[F]rá;
+      [F]Para as célicas mo[Bb]ra[Bbm]das,
+      [F/C]Sim, Je[C]sus me guia[F]rá
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 247
 titulo: Deus Nos Guarde No Seu Amor
 versoes:
-  - chordpro: |-
-      Deus nos guarde bem no Seu amor;
-      Onde quer que nos achemos,
-      O Seu nome louvaremos;
-      Deus nos guarde bem no Seu amor!
+  - tom: Db
+    chordpro: |-
+      [Db]Deus nos guarde bem no [Ab]Seu a[Db]mor;
+      [Gb]Onde quer que nos a[Db]chemos,
+      [Ab]O Seu nome louva[Db]remos;
+      [Db]Deus nos guarde bem no [Ab]Seu a[Db]mor!
 
       {soc: Coro}
-      Ao voltar Jesus vamos nós estar
-      Livres de qualquer separação;
-      U’a coroa, então vamos, sim, formar,
-      Lá no céu, na eternal mansão.
+      Ao vol[Db]tar Jesus vamos [Gb]nós estar
+      Li[Db]vres de qualquer separa[Ab]ção;
+      U’a co[Db]roa, então vamos, [Gb]sim, formar,
+      Lá no [Db]céu, na eter[Ab]nal man[Db]são.
       {eoc}
 
-      Deus nos guarde em santificação
-      Nas agruras da jornada,
-      Que é mui breve terminada!
-      Deus nos guarde em Santificação!
+      [Db]Deus nos guarde em santi[Ab]fica[Db]ção
+      [Gb]Nas agruras da jor[Db]nada,
+      [Ab]Que é mui breve termi[Db]nada!
+      [Db]Deus nos guarde em Santi[Ab]fica[Db]ção!
 
       {soc: Coro}
-      Ao voltar Jesus vamos nós estar
-      Livres de qualquer separação;
-      U’a coroa, então vamos, sim, formar,
-      Lá no céu, na eternal mansão.
+      Ao vol[Db]tar Jesus vamos [Gb]nós estar
+      Li[Db]vres de qualquer separa[Ab]ção;
+      U’a co[Db]roa, então vamos, [Gb]sim, formar,
+      Lá no [Db]céu, na eter[Ab]nal man[Db]são.
       {eoc}
 
-      Deus nos guarde e nos conceda paz,
-      De que tanto carecemos;
-      Ó, enquanto aqui vivemos,
-      Deus nos guarde e nos conceda paz.
+      [Db]Deus nos guarde e nos con[Ab]ceda [Db]paz,
+      [Gb]De que tanto care[Db]cemos;
+      [Ab]Ó, enquanto aqui vi[Db]vemos,
+      [Db]Deus nos guarde e nos con[Ab]ceda [Db]paz.
 
       {soc: Coro}
-      Ao voltar Jesus vamos nós estar
-      Livres de qualquer separação;
-      U’a coroa, então vamos, sim, formar,
-      Lá no céu, na eternal mansão.
+      Ao vol[Db]tar Jesus vamos [Gb]nós estar
+      Li[Db]vres de qualquer separa[Ab]ção;
+      U’a co[Db]roa, então vamos, [Gb]sim, formar,
+      Lá no [Db]céu, na eter[Ab]nal man[Db]são.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

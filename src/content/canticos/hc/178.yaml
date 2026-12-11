@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 178
 titulo: Gloriosa Paz
 versoes:
-  - chordpro: |-
-      Crendo em Cristo Jesus vim obter
-      Gloriosa paz, perfeita paz:
-      Inda que dores açoitem meu ser,
-      Tenho doce paz!
+  - tom: Bb
+    chordpro: |-
+      [Bb]Crendo em Cristo Je[Eb]sus vim ob[Bb]ter
+      [Bb]Gloriosa [F]paz, perfeita [Bb]paz:
+      [Bb]Inda que dores a[Eb]çoitem meu [Bb]ser,
+      Tenho [F]doce paz!
 
       {soc: Coro}
-      Paz, paz, gloriosa paz;
+      [Bb]Paz, paz, [C]gloriosa paz;
       Paz, paz, perfeita paz;
-      Desde que Cristo minh’alma salvou,
-      Tenho doce paz!
+      [Eb]Desde que [C/E]Cristo mi[Bb/F]nh’alma salvou,
+      Tenho [C]do[F]ce [Bb]paz!
       {eoc}
 
-      Paz insondável, qual um grande mar,
-      Gloriosa paz, perfeita paz;
+      [Bb]Paz insondável, qual [Eb]um grande [Bb]mar,
+      [Bb]Gloriosa [F]paz, perfeita [Bb]paz;
       Posso nos braços de Deus repousar,
       Tenho doce paz!
 
       {soc: Coro}
-      Paz, paz, gloriosa paz;
+      [Bb]Paz, paz, [C]gloriosa paz;
       Paz, paz, perfeita paz;
-      Desde que Cristo minh’alma salvou,
-      Tenho doce paz!
+      [Eb]Desde que [C/E]Cristo mi[Bb/F]nh’alma salvou,
+      Tenho [C]do[F]ce [Bb]paz!
       {eoc}
 
-      Paz inefável de Deus, que faz bem,
-      Gloriosa paz, perfeita paz;
-      Que dá alento à alma também,
-      Tenho doce paz!
+      [Bb]Paz inefável de [Eb]Deus, que faz [Bb]bem,
+      [Bb]Gloriosa [F]paz, perfeita [Bb]paz;
+      [Bb]Que dá alento à [Eb]alma tam[Bb]bém,
+      Tenho [F]doce paz!
 
       {soc: Coro}
-      Paz, paz, gloriosa paz;
+      [Bb]Paz, paz, [C]gloriosa paz;
       Paz, paz, perfeita paz;
-      Desde que Cristo minh’alma salvou,
-      Tenho doce paz!
+      [Eb]Desde que [C/E]Cristo mi[Bb/F]nh’alma salvou,
+      Tenho [C]do[F]ce [Bb]paz!
       {eoc}
 
-      E, nos conflitos com o tentador,
-      Gloriosa paz. perfeita paz,
-      Cristo Jesus me fará vencedor,
-      Tenho doce paz!
+      [Bb]E, nos conflitos [Eb]com o tenta[Bb]dor,
+      [Bb]Gloriosa [F]paz. perfeita [Bb]paz,
+      [Bb]Cristo Jesus [Eb]me fará vence[Bb]dor,
+      Tenho [F]doce paz!
 
       {soc: Coro}
-      Paz, paz, gloriosa paz;
+      [Bb]Paz, paz, [C]gloriosa paz;
       Paz, paz, perfeita paz;
-      Desde que Cristo minh’alma salvou,
-      Tenho doce paz!
+      [Eb]Desde que [C/E]Cristo mi[Bb/F]nh’alma salvou,
+      Tenho [C]do[F]ce [Bb]paz!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

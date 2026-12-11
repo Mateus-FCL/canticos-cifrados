@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 81
 titulo: Pode Salvar
 versoes:
-  - chordpro: |-
-      Somente em Cristo podemos
-      A salvação receber;
-      Novo concerto nós temos
-      Em quem na cruz quis morrer.
+  - tom: D
+    chordpro: |-
+      [D]Somente em Cristo po[G]de[D]mos
+      [A]A salvação rece[D]ber;
+      [D]Novo concerto nós [G]te[D]mos
+      [E]Em quem na cruz quis mor[A]rer.
 
       {soc: Coro}
-      Pode salvar, pode salvar,
-      Tira os pecados, e quer vos salvar,
-      Pode salvar, pode salvar,
+      Pode sal[D]var, pode sal[G]var,
+      Tira os pe[D]cados, e quer vos sal[A]var,
+      Pode sal[D]var, pode sal[G]var,
       Tira os pecados, e quer vos salvar.
       {eoc}
 
-      Quando perdoa os pecados
-      Vida nos quer conceder.
-      Fomos por sangue comprados
-      Do modo vão de viver.
+      [D]Quando perdoa os pe[G]ca[D]dos
+      [A]Vida nos quer conce[D]der.
+      [D]Fomos por sangue com[G]pra[D]dos
+      [E]Do modo vão de vi[A]ver.
 
       {soc: Coro}
-      Pode salvar, pode salvar,
-      Tira os pecados, e quer vos salvar,
-      Pode salvar, pode salvar,
+      Pode sal[D]var, pode sal[G]var,
+      Tira os pe[D]cados, e quer vos sal[A]var,
+      Pode sal[D]var, pode sal[G]var,
       Tira os pecados, e quer vos salvar.
       {eoc}
 
-      Teu coração já entrega
-      A quem te pode salvar;
-      E quem as dores carrega:
-      Cristo te pode livrar!
+      [D]Teu coração já en[G]tre[D]ga
+      [A]A quem te pode sal[D]var;
+      [D]E quem as dores car[G]re[D]ga:
+      [E]Cristo te pode li[A]vrar!
 
       {soc: Coro}
-      Pode salvar, pode salvar,
-      Tira os pecados, e quer vos salvar,
-      Pode salvar, pode salvar,
+      Pode sal[D]var, pode sal[G]var,
+      Tira os pe[D]cados, e quer vos sal[A]var,
+      Pode sal[D]var, pode sal[G]var,
       Tira os pecados, e quer vos salvar.
       {eoc}
 
-      Cristo te quer dar agora
-      Paz e descanso real;
-      Quer revelar-te esta hora:
-      Graça imensa e real.
+      [D]Cristo te quer dar a[G]go[D]ra
+      [A]Paz e descanso [D]real;
+      [D]Quer revelar-te esta [G]ho[D]ra:
+      [E]Graça imensa e [A]real.
 
       {soc: Coro}
-      Pode salvar, pode salvar,
-      Tira os pecados, e quer vos salvar,
-      Pode salvar, pode salvar,
+      Pode sal[D]var, pode sal[G]var,
+      Tira os pe[D]cados, e quer vos sal[A]var,
+      Pode sal[D]var, pode sal[G]var,
       Tira os pecados, e quer vos salvar.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

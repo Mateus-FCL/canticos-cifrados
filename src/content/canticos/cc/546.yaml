@@ -1,39 +1,32 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 546
 titulo: Mocidade, Avante
 versoes:
-  - chordpro: |-
-      Eia, avante, mocidade,
-      Vamos por Jesus lutar!
-      A peleja é mui gloriosa,
-      Deus nos há de auxiliar.
-      Eia, avante, camaradas,
-      Olhos fitos em Jesus!
-      Caminhemos destemidos,
-      Avancemos para a luz!
+  - tom: F
+    chordpro: |-
+      [Bb/F]Eia, a[F]vante, [Bb/C]moci[F]dade, vamos por Je[Bb/C]sus lu[F]tar!
+      [F/A]A pe[Bb]leja é mui glori[F]osa, [F/A]Deus nos [Bb]há de au[Gm]xi - [C7]liar.
+      [Bb/F]Eia, a[F]vante, [Bb/C]cama[F]radas, olhos fitos [Bb/C]em Je[F]sus!
+      [F/A]Cami[Bb]nhemos deste[F]midos, [G7]avan[F/C]cemos [C]para a [F]luz!
 
-      Por Jesus, com zelo santo,
-      Vinde, jovens, combater!
-      A mensagem do evangelho
-      Proclamai até morrer!
+      {soc: Coro}
+      [F]Por Je[Bb]sus, com zelo [F]santo,
+      [Dm]Vinde, [Gm]jovens, [C7]comba[F]ter!
+      [F7]A men[Bb]sagem do evan[F]gelho
+      [G7]Procla[F/C]mai a[C]té mor[F]rer!
+      {eoc}
 
-      Eia, avante, mocidade,
-      Nunca, nunca recuar!
-      Só há um caminho certo,
-      Eia, jovens, avançar!
-      Eia, avante, camaradas,
-      Proclamai como um clarim
-      As palavras do convite:
-      "Vinde todos, vinde a mim!"
+      [Bb/F]Eia, a[F]vante, [Bb/C]moci[F]dade, nunca, nunca [Bb/C]recu[F]ar!
+      [F/A]Só há [Bb]um caminho [F]certo, [F/A]eia, [Bb]jovens, [Gm]avan[C7]çar!
+      [Bb/F]Eia, a[F]vante, [Bb/C]cama[F]radas, Proclamai como [Bb/C]um cla[F]rim
+      [F/A]As pa[Bb]lavras do con[F]vite: “[G7]Vinde [F/C]todos, [C]vinde a [F]Mim!”
 
-      Eia, avante, mocidade,
-      Confiando no Senhor!
-      Onde há fé ninguém vacila!
-      Pois há vida, luz, vigor!
-      Eia, avante, camaradas,
-      Sempre unidos a lutar,
-      Sempre unidos na esperança,
-      Sempre unidos no avançar!
+      [Bb/F]Eia, a[F]vante, [Bb/C]moci[F]dade, confiando [Bb/C]no Se[F]nhor!
+      [F/A]Onde há [Bb]fé ninguém va[F]cila; [F/A]Pois há [Bb]vida, [Gm]luz, vi[C7]gor!
+      [Bb/F]Eia, a[F]vante, [Bb/C]cama[F]radas, sempre unidos [Bb/C]a lu[F]tar,
+      [F/A]Sempre u[Bb]nidos na espe[F]rança,
+      [G7]Sempre u[F/C]nidos no a[C]van[F]çar!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,27 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 389
 titulo: Ventura
 versoes:
-  - chordpro: |-
-      O amor de meu Cristo é ventura,
-      Repleto de graça sem-par;
-      E sua ternura percebo
-      Cada dia por mim aumentar.
+  - tom: Bb
+    chordpro: |-
+      [Bb]O amor de meu [Eb]Cristo é ven[Bb]tura,
+      [Bb]Repleto de [F7]graça sem [Bb]par;
+      E [Bb]sua ter[Bb/D]nura per[Eb]cebo
+      [Bb/D]Cada [C7]dia por mim aumen[F]tar. [Eb/G] [F/A]
 
-      Oh, ternura, graça e amor
-      Me dispensa o Salvador!
-      Que amor sublime do meu Mestre!
-      Que ternura, que graça sem-par!
+      {soc: Coro}
+      [Bb]Oh! ternura, [Bb/D]graça e a[Eb]mor [G7]
+      [C]Me dispensa [C/E]o Salva[F]dor! [F7]
+      Que a[Bb]mor su[Bb/D]blime do meu [Eb]Mestre,
+      [E°]Que ter[Bb/F]nura, que [F]graça sem [Bb]par!
+      {eoc}
 
-      Contente seguir vou seus passos,
-      Nos trilhos traçados por Deus;
-      E se me provar na fornalha,
-      Sejam feitos os desígnos seus.
+      [Bb]Contente se[Eb]guir vou seus [Bb]passos,
+      [Bb]Nos trilhos tra[F7]çados por [Bb]Deus;
+      E [Bb]se me pro[Bb/D]var na for[Eb]nalha,
+      [Bb/D]Sejam [C7]feitos os desígnios [F]seus. [Eb/G] [F/A]
 
-      Veloz se aproxima o seu dia;
-      Então seu semblante verei.
-      Assim seu amor e ternura
-      Eu eternamente gozarei.
+      [Bb]Veloz se apro[Eb]xima o seu [Bb]dia;
+      [Bb]Então seu sem[F7]blante ve[Bb]rei
+      As[Bb]sim seu a[Bb/D]mor e ter[Eb]nura
+      [Bb/D]Eu e[C7]ternamente goza[F]rei. [Eb/G] [F/A]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

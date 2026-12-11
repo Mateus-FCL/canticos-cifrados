@@ -1,32 +1,26 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 227
 titulo: Despertado Coração
 versoes:
-  - chordpro: |-
-      Despertado coração,
-      Em Jesus há salvação;
-      Eis-nos todos a rogar
-      Para Cristo te salvar.
+  - tom: D
+    chordpro: |-
+      [D]Desper[A7]tado coração, [D]Em [Bm]Jesus [Em]há [A7]salva[D]ção;
+      Eis-nos [A7]todos a ro[D]gar, [Bm]Para [Em]Cristo [A7]te sal[D]var.
 
-      Basta já de rebelião,
-      De vexame e perdição;
-      Com paciência, com amor,
-      Já te espera o Redentor.
+      {soc: Coro}
+      [D7]Vem a[G]migo, oh! [A]vem já, [D]A [Bm]Je[Em]sus te [A7]dedi[D]car!
+      [D7]Vem a[G]migo, oh! [A]vem já, [D]Ele, [Bm]pois te [Em]quer [A7]sal[D]var!
+      {eoc}
 
-      Vem amigo, oh, vem já,
-      A Jesus te dedicar!
-      Vem amigo, oh, vem já!
-      Ele, pois, te quer salvar!
+      [D]Basta [A7]já de rebe[D]lião, [Bm]De ve[Em]xame e [A7]perdi[D]ção;
+      Com [A7]paciência, com a[D]mor, [Bm]Já te es[Em]pera o [A7]Reden[D]tor.
 
-      O que o mundo prometeu
-      Sabes que não concedeu;
-      Em Jesus tu acharás
-      Salvação, amor e paz.
+      [D]O que o [A7]mundo prome[D]teu, [Bm]Sabes [Em]que não [A7]conce[D]deu;
+      Em Je[A7]sus tu acha[D]rás, [Bm]Salva[Em]ção, a[A7]mor e [D]paz.
 
-      Sem demora, amigo, vem;
-      De Jesus aceita o bem,
-      Nele sempre encontrarás
-      Vida infinita, gozo e paz.
+      [D]Sem de[A7]mora amigo, [D]vem, [Bm]De Je[Em]sus a[A7]ceita o [D]bem;
+      Nele [A7]sempre encontra[D]rás, [Bm]Vida in[Em]finda, [A7]gozo e [D]paz.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 7
 titulo: Maravilhas Divinas
@@ -6,31 +6,34 @@ pessoas:
   - Salomão Luiz Ginsburg (1867/1927)
   - George Coles Stebbins (1846-1945)
 versoes:
-  - chordpro: |-
-      Ao Deus de amor e de imensa bondade,
-      Com voz de júbilo vinde e aclamai;
-      Com coração transbordante de graças,
-      Seu grande amor, todos vinde e louvai.
+  - tom: F
+    chordpro: |-
+      [F]Ao Deus de amor e de imen[Bb]sa bon[F]dade,
+      [Bb]Com voz de júbilo [G7]vinde e acla[C7]mai;
+      [F]Com coração transbordan[Bb]te de gra[F]ças,
+      [Bb]Seu [F7]grande a[Bb]mor, todos [F/C]vinde [C7]e lou[F]vai.
 
-      {c: Coro}
-      No céu na terra, que maravilhas,
-      Vai operando o poder do Senhor!
-      Mas seu amor aos homens perdidos,
-      Das maravilhas é sempre a maior.
+      {soc: Coro}
+      [F]No céu, na [Bb]ter[F]ra, que mara[Bb]vi[F]lhas
+      [Bb]Vai ope[F]rando o po[G7]der do Se[C7]nhor!
+      [F]Mas seu [Bb]amor aos [F]homens per[Bb]di[F]dos,
+      [Bb]Das mara[F]vi[Bb]lhas é [F/C]sempre [C7]a mai[F]or!
+      {eoc}
 
-      Já nossos pais nos contaram a glória
-      De Deus, falando com muito prazer,
-      Que nas tristezas, nos grandes perigos,
-      Ele os salvou por seu grande poder.
+      [F]Já nossos pais nos conta[Bb]ram a [F]glória
+      [Bb]De Deus, falando com [G7]muito pra[C7]zer,
+      [F]Quer nas tristezas, nos gran[Bb]des pe[F]rigos,
+      [Bb]Ele [F7]os sal[Bb]vou por seu [F/C]gran[C7]de po[F]der.
 
-      Hoje também nós bem alto cantamos
-      Que as orações Ele nos atendeu;
-      Seu forte braço, que é tão compassivo,
-      Em nosso auxílio Ele sempre estendeu.
+      [F]Hoje, também nós bem al[Bb]to can[F]tamos
+      [Bb]Que as orações ele [G7]nos aten[C7]deu;
+      [F]Seu braço forte, que é [Bb]tão compas[F]sivo,
+      [Bb]Em [F7]nosso au[Bb]xílio, ele [F/C]sempre [C7]esten[F]deu.
 
-      Como até hoje e daqui para sempre
-      Ele será nosso eterno poder,
-      Nosso castelo bem forte e seguro,
-      E nossa fonte de excelso prazer.
+      [F]Como até hoje e daqui [Bb]para [F]sempre,
+      [Bb]Ele será nosso e[G7]terno po[C7]der,
+      [F]Nosso castelo bem for[Bb]te e se[F]guro,
+      [Bb]E [F7]nossa [Bb]fonte de ex[F/C]cel[C7]so pra[F]zer.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

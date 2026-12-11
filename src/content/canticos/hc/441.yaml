@@ -1,71 +1,73 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 441
 titulo: A Chuva do Consolador
 versoes:
-  - chordpro: |-
-      Unânimes ao pé da cruz,
-      Pedimos com fervor,
-      Nos manda hoje, ó Jesus,
-      O bom Consolador!
+  - tom: Ab
+    chordpro: |-
+      U[Ab]nânimes ao [Eb]pé da cruz,
+      Pe[Eb]dimos com fer[Ab]vor,
+      Nos [Ab]manda hoje, [Bb]ó Jesus,
+      O [Bb]bom Consola[Eb]dor!
 
       {soc: Coro}
-      Sim, manda outra chuva,
-      Ó bom salvador!
-      E com Tua chama
-      Destrói de nós o mal;
-      O dá-nos a chuva,
-      Do Consolador;
-      Ao povo Teu inflama
-      Com poder celestial!
+      Sim, [Ab]manda outra chuva,
+      Ó [Db]bom salva[Ab]dor!
+      E [Eb]com Tua [Ab]chama
+      Des[Bb]trói de nós o [Eb]mal;
+      O [Ab]dá-nos a chuva,
+      Do [Db]Consola[Ab]dor;
+      Ao [Db]povo Teu in[Ab]flama
+      Com po[Eb]der celes[Ab]tial!
       {eoc}
 
-      Qual vivo fogo ou furacão,
-      O fá-Lo a nós descer;
+      Qual [Ab]vivo fogo ou [Eb]furacão,
+      O [Eb]fá-Lo a nós des[Ab]cer;
       E possa cada coração
       Um templo dEle ser.
 
       {soc: Coro}
-      Sim, manda outra chuva,
-      Ó bom salvador!
-      E com Tua chama
-      Destrói de nós o mal;
-      O dá-nos a chuva,
-      Do Consolador;
-      Ao povo Teu inflama
-      Com poder celestial!
+      Sim, [Ab]manda outra chuva,
+      Ó [Db]bom salva[Ab]dor!
+      E [Eb]com Tua [Ab]chama
+      Des[Bb]trói de nós o [Eb]mal;
+      O [Ab]dá-nos a chuva,
+      Do [Db]Consola[Ab]dor;
+      Ao [Db]povo Teu in[Ab]flama
+      Com po[Eb]der celes[Ab]tial!
       {eoc}
 
-      Mediante a fé e a oração,
-      O céu Tu abrirás,
-      O óleo santo da unção,
-      Em nós derramarás!
+      Me[Ab]diante a fé e [Eb]a oração,
+      O [Eb]céu Tu abri[Ab]rás,
+      [Ab]O óleo santo [Bb]da unção,
+      Em [Bb]nós derrama[Eb]rás!
 
       {soc: Coro}
-      Sim, manda outra chuva,
-      Ó bom salvador!
-      E com Tua chama
-      Destrói de nós o mal;
-      O dá-nos a chuva,
-      Do Consolador;
-      Ao povo Teu inflama
-      Com poder celestial!
+      Sim, [Ab]manda outra chuva,
+      Ó [Db]bom salva[Ab]dor!
+      E [Eb]com Tua [Ab]chama
+      Des[Bb]trói de nós o [Eb]mal;
+      O [Ab]dá-nos a chuva,
+      Do [Db]Consola[Ab]dor;
+      Ao [Db]povo Teu in[Ab]flama
+      Com po[Eb]der celes[Ab]tial!
       {eoc}
 
-      Pedimos nós, agora a Ti
-      Ó queima todo mal
-      E vivifica-nos aqui,
-      Com fogo celestial!
+      Pe[Ab]dimos nós, a[Eb]gora a Ti
+      Ó [Eb]queima todo [Ab]mal
+      E [Ab]vivifica-[Bb]nos aqui,
+      Com [Bb]fogo celes[Eb]tial!
 
       {soc: Coro}
-      Sim, manda outra chuva,
-      Ó bom salvador!
-      E com Tua chama
-      Destrói de nós o mal;
-      O dá-nos a chuva,
-      Do Consolador;
-      Ao povo Teu inflama
-      Com poder celestial!
+      Sim, [Ab]manda outra chuva,
+      Ó [Db]bom salva[Ab]dor!
+      E [Eb]com Tua [Ab]chama
+      Des[Bb]trói de nós o [Eb]mal;
+      O [Ab]dá-nos a chuva,
+      Do [Db]Consola[Ab]dor;
+      Ao [Db]povo Teu in[Ab]flama
+      Com po[Eb]der celes[Ab]tial!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

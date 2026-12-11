@@ -1,67 +1,69 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 235
 titulo: Já Sei, Já Sei
 versoes:
-  - chordpro: |-
-      Comprado com sangue de Cristo,
-      Alegre ao céu, sim eu vou;
-      Liberto do vício maldito,
-      Já sei que de Deus, filho sou.
+  - tom: Ab
+    chordpro: |-
+      Com[Ab]prado com sangue de Cristo,
+      A[Eb]legre ao céu, sim eu [Ab]vou;
+      Li[Ab]berto do vício maldito,
+      Já [Eb]sei que de Deus, filho [Ab]sou.
 
       {soc: Coro}
-      Já sei, já sei,
-      Comprado com sangue eu sou;
-      Já sei, já sei,
-      Com Cristo ao céu, sim eu vou.
+      Já [Db]sei, já [Ab]sei,
+      Com[Eb]prado com sangue eu [Ab]sou;
+      Já [Db]sei, já [Ab]sei,
+      Com [Eb]Cristo ao céu, sim eu [Ab]vou.
       {eoc}
 
-      Estou livre da lei severa,
-      Pois Cristo me quis redimir,
-      Enchendo minh’alma, deveras,
-      Do gozo, que vem do porvir.
+      Es[Ab]tou livre da lei severa,
+      Pois [Eb]Cristo me quis redi[Ab]mir,
+      En[Ab]chendo minh’alma, deveras,
+      Do [Eb]gozo, que vem do por[Ab]vir.
 
       {soc: Coro}
-      Já sei, já sei,
-      Comprado com sangue eu sou;
-      Já sei, já sei,
-      Com Cristo ao céu, sim eu vou.
+      Já [Db]sei, já [Ab]sei,
+      Com[Eb]prado com sangue eu [Ab]sou;
+      Já [Db]sei, já [Ab]sei,
+      Com [Eb]Cristo ao céu, sim eu [Ab]vou.
       {eoc}
 
-      Em Cristo Jesus sempre espero,
-      E nunca O posso deixar;
+      Em [Ab]Cristo Jesus sempre espero,
+      E [Eb]nunca O posso dei[Ab]xar;
       Calar Seus favores não quero,
       Vou sempre de Cristo falar!
 
       {soc: Coro}
-      Já sei, já sei,
-      Comprado com sangue eu sou;
-      Já sei, já sei,
-      Com Cristo ao céu, sim eu vou.
+      Já [Db]sei, já [Ab]sei,
+      Com[Eb]prado com sangue eu [Ab]sou;
+      Já [Db]sei, já [Ab]sei,
+      Com [Eb]Cristo ao céu, sim eu [Ab]vou.
       {eoc}
 
       Eu sei que, um dia, a beleza
       Do grande Rei vou contemplar;
-      Agora me dá fortaleza,
-      E sempre me quer consolar!
+      A[Ab]gora me dá fortaleza,
+      E [Eb]sempre me quer conso[Ab]lar!
 
       {soc: Coro}
-      Já sei, já sei,
-      Comprado com sangue eu sou;
-      Já sei, já sei,
-      Com Cristo ao céu, sim eu vou.
+      Já [Db]sei, já [Ab]sei,
+      Com[Eb]prado com sangue eu [Ab]sou;
+      Já [Db]sei, já [Ab]sei,
+      Com [Eb]Cristo ao céu, sim eu [Ab]vou.
       {eoc}
 
-      Eu sei que me espera a coroa,
-      A qual, a Seus servos dará,
-      Jesus, a divina pessoa,
-      No céu onde Ele está!
+      Eu [Ab]sei que me espera a coroa,
+      A [Eb]qual, a Seus servos da[Ab]rá,
+      Je[Ab]sus, a divina pessoa,
+      No [Eb]céu onde Ele es[Ab]tá!
 
       {soc: Coro}
-      Já sei, já sei,
-      Comprado com sangue eu sou;
-      Já sei, já sei,
-      Com Cristo ao céu, sim eu vou.
+      Já [Db]sei, já [Ab]sei,
+      Com[Eb]prado com sangue eu [Ab]sou;
+      Já [Db]sei, já [Ab]sei,
+      Com [Eb]Cristo ao céu, sim eu [Ab]vou.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

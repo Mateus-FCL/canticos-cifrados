@@ -1,47 +1,49 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 401
 titulo: Jesus Voltará
 versoes:
-  - chordpro: |-
-      Tudo nos mostra que Cristo já volta;
-      Breve Jesus voltará!
-      Já deste mundo o mar se revolta;
-      Breve Jesus voltará.
+  - tom: A
+    chordpro: |-
+      [A]Tudo nos mostra que [E]Cristo já volta;
+      [A]Breve Jesus volta[E]rá!
+      [A]Já deste mundo o [E][A]mar se re[D]volta;
+      [D]Breve Je[E]sus volta[A]rá.
 
       {soc: Coro}
-      Breve virá, breve virá,
-      Breve Jesus voltará.
+      [A]Breve virá, [D]breve vi[E]rá,
+      [A]Bre[D]ve Je[E]sus volta[A]rá.
       {eoc}
 
-      Cristão, acorda, Sua vinda é certa:
-      Breve Jesus voltará!
-      Pra recebê-Lo estás bem alerta?
-      Breve Jesus voltará
+      [A]Cristão, acorda, Sua [E]vinda é certa:
+      [A]Breve Jesus volta[E]rá!
+      [A]Pra recebê-Lo es[E]tás [A]bem a[D]lerta?
+      [D]Breve Je[E]sus volta[A]rá
 
       {soc: Coro}
-      Breve virá, breve virá,
-      Breve Jesus voltará.
+      [A]Breve virá, [D]breve vi[E]rá,
+      [A]Bre[D]ve Je[E]sus volta[A]rá.
       {eoc}
 
-      Crente proclama para os pecadores:
-      Breve Jesus voltará!
-      Não haverá mais tristezas nem dores:
-      Breve Jesus voltará.
+      [A]Crente proclama para [E]os pecadores:
+      [A]Breve Jesus volta[E]rá!
+      [A]Não haverá mais tris[E]te[A]zas nem [D]dores:
+      [D]Breve Je[E]sus volta[A]rá.
 
       {soc: Coro}
-      Breve virá, breve virá,
-      Breve Jesus voltará.
+      [A]Breve virá, [D]breve vi[E]rá,
+      [A]Bre[D]ve Je[E]sus volta[A]rá.
       {eoc}
 
-      Consola o coração que lhe clama,
-      Breve Jesus voltará!
-      Pra Suas bodas o bom Rei nos chama:
-      Breve Jesus voltará.
+      [A]Consola o cora[E]ção que lhe clama,
+      [A]Breve Jesus volta[E]rá!
+      [A]Pra Suas bodas o [E]bom [A]Rei nos [D]chama:
+      [D]Breve Je[E]sus volta[A]rá.
 
       {soc: Coro}
-      Breve virá, breve virá,
-      Breve Jesus voltará.
+      [A]Breve virá, [D]breve vi[E]rá,
+      [A]Bre[D]ve Je[E]sus volta[A]rá.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

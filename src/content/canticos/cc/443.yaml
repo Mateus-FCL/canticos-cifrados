@@ -1,33 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 443
 titulo: Eis os Milhões
 versoes:
-  - chordpro: |-
-      Eis os milhões, que em terras tão medonhas,
-      Jazem perdidos, sem o salvador!
-      Quem lhes irá as novas proclamando,
-      Que Jesus Cristo salva o pecador?
+  - tom: A
+    chordpro: |-
+      [A]Eis os milhões, que, em [C#m]tre[F#m]vas tão me[Bm]donhas,
+      Jazem per[E7]didos, [A]sem o [D]Salva[A]dor! [E]
+      [A]Quem lhes irá as [C#m]novas [F#m]procla[Bm]mando,
+      [D]Que Deus, em [A/E]Cristo, salva o [E]peca[A]dor?
 
-      {c: Coro}
-      "Todo o poder o Pai me deu,
-      Na terra, bem assim no céu!
-      Ide, pois anunciar o evangelho,
-      E sempre Eu estou convosco!"
+      {soc: Coro}
+      “Todo [A/C#]o po[D]der o Pai me [A/C#]deu,
+      [B7/4]Na [B7]terra, [E4]bem assim no [E]céu!
+      [E/D]Ide, pois, a[A/C#]nunciar o e[A]vange - [Bm/A]lho, [A]
+      [A/G]E [D/F#]sempre Eu es[Dm/F]tou con[E4]vos - [E]co!” [A]
+      {eoc}
 
-      Portas abertas, eis por todo o mundo!
-      Servos, erguei-vos, eia avante andai!
-      Crentes em Cristo, uni as vossas forças,
-      Da escravidão os povos libertai!
+      [A]Portas abertas, [C#m]eis, [F#m]por todo o [Bm]mundo!
+      Servos, er[E7]guei-vos, [A]eia a[D]vante an[A]dai! [E]
+      [A]Crentes em Cristo, u[C#m]ni as [F#m]vossas [Bm]forças,
+      [D]Da escravi[A/E]dão os povos [E]liber[A]tai!
 
-      "Oh! Vinde a mim", a voz divina clama,
-      "Vinde!", clamai em nome de Jesus!
-      Que pra salvar-nos do castigo eterno,
-      Seu sangue derramou por nós na cruz.
+      [A]“Oh! vinde a Mim!” a [C#m]voz di[F#m]vina [Bm]clama,
+      “Vinde!” cla[E7]mai em [A]nome [D]de Je[A]sus!
+      [A]Que pra salvar-nos [C#m]do cas[F#m]tigo e[Bm]terno,
+      [D]Seu sangue der[A/E]ramou por [E]nós na [A]cruz.
 
-      Ó Deus, apressa o dia tão glorioso,
-      Em que os remidos todos se unirão
-      Num coro excelso, santo jubiloso;
-      Pra todo o sempre glória a Ti darão!
+      [A]Ó Deus, apressa o [C#m]dia [F#m]tão glori[Bm]oso,
+      Em que os re[E7]midos [A]todos [D]se uni[A]rão [E]
+      [A]Num coro excelso, [C#m]santo, [F#m]jubi - [Bm]loso,
+      [D]Pra todo o [A/E]sempre glória a [E]ti da[A]rão!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

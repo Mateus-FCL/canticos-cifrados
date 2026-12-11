@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 20
 titulo: Amor Perene
@@ -6,29 +6,31 @@ pessoas:
   - Guilherme Luiz S.Ferreira (1850-1934)
   - Melodia Francesa
 versoes:
-  - chordpro: |-
-      Amavas me Senhor, não tendo a Luz ainda
-      Surgido lá nos céus ao mando criador;
-      Nem mesmo o sol na aurora esplendorosa e linda,
-      À terra dava força fecundande infinda
-      Meu Deus, que amor, Meu Deus que antigo amor.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Amavas-[Eb/G]me, Se[Bb]nhor, [G7]não [Cm]tenho a [F7]Luz [Bb]ainda
+      Sur[Bb]gi - [Bb/Ab]do [Eb/G]lá nos [Bb]céus, ao [C7]mando cria[F]dor;
+      Nem [Eb/F]mesmo o [F]sol, na au[Eb/F]rora es[F]plendo[Cm]rosa e [F4]lin[F]da,
+      [Eb/F]À [F]terra [Eb/F]dava [F]força fe[Cm]cundan[F4]te, in[F]fin - da,
+      Meu [Bb]Deus que a[Eb]mor! [Cm7]Meu [Bb/D]Deus, que [Eb]an[Bb/F]tigo [F]a[Bb]mor!
 
-      Amavas me Senhor, no tempo em que imolado
-      Foi numa cruz sangrenta o meigo Salvador;
-      Levando sôbre Si sim todo o meu pecado,
-      O Santo de Israel, o Teu Cordeiro amado
-      Meu Deus, que amor, Meu Deus que imenso amor.
+      [Bb]Amavas-[Eb/G]me, Se[Bb]nhor, [G7]no [Cm]tempo em [F7]que imo[Bb]lado
+      Foi [Bb]nu - [Bb/Ab]ma [Eb/G]cruz san[Bb]grenta o [C7]meigo Salva[F]dor
+      Le[Eb/F]vando [F]sobre [Eb/F]si, sim, [F]todo o [Cm]meu pe[F4]ca[F]do,
+      O [Eb/F]Santo de [F]Is[Eb/F]ra[F]el, o [Cm]teu Cor[F4]deiro a[F]mado.
+      Meu [Bb]Deus, que a[Eb]mor! [Cm7]Meu [Bb/D]Deus, que [Eb]i[Bb/F]menso [F]a[Bb]mor!
 
-      Amavas me Senhor, no fundo de meu peito
-      Brilhou a doce Luz do meu Consolador;
-      E com promessas mill do Teu amor perfeito,
-      Nasceu em mim a fé, em que hoje me deleito
-      Meu Deus, que amor, Meu Deus é todo amor.
+      [Bb]Amavas-[Eb/G]me, Se[Bb]nhor! [G7]No [Cm]fundo [F7]de meu [Bb]peito
+      Bri[Bb]lhou [Bb/Ab]a [Eb/G]doce [Bb]luz, do [C7]meu Consola[F]dor,
+      E [Eb/F]com pro[F]messas [Eb/F]mil do [F]teu a[Cm]mor per[F4]fei[F]to,
+      Nas[Eb/F]ceu em [F]mim a [Eb/F]fé em que [F]hoje [Cm]me de[F4]lei[F]to.
+      Meu [Bb]Deus, que a[Eb]mor! [Cm7]Meu [Bb/D]Deus, [Eb]és [Bb/F]todo [F]a[Bb]mor!
 
-      A mim sempre hás de amar, Pois que jamais o inferno
-      E o mundo poderão a Teu querer se opor;
-      Ao Teu decreto ó Rei, ao Teu decreto eterno
-      Ao Teu amor ó Pai, ao Teu amor supremo
-      Meu Deus, que amor, És sempre sempre amor
+      [Bb]A mim sempre [Eb/G]hás de a[Bb]mar! [G7]Pois [Cm]que ja[F7]mais o in[Bb]ferno
+      E o [Bb]mun - [Bb/Ab]do [Eb/G]pode[Bb]rão a [C7]teu querer se o[F]por;
+      Ao [Eb/F]teu de[F]creto, ó [Eb/F]Rei, ao [F]teu de[Cm]creto e[F4]ter[F]no,
+      Ao [Eb/F]teu a[F]mor, ó [Eb/F]Pai, ao [F]teu a[Cm]mor su[F4]per[F]no!
+      Meu [Bb]Deus, que a[Eb]mor! [Cm7]És [Bb/D]sem[Eb]pre, [Bb/F]sempre [F]a[Bb]mor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

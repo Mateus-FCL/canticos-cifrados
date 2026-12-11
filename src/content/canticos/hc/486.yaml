@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 486
 titulo: Vasos Transbordantes
 versoes:
-  - chordpro: |-
-      Qual vazio vaso 'stá teu coração,
-      Para receber de Deus a salvação?
-      Só Jesus teu vaso poderá encher,
-      De bençãos que dão poder.
+  - tom: G
+    chordpro: |-
+      [G]Qual vazio vaso 'stá teu cora[D]ção,
+      [D]Para receber de Deus a salva[G]ção?
+      [G]Só Jesus teu vaso [B]poderá en[Em]cher,
+      [Am]De bençãos que dão po[D]der.
 
       {soc: Coro}
-      Deixa encher teu vaso até transbordar;
-      Que Jesus tua vida possa governar,
-      Põe teu sacrifício hoje sobre o altar;
-      E verás as bênçãos descer sem cessar.
+      [G]Deixa encher teu [C]vaso [D]até transbor[G]dar;
+      [G]Que Jesus tua [D]vida possa gover[G]nar,
+      [G]Põe teu sacri[C]fício [D]hoje sobre o al[Em]tar;
+      [C]E verás as [D]bênçãos descer sem ces[G]sar.
       {eoc}
 
-      A vida abundante tu receberás,
-      E constantemente em Deus te alegrarás,
-      Qual ribeiro d’água, o Senhor quer ver
-      O deserto florescer
+      [G]A vida abundante tu recebe[D]rás,
+      [D]E constantemente em Deus te alegra[G]rás,
+      [G]Qual ribeiro d’água, [B]o Senhor quer [Em]ver
+      [Am]O deserto flores[D]cer
 
       {soc: Coro}
-      Deixa encher teu vaso até transbordar;
-      Que Jesus tua vida possa governar,
-      Põe teu sacrifício hoje sobre o altar;
-      E verás as bênçãos descer sem cessar.
+      [G]Deixa encher teu [C]vaso [D]até transbor[G]dar;
+      [G]Que Jesus tua [D]vida possa gover[G]nar,
+      [G]Põe teu sacri[C]fício [D]hoje sobre o al[Em]tar;
+      [C]E verás as [D]bênçãos descer sem ces[G]sar.
       {eoc}
 
-      O Senhor precisa vasos para encher.
-      Mas vazios vasos que irão conter
-      Toda a Sua graça, brasas do altar,
-      Para o fogo espalhar.
+      [G]O Senhor precisa vasos para en[D]cher.
+      [D]Mas vazios vasos que irão con[G]ter
+      [G]Toda a Sua graça, [B]brasas do al[Em]tar,
+      [Am]Para o fogo espa[D]lhar.
 
       {soc: Coro}
-      Deixa encher teu vaso até transbordar;
-      Que Jesus tua vida possa governar,
-      Põe teu sacrifício hoje sobre o altar;
-      E verás as bênçãos descer sem cessar.
+      [G]Deixa encher teu [C]vaso [D]até transbor[G]dar;
+      [G]Que Jesus tua [D]vida possa gover[G]nar,
+      [G]Põe teu sacri[C]fício [D]hoje sobre o al[Em]tar;
+      [C]E verás as [D]bênçãos descer sem ces[G]sar.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

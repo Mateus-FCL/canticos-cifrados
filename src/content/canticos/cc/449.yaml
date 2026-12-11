@@ -1,43 +1,35 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 449
 titulo: Ousados Proclamai
 versoes:
-  - chordpro: |-
-      Ousados, com firmeza,
-      Ó crentes, proclamai
-      As novas salvadoras
-      Do amor do eterno Pai,
-      Que, pra salvar rebeldes,
-      Seu Filho ofereceu,
-      O qual sofreu a morte
-      Pra resgatar o réu.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Ousados, [Eb/F]com fir[Bb]meza, ó [F4]crentes, [F]procla[Bb]mai
+      As [F]novas salva[Bb]doras do a[Eb]mor do e[Eb/F]terno [Bb]Pai,
+      Que [Bb]pra sal[F/A]var re[Gm]bel - [Gm/F]des, seu [Eb]Filho o[G7/D]fere[Cm]ceu,
+      O [Eb]qual so[C#°]freu a [Bb/D]mor - [Gm]te pra [F4]resga[F]tar o [Bb]réu.
 
-      Ó crentes, proclamai a salvação!
-      O mundo libertai da escravidão!
-      Crentes, proclamai de Jesus a cruz;
-      A graça, amor e seu perdão,
-      Ó crentes, sem cessar apregoai!
-      O seu amor sem par anunciai;
-      Com zelo e com ardor, até raiar o alvor,
-      Por Cristo e o reino seu lutai!
+      {soc: Coro}
+      Ó [Bb]crentes, procla[Eb7M]mai a [Eb/F]salva[Bb]ção!
+      O [Bb]mundo liber[Eb7M]tai da es[Cm7]cravi[F]dão!
+      [Cm7]Crentes, procla[F7]mai de [Bb]Jesus a [Gm]cruz;
+      A [C7]graça, a[Cm7]mor [Dm7]e [Eb7M]seu per[Eb/F]dão,
+      Ó [Bb]crentes, sem ces[Eb7M]sar a[Eb/F]prego[Bb]ai!
+      O [Bb]seu amor sem [Bb/Ab]par a[Eb/G]nunciai,
+      Com [Eb]zelo e com ar[Eb7/9]dor, [Bb/F]até raiar o alvor;
+      Por [Cm/Eb]Cristo e o [Cm7]reino [F]seu lu[Bb]tai!
+      {eoc}
 
-      Oh, nada de desculpas,
-      Obreiros de Jesus!
-      Eis, o inimigo afoito
-      Quer derrubar a cruz;
-      Jesus, porém, garante
-      Vencê-lo e ao seu poder,
-      Se firmes persistirmos
-      Na senda do dever.
+      Oh! [Bb]nada de [Eb/F]descul[Bb]pas, o[F4]breiros [F]de Je[Bb]sus,
+      Eis o i[F]nimigo a[Bb]foito quer [Eb]derru[Eb/F]bar a [Bb]cruz,
+      Je[Bb]sus, po[F/A]rém, ga[Gm]ran - [Gm/F]e ven[Eb]cê-lo e ao [G7/D]seu po[Cm]der,
+      Se [Eb]firmes [C#°]persis[Bb/D]tir - [Gm]mos na [F4]senda [F]do de[Bb]ver.
 
-      À luta, pois, ó crentes,
-      Por Cristo Redentor,
-      Seu estandarte erguendo,
-      Do eterno, imenso amor;
-      As trevas combatendo,
-      O vício, a corrupção,
-      Pregando as boas-novas
-      De luz e salvação.
+      À [Bb]luta, pois, [Eb/F]ó cren[Bb]tes, por [F4]Cristo o [F]Reden[Bb]tor,
+      Seu es[F]tandarte er[Bb]guendo, do e[Eb]terno, i[Eb/F]menso a[Bb]mor;
+      As [Bb]trevas [F/A]comba[Gm]ten - [Gm/F]do, o [Eb]vício, a [G7/D]corrup[Cm]ção,
+      Pre[Eb]gando as [C#°]Boas [Bb/D]No - [Gm]vas de [F4]luz e [F]salva[Bb]ção.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

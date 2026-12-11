@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 187
 titulo: Mais Perto Meu Deus de Ti!
 versoes:
-  - chordpro: |-
-      Mais perto quero estar
-      Meu Deus, de Ti!
-      Inda que seja a dor
-      Que me una a Ti,
-      Sempre hei de suplicar
-      Mais perto quero estar
-      Mais perto quero estar
-      Meu Deus, de Ti!
+  - tom: F
+    chordpro: |-
+      [F]Mais perto [Bb]quero estar
+      [F]Meu Deus, de [C]Ti!
+      [F]Inda [Bb]que seja a dor
+      [C]Que me una a [F]Ti,
+      [F]Sempre hei de suplicar
+      [F]Mais perto quero es[C]tar
+      [F]Mais perto [Bb]quero estar
+      [C]Meu Deus, de [F]Ti!
 
-      Andando triste, aqui
-      Na solidão,
-      Paz e descanso a mim
-      Teus braços dão;
-      Nas trevas vou sonhar,
-      Mais perto quero estar,
-      Mais perto quero estar,
-      Meu Deus, de Ti!
+      [F]Andando [Bb]triste, aqui
+      [F]Na soli[C]dão,
+      [F]Paz e des[Bb]canso a mim
+      [C]Teus braços [F]dão;
+      [F]Nas trevas vou sonhar,
+      [F]Mais perto quero es[C]tar,
+      [F]Mais perto [Bb]quero estar,
+      [C]Meu Deus, de [F]Ti!
 
-      Minh'alma cantará
-      A Ti, Senhor!
-      E em Betel alçará
-      Padrão de amor,
-      Eu sempre hei de rogar
-      Mais perto quero estar,
-      Mais perto quero estar,
-      Meu Deus, de Ti!
+      Mi[F]nh'alma [Bb]cantará
+      [F]A Ti, Se[C]nhor!
+      [F]E em Betel [Bb]alçará
+      [C]Padrão de a[F]mor,
+      [F]Eu sempre hei de rogar
+      [F]Mais perto quero es[C]tar,
+      [F]Mais perto [Bb]quero estar,
+      [C]Meu Deus, de [F]Ti!
 
-      E, quando Cristo, enfim,
-      Me vier chamar,
-      Nos céus com serafins,
-      Irei morar.
-      Então me alegrarei
-      Perto de Ti, meu Rei.
-      Perto de TI, meu Rei,
-      Meus Deus, de Ti!
+      [F]E, quando [Bb]Cristo, enfim,
+      [F]Me vier cha[C]mar,
+      [F]Nos céus com [Bb]serafins,
+      [C]Irei mo[F]rar.
+      [F]Então me alegrarei
+      [F]Perto de Ti, meu [C]Rei.
+      [F]Perto de TI, [Bb]meu Rei,
+      [C]Meus Deus, de [F]Ti!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

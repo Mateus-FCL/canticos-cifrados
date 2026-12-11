@@ -1,28 +1,25 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 234
 titulo: Cristo Salva
 versoes:
-  - chordpro: |-
-      Cristo salva o pecador,
-      Lava o negro coração;
-      Ao contrito, com amor,
-      Oferece salvação.
+  - tom: D
+    chordpro: |-
+      [D]Cristo salva o pe[A7]ca[D]dor, Lava o [A7]negro cora[D]ção;
+      Ao [D]con[A7]trito, [D]com amor, Ofe[A7]rece salva[D]ção.
 
-      {c: Coro}
-      Confiai em seu poder;
-      Confiai em seu amor;
-      Crede, pois, que Cristo quer
-      Libertar o pecador.
+      {soc: Coro}
+      [D/F#]Confi[G]ai em seu po[D]der;
+      Confi[A7]ai [A/C#] em seu a[D]mor;
+      [D/F#]Crede [G]pois, que Cristo [D]quer,
+      [D/F#]Liber[G]tar o [D/A]pe - [A]ca - [D]dor.
+      {eoc}
 
-      Cristo salva o pecador
-      E concede-lhe perdão.
-      Aceitai o bom Senhor,
-      Aceitai de coração.
+      [D]Cristo salva o pe[A7]ca[D]dor, E con[A7]cede-lhe per[D]dão.
+      Acei[D]tai [A7]o bom Se[D]nhor; Acei[A7]tai de cora[D]ção.
 
-      Vinde todos, e achareis
-      Paz e luz no Redentor;
-      Vinde, e então recebereis
-      Vida eterna do Senhor.
+      [D]Vinde todos, e a[A7]cha[D]reis, Paz e [A7]luz no Reden[D]tor;
+      Vinde, e en[D]tão re[A7]cebe[D]reis, Vida e[A7]terna do Se[D]nhor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

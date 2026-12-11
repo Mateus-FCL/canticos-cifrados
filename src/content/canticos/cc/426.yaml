@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 426
 titulo: Gratidão na Luta
@@ -6,26 +6,26 @@ pessoas:
   - Ira David Sankey (1840-1908)
   - Lyman G. Cutler
 versoes:
-  - chordpro: |-
-      Com gratidão e com fervor
-      cantemos, já, ao bom Senhor,
-      pois seu poder nos libertou
-      e seu amor nos revelou.
+  - tom: D
+    chordpro: |-
+      [D]Com gratidão e [A7]com fer[D]vor,
+      Can[Bm]temos, [Em]já, ao [A7]bom Se[D]nhor,
+      Pois [A7]seu po[D]der nos [A7]liber[D]tou, E seu a[A7]mor nos reve[D]lou.
 
-      {c: Coro}
-      Aceita-nos, Senhor, querido Salvador!
-      Aqui presente sê, dirige a tua grei.
-      E faze prosperar o nosso trabalhar
-      fazer o mundo todo teu nome conhecer!
+      {soc: Coro}
+      A[D]cei[A7]ta-nos, Se[D]nhor, que[Bm]rido Salva[Em]dor!
+      Aqui pre[A7]sente sê, dirige a tua [D]grei.
+      E [A7]faze prospe[D]rar o [D/F#]nosso traba[G]lhar
+      Fa[D]zer o [A7]mundo [D]todo [G]teu [A7/4]nome [A7]conhe[D]cer!
+      {eoc}
 
-      Vem conservar-nos em união;
-      e encher-nos vem o coração
-      do teu amor tão singular,
-      e em tua luz nos faze andar.
+      [D]Vem conservar-nos [A7]em u[D]nião;
+      E en[Bm]cher-nos [Em]vem o [A7]cora[D]ção
+      Do [A7]teu a[D]mor tão [A7]singu[D]lar, E em tua [A7]luz nos faze an[D]dar.
 
-      Pra bem lutar vem conceder
-      o teu favor, o teu poder;
-      ajuda-nos a prosseguir
-      no bom querer de Te servir.
+      [D]Pra bem lutar vem [A7]conce[D]der,
+      O [Bm]teu fa[Em]vor, o [A7]teu po[D]der;
+      A[A7]juda-[D]nos a [A7]prosse[D]guir, No bom que[A7]rer de Te ser[D]vir.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

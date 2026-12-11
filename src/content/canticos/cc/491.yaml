@@ -1,61 +1,54 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 491
 titulo: Como Há de Ser
 versoes:
-  - chordpro: |-
-      Como há de ser, conclusa a longa lida,
-      Finda a peleja da paixão mortal,
-      Quando, avistando além da escura vida
-      A porta do prazer celestial,
-      Dos pés varrida a última poeira,
-      Do rosto enxuto seu final suor,
-      Deixarmos esta cena passageira,
-      Entrando ao santo lar de eterno amor?
+  - tom: D
+    chordpro: |-
+      [D]Como há de ser, con[G]clusa a longa [D4]li - [D]da,[Bm]
+      [G]Finda a pe[G/A]leja [D]da paixão mor[G/A]tal,
+      [D]Quando, a[G]vistando a[D4]lém da escura [D]vi - [Bm]da
+      [G]A porta [G/A]do pra[D]zer celestial,
+      [A]Dos [Em]pés varria a [A7]última po[D4]ei - [D]ra,
+      [D/F#]Do rosto en[G]xuto [A4]seu final su[A]or,
+      [D]Deixarmos [G]esta [D4]cena passa[D]gei - [Bm]ra,
+      [G]Entrando ao [D/A]santo lar de e[A]terno a-[D]mor?
 
-      Como há de ser, nos céus por Deus banhados
-      Dos raios da divina e excelsa luz,
-      Oh, que alegria! Isentos de pecados,
-      Estarmos nós diante de Jesus!
-      E pela vez primeira em harmonia
-      Com os santos cidadãos dos altos céus,
-      Unindo-nos, sem medo, à companhia
-      Que cerca o trono do supremo Deus?
+      [D]Como há de [G]ser, nos céus por Deus [D4]banha-[D]dos[Bm]
+      [G]Dos raios [G/A]dá di[D]vina e excelsa [G/A]luz,
+      [D]Oh! que ale[G]gria! isentos de [D4]peca - [D]dos,[Bm]
+      [G]Estarmos [G/A]nós di[D]ante de Jesus!
+      [A]E [Em]pela vez pri[A7]meira em har[D4]moni - [D]a
+      [D/F#]Com os santos [G]cidadãos dos [A4]altos [A]céus,
+      [D]Unindo-[G]nos, sem medo, à compa[D4]nhi - [D]a[Bm]
+      [G]Que cerca o [D/A]trono do su[A]pre - mo [D]Deus?
 
-      Como há de ser, com sentimento ouvindo
-      O coro dos remidos do Senhor,
-      As áureas harpas, sempre retinindo
-      Louvores ao Cordeiro, ao Salvador;
-      E quando, dentro de átrios espaçosos,
-      Entoarmos gratos salmos, sem cessar,
-      E, como incenso, os hinos fervorosos
-      Subirem junto ao celeste altar?
+      [D]Como há de [G]ser, com sentimento ou[D4]vin-[D]do[Bm]
+      [G]O coro [G/A]dos re[D]midos do Se[G/A]nhor,
+      [D]As áureas [G]harpas, sempre re[D4]tinin-[D]do[Bm]
+      [G]Louvores [G/A]ao Cor[D]deiro, ao Salvador;
+      [A]E [Em]quando, dentro de [A7]átrios es[D4]paço-[D]sos,
+      [D/F#]Ento[G]armos gratos [A4]salmos, sem ces[A]sar,
+      [D]E, como in[G]censo, os [D4]hinos fer[D]voro-[Bm]sos
+      [G]Subirem [D/A]junto do ce[A]leste al-[D]tar?
 
-      Como há de ser, quando o Juiz chamar-nos:
-      "Benditos, vinde, para os céus entrai!"
-      E o Salvador dignar-se revelar-nos
-      A glória em que ele habita com o Pai?
-      Ali, não tem, jamais, a morte entrada,
-      Nem dor nem pranto estorvam o prazer.
-      A vista não se ofusca, e em volta nada
-      Pode a ditosa festa entristecer?
+      [D]Como há de [G]ser, quando o Juiz cha[D4]mar-[D]nos:[Bm]
+      [G]“Benditos, [G/A]vinde, [D]para os céus en[G/A]trai!”
+      [D]E o Salva[G]dor dignar-se reve[D4]lar-[D]nos[Bm]
+      [G]A glória em [G/A]que Ele [D]habita com o Pai?
+      [A]A[Em]li, não tem, ja[A7]mais, a [D4]morte en[D]tra-da,
+      [D/F#]Nem dor nem [G]pranto es[A4]torvam o pra[A]zer.
+      [D]A vista [G]não se ofusca, e em volta [D4]na-[D]da[Bm]
+      [G]Pode a di[D/A]tosa festa en[A]tris-te-[D]cer?
 
-      Como há de ser, quando a pasmosa história
-      Da triste e indigna vida que findou,
-      Com lucidez se espelhe na memória
-      Todo pecado ou mal que então passou,
-      O nosso apreço de Jesus aumente,
-      E da clemência deste Benfeitor;
-      E de contínuo a gratidão se alente
-      Por seu insigne e milagroso amor?
-
-      Como há de ser? Oh, nunca foi pensado,
-      Por mente ou coração humano aqui,
-      O bem-estar por Deus determinado
-      Para os que entrarem com triunfo ali!
-      Avante, irmãos! Avante no caminho
-      Que nos conduz ao gozo tão real!
-      Se aqui nós temos um quinhão mesquinho.
-      Marchamos para a glória divinal.
+      [D]Como há de [G]ser, quando a pasmosa his[D4]tó-[D]ria[Bm]
+      [G]Da triste e in[G/A]digna [D]vida que fin[G/A]dou,
+      [D]Com luci[G]dez se espelhe na me[D4]mó-[D]ria[Bm]
+      [G]Todo pe[G/A]cado ou [D]mal que então passou,
+      [A]O [Em]nosso apreço de Je[A7]sus au[D4]men-[D]te,
+      [D/F#]E da cle[G]mência [A4]deste Benfei[A]tor;
+      [D]E de con[G]tínuo a grati[D4]dão se a[D]len-[Bm]te
+      [G]Por seu in[D/A]signe e mila[A]groso a-[D]mor?
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

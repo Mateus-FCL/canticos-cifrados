@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 552
 titulo: Quando para o Céu Nós Formos
 versoes:
-  - chordpro: |-
-      Canta o grande amor de Cristo,
-      Sua graça e compaixão:
-      Num lugar tranqüilo e belo
-      Faz-nos eternal mansão.
+  - tom: C
+    chordpro: |-
+      [C]Canta o grande amor de Cristo,
+      [G]Sua graça e compai[C]xão:
+      [C]Num lugar tran[F]qüilo e belo
+      [G]Faz-nos eternal man[C]são.
 
       {soc: Coro}
       Quando ao Céu nós chegarmos,
-      Oh! que dia de júbilo há de ser!
-      A Jesus daremos
-      Hosanas, cheios de prazer.
+      Oh! que [C]dia de [D]júbilo há de [G]ser!
+      A Je[C]sus da[F]remos
+      Ho[G]sanas, cheios de pra[C]zer.
       {eoc}
 
-      Somos hoje peregrinos:
-      Nuvens toldam nosso céu,
-      Mas um dia - estrada finda -
-      Não mais sombras, não mais véu.
+      [C]Somos hoje peregrinos:
+      [G]Nuvens toldam nosso [C]céu,
+      [C]Mas um dia - es[F]trada finda -
+      [G]Não mais sombras, não mais [C]véu.
 
       {soc: Coro}
       Quando ao Céu nós chegarmos,
-      Oh! que dia de júbilo há de ser!
-      A Jesus daremos
-      Hosanas, cheios de prazer.
+      Oh! que [C]dia de [D]júbilo há de [G]ser!
+      A Je[C]sus da[F]remos
+      Ho[G]sanas, cheios de pra[C]zer.
       {eoc}
 
-      Vamos ser leais, portanto,
-      Seja em crer, seja em servir!
-      Um relance lá da Glória
-      Atração dá ao porvir.
+      [C]Vamos ser leais, portanto,
+      [G]Seja em crer, seja em ser[C]vir!
+      [C]Um relance [F]lá da Glória
+      [G]Atração dá ao por[C]vir.
 
       {soc: Coro}
       Quando ao Céu nós chegarmos,
-      Oh! que dia de júbilo há de ser!
-      A Jesus daremos
-      Hosanas, cheios de prazer.
+      Oh! que [C]dia de [D]júbilo há de [G]ser!
+      A Je[C]sus da[F]remos
+      Ho[G]sanas, cheios de pra[C]zer.
       {eoc}
 
-      Eia, ao galardão depressa:
-      Vamos logo ao Céu chegar:
-      Abrem-se os portais gloriosos:
-      Eis Jesus a nos saudar.
+      [C]Eia, ao galardão depressa:
+      [G]Vamos logo ao Céu che[C]gar:
+      [C]Abrem-se os por[F]tais gloriosos:
+      [G]Eis Jesus a nos sau[C]dar.
 
       {soc: Coro}
       Quando ao Céu nós chegarmos,
-      Oh! que dia de júbilo há de ser!
-      A Jesus daremos
-      Hosanas, cheios de prazer.
+      Oh! que [C]dia de [D]júbilo há de [G]ser!
+      A Je[C]sus da[F]remos
+      Ho[G]sanas, cheios de pra[C]zer.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,32 +1,35 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 335
 titulo: O Gozo da Vida
 versoes:
-  - chordpro: |-
-      Cristo amado, sei que na força do mal
-      Tu, meu Mestre, sempre serás protetor.
-      Tu me guardas, dando-me paz divinal;
-      Eu contigo sempre serei vencedor!
+  - tom: C
+    chordpro: |-
+      [C]Cristo a[F/C]ma - [C]do, [Em]sei que na [Am]força do [G4]mal [G]
+      [G7]Tu, meu [G/B]Mestre, sempre serás prote[F/C]tor. [C]
+      [C]Tu me [F/C]guar-[C]das, dando-me [C/E]paz divi[E7]nal; [F]
+      Eu [F#°]con - [C/G]tigo [F]sempre se[G]rei vence[C]dor!
 
-      Cristo, Mestre,
-      Sei que contigo sou vencedor;
-      Dá-me graça,
-      Dá-me do teu poder, Redentor.
+      {soc: Coro}
+      [C]Cristo, [Dm/C]Mestre, [G7]sei que contigo [C]sou [F/C]vence[C]dor;
+      [C]Dá-me [Dm]gra - [A7]ça, [Dm] [F]
+      [C/G]Dá-me do teu [G]po-[C]der, [G7]Reden[C]tor.
+      {eoc}
 
-      Que alegria tenho no meu Salvador;
-      Tenho graça, vida de amor paternal!
-      Tudo posso, tudo, por ti, meu Senhor;
-      Deste mundo sou vencedor afinal!
+      Que a[C]legri - [F/C]a [C]tenho no [Em]meu Salva[Am]dor; [G4] [G]
+      [G7]Tenho [G/B]graça, vida de amor pater[F/C]nal! [C]
+      [C]Tudo [F/C]pos - [C]so, tudo, por [C/E]ti, meu Se[E7]nhor; [F]
+      Des[F#°]te [C/G]mundo, [F]sou vence[G]dor afi[C]nal!
 
-      Não duvido, Cristo, meu Mestre, de ti;
-      Creio em tua rica promessa, Jesus;
-      Não me deixes, nem me rejeites aqui,
-      Quero sempre ver tua face de luz!
+      [C]Não du[F/C]vi - [C]do, [Em]Cristo, meu [Am]Mestre, de [G4]ti; [G]
+      [G7]Creio em [G/B]tua rica promessa, Je[F/C]sus; [C]
+      [C]Não me [F/C]dei - [C]xes, nem me re[C/E]jeites a[E7]qui, [F]
+      Que[F#°]ro [C/G]sempre [F]ver tua [G]face de [C]luz!
 
-      Oh, que bênção ter a certeza do bem,
-      Ter na vida paz e perdão do Senhor!
-      Mui alegre, busco essa pátria de além,
-      Onde reina Cristo Jesus, Rei de amor!
+      [C]Oh! que [F/C]bên - [C]ção [Em]ter a cer[Am]teza do [G4]bem, [G]
+      [G7]Ter na [G/B]vida paz e perdão do Se[F/C]nhor! [C]
+      [C]Mui a[F/C]le - [C]gre, busco essa [C/E]pátria de a[E7]lém, [F]
+      On[F#°]de [C/G]reina [F]Cristo Je[G]sus, Rei de a[C]mor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 202
 titulo: Lugar de Delícias
 versoes:
-  - chordpro: |-
-      Junto ao trono de Deus preparado
-      Há, cristão, um lugar para ti;
-      Há perfumes, há gozo exaltado.
-      Há delicias profusas ali;
-      Sim, ali; sim, ali,
-      De Seus anjos fiéis rodeado,
-      Numa esfera de glória e de luz,
-      Junto a Deus nos espera Jesus.
+  - tom: C
+    chordpro: |-
+      Junto [C]ao trono de [F]Deus prepa[C]rado
+      Há, cris[G]tão, um lugar para [C]ti;
+      Há per[C]fumes, há [F]gozo exal[C]tado.
+      Há de[D]licias profusas a[G]li;
+      Sim, a[G]li; sim, a[C]li,
+      De Seus [F]anjos [D]fiéis ro[G]deado,
+      Numa es[C]fera de glória e de [F]luz,
+      Junto a [G]Deus nos espera Je[C]sus.
 
-      Os encantos da terra não podem
-      Dar idéia do gozo dali;
-      Se na terra os prazeres acodem,
-      São prazeres que acabam-se aqui;
-      Mas ali, mal ali
-      As venturas eternas concorrem
-      Co'a existência perpétua da luz,
-      A tornar-nos felizes com Jesus.
+      Os en[C]cantos da [F]terra não [C]podem
+      Dar i[G]déia do gozo da[C]li;
+      Se na [C]terra os pra[F]zeres a[C]codem,
+      São pra[D]zeres que acabam-se a[G]qui;
+      Mas a[G]li, mal a[C]li
+      As ven[F]turas e[D]ternas con[G]correm
+      Co'a exis[C]tência perpétua da [F]luz,
+      A tor[G]nar-nos felizes com Je[C]sus.
 
-      Conservemos em nossa lembrança,
-      As riquezas do lindo país,
-      E guardemos conosco a esperança,
-      De uma vida melhor, mais feliz;
-      Pois dali, pois dali
-      Uma voz verdadeira não cansa
-      De oferecer-nos do reino da luz,
-      O amor protetor de Jesus.
+      Conser[C]vemos em [F]nossa lem[C]brança,
+      As ri[G]quezas do lindo [C]país,
+      E guar[C]demos co[F]nosco a espe[C]rança,
+      De uma [D]vida melhor, mais fe[G]liz;
+      Pois da[G]li, pois da[C]li
+      Uma [F]voz verda[D]deira não [G]cansa
+      De ofere[C]cer-nos do reino da [F]luz,
+      O a[G]mor protetor de Je[C]sus.
 
-      Se quisermos gozar da ventura
-      Que no belo país haverá,
-      É somente pedir da alma pura,
-      Que de graça Jesus nos dará.
-      Pois dali, pois dali
-      Todo cheio de amor, da ternura,
-      Desse amor que mostrou-nos na cruz,
-      Nos escuta, nos ouve Jesus.
+      Se qui[C]sermos go[F]zar da ven[C]tura
+      Que no [G]belo país have[C]rá,
+      É so[C]mente pe[F]dir da alma [C]pura,
+      Que de [D]graça Jesus nos da[G]rá.
+      Pois da[G]li, pois da[C]li
+      Todo [F]cheio de a[D]mor, da ter[G]nura,
+      Desse a[C]mor que mostrou-nos na [F]cruz,
+      Nos es[G]cuta, nos ouve Je[C]sus.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

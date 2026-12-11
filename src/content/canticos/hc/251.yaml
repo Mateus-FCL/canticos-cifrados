@@ -1,22 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 251
 titulo: Ao Culto Não Faltar
 versoes:
-  - chordpro: |-
-      Ao outro culto; não faltar,
-      Ó vinde todos p'ra louvar
-      O nome santo do Senhor,
-      Que nos dá vida e fervor.
+  - tom: Eb
+    chordpro: |-
+      Ao outro [Eb]culto; não fal[Bb]tar,
+      Ó vinde [Bb]todos p'ra lou[Eb]var
+      O nome [Eb]santo do Se[Ab]nhor,
+      Que nos dá [Bb]vida e fer[Eb]vor.
 
-      Nós separamos em amor,
-      Levando a paz do Salvador,
-      Mas breve vinde, não falteis,
-      Os pecadores sim, trazei.
+      Nós sepa[Eb]ramos em a[Bb]mor,
+      Levando a [Bb]paz do Salva[Eb]dor,
+      Mas breve [Eb]vinde, não fal[Ab]teis,
+      Os peca[Bb]dores sim, tra[Eb]zei.
 
-      Se não pudermos reunir
-      Veremos santos no porvir,
-      No culto do Senhor Jesus
-      Que vai haver no Céu de luz.
+      Se não pu[Eb]dermos reu[Bb]nir
+      Veremos [Bb]santos no por[Eb]vir,
+      No culto [Eb]do Senhor Je[Ab]sus
+      Que vai ha[Bb]ver no Céu de [Eb]luz.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

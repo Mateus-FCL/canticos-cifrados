@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 42
 titulo: És Tu Jesus Meu Salvador
@@ -6,21 +6,32 @@ pessoas:
   - E.W.Bullinger
   - James McGranahan (1840-1907)
 versoes:
-  - chordpro: |-
-      Jesus agora sim eu sei, quão grande é Teu amor,
-      Pois salvação em Ti achei, aceita o meu louvor.
+  - tom: F
+    chordpro: |-
+      Je[F]sus, agora, [Am7]sim, eu [Dm7]sei,
+      [Gm7]Quão [C7/9-]grande é [F]teu a[Bb/C]mor;
+      Pois [F]salvação em [Am7]ti a[Dm7]chei,
+      A[C]ceita o [G7]meu lou[C4]vor. [C]
 
-      {c: Coro}
-      És Tu Jesus meu Salvador, por Ti eu tenho paz,
-      Jesus a Ti louvor darei, pois tudo Tu me dás.
+      {soc: Coro}
+      És [F]tu, Jesus, meu [Am7]Sal[Dm7]va[Bb7M]dor, Por [Bb/C]ti eu tenho [C]paz;
+      Je[F]sus, a ti [F/A]lou[Bb]vor da[B°]rei, [F/C]Pois [C7]tu - [F]do [C7]tu me [F]dás.
+      {eoc}
 
-      Jamais descanço conheci, inútil sempre sou,
-      Mas Cristo se lembrou de mim, de graça me salvou!
+      Ja[F]mais descanso [Am7]conhe - [Dm7]ci,
+      [Gm7]Inútil [C7/9-]sempre [F]sou; [Bb/C]
+      Mas [F]Cristo se lem[Am7]brou de [Dm7]mim,
+      De [C]graça [G7]me sal[C4]vou. [C]
 
-      Comigo crentes exaltai, o grande Salvador
-      Pois tudo Cristo me supriu, embora pecador.
+      Co[F]migo, crentes, [Am7]exal - [Dm7]tai
+      O [Gm7]grande [C7/9-]Salva[F]dor; [Bb/C]
+      Pois [F]tudo Cristo [Am7]me su[Dm7]priu,
+      Em[C]bora [G7]peca[C4]dor. [C]
 
-      Louvor, louvor a Ti darei, Ó Cristo meu Senhor,
-      Profeta, sacerdote e Rei; do mundo Salvador
+      Lou[F]vor, louvor a [Am7]ti da[Dm7]rei,
+      Ó [Gm7]Cristo, [C7/9-]meu Se[F]nhor; [Bb/C]
+      Pro[F]feta, Sacer[Am7]dote e [Dm7]Rei;
+      Do [C]mundo o [G7]Salva[C4]dor. [C]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

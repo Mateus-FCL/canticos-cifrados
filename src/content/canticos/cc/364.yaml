@@ -1,29 +1,33 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 364
 titulo: Filhos de Deus
 versoes:
-  - chordpro: |-
-      Do Deus santo somos filhos,
-      Co-herdeiros de Jesus!
-      Em seu Filho o Pai nos olha
-      E nos leva à sua luz.
+  - tom: C
+    chordpro: |-
+      [C]Do Deus santo so - mos [G]fi[C]lhos,
+      [F]Co-[D7]erdeiros [G]de [D7]Je-[G]sus!
+      [C]Em seu Filho o Pa-[G]i nos [C]olha,
+      [Am]E [F]nos leva a [G4]su - [G]a [C]cruz.
 
-      Amados, filhos somos já de Deus,
-      E há de revelar-se o que nós seremos
-      Quando o dia de Cristo raiar.
-      Havemos de nos transformar
-      Na semelhança de nosso Mestre,
-      E vê-lo-emos como é.
+      {soc: Coro}
+      A[C]mados, filhos [G7]somos já de [C]Deus;
+      E há de re[F]velar-se o que nós [Dm/C]sere - [C]mos;
+      Quando o [G7]dia de Cristo rai[C]ar,
+      Ha[C]vemos de [Am]nos transfor[G7]mar,
+      Na seme[C]lhança [Am]de nosso [F6]Mestre,
+      E [C/G]vê-lo-e[G7]mos como [C]é.
+      {eoc}
 
-      Que esperança tão gloriosa,
-      A de vermos nosso Deus!
-      Oh, que graça incomparável
-      Habitar nos altos-céus!
+      [C]Que esperança tão [G]glori[C]osa,
+      [F]A de [D7]vermos [G]nos-[D7]so [G]Deus!
+      [C]Oh! que graça incom - pa[G]rá[C]vel:
+      [Am]Habi[F]tar nos [G4]al - [G]tos [C]céus!
 
-      Vem, Jesus, querido Mestre,
-      Vem os teus do mal tirar,
-      Completar a tua obra;
-      Vem, oh, vem-nos libertar!
+      [C]Vem Jesus, que[G]rido [C]Mestre,
+      [F]Vem os [D7]teus do [G]mal [D7]ti - [G]rar,
+      [C]Completar a tu - [G]a o[C]bra; [Am]Vem,
+      Oh! [F]vem-nos [G4]li - [G]ber - [C]tar!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

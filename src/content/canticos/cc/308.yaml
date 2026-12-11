@@ -1,30 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 308
 titulo: Para Onde For, Irei
 versoes:
-  - chordpro: |-
-      Se eu tiver Jesus ao lado,
-      E por ele auxiliado,
-      Se por ele for mandado,
-      A qualquer lugar, irei.
+  - tom: G
+    chordpro: |-
+      [G]Se eu tiver [C/G]Jesus ao [D7/4]la[D7]do,
+      [D/C]E por [D]Ele au[Am/G]xili - [G]ado,
+      [C/D]Se por [G]Ele [G/F]for [C/E]manda[Cm/Eb]do,
+      [G/D]A qual[D]quer lu[Am/G]gar, i[G]rei.
 
-      Seja meu caminho duro,
-      Espinhoso ou inseguro,
-      Em seus braços bem seguro,
-      Aonde me mandar, irei.
+      {soc: Coro}
+      Segui[G]rei [F] a [E7]meu bom [Am]Mestre,
+      Segui[F7/9]rei a [C/D]meu bom [Am/G]Mestre, [G]
+      [C/D]Segui[G]rei a [G/F]meu bom [C/E]Mestre; [Cm/Eb]
+      Onde [G/D]quer que [D]for, i[Am/G]rei. [G]
+      {eoc}
 
-      Males poderão cercar-me,
-      Ou perigos assustar-me,
-      Mas se Cristo segurar-me,
-      Aonde me mandar, irei.
+      [G]Seja meu ca[C/G]minho [D7/4]du[D7]ro,
+      [D/C]Espi[D]nhoso ou [Am/G]insegu[G]ro,
+      [C/D]Em seus [G]braços [G/F]bem se[C/E]guro,[Cm/Eb]
+      [G/D]Aonde [D]me man[Am/G]dar, i[G]rei.
 
-      Quando terminar a vida,
-      Finda minha triste lida,
-      Tenho a glória prometida,
-      Eu pra meu Senhor irei.
+      [G]Males pode[C/G]rão cer[D7/4]car-[D7]me,
+      [D/C]Ou pe[D]rigos as[Am/G]sustar-[G]me,
+      [C/D]Mas se [G]Cristo [G/F]segu[C/E]rar-me,[Cm/Eb]
+      [G/D]Aonde [D]me man[Am/G]dar, i[G]rei.
 
-      Seguirei a meu bom Mestre, ( 3 vezes )
-      Onde quer que for, irei.
+      [G]Quando termi[C/G]nar a [D7/4]vi[D7]da,
+      [D/C]Finda [D]minha [Am/G]triste [G]lida,
+      [C/D]Tenho a [G]glória [G/F]prome[C/E]tida,[Cm/Eb]
+      [G/D]Eu pra [D]meu Se[Am/G]nhor i[G]rei.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

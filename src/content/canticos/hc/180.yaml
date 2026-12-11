@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 180
 titulo: Em Cristo Fruímos a Paz
 versoes:
-  - chordpro: |-
-      Aonde fruirmos a paz, o amor?
-      Em Cristo, somente em Cristo;
-      Aonde nós temos poder e vigor?
-      Em Cristo, somente em Cristo.
+  - tom: G
+    chordpro: |-
+      [G]Aonde [Em]fruirmos a [C]paz, o a[G]mor?
+      Em [G]Cristo, somente em [D]Cristo;
+      [G]Aonde nós temos po[C]der e vi[G]gor?
+      Em [G]Cristo, [D]somente em Cris[G]to.
 
       {soc: Coro}
-      Em Cristo, em Cristo,
-      Eu sinto em mim um gozo, sem fim;
-      É Inexplicável mas é agradável
-      Estar no amor de Cristo.
+      Em [G]Cristo, em [D]Cristo,
+      Eu [G]sinto em [Em]mim um [C]gozo, sem [G]fim;
+      [G]É Inexplicável [C]mas é agradável
+      Es[D]tar no amor de Cris[G]to.
       {eoc}
 
-      Aonde águas vivas nós vamos buscar?
-      Em Cristo, somente em Cristo:
-      É inexplicável mas é agradável
-      Estar no amor de Cristo.
+      [G]Aonde águas [Em]vivas nós [C]vamos bus[G]car?
+      Em [G]Cristo, somente em [D]Cristo:
+      É inexplicável mas [G]é agradável
+      Estar no amor de Cris[G]to.
 
       {soc: Coro}
-      Em Cristo, em Cristo,
-      Eu sinto em mim um gozo, sem fim;
-      É Inexplicável mas é agradável
-      Estar no amor de Cristo.
+      Em [G]Cristo, em [D]Cristo,
+      Eu [G]sinto em [Em]mim um [C]gozo, sem [G]fim;
+      [G]É Inexplicável [C]mas é agradável
+      Es[D]tar no amor de Cris[G]to.
       {eoc}
 
-      Aonde havemos nós de repousar?
-      Em Cristo, somente em Cristo;
-      As forças podemos também renovar?
-      Em Cristo, somente em Cristo.
+      [G]Aonde ha[Em]vemos nós [C]de repou[G]sar?
+      Em [G]Cristo, somente em [D]Cristo;
+      As [G]forças podemos tam[C]bém reno[G]var?
+      Em [G]Cristo, [D]somente em Cris[G]to.
 
       {soc: Coro}
-      Em Cristo, em Cristo,
-      Eu sinto em mim um gozo, sem fim;
-      É Inexplicável mas é agradável
-      Estar no amor de Cristo.
+      Em [G]Cristo, em [D]Cristo,
+      Eu [G]sinto em [Em]mim um [C]gozo, sem [G]fim;
+      [G]É Inexplicável [C]mas é agradável
+      Es[D]tar no amor de Cris[G]to.
       {eoc}
 
-      Aonde achamos imenso poder?
-      Em Cristo, somente em Cristo;
-      E um povo cheio de santo prazer?
-      Em Cristo, somente em Cristo.
+      [G]Aonde a[Em]chamos i[C]menso po[G]der?
+      Em [G]Cristo, somente em [D]Cristo;
+      E [G]um povo cheio de [C]santo pra[G]zer?
+      Em [G]Cristo, [D]somente em Cris[G]to.
 
       {soc: Coro}
-      Em Cristo, em Cristo,
-      Eu sinto em mim um gozo, sem fim;
-      É Inexplicável mas é agradável
-      Estar no amor de Cristo.
+      Em [G]Cristo, em [D]Cristo,
+      Eu [G]sinto em [Em]mim um [C]gozo, sem [G]fim;
+      [G]É Inexplicável [C]mas é agradável
+      Es[D]tar no amor de Cris[G]to.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

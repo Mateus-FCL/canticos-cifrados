@@ -1,31 +1,33 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 410
 titulo: Jesus Meu Rei Glorioso
 versoes:
-  - chordpro: |-
-      Jesus é meu Rei glorioso,
-      É grato cantar-Lhe louvor;
-      É Rei, mas me torna ditoso,
-      Enchendo-me do Seu amor;
-      Deixando Seu trono de glória
-      Me veio livrar desta escória.
-      Já sou mui feliz, já sou mui feliz com Deus!
+  - tom: Db
+    chordpro: |-
+      Je[Db]sus é meu Rei glorioso,
+      É [Db]grato cantar-Lhe lou[Ebm]vor;
+      É [Ab]Rei, mas me torna ditoso,
+      En[Ab]chendo-me do Seu a[Db]mor;
+      Dei[Db]xando Seu trono de glória
+      Me [Db]veio livrar desta [Gb]escória.
+      Já sou mui feliz, [Db/Ab]já sou mui feliz [Ab]com [Db]Deus!
 
-      Jesus é meu Rei mui amado,
-      Nas lutas, na dor, sempre está
-      Paciente e humilde ao meu lado,
-      Ajuda e consolo me dá;
-      Por isso constante O sigo,
-      Pois é meu Pastor e amigo.
-      Já sou mui feliz, já sou mui feliz com Deus!
+      Je[Db]sus é meu Rei mui amado,
+      Nas [Db]lutas, na dor, sempre es[Ebm]tá
+      Pa[Ab]ciente e humilde ao meu lado,
+      A[Ab]juda e consolo me [Db]dá;
+      [Db]Por isso constante O sigo,
+      [Db]Pois é meu Pastor e a[Gb]migo.
+      [G°]Já sou mui feliz, [Db]já sou mui feliz [Ab]com [Db]Deus!
 
-      Jesus, que pudera eu dar-Te
-      Por tanto amor para mim?
-      Bastante é servir-Te e amar-Te?
-      E tudo entregar-me a Ti?
-      Aceita, então, minha vida,
-      Que a Ti só, se prostra rendida.
-      Já sou mui feliz, já sou mui feliz com Deus!
+      Je[Db]sus, que pudera eu dar-Te
+      Por [Db]tanto amor para [Ebm]mim?
+      Bas[Ab]tante é servir-Te e amar-Te?
+      E [Ab]tudo entregar-me [Db]a Ti?
+      A[Db]ceita, então, minha vida,
+      Que a [Db]Ti só, se prostra ren[Gb]dida.
+      [G°]Já sou mui feliz, [Db/Ab]já sou mui feliz [Ab]com [Db]Deus!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,32 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 576
 titulo: Hino à Bandeira Nacional
 versoes:
-  - chordpro: |-
-      Salve, lindo pendão da esperança!
-      Salve, símbolo augusto da paz!
-      Tua nobre presença à lembrança
-      A grandeza da Pátria nos traz.
+  - tom: Ab
+    chordpro: |-
+      [Ab]Salve lindo pen[Eb7]dão da espe[Ab]rança!
+      [Db]Salve, [Ab]símbolo au[Fm]gus - [Bb7]to da [Eb]paz!
+      [Ab]Tua nobre pre[C7]sença à lem[F7]brança
+      [Bbm]A [F7/C]gran - [Bbm]deza da [C7]Pá-[G7]tria nos [C7]traz.
 
-      Em teu seio formoso retratas
-      Este céu de puríssimo azul,
-      A verdura sem-par destas matas,
-      E o esplendor do Cruzeiro do Sul.
+      {soc: Coro}
+      [Ab]Re - [Bbm]cebe o a[Eb]feto que se en[Ab]cerra
+      Em [F7]nosso [Bbm]peito [Eb7]juve[Ab]nil.
+      Que[Bbm]rido [Eb7]sím-[C7/E]bolo da [Fm]terra, [Fm/D]
+      Da a[Ab/Eb]mada [Fm]ter - [Bbm]ra [Eb7]do Bra[Ab4]sil! [Ab]
+      {eoc}
 
-      Contemplando teu vulto sagrado,
-      Compreendemos o nosso dever,
-      E o Brasil, por seus filhos amado,
-      Poderoso e feliz há de ser.
+      [Ab]Em teu seio for[Eb7]moso re[Ab]tratas
+      [Db]Este [Ab]céu de pu[Fm]ríssi[Bb7]mo a[Eb]zul,
+      [Ab]A verdura sem [C7]par destas [F7]matas
+      [Bbm]E o [F7/C]es - plen - [Bbm]dor do Cru[C7]zei - [G7]ro do [C7]Sul.
 
-      Sobre a imensa nação brasileira,
-      Nos momentos de festa ou de dor,
-      Paira sempre, sagrada bandeira,
-      Pavilhão da justiça e do amor!
+      [Ab]Contemplando teu [Eb7]vulto sa[Ab]grado
+      [Db]Compre[Ab]endemos o [Fm]nos - [Bb7]so de[Eb]ver.
+      [Ab]E o Brasil, por seus [C7]filhos a[F7]mado,
+      [Bbm]Po - [F7/C]de - [Bbm]roso e fe[C7]liz [G7]há de [C7]ser.
 
-      Recebe o afeto que se encerra
-      Em nosso peito juvenil,
-      Querido símbolo da terra,
-      Da amada terra do Brasil.
+      [Ab]Sobre a imensa na[Eb7]ção brasi[Ab]leira
+      [Db]Nos mo[Ab]mentos de [Fm]festa [Bb7]ou de [Eb]dor
+      [Ab]Paira sempre, sa[C7]grada ban[F7]deira,
+      [Bbm]Pa - [F7/C]vi - [Bbm]lhão da jus[C7]tiça [G7]e do a[C7]mor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

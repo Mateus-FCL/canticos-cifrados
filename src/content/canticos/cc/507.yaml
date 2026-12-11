@@ -1,28 +1,31 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 507
 titulo: Minha Coroa
 versoes:
-  - chordpro: |-
-      Meu deleite é pensar numa terra de além,
-      Onde irei, finda a luta de aquém;
-      Quando por meu Jesus conseguir já chegar,
-      Na coroa eu estrelas terei?
+  - tom: A
+    chordpro: |-
+      [A]Meu deleite é pensar [C#m7]numa [F#m]terra a[Bm]lém,
+      Onde i[Bm/A]rei, finda a [E/G#]luta de a[A]quém;[E7]
+      Quando [A]por meu Jesus [C#m7]conse[F#m]guir lá che[Bm]gar,
+      Na co[Bm/A]roa eu es[E/G#]trelas te[A]rei?[E7]
 
-      Na coroa as estrelas preciosas terei,
-      Quando o dia de glória raiar?
-      Quando Deus me acordar
-      E da tumba me erguer,
-      Na coroa eu estrelas terei?
+      {soc: Coro}
+      Na co[A]roa as estrelas preci[D]osas te[A]rei,
+      Quando o [C#m7]dia [F#m]de [B7]gló-ria [E7]raiar?
+      Quando [A]Deus me acor[C#7]dar E da [D]tumba me er[D#°]guer,
+      Na co[A/E]roa eu es[E7]trelas te[A]rei?
+      {eoc}
 
-      No poder de Jesus vou orar e lutar,
-      Para ao céu muitas almas guiar;
-      Quero, pois, merecer, nesse dia final,
-      A coroa de glória a brilhar.
+      No [A]poder de Jesus [C#m7]vou [F#m]orar e lu[Bm]tar,
+      Para ao [Bm/A]céu muitas [E/G#]almas gui[A]ar;[E7]
+      Quero, [A]pois, mere[C#m7]cer nesse [F#m]dia fi[Bm]nal
+      A co[Bm/A]roa de [E/G#]glória a bri[A]lhar.[E7]
 
-      Oh, que gozo será o seu rosto mirar,
-      E, prostrado aos seus pés, o adorar!
-      Na cidade celeste de Cristo, meu Rei,
-      A coroa da vida terei.
+      Oh! que [A]gozo será [C#m7]o seu [F#m]rosto mi[Bm]rar,
+      E, pros[Bm/A]trado aos seus [E/G#]pés, o ado[A]rar![E7]
+      Na ci[A]dade celes[C#m7]te de [F#m]Cristo, meu [Bm]Rei,
+      A co[Bm/A]roa da [E/G#]vida te[A]rei?[E7]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

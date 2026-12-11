@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 242
 titulo: Vinde Já
@@ -6,20 +6,22 @@ pessoas:
   - Elisha A.Hoffmann (1839-1929)
   - Andre Boys Casseis
 versoes:
-  - chordpro: |-
-      Vinde já, vinde já, ao bendito Salvador;
-      Confiai, pois Ele vos salvará, e a todo pecador.
+  - tom: G
+    chordpro: |-
+      [G]Vinde já, [G/B] vinde [C]já, Ao ben[G]dito [Em]Salva[D]dor;
+      Con[G]fiai, pois [G/B]Ele vos [C]salva[C#°]rá, E a [G/D]todo [D4]pe-[D]ca-[G]dor. [C/D]
 
-      Oh não cres? oh não cres neste grande imenso bem?
-      O Senhor Jesus te dará perdão, aceita pois e vem.
+      Oh! não [G]crês? [G/B] Oh! não [C]crês? Neste [G]grande, i[Em]menso [D]bem?
+      O Se[G]nhor Je[G/B]sus te da[C]rá per[C#°]dão; A[G/D]ceita [D4]pois, [D]e [G]vem. [C/D]
 
-      Meu Jesus, meu Jesus quero em Ti só confiar;
-      Eu Te peço só Teu amor e luz, desejo me salvar.
+      Meu Je[G]sus, [G/B] meu Je[C]sus, Quero em [G]Ti só [Em]confi[D]ar;
+      Eu te [G]peço [G/B]só teu a[C]mor e [C#°]luz; De[G/D]se[D4]jo-me [D]sal-[G]var! [C/D]
 
-      Creio em Ti, creio em Ti; pois Tu és meu Redentor!
-      Eu a minha grande miséria vi oh vale-me Senhor!.
+      Creio em [G]Ti, [G/B] creio em [C]ti; Pois tu [G]és meu [Em]Reden[D]tor!
+      Eu a [G]minha [G/B]grande mi[C]séria [C#°]vi. Oh! [G/D]vale-[D4]me, [D]Se-[G]nhor! [C/D]
 
-      Meu Senhor, meu Senhor, já conheço o Teu amor;
-      Graça eu Teu dou ó meu Benfeitor, por todo o Teu favor!
+      Meu Se[G]nhor, [G/B] meu Se[C]nhor, Já co[G]nheço o [Em]teu a[D]mor;
+      Graças [G]eu Te [G/B]dou, ó meu [C]Benfei[C#°]tor, Por [G/D]todo o [D4]teu [D]fa[G]vor
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

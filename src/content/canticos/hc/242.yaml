@@ -1,63 +1,65 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 242
 titulo: Eu Confio Firmemente
 versoes:
-  - chordpro: |-
-      Eu confio firmemente,
-      Que no céu vou descansar
-      Com Jesus alegremente, aleluia!
-      Que prazer celeste sente
-      A minh’alma em pensar,
-      Na glória que no céu eu vou gozar!
+  - tom: D
+    chordpro: |-
+      Eu con[D]fio firmemente,
+      Que no [G]céu vou descansar
+      Com Je[A]sus alegremente, ale[D]luia!
+      Que pra[D]zer celeste sente
+      A mi[G]nh’alma em pensar,
+      Na [A]glória que no céu eu vou go[D]zar!
 
       {soc: Coro}
-      Que eterna glória vou no céu gozar!
-      Com Jesus, que do pecado me salvou;
-      Santa paz e alegria lá no céu vou desfrutar;
-      Eterna glória Cristo me comprou!
+      Que e[D]terna glória vou no céu gozar!
+      Com Je[G]sus, que do pecado me sal[A]vou;
+      Santa [D]paz e alegria lá no [G]céu vou desfrutar;
+      E[A]terna glória Cristo me com[D]prou!
       {eoc}
 
-      No céu vou ver o Cordeiro,
-      Que por mim quis expirar,
-      Pendurado no madeiro, aleluia!
-      Que me fez também herdeiro
-      Do que nunca vai murchar,
-      Da glória que no céu eu vou gozar!
+      No céu [D]vou ver o Cordeiro,
+      Que por [G]mim quis expirar,
+      Pendu[A]rado no madeiro, ale[D]luia!
+      Que me [D]fez também herdeiro
+      Do que [G]nunca vai murchar,
+      Da [A]glória que no céu eu vou go[D]zar!
 
       {soc: Coro}
-      Que eterna glória vou no céu gozar!
-      Com Jesus, que do pecado me salvou;
-      Santa paz e alegria lá no céu vou desfrutar;
-      Eterna glória Cristo me comprou!
+      Que e[D]terna glória vou no céu gozar!
+      Com Je[G]sus, que do pecado me sal[A]vou;
+      Santa [D]paz e alegria lá no [G]céu vou desfrutar;
+      E[A]terna glória Cristo me com[D]prou!
       {eoc}
 
-      De Jesus, o rosto santo,
-      No céu hei de contemplar,
-      Onde não há dor ou pranto, aleluia!
-      Mas sim um sublime canto
-      Que pra sempre vai soar
-      Na glória, que no céu eu vou gozar!
+      De Je[D]sus, o rosto santo,
+      No céu [G]hei de contemplar,
+      Onde [A]não há dor ou pranto, ale[D]luia!
+      Mas sim [D]um sublime canto
+      Que pra [G]sempre vai soar
+      Na [A]glória, que no céu eu vou go[D]zar!
 
       {soc: Coro}
-      Que eterna glória vou no céu gozar!
-      Com Jesus, que do pecado me salvou;
-      Santa paz e alegria lá no céu vou desfrutar;
-      Eterna glória Cristo me comprou!
+      Que e[D]terna glória vou no céu gozar!
+      Com Je[G]sus, que do pecado me sal[A]vou;
+      Santa [D]paz e alegria lá no [G]céu vou desfrutar;
+      E[A]terna glória Cristo me com[D]prou!
       {eoc}
 
-      Quando for ao céu chegado
-      E a glória alcançar
-      Por ter Cristo ao meu lado, aleluia!
-      No Seu trono assentado,
-      A Jesus vou adorar;
-      Eterna glória vou no céu gozar!
+      Quando [D]for ao céu chegado
+      E a [G]glória alcançar
+      Por ter [A]Cristo ao meu lado, ale[D]luia!
+      No Seu [D]trono assentado,
+      A Je[G]sus vou adorar;
+      E[A]terna glória vou no céu go[D]zar!
 
       {soc: Coro}
-      Que eterna glória vou no céu gozar!
-      Com Jesus, que do pecado me salvou;
-      Santa paz e alegria lá no céu vou desfrutar;
-      Eterna glória Cristo me comprou!
+      Que e[D]terna glória vou no céu gozar!
+      Com Je[G]sus, que do pecado me sal[A]vou;
+      Santa [D]paz e alegria lá no [G]céu vou desfrutar;
+      E[A]terna glória Cristo me com[D]prou!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

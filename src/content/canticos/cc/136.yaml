@@ -1,42 +1,34 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 136
 titulo: Estudo Bíblico
 versoes:
-  - chordpro: |-
-      Eis Samuel ouviu
-      Palavras de favor,
-      E muito se admirou,
-      Ouvindo o Criador!
-      Que dita, se Jesus assim
-      Viesse me ensinar a mim!
+  - tom: D
+    chordpro: |-
+      [D]Eis Samuel [G]ou-[D]viu, [A/C#]Pa - [Bm]lavras de fa[A]vor,
+      E [D]muito se [Bm]admi[E]rou, Ou[A]vindo [F#m]o [E4]Cri - [E]a - [A]dor!
+      Que [D]dita, [A]se Je[D]sus assim,
+      [G]Vi - [D/A]esse me [Bm]en - [G]si - [D/A]nar [A]a [D]mim!
 
-      Não poderia estar
-      Com falta de atenção,
-      Por medo de pecar
-      De língua ou coração;
-      Mas sempre havia de escutar,
-      Ouvindo o grande Deus falar.
+      [A]Não [D]poder ia [G]es-[D]tar, [A/C#]Com [Bm]falta de aten[A]ção,
+      Por [D]medo [Bm]de pe[E]car, De [A]língua [F#m]ou [E4]co-[E]ra-[A]ção;
+      Mas [D]sempre [A]havia de es[D]cutar,
+      [G]Ou-[D/A]vindo o [Bm]gran-[G]de [D/A]Deus [A]fa - [D]lar.
 
-      Pois na divina lei
-      Eu ouço a voz do Deus,
-      O santo, eterno Rei,
-      Falando-me dos céus.
-      Com reverente amor convém
-      Saber o que essa lei contém.
+      [A]Pois [D]na divi[G]na [D]lei, [A/C#]Eu [Bm]ouço a voz de [A]Deus,
+      O [D]santo, [Bm]eterno, [E]Rei, Fa[A]lan - [F#m]do - [E4]me [E]dos [A]céus,
+      Com [D]reverente [A]amor con[D]vém
+      [G]Sa-[D/A]ber o [Bm]que es[G]sa [D/A]lei [A]con-[D]tém.
 
-      Eu devo, humilde, ouvir
-      A amável instrução,
-      e ao bom Jesus servir
-      De todo o coração;
-      Ser servo humilde, mas fiel,
-      Tal como o infante Samuel.
+      [A]Eu [D]devo, humilde, [G]ou-[D]vir, [A/C#]A a - [Bm]mável instru[A]ção,
+      E ao [D]bom Je[Bm]sus ser[E]vir, De [A]to - [F#m]do o [E4]co - [E]ra - [A]ção;
+      Ser [D]servo hu[A]milde, [D]mas fiel,
+      [G]Tal [D/A]como o in[Bm]fan - [G]te [D/A]Sa - [A]mu - [D]el.
 
-      Sim, Deus agora está
-      Tão perto, tão real!
-      Oh, quão feliz será,
-      Com alma filial,
-      Dizer-Lhe, em hino de louvor:
-      "Escuto; fala, pois, Senhor!"
+      [A]Sim, [D]Deus agora [G]es-[D]tá, [A/C#]Tão [Bm]perto, tão re[A]al!
+      Oh, [D]quão fe[Bm]liz se[E]rá, Com [A]al - [F#m]ma [E4]fi - [E]li - [A]al,
+      Di[D]zer-lhe, em [A]hino [D]de louvor:
+      “[G]Es-[D/A]cuto; [Bm]fa - [G]la, [D/A]pois, [A]Se-[D]nhor!”
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

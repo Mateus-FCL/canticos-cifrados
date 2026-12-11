@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 369
 titulo: Sob as Asas de Deus
 versoes:
-  - chordpro: |-
-      Sob as asas de Deus, descansado.
-      Inda que é noite confiando estou;
-      Sob Suas asas me acho abrigado.
-      Fui redimido, de Cristo eu sou.
+  - tom: Db
+    chordpro: |-
+      [Db]Sob as asas de Deus, descan[Ab]sado.
+      [Ab]Inda que é noite confiando es[Db]tou;
+      [Db]Sob Suas asas me [Gb]acho abri[Db]gado.
+      [Gb]Fui redi[Db]mido, de [Ab]Cristo eu [Db]sou.
 
       {soc: Coro}
-      Descansarei, descansarei,
-      Sob Suas asas preciosas!
-      Descansarei, e não temerei.
-      Sob asas tão poderosas!
+      [Db]Descansarei, [Ab]descansa[Db]rei,
+      [Db]Sob Suas asas precio[Ab]sas!
+      [Db]Descansarei, e [Gb]não teme[Db]rei.
+      [Gb]Sob asas [Db]tão pode[Ab]ro[Db]sas!
       {eoc}
 
-      Sob Suas asas refúgio eu tenho,
-      Meu coração pode, então, descansar;
-      E se aflito, a Cristo eu venho,
-      Perfeito gozo vou nEle encontrar.
+      [Db]Sob Suas asas refúgio eu [Ab]tenho,
+      [Ab]Meu coração pode, então, descan[Db]sar;
+      [Db]E se aflito, a [Gb]Cristo [Db]eu venho,
+      [Gb]Perfeito [Db]gozo vou [Ab]nEle encon[Db]trar.
 
       {soc: Coro}
-      Descansarei, descansarei,
-      Sob Suas asas preciosas!
-      Descansarei, e não temerei.
-      Sob asas tão poderosas!
+      [Db]Descansarei, [Ab]descansa[Db]rei,
+      [Db]Sob Suas asas precio[Ab]sas!
+      [Db]Descansarei, e [Gb]não teme[Db]rei.
+      [Gb]Sob asas [Db]tão pode[Ab]ro[Db]sas!
       {eoc}
 
-      Sob Suas asas, promessa preciosa!
-      Cristo me livra, me pode guardar;
-      Bem protegido, nas asas gloriosas.
-      Paz e alegria eu posso achar.
+      [Db]Sob Suas asas, promessa pre[Ab]ciosa!
+      [Ab]Cristo me livra, me pode guar[Db]dar;
+      [Db]Bem protegido, nas [Gb]asas glo[Db]riosas.
+      [Gb]Paz e ale[Db]gria eu [Ab]posso a[Db]char.
 
       {soc: Coro}
-      Descansarei, descansarei,
-      Sob Suas asas preciosas!
-      Descansarei, e não temerei.
-      Sob asas tão poderosas!
+      [Db]Descansarei, [Ab]descansa[Db]rei,
+      [Db]Sob Suas asas precio[Ab]sas!
+      [Db]Descansarei, e [Gb]não teme[Db]rei.
+      [Gb]Sob asas [Db]tão pode[Ab]ro[Db]sas!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

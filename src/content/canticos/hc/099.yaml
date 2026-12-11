@@ -1,59 +1,61 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 99
 titulo: Eis o Dia a Declinar
 versoes:
-  - chordpro: |-
-      Eis o dia a declinar,
-      Nos convida a meditar
-      No Teu grande insigne amor,
-      Ó bendito Salvador,
-      E te louvar!
+  - tom: Ab
+    chordpro: |-
+      [Ab]Eis [Db]o [Ab]dia a [Ab]declinar,
+      [Ab]Nos [Db/Ab]convida a [Ab]meditar
+      [Eb]No Teu grande insigne a[Ab]mor,
+      Ó ben[Ab]dito [Bb]Salva[Cm]dor,
+      E [Eb]te louvar!
 
       {soc: Coro}
-      Santo! Santo! Santo Senhor dos céus
-      Toda terra louve a TI;
-      No céu, tudo adore a TI,
-      Bondoso Deus!
+      [Ab]Santo! Santo! Santo [Eb]Senhor dos [Ab]céus
+      [Eb]Toda terra [Ab]louve a TI;
+      [Eb]No céu, tudo a[Ab]dore a TI,
+      Bon[Eb]doso [Ab]Deus!
       {eoc}
 
-      Glorioso no poder!
-      Infinito no saber!
-      A mais plena perfeição
-      Na justiça e no perdão
-      Nos fazes ver!
+      [Ab]Glo[Db/Ab]rioso [Ab]no poder!
+      [Ab]In[Db/Ab]finito [Ab]no saber!
+      [Eb]A mais plena perfei[Ab]ção
+      [Db]Na jus[Ab]tiça e [Bb]no per[Cm]dão
+      Nos [Eb]fazes ver!
 
       {soc: Coro}
-      Santo! Santo! Santo Senhor dos céus
-      Toda terra louve a TI;
-      No céu, tudo adore a TI,
-      Bondoso Deus!
+      [Ab]Santo! Santo! Santo [Eb]Senhor dos [Ab]céus
+      [Eb]Toda terra [Ab]louve a TI;
+      [Eb]No céu, tudo a[Ab]dore a TI,
+      Bon[Eb]doso [Ab]Deus!
       {eoc}
 
-      Na profunda escuridão,
-      Ouve a nossa petição,
-      Vem teus filhos proteger,
-      E seguros sempre os ter
-      Na Tua mão.
+      [Ab]Na pro[Db/Ab]funda es[Ab]curidão,
+      [Ab]Ouve [Db/Ab]a nossa [Ab]petição,
+      [Eb]Vem teus filhos prote[Ab]ger,
+      [Db]E se[Ab]guros [Bb]sempre os [Cm]ter
+      Na [Eb]Tua mão.
 
       {soc: Coro}
-      Santo! Santo! Santo Senhor dos céus
-      Toda terra louve a TI;
-      No céu, tudo adore a TI,
-      Bondoso Deus!
+      [Ab]Santo! Santo! Santo [Eb]Senhor dos [Ab]céus
+      [Eb]Toda terra [Ab]louve a TI;
+      [Eb]No céu, tudo a[Ab]dore a TI,
+      Bon[Eb]doso [Ab]Deus!
       {eoc}
 
-      Quando tudo, enfim, passar,
-      Céus, estrelas, terra e mar,
-      Pela cruz do Salvador,
-      Faz-nos no Teu grande amor,
-      Contigo estar!
+      [Ab]Quando [Db/Ab]tudo, en[Ab]fim, passar,
+      [Ab]Céus, es[Db/Ab]trelas, [Ab]terra e mar,
+      [Eb]Pela cruz do Salva[Ab]dor,
+      [Db]Faz-nos [Ab]no Teu [Bb]grande a[Cm]mor,
+      Con[Eb]tigo estar!
 
       {soc: Coro}
-      Santo! Santo! Santo Senhor dos céus
-      Toda terra louve a TI;
-      No céu, tudo adore a TI,
-      Bondoso Deus!
+      [Ab]Santo! Santo! Santo [Eb]Senhor dos [Ab]céus
+      [Eb]Toda terra [Ab]louve a TI;
+      [Eb]No céu, tudo a[Ab]dore a TI,
+      Bon[Eb]doso [Ab]Deus!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

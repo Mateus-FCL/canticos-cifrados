@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 212
 titulo: Oh, Vinde Já
 versoes:
-  - chordpro: |-
-      Jesus vos diz: Oh, vinde já
-      A mim e descansai!
-      Eu amo-vos, eu sou Jesus;
-      No Mestre confiai! (3x)
+  - tom: G
+    chordpro: |-
+      Je[G]sus vos diz: oh! [D4]vin[D]de já a mim e [D/F#]descan[G]sai!
+      Eu [G]amo-[G7]vos, eu [C]sou Jesus; [Cm]no [G]Mestre con[D7]fi[G]ai!
+      [C]No Mestre con[Cm]fi[G]ai! No Mestre con[A7]fi[D7]ai!
+      Eu [G]amo-[D7]vos, [G]eu [C]sou [E7]Je - [Am]sus; [Cm] no [G]Mestre [D4]con-[D]fi-[G]ai!
 
-      Quem ouve, diga: Vinde já
-      A Cristo confessar!
-      Ouvi a voz de salvação
-      E vinde já gozar! (3x)
+      Quem [G]ouve, diga: [D4]vin[D]de já a Cristo [D/F#]confes[G]sar!
+      Ou[G]vi a [G7]voz de [C]salvação; [Cm]e [G]vinde já [D7]go[G]zar!
+      [C]E vinde [Cm]já go[G]zar! E vinde [A7]já go[D7]zar!
+      Ou[G]vi a [D7]voz [G]de [C]sal-[E7]va-[Am]ção; [Cm] e [G]vinde já [D7]go[G]zar!
 
-      Ó pecadores, vinde já
-      À fonte de dulçor!
-      Oh, vinde já pra desfrutar
-      O dom do Redentor! (3x)
+      Ó pe[G]cadores, [D4]vin[D]de já a fonte [D/F#]de dul[G]çor!
+      Oh! [G]vinde [G7]já pra [C]desfrutar [Cm]o [G]dom do [D7]Reden[G]tor!
+      O [C]dom do Reden[Cm]tor! [G]O dom do Reden[A7]tor! [D7]
+      Oh! [G]vinde [D7]já [G]pra [C]des-[E7]fru - [Am]tar [Cm] o [G]dom do [D7]Reden[G]tor!
 
-      O que quiser já pode vir
-      A Deus, o Salvador;
-      Pois ele abriu caminho ao céu,
-      Perdão ao pecador! (3x)
+      O [G]que quiser já [D4]po[D]de vir a Deus, o [D/F#]Salva[G]dor;
+      Pois [G]ele a[G7]briu ca[C]minho ao céu, [Cm]per[G]dão ao [D7]peca[G]dor!
+      Per[C]dão ao peca[Cm]dor! [G]Perdão ao peca[A7]dor! [D7]
+      Pois [G]ele a[D7]briu [G]ca-[C]mi[E7]nho [Am]ao céu, [Cm] per[G]dão ao [D7]peca[G]dor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

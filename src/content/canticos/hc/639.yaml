@@ -1,75 +1,77 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 639
 titulo: Hino da Independência
 versoes:
-  - chordpro: |-
-      Já podeis da Pátria filhos
-      Ver contente a mãe gentil,
+  - tom: D
+    chordpro: |-
+      Já po[D]deis da Pátria [A]fi[D]lhos
+      Ver con[A]tente a mãe gentil,
+      Já [A]raiou a liber[D]dade
+      No hori[A]zonte do Bra[D]sil!
+      Já [A]raiou a liberdade
       Já raiou a liberdade
-      No horizonte do Brasil!
-      Já raiou a liberdade
-      Já raiou a liberdade
-      No horizonte do Brasil.
+      No hori[A]zonte do Brasil.
 
       {soc: Coro}
-      Brava gente brasileira
-      Longe vá temor servil
-      Ou ficar a Pátria livre
-      Ou morrer pelo Brasil
-      Ou ficar a Pátria livre
-      Ou morrer pelo Brasil
+      Brava [A]gente brasi[D]leira
+      Longe [A]vá temor ser[D]vil
+      Ou fi[F#]car a Pátria [Bm]livre
+      Ou mor[A]rer pelo Bra[D]sil
+      Ou fi[G]car a Pátria [D]livre
+      Ou mor[A]rer pelo Bra[D]sil
       {eoc}
 
-      Mal soou na serra ao longe
-      Nosso grito varonil;
+      Mal [D]soou na serra ao [A]lon[D]ge
+      Nosso [A]grito varonil;
+      Nos i[A]mensos ombros, [D]logo,
+      A ca[A]beça ergue o Bra[D]sil!
+      Nos i[A]mensos ombros, logo,
       Nos imensos ombros, logo,
-      A cabeça ergue o Brasil!
-      Nos imensos ombros, logo,
-      Nos imensos ombros, logo,
-      A cabeça ergue o Brasil.
+      A ca[A]beça ergue o Brasil.
 
       {soc: Coro}
-      Brava gente brasileira
-      Longe vá temor servil
-      Ou ficar a Pátria livre
-      Ou morrer pelo Brasil
-      Ou ficar a Pátria livre
-      Ou morrer pelo Brasil
+      Brava [A]gente brasi[D]leira
+      Longe [A]vá temor ser[D]vil
+      Ou fi[F#]car a Pátria [Bm]livre
+      Ou mor[A]rer pelo Bra[D]sil
+      Ou fi[G]car a Pátria [D]livre
+      Ou mor[A]rer pelo Bra[D]sil
       {eoc}
 
-      Os grilhões que nos forjava
-      Da perfídia astuto ardil
+      Os gri[D]lhões que nos for[A]ja[D]va
+      Da per[A]fídia astuto ardil
+      Houve [A]mão mais pode[D]rosa
+      Zombou [A]deles o Bra[D]sil.
+      Houve [A]mão mais poderosa
       Houve mão mais poderosa
-      Zombou deles o Brasil.
-      Houve mão mais poderosa
-      Houve mão mais poderosa
-      Zombou deles o Brasil!
+      Zombou [A]deles o Brasil!
 
       {soc: Coro}
-      Brava gente brasileira
-      Longe vá temor servil
-      Ou ficar a Pátria livre
-      Ou morrer pelo Brasil
-      Ou ficar a Pátria livre
-      Ou morrer pelo Brasil
+      Brava [A]gente brasi[D]leira
+      Longe [A]vá temor ser[D]vil
+      Ou fi[F#]car a Pátria [Bm]livre
+      Ou mor[A]rer pelo Bra[D]sil
+      Ou fi[G]car a Pátria [D]livre
+      Ou mor[A]rer pelo Bra[D]sil
       {eoc}
 
-      Parabéns, ó brasileiros
-      Já com garbo juvenil
+      Para[D]béns, ó brasi[A]lei[D]ros
+      Já com [A]garbo juvenil
+      Do Uni[A]verso entre as na[D]ções
+      Resplan[A]dece a do Bra[D]sil.
+      Do Uni[A]verso entre as nações
       Do Universo entre as nações
-      Resplandece a do Brasil.
-      Do Universo entre as nações
-      Do Universo entre as nações
-      Resplandece a do Brasil.
+      Resplan[A]dece a do Brasil.
 
       {soc: Coro}
-      Brava gente brasileira
-      Longe vá temor servil
-      Ou ficar a Pátria livre
-      Ou morrer pelo Brasil
-      Ou ficar a Pátria livre
-      Ou morrer pelo Brasil
+      Brava [A]gente brasi[D]leira
+      Longe [A]vá temor ser[D]vil
+      Ou fi[F#]car a Pátria [Bm]livre
+      Ou mor[A]rer pelo Bra[D]sil
+      Ou fi[G]car a Pátria [D]livre
+      Ou mor[A]rer pelo Bra[D]sil
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

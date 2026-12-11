@@ -1,39 +1,43 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 471
 titulo: Vitorioso
 versoes:
-  - chordpro: |-
-      Sempre vencendo, mui valoroso,
-      Cristo Jesus, o Senhor!
-      Chefe bendito, Chefe glorioso,
-      Em tudo Ele é vencedor.
-      Ei-lo supremo, guiando
-      Com seu poder e valor!
-      Todos unidos, avante,
-      Todos seguindo o Senhor!
+  - tom: A
+    chordpro: |-
+      [A]Sempre vencendo, mui valoroso,
+      [A/C#]Cristo Je[D]sus, [A/E]o [E]Se-[A]nhor!
+      Chefe ben[A]dito, Chefe glorioso,
+      Em tudo Ele [B7]é vence[E4]dor. [E]
+      [A/C#]Ei-lo su[D]premo, [C#7]gui - [F#m]ando,
+      Com seu po[E]der [D/F#]e [E/G#]va - [A]lor!
+      [A7]Todos u[D]nidos, [D°]a - [A4]van - [A]te,
+      [F#m]Todos se[Bm/D]guindo [A/E]o [E]Se - [A]nhor!
 
-      Não é dos fortes a vitória,
-      Nem dos que correm melhor!
-      Mas dos fiéis e sinceros,
-      Como nos diz o Senhor!
+      {soc: Coro}
+      [A]Não é dos fortes [F#m]a vi[E]tória,
+      Nem dos que [Bm]correm [E7]me-[A]lhor!
+      [A7]Mas dos fiéis [D]e [D°]sin[A4]ce - [A]ros,
+      [F#m]Como nos [Bm/D]diz [A/E]o [E]Se - [A]nhor!
+      {eoc}
 
-      Sempre vencendo, mui valoroso,
-      Cristo Jesus, o Senhor!
-      Eis suas hostes inumeráveis,
-      Vindo com muito valor!
-      Cristo, que é nosso Monarca
-      E tem a glória do Pai,
-      Sempre nos ama e nos guarda,
-      Sempre conosco Ele vai!
+      [A]Sempre vencendo, mui valoroso,
+      [A/C#]Cristo Je[D]sus, [A/E]o [E]Se-[A]nhor!
+      Eis suas [A]hostes inumeráveis,
+      Vindo com [B7]muito va[E4]lor! [E]
+      [A/C#]Cristo que é [D]nosso [C#7]Mo - [F#m]narca,
+      E tem a [E]gló - [D/F#]ria [E/G#]do [A]Pai,
+      [A7]Sempre nos [D]ama e [D°]nos [A4]guar-[A]da,
+      [F#m]Sempre co[Bm/D]nosco [A/E]E - [E]le [A]vai!
 
-      Sempre vencendo, mui valoroso,
-      Cristo Jesus, o Senhor!
-      Reis e monarcas, príncipes fortes
-      Buscam também seu favor.
-      E humildemente lhe peço
-      Que me permita lutar
-      Só ao seu lado, invencível,
-      Té minha vida findar!
+      [A]Sempre vencendo, mui valoroso,
+      [A/C#]Cristo Je[D]sus, [A/E]o [E]Se-[A]nhor!
+      Reis e mo[A]narcas, príncipes fortes,
+      Buscam tam[B7]bém seu [E4]fa[E]vor.
+      [A/C#]E humilde[D]mente [C#7]lhe [F#m]peço,
+      Que me per[E]mi - [D/F#]ta [E/G#]lu - [A]tar
+      [A7]Só ao seu [D]lado, in[D°]ven - [A4]cí - [A]vel,
+      [F#m]Té minha [Bm/D]vi - [A/E]da [E]fin-[A]dar!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -55,7 +55,13 @@ const itens = itensDaLista((await getCollection('canticos')).filter((c) => c.dat
               )}
               <span class="texto">
                 <span class="titulo">{item.titulo}</span>
-                {item.tom && <span class="tom">{rotuloTom(item.tom)}</span>}
+                {/* Hino com cifra (tem tom): selo "Cifra" e o tom; sem cifra, só o título. */}
+                {item.tom && (
+                  <span class="detalhes">
+                    <span class="selo-cifra">Cifra</span>
+                    <span class="tom">{rotuloTom(item.tom)}</span>
+                  </span>
+                )}
               </span>
             </span>
             <span class="seta" aria-hidden="true">
@@ -282,6 +288,7 @@ const itens = itensDaLista((await getCollection('canticos')).filter((c) => c.dat
 
   .lista {
     display: grid;
+    grid-template-columns: minmax(0, 1fr); /* palavra comprida não alarga a lista além da tela */
     gap: var(--espaco-3);
     margin: 0;
     padding: 0 0 var(--espaco-4);
@@ -327,13 +334,32 @@ const itens = itensDaLista((await getCollection('canticos')).filter((c) => c.dat
   .texto {
     flex: 1 1 9em;
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     min-width: 0;
   }
 
   .titulo {
+    overflow-wrap: break-word;
     font-size: var(--texto-titulo);
     font-weight: var(--peso-forte);
     line-height: var(--entrelinha-titulo);
+  }
+
+  .detalhes {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--espaco-1) var(--espaco-2);
+    margin-top: var(--espaco-1);
+  }
+
+  .selo-cifra {
+    padding: 0 var(--espaco-2);
+    border: var(--borda-largura) solid var(--cor-acorde);
+    border-radius: var(--raio);
+    color: var(--cor-acorde);
+    font-size: var(--texto-min);
+    font-weight: var(--peso-forte);
   }
 
   .tom {

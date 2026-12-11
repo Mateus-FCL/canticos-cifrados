@@ -1,25 +1,19 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 536
 titulo: A Lição
 versoes:
-  - chordpro: |-
-      Jesus amado, escuta
-      A nossa petição,
-      E dá-nos teu auxílio
-      Nas horas da lição;
-      No tempo dos estudos,
-      Ensina-nos a estar,
-      Com grande diligência,
-      Cada um em seu lugar.
+  - tom: Bb
+    chordpro: |-
+      Je[Bb]sus a[Bb/D]mado, es[Eb]cuta [E°]a [Bb/F]nossa pe[Gm]ti[F4]ção, [F]
+      E [Bb]dá-nos [Bb/D]teu au[Eb]xílio [E°]nas [Bb/F]horas [F4]da [F]li[Bb]ção;
+      No [F]tempo [Eb/G]dos [F/A]es - [Bb]tudos, [Bb/D]en - [Eb]sina-[Cm7]nos a es[Eb/F]tar [F]
+      [F/Eb]Com [Bb/D]grande [Bb/Ab]dili - [Eb/G]gência, [E°]cada [Bb/F]um em [F4]seu [F]lu[Bb]gar.
 
-      Concede-nos cuidado,
-      E dá-nos mansidão,
-      Ouvindo nosso Mestre
-      Com dócil atenção.
-      Amemos uns aos outros
-      Com verdadeiro amor
-      E sempre obedeçamos
-      Ao grande Salvador.
+      Con[Bb]dece-[Bb/D]nos cui[Eb]dado, [E°]e [Bb/F]dá-nos [Gm]mansi[F4]dão; [F]
+      Ou[Bb]vindo [Bb/D]nosso [Eb]mestre [E°]com [Bb/F]dócil [F4]a-[F]ten-[Bb]ção.
+      A[F]memos [Eb/G]uns [F/A]aos [Bb]outros [Bb/D]com [Eb]verda[Cm7]deiro a[Eb/F]mor, [F]
+      [F/Eb]E [Bb/D]sempre o[Bb/Ab]bede - [Eb/G]çamos [E°]ao [Bb/F]grande [F4]Sal - [F]va[Bb]dor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,37 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 423
 titulo: Oh, Buscai
 versoes:
-  - chordpro: |-
-      Oh, buscai, não as riquezas
-      Deste mundo de incertezas,
-      Que as do céu não dão tristezas!
-      Oh, buscai-as, sim, buscai!
+  - tom: D
+    chordpro: |-
+      [D]Oh! buscai não [A7]as ri[D]quezas, Deste [A7]mundo de in[E7]cer[A7]tezas
+      Que as do [D]céu não [D/F#]dão tris[G]tezas!
+      [D]Oh! bus[A7]cai-as, sim, bus[D]cai!
 
-      Oh, buscai, não as loucuras,
-      Que só trazem amarguras,
-      Mas venturas santas, puras.
-      Oh, buscai-as, sim, buscai!
+      [D]Oh! buscai não [A7]as lou[D]curas, Que só [A7]trazem a[E7]mar[A7]guras,
+      Mas ven[D]turas [D/F#]santas, [G]puras; [D]Oh! bus[A7]cai-as, sim, bus[D]cai!
 
-      Oh, buscai Jesus primeiro!
-      Salvação há no Cordeiro,
-      Pleno gozo e verdadeiro;
-      Oh, buscai-o, sim, buscai!
+      [D]Oh! buscai Je[A7]sus pri[D]meiro, Salva[A7]ção há [E7]no Cor[A7]deiro,
+      Pleno [D]gozo e [D/F#]verda[G]deiro; [D]Oh! bus[A7]cai-O, sim, bus[D]cai!
 
-      Oh, buscai a santidade,
-      A pureza e a caridade!
-      Imitai sua humildade;
-      Imitai-a, imitai!
+      [D]Oh! buscai a [A7]santi[D]dade, A pu[A7]reza e [E7]cari[A7]dade;
+      Imi[D]tai sua [D/F#]humil[G]dade; [D]Imi[A7]tai-a, imi[D]tai!
 
-      Com os seus imitadores,
-      Sede bons trabalhadores,
-      E buscai os pecadores;
-      Oh, buscai-os, sim, buscai!
+      [D]Como seus imi[A7]ta[D]dores, Sede [A7]bons tra[E7]balha[A7]dores,
+      E bus[D]cai os [D/F#]peca[G]dores: [D]Oh! bus[A7]cai-os, sim, bus[D]cai!
 
-      Sim, buscai-os, pra salvá-los,
-      Ide com amor ganhá-los,
-      Pois Jesus mandou chamá-los;
-      Oh, buscai-os, sim, buscai!
+      [D]Sim, buscai-os [A7]pra sal[D]vá-los, Ide [A]com a[E7]mor ga[A7]nhá-los,
+      Pois Je[D]sus man[D/F#]dou cha[G]má-los;
+      [D]Oh! bus[A7]cai-os, sim, bus[D]cai!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

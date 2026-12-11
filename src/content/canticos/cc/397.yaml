@@ -1,34 +1,30 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 397
 titulo: Achei Descanso
 versoes:
-  - chordpro: |-
-      Ó Jesus, achei descanso
-      Em teu terno coração;
-      É manancial de gozo
-      E consolação!
-      Já cheguei a comtemplar-te,
-      E minha alma se inundou
-      Com a refulgente graça
-      Que ela em ti achou.
+  - tom: G
+    chordpro: |-
+      [G]Ó Jesus, a[C/D]chei des[D7]can-[G]so,
+      Em teu [C/D]ter - [G]no [D]co - [C/E]ra - [D/F#]ção;
+      [G]É ma[Am7]nanci[G/B]al de [C]gozo, [G/D]É con[D4]so-[D]la-[G]ção!
+      [D]Já cheguei a [D/C]contem[Am/G]plar - [G]Te,
+      [Bm]E mi[C]nha alma [Am]se i[D4]nun[D]dou
+      [D]Com a [G/B]re - [D/A]fulgen[G]te [D/A]gra[G/B]ça, Que [G/D]ela em [D4]ti [D]a-[G]chou.
 
-      Com inteira confiança
-      Te contemplo pela fé;
-      Tua mão onipotente
-      Meu refúgio é;
-      Satisfazes meus anelos
-      Supres o que me é mister;
-      Tu sossegas meus temores
-      Pelo teu poder.
+      [G]Com inteira [C/D]confi-[D7]an - [G]ça,
+      Te con[C/D]tem-[G]plo [D]pe - [C/E]la [D/F#]fé;
+      [G]Tua [Am7]mão oni[G/B]po[C]tente, [G/D]Meu re[D4]fúgio [D]é; [G]
+      [D]Satisfazes [D/C]meus [Am/G]ane - [G]los,
+      [Bm]Supres [C]o que me [Am]é mis[D4]ter; [D]
+      [D]Tu sos[G/B]se - [D/A]gas [G]meus te - [D/A]mo[G/B]res, [G/D]Pelo [D4]teu [D]po-[G]der.
 
-      Sê tu sempre meu consolo,
-      Meu constante guardião,
-      Pois os teus reais favores
-      Gozo e paz me dão.
-      Resplendor da eterna glória,
-      Fonte de perene amor,
-      Sou feliz com tua glória,
-      Cristo Salvador!
+      [G]Sê tu [C/D]sempre [D7]meu con[G]solo,
+      Meu cons[C/D]tan - [G]te [D]guar-[C/E]di - [D/F#]ão,
+      [G]Pois os [Am7]teus re[G/B]ais fa[C]vores, [G/D]Gozo e [D4]paz [D]me [G]dão.
+      [D]Resplendor da [D/C]eterna [Am/G]gló - [G]ria,
+      [Bm]Fonte [C]de pe[Am]rene a[D4]mor, [D]
+      [D]Sou fe[G/B]liz [D/A]com [G]tu - [D/A]a [G/B]glória, [G/D]Cristo, [D4]Sal-[D]va-[G]dor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

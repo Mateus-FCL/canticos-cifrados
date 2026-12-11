@@ -1,38 +1,40 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 557
 titulo: A Palavra da Vida
 versoes:
-  - chordpro: |-
-      Cristo, oh! celeste vida,
-      Manifesta o teu poder!
-      Vivifica os sem-alento,
-      Faze os mortos reviver!
-      Vida eterna - vida eterna
-      Vem a todos conceder!
-      Vem a todos conceder!
+  - tom: G
+    chordpro: |-
+      [G]Cristo, oh! celeste vida,
+      [G]Mani[C]festa o [D]teu po[G]der!
+      [G]Vivifica os sem-alento,
+      [G]Faze [C]os mortos [D]revi[G]ver!
+      [D]Vida eterna - [G]vida eterna
+      [G]Vem a todos conce[D]der!
+      [G]Vem a to[C]dos [D]conce[G]der!
 
-      Abre-nos teu santo Livro!
-      Brilhe em nós a luz dos céus!.
-      Esclarece todo o engano
-      E dos erros livra os teus!
-      Ilumina! - ilumina
-      Nossas almas, Rei dos céus!
-      Nossas almas, Rei dos céus!
+      [G]Abre-nos teu santo Livro!
+      [G]Brilhe em [C]nós a [D]luz dos [G]céus!.
+      [G]Esclarece todo o engano
+      [G]E dos [C]erros li[D]vra os [G]teus!
+      [D]Ilumina! - [G]ilumina
+      [G]Nossas almas, Rei dos [D]céus!
+      [G]Nossas al[C]mas, [D]Rei dos [G]céus!
 
-      Na leitura desta Bíblia
-      Dá-nos gozo, oh! Senhor!
-      Tendo, pelo teu ensino,
-      Comunhão em santo amor,
-      Exultemos - exultemos
-      Entoando o teu louvor!
-      Entoando o teu louvor!
+      [G]Na leitura desta Bíblia
+      [G]Dá-nos [C]gozo, [D]oh! Se[G]nhor!
+      [G]Tendo, pelo teu ensino,
+      [G]Comu[C]nhão em san[D]to a[G]mor,
+      [D]Exulte[G]mos - exultemos
+      [G]Entoando o teu lou[D]vor!
+      [G]Entoan[C]do o [D]teu lou[G]vor!
 
-      Pelo estudo da Palavra
-      Aprendemos oh! Jesus!
-      - Deus concede os belos frutos Que tua instrução produz.
-      Desfrutamos - desfrutamos
-      Alegria, vida e luz!
-      Alegria, vida e luz! Amém.
+      [G]Pelo estudo da Palavra
+      [G]Apren[C]demos [D]oh! Je[G]sus!
+      - [G]Deus concede os belos frutos Que tua instrução pro[D]duz.
+      Desfrutamos - [G]desfrutamos
+      [G]Alegria, vida e [D]luz!
+      [G]Ale[C]gria, [D]vida [G]e [C/G]luz! A[G]mém.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

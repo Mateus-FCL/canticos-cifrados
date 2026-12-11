@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 344
 titulo: Um Amigo Entre os Lírios
 versoes:
-  - chordpro: |-
-      Entre os lírios, no meio dos vales
-      'Stá um amigo, que é caro pra mim;
+  - tom: Bb
+    chordpro: |-
+      [Bb]Entre os lírios, no meio dos [F]vales
+      'S[F]tá um amigo, que é caro pra [Bb]mim;
       Quero segui-Lo, isento dos males,
       Vê-Lo no céu, com os anjos enfim.
 
       {soc: Coro}
-      Meu Salvador Jesus, Ó Filho do bom Deus;
-      Graças por Tua luz, que veio dos Céus!
-      Por mim provaste a Cruz,
-      Por mim morreste, Jesus!
+      [Bb]Meu Salvador Je[Eb]sus, Ó Fi[Bb]lho do bom Deus;
+      [Bb]Graças por Tua [Eb]luz, [F]que veio dos [Bb]Céus!
+      [Bb]Por mim provaste a [Eb]Cruz,
+      [F]Por mim morreste, Je[Bb]sus!
       {eoc}
 
-      Hoje Te busco, ó vem, revelar-me
-      A luz divina, onde estás, meu Jesus,
+      [Bb]Hoje Te busco, ó vem, reve[F]lar-me
+      [F]A luz divina, onde estás, meu Je[Bb]sus,
       Com Teu rebanho vem já a levar-me
       Para o rio que vida produz.
 
       {soc: Coro}
-      Meu Salvador Jesus, Ó Filho do bom Deus;
-      Graças por Tua luz, que veio dos Céus!
-      Por mim provaste a Cruz,
-      Por mim morreste, Jesus!
+      [Bb]Meu Salvador Je[Eb]sus, Ó Fi[Bb]lho do bom Deus;
+      [Bb]Graças por Tua [Eb]luz, [F]que veio dos [Bb]Céus!
+      [Bb]Por mim provaste a [Eb]Cruz,
+      [F]Por mim morreste, Je[Bb]sus!
       {eoc}
 
-      Ouve-me agora, Jesus mui amado,
-      Deixa-me Teu grande amor desfrutar;
+      [Bb]Ouve-me agora, Jesus mui a[F]mado,
+      [F]Deixa-me Teu grande amor desfru[Bb]tar;
       Não mais me 'scondas Teu rosto adorado,
       Pois me chamaste pra me libertar.
 
       {soc: Coro}
-      Meu Salvador Jesus, Ó Filho do bom Deus;
-      Graças por Tua luz, que veio dos Céus!
-      Por mim provaste a Cruz,
-      Por mim morreste, Jesus!
+      [Bb]Meu Salvador Je[Eb]sus, Ó Fi[Bb]lho do bom Deus;
+      [Bb]Graças por Tua [Eb]luz, [F]que veio dos [Bb]Céus!
+      [Bb]Por mim provaste a [Eb]Cruz,
+      [F]Por mim morreste, Je[Bb]sus!
       {eoc}
 
-      A voz de Cristo é pra mim mais preciosa
-      Que a voz dos anjos; e do sol a luz,
+      [Bb]A voz de Cristo é pra mim mais pre[F]ciosa
+      [F]Que a voz dos anjos; e do sol a [Bb]luz,
       Não tem o brilho da face radiosa
       Quando sorri meu amado Jesus.
 
       {soc: Coro}
-      Meu Salvador Jesus, Ó Filho do bom Deus;
-      Graças por Tua luz, que veio dos Céus!
-      Por mim provaste a Cruz,
-      Por mim morreste, Jesus!
+      [Bb]Meu Salvador Je[Eb]sus, Ó Fi[Bb]lho do bom Deus;
+      [Bb]Graças por Tua [Eb]luz, [F]que veio dos [Bb]Céus!
+      [Bb]Por mim provaste a [Eb]Cruz,
+      [F]Por mim morreste, Je[Bb]sus!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

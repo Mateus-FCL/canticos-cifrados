@@ -1,34 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 200
 titulo: O Bondoso Amigo
 versoes:
-  - chordpro: |-
-      Quão, bondoso amigo é Cristo!
-      Carregou co’a nossa dor,
-      E nos manda que levemos
-      Os cuidados ao Senhor.
-      Falta ao coração dorido
-      Gozo, paz, consolação?
-      Isso é porque não levamos
-      Tudo a Deus em oração.
+  - tom: D
+    chordpro: |-
+      [D]Quão bondoso [D/E]amigo é [G]Cristo! / [D]Carregou a nossa [A]dor,
+      [D]E nos [D7]manda que [G]levemos / [D]Os cuida[A]dos ao Se[D]nhor.
+      [A]Falta ao cora[D]ção do[D7]rido / [G]Gozo, paz, con[A]sola[A7]ção?
+      [D]Isso é por[D7]que não [G]levamos / [D]Tudo a [A]Deus em o[D]ração.
 
-      Tu estás fraco e carregado
-      De cuidados e temor?
-      A Jesus, refúgio eterno,
-      Vai com fé teu mal expor!
-      Teus amigos te desprezam?
-      Conta-Lhe isso em oração,
-      E com Seu amor tão terno,
-      Paz terás no coração.
+      [D]Tu estás fraco [D/E]e carre[G]gado / [D]De cuidados e temor?
+      [D]A Jesus, re[D7]fúgio e[G]terno, / [D]Vai com fé [A]teu mal ex[D]por!
+      [A]Teus amigos [D]te des[D7]prezam? / [G]Conta-Lhe isso em o[A]ração,[A7]
+      [D]E com Seu [D7]amor tão [G]terno, / [D]Paz te[A]rás no cora[D]ção.
 
-      Cristo é verdadeiro amigo,
-      Disto provas nos mostrou,
-      Quando pra levar consigo
-      O culpado encarnou.
-      Derramou Seu sangue puro
-      Nossa mancha pra lavar;
-      Gozo em vida e no futuro
-      NEI’ podemos alcançar.
+      [D]Cristo é verda[D/E]deiro a[G]migo, / [D]Disto provas nos mostrou,
+      [D]Quando pra le[D7]var con[G]sigo / [G]O culpado encarnou.
+      [D]Derramou Seu [D/E]sangue [G]puro / [D]Nossa mancha [A]pra lavar;
+      [A]Gozo em vida [D]e no fu[D7]turo / [G]NEI’ po[A]demos alcan[D]çar.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

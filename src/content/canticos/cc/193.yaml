@@ -1,34 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 193
 titulo: Proclamação
 versoes:
-  - chordpro: |-
-      Proclamai a todo o mundo que Jesus é Rei!
-      Proclamai! Proclamai!
-      Proclamai que suave e santa é sua magna lei!
-      Proclamai! Proclamai!
-      Proclamai que ele é nosso Salvador Jesus,
-      Pois sofreu por nós, pregando na sangrenta cruz;
-      Que ele ao reino eterno os salvou em amor conduz!
-      Proclamai! Proclamai!
+  - tom: A
+    chordpro: |-
+      Procla[A]mai a [D]todo o [A]mundo que Je[E/G#]sus é [A]Rei!
+      Procla[A]mai! [E/G#] [F#m] [B7]Procla[E]mai!
+      Procla[A]mai que su[D]ave e [A]santa é sua [E/G#]magna [A]lei!
+      Procla[A]mai! [E]Procla[A]mai!
+      Procla[E]mai que Ele é o [A]nosso Salva[E]dor [B7]Je - [E]sus,
+      Pois so[E]freu por nós, pre[A]gado na san[E]gren-[B7]ta [E]cruz,
+      Que Ele, ao [A]reino e[D]terno, os [A]salvos em amor [E/G#]con - [A]duz!
+      Procla[A/C#]mai! [E/D] [E]Procla[A]mai!
 
-      Proclamai que reina sempre nosso Salvador!
-      Proclamai! Proclamai!
-      Que por cetro de seu reino tem o santo amor!
-      Proclamai! Proclamai!
-      Proclamai aos infelizes que ele vive lá,
-      E, aos cansados e contritos, que descanso dá;
-      Proclamai aos pecadores que ele os salvará!
-      Proclamai! Proclamai!
+      Procla[A]mai que [D]reina [A]sempre nosso [E/G#]Salva[A]dor!
+      Procla[A]mai! [E/G#] [F#m] [B7]Procla[E]mai!
+      Que por [A]cetro [D]do seu [A]reino tem o [E/G#]santo a[A]mor!
+      Procla[A]mai! [E]Procla[A]mai!
+      Procla[E]mai aos infe[A]lizes que ele [E]vi - [B7]ve [E]lá,
+      E aos can[E]sados e con[A]tritos, que des[E]can-[B7]so [E]dá;
+      Procla[A]mai aos [D]peca[A]dores que ele os [E/G#]salva[A]rá!
+      Procla[A/C#]mai! [E/D] [E]Procla[A]mai!
 
-      Proclamai que em breve sobre as nuvens descerá!
-      Proclamai! Proclamai!
-      E com todos os seus santos em fulgor virá!
-      Proclamai! Proclamai!
-      E quem sem demora venham todos se render,
-      E fiéis e dedicados servos dele ser;
-      Sim, estejam prontos quando o Rei dos reis vier!
-      Proclamai! Proclamai!
+      Procla[A]mai que em [D]breve [A]sobre as nuvens [E/G#]desce[A]rá!
+      Procla[A]mai! [E/G#] [F#m] [B7]Procla[E]mai!
+      E com [A]todos [D]os seus [A]santos em ful[E/G#]gor vi[A]rá!
+      Procla[A]mai! [E]Procla[A]mai!
+      E, que [E]sem demora [A]venham todos [E]se [B7]ren-[E]der
+      E fi[E]éis e dedi[A]cados servos [E]de-[B7]le [E]ser;
+      Sim, es[A]tejam [D]prontos [A]quando o Rei dos [E/G#]reis vi[A]er!
+      Procla[A/C#]mai! [E/D] [E]Procla[A]mai!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

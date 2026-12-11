@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 121
 titulo: Maravilhoso é Jesus
 versoes:
-  - chordpro: |-
-      Maravilhoso é Jesus,
-      Da minha vida a luz,
-      Pois me salvando, me perdoando,
-      Para Sião me conduz.
+  - tom: G
+    chordpro: |-
+      [G]Maravilho[D]so é Je[G]sus,
+      [G]Da minha vida a [D]luz,
+      [D]Pois me salvando, [G]me perdoando,
+      [G]Para [D]Sião me con[G]duz.
 
       {soc: Coro}
-      Maravilhoso, sim, maravilhoso!
-      É Cristo, pois salvou-me a mim!
-      Maravilhoso e mui glorioso,
-      É Cristo, que vive em mim.
+      [G]Maravilhoso, sim, [B]maravi[C]lhoso!
+      É [G]Cristo, pois salvou-me a [D]mim!
+      [G]Maravilhoso e [B]mui glo[C]rioso,
+      É [G/D]Cristo, que [D]vive em [G]mim.
       {eoc}
 
-      Nunca podia saber,
-      Qual é o grande prazer,
-      Dum que perdido, arrependido,
-      A graça vem receber.
+      [G]Nunca po[D]dia sa[G]ber,
+      [G]Qual é o grande pra[D]zer,
+      [D]Dum que perdido, [G]arrependido,
+      [G]A graça [D]vem rece[G]ber.
 
       {soc: Coro}
-      Maravilhoso, sim, maravilhoso!
-      É Cristo, pois salvou-me a mim!
-      Maravilhoso e mui glorioso,
-      É Cristo, que vive em mim.
+      [G]Maravilhoso, sim, [B]maravi[C]lhoso!
+      É [G]Cristo, pois salvou-me a [D]mim!
+      [G]Maravilhoso e [B]mui glo[C]rioso,
+      É [G/D]Cristo, que [D]vive em [G]mim.
       {eoc}
 
-      Ele nas trevas me achou,
-      Eternamente me amou;
-      Vida abundante, gozo bastante.
-      Tenho por quem me salvou.
+      [G]Ele nas [D]trevas me a[G]chou,
+      [G]Eternamente me a[D]mou;
+      [D]Vida abundante, [G]gozo bastante.
+      [G]Tenho por [D]quem me sal[G]vou.
 
       {soc: Coro}
-      Maravilhoso, sim, maravilhoso!
-      É Cristo, pois salvou-me a mim!
-      Maravilhoso e mui glorioso,
-      É Cristo, que vive em mim.
+      [G]Maravilhoso, sim, [B]maravi[C]lhoso!
+      É [G]Cristo, pois salvou-me a [D]mim!
+      [G]Maravilhoso e [B]mui glo[C]rioso,
+      É [G/D]Cristo, que [D]vive em [G]mim.
       {eoc}
 
-      Cristo é tudo pra mim,
-      Também será para ti;
-      Vou caminhando, sempre O louvando,
-      Pois Ele salvou-me a mim!
+      [G]Cristo é [D]tudo pra [G]mim,
+      [G]Também será para [D]ti;
+      [D]Vou caminhando, [G]sempre O louvando,
+      [G]Pois Ele sal[D]vou-me a [G]mim!
 
       {soc: Coro}
-      Maravilhoso, sim, maravilhoso!
-      É Cristo, pois salvou-me a mim!
-      Maravilhoso e mui glorioso,
-      É Cristo, que vive em mim.
+      [G]Maravilhoso, sim, [B]maravi[C]lhoso!
+      É [G]Cristo, pois salvou-me a [D]mim!
+      [G]Maravilhoso e [B]mui glo[C]rioso,
+      É [G/D]Cristo, que [D]vive em [G]mim.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

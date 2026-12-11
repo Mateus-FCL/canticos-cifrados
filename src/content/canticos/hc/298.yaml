@@ -1,67 +1,69 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 298
 titulo: Avante, Servos de Jesus
 versoes:
-  - chordpro: |-
-      Avante, servos de Jesus, por nosso Deus;
-      Nas trevas brilhe vossa luz, a luz lá dos céus.
+  - tom: Bb
+    chordpro: |-
+      A[Bb]vante, servos [Eb]de Je[Bb]sus, [F]por nosso [Bb]Deus;
+      Nas [Bb]trevas brilhe [Eb]vossa [Bb]luz, a [F]luz lá dos [Bb]céus.
 
       {soc: Coro}
-      Glória a Deus, pois vencerei,
-      Glória a Deus, pois vencerei,
-      Triunfante sigo, levando a cruz!
-      Glória a Deus, pois vencerei,
-      Glória a Deus, pois vencerei,
-      Em nome de Jesus!
+      Glória a [Bb]Deus, pois vencerei,
+      Glória a [Eb]Deus, pois vencerei,
+      Triun[F]fante sigo, le[Bb]vando a cruz!
+      Glória a [Bb]Deus, pois vencerei,
+      Glória a [Eb]Deus, pois vencerei,
+      Em [F]nome de Je[Bb]sus!
       {eoc}
 
-      Levanta ,Josué pendão. com mui valor;
-      E o inimigo foge, então, com grande pavor.
+      Le[Bb]vanta ,Jo[Eb]sué pen[Bb]dão. [F]com mui va[Bb]lor;
+      E [Bb]o inimigo [Eb]foge, en[Bb]tão, com [F]grande pa[Bb]vor.
 
       {soc: Coro}
-      Glória a Deus, pois vencerei,
-      Glória a Deus, pois vencerei,
-      Triunfante sigo, levando a cruz!
-      Glória a Deus, pois vencerei,
-      Glória a Deus, pois vencerei,
-      Em nome de Jesus!
+      Glória a [Bb]Deus, pois vencerei,
+      Glória a [Eb]Deus, pois vencerei,
+      Triun[F]fante sigo, le[Bb]vando a cruz!
+      Glória a [Bb]Deus, pois vencerei,
+      Glória a [Eb]Deus, pois vencerei,
+      Em [F]nome de Je[Bb]sus!
       {eoc}
 
-      Sai com trezentos Gideão, a combater;
-      Os midianitas logo vão a guerra perder.
+      Sai [Bb]com trezentos [Eb]Gi[Bb]deão, [F]a comba[Bb]ter;
+      Os [Bb]midiani[Eb]tas logo [Bb]vão a [F]guerra per[Bb]der.
 
       {soc: Coro}
-      Glória a Deus, pois vencerei,
-      Glória a Deus, pois vencerei,
-      Triunfante sigo, levando a cruz!
-      Glória a Deus, pois vencerei,
-      Glória a Deus, pois vencerei,
-      Em nome de Jesus!
+      Glória a [Bb]Deus, pois vencerei,
+      Glória a [Eb]Deus, pois vencerei,
+      Triun[F]fante sigo, le[Bb]vando a cruz!
+      Glória a [Bb]Deus, pois vencerei,
+      Glória a [Eb]Deus, pois vencerei,
+      Em [F]nome de Je[Bb]sus!
       {eoc}
 
-      Golias mui soberbo está, zomba de Deus.
-      Mas vem Davi, e nele dá, com ajuda do céu.
+      Go[Bb]lias mui so[Eb]berbo [Bb]está, [F]zomba de [Bb]Deus.
+      Mas [Bb]vem Davi, e [Eb]nele [Bb]dá, com a[F]juda do [Bb]céu.
 
       {soc: Coro}
-      Glória a Deus, pois vencerei,
-      Glória a Deus, pois vencerei,
-      Triunfante sigo, levando a cruz!
-      Glória a Deus, pois vencerei,
-      Glória a Deus, pois vencerei,
-      Em nome de Jesus!
+      Glória a [Bb]Deus, pois vencerei,
+      Glória a [Eb]Deus, pois vencerei,
+      Triun[F]fante sigo, le[Bb]vando a cruz!
+      Glória a [Bb]Deus, pois vencerei,
+      Glória a [Eb]Deus, pois vencerei,
+      Em [F]nome de Je[Bb]sus!
       {eoc}
 
-      Cerrai fileiras, ó fiéis, sempre avançai;
-      No céu coroas e lauréis, Jesus vai nos dar.
+      Cer[Bb]rai filei[Eb]ras, ó [Bb]fiéis, [F]sempre avan[Bb]çai;
+      No [Bb]céu coroas [Eb]e lau[Bb]réis, Je[F]sus vai nos [Bb]dar.
 
       {soc: Coro}
-      Glória a Deus, pois vencerei,
-      Glória a Deus, pois vencerei,
-      Triunfante sigo, levando a cruz!
-      Glória a Deus, pois vencerei,
-      Glória a Deus, pois vencerei,
-      Em nome de Jesus!
+      Glória a [Bb]Deus, pois vencerei,
+      Glória a [Eb]Deus, pois vencerei,
+      Triun[F]fante sigo, le[Bb]vando a cruz!
+      Glória a [Bb]Deus, pois vencerei,
+      Glória a [Eb]Deus, pois vencerei,
+      Em [F]nome de Je[Bb]sus!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

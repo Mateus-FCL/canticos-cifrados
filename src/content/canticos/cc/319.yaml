@@ -1,40 +1,38 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 319
 titulo: Abrigo Perfeito
 pessoas:
   - Charles Hutchison Gabriel (1856-1932)
 versoes:
-  - chordpro: |-
-      Deus é meu abrigo em todo vendaval,
-      NEle tenho pois toda proteção.
-      Vivo confiando em Seu poder real,
-      Sem qualquer perturbação.
+  - tom: G
+    chordpro: |-
+      [G]Deus é meu a[G/B]brigo em todo [C]venda[G]val,
+      [D7]Nele tenho, pois, toda prote[G]ção;
+      [G]Vivo confi[G/B]ando em seu po[C]der re[G]al,
+      [D7]Sem qualquer pertur[G]bação.
 
-      Deus me guiará, guiará sim Deus me guiará;
-      Deus me guardará, o meu Deus me guardará!
+      {soc: Coro}
+      [G]Deus [G/B] me gui[Am/C]ará,
+      [D7]Guiará, sim, [G]Deus me [C/G]gui[G]ará;
+      [G]Deus [G/B] me guar[Am/C]da[A/C#]rá,
+      [D]O meu Deus me guar[G]da[C/G]rá! [G]
+      {eoc}
 
-      Os perigos que me cercam muitos são,
-      Fortes tentações assaltar-me vem!
-      Hostes infernais, formadas sempre estão,
-      Combatendo todo o bem.
+      [G]Os perigos [G/B]que me cercam [C]muitos [G]são,
+      [D7]Fortes tentações assaltar-me [G]vêm!
+      [G]Hostes infer[G/B]nais formadas [C]sempre es[G]tão,
+      [D7]Combatendo todo [G]bem!
 
-      Deus me guiará, guiará sim Deus me guiará;
-      Deus me guardará, o meu Deus me guardará!
+      [G]O meu Deus não me [G/B]abandona[C]rá, po[G]rém,
+      [D7]Onde o mal poder tenha de ata[G]car;
+      [G]Ele me pro[G/B]tege como [C]lhe con[G]vém,
+      [D7]Nunca irei desani[G]mar!
 
-      O meu Deus não me abandonará porém,
-      Onde o mal poder tenha de atacar.
-      Ele me protege como Lhe conveém, nunca irei desanimar.
-
-      Deus me guiará, Guiará sim Deus me guiará;
-      Deus me guardará, o meu Deus me guardará!
-
-      Eu guardadeo estou andando em seu amor,
-      Abrigado em seu divinal poder.
-      Sim prossigo vitorioso sem pavor,
-      Por não ter de que temer.
-
-      Deus me guiará, guiará sim Deus me guiará;
-      Deus me guardará, o meu Deus me guardará!
+      [G]Eu guardado es[G/B]tou, andando em [C]seu a[G]mor,
+      [D7]Abrigado em seu divinal po[G]der;
+      [G]Sim, prossigo [G/B]vitorioso, [C]sem pa[G]vor,
+      [D7]Por não ter de que te[G]mer!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

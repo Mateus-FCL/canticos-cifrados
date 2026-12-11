@@ -1,44 +1,46 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 306
 titulo: A Palavra de Deus é um Tesouro
 versoes:
-  - chordpro: |-
-      A Palavra de Deus é para mim
-      Um tesouro sem igual em valor!
-      Fala do amor de Deus, do amor que não tem fim;
-      Mais precioso do que ouro é este amor!
+  - tom: Bb
+    chordpro: |-
+      [Bb]A Palavra de Deus é para [Cm]mim
+      [F]Um tesouro sem igual em va[Bb]lor!
+      [Bb]Fala do a[Cm]mor de Deus, [F]do amor que [Bb]não tem fim;
+      [Bb]Mais precioso do que ouro [F]é este a[Bb]mor!
 
       {soc: Coro}
-      A Palavra de Deus é doce, mais que o mel,
-      O que a toma pela fé há de ser fiel,
-      Porque Deus nos concedeu o Emanuel,
-      Rocha viva donde mana leite e mel.
+      [Bb]A Palavra de Deus é doce, mais que o [Cm]mel,
+      [F]O que a toma pela fé há de ser [Bb]fiel,
+      [Bb]Porque Deus nos concedeu o Ema[Eb]nuel,
+      [Eb]Rocha vi[Bb]va donde mana [F]leite e [Bb]mel.
       {eoc}
 
-      Luz que guia pela senda da paz,
-      E alumia os que em trevas estão;
-      Lâmpada que nos faz ver os ardis de Satanás,
-      E que brilha mesmo na escuridão.
+      [Bb]Luz que guia pela senda da [Cm]paz,
+      [F]E alumia os que em trevas es[Bb]tão;
+      [Bb]Lâmpada que [Cm]nos faz ver [F]os ardis de [Bb]Satanás,
+      [Bb]E que brilha mesmo na es[F]curi[Bb]dão.
 
       {soc: Coro}
-      A Palavra de Deus é doce, mais que o mel,
-      O que a toma pela fé há de ser fiel,
-      Porque Deus nos concedeu o Emanuel,
-      Rocha viva donde mana leite e mel.
+      [Bb]A Palavra de Deus é doce, mais que o [Cm]mel,
+      [F]O que a toma pela fé há de ser [Bb]fiel,
+      [Bb]Porque Deus nos concedeu o Ema[Eb]nuel,
+      [Eb]Rocha vi[Bb]va donde mana [F]leite e [Bb]mel.
       {eoc}
 
-      É um farol que sempre resplandeceu.
-      E que mostra o porto da salvação;
-      Quem na arca já entrou
-      e do mundo se esqueceu,
-      Chegará por certo à eternal mansão.
+      É um farol que sempre resplande[Cm]ceu.
+      [F]E que mostra o porto da salva[Bb]ção;
+      [Bb]Quem na ar[Cm]ca já entrou
+      [F]e do mundo [Bb]se esqueceu,
+      [Bb]Chegará por certo à eter[F]nal man[Bb]são.
 
       {soc: Coro}
-      A Palavra de Deus é doce, mais que o mel,
-      O que a toma pela fé há de ser fiel,
-      Porque Deus nos concedeu o Emanuel,
-      Rocha viva donde mana leite e mel.
+      [Bb]A Palavra de Deus é doce, mais que o [Cm]mel,
+      [F]O que a toma pela fé há de ser [Bb]fiel,
+      [Bb]Porque Deus nos concedeu o Ema[Eb]nuel,
+      [Eb]Rocha vi[Bb]va donde mana [F]leite e [Bb]mel.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

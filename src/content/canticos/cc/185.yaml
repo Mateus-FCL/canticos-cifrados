@@ -1,32 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 185
 titulo: Somente Cristo
 versoes:
-  - chordpro: |-
-      Somente Cristo é Salvador,
-      Nem outro conhecemos;
-      Morreu por nós, em santo amor,
-      E vida nEle temos.
+  - tom: G
+    chordpro: |-
+      [G]Somente Cristo é [D4]Salva[D]dor,
+      Nem outro conhe[C/G]ce - [G]mos;
+      Mor[G]reu por [G/B]nós, em [C]santo amor,
+      E [G]vida [C/D]nEle [D7]te - [G]mos.
 
-      Os homens santos e fiéis
-      Nós sempre respeitamos;
-      Mas a Jesus, o Rei dos reis,
-      Humildes adoramos.
+      {soc: Coro}
+      Je[G]sus, Je[C]sus é o [D7/4]Salva[D7]dor,
+      E [Am]nem há [D7]outro [C/G]Media[G]dor;
+      Foi [G]Ele que por [G/B]nós mor[C]reu,
+      [C#°]E [G/D]vivo está por [D7]nós no [G]céu.
+      {eoc}
 
-      Jesus, Jesus é o Salvador,
-      E nem há outro Mediador;
-      Foi Ele que por nós morreu,
-      E vivo está por nós no céu.
+      Os [G]homens santos [D4]e fi[D]éis,
+      Nós sempre respei[C/G]ta - [G]mos;
+      Mas [G]a Je[G/B]sus, o [C]Rei dos reis,
+      Hu[G]mildes [C/D]ado[D7]ra - [G]mos.
 
-      A Deus fazemos oração;
-      Só Ele quer e pode
-      Valer-nos na tribulação;
-      Aos seus, Deus sempre acode.
+      A [G]Deus fazemos [D4]ora[D]ção;
+      Só Ele quer e [C/G]po - [G]de
+      Va[G]ler-nos [G/B]na tri[C]bulação;
+      Aos [G]Seus, Deus [C/D]sempre [D7]aco-[G]de.
 
-      No santo sangue de Jesus
-      Confia todo crente;
-      O que Ele fez na dura cruz
-      Pra sempre é suficiente.
+      No [G]santo sangue [D4]de Je[D]sus
+      Confia todo [C/G]cren - [G]te;
+      O [G]que [G/B]Ele fez na [C]dura cruz,
+      Pra [G]sempre é [C/D]sufi[D7]cien - [G]te.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

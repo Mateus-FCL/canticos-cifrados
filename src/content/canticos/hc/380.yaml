@@ -1,71 +1,73 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 380
 titulo: Abraão e Seu Sacrifício
 versoes:
-  - chordpro: |-
-      Debaixo dumas mui formosas tamareiras,
-      Estando já Berseba na escuridão.
-      As aves escutando, entre as roseiras,
-      Se vê andar o patriarca Abraão.
-      Seu coração perante Deus está aflito,
-      Pois quer que O sirvamos sem murmuração;
-      E por amor pergunta ao Senhor bendito:
-      "O meu amado filho queres Tu, então?"
+  - tom: G
+    chordpro: |-
+      Debaixo [G]dumas mui formo[C]sas tama[G]reiras,
+      Estando [D]já Berseba na escuri[G]dão.
+      As aves [G]escutando, en[C]tre as ro[Em]sei[C]ras,
+      Se vê an[D]dar o patriarca A[G]braão.
+      Seu cora[C]ção perante Deus está a[G]flito,
+      Pois quer que [A]O sirvamos sem murmura[D]ção;
+      E por a[G]mor pergunta [C]ao Senhor ben[G]dito:
+      "O meu a[D]mado filho queres Tu, en[G]tão?"
 
-      A voz de Jeová potente é ouvida:
-      “O teu Isaque oferece para Mim,
-      Embora fiques com tu’alma dolorida,
-      Pois te abençoo se fizeres tu assim”.
-      De abatido Abraão se torna forte
-      E Canta hinos, pois com fé medita já:
-      “Deus pode o meu filho libertar da morte!”
-      E não temendo, segue para Moriá.
+      A voz de [G]Jeová po[C]tente é ou[G]vida:
+      “O teu I[D]saque oferece para [G]Mim,
+      Embora fi[G]ques com tu’[C]alma dolo[Em]ri[C]da,
+      Pois te aben[D]çoo se fizeres tu as[G]sim”.
+      De aba[C]tido Abraão se torna [G]forte
+      E Canta [A]hinos, pois com fé medita [D]já:
+      “Deus pode [G]o meu filho [C]libertar da [G]morte!”
+      E não te[D]mendo, segue para Mo[G]riá.
 
-      Ao pé do monte do supremo sacrifício,
-      Profunda duvida entrou em Abraão:
-      “Irei perder da minha vida o beneficio?”
-      E triste começou subir com lentidão,
-      Pois ia dar, do coração a esperança
-      - No seu outono, sacrifício duma flor,&
-      Assim levou o seu cordeiro à matança,
-      Em obediência ao mandato do Senhor.
+      Ao pé do [G]monte do su[C]premo sacri[G]fício,
+      Profunda [D]duvida entrou em A[G]braão:
+      “Irei per[G]der da minha [C]vida o bene[Em]fi[C]cio?”
+      E triste [D]começou subir com lenti[G]dão,
+      Pois ia [C]dar, do coração a espe[G]rança
+      - No seu ou[A]tono, sacrifício duma [D]flor,&
+      Assim le[G]vou o seu cor[C]deiro à ma[G]tança,
+      Em obe[D]diência ao mandato do Se[G]nhor.
 
-      Isaque com a lenha, presto vai na frente,
-      Oh! Quanto é formoso para Abraão!
-      Mas eis que volta p’ra seu pai suavemente
-      E lhe dirige esta interrogação:
-      “O fogo e a lenha estou vendo que trouxemos,
-      Mas o cordeiro d’holocausto onde está?”
-      E a resposta de Abraão na Bíblia temos:
-      “Meu filho, Deus pra Si, Cordeiro proverá"
+      Isaque [G]com a lenha, [C]presto vai na [G]frente,
+      Oh! Quanto [D]é formoso para A[G]braão!
+      Mas eis que [G]volta p’ra seu [C]pai suave[Em]men[C]te
+      E lhe di[D]rige esta interroga[G]ção:
+      “O fogo e a [C]lenha estou vendo que trou[G]xemos,
+      Mas o cor[A]deiro d’holocausto onde es[D]tá?”
+      E a res[G]posta de A[C]braão na Bíblia [G]temos:
+      “Meu filho, [D]Deus pra Si, Cordeiro prove[G]rá"
       .
 
-      Chegando Abraão aonde Deus mandara,
-      Fez um altar e nele a lenha arrumou:
-      E a seu filho, que já dantes amarrara,
-      Tomando nos seus braços sobre o altar deitou,
-      Mas quando Abraão foi para imolá-lo,
-      O Anjo do Senhor bradou-lhe desde os céus:
-      “A tua mão, ó não estendas p’ra matá-lo;
-      Porquanto eu agora sei que temes Deus”.
+      Chegando [G]Abraão [C]aonde Deus man[G]dara,
+      Fez um al[D]tar e nele a lenha arru[G]mou:
+      E a seu [G]filho, que já [C]dantes amar[Em]ra[C]ra,
+      Tomando [D]nos seus braços sobre o altar dei[G]tou,
+      Mas quando [C]Abraão foi para imo[G]lá-lo,
+      O Anjo [A]do Senhor bradou-lhe desde os [D]céus:
+      “A tua [G]mão, ó não es[C]tendas p’ra ma[G]tá-lo;
+      Porquanto [D]eu agora sei que temes [G]Deus”.
 
-      Erguendo Abraão seus olhos de repente,
-      Vê um cordeiro, que no mato preso está,
-      E o tomando, oferece-o alegremente;
-      Assim “No monte do Senhor se proverá”.
-      A voz do Anjo é ouvida novamente;
-      “Diz o Senhor: Porque fizeste esta ação,
-      Deveras, Eu abençoarei a tua semente,
-      E nela, as nações benditas se farão”.
+      Erguendo [G]Abraão seus [C]olhos de re[G]pente,
+      Vê um cor[D]deiro, que no mato preso es[G]tá,
+      E o to[G]mando, ofe[C]rece-o alegre[Em]men[C]te;
+      Assim “No [D]monte do Senhor se prove[G]rá”.
+      A voz do [C]Anjo é ouvida nova[G]mente;
+      “Diz o Se[A]nhor: Porque fizeste esta a[D]ção,
+      Deveras, [G]Eu abençoa[C]rei a tua se[G]mente,
+      E nela, [D]as nações benditas se fa[G]rão”.
 
-      O nosso Isaque oferecemos com firmeza
-      No Moriá onde finda o ideal,
-      Pois foi ali que alcançaram fortaleza,
-      Os vencedores, sob canto angelical;
-      Ali, o nosso Deus jurou fidelidade,
-      Também os santos se encheram de valor,
-      E só teremos a perfeita santidade,
-      Depois que formos para o monte do Senhor.
+      O nosso I[G]saque ofere[C]cemos com fir[G]meza
+      No Mo[D]riá onde finda o i[G]deal,
+      Pois foi a[G]li que alcan[C]çaram forta[Em]le[C]za,
+      Os vence[D]dores, sob canto angeli[G]cal;
+      Ali, o [C]nosso Deus jurou fideli[G]dade,
+      Também os [A]santos se encheram de va[D]lor,
+      E só te[G]remos a per[C]feita santi[G]dade,
+      Depois que [D]formos para o monte do Se[G]nhor.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

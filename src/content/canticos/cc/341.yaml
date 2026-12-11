@@ -1,32 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 341
 titulo: Socorro Divino
 versoes:
-  - chordpro: |-
-      No meu viver é ajudador
-      Meu Pai dos céus, meu bom Senhor;
-      A minha vida toda vê,
-      E quer fazer-me bem, eu sei.
+  - tom: F
+    chordpro: |-
+      [F]No meu viver é [Bb]aju[F]da[Dm7]dor
+      Meu Pai dos [Gm7]céus, [C7] meu bom Se[F]nhor; [Bb/C]
+      A minha [F]vi - [A7]da toda [Dm]vê, [B°]
+      E quer fa[F/C]zer-me [Bb/C]bem, eu [F]sei.
 
-      As minhas lutas Ele vê,
-      E sempre ajuda por mercê;
-      Do meu pesar é sabedor,
-      E logo vem me dar vigor.
+      {soc: Coro}
+      Oh! quer-me [C7]bem, sim, quer-me [F]bem; [Am7]
+      Em [Dm7]compai[Gm7]xão [C7] valer-me [F]vem; [Bb/C]
+      Na minha [F]dor, e [F/A]dissa[Bb]bor,
+      [Bbm]Meu [F]Pai, vi[G7/9]gia [C7]com a[F]mor.
+      {eoc}
 
-      Oh, quer-me bem, sim, quer-me bem!
-      Em compaixão valer-me vem;
-      Na minha dor e dissabor
-      Meu Pai vigia com amor.
+      [Bb/C]As minhas [F]lutas [Bb]Ele [F]vê, [Dm7]
+      E sempre a[Gm7]juda [C7] por mer[F]cê; [Bb/C]
+      Do meu pe[F]sar [A7] é sabe[Dm7]dor, [B°]
+      E logo [F/C]vem me [Bb/C]dar vi[F]gor.
 
-      As culpas e fraquezas vê,
-      Os erros contra sua lei;
-      Não tarda a vir com seu perdão
-      O grande Deus de compaixão.
+      [Bb/C]As culpas [F]e fra[Bb]quezas [F]vê, [Dm7]
+      Os erros [Gm7]con - [C7] tra sua [F]lei; [Bb/C]
+      Não tarda a [F]vir [A7] com seu per[Dm]dão [B°]
+      O grande [F/C]Deus de [Bb/C]compai[F]xão.
 
-      Vai, pois, buscar, ó meu irmão,
-      Divina paz em aflição;
-      De todo mal te livrará
-      O teu Senhor, que perto está.
+      [Bb/C]Vai, pois, [F]bus[Bb]car, ó meu [F]irmão, [Dm7]
+      Divina [Gm7]paz [C7] em afli[F]ção; [Bb/C]
+      De todo [F]mal [A7] te livra[Dm]rá, [B°]
+      O teu Se[F/C]nhor, que [Bb/C]perto es[F]tá.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

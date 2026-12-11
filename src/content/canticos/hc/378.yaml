@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 378
 titulo: As Pisadas do Mestre
 versoes:
-  - chordpro: |-
-      Quero seguir as pisadas do Mestre.
-      Quero ir após o meu Rei e Senhor,
-      Para que no Seu poder me adestre,
-      Eu vou orando ao meu Redentor.
+  - tom: Db
+    chordpro: |-
+      [Db]Quero seguir as pisadas do Mestre.
+      [Db]Quero ir após o meu Rei e Se[Ab]nhor,
+      [Db]Para que no Seu po[Gb]der me adestre,
+      [Db]Eu vou o[Gb]rando ao [Ab]meu Reden[Db]tor.
 
       {soc: Coro}
-      Quão doce é seguir as pisadas do Mestre
-      Na bendita luz, perto de Jesus!
-      Quão doce é seguir as pisadas do Mestre,
-      E levar a Cruz!
+      Quão [Gb]doce é seguir as [Db]pisadas do Mestre
+      [Ab]Na bendita luz, [Db]perto de Jesus!
+      Quão [Gb]doce é seguir as pi[Db]sadas do Mestre,
+      [Ab]E levar a [Db]Cruz!
       {eoc}
 
-      Ando mais perto de Um que me guia,
-      Quando o maligno me vem enganar;
-      Que me sustenta na grande porfia.
-      Devo por isso, o Seu nome exaltar!
+      [Db]Ando mais perto de Um que me guia,
+      [Db]Quando o maligno me vem enga[Ab]nar;
+      [Db]Que me sustenta na [Gb]grande porfia.
+      [Db]Devo [Gb]por isso, o Seu [Ab]nome exal[Db]tar!
 
       {soc: Coro}
-      Quão doce é seguir as pisadas do Mestre
-      Na bendita luz, perto de Jesus!
-      Quão doce é seguir as pisadas do Mestre,
-      E levar a Cruz!
+      Quão [Gb]doce é seguir as [Db]pisadas do Mestre
+      [Ab]Na bendita luz, [Db]perto de Jesus!
+      Quão [Gb]doce é seguir as pi[Db]sadas do Mestre,
+      [Ab]E levar a [Db]Cruz!
       {eoc}
 
-      Sigo Seus passos de terno carinho,
-      Misericórdia, amor e mansidão;
-      Qual ave que vai em busca do ninho,
-      Eu me dirijo à santa Sião.
+      [Db]Sigo Seus passos de terno carinho,
+      [Db]Misericórdia, amor e mansi[Ab]dão;
+      [Db]Qual ave que vai em [Gb]busca do ninho,
+      [Db]Eu me di[Gb]rijo à [Ab]santa [Db]Sião.
 
       {soc: Coro}
-      Quão doce é seguir as pisadas do Mestre
-      Na bendita luz, perto de Jesus!
-      Quão doce é seguir as pisadas do Mestre,
-      E levar a Cruz!
+      Quão [Gb]doce é seguir as [Db]pisadas do Mestre
+      [Ab]Na bendita luz, [Db]perto de Jesus!
+      Quão [Gb]doce é seguir as pi[Db]sadas do Mestre,
+      [Ab]E levar a [Db]Cruz!
       {eoc}
 
-      Quero seguir as pisadas de Cristo,
-      Sempre acima desejo galgar.
-      Para Sião, que por fé eu avisto.
-      Onde pra sempre eu vou descansar.
+      [Db]Quero seguir as pisadas de Cristo,
+      [Db]Sempre acima desejo gal[Ab]gar.
+      [Db]Para Sião, que [Gb]por fé eu avisto.
+      [Db]Onde pra [Gb]sempre eu [Ab]vou descan[Db]sar.
 
       {soc: Coro}
-      Quão doce é seguir as pisadas do Mestre
-      Na bendita luz, perto de Jesus!
-      Quão doce é seguir as pisadas do Mestre,
-      E levar a Cruz!
+      Quão [Gb]doce é seguir as [Db]pisadas do Mestre
+      [Ab]Na bendita luz, [Db]perto de Jesus!
+      Quão [Gb]doce é seguir as pi[Db]sadas do Mestre,
+      [Ab]E levar a [Db]Cruz!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

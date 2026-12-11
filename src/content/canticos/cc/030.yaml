@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 30
 titulo: Noite de Paz
@@ -6,26 +6,21 @@ pessoas:
   - Franz Xavier Gruber (1787-1863)
   - Joseph Mohr (1792-1848)
 versoes:
-  - chordpro: |-
-      Tudo é paz tudo amor!
-      Dormem todos em redor,
-      Em Belém Jesus nasceu,
-      Rei da paz da terra e céu!
-      Nosso Salvador,
-      É Jesus Senhor!
+  - tom: C
+    chordpro: |-
+      [C]Tudo é paz! Tudo amor!
+      [G7]Dormem todos [C]em redor; [F]Em Belém Je[C]sus nasceu,
+      [F]Rei da paz, da [C]terra e céu;
+      [G7]Nosso Sal[G#°]va - [Am]dor [D7/9] [C/G]É Je[G7]sus, Se[F/C]nhor. [C]
 
-      Glória a Deus, glória a Deus!
-      Cantam anjos lá no céu!
-      Boas novas de perdão,
-      Graça excelsa, salvação;
-      Prova deste amor,
-      Dá o Redentor.
+      [C]“Glória a Deus! Glória a Deus!”
+      [G7]Cantam anjos [C]lá nos céus; [F]Boas novas [C]de perdão,
+      [F]Graça excelsa, [C]salvação;
+      [G7]Prova deste [G#°]a - [Am]mor [D7/9] [C/G]Dá o [G7]Reden[F/C]tor. [C]
 
-      Rei da paz, Rei de amor,
-      Deste mundo Criador!
-      Vinde todos Lhe pedir,
-      Que nos venha conduzir,
-      Deste mundo a luz,
-      É o Senhor Jesus.
+      [C]Rei da paz, Rei de amor, [G7]Deste mundo [C]Criador;
+      [F]Vinde todos [C]lhe pedir [F]Que nos venha [C]conduzir;
+      [G7]Deste mundo [G#°]a [Am]luz [D7/9] [C/G]É o Se[G7]nhor Je[F/C]sus. [C]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

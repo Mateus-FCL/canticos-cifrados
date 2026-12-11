@@ -1,29 +1,43 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 310
 titulo: Em Teus Braços
 versoes:
-  - chordpro: |-
-      Em Teus braços eu me escondo, onde sempre quero estar;
-      Ao Teu lado protegido, eu desejo caminhar.
-      Inimigos me perseguem, eu sucumbo ó Salvador
-      Muito aflito Te suplico: Auxilia-me Senhor!
+  - tom: F
+    chordpro: |-
+      [F]Em teus braços [F#°]eu me es[Gm]con[Gm/F]do,
+      Onde [C/E]sempre [Bb/C]quero es[F]tar; [Bb/C]
+      Ao [F]teu [F#°]lado [Gm]prote[Gm/F]gido
+      Eu de[C/E]sejo [Bb/C]cami[F]nhar.
+      [A7]Ini[Dm]migos [Dm/C]me per[Gm6/Bb]seguem,
+      Eu su[A7/4]cumbo, [A7]ó [Dm]Salva[Em5-/7]dor!
+      [A7]Muito a[Dm]flito, [Dm/F]Te supli[Gm6]co:
+      Auxi[A7/4]li - [A7]a - me, [Dm]Se[C7]nhor!
 
-      {c: Coro}
-      Em Teus braços eu me escondo, onde sempre quero estar;
-      Ao Teu lado protegido, eu desejo caminhar.
+      {soc: Coro}
+      [F]Em teus braços [F#°]eu me es[Gm]con[Gm/F]do,
+      Onde [C/E]sempre [Bb/C]quero es[F]tar; [Bb/C]
+      Ao [F]teu [F#°]lado [Gm]prote[Gm/F]gido
+      Eu de[C/E]sejo [Bb/C]cami[F]nhar.
+      {eoc}
 
-      Em Teus braços eu me escondo, pois sem Ti não posso andar;
-      Com o coração aflito venho a Ti para implorar.
-      Oh! escuta Cristo os rogos que Te faço com fervor!
-      Dá-me abrigo nos Teus braços, e protege-me Senhor!
+      [F]Em teus braços [F#°]eu me es[Gm]con[Gm/F]do,
+      Pois sem [C/E]Ti não [Bb/C]posso an[F]dar; [Bb/C]
+      Com o [F]cora[F#°]ção a[Gm]fli[Gm/F]to,
+      Venho a [C/E]Ti para [Bb/C]implo[F]rar:
+      [A7]Oh! es[Dm]cuta, [Dm/C]Cristo, os [Gm6/Bb]rogos,
+      Que te [A7/4]faço [A7]com [Dm]fer[Em5-/7]vor!
+      [A7]Dá-me a[Dm]brigo [Dm/F]nos teus [Gm6]braços
+      E pro[A7/4]tege-[A7]me Se[Dm]nhor [C7]
 
-      Em Teus braços eu me escondo, onde possa repousar
-      A minha alma tão cansada e um abrigo possa achar.
-      Já eu creio que me atendes, eu confio em Ti Senhor;
-      Nos Teus braços abrigado bem seguro estou Senhor!
-
-      W.A.Huntley
-      George Birdseye
+      [F]Em teus braços [F#°]eu me es[Gm]con[Gm/F]do,
+      Onde [C/E]possa [Bb/C]repou[F]sar, [Bb/C]
+      A mi[F]nha alma [F#°]tão can[Gm]sa[Gm/F]da
+      E um a[C/E]brigo [Bb/C]possa a[F]char.
+      [A7]Já eu [Dm]creio [Dm/C]que me a[Gm6/Bb]tendes,
+      Eu con[A7/4]fio [A7]em ti, [Dm]Se[Em5-/7]nhor;
+      [A7]Nos teus [Dm]braços [Dm/F]abri - [Gm6]gado
+      Bem se[A7/4]guro es[A7]tou, Se[Dm]nhor! [C7]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

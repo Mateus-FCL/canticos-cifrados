@@ -1,32 +1,32 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 493
 titulo: No Paraíso
 versoes:
-  - chordpro: |-
-      No paraíso do cristão,
-      Prazeres santos há;
-      E muitos meus queridos lá estão,
-      Os quais me esperam já.
+  - tom: D
+    chordpro: |-
+      [D]No paraíso [G]do [A]cris[D]tão, [D/F#]Pra - [G]zeres san[G/A]tos [D]há;
+      E [D]muitos [G]meus que[A]ridos [D]lá [A/C#]es - [Bm]tão,
+      [G]Os [D/A]quais me es[A]peram [D]já.
 
-      Às portas de Jerusalém
-      Meu Salvador está;
-      Seus ternos braços sempre abertos tem,
-      Os quais me esperam lá.
+      {soc: Coro}
+      Es[D/F#]peram [G]lá, esperam [D]lá,
+      Meus que[D]ridos [A/C#]lá no [Bm]céu me es[G]pe[A4]ram [A]já;
+      Es[D]peram [D/F#]lá, Es[G]peram [D]lá, [G/B]
+      [Gm/Bb]Meus que[D/A]ridos lá no [A4]céu me es[A]peram [D]já.
+      {eoc}
 
-      Coroa linda eu lá terei
-      Que nunca murchará,
-      A qual do meu Senhor receberei
-      E que me espera lá.
+      Às [D]portas [G]de Jeru[A]sa[D]lém, [D/F#]Meu [G]Salva[G/A]dor es[D]tá;
+      Seus [D]ternos [G]braços [A]sempre a[D]ber - [A/C#]tos [Bm]tem,
+      [G]Os [D/A]quais me es[A]peram [D]lá.
 
-      Naquele belo e doce lar,
-      Meu coração já está.
-      Oh, como almejo os rostos contemplar
-      Dos que me esperam lá!
+      Co[D]roa [G]linda eu [A]lá te[D]rei, [D/F#]Que [G]nunca mur[G/A]cha[D]rá,
+      A [D]qual do [G]meu Se[A]nhor re[D]ce - [A/C#]be - [Bm]rei
+      [G]E [D/A]que me es[A]pera [D]lá.
 
-      Esperam lá, esperam lá,
-      Meus queridos lá no céu me esperam já;
-      Esperam lá, esperam lá,
-      Meus queridos lá no céu me esperam já.
+      Na[D]quele [G]belo e [A]doce [D]lar, [D/F#]Meu [G]cora[G/A]ção já es[D]tá.
+      Oh! [D]como al[G]mejo os [A]rostos [D]con - [A/C#]tem - [Bm]plar
+      [G]Dos [D/A]que me es[A]peram [D]lá!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

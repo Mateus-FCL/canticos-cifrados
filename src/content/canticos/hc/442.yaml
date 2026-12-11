@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 442
 titulo: Breve Verei o Bom Jesus
 versoes:
-  - chordpro: |-
-      Breve no céu, Jesus há de aparecer
-      Em gloriosa luz; todos O hão de ver
-      Naquele dia, então, eu hei de receber
-      De Cristo galardão; oh! que prazer!
+  - tom: C
+    chordpro: |-
+      Breve no [C]céu, Jesus há de aparecer
+      Em glorio[G]sa luz; todos O [C]hão de ver
+      Naquele [C]dia, então, eu hei de [F]receber
+      De Cristo [G]galardão; oh! que pra[C]zer!
 
       {soc: Coro}
-      Breve verei o bom Jesus,
-      E viverei em plena luz;
-      No lindo céu eu gozarei...
-      De toda a dor, por Deus, livre serei.
+      Breve ve[G]rei o bom Je[C]sus,
+      E vive[G]rei em plena [C]luz;
+      No lindo [C]céu eu goza[F]rei...
+      De toda a [G]dor, por Deus, livre se[C]rei.
       {eoc}
 
-      Na vinda do Senhor irei eu receber,
-      Do Seu eterno amor, repouso e prazer,
-      - Disso, meu bom Jesus, tem-me falado já
-      E da celeste luz de Jeová!
+      Na vinda [C]do Senhor irei eu receber,
+      Do Seu e[G]terno amor, repouso [C]e prazer,
+      - Disso, meu [C]bom Jesus, tem-me fa[F]lado já
+      E da ce[G]leste luz de Jeo[C]vá!
 
       {soc: Coro}
-      Breve verei o bom Jesus,
-      E viverei em plena luz;
-      No lindo céu eu gozarei...
-      De toda a dor, por Deus, livre serei.
+      Breve ve[G]rei o bom Je[C]sus,
+      E vive[G]rei em plena [C]luz;
+      No lindo [C]céu eu goza[F]rei...
+      De toda a [G]dor, por Deus, livre se[C]rei.
       {eoc}
 
-      Na vinda do Senhor desfrutarei prazer,
-      Quando meu Salvador em glória aparecer;
-      Eis que Ele breve vem, os santos levará
-      Para a mansão de além, donde virá!
+      Na vinda [C]do Senhor desfrutarei prazer,
+      Quando meu [G]Salvador em glória a[C]parecer;
+      Eis que Ele [C]breve vem, os santos [F]levará
+      Para a man[G]são de além, donde vi[C]rá!
 
       {soc: Coro}
-      Breve verei o bom Jesus,
-      E viverei em plena luz;
-      No lindo céu eu gozarei...
-      De toda a dor, por Deus, livre serei.
+      Breve ve[G]rei o bom Je[C]sus,
+      E vive[G]rei em plena [C]luz;
+      No lindo [C]céu eu goza[F]rei...
+      De toda a [G]dor, por Deus, livre se[C]rei.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

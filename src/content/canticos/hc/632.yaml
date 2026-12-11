@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 632
 titulo: Mais um Templo
 versoes:
-  - chordpro: |-
-      Hoje, inaugura-se aqui, santo Deus,
-      Mais um padrão de teu amor:
-      Um novo templo, fanal para os céus,
-      Causa de mais louvor!
+  - tom: G
+    chordpro: |-
+      [G]Hoje, inaugura-se aqui, santo Deus,
+      [G]Mais um padrão de teu amor:
+      [G]Um novo templo, fanal para os céus,
+      [G]Causa de [D]mais lou[G]vor!
 
       {soc: Coro}
-      Glória a Deus! - glória a Deus
-      Cantem os filhos teus!
-      Glória a Deus! - glória a Deus!
-      Glória nos altos céus!
+      [D]Glória a [G]Deus! - [D]glória a [G]Deus
+      [G]Cantem os filhos [D]teus!
+      [G]Glória a Deus! - glória a Deus!
+      [C]Glória nos [D]altos [G]céus!
       {eoc}
 
-      Casa de cultos e fonte de luz,
-      Onde, Senhor, dás salvação
-      Pelo Evangelho que trouxe Jesus,
-      Com tanta compaixão!
+      [G]Casa de cultos e fonte de luz,
+      [G]Onde, Senhor, dás salvação
+      [G]Pelo Evangelho que trouxe Jesus,
+      [G]Com tanta [D]compai[G]xão!
 
       {soc: Coro}
-      Glória a Deus! - glória a Deus
-      Cantem os filhos teus!
-      Glória a Deus! - glória a Deus!
-      Glória nos altos céus!
+      [D]Glória a [G]Deus! - [D]glória a [G]Deus
+      [G]Cantem os filhos [D]teus!
+      [G]Glória a Deus! - glória a Deus!
+      [C]Glória nos [D]altos [G]céus!
       {eoc}
 
-      Marco sublime da proclamação
-      Do teu amor - do teu querer:
-      Os pecadores aqui ouvirão
-      Qual é o seu dever.
+      [G]Marco sublime da proclamação
+      [G]Do teu amor - do teu querer:
+      [G]Os pecadores aqui ouvirão
+      [G]Qual é o [D]seu de[G]ver.
 
       {soc: Coro}
-      Glória a Deus! - glória a Deus
-      Cantem os filhos teus!
-      Glória a Deus! - glória a Deus!
-      Glória nos altos céus!
+      [D]Glória a [G]Deus! - [D]glória a [G]Deus
+      [G]Cantem os filhos [D]teus!
+      [G]Glória a Deus! - glória a Deus!
+      [C]Glória nos [D]altos [G]céus!
       {eoc}
 
-      Seja esta casa lugar de oração,
-      Habitação tua, oh! Deus!
-      E porta do Céu, lugar de perdão,
-      Vida de paz nos céus!
+      [G]Seja esta casa lugar de oração,
+      [G]Habitação tua, oh! Deus!
+      [G]E porta do Céu, lugar de perdão,
+      [G]Vida de [D]paz nos [G]céus!
 
       {soc: Coro}
-      Glória a Deus! - glória a Deus
-      Cantem os filhos teus!
-      Glória a Deus! - glória a Deus!
-      Glória nos altos céus!
+      [D]Glória a [G]Deus! - [D]glória a [G]Deus
+      [G]Cantem os filhos [D]teus!
+      [G]Glória a Deus! - glória a Deus!
+      [C]Glória nos [D]altos [G]céus!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

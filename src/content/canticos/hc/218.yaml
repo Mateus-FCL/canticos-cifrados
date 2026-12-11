@@ -1,67 +1,69 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 218
 titulo: Dá Teu Fardo a Jesus
 versoes:
-  - chordpro: |-
-      Só em Jesus, queres tu descansar?
-      Dá teu fardo a Jesus.
-      Paz e socorro não podes achar?
-      Dá teu fardo a Jesus.
+  - tom: F
+    chordpro: |-
+      [F]Só em Jesus, queres [C]tu descansar?
+      [C]Dá teu fardo a Je[F]sus.
+      [F]Paz e socorro não [C]podes achar?
+      [C]Dá teu fardo a Je[F]sus.
 
       {soc: Coro}
-      Dá teu fardo a Jesus,
-      As trevas fará em luz.
-      Em Cristo um abrigo, terás no perigo,
-      Ó, dá teu fardo a Jesus.
+      [F]Dá teu fardo a Jesus,
+      As [Bb]trevas fará em [F]luz.
+      Em [C]Cristo um abrigo, te[F]rás no perigo,
+      Ó, [C]dá teu fardo a Je[F]sus.
       {eoc}
 
-      Paz redentora tu’alma terá,
-      Dá teu fardo a Jesus.
-      E de inquietudes te libertará.
-      Dá teu fardo a Jesus.
+      [F]Paz redentora tu’[C]alma terá,
+      [C]Dá teu fardo a Je[F]sus.
+      [F]E de inquietudes te [C]libertará.
+      [C]Dá teu fardo a Je[F]sus.
 
       {soc: Coro}
-      Dá teu fardo a Jesus,
-      As trevas fará em luz.
-      Em Cristo um abrigo, terás no perigo,
-      Ó, dá teu fardo a Jesus.
+      [F]Dá teu fardo a Jesus,
+      As [Bb]trevas fará em [F]luz.
+      Em [C]Cristo um abrigo, te[F]rás no perigo,
+      Ó, [C]dá teu fardo a Je[F]sus.
       {eoc}
 
-      Das grandes lutas não queiras fugir,
-      Dá teu fardo a Jesus.
-      Se santo gozo não podes fruir,
-      Dá teu fardo a Jesus.
+      [F]Das grandes lutas não [C]queiras fugir,
+      [C]Dá teu fardo a Je[F]sus.
+      [F]Se santo gozo não [C]podes fruir,
+      [C]Dá teu fardo a Je[F]sus.
 
       {soc: Coro}
-      Dá teu fardo a Jesus,
-      As trevas fará em luz.
-      Em Cristo um abrigo, terás no perigo,
-      Ó, dá teu fardo a Jesus.
+      [F]Dá teu fardo a Jesus,
+      As [Bb]trevas fará em [F]luz.
+      Em [C]Cristo um abrigo, te[F]rás no perigo,
+      Ó, [C]dá teu fardo a Je[F]sus.
       {eoc}
 
-      Males te assaltam aos mil, pecador?
-      Dá teu fardo a Jesus.
-      Vais já cansado de penas e de dor?
-      Dá teu fardo a Jesus.
+      Ma[F]les te assaltam aos [C]mil, pecador?
+      [C]Dá teu fardo a Je[F]sus.
+      [F]Vais já cansado de [C]penas e de dor?
+      [C]Dá teu fardo a Je[F]sus.
 
       {soc: Coro}
-      Dá teu fardo a Jesus,
-      As trevas fará em luz.
-      Em Cristo um abrigo, terás no perigo,
-      Ó, dá teu fardo a Jesus.
+      [F]Dá teu fardo a Jesus,
+      As [Bb]trevas fará em [F]luz.
+      Em [C]Cristo um abrigo, te[F]rás no perigo,
+      Ó, [C]dá teu fardo a Je[F]sus.
       {eoc}
 
-      Cristo virá dissipar teu temor,
-      Dá teu fardo a Jesus.
-      Pois, aos Seus santos, dá sempre vigor,
-      Dá teu fardo a Jesus.
+      [F]Cristo virá dissi[C]par teu temor,
+      [C]Dá teu fardo a Je[F]sus.
+      [F]Pois, aos Seus santos, dá [C]sempre vigor,
+      [C]Dá teu fardo a Je[F]sus.
 
       {soc: Coro}
-      Dá teu fardo a Jesus,
-      As trevas fará em luz.
-      Em Cristo um abrigo, terás no perigo,
-      Ó, dá teu fardo a Jesus.
+      [F]Dá teu fardo a Jesus,
+      As [Bb]trevas fará em [F]luz.
+      Em [C]Cristo um abrigo, te[F]rás no perigo,
+      Ó, [C]dá teu fardo a Je[F]sus.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,33 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 106
 titulo: O Desejado
 versoes:
-  - chordpro: |-
-      Vem, ó Cristo desejado!
-      Vem depressa, Redentor!
-      Salve o dia esplendoroso
-      Do regresso teu, Senhor!
+  - tom: F
+    chordpro: |-
+      [F]Vem, ó [C7]Cristo dese[F]jado!
+      Vem de[C7]pressa, Reden[F]tor!
+      [A4]Salve o [A]dia esplendo[Dm]ro - [Dm/C]so,
+      [G/B]Do re[G7]gresso teu, Se[C7]nhor!
 
-      {c: Coro}
-      Vem, esperança deste mundo!
-      Vem o milênio inaugurar!
-      Vem teus remidos despertar do sono!
-      Oh, vem teu reino confirmar!
+      {soc: Coro}
+      Vem, [F]espe[C7]rança deste [F]mundo!
+      [Bb]Vem [F]o mi[C7]lênio inaugu[F]rar!
+      Vem [C/E]teus [Dm]remidos [Dm/C]despertar do [Gm/Bb]so - [Gm]no!
+      Oh, [C7]vem teu reino confir[F]mar!
+      {eoc}
 
-      Vem, ó Cristo desejado!
-      Vem o mundo libertar
-      Dessas dores em que geme!
-      Teu poder vem demonstrar!
+      [Bb/C] [F]Vem, ó [C7]Cristo dese[F]jado!
+      Vem o [C7]mundo liber[F]tar
+      [A4]Dessas [A]dores em que [Dm]ge - [Dm/C]me!
+      [G/B]Teu po[G7]der vem demos[C7]trar!
 
-      Vem ó Cristo desejado!
-      Vem o mundo dominar,
-      Dispensando amor, justiça!
-      Vem teu reino dilatar!
+      [Bb/C] [F]Vem, ó [C7]Cristo dese[F]jado!
+      Vem o [C7]mundo domi[F]nar,
+      [A4]Dispen[A]sando amor, jus[Dm]ti - [Dm/C]ça!
+      [G/B]Vem teu [G7]reino dila[C7]tar!
 
-      Vem, ó Cristo desejado,
-      Tua glória revelar!
-      Vem, Senhor Jesus, nos ares
-      Para nos arrebatar!
+      [Bb/C] [F]Vem, ó [C7]Cristo dese[F]jado,
+      Tua [C7]glória reve[F]lar!
+      [A4]Vem, Se[A]nhor Jesus, nos [Dm]a - [Dm/C]res
+      [G/B]Para [G7]nos arreba[C7]tar!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

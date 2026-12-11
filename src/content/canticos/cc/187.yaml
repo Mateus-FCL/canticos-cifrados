@@ -1,34 +1,27 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 187
 titulo: Teus Pecados
 versoes:
-  - chordpro: |-
-      Pecador, teus pecados
-      Brancos, brancos se farão; (bis)
-      Inda que sejam vermelhos,
-      Como lã serão;
-      Inda que seus pecados
-      Sejam como a escarlata,
-      Brancos, brancos se farão,
-      Como lã se tornarão!
+  - tom: G
+    chordpro: |-
+      [G]Pecador, [G/B]teus pe[C]ca-[G]dos, Brancos, [D7]brancos se fa[G]rão;
+      [C/D]Peca[G]dor, [G/B]teus pe[C]ca-[G]dos, Brancos, [D7]brancos se fa[G]rão;
+      Inda que [D7]sejam ver[G]melhos, Como [B/D#]lã se[Em]rão;
+      [D7]Inda [G]que [G/B]teus [C]pe[G]ca-dos, Sejam [G/B]como escar[C]la-[G]ta,
+      [G/F]Brancos, [C/E]brancos se fa[G/D]rão, [C/D]Como [G]lã se [D7]torna[G]rão!
 
-      Pecador, Deus te chama:
-      Ouve já a voz dos céus! (bis)
-      Ele é tão bom quão amável,
-      Compassível é,
-      Com ardor te convida,
-      Com amor, sim, te abriga!
-      Chega, pois, ao Salvador;
-      Ouve já a voz de amor!
+      [G]Pecador, [G/B]Deus te [C]cha-[G]ma; Ouve [D7]já a voz dos [G]céus!
+      [G]Pecador, [G/B]Deus te [C]cha-[G]ma; Ouve [D7]já a voz dos [G]céus!
+      Ele é tão [D7]bom quão a[G]mável, Compas[B/D#]sível [Em]é;
+      [D7]Com ar[G]dor [G/B]te con[C]vi - [G]da, Com a[G/B]mor, sim, te a[C]bri[G]ga!
+      [G/F]Chega, [C/E]pois, ao Salva[G/D]dor; [C/D]Ouve [G]já a [D7]voz de a[G]mor!
 
-      Desfará tuas culpas;
-      Delas não se lembra mais! (bis)
-      "Oh, vinde a mim, vós cansados!"
-      Diz Jesus, Senhor.
-      Mau embora tu sejas,
-      Mau embora tu sejas
-      Seu descanso te dará
-      E feliz te tornará!
+      [G]Desfará [G/B]tuas [C]cul[G]pas; Delas [D7]não se lembra [G]mais!
+      [G]Desfará [G/B]tuas [C]cul[G]pas; Delas [D7]não se lembra [G]mais!
+      “Oh, vinde a [D7]mim, vós can[G]sados!” Diz Je[B/D#]sus, Se[Em]nhor.
+      [D7]Mau em[G]bo - [G/B]ra tu [C]se - [G]jas, Mau em[G/B]bora tu [C]se-[G]jas,
+      [G/F]Seu des[C/E]canso te da[G/D]rá, [C/D]E fe[G]liz te [D7]torna[G]rá!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

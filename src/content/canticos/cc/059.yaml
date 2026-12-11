@@ -1,41 +1,43 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 59
 titulo: Saudai Emanuel
 versoes:
-  - chordpro: |-
-      Saudamos-te, ó Emanuel!
-      A ti louvores damos:
-      De coração, sim, todos nós
-      a ti nos entregamos.
-      Em honra a ti, Senhor e Rei,
-      os anjos cantam lá no céu,
-      e lá ressoa teu louvor:
-      Saudai! Saudai! Saudai, saudai Emanuel!
+  - tom: Bb
+    chordpro: |-
+      [Bb]Saudamos-[Bb/D]te, ó E[Eb]ma[Bb]nuel! A [F7]ti louvores [Bb]damos;
+      De cora[Bb/D]ção, sim, [Eb]todos [Bb]nós [F7]A [C7]ti nos entre[F7]gamos;
+      Em [Cm]honra a [F7]ti, Se[Bb]nhor e Rei,
+      [Bb/D]Os [Eb]anjos [Cm]cantam [D7]lá no [F7]céu,
+      E [Bb]lá res[Bb/D]soa [Eb]teu lou[Bb]vor:
+      Saudai! [Bb/Ab] [Eb/G]Sau[Ebm/Gb]dai!
+      Sau[Bb/F]dai! [Bb°]Sau - [Bb]dai! [C7/9]Ema - [F7]nu - [Bb]el!
 
-      Rei, Emanuel, Emanuel!
-      Rei, Emanuel, Emanuel!
-      Sabedoria, poder sem fim,
-      honras e glória as nações Te dêem,
-      hoje e para sempre!
-      Rei Emanuel, Emanuel!
-      Rei Emanuel, Emanuel!
-      Rei dos reis, e Salvador!
-      Saudai Emanuel!
+      {soc: Coro}
+      [Bb]Rei, Emanuel, Emanuel, [F7]Rei, Emanuel, Emanuel
+      [F7]Sabedoria, poder sem fim,
+      [Bb]Honras e glória as nações Te dêem,
+      [F7]Hoje [C7]e [F7]pa - [C7]ra [F7]sempre!
+      [Bb]Rei, Emanuel, Emanuel, [F7]Rei, Emanuel, Emanuel
+      [Bb]Rei [F7]dos [Bb]reis e [F7]Salva[Bb]dor
+      [Eb]Sau-[Bb]dai [Gm] [C7/9]Ema - [F7]nu - [Bb]el!
+      {eoc}
 
-      Saudamos-te, ó Emanuel!
-      Os santos te rodeiam;
-      os reis da terra se erguerão
-      a proclamar teu reino,
-      enquanto os filhos já com Deus,
-      cercando o trono lá nos céus,
-      entoam hinos imortais:
-      Saudamos-te, ó Emanuel!
-      Ó Rei dos reis, eterno!
-      Venceste as hostes infernais;
-      tu és onipotente!
-      Jamais a morte reinará,
-      nem mal algum dominará.
-      Eterna glória seja a Ti.
+      [Bb]Saudamos-[Bb/D]te, ó E[Eb]ma[Bb]nuel! Os [F7]santos te ro[Bb]deiam;
+      Os reis da [Bb/D]terra se [Eb]ergue[Bb]rão [F7]A pro[C7]clamar teu [F7]reino,
+      En[Cm]quanto os [F7]filhos [Bb]já com Deus,
+      [Bb/D]Cer - [Eb]cando o [Cm]trono [D7]lá nos [F7]céus,
+      En[Bb]toam [Bb/D]hinos [Eb]imor[Bb]tais:
+      Saudai! [Bb/Ab] [Eb/G]Sau[Ebm/Gb]dai!
+      Sau[Bb/F]dai! [Bb°]Sau - [Bb]dai! [C7/9]Ema - [F7]nu - [Bb]el!
+
+      [Bb]Saudamos-[Bb/D]te, ó E[Eb]ma[Bb]nuel! Ó [F7]Rei dos reis e[Bb]terno!
+      Venceste as [Bb/D]hostes [Eb]infer[Bb]nais; [F7]Tu [C7]és onipo[F7]tente!
+      Ja[Cm]mais a [F7]morte [Bb]reinará,
+      [Bb/D]Nem [Eb]mal al[Cm]gum [D7]domina[F7]rá.
+      E[Bb]terna [Bb/D]glória [Eb]seja a [Bb]ti.
+      Saudai! [Bb/Ab] [Eb/G]Sau[Ebm/Gb]dai!
+      Sau[Bb/F]dai! [Bb°]Sau - [Bb]dai! [C7/9]Ema - [F7]nu - [Bb]el!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

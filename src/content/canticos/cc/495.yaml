@@ -1,32 +1,43 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
-# Revisar: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 495
 titulo: Redenção
 pessoas:
   - Loss Smith - Eben Eugene Rexford (1848- ?)
 versoes:
-  - chordpro: |-
-      Nós iremos com Cristo Jesus gozar, uma vida de eterno prazer e amor
-      Onde nunca perigo qualquer há de entrar; vida gloriosa na graça do Redentor!
-      Salvos por Jesus cantaremos nós no céu: Glória, glória, paz salvação do Senhor!
-      Eis que todos, anjos e santos sem véu, hemos de O ver coroado Rei e do céu Senhor.
-      Todos nós, os remidos com gratidão, juntos num regozijo eternal com Deus,
-      Louvaremos a quem nos deu tal salvação! sim ao Cordeiro de Deus e Senhor dos céus.
-      Salvos por Jesus cantaremos nós no céu: Glória, glória, paz salvação do Senhor!
-      Eis que todos, anjos e santos sem véu, hemos de O ver coroado Rei e do céu Senhor.
-      Oh! que grande verdade, que grande luz! paz, favor, redenção alegria, amor
-      Tudo tudo nos vem, pela morte na cruz, desse Cordeiro de Deus, divinal Senhor!
-      Salvos por Jesus cantaremos nós no céu: Glória, glória, paz salvação do Senhor!
-      Eis que todos, anjos e santos sem véu, hemos de O ver coroado Rei e do céu Senhor.
-      Pela fé no Senhor recebemos paz, Dom gracioso de Cristo Jesus o Rei.
-      Deu nos pois salvação que é completa e veraz! Oh! sim livrou-nos do justo rigor da lei!
-      Salvos por Jesus cantaremos nós no céu: Glória, glória, paz salvação do Senhor!
-      Eis que todos, anjos e santos sem véu, hemos de O ver coroado Rei e do céu Senhor.
-      Tão alegres seremos na vida ali, pois veremos Jesus que na cruz venceu!
-      Provas Ele nos deu já por ter vindo aqui, oh! que ditosa esperança do povo seu!
-      Salvos por Jesus cantaremos nós no céu: Glória, glória, paz salvação do Senhor!
-      Eis que todos, anjos e santos sem véu, hemos de O ver coroado Rei e do céu Senhor.
-      De
+  - tom: C
+    chordpro: |-
+      [C]Nós [C/E]i - [G7/D]remos com [G]Cristo Je[C]sus [F]go-[C]zar
+      [G7/D]U - [G]ma [C]vida de e[Am]terno pra[G]zer e [D7]a-[G]mor,
+      [C]On - [C#°]de [G7/D]nunca pe[G]rigo qual[C]quer há de [F6]en-[E7]trar,
+      [F]Vi - [F#°]da glo[C/G]riosa na [Am7]graça do [D7/9]Re - [G7]den - [C]tor!
+
+      {soc: Coro}
+      [C]Sal-[Em]vos [F]por [C]Je-[F]sus canta[C]remos [C/E]nós [Eb°]no [G7/D]céu;
+      [G]Gló - [Dm7]ria, [G]gló - [Dm7]ria, [G]paz, salvação do Se[C]nhor!
+      [C]Eis [Em]que [F]to - [C]dos, anjos e [A7]santos, sem [Dm]véu, [C/E]
+      [F]Hemos de O [F#°]ver co[C/G]roa - [Am7]do [Dm7]Rei e, do [G7]céu, Se[C]nhor.
+      {eoc}
+
+      [C]To - [C/E]dos [G7/D]nós, os re[G]midos, com [C]gra-[F]ti-[C]dão,
+      [G7/D]Jun - [G]tos, [C]num rego[Am]zijo e[G]ternal [D7]com [G]Deus,
+      [C]Lou-[C#°]va - [G7/D]remos a [G]quem nos [C]deu [F6]tal [E7]salvação!
+      [F]Sim, [F#°]ao Cor[C/G]deiro de [Am7]Deus e Se[D7/9]nhor [G7]dos [C]céus.
+
+      [C]Oh! [C/E]que [G7/D]grande ver[G]dade, que [C]gran-[F]de [C]luz!
+      [G7/D]Paz, [G]fa-[C]vor, reden[Am]ção, ale[G]gria, [D7]a - [G]mor,
+      [C]Tu - [C#°]do, [G7/D]tudo nos [G]vem, pela [C]mor-te na [F6]cruz,[E7]
+      [F]Des-[F#°]se Cor[C/G]deiro de [Am7]Deus, di[D7/9]vinal [G7]Se-[C]nhor.
+
+      [C]Pe - [C/E]la [G7/D]fé no Se[G]nhor rece[C]be-[F]mos [C]paz,
+      [G7/D]Dom [G]graci[C]oso de [Am]Cristo Je[G]sus, [D7]o [G]Rei.
+      [C]Deu-[C#°]nos, [G7/D]pois, salva[G]ção que é com[C]ple - [F6]ta e ve[E7]raz!
+      [F]Oh! [F#°]sim, [C/G]livrou-nos do [Am7]justo ri[D7/9]gor [G7]da [C]lei!
+
+      [C]Tão [C/E]a - [G7/D]legres se[G]remos na [C]vida [F]a - [C]li,
+      [G7/D]Pois [G]ve-[C]remos Je[Am]sus que na [G]cruz [D7]ven-[G]ceu!
+      [C]Pro-[C#°]vas [G7/D]Ele nos [G]deu já por [C]ter [F6]vin-do a[E7]qui,
+      [F]Oh! [F#°]que di[C/G]tosa espe[Am7]rança do [D7/9]po - [G7]vo [C]seu!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

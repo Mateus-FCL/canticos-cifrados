@@ -1,32 +1,35 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 232
 titulo: Cristo à Porta
 versoes:
-  - chordpro: |-
-      À porta chamo-te, alma triste,
-      Ansioso por te consolar;
-      Se minha voz enfim ouviste,
-      Posso eu entrar? ( bis )
+  - tom: G
+    chordpro: |-
+      À [G]porta [G/B]chamo-te, [C]alma triste,
+      [C#°]Ansi[D]oso por te conso[G]lar;
+      Se minha [G]voz [G/B] enfim [C]ou[Am7]viste,
+      Posso Eu en[G/D]trar? Posso [D]Eu en[G]trar?
 
-      Por ti foi grande meu castigo.
-      Sofri sem nunca murmurar.
-      Perfeita paz terás comigo -
-      Posso eu entrar? ( bis )
+      {soc: Coro}
+      [D7]À porta [D/F#]por amor le[G]vado,
+      Teu mal pro[Em]cu[A7]ro [Am7]debe[D7]lar.
+      Ó [G]peca[Bm7]dor de[Em]salen[C]tado,
+      Posso Eu en[G/D]trar? Posso [D]Eu en[G]trar?
+      {eoc}
 
-      A minha graça poderosa
-      O teu pecado vem lavar;
-      Ó alma impura, pesarosa,
-      Posso eu entrar? ( bis )
+      Por [G]ti foi [G/B]grande [C]meu castigo;
+      [C#°]So - [D]fri sem nunca murmu[G]rar.
+      Perfeita [G]paz [G/B] terás [C]co[Am7]migo.
+      Posso Eu en[G/D]trar? Posso [D]Eu en[G]trar?
 
-      Eu vim pra dar-te vida e gozo,
-      Que podes hoje desfrutar;
-      Com isso te farei ditoso -
-      Posso eu entrar? ( bis )
+      A [G]minha [G/B]graça [C]poderosa, [C#°]O [D]teu pecado vem la[G]var;
+      Ó alma im[G]pu[G/B]ra, pe[C]sa[Am7]rosa,
+      Posso Eu en[G/D]trar? Posso [D]Eu en[G]trar?
 
-      Á porta por amor levado,
-      Teu mal procuro debelar
-      Ó pecador desalentado,
-      Posso eu entrar? ( bis )
+      Eu [G]vim pra [G/B]dar-te [C]vida e [C#°]gozo,
+      [D]Que podes hoje desfru[G]tar;
+      Com isso [G]te [G/B] farei di[C]to[Am7]so.
+      Posso Eu en[G/D]trar? Posso [D]Eu en[G]trar?
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

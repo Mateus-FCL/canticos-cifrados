@@ -1,71 +1,73 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 524
 titulo: Cristo Pensa em Mim
 versoes:
-  - chordpro: |-
-      Através da tempestade
-      Em qualquer calamidade,
-      Me consola esta verdade:
-      Cristo pensa em mim.
+  - tom: F
+    chordpro: |-
+      [F]Atra[Bb]vés da tempes[F]tade
+      [Dm]Em qualquer [G]calami[C]dade,
+      [F]Me conso[Bb]la esta [Dm]verda[Bb]de:
+      [F/C]Cristo pensa em [F]mim.
 
       {soc: Coro}
-      Pensa em mim, Jesus
-      Lá na excelsa luz;
-      Já provaste a cruz,
+      [F]Pensa em [Bb]mim, Je[F]sus
+      Lá na ex[C]celsa [F]luz;
+      [F]Já provaste a cruz,
       Com amor sem fim;
-      Satisfeito estou,
+      Satis[Bb]feito es[F]tou,
       Sem medo vou;
-      Cristo pensa em mim.
-      Cristo pensa em mim.
+      Cristo pensa em [C]mim.
+      Cristo pensa em [F]mim.
       {eoc}
 
-      Quando conforto eu desejo,
-      Força, ousadia almejo,
-      Nisto, pois, eu tudo vejo:
-      Cristo pensa em mim.
+      [F]Quando con[Bb]forto eu de[F]sejo,
+      [Dm]Força, ousa[G]dia al[C]mejo,
+      [F]Nisto, [Bb]pois, eu tu[Dm]do ve[Bb]jo:
+      [F/C]Cristo pensa em [F]mim.
 
       {soc: Coro}
-      Pensa em mim, Jesus
-      Lá na excelsa luz;
-      Já provaste a cruz,
+      [F]Pensa em [Bb]mim, Je[F]sus
+      Lá na ex[C]celsa [F]luz;
+      [F]Já provaste a cruz,
       Com amor sem fim;
-      Satisfeito estou,
+      Satis[Bb]feito es[F]tou,
       Sem medo vou;
-      Cristo pensa em mim.
-      Cristo pensa em mim.
+      Cristo pensa em [C]mim.
+      Cristo pensa em [F]mim.
       {eoc}
 
-      Se eu receio o inimigo,
-      Tendo temor do perigo,
-      Em Jesus encontro abrigo:
-      Cristo pensa em mim.
+      [F]Se eu [Bb]receio o ini[F]migo,
+      [Dm]Tendo te[G]mor do pe[C]rigo,
+      [F]Em Jesus [Bb]encontro a[Dm]bri[Bb]go:
+      [F/C]Cristo pensa em [F]mim.
 
       {soc: Coro}
-      Pensa em mim, Jesus
-      Lá na excelsa luz;
-      Já provaste a cruz,
+      [F]Pensa em [Bb]mim, Je[F]sus
+      Lá na ex[C]celsa [F]luz;
+      [F]Já provaste a cruz,
       Com amor sem fim;
-      Satisfeito estou,
+      Satis[Bb]feito es[F]tou,
       Sem medo vou;
-      Cristo pensa em mim.
-      Cristo pensa em mim.
+      Cristo pensa em [C]mim.
+      Cristo pensa em [F]mim.
       {eoc}
 
-      Caso eu vá ausentar-me,
-      Dos meus irmãos separar-me,
-      Nisto hei de consolar-me:
-      Cristo pensa em mim.
+      [F]Caso [Bb/F]eu vá ausen[F]tar-me,
+      [Dm]Dos meus ir[G]mãos sepa[C]rar-me,
+      [F]Nisto [Bb/F]hei de conso[Dm]lar-me:
+      Cristo [C]pensa em [F]mim.
 
       {soc: Coro}
-      Pensa em mim, Jesus
-      Lá na excelsa luz;
-      Já provaste a cruz,
+      [F]Pensa em [Bb]mim, Je[F]sus
+      Lá na ex[C]celsa [F]luz;
+      [F]Já provaste a cruz,
       Com amor sem fim;
-      Satisfeito estou,
+      Satis[Bb]feito es[F]tou,
       Sem medo vou;
-      Cristo pensa em mim.
-      Cristo pensa em mim.
+      Cristo pensa em [C]mim.
+      Cristo pensa em [F]mim.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

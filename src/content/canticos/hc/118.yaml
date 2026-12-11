@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 118
 titulo: Face a Face
 versoes:
-  - chordpro: |-
-      Na presença estar de Cristo,
-      Em Sua glória, que será;
-      Lá no céu, em pleno gozo,
-      Minha alma O verá.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Na presença estar de [Cm]Cristo,
+      [F]Em Sua glória, que se[Bb]rá;
+      [Bb]Lá no céu, em pleno [Eb]gozo,
+      Minha [F]alma O ve[Bb]rá.
 
       {soc: Coro}
-      Face a face, espero vê-Lo;
-      No além do céu de luz;
-      Face a face em plena glória,
-      Hei de ver o meu Jesus.
+      Fa[F]ce a face, espero [Bb]vê-Lo;
+      [C]No além do céu de [F]luz;
+      [Bb]Face a face em plena [Eb]glória,
+      Hei de [F]ver o meu Je[Bb]sus.
       {eoc}
 
-      Oh! que glória será vê-Lo;
-      Que O possa eu mirar!
-      Eis, em breve, vem o dia;
-      Que Sua glória há de mostrar.
+      [Bb]Oh! que glória se[Cm]rá vê-Lo;
+      [F]Que O possa eu mi[Bb]rar!
+      [Bb]Eis, em breve, vem o [Eb]dia;
+      Que Sua [F]glória há de mos[Bb]trar.
 
       {soc: Coro}
-      Face a face, espero vê-Lo;
-      No além do céu de luz;
-      Face a face em plena glória,
-      Hei de ver o meu Jesus.
+      Fa[F]ce a face, espero [Bb]vê-Lo;
+      [C]No além do céu de [F]luz;
+      [Bb]Face a face em plena [Eb]glória,
+      Hei de [F]ver o meu Je[Bb]sus.
       {eoc}
 
-      Quanto gozo há em Cristo,
-      Quando não houver mais dor,
-      Quando cessar o perigo,
-      E gozarmos pleno amor.
+      [Bb]Quanto gozo há em [Cm]Cristo,
+      [F]Quando não houver mais [Bb]dor,
+      [Bb]Quando cessar o pe[Eb]rigo,
+      E go[F]zarmos pleno a[Bb]mor.
 
       {soc: Coro}
-      Face a face, espero vê-Lo;
-      No além do céu de luz;
-      Face a face em plena glória,
-      Hei de ver o meu Jesus.
+      Fa[F]ce a face, espero [Bb]vê-Lo;
+      [C]No além do céu de [F]luz;
+      [Bb]Face a face em plena [Eb]glória,
+      Hei de [F]ver o meu Je[Bb]sus.
       {eoc}
 
-      Face a face, quão glorioso
-      Há de ser o existir,
-      Vendo o rosto de quem veio,
-      Nossas almas redimir.
+      [Bb]Face a face, quão glo[Cm]rioso
+      [F]Há de ser o exis[Bb]tir,
+      [Bb]Vendo o rosto de quem [Eb]veio,
+      Nossas [F]almas redi[Bb]mir.
 
       {soc: Coro}
-      Face a face, espero vê-Lo;
-      No além do céu de luz;
-      Face a face em plena glória,
-      Hei de ver o meu Jesus.
+      Fa[F]ce a face, espero [Bb]vê-Lo;
+      [C]No além do céu de [F]luz;
+      [Bb]Face a face em plena [Eb]glória,
+      Hei de [F]ver o meu Je[Bb]sus.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

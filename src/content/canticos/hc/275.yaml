@@ -1,34 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 275
 titulo: Ó Acorda, Desperta!
 versoes:
-  - chordpro: |-
+  - tom: Bb
+    chordpro: |-
       Ó acorda, desperta dormente,
       Tu que jazes no sono da morte,
-      E que tens uma tão triste sorte.
-      Ó desperta por Cristo, o Senhor!
-      Pois te chama o fiel Salvador,
-      O Seu sangue na cruz já derramou,
-      Teus pecados ali aniquilou,
-      E respondes: "Não quero, Senhor?”
+      E que [Bb]tens uma [Eb]tão triste sorte.
+      Ó des[F]perta por Cristo, o Se[Bb]nhor!
+      Pois te [F]chama o fiel Salva[Bb]dor,
+      O Seu [Bb]sangue na [C]cruz já derra[F]mou,
+      Teus pe[Bb]cados a[Eb]li aniqui[Bb]lou,
+      E res[F]pondes: "Não quero, Se[Bb]nhor?”
 
       O não sabes que teu próprio alento
       Vem de Deus, vem a cada momento?
-      Queres tu despertar num tormento
-      Que jamais poderá se findar?
+      Que[Bb]res tu desper[Eb]tar num tormento
+      Que ja[F]mais poderá se fin[Bb]dar?
       Cristo hoje te quer libertar,
       Ó desperta-te à voz do Salvador,
-      Foge logo do abismo de horror,
-      Que tu’alma procura tragar.
+      Foge [Bb]logo do a[Eb]bismo de hor[Bb]ror,
+      Que tu’[F]alma procura tra[Bb]gar.
 
-      Não te importas por teres agora,
-      A tua alma em negra masmorra?
-      Em Jesus hoje crê, busca-O e adora,
-      Pois assim tu terás salvação;
-      Crendo em Cristo no teu coração,
-      Paz e gozo por Ele obterás;
-      E também no céu tu habitarás,
-      Se recebes agora o perdão.
+      Não te im[Bb]portas por teres agora,
+      A tua [F]alma em [Bb]negra mas[C]mor[F]ra?
+      Em Je[Bb]sus hoje [Eb]crê, busca-O e adora,
+      Pois as[F]sim tu terás salva[Bb]ção;
+      Crendo em [F]Cristo no teu cora[Bb]ção,
+      Paz e [Bb]gozo por [C]Ele obte[F]rás;
+      E tam[Bb]bém no [Eb]céu tu habita[Bb]rás,
+      Se re[F]cebes agora o per[Bb]dão.
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,32 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 272
 titulo: Só um Passo
 versoes:
-  - chordpro: |-
-      Mui terna e mui doce do Mestre é a voz,
-      Chamando-me com amor;
-      De braços abertos te espero, vem já;
-      Oh, vem ao teu Redentor!
+  - tom: A
+    chordpro: |-
+      [A]Mui terna e mui [A/C#]doce do [D]Mestre é a [A]voz,
+      Cha[D]mando-me [E7]com a[A]mor:
+      De [A]braços a[A/C#]bertos es[D]pero, vem [A]já;
+      Oh! [F#m]vem ao teu [B7]Reden[E]tor!
 
-      Cristo me chama, me quer salvar,
-      É só um passo que tenho de dar;
-      Quero achegar-me, Senhor, a ti,
-      Para nunca te abandonar.
+      {soc: Coro}
+      [E/D]Cristo me [A/C#]chama, me [E7/B]quer sal[A]var.
+      [F#m]É só um [F#m/E]passo que [Bm/D]tenho de [C#7]dar;
+      [A]Quero ache[A/C#]gar-me, Se[D]nhor, a [A]ti,
+      Para [Bm]nunca te a[E7]bando[A]nar!
+      {eoc}
 
-      'Tens muitos pecados e vives sem fé',
-      Sugere-me o tentador.
-      'Eu tudo já fiz', me segreda outra voz,
-      'Confia em teu Salvador'.
+      [A]Tens muitos pe[A/C#]cados e [D]vives sem [A]fé,
+      Su[D]gere-me o [E7]tenta[A]dor.
+      Eu [A]tudo já [A/C#]fiz, me se[D]greda outra [A]voz,
+      Con[F#m]fia em teu [B7]Salva[E]dor.
 
-      'Mui frágil me sinto, receio cair!'
-      Com medo ainda aleguei:
-      'Ó alma, não temas, pois Cristo te diz:
-      Eu não te abandonarei.'
+      “Mui [A]frágil me [A/C#]sinto, re[D]ceio ca[A]ir!”
+      Com [D]medo ainda [E7]ale[A]guei.
+      Ó [A]alma, não [A/C#]temas, pois [D]Cristo te [A]diz:
+      [F#m]Eu não te aban[B7]dona[E]rei.
 
-      O mundo perdido nas trevas está,
-      Seu gozo é só ilusão,
-      Amor, vida e paz me concede Jesus,
-      Sou dele de coração.
+      O [A]mundo per[A/C#]dido nas [D]trevas es[A]tá,
+      Seu [D]gozo é só [E7]ilu[A]são.
+      A[A]mor, vida e [A/C#]paz me con[D]cede Je[A]sus,
+      Sou [F#m]dele de [B7]cora[E]ção.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

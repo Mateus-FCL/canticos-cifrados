@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 523
 titulo: Cristo, a Fonte Escondida
 versoes:
-  - chordpro: |-
-      Cristo nos deu uma fonte escondida.
-      Que qualquer sede pode estancar.
-      E cujas águas repletas de vida,
-      Sempre de graça nos hão de fartar.
+  - tom: Db
+    chordpro: |-
+      [Db]Cristo nos deu uma fonte escon[Ab]dida.
+      [Ab]Que qualquer sede po[Db]de estancar.
+      [Db]E cujas águas re[Gb]pletas [Db]de vida,
+      [Bb]Sempre de [Eb]graça nos hão de far[Ab]tar.
 
       {soc: Coro}
-      Água sairá, viva manará
-      Da fonte que abriu o Senhor, água correrá!
-      Se todos quiserem beber, não se esgotará;
-      Milhares de milhares venham; sempre sairá!
+      Á[Db]gua sairá, [Gb]viva mana[Db]rá
+      Da [Db]fonte que abriu o Senhor, á[Eb]gua corre[Ab]rá!
+      Se [Db]todos qui[Ab]serem be[Db]ber, não [Gb]se esgota[Db]rá;
+      Mi[Db]lhares de milhares [Db]venham; sem[Ab]pre sai[Db]rá!
       {eoc}
 
-      Há muitas fontes de gozo no mundo,
-      Nelas os homens vão sempre beber,
-      Mas são cisternas e poços imundos,
-      Que águas vivas não podem conter.
+      [Db]Há muitas fontes de gozo no [Ab]mundo,
+      [Ab]Nelas os homens vão [Db]sempre beber,
+      [Db]Mas são cisternas [Gb]e poços i[Db]mundos,
+      [Bb]Que águas [Eb]vivas não podem con[Ab]ter.
 
       {soc: Coro}
-      Água sairá, viva manará
-      Da fonte que abriu o Senhor, água correrá!
-      Se todos quiserem beber, não se esgotará;
-      Milhares de milhares venham; sempre sairá!
+      Á[Db]gua sairá, [Gb]viva mana[Db]rá
+      Da [Db]fonte que abriu o Senhor, á[Eb]gua corre[Ab]rá!
+      Se [Db]todos qui[Ab]serem be[Db]ber, não [Gb]se esgota[Db]rá;
+      Mi[Db]lhares de milhares [Db]venham; sem[Ab]pre sai[Db]rá!
       {eoc}
 
-      Já muitos homens gastaram dinheiro,
-      Sem a fonte de Deus encontrar;
-      Mas Jesus Cristo é o nosso roteiro,
-      Que para a fonte, nos há de guiar.
+      [Db]Já muitos homens gastaram di[Ab]nheiro,
+      [Ab]Sem a fonte de [Db]Deus encontrar;
+      [Db]Mas Jesus Cristo é o [Gb]nosso ro[Db]teiro,
+      [Bb]Que para a [Eb]fonte, nos há de [Ab]guiar.
 
       {soc: Coro}
-      Água sairá, viva manará
-      Da fonte que abriu o Senhor, água correrá!
-      Se todos quiserem beber, não se esgotará;
-      Milhares de milhares venham; sempre sairá!
+      Á[Db]gua sairá, [Gb]viva mana[Db]rá
+      Da [Db]fonte que abriu o Senhor, á[Eb]gua corre[Ab]rá!
+      Se [Db]todos qui[Ab]serem be[Db]ber, não [Gb]se esgota[Db]rá;
+      Mi[Db]lhares de milhares [Db]venham; sem[Ab]pre sai[Db]rá!
       {eoc}
 
-      Oh, Aleluia ao bom Pai supremo,
-      Pelas bênçãos que a todos quer dar,
-      E pela fonte de paz que nós temos,
-      Em nosso ser, para nos alegrar!
+      [Db]Oh, Aleluia ao bom Pai su[Ab]premo,
+      [Ab]Pelas bênçãos que a [Db]todos quer dar,
+      [Db]E pela fonte [Gb]de paz que nós [Db]temos,
+      [Bb]Em nosso [Eb]ser, para nos ale[Ab]grar!
 
       {soc: Coro}
-      Água sairá, viva manará
-      Da fonte que abriu o Senhor, água correrá!
-      Se todos quiserem beber, não se esgotará;
-      Milhares de milhares venham; sempre sairá!
+      Á[Db]gua sairá, [Gb]viva mana[Db]rá
+      Da [Db]fonte que abriu o Senhor, á[Eb]gua corre[Ab]rá!
+      Se [Db]todos qui[Ab]serem be[Db]ber, não [Gb]se esgota[Db]rá;
+      Mi[Db]lhares de milhares [Db]venham; sem[Ab]pre sai[Db]rá!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

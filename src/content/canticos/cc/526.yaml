@@ -1,28 +1,30 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 526
 titulo: Os Meninos
 versoes:
-  - chordpro: |-
-      Venham, venham os meninos
-      Ao bendito Salvador;
-      Cristo mesmo quer salvá-los,
-      Quer mostrar-lhes seu favor.
-      Jesus Cristo! (bis)
-      Oh, quão grande é seu amor!
+  - tom: D
+    chordpro: |-
+      [D]Venham, venham [D/F#]os me[G]ni-[D]nos,
+      [Bm]Ao [G]bendito [D/A]Sal-[A]va-[D]dor,
+      [D]Cristo mesmo [D/F#]quer sal[G]vá-[D]los,
+      [Bm]Quer [G]mostrar-lhes [D/A]seu [A]fa-[D]vor.
+      Jesus [D]Cristo! [D/F#]Oh! quão [G]grande é [D/A]seu [A]a-[D]mor!
+      [A] [D]Jesus [D/F#]Cristo! [G]Oh! quão [D/A]grande é [A]seu [D]a-mor!
 
-      Venham, venham os meninos,
-      Pois Jesus os convidou;
-      Ele todos os pecados
-      Na cruenta cruz pagou.
-      Jesus Cristo (bis)
-      Seu amor leal provou.
+      [D]Venham, venham [D/F#]os me[G]ni-[D]nos,
+      [Bm]Pois [G]Jesus os [D/A]con-[A]vi-[D]dou;
+      [D]Ele todos [D/F#]os pe[G]ca - [D]dos,
+      [Bm]Na [G]cruenta [D/A]cruz [A]pa-[D]gou.
+      Jesus [D]Cristo! [D/F#]Seu a[G]mor le[D/A]al [A]pro-[D]vou.
+      [A] [D]Jesus [D/F#]Cristo! [G]Seu a[D/A]mor leal [A]pro-[D]vou.
 
-      Venham, venham os meninos,
-      Venham a Jesus servir,
-      Sujeitar-se a seus preceitos,
-      Seus conselhos bons seguir,
-      Jesus Cristo (bis)
-      Os seus rogos quer ouvir!
+      [D]Venham, [D/F#]venham os me[G]ni-[D]nos,
+      [Bm]Venham [G]a Jesus [D/A]ser-[A]vir,[D]
+      Sujei[D]tar-se a [D/F#]seus pre[G]cei-[D]tos,
+      [Bm]Seus [G]conselhos [D/A]bons se[A]guir.[D]
+      Jesus [D]Cristo! [D/F#]Os seus [G]rogos [D/A]quer [A]ou-[D]vir!
+      [A] [D]Jesus [D/F#]Cristo! [G]Os seus [D/A]rogos [A]quer [D]ou-vir!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,23 +1,25 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
+# Revisar: só 2 de 3 partes têm cifra
 hinario: hc
 numero: 39
 titulo: Alvo Mais Que a Neve
 versoes:
-  - chordpro: |-
-      Bendito seja o Cordeiro,
-      Que na cruz por nós padeceu!
-      Bendito seja o Seu sangue,
-      Que por nós, ali Ele verteu!
-      Eis nesse sangue lavados,
-      Com roupas que tão alvas são,
-      Os pecadores remidos,
-      Que perante seu Deus já estão!
+  - tom: E
+    chordpro: |-
+      [E]Bendito seja o Cor[B]deiro,
+      Que na [E]cruz por nós pade[B]ceu!
+      [E]Bendito seja o Seu [B]sangue,
+      Que por [E]nós, ali Ele ver[B]teu!
+      [E]Eis nesse [A]sangue la[E]vados,
+      Com [A]roupas que [E]tão alvas [B]são,
+      [E]Os peca[B]dores re[E]midos,
+      Que pe[B]rante seu [E]Deus já estão!
 
       {soc: Coro}
-      Alvo mais que a neve!
-      Alvo mais que a neve!
-      Sim, nesse sangue lavado,
-      Mais alvo que a neve serei.
+      [E]Alvo mais que a [B]neve!
+      [E]Alvo mais que a [B]neve!
+      Sim, nesse [E]sangue la[A]vado,
+      [E]Mais alvo que a [B]neve se[E]rei.
       {eoc}
 
       Quão espinhosa a coroa
@@ -30,26 +32,11 @@ versoes:
       O Teu sangue nos torna, Senhor!
 
       {soc: Coro}
-      Alvo mais que a neve!
-      Alvo mais que a neve!
-      Sim, nesse sangue lavado,
-      Mais alvo que a neve serei.
-      {eoc}
-
-      Se nós a Ti confessarmos,
-      E seguirmos na Tua luz,
-      Tu não somente perdoas,
-      Purificas também, ó Jesus;
-      Sim, e de todo o pecado!
-      Que maravilha de amor!
-      Pois que mais alvo que a neve.
-      O Teu sangue nos torna, Senhor.
-
-      {soc: Coro}
-      Alvo mais que a neve!
-      Alvo mais que a neve!
-      Sim, nesse sangue lavado,
-      Mais alvo que a neve serei.
+      [E]Alvo mais que a [B]neve!
+      [E]Alvo mais que a [B]neve!
+      Sim, nesse [E]sangue la[A]vado,
+      [E]Mais alvo que a [B]neve se[E]rei.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

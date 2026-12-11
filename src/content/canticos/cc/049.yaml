@@ -1,16 +1,18 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 49
 titulo: Tudo Fez Jesus
 versoes:
-  - chordpro: |-
-      Cristo tudo fez completo,
-      nada por fazer deixou;
-      vida do mais doce afeto,
-      ele para nós comprou.
-      Seu, o feito; nosso, o gozo;
-      nossa, a vida; sua, a cruz;
-      seu, o cálice amargoso;
-      nossa, a dita que produz.
+  - tom: F
+    chordpro: |-
+      [F]Cristo [C7]tudo [Dm]fez [C7]com - [F]ple - [C]to,
+      [C7]Na - [F]da [Bb]por [Am7]fa - [Gm7]zer [F]dei[C7]xou;
+      [F]Vida [C7]do mais [Dm]doce [C7]a - [F]fe - [C]to,
+      [C]Ele [G7]pa - [Am7]ra [Dm7]nós [G/B]com[C]prou.
+      [C/Bb]Seu, o [F/A]feito; [C7/G]nos - [F]so, o [C4]go - [C]zo;
+      [C/Bb]Nossa, a [F/A]vida; [C7/G]su - [F]a, a [C]cruz;
+      [F]Seu, o [C7]cálice [Dm]a - [C7]mar - [F]go - [C]so;
+      [C7]Nos-[F]sa, a [Bb]di - [Gm7]ta [F/C]que [C7]pro - [F]duz.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,71 +1,73 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 640
 titulo: Hino da Proclamação da República do Brasil
 versoes:
-  - chordpro: |-
-      Seja um pálio de luz desdobrado
-      Sob a larga amplidão destes céus
-      Este canto rebel, que o passado
-      Vem remir dos mais torpes labéus!
-      Seja um hino de glória que fale
-      De esperanças de um novo porvir!
-      Com visões de triunfos embale
-      Quem por ele lutando surgir!
+  - tom: G
+    chordpro: |-
+      Seja um [G]pálio de [C]luz desdo[G]brado
+      [C]Sob a [G]larga amplidão destes céus
+      Este [D]canto re[G]bel, que o passa[Em]do
+      Vem re[D]mir dos mais torpes labéus!
+      Seja um [D]hino de glória que fale
+      De espe[G]ranças de um novo porvir!
+      Com vi[C]sões de triunfos em[G]bale
+      Quem por [C]ele lutando sur[G]gir!
 
       {soc: Coro}
-      Liberdade! Liberdade!
+      Liber[G]dade! Liberdade!
       Abre as asas sobre nós!
-      Das lutas na tempestade
+      Das [C]lutas na tempes[G]tade
       Dá que ouçamos tua voz!
       {eoc}
 
-      Nós nem cremos que escravos outrora
-      Tenha havido em tão nobre pais...
+      Nós nem [G]cremos que es[C]cravos ou[G]trora
+      [C]Tenha ha[G]vido em tão nobre pais...
       Hoje, o rubro lampejo da Aurora
       Acha irmãos, não tiranos hostis.
-      Somos todos iguais! Ao futuro
-      Saberemos, unidos, levar
-      Nosso augusto estandarte que, puro,
-      Brilha, ovante, da Pátria no altar!
+      Somos [D]todos iguais! Ao futuro
+      Sabe[G]remos, unidos, levar
+      Nosso au[C]gusto estandarte que, [G]puro,
+      Brilha, o[C]vante, da Pátria no al[G]tar!
 
       {soc: Coro}
-      Liberdade! Liberdade!
+      Liber[G]dade! Liberdade!
       Abre as asas sobre nós!
-      Das lutas na tempestade
+      Das [C]lutas na tempes[G]tade
       Dá que ouçamos tua voz!
       {eoc}
 
-      Se é mister que de pertos valentes
-      Haja sangue no nosso pendão,
-      Sangue vivo do herói Tiradentes
-      Batizou este audaz pavilhão!
-      Mensageiros da paz, paz queremos,
-      E de amor nossa força e poder,
-      Mas da guerra nos transes supramos
-      Heis de ver-nos lutar e vencer!
+      Se é mis[G]ter que de [C]pertos va[G]lentes
+      [C]Haja [G]sangue no nosso pendão,
+      Sangue [D]vivo do he[G]rói Tiraden[Em]tes
+      Bati[D]zou este audaz pavilhão!
+      Mensa[D]geiros da paz, paz queremos,
+      E de a[G]mor nossa força e poder,
+      Mas da [C]guerra nos transes su[G]pramos
+      Heis de [C]ver-nos lutar e ven[G]cer!
 
       {soc: Coro}
-      Liberdade! Liberdade!
+      Liber[G]dade! Liberdade!
       Abre as asas sobre nós!
-      Das lutas na tempestade
+      Das [C]lutas na tempes[G]tade
       Dá que ouçamos tua voz!
       {eoc}
 
-      Do Ipiranga é preciso que o brado
-      Seja um grito soberbo de fé!
-      O Brasil já surgiu libertado,
-      Sobre as púrpuras régias de pé!
-      Eia, pois, brasileiros, avante!
-      Verdes louros colhamos louçãos!
-      Seja o nosso pais, triunfante,
-      Livre terra de livres irmãos!
+      Do Ipi[G]ranga é pre[C]ciso que o [G]brado
+      [C]Seja um [G]grito soberbo de fé!
+      O Bra[D]sil já sur[G]giu liberta[Em]do,
+      Sobre as [D]púrpuras régias de pé!
+      Eia, [D]pois, brasileiros, avante!
+      Verdes [G]louros colhamos louçãos!
+      Seja o [C]nosso pais, triun[G]fante,
+      Livre [C]terra de livres ir[G]mãos!
 
       {soc: Coro}
-      Liberdade! Liberdade!
+      Liber[G]dade! Liberdade!
       Abre as asas sobre nós!
-      Das lutas na tempestade
+      Das [C]lutas na tempes[G]tade
       Dá que ouçamos tua voz!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

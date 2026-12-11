@@ -1,34 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 153
 titulo: Perdão
 versoes:
-  - chordpro: |-
-      Se aqui, Senhor, bem poucos
-      Te vêm cantar louvor,
-      E aos vis prazeres loucos
-      Preferem teu amor,
-      O que impossível seja
-      A Ti, meu Deus, não há:
-      Conquiste a tua igreja
-      Ao meu país, Jeová!
+  - tom: D
+    chordpro: |-
+      [D]Se aqui, Se[D°]nhor, bem [D]poucos, [Bm]Te [Em]vem can[A7]tar lou[D]vor,
+      E aos [D]vis pra[D°]zeres [D]loucos, [Bm]Pre - [Em]ferem [A7]teu a[D]mor,
+      O que [A4]impos[A]sível [D]se - [D9]ja, [A]A ti, meu [E7]Deus, não [A]há: [A7]
+      Con[D]quista a [A/C#]tua [Bm]igre - [G]ja, Ao [D/A]meu pa[A7]ís Jeo[D]vá!
 
-      Jesus, ao Povo inspira,
-      Tu, que és verdade e luz;
-      Quebranta-lhe a mentira,
-      Das trevas o conduz.
-      Da cega idolatria,
-      Oh, salva-o, meu Senhor!
-      Transforma em claro dia
-      A noite de temor.
+      Je[D]sus, ao [D°]povo ins[D]pira, [Bm]Tu, que [Em]és ver[A7]dade e [D]luz;
+      Que[D]branta-lhe [D°]a men[D]tira, [Bm]das [Em]trevas [A7]o con[D]duz.
+      Da [A4]cega i[A]dola[D]tri - [D9]a, [A]Oh, salva-o, [E7]meu Se[A]nhor! [A7]
+      Trans[D]forma em [A/C#]claro [Bm]di - [G]a, A [D/A]noite [A7]de a[D]mor.
 
-      Senhor, Tu dás sustento
-      Ao mundo, com poder,
-      E dás-lhes mandamento
-      Pra Te conhecer.
-      Porém aos que rejeitam
-      A salvação e a cruz,
-      E a graça não aceitam,
-      Oh, dá perdão, Jesus!
+      Se[D]nhor, tu [D°]dás sus[D]tento, [Bm]Ao [Em]mundo, [A7]com po[D]der,
+      E [D]dá-lhes [D°]manda[D]mento, [Bm]Pra [Em]te re[A7]conhe[D]cer.
+      Po[A4]rém, aos [A]que re[D]jei-[D9]tam, [A]A salva[E7]ção e a [A]cruz; [A7]
+      E a [D]graça [A/C#]não a[Bm]cei-[G]tam, Oh, [D/A]dá per[A7]dão, Je[D]sus!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

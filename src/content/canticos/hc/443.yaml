@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 443
 titulo: Larga o Mundo!
 versoes:
-  - chordpro: |-
-      Pecador, um convite te queremos dar.
-      Um convite divino e consolador;
-      Hoje queres à casa paternal voltar,
-      Onde Cristo te espera cheio de amor.
+  - tom: Eb
+    chordpro: |-
+      Peca[Eb]dor, um convite te queremos dar.
+      Um con[Bb]vite divino e con[Eb]solador;
+      Hoje [Eb]queres à casa paternal voltar,
+      Onde [Bb]Cristo te espera cheio [C]de a[Bb]mor.
 
       {soc: Coro}
-      Larga o mundo já, vem após Jesus;
-      O qual pode agora mesmo te salvar!
-      Tudo pronto está, que divina luz!
-      Cristo hoje te convida para vir cear!
+      Larga o [Bb]mundo já, vem a[Eb]pós Jesus;
+      O qual [Bb]pode agora mesmo [Eb]te salvar!
+      Tudo [Bb]pronto está, que di[Eb]vina [Cm]luz!
+      Cristo [Bb]hoje te convida para vir [Eb]cear!
       {eoc}
 
-      Quando Cristo sofreu pregado lá na cruz;
-      Preparou pra teu ser um divinal manjar;
-      E agora te chama para Sua luz;
-      Pois tua alma faminta Ele quer fartar!
+      Quando [Eb]Cristo sofreu pregado lá na cruz;
+      Prepa[Bb]rou pra teu ser um divi[Eb]nal manjar;
+      E a[Eb]gora te chama para Sua luz;
+      Pois [Bb]tua alma faminta Ele [C]quer far[Bb]tar!
 
       {soc: Coro}
-      Larga o mundo já, vem após Jesus;
-      O qual pode agora mesmo te salvar!
-      Tudo pronto está, que divina luz!
-      Cristo hoje te convida para vir cear!
+      Larga o [Bb]mundo já, vem a[Eb]pós Jesus;
+      O qual [Bb]pode agora mesmo [Eb]te salvar!
+      Tudo [Bb]pronto está, que di[Eb]vina [Cm]luz!
+      Cristo [Bb]hoje te convida para vir [Eb]cear!
       {eoc}
 
-      Ó aceita o convite que Jesus te faz,
-      Que franqueia a entrada na mansão de luz;
-      E o gozo divino que te satisfaz,
-      Ó aceita o convite do Senhor Jesus!
+      Ó a[Eb]ceita o convite que Jesus te faz,
+      Que fran[Bb]queia a entrada na man[Eb]são de luz;
+      E o [Eb]gozo divino que te satisfaz,
+      Ó a[Bb]ceita o convite do Se[C]nhor Je[Bb]sus!
 
       {soc: Coro}
-      Larga o mundo já, vem após Jesus;
-      O qual pode agora mesmo te salvar!
-      Tudo pronto está, que divina luz!
-      Cristo hoje te convida para vir cear!
+      Larga o [Bb]mundo já, vem a[Eb]pós Jesus;
+      O qual [Bb]pode agora mesmo [Eb]te salvar!
+      Tudo [Bb]pronto está, que di[Eb]vina [Cm]luz!
+      Cristo [Bb]hoje te convida para vir [Eb]cear!
       {eoc}
 
-      Ai do que o convite santo recusar,
-      E tiver por profano o sangue de Jesus;
-      O banquete celeste não vai desfrutar,
-      Quem despreza o convite feito lá na cruz!
+      Ai do [Eb]que o convite santo recusar,
+      E ti[Bb]ver por profano o sangue [Eb]de Jesus;
+      O ban[Eb]quete celeste não vai desfrutar,
+      Quem despre[Bb]za o convite feito [C]lá na [Bb]cruz!
 
       {soc: Coro}
-      Larga o mundo já, vem após Jesus;
-      O qual pode agora mesmo te salvar!
-      Tudo pronto está, que divina luz!
-      Cristo hoje te convida para vir cear!
+      Larga o [Bb]mundo já, vem a[Eb]pós Jesus;
+      O qual [Bb]pode agora mesmo [Eb]te salvar!
+      Tudo [Bb]pronto está, que di[Eb]vina [Cm]luz!
+      Cristo [Bb]hoje te convida para vir [Eb]cear!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

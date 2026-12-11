@@ -1,79 +1,81 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 377
 titulo: As Promessas Que Não Falham
 versoes:
-  - chordpro: |-
-      De Deus as sentas promessas,
-      Hoje se cumprirão.
-      Desde que a Deus sempre peças,
-      Crendo de coração.
+  - tom: Ab
+    chordpro: |-
+      [Ab]De Deus as [Eb]sentas pro[Ab]messas,
+      [Db]Hoje se cumpri[C]rão.
+      [Ab]Desde que a [Eb]Deus sempre [Ab]peças,
+      [Bb]Crendo de cora[Eb]ção.
 
       {soc: Coro}
-      Terra e céus ardendo,
-      Os montes ‘stão tremendo,
-      Mas, nas promessas crendo,
-      Deus sempre as vai cumprir!
+      [Ab]Terra e céus [Db/Ab]arden[Ab]do,
+      [Ab]Os montes ‘stão tre[Bb]men[Eb]do,
+      [Eb]Mas, nas promessas [Db]crendo,
+      [Eb]Deus sempre as vai cum[Ab]prir!
       {eoc}
 
-      Contando Abraão as estrelas
-      Na vastidão dos céus,
-      Vendo-as brilhantes, tão belas!
-      Creu inda mais em Deus!
+      [Ab]Contando A[Eb]braão as es[Ab]trelas
+      [Db]Na vastidão dos [C]céus,
+      [Ab]Vendo-as bri[Eb]lhantes, tão [Ab]belas!
+      [Bb]Creu inda mais em [Eb]Deus!
 
       {soc: Coro}
-      Terra e céus ardendo,
-      Os montes ‘stão tremendo,
-      Mas, nas promessas crendo,
-      Deus sempre as vai cumprir!
+      [Ab]Terra e céus [Db/Ab]arden[Ab]do,
+      [Ab]Os montes ‘stão tre[Bb]men[Eb]do,
+      [Eb]Mas, nas promessas [Db]crendo,
+      [Eb]Deus sempre as vai cum[Ab]prir!
       {eoc}
 
-      Se tens em ti amargura,
-      Firma-te, sim, em Deus,
-      Breve, a noite escura
-      Há de findar p’ros Seus.
+      [Ab]Se tens em [Eb]ti amar[Ab]gura,
+      [Db]Firma-te, sim, em [C]Deus,
+      [Ab]Breve, a [Eb]noite es[Ab]cura
+      [Bb]Há de findar p’ros [Eb]Seus.
 
       {soc: Coro}
-      Terra e céus ardendo,
-      Os montes ‘stão tremendo,
-      Mas, nas promessas crendo,
-      Deus sempre as vai cumprir!
+      [Ab]Terra e céus [Db/Ab]arden[Ab]do,
+      [Ab]Os montes ‘stão tre[Bb]men[Eb]do,
+      [Eb]Mas, nas promessas [Db]crendo,
+      [Eb]Deus sempre as vai cum[Ab]prir!
       {eoc}
 
-      Se fores tu perseguido,
-      Só Deus te livrará;
-      O Filho de Deus, o Ungido,
-      Por ti combaterá.
+      [Ab]Se fo[Eb]res tu perse[Ab]guido,
+      [Db]Só Deus te livra[C]rá;
+      [Ab]O Filho [Eb]de Deus, o Un[Ab]gido,
+      [Bb]Por ti combate[Eb]rá.
 
       {soc: Coro}
-      Terra e céus ardendo,
-      Os montes ‘stão tremendo,
-      Mas, nas promessas crendo,
-      Deus sempre as vai cumprir!
+      [Ab]Terra e céus [Db/Ab]arden[Ab]do,
+      [Ab]Os montes ‘stão tre[Bb]men[Eb]do,
+      [Eb]Mas, nas promessas [Db]crendo,
+      [Eb]Deus sempre as vai cum[Ab]prir!
       {eoc}
 
-      Se os teus se tornam inimigos,
-      Querem te abandonar,
-      Cristo, o melhor dos amigos
-      Quer ao teu lado estar.
+      [Ab]Se os teus [Eb]se tornam ini[Ab]migos,
+      [Db]Querem te abando[C]nar,
+      [Ab]Cristo, o me[Eb]lhor dos [Ab]amigos
+      [Bb]Quer ao teu lado es[Eb]tar.
 
       {soc: Coro}
-      Terra e céus ardendo,
-      Os montes ‘stão tremendo,
-      Mas, nas promessas crendo,
-      Deus sempre as vai cumprir!
+      [Ab]Terra e céus [Db/Ab]arden[Ab]do,
+      [Ab]Os montes ‘stão tre[Bb]men[Eb]do,
+      [Eb]Mas, nas promessas [Db]crendo,
+      [Eb]Deus sempre as vai cum[Ab]prir!
       {eoc}
 
-      Crê, pois a fé alivia
-      Teu sofrimento e dor
-      Quem nas promessas confia,
-      No céu dará louvor!
+      [Ab]Crê, pois a [Eb]fé a[Ab]livia
+      [Db]Teu sofrimento e [C]dor
+      [Ab]Quem nas pro[Eb]messas con[Ab]fia,
+      [Bb]No céu dará lou[Eb]vor!
 
       {soc: Coro}
-      Terra e céus ardendo,
-      Os montes ‘stão tremendo,
-      Mas, nas promessas crendo,
-      Deus sempre as vai cumprir!
+      [Ab]Terra e céus [Db/Ab]arden[Ab]do,
+      [Ab]Os montes ‘stão tre[Bb]men[Eb]do,
+      [Eb]Mas, nas promessas [Db]crendo,
+      [Eb]Deus sempre as vai cum[Ab]prir!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

@@ -1,77 +1,79 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 89
 titulo: Sublime e Grande Amor
 versoes:
-  - chordpro: |-
-      Conta-me, sim, de Jesus,
-      Para na mente, eu gravar
-      Como foi que padeceu
-      Na cruz, pra me libertar:
-      A Sua paixão e morte,
-      A começar no jardim,
-      Não houve mais quem tivesse
-      Um sofrimento assim!
+  - tom: Bb
+    chordpro: |-
+      [Bb]Conta-me, sim, de Jesus,
+      [Bb]Para na [F]mente, eu gra[Bb]var
+      [Bb]Como foi que padeceu
+      [Bb]Na cruz, pra [F]me liber[Bb]tar:
+      [Eb]A Sua paixão e [Bb]morte,
+      [Bb]A começar no jar[F]dim,
+      [Bb]Não houve mais quem ti[Eb]vesse
+      [F]Um sofrimento as[Bb]sim!
 
       {soc: Coro}
-      Só amor! Só amor!
-      Só amor! Sublime e grande amor!
+      [Bb]Só amor! [Eb/Bb]Só a[Bb]mor!
+      [Bb]Só a[Eb]mor! [F]Sublime e grande a[Bb]mor!
       {eoc}
 
-      Conta-me como sentiu
-      A rude morte na cruz,
-      Suportando a acusação
-      Dos inimigos da luz;
-      Conta-me como tem dado
-      Ao malfeitor Sua paz,
-      Dizendo: "Hoje, comigo,
-      No Paraíso estarás".
+      [Bb]Conta-me como sentiu
+      [Bb]A rude [F]morte na [Bb]cruz,
+      [Bb]Suportando a acusação
+      [Bb]Dos ini[F]migos da [Bb]luz;
+      [Eb]Conta-me como tem [Bb]dado
+      [Bb]Ao malfeitor Sua [F]paz,
+      [Bb]Dizendo: "Hoje, co[Eb]migo,
+      [F]No Paraíso esta[Bb]rás".
 
       {soc: Coro}
-      Só amor! Só amor!
-      Só amor! Sublime e grande amor!
+      [Bb]Só amor! [Eb/Bb]Só a[Bb]mor!
+      [Bb]Só a[Eb]mor! [F]Sublime e grande a[Bb]mor!
       {eoc}
 
-      Conta-me como chorou,
-      Falando a Jerusalém;
-      Profetas fazes morrer,
-      Quando a ti eles vêm;
-      Conta-me como inda chora,
-      Por causa do pecador,
-      Que não quer Seu Evangelho,
-      Proclamado com amor.
+      [Bb]Conta-me como chorou,
+      [Bb]Falando a [F]Jerusa[Bb]lém;
+      [Bb]Profetas fazes morrer,
+      [Bb]Quando a [F]ti eles [Bb]vêm;
+      [Eb]Conta-me como inda [Bb]chora,
+      [Bb]Por causa do peca[F]dor,
+      [Bb]Que não quer Seu Evan[Eb]gelho,
+      [F]Proclamado com a[Bb]mor.
 
       {soc: Coro}
-      Só amor! Só amor!
-      Só amor! Sublime e grande amor!
+      [Bb]Só amor! [Eb/Bb]Só a[Bb]mor!
+      [Bb]Só a[Eb]mor! [F]Sublime e grande a[Bb]mor!
       {eoc}
 
-      Conta-me como o Senhor
-      Um bom testemunho deu.
-      Satisfazendo a lei,
-      Quando o cálice bebeu;
-      Também disse estas palavras,
-      Com Seu tão profundo amor;
-      Pai, lhes perdoa a cegueira,
-      Que é própria do pecador.
+      [Bb]Conta-me como o Senhor
+      [Bb]Um bom tes[F]temunho [Bb]deu.
+      [Bb]Satisfazendo a lei,
+      [Bb]Quando o cá[F]lice be[Bb]beu;
+      [Eb]Também disse estas pa[Bb]lavras,
+      [Bb]Com Seu tão profundo a[F]mor;
+      [Bb]Pai, lhes perdoa a ce[Eb]gueira,
+      [F]Que é própria do peca[Bb]dor.
 
       {soc: Coro}
-      Só amor! Só amor!
-      Só amor! Sublime e grande amor!
+      [Bb]Só amor! [Eb/Bb]Só a[Bb]mor!
+      [Bb]Só a[Eb]mor! [F]Sublime e grande a[Bb]mor!
       {eoc}
 
-      Conta-me como, também,
-      Veio ao povo judeu,
-      Povo que tanto amou,
-      Querendo dar-lhe os céus;
-      Como inda hoje Ele ama
-      A todo o pecador,
-      Dando-lhe paz e descanso,
-      Pelo Evangelho de amor.
+      [Bb]Conta-me como, também,
+      [Bb]Veio ao [F]povo ju[Bb]deu,
+      [Bb]Povo que tanto amou,
+      [Bb]Querendo [F]dar-lhe os [Bb]céus;
+      [Eb]Como inda hoje E[Bb]le ama
+      [Bb]A todo o peca[F]dor,
+      [Bb]Dando-lhe paz e des[Eb]canso,
+      [F]Pelo Evangelho de a[Bb]mor.
 
       {soc: Coro}
-      Só amor! Só amor!
-      Só amor! Sublime e grande amor!
+      [Bb]Só amor! [Eb/Bb]Só a[Bb]mor!
+      [Bb]Só a[Eb]mor! [F]Sublime e grande a[Bb]mor!
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

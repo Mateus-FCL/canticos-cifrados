@@ -1,68 +1,70 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 295
 titulo: Novo Canto de Louvor
 versoes:
-  - chordpro: |-
-      Novo canto de louvor,
-      Canta já meu coração;
-      Hino de paz a de amor,
-      Que me traz consolação.
+  - tom: G
+    chordpro: |-
+      Novo [G]canto [D]de lou[G]vor,
+      Canta [C]já meu cora[G]ção;
+      Hino [G]de paz [D]a de a[Em]mor,
+      Que me [A]traz consola[D]ção.
 
       {soc: Coro}
-      Ouve quão doce e o louvor,
-      Ao Cordeiro divinal!
-      Jesus, canto inspirador,
-      Harmonia angelical
+      [G]Ouve quão doce e o lou[D]vor,
+      [D]Ao Cordeiro divi[G]nal!
+      [G]Jesus, canto inspira[C]dor,
+      Harmo[D]nia angeli[G]cal
       {eoc}
 
-      Canto hinos de louvor,
-      Porque Cristo me salvou
-      Deste mundo enganador;
-      Sobre a rocha me firmou
+      Canto [G]hinos [D]de lou[G]vor,
+      Porque [C]Cristo me sal[G]vou
+      Deste [G]mundo en[D]gana[Em]dor;
+      Sobre a [A]rocha me fir[D]mou
       .
 
       {soc: Coro}
-      Ouve quão doce e o louvor,
-      Ao Cordeiro divinal!
-      Jesus, canto inspirador,
-      Harmonia angelical
+      [G]Ouve quão doce e o lou[D]vor,
+      [D]Ao Cordeiro divi[G]nal!
+      [G]Jesus, canto inspira[C]dor,
+      Harmo[D]nia angeli[G]cal
       {eoc}
 
-      Este canto novo é
-      Cada noite que passar;
-      Sombras dão lugar à fé,
-      Se a Deus louvor cantar.
+      Este [G]canto [D]novo [G]é
+      Cada [C]noite que pas[G]sar;
+      Sombras [G]dão lu[D]gar [Em]à fé,
+      Se a [A]Deus louvor can[D]tar.
 
       {soc: Coro}
-      Ouve quão doce e o louvor,
-      Ao Cordeiro divinal!
-      Jesus, canto inspirador,
-      Harmonia angelical
+      [G]Ouve quão doce e o lou[D]vor,
+      [D]Ao Cordeiro divi[G]nal!
+      [G]Jesus, canto inspira[C]dor,
+      Harmo[D]nia angeli[G]cal
       {eoc}
 
-      Quando o coração vibrar,
-      Os acordes lá do céu,
-      E da rola a voz soar,
-      No jardim do nosso Deus.
+      Quando o [G]cora[D]ção vi[G]brar,
+      Os a[C]cordes lá do [G]céu,
+      E da [G]rola a [D]voz [Em]soar,
+      No jar[A]dim do nosso [D]Deus.
 
       {soc: Coro}
-      Ouve quão doce e o louvor,
-      Ao Cordeiro divinal!
-      Jesus, canto inspirador,
-      Harmonia angelical
+      [G]Ouve quão doce e o lou[D]vor,
+      [D]Ao Cordeiro divi[G]nal!
+      [G]Jesus, canto inspira[C]dor,
+      Harmo[D]nia angeli[G]cal
       {eoc}
 
-      Quando meu Jesus voltar,
-      E levar-me com os Seus,
-      Inda eu irei cantar,
-      Este hino lá nos céus.
+      Quando [G]meu Je[D]sus vol[G]tar,
+      E le[C]var-me com os [G]Seus,
+      Inda [G]eu i[D]rei can[Em]tar,
+      Este [A]hino lá nos céus.
 
       {soc: Coro}
-      Ouve quão doce e o louvor,
-      Ao Cordeiro divinal!
-      Jesus, canto inspirador,
-      Harmonia angelical
+      [G]Ouve quão doce e o lou[D]vor,
+      [D]Ao Cordeiro divi[G]nal!
+      [G]Jesus, canto inspira[C]dor,
+      Harmo[D]nia angeli[G]cal
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

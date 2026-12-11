@@ -1,32 +1,30 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 528
 titulo: Aspiração Infantil
 versoes:
-  - chordpro: |-
-      Aqui no mundo branda luz,
-      Ó Deus, desejo ser -
-      Fiel reflexo de Jesus
-      Que mostre seu poder.
+  - tom: G
+    chordpro: |-
+      [G]Aqui no mundo [D4]branda [D]luz, Ó [C/D]Deus, de[D]sejo [G]ser
+      Fi[G]el reflexo [D4]de Je[D]sus, Que [C/D]mostre seu [D]po-[G]der.
 
-      Em minhas casa, bela flor
-      Que praza a meus bons pais
-      E agrade a Deus, o Criador
-      De plantas imortais.
+      {soc: Coro}
+      Eu [G]em qual[C/E]quer [D/F#]lu - [G]gar,
+      [G/B]Em [C]que me [G]possa a[A7]char, [D]
+      Ó [G]Deus, de[B7]sejo [C]te ser[G]vir, E [C7M]teu a[C/D]mor [D]sen-[G]tir.
+      {eoc}
 
-      Em minha escola, pronta mão,
-      Que tome com prazer
-      O pão do ensino e da instrução,
-      Que aumente o meu saber.
+      Em [G]minha casa, [D4]bela [D]flor,
+      Que [C/D]praza a [D]meus bons [G]pais,
+      E a[G]grade a Deus, o [D4]Cria[D]dor, De [C/D]plantas [D]imor[G]tais.
 
-      No culto, sempre doce voz
-      Que louve a meu Senhor,
-      Em companhia, ou mesmo a sós,
-      Com viva fé e ardor.
+      Em [G]minha escola [D4]pronta [D]mão, Que [C/D]tome [D]com pra[G]zer
+      O [G]pão do ensino e [D4]da ins[D]trução,
+      Que au[C/D]mente o [D]meu sa[G]ber.
 
-      Eu, em qualquer lugar
-      Em que me possa achar,
-      Ó Deus, desejo te servir
-      E teu amor sentir.
+      No [G]culto, sempre [D4]doce [D]voz, Que [C/D]louve a [D]meu Se[G]nhor,
+      Em [G]companhia, ou [D4]mesmo a [D]sós,
+      Com [C/D]viva [D]fé e ar[G]dor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,32 +1,34 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 314
 titulo: Estou Seguro
 versoes:
-  - chordpro: |-
-      Que consolação tem meu coração,
-      Descansando no poder de Deus;
-      Ele tem prazer em me proteger;
-      Descansando no poder de Deus.
+  - tom: A
+    chordpro: |-
+      [A]Que conso[A/C#]lação tem [D]meu coração,
+      [A]Des[F#m]cansando no po[B7/9]der de [E7]Deus.
+      [A]Ele [A/C#]tem prazer [D]em me prote[D#°]ger,
+      [A/E]Des[D/F#]cansando no po[E4]der [E]de [A]Deus.
 
-      Descansando
-      Nos eternos braços do meu Deus,
-      Vou seguro,
-      Descansando no poder de Deus.
+      {soc: Coro}
+      [A]Des-[A/C#]can-[D]sando, [A]Nos e[F#m]ternos braços [B7/9]do meu [E7]Deus;
+      [A]Vou [A/C#]se - [D]gu - [D#°]ro, [A/E]Descan[D/F#]sando no po[E4]der [E]de [A]Deus.
+      {eoc}
 
-      Sempre avante vou, bem contente estou,
-      Descansando no poder de Deus;
-      Tudo hei de vencer pelo seu poder,
-      Descansando no poder de Deus.
+      [A]Sempre a[A/C#]vante vou, [D]bem contente estou,
+      [A]Des[F#m]cansando no po[B7/9]der de [E7]Deus.
+      [A]Tudo [A/C#]hei de vencer [D]pelo seu po[D#°]der,
+      [A/E]Des[D/F#]cansando no po[E4]der [E]de [A]Deus.
 
-      Não recearei, nada temerei,
-      Descansando no poder de Deus;
-      Gozo paz e amor junto a meu Senhor,
-      Descansando no poder de Deus.
+      [A]Não [A/C#]recearei, [D]nada temerei,
+      [A]Des[F#m]cansando no po[B7/9]der de [E7]Deus.
+      [A]Gozo [A/C#]paz e amor [D]junto a meu Se[D#°]nhor,
+      [A/E]Des[D/F#]cansando no po[E4]der [E]de [A]Deus.
 
-      Lutas sem cessar hei de atravessar,
-      Descansando no poder de Deus;
-      Não me deixará, mas me susterá,
-      Descansando no poder de Deus.
+      [A]Lutas [A/C#]sem cessar [D]hei de atravessar,
+      [A]Des[F#m]cansando no po[B7/9]der de [E7]Deus.
+      [A]Não me [A/C#]deixará, [D]mas me suste[D#°]rá,
+      [A/E]Des[D/F#]cansando no po[E4]der [E]de [A]Deus.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

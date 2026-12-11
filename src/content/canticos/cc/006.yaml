@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 6
 titulo: Glória ao Senhor
@@ -6,22 +6,27 @@ pessoas:
   - Antonio José das Neves (1827/1874)
   - Melodia Inglesa
 versoes:
-  - chordpro: |-
-      A nosso Pai do céu, tributa lábio meu, glória e louvor!
-      A quem Seu Filho deu, O qual por nós morreu!
-      A quem me prostro eu; Glória ao Senhor!
+  - tom: F
+    chordpro: |-
+      [F]A nos[Bb]so [C]Pai do céu, [F]Tribu[Bb]ta [F]lábio [Dm]meu
+      [Bb]glória e [C7]lou[F]vor!
+      [F]A quem [C7]seu [F]Filho deu, [Gm]O qual por [C7]nós morreu!
+      [F]A [Bb]quem [C]me [F]prostro [Am]eu; [Bb]Glória [F/C]ao [C]Se[F]nhor!
 
-      Louvemos ao Senhor, O santo Redentor, O Rei Jesus!
-      Sua morte me remiu, a mim tão pecador,
-      E assim o céu me abriu; Glória a Jesus!
+      [F]Louve[Bb]mos [C]ao Senhor, [F]O [Bb]san[F]to Reden[Dm]tor,
+      [Bb]O Rei [C7]Je[F]sus!
+      [F]Sua mor[C7]te [F]me remiu, a [Gm]mim tão [C7]pecador,
+      E [F]as[Bb]sim o [C]céu [F]me [Am]abriu; [Bb]glória [F/C]a [C]Je[F]sus!
 
-      Espírito de Deus; mandado por Jesus, louvor a Ti
-      De Cristo o grande amor, revela, Instruidor!
-      Sê meu renovador; louvor a Ti!
+      [F]Espí[Bb]ri[C]to de Deus, Man[F]da[Bb]do [F]por Je[Dm]sus,
+      [Bb]Louvor [C7]a [F]Ti!
+      [F]De Cristo [C7]o [F]grande amor, re[Gm]vela, Ins[C7]truidor!
+      [F]Sê [Bb]meu [C]re[F]nova[Am]dor; [Bb]lou[F/C]vor [C]a [F]Ti!
 
-      Louvemos com ardor, com gôzo e com fervor,
-      O trino Deus!
-      Eternamente ali, em canto abrasador,
-      Trindade santa, a Ti louvor nos céus!
+      [F]Louve[Bb]mos [C]com ardor, Com [F]go[Bb]zo [F]e com fer[Dm]vor
+      [Bb]Ó tri[C7]no [F]Deus!
+      [F]Eter[C7]na[F]mente ali, em [Gm]canto a[C7]brasador,
+      [F]Trin[Bb]da[C]de [F]santa, [Am]a [Bb]Ti lou[F/C]vor [C]nos [F]céus!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

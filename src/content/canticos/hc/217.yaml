@@ -1,55 +1,57 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 217
 titulo: Ouve Sua Voz
 versoes:
-  - chordpro: |-
-      Cristo com voz amorosa
-      Chama-te pra Sua luz,
-      Torna tua alma ditosa
-      Se carregares a cruz.
+  - tom: A
+    chordpro: |-
+      [A]Cristo com voz amo[D]ro[A]sa
+      [E]Chama-te pra Sua [A]luz,
+      [A]Torna tua alma di[D]to[A]sa
+      [E]Se carregares a [A]cruz.
 
       {soc: Coro}
-      Ouve Sua voz a chamar!
-      Cristo te quer libertar;
-      Fala com voz amorosa:
-      “Paz hoje quero te dar”.
+      [A]Ouve Sua voz a cha[E]mar!
+      [E]Cristo te quer liber[A]tar;
+      [A]Fala com voz amo[D]ro[A]sa:
+      “[E]Paz hoje quero te [A]dar”.
       {eoc}
 
-      Por que voltar não procuras,
-      Do mau caminho em que estás?
-      No fim do qual amarguras,
-      E eterna dor sofrerás.
+      [A]Por que voltar não pro[D]cu[A]ras,
+      [E]Do mau caminho em que es[A]tás?
+      [A]No fim do qual amar[D]gu[A]ras,
+      [E]E eterna dor sofre[A]rás.
 
       {soc: Coro}
-      Ouve Sua voz a chamar!
-      Cristo te quer libertar;
-      Fala com voz amorosa:
-      “Paz hoje quero te dar”.
+      [A]Ouve Sua voz a cha[E]mar!
+      [E]Cristo te quer liber[A]tar;
+      [A]Fala com voz amo[D]ro[A]sa:
+      “[E]Paz hoje quero te [A]dar”.
       {eoc}
 
-      Mui breve irás encontrar-te
-      Perante a morte, que atroz
-      Vai, sem piedade, levar-te
-      Onde não ouças Sua voz!
+      [A]Mui breve irás encon[D]trar-[A]te
+      [E]Perante a morte, que a[A]troz
+      [A]Vai, sem piedade, le[D]var-[A]te
+      [E]Onde não ouças Sua [A]voz!
 
       {soc: Coro}
-      Ouve Sua voz a chamar!
-      Cristo te quer libertar;
-      Fala com voz amorosa:
-      “Paz hoje quero te dar”.
+      [A]Ouve Sua voz a cha[E]mar!
+      [E]Cristo te quer liber[A]tar;
+      [A]Fala com voz amo[D]ro[A]sa:
+      “[E]Paz hoje quero te [A]dar”.
       {eoc}
 
-      Ouve Sua voz amorosa
-      Como persiste. a chamar;
-      Com Sua mão poderosa
-      Cristo te quer libertar.
+      [A]Ouve Sua voz amo[D]ro[A]sa
+      Co[E]mo persiste. a cha[A]mar;
+      [A]Com Sua mão pode[D]ro[A]sa
+      [E]Cristo te quer liber[A]tar.
 
       {soc: Coro}
-      Ouve Sua voz a chamar!
-      Cristo te quer libertar;
-      Fala com voz amorosa:
-      “Paz hoje quero te dar”.
+      [A]Ouve Sua voz a cha[E]mar!
+      [E]Cristo te quer liber[A]tar;
+      [A]Fala com voz amo[D]ro[A]sa:
+      “[E]Paz hoje quero te [A]dar”.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

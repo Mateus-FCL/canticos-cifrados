@@ -1,27 +1,25 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 338
 titulo: Redentor
 versoes:
-  - chordpro: |-
-      Sei que vive o Redentor,
-      Sei que há vida em seu favor,
-      Que, se aqui na cruz morreu,
-      Reina em glória lá no céu.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Sei que vive o [Eb/F]Reden[Bb]tor, [Bb/D]
+      [Eb]Sei que há [Bb]vida em [F]seu fa[Bb]vor,
+      [Eb]Que, se a[Bb]qui na [F]cruz mor[Bb]reu, [Eb]Reina em [Bb]glória [F]lá no [Bb]céu
 
-      Vive para interceder
-      E nas lutas me valer;
-      Vive pra me sustentar
-      E do mal me resguardar.
+      [Bb]Vive para in[Eb/F]terce[Bb]der [Bb/D]
+      [Eb]E nas [Bb]lutas [F]me va[Bb]ler;
+      [Eb]Vive [Bb]pra me [F]susten[Bb]tar, [Eb]E do [Bb]mal me [F]resguar[Bb]dar.
 
-      Deus me livra de temor,
-      Minorando a minha dor;
-      A tristeza me desfaz,
-      Dá-me gozo, vida e paz.
+      [Bb]Deus me livra [Eb/F]de te[Bb]mor, [Bb/D]
+      [Eb]Mino[Bb]rando a [F]minha [Bb]dor,
+      [Eb]A tris[Bb]teza [F]me des[Bb]faz, [Eb]Dá-me [Bb]gozo, [F]vida e [Bb]paz.
 
-      Vive! Hosanas eu lhe dou!
-      Vive Reina! E salvos eu sou!
-      Vivo nele, o Redentor,
-      Sempre firme em seu amor!
+      [Bb]Vive! hosanas [Eb/F]eu Lhe [Bb]dou! [Bb/D]
+      [Eb]Vive! [Bb]reina! e [F]salvo eu [Bb]sou!
+      [Eb]Vivo [Bb]nele, o [F]Reden[Bb]tor, [Eb]Sempre [Bb]firme em [F]seu a[Bb]mor!
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

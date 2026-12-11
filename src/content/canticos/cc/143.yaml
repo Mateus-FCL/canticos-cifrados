@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 143
 titulo: A Ceia do Senhor
 versoes:
-  - chordpro: |-
-      Será possível esquecer
-      O teu amor, Senhor?
-      A tua graça em conceder
-      Perdão ao pecador?
+  - tom: A
+    chordpro: |-
+      [A]Será [E7]pos - [F#m]sí - [D]vel [A]es-[D]que-[A]cer,
+      [E7]O [A]teu [E7]a - [A]mor, Se[E]nhor?
+      [E7]A [A]tu - [E7]a [F#m]graça [D]em [A]conce[E4]der, [E]
+      Per[A]dão ao [E7]peca[A]dor?
 
-      Será possível esquecer
-      O teu sofrer, Senhor?
-      A vida que vieste ter,
-      Vivida em tanta dor?
+      [A]Será [E7]pos - [F#m]sí - [D]vel [A]es-[D]que-[A]cer,
+      [E7]O [A]teu [E7]so - [A]frer, Se[E]nhor?
+      [E7]A [A]vi - [E7]da [F#m]que [D]vi - [A]este [E4]ter, [E]
+      Vi[A]vida em [E7]tanta [A]dor?
 
-      Será possível esquecer
-      A grande salvação
-      Que Tu vieste nos trazer,
-      Que muda o coração?
+      [A]Será [E7]pos - [F#m]sí - [D]vel [A]es-[D]que-[A]cer,
+      [E7]A [A]gran-[E7]de [A]salva[E]ção
+      [E7]Que [A]tu [E7]vi - [F#m]es - [D]te [A]nos tra[E4]zer, [E]
+      Que [A]muda o [E7]cora[A]ção?
 
-      Nós vamos hoje celebrar,
-      Em santa comunhão,
-      O teu sofrer, o teu penar,
-      Sim, nossa redenção.
+      [A]Nós [E7]vamos [F#m]ho - [D]je [A]ce - [D]le - [A]brar,
+      [E7]Em [A]san-[E7]ta [A]comu[E]nhão,
+      [E7]O [A]teu [E7]so - [F#m]frer, [D]o [A]teu pe[E4]nar, [E]
+      Sim, [A]nossa [E7]reden[A]ção.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

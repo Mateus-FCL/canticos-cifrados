@@ -1,22 +1,24 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 333
 titulo: O Céu, Meu Lar
 versoes:
-  - chordpro: |-
-      É o meu lar, o céu, o céu de luz:
-      Livre da carne, o véu, verei Jesus;
-      Oh! Que feliz serei ao fado do Senhor,
-      Louvando ao meu Rei, o Salvador!
+  - tom: D
+    chordpro: |-
+      É o meu lar, o céu, [A]o céu de [D]luz:
+      [D]Livre da carne, o véu, [A]verei Je[D]sus;
+      [D]Oh! Que fe[G]liz se[D]rei ao fado [G]do Se[D]nhor,
+      [D]Lou[A]vando [D]ao meu Rei, [G]o [A]Salva[D]dor!
 
-      É o meu lar, o céu, o céu de luz;
-      Por mim sofreu, qual réu, o meu Jesus:
-      Oh! Que feliz serei no reino de amor,
-      Pois sempre gozarei, com meu Senhor!
+      É o meu lar, o céu, [A]o céu de [D]luz;
+      [D]Por mim sofreu, qual [A]réu, o meu Je[D]sus:
+      [D]Oh! Que fe[G]liz se[D]rei no reino [G]de a[D]mor,
+      [D][A]Pois sempre [D]gozarei, [G]com [A]meu Se[D]nhor!
 
-      É o meu lar, o céu, o céu de luz;
-      E com os meus troféus vou a Jesus:
-      Oh! Que feliz serei quando, com mui fervor,
-      Aos pés estar do Rei, dando louvor!
+      É o meu lar, o céu, [A]o céu de [D]luz;
+      [D]E com os meus troféus [A]vou a Je[D]sus:
+      [D]Oh! Que fe[G]liz se[D]rei quando, com [G]mui fer[D]vor,
+      [D]Aos [A]pés es[D]tar do Rei, [G]dan[A]do lou[D]vor!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

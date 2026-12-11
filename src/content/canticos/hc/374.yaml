@@ -1,43 +1,45 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 374
 titulo: Vida Abundante
 versoes:
-  - chordpro: |-
-      Nós queremos ter vida abundante.
-      De pureza e de santidade,
-      Para amarmos a Deus em verdade,
-      Pela graça que Ele nos deu.
+  - tom: Bb
+    chordpro: |-
+      [Bb]Nós queremos ter vida abun[F]dante.
+      [F]De pureza e de santi[Bb]dade,
+      [Bb]Para amarmos a Deus em ver[F]dade,
+      [F]Pela graça que Ele nos [Bb]deu.
 
       {soc: Coro}
-      Vem nos dar Tua vida abundante,
-      Nosso amado e divino Senhor;
-      Tua vida de gozo exultante,
-      Abundante no Consolador.
+      [Gm]Vem nos dar Tua vida abun[D]dante,
+      [Gm]Nosso amado e di[Eb]vino Se[D]nhor;
+      [Bb]Tua vida de gozo exul[F]tante,
+      A[F]bundante no Consola[Bb]dor.
       {eoc}
 
-      Nós queremos ter vida abundante
-      De amor, que o Pai nos tem dado
-      Em Jesus, o Seu Filho amado,
-      Cuja vida por nós derramou.
+      [Bb]Nós queremos ter vida abun[F]dante
+      [F]De amor, que o Pai nos tem [Bb]dado
+      [Bb]Em Jesus, o Seu Filho a[F]mado,
+      [F]Cuja vida por nós derra[Bb]mou.
 
       {soc: Coro}
-      Vem nos dar Tua vida abundante,
-      Nosso amado e divino Senhor;
-      Tua vida de gozo exultante,
-      Abundante no Consolador.
+      [Gm]Vem nos dar Tua vida abun[D]dante,
+      [Gm]Nosso amado e di[Eb]vino Se[D]nhor;
+      [Bb]Tua vida de gozo exul[F]tante,
+      A[F]bundante no Consola[Bb]dor.
       {eoc}
 
-      Nós queremos ter vida abundante
-      De Jesus, a veraz fortaleza,
-      Que nos dá do perdão a certeza.
-      E nos encha de consolação.
+      [Bb]Nós queremos ter vida abun[F]dante
+      [F]De Jesus, a veraz forta[Bb]leza,
+      [Bb]Que nos dá do perdão a cer[F]teza.
+      [F]E nos encha de consola[Bb]ção.
 
       {soc: Coro}
-      Vem nos dar Tua vida abundante,
-      Nosso amado e divino Senhor;
-      Tua vida de gozo exultante,
-      Abundante no Consolador.
+      [Gm]Vem nos dar Tua vida abun[D]dante,
+      [Gm]Nosso amado e di[Eb]vino Se[D]nhor;
+      [Bb]Tua vida de gozo exul[F]tante,
+      A[F]bundante no Consola[Bb]dor.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

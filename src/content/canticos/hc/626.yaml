@@ -1,8 +1,10 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 626
 titulo: Tríplice Amém
 versoes:
-  - chordpro: Amém, Amém, Amém!
+  - tom: G
+    chordpro: "[G]A[C]mém, [G]A[A][G]mém, A[D][G]mém!"
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

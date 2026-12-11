@@ -1,39 +1,41 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 42
 titulo: Saudai Jesus
 versoes:
-  - chordpro: |-
-      Saudai o nome de Jesus!
-      Arcanjos, vos prostrai;
-      Arcanjos, vos prostrai;
-      Ao Filho do eterno Deus,
+  - tom: Ab
+    chordpro: |-
+      Sau[Ab]dai o no[Db]me [Eb]de Je[Ab]sus!
+      Ar[Eb]canjos, vos pros[Ab]trai;
+      Ar[Db]canjos, [Eb]vos pros[Ab]trai;
+      Ao [Ab]Filho do [Db]e[Eb]terno [Ab]Deus,
+      Com [Eb]glória, [Ab]glória,
+      Glória, glória,
+      Com glória, co[Ab]roai!
+
+      Ó [Ab]escolhi[Db]da [Eb]gera[Ab]ção
+      Do [Eb]bom eterno [Ab]Pai,
+      Do [Db]bom e[Eb]terno [Ab]Pai;
+      Ao [Ab]grande autor [Db]da [Eb]salva[Ab]ção,
       Com glória, glória,
       Glória, glória,
       Com glória, coroai!
 
-      Ó escolhida geração
-      Do bom eterno Pai,
-      Do bom eterno Pai;
-      Ao grande autor da salvação,
-      Com glória, glória,
+      Ó [Ab]perdoa[Db]dos, [Eb]cujo a[Ab]mor
+      Bem [Eb]triunfante [Ab]vai,
+      Bem [Db]triun[Eb]fante [Ab]vai,
+      Ao [Ab]Deus Varão, Con[Db][Eb]quista[Ab]dor,
+      Com gló[Ab]ria, glória,
       Glória, glória,
       Com glória, coroai!
 
-      Ó perdoados, cujo amor
-      Bem triunfante vai,
-      Bem triunfante vai,
-      Ao Deus Varão, Conquistador,
-      Com glória, glória,
-      Glória, glória,
-      Com glória, coroai!
-
-      Ó raças, tribos e nações,
-      Ao Rei dos reis honrai!
-      Ao Rei dos reis honrai!
-      A quem quebrou vossos grilhões,
+      Ó raças, tri[Db]bos [Eb]e na[Ab]ções,
+      Ao [Eb]Rei dos reis hon[Ab]rai!
+      Ao [Db]Rei dos [Eb]reis hon[Ab]rai!
+      A [Ab]quem quebrou vos[Db][Eb]sos gri[Ab]lhões,
       Com glória, glória,
       Glória, glória,
       Com glória, coroai!
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

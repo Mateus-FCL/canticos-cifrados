@@ -1,25 +1,27 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 134
 titulo: Reino Universal
 versoes:
-  - chordpro: |-
-      Ó línguas, povos e nações,
-      Louvor a Cristo celebrai;
-      Em alta voz, ó corações,
-      O Nome de Jesus cantai!
-      Misericórdia divinal,
-      Justiça eterna, eterno amor,
-      De litoral a litoral
-      Apregoai com todo ardor.
+  - tom: A
+    chordpro: |-
+      [A]Ó línguas, povos e na[F#m]ções,
+      Lou[Bm]vor [F#]a [Bm]Cristo [E4]cele[E]brai;
+      Em [A]alta [E]voz, ó [E°]cora[E]ções,
+      O [F#m]nome [C#7]de Je[E]sus [B7]can-[E]tai!
+      Mi[E7]sericórdia di[A]vinal,
+      Jus[E7]tiça eterna, e[A]terno amor,
+      [A]De [A5+]li[D]to - [A]ral [F#m]a [Bm]li - [C#7]to - ral,
+      [A]A-[D]pre[A]goai [D]com [A]todo [E]ar-[A]dor.
 
-      Com reverência, com fervor,
-      O incenso do louvor levai;
-      Sinceros, gratos ao Senhor,
-      Oh, vinde, alegres, e exultai!
-      Com todo ardor, oh, exaltai!
-      A Cristo, autor da redenção;
-      Em toda língua proclamai
-      Que reino dEle os povos são.
+      [A]Com reverência, com fer[F#m]vor,
+      O in[Bm]cen-[F#]so [Bm]do lou[E4]vor le[E]vai;
+      Sin[A]ceros, [E]gratos [E°]ao Se[E]nhor,
+      Oh, [F#m]vinde a[C#7]legres, e [E]e-[B7]xal-[E]tai!
+      Com [E7]todo ardor, oh, e[A]xaltai!
+      A [E7]Cristo, autor da [A]redenção;
+      [A]Em [A5+]toda [D]lín - [A]gua [F#m]pro - [Bm]cla - [C#7]mai,
+      [A]Que [D]reino [A]dele [D]os [A]po-[E]vos [A]são.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

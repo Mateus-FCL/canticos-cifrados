@@ -1,32 +1,36 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 215
 titulo: Fonte Bendita
 versoes:
-  - chordpro: |-
-      Oh, vinde a fonte de sangue;
-      Vinde, sim, vinde a Jesus!
-      Paz e perdão vos outorga;
-      Vinde alcançá-los na cruz.
+  - tom: F
+    chordpro: |-
+      [F]Oh! vinde à [Bb/C]fonte de [F]sangue,
+      Vinde, sim, [C7]vinde a Jesus!
+      [F]Paz e per[Bb/C]dão vos ou[F]torga;
+      [Bb]Vinde alcan[C7]çá-los na [F]cruz.
 
-      Vinde, pois, vinde depressa!
-      Cristo vos quer receber!
-      Oh, vinde à fonte de sangue,
-      Vinde vos satisfazer!
+      {soc: Coro}
+      [Bb]Vinde a Jesus! [F]Vinde a Jesus!
+      [Bb]Não demo[F]reis; vinde [C7]já, [G7]vinde [C7]já!
+      [F]Paz e per[Bb/C]dão vos ou[F]torga;
+      [Bb]Vinde alcan[C7]çá-los na [F]cruz.
+      {eoc}
 
-      Tais como sois, vinde à fonte;
-      Ele vos receberá;
-      Todos os vossos pecados
-      Cristo Jesus limpará.
+      [F]Vinde, pois, [Bb/C]vinde de[F]pressa!
+      Cristo vos [C7]quer receber!
+      [F]Oh! vinde à [Bb/C]fonte de [F]sangue,
+      [Bb]Vinde vos [C7]satisfa[F]zer!
 
-      Eis a promessa do Mestre,
-      Feita ao que queira aceitar;
-      Vida na glória celeste,
-      Junto de Deus vai gozar.
+      [F]Tais como [Bb/C]sois vinde à [F]fonte;
+      Ele vos [C7]receberá;
+      [F]Todos os [Bb/C]vossos pe[F]cados
+      [Bb]Cristo Je[C7]sus limpa[F]rá.
 
-      Vinde a Jesus! Vinde a Jesus!
-      Não demoreis; vinde já, vinde já!
-      Paz e perdão vos outorga;
-      Vinde alcançá-los na cruz.
+      [F]Eis a pro[Bb/C]messa do [F]Mestre,
+      Feita ao que [C7]queira aceitar;
+      [F]Vida na [Bb/C]glória ce[F]leste,
+      [Bb]Junto de [C7]Deus vai go[F]zar.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

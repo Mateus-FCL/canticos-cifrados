@@ -1,59 +1,61 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: hc
 numero: 104
 titulo: Jesus Procura a Ovelha
 versoes:
-  - chordpro: |-
-      Eis Jesus a procurara ovelha, que a vagar
-      Desgarrou-se do aprisco do Senhor;
-      Pelos montes a sofrer, faça sol ou a chover,
-      Cristo busca Sua ovelha, com amor.
+  - tom: Eb
+    chordpro: |-
+      Eis Je[Eb]sus a procurara ovelha, que a vagar
+      Desgar[Eb]rou-se do aprisco do Se[Bb]nhor;
+      Pelos [Bb]montes a sofrer, faça sol ou a chover,
+      Cristo [Eb]busca Sua o[Bb]velha, com a[Eb]mor.
 
       {soc: Coro}
-      Com amor.., o Pastor...
-      Eis que chama Sua ovelha, sem cessar;
-      Possa hoje, o pecador
-      escutar a voz do amor,
-      De Jesus, que procura p’ra salvar.
+      Com a[Bb]mor.., o Pas[Eb]tor...
+      Eis que [Eb]chama Sua ovelha, sem ces[Bb]sar;
+      Possa [Eb]hoje, o pecador
+      escu[Ab]tar a voz do a[Eb]mor,
+      De Je[Eb]sus, que pro[Bb]cura p’ra sal[Eb]var.
       {eoc}
 
-      Com Seus pés o bom Pastor, já feridos, que horror,
-      De descer nos tenebrosos pedregais,
-      E cansado de andar, mais, ainda a clamar:
-      "Ó ovelhas minhas, onde vós estais?”
+      Com Seus [Eb]pés o bom Pastor, já feridos, que horror,
+      De des[Eb]cer nos tenebrosos pedre[Bb]gais,
+      E can[Bb]sado de andar, mais, ainda a clamar:
+      "Ó o[Eb]velhas minhas, [Bb]onde vós es[Eb]tais?”
 
       {soc: Coro}
-      Com amor.., o Pastor...
-      Eis que chama Sua ovelha, sem cessar;
-      Possa hoje, o pecador
-      escutar a voz do amor,
-      De Jesus, que procura p’ra salvar.
+      Com a[Bb]mor.., o Pas[Eb]tor...
+      Eis que [Eb]chama Sua ovelha, sem ces[Bb]sar;
+      Possa [Eb]hoje, o pecador
+      escu[Ab]tar a voz do a[Eb]mor,
+      De Je[Eb]sus, que pro[Bb]cura p’ra sal[Eb]var.
       {eoc}
 
-      Se escuta o gemer da ovelha, que prazer
-      Enche logo o coração do bom Pastor!
-      E correndo sem parar, 'té a ovelha abraçar,
-      E trazê-la ao Seu ombro com amor.
+      Se es[Eb]cuta o gemer da ovelha, que prazer
+      Enche [Eb]logo o coração do bom Pas[Bb]tor!
+      E cor[Bb]rendo sem parar, 'té a ovelha abraçar,
+      E tra[Eb]zê-la ao Seu [Bb]ombro com a[Eb]mor.
 
       {soc: Coro}
-      Com amor.., o Pastor...
-      Eis que chama Sua ovelha, sem cessar;
-      Possa hoje, o pecador
-      escutar a voz do amor,
-      De Jesus, que procura p’ra salvar.
+      Com a[Bb]mor.., o Pas[Eb]tor...
+      Eis que [Eb]chama Sua ovelha, sem ces[Bb]sar;
+      Possa [Eb]hoje, o pecador
+      escu[Ab]tar a voz do a[Eb]mor,
+      De Je[Eb]sus, que pro[Bb]cura p’ra sal[Eb]var.
       {eoc}
 
-      Já em casa, o Pastor, Oh! Jubila com dulçor,
-      Pela ovelha desgarrada que achou;
-      E assim, também Jesus, com os anjos lá na luz,
-      Se alegra pelas almas que salvou!
+      Já em [Eb]casa, o Pastor, Oh! Jubila com dulçor,
+      Pela o[Eb]velha desgarrada que a[Bb]chou;
+      E as[Bb]sim, também Jesus, com os anjos lá na luz,
+      Se a[Eb]legra pe[Bb]las almas que sal[Eb]vou!
 
       {soc: Coro}
-      Com amor.., o Pastor...
-      Eis que chama Sua ovelha, sem cessar;
-      Possa hoje, o pecador
-      escutar a voz do amor,
-      De Jesus, que procura p’ra salvar.
+      Com a[Bb]mor.., o Pas[Eb]tor...
+      Eis que [Eb]chama Sua ovelha, sem ces[Bb]sar;
+      Possa [Eb]hoje, o pecador
+      escu[Ab]tar a voz do a[Eb]mor,
+      De Je[Eb]sus, que pro[Bb]cura p’ra sal[Eb]var.
       {eoc}
     direitos:
-      origemLetra: https://github.com/DanielLiberato/Harpa-Crista-JSON-640-Hinos-Completa
+      origemLetra: https://github.com/alvares777-IA/harpa-crista
+      origemCifra: https://github.com/alvares777-IA/harpa-crista

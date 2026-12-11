@@ -1,48 +1,55 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 190
 titulo: Para Salvar-te
 versoes:
-  - chordpro: |-
-      Veio Jesus a este mundo vil
-      Para buscar-te a ti;
-      Foi rejeitado por gente hostil
-      Para salvar-te a ti.
-      Glórias ali no céu deixou,
-      Ingratidão no mundo achou,
-      Tudo ele fez porque te amou,
-      Para salvar-te a ti.
+  - tom: C
+    chordpro: |-
+      [C]Veio Jesus a este [C°]mundo [C]vil,
+      Para bus[Eb°]car-te a [G7/D]ti;
+      [Dm]Foi rejei[A5+]tado por [Dm6]gente hos[Dm7]til,
+      [F6]Para sal[F/G]var-te a [C]ti. [G7/9-]
+      [C]Glórias ali no [C°]céu dei[C]xou,
+      Ingrati[C/E]dão no [F(5b)]mundo a[F]chou,
+      [Dm7]Tudo ele [Eb°]fez porque [G7/D]te a[G7]mou,
+      [C]Para sal[G7/13]var-te a [C]ti. [G] [Am7] [G/B]
 
-      O teu castigo Jesus levou
-      Para salvar-te a ti;
-      Tudo na cruz ele consumou
-      Para remir-te a ti;
-      Quem dentre os homens compreendeu
-      Todas as dores que sofreu,
-      A condição em que morreu
-      Para salvar-te a ti?
+      {soc: Coro}
+      [C]Gló - [C7M]ria, [C6]gló - [C7M]ria,
+      [C]Demos ao [Am7]Salva[Dm]dor! [A5+]
+      [Dm6]Gló - [Dm]ria, [Dm/C]glória,
+      [F]Por seu tão grande a[G7]mor! [C] [G] [Am7] [G/B]
+      [C]Gló - [G/B]ria, [Am]gló - [Em/G]ria! [F]Temos a [G]paz com [C]Deus!
+      [Bb7]Gló - [A7]ria, [D]gló - [D/F#]ria,
+      [C/G]Vamos can[G7]tar nos [C]céus! [G] [Am7] [G/B]
+      {eoc}
 
-      Glória, glória demos ao Salvador!
-      Glória, glória, por seu tão grande amor!
-      Glória, glória, temos a paz com Deus!
-      Glória, glória, vamos cantar nos céus!
+      [C]O teu castigo Je[C°]sus le[C]vou,
+      Para sal[Eb°]var-te a [G7/D]ti;
+      [Dm]Tudo na [A5+]cruz ele [Dm6]consu[Dm7]mou,
+      [F6]Para re[F/G]mir-te a [C]ti. [G7/9-]
+      [C]Quem dentre os homens com[C°]preen[C]deu
+      Todas as [C/E]dores [F(5b)]que so[F]freu,
+      [Dm7]A condi[Eb°]ção em [G7/D]que mor[G7]reu,
+      [C]Para sal[G7/13]var-te a [C]ti? [G] [Am7] [G/B]
 
-      Tudo isto Deus fez em teu favor
-      Para salvar-te a ti;
-      Chama-te agora com terno amor
-      Para perdoar-te a ti.
-      Deves chegar em contrição,
-      Tendo certeza do perdão;
-      Cristo te estende a sua mão
-      Para salvar-te a ti.
+      [C]Tudo isto Deus fêz em [C°]teu fa[C]vor,
+      Para sal[Eb°]var-te a [G7/D]ti;
+      [Dm]Chama-te a[A5+]gora com [Dm6]terno a[Dm7]mor,
+      [F6]Para per[F/G]doar-te a [C]ti. [G7/9-]
+      [C]Deves chegar em [C°]contri[C]ção,
+      Tendo cer[C/E]teza [F(5b)]do per[F]dão;
+      [Dm7]Cristo te es[Eb°]tende a [G7/D]sua [G7]mão,
+      [C]Para sal[G7/13]var-te a [C]ti. [G] [Am7] [G/B]
 
-      Oh, que alegria, que gozo e paz
-      Ter salvação de Deus
-      E nova vida que satisfaz
-      A alma que busca os céus!
-      Livre das culpas do pecar,
-      Longe da dor e do chorar,
-      Tendo certeza e de gozar
-      A redenção de Deus!
+      [C]Oh! que alegria, que [C°]gozo e [C]paz,
+      Ter salva[Eb°]ção de [G7/D]Deus
+      [Dm]E nova [A5+]vida que [Dm6]satis - [Dm7]faz,
+      [F6]A alma que [F/G]busca os [C]céus! [G7/9-]
+      [C]Livre das culpas [C°]do pe[C]car,
+      Longe da [C/E]dor e [F(5b)]do cho[F]rar,
+      [Dm7]Tendo cer[Eb°]teza [G7/D]de go[G7]zar,
+      [C]A reden[G7/13]ção de [C]Deus! [G] [Am7] [G/B]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

@@ -1,27 +1,29 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 277
 titulo: Convencido
 versoes:
-  - chordpro: |-
-      Já convencido, eis-me, Senhor,
-      Que fui remido por teu amor;
-      Eu quero obedecer e graças tributar
-      A quem na cruz sofreu pra me salvar.
+  - tom: G
+    chordpro: |-
+      [G]Já [G/B]convenci - [D]do, [Em]eis - [Am7]me, [C/D]Se[G]nhor,
+      [G]Que fui [D]remi - [Am7]do [D]por [G]teu [A7]a[D]mor;
+      [D7]Eu [G]quero o[C]bede[G]cer e [D7]gra[G]ças tri[C]bu[G]tar
+      [G]A [Am7]quem na [G/B]cruz so[C]freu [D7]pra me sal[G]var.
 
-      Já convencido do meu perdão,
-      Que fui remido da escravidão,
-      Corro, Senhor, a ti, cheio de ardente amor,
-      Vem habitar em mim, meu Salvador.
+      [G]Já [G/B]convenci - [D]do [Em]do [Am7]meu [C/D]per[G]dão,
+      [G]Que fui [D]remi - [Am7]do [D]da [G]escra[A7]vi[D]dão,
+      [D7]Cor-[G]ro, Se[C]nhor, a [G]ti, [D7]che-[G]io de ar[C]dente a[G]mor;
+      [G]Vem [Am7]habi[G/B]tar em [C]mim, [D7]meu Salva[G]dor.
 
-      Já convencido que livre estou,
-      Já persuadido que ao céu eu vou,
-      Guiado por Jesus, com ele habitarei,
-      Repouso lá no céu encontrarei.
+      [G]Já [G/B]convenci - [D]do [Em]que [Am7]livre es[C/D]tou, [G]
+      [G]Já [D]persua[Am7]di - [D]do que [G]ao [A7]céu eu [D]vou;
+      [D7]Gui - [G]ado por [C]Je[G]sus, [D7]com [G]ele habi[C]ta[G]rei,
+      [G]Re[Am]pouso [G/B]lá no [C]céu en[D7]contra[G]rei.
 
-      Já convencido que Cristo é meu,
-      Já persuadido de que sou seu,
-      Amar eu quero, sim, o grande Salvador,
-      Porque primeiro amou o pecador.
+      [G]Já [G/B]convenci - [D]do [Em]que [Am7]Cristo é [C/D]meu, [G]
+      [G]Já [D]persua[Am7]di - [D]do [G]de [A7]que sou [D]seu;
+      [D7]A - [G]mar eu [C]que[G]ro, [D7]sim, [G]o grande [C]Salva[G]dor,
+      [G]Por-[Am7]que pri[G/B]meiro a[C]mou [D7]o peca[G]dor.
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app

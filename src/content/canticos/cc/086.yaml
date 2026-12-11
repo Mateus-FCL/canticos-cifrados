@@ -1,4 +1,4 @@
-# Letra importada da base pública (ver docs/hinarios.md). Ainda sem cifra.
+# Letra e cifra importadas da base pública (ver docs/hinarios.md).
 hinario: cc
 numero: 86
 titulo: Sangue Precioso
@@ -6,25 +6,27 @@ pessoas:
   - Henry Maxwell Wright (1849-1931)
   - Ethelbert William Bullinger (1837-1913)
 versoes:
-  - chordpro: |-
-      Oh que tão precioso sangue,
-      meu Senhor verteu,
-      Quando para resgatar-nos, padeceu!
+  - tom: G
+    chordpro: |-
+      [D]Oh, que [G]tão pre[C]cioso [C#°]san - [G]gue,
+      [Em]Meu Se[A7]nhor ver[Am]teu,
+      [D7]Quando, para [G]resga[E7]tar-[A7]nos, Pade[D]ceu! [G] [C] [G]
 
-      Oh que tão precioso sangue,
-      fala nos de paz,
-      Tudo quanto a lei exige, satisfaz!
+      [D]Oh, que [G]tão pre[C]cioso [C#°]san - [G]gue!
+      [Em]Fala-[A7]nos de [Am]paz;
+      [D7]Tudo [G]quanto a [E7]lei [A7]exige, [D]Satis[G]faz! [C] [G]
 
-      Oh que tão precioso sangue,
-      traz nos salvação,
-      Deus por Ele dá aos crentes, o perdão!
+      [D]Oh, que [G]tão pre[C]cioso [C#°]san - [G]gue!
+      [Em]Traz-nos [A7]salva[Am]ção;
+      [D7]Deus por [G]ele [E7]dá aos [A7]crentes [D]o per[G]dão! [C] [G]
 
-      Oh que tão precioso sangue,
-      do meu Salvador,
-      Pois que a todos manisfest, Seu amor!
+      [D]Oh, que [G]tão pre[C]cioso [C#°]san - [G]gue,
+      [Em]Do meu [A7]Salva[Am]dor!
+      [D7]Pois que a [G]todos [E7]mani[A7]festa, [D]Seu a[G]mor! [C] [G]
 
-      Oh que tão precioso sangue,
-      que liberta os réus,
-      Podem ter por ele entrada, lá nos céus!
+      [D]Oh, que [G]tão pre[C]cioso [C#°]san - [G]gue,
+      [Em]Que li[A7]berta os [Am]réus!
+      [D7]Podem [G]ter por [E7]ele en[A7]trada, [D]Lá nos [G]céus! [C] [G]
     direitos:
-      origemLetra: https://github.com/samuel-cardoso/hinario-ibbf
+      origemLetra: https://github.com/ezequielbrilhantedev/mmibnm-app
+      origemCifra: https://github.com/ezequielbrilhantedev/mmibnm-app
