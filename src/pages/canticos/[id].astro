@@ -19,7 +19,7 @@ interface Props {
 }
 
 const { cantico } = Astro.props;
-const { numero, titulo, versoes } = cantico.data;
+const { hinario, numero, titulo, versoes } = cantico.data;
 // Por enquanto mostra a primeira versão; escolher entre versões fica para depois.
 const versao = versoes[0];
 const secoes = versao ? lerChordpro(versao.chordpro) : [];
@@ -31,7 +31,7 @@ const temAcordes = secoes.some((s) => s.linhas.some((l) => l.segmentos.some((seg
 ---
 
 <Base titulo={titulo}>
-  <a class="botao voltar" data-variante="secundario" href="/">← Voltar</a>
+  <a class="botao voltar" data-variante="secundario" href={`/hinarios/${hinario}/`}>← Voltar</a>
 
   <h1>{tituloCompleto}</h1>
   {versao?.compasso && <p class="andamento">{rotuloAndamento(versao.compasso, versao.bpm)}</p>}
@@ -66,6 +66,8 @@ const temAcordes = secoes.some((s) => s.linhas.some((l) => l.segmentos.some((seg
     data-pagefind-body
     data-titulo={titulo}
     data-numero={numero}
+    data-hinario={hinario}
+    data-pagefind-filter="hinario[data-hinario]"
     data-pagefind-meta="titulo[data-titulo], numero[data-numero]"
   >
     {

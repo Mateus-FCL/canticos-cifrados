@@ -17,8 +17,16 @@ import { VERSAO } from './sw-versao.js';
 const sw = self;
 const { paginas: CACHE_PAGINAS, arquivos: CACHE_ARQUIVOS } = nomesDosCaches(VERSAO);
 
-/** Páginas guardadas já na instalação: a lista, as setlists e a tela Sem internet. */
-const PAGINAS_INICIAIS = ['/', '/setlists/', '/setlists/ver/', '/sem-internet/'];
+/** Páginas guardadas já na instalação: a escolha do hinário, as listas, as setlists e a tela Sem internet. */
+const PAGINAS_INICIAIS = [
+  '/',
+  '/hinarios/hcc/',
+  '/hinarios/hc/',
+  '/hinarios/cc/',
+  '/setlists/',
+  '/setlists/ver/',
+  '/sem-internet/',
+];
 const SEM_INTERNET = '/sem-internet/';
 /** Sem resposta da rede nesse tempo, usa a cópia guardada (internet fraca na igreja). */
 const ESPERA_REDE_MS = 4000;
@@ -65,7 +73,8 @@ sw.addEventListener('install', (evento) => {
         await paginas.put(chaveDaPagina(url), resposta);
         await guardarArquivos(arquivos, arquivosDaPagina(html));
       }
-      await arquivos.addAll(['/manifest.webmanifest', '/favicon.svg', '/icones/icone-192.png']);
+      // O índice dá o nome do hino na tela Sem internet.
+      await arquivos.addAll(['/manifest.webmanifest', '/favicon.svg', '/icones/icone-192.png', '/indice-canticos.json']);
       await sw.skipWaiting();
     })(),
   );

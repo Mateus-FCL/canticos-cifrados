@@ -52,11 +52,11 @@ describe('id do cântico a partir do endereço do resultado', () => {
 
 describe('aviso com o total encontrado', () => {
   it('conta título e letra', () => {
-    expect(avisoDaBusca(0, 0)).toBe('Nenhum cântico encontrado.');
-    expect(avisoDaBusca(1, 0)).toBe('1 cântico encontrado.');
-    expect(avisoDaBusca(3, 0)).toBe('3 cânticos encontrados.');
-    expect(avisoDaBusca(0, 1)).toBe('1 cântico encontrado na letra.');
-    expect(avisoDaBusca(0, 2)).toBe('2 cânticos encontrados na letra.');
-    expect(avisoDaBusca(1, 2)).toBe('1 cântico encontrado e mais 2 na letra.');
+    expect(avisoDaBusca(0, 0)).toBe('Nenhum hino encontrado.');
+    expect(avisoDaBusca(1, 0)).toBe('1 hino encontrado.');
+    expect(avisoDaBusca(3, 0)).toBe('3 hinos encontrados.');
+    expect(avisoDaBusca(0, 1)).toBe('1 hino encontrado na letra.');
+    expect(avisoDaBusca(0, 2)).toBe('2 hinos encontrados na letra.');
+    expect(avisoDaBusca(1, 2)).toBe('1 hino encontrado e mais 2 na letra.');
   });
 });

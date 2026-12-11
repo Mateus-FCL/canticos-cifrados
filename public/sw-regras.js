@@ -11,7 +11,7 @@ export const LIMITE_PAGINAS = 400;
  * Como atender cada pedido:
  * - "pagina": tenta a rede; sem ela (ou se demorar), usa a cópia guardada; sem cópia, a tela Sem internet.
  * - "fixo": usa a cópia guardada; só busca na rede se não tiver (arquivos do build, com nome que muda a cada versão).
- * - "atualizar": entrega a cópia guardada na hora e busca a nova por trás.
+ * - "atualizar": entrega a cópia guardada na hora e busca a nova por trás (índice da busca, ícones, lista de hinos).
  * - "rede": não passa pelo cache.
  * @param {URL} url
  * @param {boolean} ehPagina pedido de navegação (abrir uma página)
@@ -28,7 +28,8 @@ export function estrategia(url, ehPagina, origem) {
     caminho.startsWith('/pagefind/') ||
     caminho.startsWith('/icones/') ||
     caminho === '/favicon.svg' ||
-    caminho === '/manifest.webmanifest'
+    caminho === '/manifest.webmanifest' ||
+    caminho === '/indice-canticos.json'
   ) {
     return 'atualizar';
   }
