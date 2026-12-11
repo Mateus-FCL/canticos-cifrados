@@ -4,7 +4,7 @@
 > O que ainda precisa de revisão está em `cifras-para-revisar.md`.
 
 Gerado por `scripts/importar-hinos.ts`. Estes hinos vieram com problema na base pública.
-Para arrumar: abra o hino no app, toque em "Sugerir correção" e aprove no painel do admin.
+Para arrumar: abra `/sugerir/?corrigir=<id do hino>` (ex.: `/sugerir/?corrigir=hc-001`), corrija e aprove no painel do admin.
 
 - **CC 101** · Ressurgiu: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
 - **CC 144** · Vera Páscoa: A letra veio sem as quebras de linha: foi separada automaticamente, mas as estrofes não. Confira.
